@@ -32,6 +32,12 @@
       gloss: ["Obab"]
       why: "Greek Ὀβάβ (Numbers 10:29), transliterated by the #182 scheme: Obab. One person in the Greek: Μωυσῆς τῷ Ὀβὰβ υἱῷ Ῥαγουὴλ (Numbers 10:29)."
 
+- lemma: "Ὁββειά"
+  senses:
+    - sense: name
+      gloss: ["Hobbeia"]
+      why: "(LXX, supplied.) Greek Ὁββειά (1 Esdras 5:38), transliterated by the #182 scheme: Hobbeia."
+
 - lemma: "Ὀβδειού"
   senses:
     - sense: name
@@ -388,6 +394,13 @@
       gloss: ["Othom"]
       why: "Greek Ὀθόμ (Exodus 13:20), transliterated by the #182 scheme: Othom."
 
+- lemma: "Ὀθονίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Othonias"]
+      why: "Greek Ὀθονίας (1 Esdras 9:28), transliterated by the #182 scheme: Othonias. One person: a man named in the list of 1 Esdras 9:28."
+
 - lemma: "ὀθόνιον"
   senses:
     - sense: linen-cloth
@@ -401,6 +414,12 @@
       verb: ["pilot", "piloted", "piloted"]
       gloss: ["pilot", "piloted", "pilots", "piloting"]
       why: "(LXX, supplied.) To steer with the helm (οἴαξ): οἰακίζει δὲ τὸ ὕδωρ ὡς ἐὰν βούληται (Job 37:10). \"Pilot\" because κατευθύνω has \"steer\"."
+
+- lemma: "οἴαξ"
+  senses:
+    - sense: tiller
+      gloss: ["tiller", "tillers"]
+      why: "(LXX, supplied.) The handle of the rudder: τοὺς τῆς εὐσεβείας οἴακας (4 Maccabees 7:3). \"Tiller\"."
 
 - lemma: "οἶδα"
   senses:
@@ -420,6 +439,13 @@
       gloss: ["kinship"]
       why: "(LXX, supplied.) Close relationship, kinship: of the aunt, τὴν γὰρ οἰκειότητα ἀπεκάλυψεν, \"for he uncovered the kinship\" (Leviticus 20:19). The noun of οἰκεῖος \"of the household\"; kept apart from συγγένεια \"kindred\"."
 
+- lemma: "οἰκειόω"
+  senses:
+    - sense: make-akin
+      verb: ["make akin", "made akin", "made akin"]
+      gloss: ["make akin", "made akin", "makes akin", "making akin"]
+      why: "(LXX, supplied.) To make one's own, make familiar or suited (οἰκεῖος \"of the household\"): τὰ μὲν οἰκειωθησόμενα ἡμῶν ταῖς ψυχαῖς (4 Maccabees 5:26), foods that will be fitted to souls."
+
 - lemma: "οἰκεσία"
   senses:
     - sense: household
@@ -432,6 +458,12 @@
       person: true
       gloss: ["house servant", "house servants"]
       why: "A household servant, domestic (Genesis 9:25, παῖς οἰκέτης; Luke 16:13; Acts 10:7; 1 Peter 2:18). \"House servant\" renders οἶκος and keeps it apart from παῖς \"servant\" and δοῦλος."
+
+- lemma: "οἰκετικός"
+  senses:
+    - sense: slavish
+      gloss: ["slavish"]
+      why: "(LXX, supplied.) Of household servants (οἰκέτης), servile: εἰς λαογραφίαν καὶ οἰκετικὴν διάθεσιν (3 Maccabees 2:28), the status of slaves. \"Slavish\" because λατρευτός has \"servile\" and λάτρις \"menial\"."
 
 - lemma: "οἰκέτις"
   senses:
@@ -596,6 +628,20 @@
       gloss: ["alas"]
       why: "(LXX, supplied.) οἴ μοι, \"woe [to] me\", a cry of grief: Οἴμοι Κύριε (3 Kingdoms 17:20), Elijah over the widow's son. \"Alas\" keeps it apart from οὐαί \"woe\"."
 
+- lemma: "οἰμωγή"
+  senses:
+    - sense: lamentation
+      gloss: ["lamentation", "lamentations"]
+      why: "From οἴμοι, a cry of woe: οἰμωγὴν δὲ πᾶσαν καὶ κωκυτὸν ἀπωσάμενοι (3 Maccabees 6:32). \"lamentation\", apart from κωκυτός \"shrieking\". (LXX, supplied.)"
+
+- lemma: "οἰμώζω"
+  senses:
+    - sense: cry-woe
+      intransitive: true
+      verb: ["cry woe", "cried woe", "cried woe"]
+      gloss: ["cry woe", "cried woe", "cries woe", "crying woe"]
+      why: "(LXX, supplied.) To cry οἴμοι, wail aloud: σὺ δὲ κακῶς οἰμώξεις (4 Maccabees 12:15). \"Cry woe\" keeps the cry it is made from, and stays apart from θρηνέω \"wail\" and ὀδύρομαι \"moan\"."
+
 - lemma: "οἰνοποτέω"
   senses:
     - sense: drink-wine
@@ -649,6 +695,18 @@
       gloss: ["such as"]
       why: "Of what kind, such as (Genesis 44:15 ἄνθρωπος οἷος ἐγώ, \"human such as I\"; Matthew 24:21; 2 Corinthians 10:11). \"Such as\" keeps it apart from τοιοῦτος \"such\" and ὅσος."
 
+- lemma: "οἰστρηλασία"
+  senses:
+    - sense: goading
+      gloss: ["goading"]
+      why: "(LXX, supplied.) A driving by the gadfly (οἶστρος + ἐλαύνω \"drive\"), frenzied impulse: τὴν τῆς ἡδυπαθείας οἰστρηλασίαν (4 Maccabees 2:4)."
+
+- lemma: "οἶστρος"
+  senses:
+    - sense: gadfly
+      gloss: ["gadfly", "gadflies"]
+      why: "(LXX, supplied.) The gadfly, and so the sting of a frenzy that drives one: τὸν τῶν παθῶν οἶστρον (4 Maccabees 2:3), τὰς τῶν οἴστρων φλεγμονάς (3:17)."
+
 - lemma: "οἰφί"
   senses:
     - sense: oiphi
@@ -680,6 +738,12 @@
       dative: "with"
       gloss: ["augury", "auguries"]
       why: "(LXX, supplied.) The taking of omens, augury (Genesis 44:5, 15 οἰωνισμῷ οἰωνίζεται, \"he takes omens with augury\", the noun in the dative beside its own verb, as in βρώσει φάγῃ). The noun of οἰωνίζομαι \"take omens\"."
+
+- lemma: "οἰωνόβρωτος"
+  senses:
+    - sense: bird-eaten
+      gloss: ["bird-eaten"]
+      why: "οἰωνός bird of prey + βιβρώσκω eat: οἰωνοβρώτους αὐτοὺς ἔσεσθαι (3 Maccabees 6:34). \"bird-eaten\". (LXX, supplied.)"
 
 - lemma: "οἰωνός"
   senses:
@@ -782,6 +846,12 @@
     - sense: destruction
       gloss: ["destruction"]
       why: "Destruction, ruin, death (ὄλλυμι \"destroy\"): Jeroboam's sin εἰς ὄλεθρον καὶ εἰς ἀφανισμόν (3 Kingdoms 13:34); 1 Corinthians 5:5; 1 Thessalonians 5:3; 1 Timothy 6:9. \"Destruction\" is the plain word, shared unavoidably with φθορά's sense destruction; ἀπώλεια has \"ruin\" and ἀφανισμός \"obliteration\"."
+
+- lemma: "ὀλεθροφόρος"
+  senses:
+    - sense: destruction-bearing
+      gloss: ["destruction-bearing"]
+      why: "(LXX, supplied.) Bringing (φέρω) ὄλεθρος \"destruction\": ὀλεθροφόρον ἀλαζονίαν (4 Maccabees 8:19). \"Destruction-bearing\", as θανατηφόρος \"death-bearing\"."
 
 - lemma: "ὀλέκω"
   senses:
@@ -917,6 +987,13 @@
       gloss: ["ravage", "ravaged", "ravages", "ravaging"]
       why: "To bring ruin (ὄλεθρος), destroy; ὁ ὀλεθρεύων, the destroyer who struck Egypt's firstborn (Exodus 12:23, Swete's spelling ὀλεθρ-; Hebrews 11:28 ὁ ὀλοθρεύων). \"Ravage\" keeps it apart from ἀπόλλυμι \"destroy\", ἐξολεθρεύω \"destroy utterly\" and καταφθείρω \"ruin\"."
 
+- lemma: "ὁλοκαρπόω"
+  senses:
+    - sense: offer-whole
+      verb: ["offer whole", "offered whole", "offered whole"]
+      gloss: ["offer whole", "offered whole", "offers whole", "offering whole"]
+      why: "(LXX, supplied.) To offer as a whole offering, the verb of ὁλοκάρπωσις \"whole offering\": τὸν ὁλοκαρπούμενον Ἰσαάκ (4 Maccabees 18:11)."
+
 - lemma: "ὁλοκάρπωμα"
   senses:
     - sense: whole-fruit-offering
@@ -994,6 +1071,12 @@
       gloss: ["whole"]
       why: "Whole, entire, all of (Genesis 25:25, Esau came out ὅλος ὡσεὶ δορὰ δασύς, \"whole as if [a] hairy pelt\"; Matthew 4:23; John 4:53). \"Whole\" keeps it apart from πᾶς \"all\"."
 
+- lemma: "ὁλοσχερής"
+  senses:
+    - sense: thorough
+      gloss: ["thorough"]
+      why: "(LXX, supplied.) ὅλος + σχερός, entire: ὁλοσχερῆ βεβαίαν πίστιν (3 Maccabees 5:31)."
+
 - lemma: "ὁλοσχερῶς"
   senses:
     - sense: completely
@@ -1006,6 +1089,12 @@
       person: true
       gloss: ["Olophernes"]
       why: "Greek Ὀλοφέρνης (Judith 7:1), transliterated by the #182 scheme: Olophernes. One person in the Greek: ἐξήγαγεν Ὀλοφέρνης πᾶσαν τὴν ἵππον αὐτοῦ (Judith 7:6), a commander with his own army."
+
+- lemma: "ὀλοφύρομαι"
+  senses:
+    - sense: bewail
+      gloss: ["bewail", "bewailed", "bewails", "bewailing"]
+      why: "(LXX, supplied.) To lament aloud, wail for: ὠλοφύρετο ἂν ἐπ’ αὐτοῖς (4 Maccabees 16:5); οὐδένα ὀλοφύρετο (16:11). \"Bewail\", shared with κόπτω; the two do not meet in one verse."
 
 - lemma: "ὄλυνθος"
   senses:
@@ -1124,11 +1213,23 @@
       gloss: ["swear", "swore", "sworn", "swears", "swearing"]
       why: "To swear an oath (Genesis 21:23-31, 22:16 Κατ' ἐμαυτοῦ ὤμοσα, quoted in Hebrews 6:13; Matthew 5:34). The one sworn by is in the accusative (ὄμοσόν μοι τὸν θεόν) or after κατά."
 
+- lemma: "ὁμοεθνής"
+  senses:
+    - sense: compatriot
+      gloss: ["compatriot", "compatriots"]
+      why: "ὁμός + ἔθνος, of the same nation: τὸν ἐμπεσόντα τῶν μεμιαμμένων ὁμοεθνῆ (3 Maccabees 7:14). \"compatriot\". (LXX, supplied.)"
+
 - lemma: "Ὀμοζέ"
   senses:
     - sense: name
       gloss: ["Omoze"]
       why: "(LXX, supplied.) Swete's Ὀμοζέ (1 Chronicles 1:37), spelled otherwise than Μοζέ: a different form of the name, so its own lemma (#197). Greek Ὀμοζέ, transliterated by the #182 scheme: Omoze."
+
+- lemma: "ὁμοζηλία"
+  senses:
+    - sense: shared-zeal
+      gloss: ["shared zeal"]
+      why: "(LXX, supplied.) Zeal held in common (ὁμός \"same\" + ζῆλος \"zeal\"): ἡ γὰρ ὁμοζηλία τῆς καλοκἀγαθίας (4 Maccabees 13:25). Renders both parts."
 
 - lemma: "ὁμοθυμαδόν"
   senses:
@@ -1200,6 +1301,12 @@
       gloss: ["confessed"]
       why: "(LXX, supplied.) Agreed, admitted, owned by one's own word (the adjective of ὁμολογέω \"profess\"): ἐκ τοῦ ἰδίου στόματος ὁμολόγους αὐτοὺς κατέστησεν ἀμφοτέρους ψευδομάρτυρας, \"out of the own mouth he/she/it established them both confessed false witnesses\" (Susanna 60-62)."
 
+- lemma: "ὁμολογουμένως"
+  senses:
+    - sense: admittedly
+      gloss: ["admittedly"]
+      why: "(LXX, supplied.) Adverb of the participle ὁμολογούμενος (ὁμολογέω \"profess\"): by common agreement, \"admittedly\": ὁμολογουμένως ἡγεμών ἐστιν τῶν παθῶν ὁ εὐσεβὴς λογισμός (4 Maccabees 7:16)."
+
 - lemma: "ὁμολόγως"
   senses:
     - sense: openly
@@ -1247,6 +1354,12 @@
       gloss: ["bordering"]
       why: "(LXX, supplied.) Bordering on, adjoining (ὁμοῦ + ὅρος \"boundary\"); τὰ ὅμορα τῶν πόλεων \"the bordering [things] of the cities\" (Numbers 35:5), the land next to the Levites' cities. Kept apart from ὅριον \"border\"."
 
+- lemma: "ὁμόσπονδος"
+  senses:
+    - sense: treaty-bound
+      gloss: ["treaty-bound"]
+      why: "(LXX, supplied.) Joined by a treaty sealed with a libation (ὁμός + σπονδή \"libation\"): μήτε τῷ βασιλεῖ μήτε ταῖς δυνάμεσιν ὁμοσπόνδους (3 Maccabees 3:7). \"Treaty-bound\" for the libation of a pact."
+
 - lemma: "ὁμοῦ"
   senses:
     - sense: jointly
@@ -1258,6 +1371,20 @@
     - sense: name
       gloss: ["Omousei"]
       why: "Greek Ὀμουσεί (Exodus 6:19), transliterated by the #182 scheme: Omousei."
+
+- lemma: "ὁμόφυλος"
+  senses:
+    - sense: fellow-tribesman
+      person: true
+      plural: "fellow tribesmen"
+      gloss: ["fellow tribesman", "fellow tribesmen"]
+      why: "(LXX, supplied.) Of the same race or tribe (ὁμός + φυλή): πρὸς τοὺς ὁμοφύλους αὐτῶν (3 Maccabees 3:21). \"Fellow tribesman\" against ἀλλόφυλος \"foreigner\"."
+
+- lemma: "ὁμόψυχος"
+  senses:
+    - sense: same-souled
+      gloss: ["same-souled"]
+      why: "(LXX, supplied.) Of one soul with (ὁμός \"same\" + ψυχή \"soul\"): τὴν Ἀβραὰμ ὁμόψυχον ... μητέρα (4 Maccabees 14:20). \"Same-souled\", since ἰσόψυχος has \"like-souled\"."
 
 - lemma: "ὀμφακίζω"
   senses:
@@ -1328,6 +1455,13 @@
       gloss: ["boon", "boons"]
       why: "(LXX, supplied.) Profit, benefit, enjoyment (ὀνίνημι \"benefit\"): ὁ μισθὸς τῶν ἀνθρώπων οὐκ ἔσται εἰς ὄνησιν (Zechariah 8:10). \"Boon\" because ὠφέλεια has \"benefit\", ὠφέλημα \"gain\" and συμφέρω \"profit\"."
 
+- lemma: "Ὀνίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Onias"]
+      why: "Greek Ὀνίας (4 Maccabees 4:1), transliterated by the #182 scheme: Onias. One person in the Greek: Ὀνίας ὁ ἀρχιερεύς (4 Maccabees 4:13)."
+
 - lemma: "ὀνίνημι"
   senses:
     - sense: benefit
@@ -1367,6 +1501,12 @@
     - sense: renowned
       gloss: ["renowned"]
       why: "(LXX, supplied.) Named, famous, renowned (Genesis 6:4, οἱ ἄνθρωποι οἱ ὀνομαστοί)."
+
+- lemma: "ὀνοματογραφία"
+  senses:
+    - sense: name-list
+      gloss: ["name list", "name lists"]
+      why: "(LXX, supplied.) A writing of names (ὄνομα \"name\" + γράφω \"write\"), a list of names: τὴν ὀνοματογραφίαν ᾐτοῦμεν αὐτοὺς τῶν προκαθηγουμένων (1 Esdras 6:12). \"Name list\" renders the parts."
 
 - lemma: "ὄνος"
   senses:
@@ -1483,6 +1623,12 @@
       person: true
       gloss: ["Oolla"]
       why: "(LXX, supplied.) Swete's Ὄολλα (Ezekiel 23:4), spelled otherwise than Ὄολα: a different form of the name, so its own lemma (#197). Greek Ὄολλα, transliterated by the #182 scheme: Oolla."
+
+- lemma: "Ὀομά"
+  senses:
+    - sense: name
+      gloss: ["Ooma"]
+      why: "Greek Ὀομά (1 Esdras 9:35), transliterated by the #182 scheme: Ooma. Named after ἐκ τῶν υἱῶν or τοῦ, a father or a house; no mark."
 
 - lemma: "ὀπή"
   senses:
@@ -1741,6 +1887,12 @@
       gloss: ["wrathful"]
       why: "(LXX, supplied.) Prone to anger: γυναικὸς ... ὀργίλου (Proverbs 21:19), ἀνδρὶ ὀργίλῳ (22:24); Titus 1:7 has it of an overseer. The adjective of ὀργή \"wrath\", so the same stem; kept apart from θυμώδης \"furious\"."
 
+- lemma: "ὀργίλως"
+  senses:
+    - sense: wrathfully
+      gloss: ["wrathfully"]
+      why: "(LXX, supplied.) Adverb of ὀργίλος, prone to ὀργή: ἐὰν ὀργίλως με διάθησθε (4 Maccabees 8:9). \"Wrathfully\"."
+
 - lemma: "ὀρεινός"
   senses:
     - sense: hill-country
@@ -1996,6 +2148,14 @@
       gloss: ["limit", "limits"]
       why: "(LXX, supplied.) A boundary, limit; of time, a set term (Exodus 9:5 ἔδωκεν ὁ θεὸς ὅρον λέγων Ἐν τῇ αὔριον, God setting the time of the plague). Not ὄρος \"mountain\"; ὅριον is \"border\"."
 
+- lemma: "ὀροφοιτέω"
+  senses:
+    - sense: haunt-roofs
+      verb: ["haunt roofs", "haunted roofs", "haunted roofs"]
+      intransitive: true
+      gloss: ["haunt roofs", "haunted roofs", "haunts roofs", "haunting roofs"]
+      why: "(LXX, supplied.) To frequent the roofs (ὀροφή \"roof\" + φοιτάω \"go to and fro\"): τὰ μὲν ἥμερα κατὰ τὰς οἰκίας ὀροφοιτοῦντα (4 Maccabees 14:15), of tame birds."
+
 - lemma: "ὄροφος"
   senses:
     - sense: ceiling
@@ -2210,6 +2370,13 @@
       gloss: ["why"]
       why: "Interrogative, for τί ὅτι: \"why\" (Genesis 18:13 Ὅτι ἐγέλασεν Σάρρα; Mark 2:16, 9:11). Chosen by word override."
 
+- lemma: "ὀτρύνω"
+  senses:
+    - sense: urge-on
+      verb: ["urge on", "urged on", "urged on"]
+      gloss: ["urge on", "urged on", "urges on", "urging on"]
+      why: "(LXX, supplied.) To stir up, spur: ὤτρυνε τὸν βασιλέα (3 Maccabees 5:46)."
+
 - lemma: "οὐ"
   senses:
     - sense: not
@@ -2238,6 +2405,12 @@
       gloss: ["Ouaphre"]
       why: "Greek Οὐαφρή (Jeremiah 44:30), transliterated by the #182 scheme: Ouaphre."
 
+- lemma: "Οὐβήν"
+  senses:
+    - sense: name
+      gloss: ["Ouben"]
+      why: "(LXX, supplied.) Greek Οὐβήν (1 Esdras 8:35; indeclinable), transliterated by the #182 scheme: Ouben."
+
 - lemma: "Οὐγανά"
   senses:
     - sense: name
@@ -2252,6 +2425,15 @@
     - sense: anywhere
       gloss: ["anywhere"]
       why: "After a negation that it doubles, as οὐδείς is \"anyone\" there: Solomon's charge to Shimei, οὐκ ἐξελεύσῃ ἐκεῖθεν οὐδαμοῦ (3 Kingdoms 2:36), \"you will not go out from there anywhere\"; \"not ... nowhere\" would cancel in English."
+
+- lemma: "οὐδαμῶς"
+  senses:
+    - sense: in-no-way
+      gloss: ["in no way"]
+      why: "(LXX, supplied.) Adverb of οὐδαμός, not anywhere, in no way: οὐδὲν οὐδαμῶς ἴσχυσεν (4 Maccabees 18:5)."
+    - sense: in-any-way
+      gloss: ["in any way"]
+      why: "(LXX, supplied.) After another negative word in its clause the Greek doubles the negation, which English would cancel, as οὐδείς takes \"anyone\"/\"anything\" there: ὡς γὰρ οὐδὲν οὐδαμῶς ἴσχυσεν (4 Maccabees 18:5), \"nothing in any way\"."
 
 - lemma: "Οὐδάν"
   senses:
@@ -2457,6 +2639,18 @@
       gloss: ["Ouraioerchei"]
       why: "Greek Οὐραιοερχεί (2 Kingdoms 23:35), transliterated by the #182 scheme: Ouraioerchei."
 
+- lemma: "οὐράνιος"
+  senses:
+    - sense: heavenly
+      gloss: ["heavenly"]
+      why: "(LXX, supplied.) Of heaven (οὐρανός \"heaven\"), a title of God: εἰς τὸν κύριον τοῦ Ἰσραὴλ τὸν οὐράνιον (1 Esdras 6:15). \"Heavenly\" is the plain English of the adjective; ἐπουράνιος \"heavenly\" shares it, the two not meeting in one verse."
+
+- lemma: "οὐρανόθεν"
+  senses:
+    - sense: from-heaven
+      gloss: ["from heaven"]
+      why: "From heaven, the adverb of οὐρανός with -θεν \"from\" (Acts 14:17; 26:13): οὐρανόθεν προυφάνησαν ἔφιπποι ἄγγελοι (4 Maccabees 4:10). (LXX form supplied.)"
+
 - lemma: "οὐρανός"
   senses:
     - sense: heaven
@@ -2542,6 +2736,12 @@
       gloss: ["substance", "substances"]
       why: "(LXX, supplied.) What one has, one's property; from οὖσα, the participle of εἰμί, \"what is one's own\": ἐκληρονόμησεν τὴν οὐσίαν αὐτῶν (Tobit 14:13); Luke 15:12-13. \"Substance\" in its old sense of goods; it shares the English with ὑπόστασις, since κτῆσις has \"property\" and the two never meet in a verse."
 
+- lemma: "Οὐτά"
+  senses:
+    - sense: name
+      gloss: ["Outa"]
+      why: "(LXX, supplied.) Greek Οὐτά (1 Esdras 5:30), transliterated by the #182 scheme: Outa."
+
 - lemma: "οὔτε"
   senses:
     - sense: nor
@@ -2553,6 +2753,12 @@
     - sense: this
       gloss: ["this", "these"]
       why: "The near demonstrative. Used alone of a person, English needs a noun after it, supplied in brackets: \"this [one]\". Never turned into \"he\" or \"she\" (owner's rule): Genesis 2:23 and 3:12, 20 αὕτη is \"this [one]\"."
+
+- lemma: "Οὐτού"
+  senses:
+    - sense: name
+      gloss: ["Outou"]
+      why: "(LXX, supplied.) Greek Οὐτού (1 Esdras 8:42; indeclinable), transliterated by the #182 scheme: Outou."
 
 - lemma: "οὕτω"
   senses:
@@ -2684,6 +2890,12 @@
       gloss: ["eyebrow", "eyebrows"]
       why: "(LXX, supplied.) The eyebrow (Leviticus 14:9, shaved with the head and beard); in Luke 4:29 the brow of a hill, which may become its own sense."
 
+- lemma: "Ὀχίηλος"
+  senses:
+    - sense: name
+      gloss: ["Ochielos"]
+      why: "Greek Ὀχίηλος (1 Esdras 1:9), transliterated by the #182 scheme: Ochielos."
+
 - lemma: "ὀχλαγωγέω"
   senses:
     - sense: rouse-crowds
@@ -2696,6 +2908,10 @@
     - sense: harass
       gloss: ["harass", "harassed", "harasses", "harassing"]
       why: "To crowd upon (ὄχλος \"crowd\"), trouble, harass: ἐάν τινα ὀχλῇ δαιμόνιον ἢ πνεῦμα πονηρόν ... καὶ οὐ μηκέτι ὀχληθῇ (Tobit 6:8); Acts 5:16 ὀχλουμένους ὑπὸ πνευμάτων ἀκαθάρτων. \"Harass\" keeps it apart from ταράσσω \"trouble\"."
+    - sense: riot
+      intransitive: true
+      gloss: ["riot", "rioted", "riots", "rioting"]
+      why: "Intransitive, of a crowd (ὄχλος) in uproar: ἡ πόλις ... ὀχλεῖ (3 Maccabees 5:41), the city, with no object; \"harass\" would make the city harass someone."
 
 - lemma: "ὀχληρία"
   senses:
@@ -2810,3 +3026,9 @@
     - sense: relish
       gloss: ["relish", "relishes"]
       why: "(LXX, supplied.) What is eaten with bread, cooked food, and above all fish: ἢ πᾶν τὸ ὄψος τῆς θαλάσσης συναχθήσεται αὐτοῖς; (Numbers 11:22). Swete prints the neuter ὄψος beside the usual ὄψον; John 6:9 ὀψάριον is its diminutive. \"Relish\" keeps it apart from ἰχθύς \"fish\"."
+
+- lemma: "ὀψώνιον"
+  senses:
+    - sense: allowance
+      gloss: ["allowance", "allowances"]
+      why: "Provision money, a soldier's pay or ration allowance (Luke 3:14; Romans 6:23; 1 Corinthians 9:7): δοῦναι αὐτοῖς κλήρους καὶ ὀψώνια (1 Esdras 4:56), to those guarding the city. \"Allowance\" because μισθός has \"wage\"."

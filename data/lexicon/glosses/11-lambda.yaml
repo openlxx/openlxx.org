@@ -11,6 +11,12 @@
       gloss: ["Laada"]
       why: "Greek Λααδά (1 Chronicles 7:20), transliterated by the #182 scheme: Laada."
 
+- lemma: "Λααδαῖος"
+  senses:
+    - sense: name
+      gloss: ["Laadaios"]
+      why: "(LXX, supplied.) Greek Λααδαῖος (1 Esdras 8:46; Λααδαῖον, accusative), transliterated by the #182 scheme: Laadaios."
+
 - lemma: "Λάαθ"
   senses:
     - sense: name
@@ -138,6 +144,13 @@
       gloss: ["Lazeia"]
       why: "Greek Λαζειά (2 Esdras 10:15), transliterated by the #182 scheme: Lazeia."
 
+- lemma: "Λάθος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Lathos"]
+      why: "Greek Λάθος (1 Esdras 9:31), transliterated by the #182 scheme: Lathos. One person: a man named in the list of 1 Esdras 9:31."
+
 - lemma: "λάθρᾳ"
   senses:
     - sense: covertly
@@ -175,6 +188,12 @@
       gloss: ["whirlwind", "whirlwinds"]
       why: "A violent storm of wind: ὥσπερ κονιορτὸς ὃν ὑφείλατο λαῖλαψ (Job 21:18); the Lord answering διὰ λαίλαπος καὶ νεφῶν (38:1); Mark 4:37 λαῖλαψ μεγάλη ἀνέμου; Luke 8:23; 2 Peter 2:17. \"Whirlwind\" because καταιγίς has \"squall\" and θύελλα \"tempest\"."
 
+- lemma: "λαιμαργία"
+  senses:
+    - sense: gorging
+      gloss: ["gorging"]
+      why: "(LXX, supplied.) Greed of the gullet (λαιμός \"throat\" + μάργος \"mad\"), among the passions of the body: παντοφαγία καὶ λαιμαργία καὶ μονοφαγία (4 Maccabees 1:27)."
+
 - lemma: "Λάισα"
   senses:
     - sense: name
@@ -194,6 +213,19 @@
     - sense: pit
       gloss: ["pit", "pits"]
       why: "(LXX, supplied.) A pit, cistern; a dungeon (Genesis 37:20-29, the pit Joseph was thrown into; 40:15, the prison called \"this pit\")."
+
+- lemma: "Λακκοῦνος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Lakkounos"]
+      why: "Greek Λακκοῦνος (1 Esdras 9:31), transliterated by the #182 scheme: Lakkounos. One person: a man named in the list of 1 Esdras 9:31."
+
+- lemma: "Λακούβατος"
+  senses:
+    - sense: name
+      gloss: ["Lakoubatos"]
+      why: "(LXX, supplied.) Greek Λακούβατος, from the genitive Λακουβάτου (1 Esdras 5:29), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Lakoubatos."
 
 - lemma: "Λακωνικός"
   senses:
@@ -225,6 +257,12 @@
     - sense: talk
       gloss: ["talk", "talks"]
       why: "Speech, talk, the noun of λαλέω \"speak\": περὶ λαλιᾶς υἱῶν τοῦ ἀνθρώπου (Ecclesiastes 3:18); Matthew 26:73; John 4:42. \"Talk\" because λόγος has \"word\" and λαλέω \"speak\"."
+
+- lemma: "Λάμ"
+  senses:
+    - sense: name
+      gloss: ["Lam"]
+      why: "(LXX, supplied.) Greek Λάμ (1 Esdras 8:36; indeclinable), transliterated by the #182 scheme: Lam."
 
 - lemma: "λαμβάνω"
   senses:
@@ -325,6 +363,12 @@
       gloss: ["escape notice", "escaped notice", "escapes notice", "escaping notice"]
       why: "To escape notice, be unseen: καὶ λάθῃ ῥῆμα ἐξ ὀφθαλμῶν τῆς συναγωγῆς \"and a matter escape notice from eyes of the congregation\" (Leviticus 4:13); Mark 7:24; Luke 8:47; Hebrews 13:2. \"Escape notice\" keeps it apart from κρύπτω \"hide\"."
 
+- lemma: "λάξ"
+  senses:
+    - sense: with-the-heel
+      gloss: ["with heel"]
+      why: "(LXX, supplied.) With the foot, kicking, an adverb: λὰξ γέ τοι τῶν πικρῶν τις δορυφόρων ... ἐναλλόμενος ἔτυπτεν (4 Maccabees 6:8)."
+
 - lemma: "λαξευτήριον"
   senses:
     - sense: stone-chisel
@@ -343,6 +387,12 @@
       verb: ["chisel", "chiseled", "chiseled"]
       gloss: ["chisel", "chiseled", "chisels", "chiseling"]
       why: "(LXX, supplied.) To cut stone, dress it with the chisel (λᾶς \"stone\" + ξέω \"scrape\"): Λάξευσον σεαυτῷ δύο πλάκας λιθίνας (Exodus 34:1, 4), the second tablets; compare λαξευτός, the rock-cut tomb of Luke 23:53. \"Chisel\" keeps it apart from τμητός \"hewn\" and γλύφω \"carve\"."
+
+- lemma: "λαογραφία"
+  senses:
+    - sense: census
+      gloss: ["census"]
+      why: "(LXX, supplied.) A registration of the people (λαός + γράφω), a census for the poll tax: εἰς λαογραφίαν καὶ οἰκετικὴν διάθεσιν ἀχθῆναι (3 Maccabees 2:28). \"Census\" because ἀπογραφή has \"registration\"."
 
 - lemma: "λαός"
   senses:
@@ -554,6 +604,12 @@
     - sense: smooth
       gloss: ["smooth"]
       why: "Smooth (Genesis 27:11, Jacob ἀνὴρ λεῖος against Esau ἀνὴρ δασύς; Luke 3:5 quoting Isaiah 40:4). (LXX form supplied.)"
+
+- lemma: "λειποτακτέω"
+  senses:
+    - sense: desert
+      gloss: ["desert", "deserted", "deserts", "deserting"]
+      why: "(LXX, supplied.) Leave (λείπω) one's post in the line (τάξις): μή μου τὸν αἰῶνα λειποτακτήσητε (4 Maccabees 9:23). \"Desert\"."
 
 - lemma: "λείπω"
   senses:
@@ -788,6 +844,13 @@
       gloss: ["bare rock", "bare rocks"]
       why: "(LXX, supplied.) A smooth, bare rock (λεῖος \"smooth\" + πέτρα \"rock\"): ἐπὶ λεωπετρίαν τέταχα αὐτό, blood set on the bare rock and left uncovered (Ezekiel 24:7, 8; also 26:4, 14). Shares \"rock\" with πέτρα, the word it is built on; \"bare\" marks the compound."
 
+- lemma: "λήγω"
+  senses:
+    - sense: end
+      genitive: ""
+      gloss: ["end", "ended", "ends", "ending"]
+      why: "Leave off, come to an end of, with the genitive: Τοῦ δὲ Ἐλεαζάρου λήγοντος ἄρτι τῆς προσευχῆς (3 Maccabees 6:16), Eleazaros just ending the prayer. \"end\", the genitive its object. (LXX, supplied.)"
+
 - lemma: "λήθη"
   senses:
     - sense: forgetfulness
@@ -821,6 +884,19 @@
     - sense: vat
       gloss: ["vat", "vats"]
       why: "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\"."
+
+- lemma: "λῆρος"
+  senses:
+    - sense: nonsense
+      gloss: ["nonsense"]
+      why: "(LXX, supplied.) Silly talk, trash: ἀποσκεδάσεις σου τὸν λῆρον τὸν λογισμόν (4 Maccabees 5:11), the noun set beside λογισμός."
+
+- lemma: "λῃστεύω"
+  senses:
+    - sense: raid
+      intransitive: true
+      gloss: ["raid", "raided", "raids", "raiding"]
+      why: "(LXX, supplied.) To act as a λῃστής \"robber\", raid, plunder on the road: ἐκπορεύεται ἐξοδεύειν καὶ λῃστεύειν καὶ κλέπτειν (1 Esdras 4:23). \"Raid\" keeps it apart from κλέπτω \"steal\" beside it and from the verbs that have \"rob\" and \"plunder\"."
 
 - lemma: "λῃστήριον"
   senses:
@@ -859,6 +935,12 @@
       place: true
       gloss: ["Libanos"]
       why: "Greek Λίβανος (Joshua 11:17), transliterated by the #182 scheme: Libanos. A place in the Greek: ἐν πεδίῳ Λιβάνῳ καὶ ἕως (Joshua 12:7)."
+
+- lemma: "λιβανόω"
+  senses:
+    - sense: frankincense
+      gloss: ["frankincense", "frankincensed", "frankincenses", "frankincensing"]
+      why: "(LXX, supplied.) To treat with λίβανος \"frankincense\": οἴνῳ λελιβανωμένῳ (3 Maccabees 5:45), wine frankincensed, as the king ordered λιβανωτοῦ καὶ οἴνῳ (5:2). The verb keeps the noun's English."
 
 - lemma: "λιβανωτός"
   senses:
@@ -1021,11 +1103,25 @@
       gloss: ["fat thing", "fat things"]
       why: "(LXX, supplied.) Something fat or rich, rich food (λίπος \"fat\", λιπαίνω \"make sleek\"): φάγετε λιπάσματα καὶ πίετε γλυκάσματα (2 Esdras 18:10). \"Fat thing\" keeps it apart from στέαρ and πιότης \"fatness\"; paired with γλύκασμα \"sweet thing\"."
 
+- lemma: "λιποθυμέω"
+  senses:
+    - sense: fall-faint
+      intransitive: true
+      verb: ["fall faint", "fell faint", "fallen faint"]
+      gloss: ["fall faint", "fell faint", "falls faint", "falling faint"]
+      why: "(LXX, supplied.) To lose consciousness (λείπω \"leave\" and θυμός \"spirit\"): μέλλων λιποθυμεῖν (4 Maccabees 6:26). \"Fall faint\" because other lemmas have \"faint\" and \"swoon\"."
+
 - lemma: "λίσσομαι"
   senses:
     - sense: supplicate
       gloss: ["supplicate", "supplicated", "supplicates", "supplicating"]
       why: "(LXX, supplied.) To beg, pray: λίσσομαι κάμνων (Job 17:2). \"Supplicate\" because παραιτέομαι has \"implore\", καταδέομαι \"entreat\", ἀξιόω \"beseech\" and δικάζω \"plead\"."
+
+- lemma: "λιτανεία"
+  senses:
+    - sense: litany
+      gloss: ["litany"]
+      why: "(LXX, supplied.) Prayer, supplication (λιτανεύω): εἰσακούσας τῆς ἐνθέσμου λιτανείας (3 Maccabees 2:21). \"Litany\", the English word from it, because δέησις has \"supplication\" and ἱκετηρία \"entreaty\"."
 
 - lemma: "λιτανεύω"
   senses:
@@ -1038,6 +1134,12 @@
     - sense: lichen
       gloss: ["lichen", "lichens"]
       why: "(LXX, supplied.) A scaly eruption on the skin, tetter (Leviticus 21:20 of a man, 22:22 of a beast; Swete spells λιχ-). The English medical word \"lichen\" comes from this Greek word."
+
+- lemma: "λιχνεία"
+  senses:
+    - sense: gluttony
+      gloss: ["gluttony"]
+      why: "From λίχνος greedy, dainty: οὐ πότου χάριν καὶ λιχνείας (3 Maccabees 6:36). \"gluttony\". (LXX, supplied.)"
 
 - lemma: "λίψ"
   senses:
@@ -1101,6 +1203,9 @@
     - sense: calculation
       gloss: ["calculation", "calculations"]
       why: "A reckoning, a reasoning, a design (λογίζομαι \"reckon\"; Romans 2:15; 2 Corinthians 10:5): ἤκουσέν τε αὐτῶν τοὺς λογισμούς (Esther A:13), the eunuchs' scheming. \"Reasoning\" is διαλογίζομαι's participle and \"thought\" in φρονέω and ὑπολαμβάνω; \"calculation\" keeps the reckoning. Swete (as transcribed) prints λογισμους unaccented."
+    - sense: reason
+      gloss: ["reason", "reasons"]
+      why: "The faculty of reasoning, the mind's rule over the passions, the theme of 4 Maccabees: ὁ εὐσεβὴς λογισμός (4 Maccabees 13:1), ἀνίκητον ἔχομεν τὸν λογισμόν (11:27). \"Calculation\" names a reckoning or scheme, not the faculty."
 
 - lemma: "λογιστής"
   senses:
@@ -1127,6 +1232,18 @@
     - sense: name
       gloss: ["Lod"]
       why: "Greek Λόδ (2 Esdras 2:33), transliterated by the #182 scheme: Lod."
+
+- lemma: "Λοδαῖος"
+  senses:
+    - sense: name
+      gloss: ["Lodaios"]
+      why: "(LXX, supplied.) Greek Λοδαῖος (1 Esdras 8:47; Λοδαίῳ, dative; spelled otherwise than Λααδαῖος (8:46), so its own lemma), transliterated by the #182 scheme: Lodaios."
+
+- lemma: "Λοζών"
+  senses:
+    - sense: name
+      gloss: ["Lozon"]
+      why: "(LXX, supplied.) Greek Λοζών (1 Esdras 5:33), transliterated by the #182 scheme: Lozon."
 
 - lemma: "λοιδορέω"
   senses:
@@ -1297,6 +1414,13 @@
       gloss: ["mar", "marred", "mars", "marring"]
       why: "To maltreat, spoil, ravage (Exodus 23:8 τὰ γὰρ δῶρα ... λυμαίνεται ῥήματα δίκαια; Acts 8:3 Σαῦλος δὲ ἐλυμαίνετο τὴν ἐκκλησίαν). \"Mar\" because φθείρω has \"corrupt\" and καταφθείρω \"ruin\"."
 
+- lemma: "λυμεών"
+  senses:
+    - sense: marrer
+      person: true
+      gloss: ["marrer", "marrers"]
+      why: "(LXX, supplied.) One who outrages and ruins, from λύμη \"outrage\", as λυμαίνομαι \"mar\": λυμεὼν τῆς ἐρημίας (4 Maccabees 18:8), λυμεὼν ἀπάτης ὄφις (18:8). \"Marrer\" keeps the tie to λυμαίνομαι \"mar\" in the same verse."
+
 - lemma: "λυπέω"
   senses:
     - sense: grieve
@@ -1400,11 +1524,25 @@
       gloss: ["Lodabar"]
       why: "(LXX, supplied.) Swete's Λωδαβάρ (2 Kingdoms 17:27), spelled otherwise than Λαδαβάρ: a different form of the name, so its own lemma (#197). Greek Λωδαβάρ, transliterated by the #182 scheme: Lodabar."
 
+- lemma: "Λωθάσουβος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Lothasoubos"]
+      why: "Greek Λωθάσουβος (1 Esdras 9:44), transliterated by the #182 scheme: Lothasoubos. One person: a man named in the list of 1 Esdras 9:44."
+
 - lemma: "λῶμα"
   senses:
     - sense: hem
       gloss: ["hem", "hems"]
       why: "(LXX, supplied.) The hem, the lower edge of a garment: ὑπὸ τὸ λῶμα τοῦ ὑποδύτου \"under the hem of the undergarment\" (Exodus 28:33-34; 36:31-33), where the little pomegranates and bells hang. Kept apart from ᾤα \"edging\" (28:32). Use this English in every tabernacle chapter."
+
+- lemma: "λωποδυτέω"
+  senses:
+    - sense: strip-clothes
+      verb: ["strip clothes", "stripped clothes", "stripped clothes"]
+      gloss: ["strip clothes", "stripped clothes", "strips clothes", "stripping clothes"]
+      why: "(LXX, supplied.) λώπη \"cloak\" + δύω, to strip off clothes, rob a traveler of his garment: ὅταν κλέψῃ καὶ ἁρπάσῃ καὶ λωποδυτήσῃ (1 Esdras 4:24). \"Strip clothes\" renders both parts and keeps it apart from κλέπτω \"steal\" and ἁρπάζω beside it."
 
 - lemma: "Λωρανῖτις"
   senses:

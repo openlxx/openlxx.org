@@ -82,6 +82,14 @@
       gloss: ["Chadan"]
       why: "Greek Χαδάν (1 Chronicles 26:21), transliterated by the #182 scheme: Chadan."
 
+- lemma: "Χαδιάσης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Chadiasai"
+      gloss: ["Chadiases", "Chadiasai"]
+      why: "(LXX, supplied.) Greek Χαδιάσης, from the plural Χαδιάσαι (1 Esdras 5:20, οἱ Χαδιάσαι), a people's name; the singular is inferred. Transliterated by the #182 scheme: Chadiases, plural Chadiasai, the Greek plural."
+
 - lemma: "Χαήλ"
   senses:
     - sense: name
@@ -213,6 +221,14 @@
       gloss: ["Chaleia"]
       why: "Greek Χαλειά (4 Kingdoms 15:2), transliterated by the #182 scheme: Chaleia."
 
+- lemma: "χαλεπαίνω"
+  senses:
+    - sense: be-vexed
+      intransitive: true
+      verb: ["be vexed", "was vexed", "been vexed"]
+      gloss: ["be vexed", "was vexed", "been vexed", "is vexed", "being vexed"]
+      why: "(LXX, supplied.) Be χαλεπός \"harsh\", sore, angry: οὐ μόνον ὡς κατὰ ἀπειθούντων ἐχαλέπαινεν (4 Maccabees 9:10). \"Be vexed\"; ὀργίζω follows in the verse."
+
 - lemma: "χαλεπός"
   senses:
     - sense: harsh
@@ -329,6 +345,12 @@
       gloss: ["chameleon", "chameleons"]
       why: "(LXX, supplied.) The chameleon, \"ground-lion\" (χαμαί + λέων), among the unclean creeping things (Leviticus 11:30); Swete spells it χαμηλέων."
 
+- lemma: "χαμαιπετής"
+  senses:
+    - sense: ground-fallen
+      gloss: ["ground-fallen"]
+      why: "(LXX, supplied.) Fallen to the ground, χαμαί \"on the ground\" + πίπτω \"fall\": κλαίων χαμαιπετής (1 Esdras 8:92). \"Ground-fallen\", the parts of the compound."
+
 - lemma: "χαμανείμ"
   senses:
     - sense: chamaneim
@@ -421,6 +443,12 @@
       gloss: ["Channa"]
       why: "Greek Χαννά (Joshua 15:51), transliterated by the #182 scheme: Channa."
 
+- lemma: "Χανουναίας"
+  senses:
+    - sense: name
+      gloss: ["Chanounaias"]
+      why: "(LXX, supplied.) Greek Χανουναίας (1 Esdras 8:49; Χανουναίου, genitive; nominative inferred as Ζαραίας beside Ζαραίου), transliterated by the #182 scheme: Chanounaias."
+
 - lemma: "χάος"
   senses:
     - sense: chaos
@@ -432,6 +460,12 @@
     - sense: joy
       gloss: ["joy", "joys"]
       why: "Joy (Matthew 2:10; John 15:11; Galatians 5:22): ἔφαγον καὶ ἔπιον ... μετὰ χαρᾶς (1 Chronicles 29:22). Kept apart from εὐφροσύνη."
+
+- lemma: "Χαρααθαλάν"
+  senses:
+    - sense: name
+      gloss: ["Charaathalan"]
+      why: "(LXX, supplied.) Greek Χαρααθαλάν (1 Esdras 5:36), transliterated by the #182 scheme: Charaathalan."
 
 - lemma: "Χαραδάθ"
   senses:
@@ -500,6 +534,12 @@
       gloss: ["Chareb"]
       why: "Greek Χαρήβ (1 Chronicles 24:8), transliterated by the #182 scheme: Chareb."
 
+- lemma: "χαρίεις"
+  senses:
+    - sense: graceful
+      gloss: ["graceful"]
+      why: "(LXX, supplied.) Full of χάρις: ἐν παντὶ χαρίεντες (4 Maccabees 8:3). \"Graceful\"."
+
 - lemma: "χαρίζομαι"
   senses:
     - sense: give-freely
@@ -518,6 +558,13 @@
     - sense: grace
       gloss: ["grace", "graces"]
       why: "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable."
+
+- lemma: "Χαρκαμύς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Charkamys"]
+      why: "Greek Χαρκαμύς (1 Esdras 1:25), transliterated by the #182 scheme: Charkamys. A place in the Greek: πόλεμον ἐγεῖραι ἐν Χαρκαμὺς ἐπὶ τοῦ Εὐφράτου (1 Esdras 1:25)."
 
 - lemma: "Χαρμαδαί"
   senses:
@@ -544,6 +591,12 @@
       person: true
       gloss: ["Charmeis"]
       why: "Greek Χαρμείς (Judith 6:15), transliterated by the #182 scheme: Charmeis. One person in the Greek: Χαρμεὶς υἱὸς Μελχειήλ (Judith 6:15)."
+
+- lemma: "Χαρμή"
+  senses:
+    - sense: name
+      gloss: ["Charme"]
+      why: "(LXX, supplied.) Greek Χαρμή (1 Esdras 5:25), transliterated by the #182 scheme: Charme."
 
 - lemma: "Χαρμί"
   senses:
@@ -601,6 +654,12 @@
       gloss: ["Charrei"]
       why: "Greek Χαρρεί (2 Kingdoms 20:14), transliterated by the #182 scheme: Charrei."
 
+- lemma: "χαρτηρία"
+  senses:
+    - sense: paper
+      gloss: ["paper"]
+      why: "(LXX, supplied.) A supply of writing sheets (χάρτης \"sheet\"): τὴν χαρτηρίαν ἤδη καὶ τοὺς γραφικοὺς καλάμους ... ἐκλελοιπέναι (3 Maccabees 4:20). \"Paper\" for the sheets to write on."
+
 - lemma: "χάρτης"
   senses:
     - sense: paper
@@ -632,6 +691,12 @@
     - sense: name
       gloss: ["Chasbi"]
       why: "Greek Χασβί (Genesis 38:5), transliterated by the #182 scheme: Chasbi."
+
+- lemma: "Χασεβά"
+  senses:
+    - sense: name
+      gloss: ["Chaseba"]
+      why: "(LXX, supplied.) Greek Χασεβά (1 Esdras 5:31), transliterated by the #182 scheme: Chaseba."
 
 - lemma: "Χασελεύ"
   senses:
@@ -816,11 +881,24 @@
       gloss: ["manage", "managed", "manages", "managing"]
       why: "(LXX, supplied.) To handle, administer (χείρ \"hand\"): τῶν πιστευθέντων χειρίζειν φίλων τὰ πράγματα (Esther E:5)."
 
+- lemma: "χείριστος"
+  senses:
+    - sense: worst
+      gloss: ["worst"]
+      why: "The superlative beside χείρων \"worse\": τοὺς χειρίστους ... κινδύνους (3 Maccabees 6:26). \"worst\", already superlative. (LXX, supplied.)"
+
 - lemma: "χειρόγραφον"
   senses:
     - sense: handwriting
       gloss: ["handwriting", "handwritings"]
       why: "χείρ + γράφω, a thing written by hand, a signed bond: ἔδωκεν αὐτῷ τὸ χειρόγραφον (Tobit 9:5)."
+
+- lemma: "χειρονομία"
+  senses:
+    - sense: close-combat
+      plural: "close combats"
+      gloss: ["close combat", "close combats"]
+      why: "(LXX, supplied.) A moving of the hands, fighting hand to hand (χείρ + νέμω): ἐν χειρονομίαις διαφθαρῆναι (3 Maccabees 1:5). \"Close combat\" because no single English word says it."
 
 - lemma: "χειροπέδη"
   senses:
@@ -1465,6 +1543,12 @@
       gloss: ["groat cake", "groat cakes"]
       why: "(LXX, supplied.) Bread or cake of groats, coarse-ground grain (χόνδρος), Genesis 40:16, the baker's three baskets of them."
 
+- lemma: "Χορβέ"
+  senses:
+    - sense: name
+      gloss: ["Chorbe"]
+      why: "(LXX, supplied.) Greek Χορβέ (1 Esdras 5:12), transliterated by the #182 scheme: Chorbe."
+
 - lemma: "χορδή"
   senses:
     - sense: string
@@ -1576,6 +1660,13 @@
       gloss: ["Chorchor"]
       why: "Greek Χορχόρ (Ezekiel 27:16), transliterated by the #182 scheme: Chorchor."
 
+- lemma: "Χοσάμαος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chosamaos"]
+      why: "Greek Χοσάμαος (1 Esdras 9:32), transliterated by the #182 scheme: Chosamaos. One person: a man named in the list of 1 Esdras 9:32."
+
 - lemma: "Χούθ"
   senses:
     - sense: name
@@ -1651,6 +1742,13 @@
       gloss: ["neighing", "neighings"]
       why: "(LXX, supplied.) A horse's neighing (χρεμετίζω \"neigh\"), of lust: ἡ μοιχεία σου καὶ χρεμετισμός σου (Jeremiah 13:27)."
 
+- lemma: "χρεοκοπέω"
+  senses:
+    - sense: write-off
+      verb: ["write off", "wrote off", "written off"]
+      gloss: ["write off", "wrote off", "written off", "writes off", "writing off"]
+      why: "(LXX, supplied.) To cut a debt (χρέος + κόπτω), cancel what is owed: τὸ δάνιον τῶν ἑβδομάδων ἐνστασῶν χρεοκοπούμενος (4 Maccabees 2:8)."
+
 - lemma: "χρέος"
   senses:
     - sense: debt
@@ -1701,6 +1799,12 @@
     - sense: divine-answer
       gloss: ["divine answer", "divine answers"]
       why: "A divine response, an oracle (χρηματίζω \"warn by revelation\"): βασιλέως χρηματισμός (Proverbs 31:1); Romans 11:4 ὁ χρηματισμός. \"Divine answer\" because λόγιον has \"oracle\" and ἀπόφθεγμα \"pronouncement\". (LXX form supplied.)"
+
+- lemma: "χρηματιστήριον"
+  senses:
+    - sense: audience-hall
+      gloss: ["audience hall", "audience halls"]
+      why: "(LXX, supplied.) The place where business is done and answers given (from χρηματίζω, to deal with business, give answer), a king's hall of audience: ἐκάθισεν ἐν τῷ χρηματιστηρίῳ (1 Esdras 3:15), where the guards' sayings are read before the nobles."
 
 - lemma: "χρησιμεύω"
   senses:
@@ -1853,6 +1957,12 @@
       gloss: ["golden"]
       why: "Made of gold."
 
+- lemma: "χρυσοχάλινος"
+  senses:
+    - sense: gold-bridled
+      gloss: ["gold-bridled"]
+      why: "(LXX, supplied.) With a bridle of gold (χρυσός \"gold\" + χαλινός \"bridle\"): ἅρμα χρυσοχάλινον (1 Esdras 3:6), a chariot whose horses wear gold bridles."
+
 - lemma: "χρυσοχόος"
   senses:
     - sense: goldsmith
@@ -1867,6 +1977,12 @@
       verb: ["gild", "gilded", "gilded"]
       gloss: ["gild", "gilded", "gilds", "gilding"]
       why: "To overlay with gold, gild (Exodus 26:32, 37, the columns κεχρυσωμένων χρυσίῳ; Revelation 17:4; 18:16). Kept beside καταχρυσόω \"gild over\". Tabernacle term."
+
+- lemma: "χρύσωμα"
+  senses:
+    - sense: gold-vessel
+      gloss: ["gold vessel", "gold vessels"]
+      why: "(LXX, supplied.) A thing wrought of gold (from χρυσόω \"gild\"), here a drinking vessel: ἐν χρυσώμασιν πίνειν (1 Esdras 3:6)."
 
 - lemma: "χρῶμα"
   senses:
@@ -1888,6 +2004,12 @@
     - sense: teeming
       gloss: ["teeming"]
       why: "(LXX, supplied.) Poured out, abundant, numerous (Exodus 1:7 καὶ χυδαῖοι ἐγένοντο, the sons of Israel came to be teeming). From χέω \"pour\"; \"teeming\" keeps it apart from πολύς \"many\" and πλῆθος \"multitude\"."
+
+- lemma: "χυλός"
+  senses:
+    - sense: juice
+      gloss: ["juice", "juices"]
+      why: "(LXX, supplied.) Juice, liquid drawn from something: δυσώδεις χυλοὺς εἰς τοὺς μυκτῆρας αὐτοῦ κατέχεον (4 Maccabees 6:25)."
 
 - lemma: "χύμα"
   senses:
@@ -2120,3 +2242,9 @@
     - sense: traverse
       gloss: ["traverse", "traversed", "traverses", "traversing"]
       why: "(LXX, supplied.) To walk over a land, go over it on foot to survey it (χῶρος + βαίνω): the men sent χωροβατῆσαι τὴν γῆν (Joshua 18:8-9). \"Traverse\" because κατασκέπτομαι and ἐφοδεύω have \"survey\" and διέρχομαι \"go through\"."
+
+- lemma: "χῶρος"
+  senses:
+    - sense: realm
+      gloss: ["realm", "realms"]
+      why: "(LXX, supplied.) A place, a tract of land: εἰς πατέρων χῶρον (4 Maccabees 18:23). \"Realm\" because τόπος has \"place\", χώρα \"country\" and κλίμα \"region\"."

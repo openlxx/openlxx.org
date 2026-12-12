@@ -107,6 +107,12 @@
       gloss: ["Thalabein"]
       why: "Greek Θαλαβείν (Judges 1:35), transliterated by the #182 scheme: Thalabein."
 
+- lemma: "θάλαμος"
+  senses:
+    - sense: inner-chamber
+      gloss: ["inner chamber", "inner chambers"]
+      why: "(LXX, supplied.) An inner room, a women's or bridal chamber: αἵ τε κατάκλειστοι παρθένοι ἐν θαλάμοις (3 Maccabees 1:18). \"Inner chamber\" because ταμεῖον has \"inner room\" and κοιτών \"bedchamber\"."
+
 - lemma: "θάλασσα"
   senses:
     - sense: sea
@@ -219,6 +225,13 @@
       person: true
       gloss: ["Thamathia"]
       why: "Greek Θαμαθιά (2 Esdras 10:43), transliterated by the #182 scheme: Thamathia."
+
+- lemma: "Θαμαῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thamaios"]
+      why: "Greek Θαμαῖος (1 Esdras 9:21), transliterated by the #182 scheme: Thamaios. One person: a man named in the list of 1 Esdras 9:21."
 
 - lemma: "Θαμάρ"
   senses:
@@ -503,6 +516,18 @@
       person: true
       gloss: ["Tharra"]
       why: "Greek Θαρρά (Esther 1:1l), transliterated by the #182 scheme: Tharra."
+
+- lemma: "θαρραλέος"
+  senses:
+    - sense: courageous
+      gloss: ["courageous"]
+      why: "(LXX, supplied.) Bold, of good courage (θάρσος, θαρρέω \"take courage\"): φαιδροὶ καὶ μάλα θαρραλέοι (4 Maccabees 13:13)."
+
+- lemma: "θαρραλέως"
+  senses:
+    - sense: courageously
+      gloss: ["courageously"]
+      why: "(LXX, supplied.) With courage, from θαρραλέος (θάρσος): βοηθεῖν ... θαρραλέως (3 Maccabees 1:4), θαρραλέως ... τελευτᾶν (1:23). \"Courageously\" is used by no other lemma."
 
 - lemma: "θαρρέω"
   senses:
@@ -808,6 +833,12 @@
       gloss: ["Thelamein"]
       why: "Greek Θελαμείν (Numbers 13:22), transliterated by the #182 scheme: Thelamein."
 
+- lemma: "Θελερσάς"
+  senses:
+    - sense: name
+      gloss: ["Thelersas"]
+      why: "(LXX, supplied.) Greek Θελερσάς (1 Esdras 5:36), transliterated by the #182 scheme: Thelersas."
+
 - lemma: "θέλημα"
   senses:
     - sense: will
@@ -904,6 +935,13 @@
     - sense: name
       gloss: ["Themmon"]
       why: "Greek Θεμμών (Joshua 21:32), transliterated by the #182 scheme: Themmon."
+
+- lemma: "Θεόδοτος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Theodotos"]
+      why: "Greek Θεόδοτος (3 Maccabees 1:2), transliterated by the #182 scheme: Theodotos. One person: Θεόδοτος δέ τις ... διανοηθείς, the subject of a singular participle and verb."
 
 - lemma: "θεός"
   senses:
@@ -1259,6 +1297,12 @@
       gloss: ["beast", "beasts"]
       why: "A wild animal, beast (Genesis 1:24-25; 2:19-20; 3:1, 14; Mark 1:13). \"Beast\" so the same word stays recognizable in Revelation 13 (the beast). κτῆνος takes \"livestock\" and ζῷον \"animal\"."
 
+- lemma: "θηριώδης"
+  senses:
+    - sense: beastly
+      gloss: ["beastly"]
+      why: "(LXX, supplied.) Like a wild beast, savage (θηρίον \"beast\"): θηριωδέστατε (4 Maccabees 12:13), of the tyrant."
+
 - lemma: "θησαυρίζω"
   senses:
     - sense: treasure-up
@@ -1420,6 +1464,12 @@
       gloss: ["repast", "repasts"]
       why: "(LXX, supplied.) A feast, a meal: σπλαγχνοφάγων ἀνθρωπίνων σαρκῶν θοῖναν καὶ αἵματος (Wisdom 12:5). \"Repast\" keeps it apart from ἑορτή \"feast\" and συμπόσιον \"banquet\"."
 
+- lemma: "Θόκανος"
+  senses:
+    - sense: name
+      gloss: ["Thokanos"]
+      why: "Greek Θόκανος (1 Esdras 9:14), transliterated by the #182 scheme: Thokanos. Genitive after a name, a father or a house; no mark."
+
 - lemma: "Θόκε"
   senses:
     - sense: name
@@ -1464,6 +1514,12 @@
       person: true
       gloss: ["Tholmein"]
       why: "Greek Θολμείν (Judges 1:10), transliterated by the #182 scheme: Tholmein."
+
+- lemma: "Θόμθει"
+  senses:
+    - sense: name
+      gloss: ["Thomthei"]
+      why: "(LXX, supplied.) Greek Θόμθει (1 Esdras 5:32), transliterated by the #182 scheme: Thomthei."
 
 - lemma: "Θομμεί"
   senses:
@@ -1549,6 +1605,12 @@
       person: true
       gloss: ["bold-hearted"]
       why: "(LXX, supplied.) Bold of heart, overconfident (θρασύς \"bold\" + καρδία): τῶν ἑαυτοῦ ὁδῶν πλησθήσεται θρασυκάρδιος (Proverbs 14:14; 21:4). The compound keeps both parts, as σκληροκάρδιος \"hard-hearted\" and ὑψηλοκάρδιος \"high-hearted\"."
+
+- lemma: "θρασύνω"
+  senses:
+    - sense: embolden
+      gloss: ["embolden", "emboldened", "emboldens", "emboldening"]
+      why: "(LXX, supplied.) To make bold; the passive, to grow bold (θρασύς \"bold\"): θρασυνθέντες (3 Maccabees 1:22), θρασυνθείς (1:26). \"Embolden\" keeps the root of θρασύς."
 
 - lemma: "θρασύς"
   senses:
@@ -1752,6 +1814,11 @@
     - sense: anger
       gloss: ["anger", "angered", "angers", "angering"]
       why: "Active: to make angry; passive: to be angered, become angry (Genesis 6:7, ἐθυμώθην \"I was angered\"; Matthew 2:16). The passive is kept passive in the literal layer."
+    - sense: be-furious
+      intransitive: true
+      verb: ["be furious", "was furious", "been furious"]
+      gloss: ["be furious", "was furious", "been furious", "is furious", "being furious"]
+      why: "(LXX, supplied.) The active used without object, to be in a fury (θυμός \"fury\"): θυμῶντα αὐτὸν ἐπὶ τῷ ἔθνει αὐτοῦ (1 Esdras 1:52), where no one is made angry and αὐτόν is the one in fury, the subject of προστάξαι."
 
 - lemma: "θυμώδης"
   senses:

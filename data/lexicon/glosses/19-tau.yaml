@@ -22,6 +22,12 @@
       gloss: ["Tabath"]
       why: "Greek Ταβάθ (Judges 7:22), transliterated by the #182 scheme: Tabath."
 
+- lemma: "Ταβαώθ"
+  senses:
+    - sense: name
+      gloss: ["Tabaoth"]
+      why: "(LXX, supplied.) Greek Ταβαώθ (1 Esdras 5:30), transliterated by the #182 scheme: Tabaoth."
+
 - lemma: "Ταβεήλ"
   senses:
     - sense: name
@@ -40,6 +46,12 @@
     - sense: name
       gloss: ["Tabek"]
       why: "Greek Τάβεκ (Genesis 22:24), transliterated by the #182 scheme: Tabek."
+
+- lemma: "Ταβέλλιος"
+  senses:
+    - sense: name
+      gloss: ["Tabellios"]
+      why: "Greek Ταβέλλιος (1 Esdras 2:16), transliterated by the #182 scheme: Tabellios."
 
 - lemma: "Ταβέρ"
   senses:
@@ -311,6 +323,12 @@
       gloss: ["pickle", "pickled", "pickles", "pickling"]
       why: "(LXX, supplied.) To preserve by salting or drying (τάριχος, salted fish): the women ἀπ’ αὐτῶν ταριχεύουσαι, putting up in brine the meat of the sacrifices (Epistle of Jeremiah 1:27). \"Pickle\" keeps it apart from ἁλίζω \"salt\"."
 
+- lemma: "Ταροσσότομος"
+  senses:
+    - sense: name
+      gloss: ["Tarossotomos"]
+      why: "(LXX, supplied.) Greek Ταροσσότομος (1 Esdras 8:32), transliterated by the #182 scheme: Tarossotomos."
+
 - lemma: "ταρσός"
   senses:
     - sense: pinion
@@ -330,6 +348,12 @@
       gloss: ["Tasbarenos"]
       why: "Greek Τασβαρηνός (2 Esdras 1:8), transliterated by the #182 scheme: Tasbarenos."
 
+- lemma: "Τασειφά"
+  senses:
+    - sense: name
+      gloss: ["Taseipha"]
+      why: "(LXX, supplied.) Greek Τασειφά (1 Esdras 5:30), transliterated by the #182 scheme: Taseipha."
+
 - lemma: "τάσσω"
   senses:
     - sense: appoint
@@ -341,6 +365,12 @@
     - sense: name
       gloss: ["Tatam"]
       why: "Greek Τατάμ (Joshua 15:59a), transliterated by the #182 scheme: Tatam."
+
+- lemma: "ταυρηδόν"
+  senses:
+    - sense: bull-like
+      gloss: ["bull-like"]
+      why: "(LXX, supplied.) In the manner of a bull, with a fierce glare (ταῦρος \"bull\"): θεωροῦσα ταυρηδὸν ... ὁρῶντας (4 Maccabees 15:19)."
 
 - lemma: "ταῦρος"
   senses:
@@ -580,12 +610,25 @@
       gloss: ["Telemia"]
       why: "Greek Τελεμιά (2 Esdras 13:30), transliterated by the #182 scheme: Telemia."
 
+- lemma: "τέλεος"
+  senses:
+    - sense: fully
+      gloss: ["fully"]
+      why: "(LXX, supplied.) Complete (an older spelling beside τέλειος, its own lemma); its neuter τέλεον an adverb, fully, at all: οὐκ ἠνείχοντο τέλεον (3 Maccabees 1:22). \"Fully\" by form row; ὁλοσχερῶς has \"completely\"."
+
 - lemma: "τελεσιουργέω"
   senses:
     - sense: carry-through
       verb: ["carry through", "carried through", "carried through"]
       gloss: ["carry through", "carried through", "carries through", "carrying through"]
       why: "(LXX, supplied.) To bring a work to its end: ὁ πολλὰ κακοποιῶν τελεσιουργεῖ κακίαν (Proverbs 19:7). From τέλος and ἔργον. \"Carry through\" keeps it apart from ἐπιτελέω \"accomplish\", ἐκτελέω and συντελέω \"complete\"."
+
+- lemma: "τελεσφορέω"
+  senses:
+    - sense: bring-to-maturity
+      verb: ["bring to maturity", "brought to maturity", "brought to maturity"]
+      gloss: ["bring to maturity", "brought to maturity", "brings to maturity", "bringing to maturity"]
+      why: "(LXX, supplied.) To bring fruit to its end, ripen (τέλος + φέρω; Luke 8:14): διὰ τῆς αὐτῆς ψυχῆς τελεσφορηθέντες (4 Maccabees 13:20)."
 
 - lemma: "τελεσφόρος"
   senses:
@@ -627,6 +670,12 @@
     - sense: initiate
       gloss: ["initiate", "initiated", "initiates", "initiating"]
       why: "(LXX, supplied.) Passive, to be initiated into a cult, consecrated to a god, the Greek word of the mysteries (τελετή \"rite\"): ἐτελέσθη Ἰσραὴλ τῷ Βεελφεγώρ, τὸν τετελεσμένον τῷ Βεελφεγώρ (Numbers 25:3, 5). Chosen by form row."
+
+- lemma: "τελέως"
+  senses:
+    - sense: fully
+      gloss: ["fully"]
+      why: "Adverb of τέλεος, to the end: τὰ μεγαλεῖα ... ποιήσαντος τελέως (3 Maccabees 7:22). \"fully\", apart from τελείως \"perfectly\". (LXX, supplied.)"
 
 - lemma: "Τέλημ"
   senses:
@@ -676,11 +725,29 @@
       gloss: ["cut", "cuts", "cutting"]
       why: "To cut (Exodus 39:3 ἐτμήθη τὰ πέταλα τοῦ χρυσίου τρίχες, the gold plates cut into threads, \"hairs\"). The simple verb of περιτέμνω and the -τομέω compounds; κατακόπτω is \"cut down\", ἐκκόπτω \"cut off\". (LXX form supplied.)"
 
+- lemma: "τένων"
+  senses:
+    - sense: tendon
+      gloss: ["tendon", "tendons"]
+      why: "(LXX, supplied.) A stretched (τείνω) cord of the body: ἀπὸ τῶν τενόντων (4 Maccabees 9:28). \"Tendon\"; νεῦρον has \"sinew\"."
+
 - lemma: "τέρας"
   senses:
     - sense: wonder
       gloss: ["wonder", "wonders"]
       why: "A portent, wonder (Exodus 7:3 τὰ σημεῖά μου καὶ τὰ τέρατα; 7:9 σημεῖον ἢ τέρας; Acts 2:19, 22, 43, \"signs and wonders\"). Kept apart from σημεῖον \"sign\"."
+
+- lemma: "τερατεύομαι"
+  senses:
+    - sense: fable
+      gloss: ["fable", "fabled", "fables", "fabling"]
+      why: "(LXX, supplied.) To talk marvels, make a wonder of something (τέρας \"wonder\"): ἔφη κακῶς αὐτὸ τοῦτο τερατεύεσθαι (3 Maccabees 1:14). \"Fable\", to tell a marvel, is used by no other lemma."
+
+- lemma: "τερατοποιός"
+  senses:
+    - sense: wonder-working
+      gloss: ["wonder-working"]
+      why: "τέρας + ποιέω: τὸν Ἰσραὴλ σωτῆρα καὶ τερατοποιὸν ... θεόν (3 Maccabees 6:32). \"wonder-working\". (LXX, supplied.)"
 
 - lemma: "τερατοσκόπος"
   senses:
@@ -921,6 +988,18 @@
       gloss: ["radiance"]
       why: "(LXX, supplied.) Far-shining brightness (τηλαυγής \"bright\"): ἀπὸ τῆς τηλαυγήσεως ἐνώπιον αὐτοῦ αἱ νεφέλαι διῆλθον (Psalm 17:13). \"Radiance\" because τηλαύγημα has \"bright spot\" and φέγγος \"brightness\"."
 
+- lemma: "τηλικοῦτος"
+  senses:
+    - sense: so-great
+      gloss: ["so great"]
+      why: "(LXX, supplied.) So great, of such size: τοσαῦτα καὶ τηλικαῦτα πάθη (4 Maccabees 16:4); 2 Corinthians 1:10; Hebrews 2:3. Beside τοσοῦτος \"so many\"."
+
+- lemma: "τηνικαῦτα"
+  senses:
+    - sense: at-that-moment
+      gloss: ["at that moment"]
+      why: "(LXX, supplied.) At that very time: καὶ τηνικαῦτα δὲ ... ἐνεθρόνισεν (4 Maccabees 2:22). \"At that moment\" keeps it apart from τότε \"at that time\"."
+
 - lemma: "τηρέω"
   senses:
     - sense: watch
@@ -966,6 +1045,12 @@
     - sense: foster
       gloss: ["foster", "fostered", "fosters", "fostering"]
       why: "(LXX, supplied.) To nurse, rear, the verb of τιθηνός \"fosterer\": οἱ τιθηνούμενοι ἐπὶ κόκκου (Lamentations 4:5), those reared on scarlet. Kept apart from τρέφω and ἐκτρέφω \"rear\" and τροφεύω \"nurse\"."
+
+- lemma: "τιθηνία"
+  senses:
+    - sense: nursing-care
+      gloss: ["nursing-care", "nursing-cares"]
+      why: "(LXX, supplied.) The work of a nurse (τιθήνη \"nurse\"): ἄκαρποι τιθηνίαι (4 Maccabees 16:7). \"Nursing-care\", since τροφεύω has \"nurse\"."
 
 - lemma: "τιθηνός"
   senses:
@@ -1124,6 +1209,18 @@
       gloss: ["three hundred seventy two"]
       why: "Not a word but a numeral written with Greek letters, τ (300) + ο (70) + β (2) with the keraia ʹ: 372 (2 Esdras 2:58, as Swete prints it; the parallel 17:60 spells out τριακόσιοι ἐνενήκοντα δύο, 392). Rendered as the numeral words, like σνʹ \"two hundred fifty\"."
 
+- lemma: "τοί"
+  senses:
+    - sense: assuredly
+      gloss: ["assuredly"]
+      why: "(LXX, supplied.) The enclitic particle of assurance: Αὐτός γέ τοι ὁ τύραννος (4 Maccabees 17:17), after γέ \"even\". \"Assuredly\" because μήν has \"surely\"."
+
+- lemma: "τοι"
+  senses:
+    - sense: mind-you
+      gloss: ["mind you"]
+      why: "(LXX, supplied.) The enclitic particle of assurance, \"let me tell you\" (an old dative of σύ): θυμούμενος γέ τοι Μωσῆς (4 Maccabees 2:17). \"Mind you\" keeps the address in it."
+
 - lemma: "τοιγαροῦν"
   senses:
     - sense: consequently
@@ -1174,6 +1271,13 @@
     - sense: birth
       gloss: ["birthing", "birthings"]
       why: "The plain sense, a bringing forth of young (τίκτω \"bear\"): αἱ δόξαι αὐτῶν ἐκ τόκων καὶ ὠδίνων καὶ συνλήμψεων (Hosea 9:11). \"Birthing\" because γενετή has \"birth\" and τοκετός \"childbirth\". Chosen by override."
+
+- lemma: "Τολβάνης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tolbanes"]
+      why: "Greek Τολβάνης (1 Esdras 9:25), transliterated by the #182 scheme: Tolbanes. One person: a man named in the list of 1 Esdras 9:25."
 
 - lemma: "τόλμα"
   senses:
@@ -1396,6 +1500,12 @@
       gloss: ["rough"]
       why: "Rough, rugged: εἰς φάραγγα τραχεῖαν, into a rough ravine (Deuteronomy 21:4); Luke 3:5 (the rough ways made smooth, quoting Isaiah 40:4); Acts 27:29 (rocky places). (LXX form supplied.)"
 
+- lemma: "τραχύτης"
+  senses:
+    - sense: roughness
+      gloss: ["roughness"]
+      why: "(LXX, supplied.) Roughness, harshness (τραχύς): ἱκανὴν ἐποίησαν ἐν τῷ τόπῳ τραχύτητα (3 Maccabees 1:23), a tumult. \"Roughness\" is used by no other lemma."
+
 - lemma: "τρεῖς"
   senses:
     - sense: three
@@ -1498,6 +1608,12 @@
       gloss: ["three-day period"]
       why: "(LXX, supplied.) A space of three days: εἰς τὴν τριημερίαν τὰ ἐπιδέκατα ὑμῶν (Amos 4:4)."
 
+- lemma: "τρικυμία"
+  senses:
+    - sense: breaker
+      gloss: ["breaker", "breakers"]
+      why: "(LXX, supplied.) The third, greatest wave (τρι-, κῦμα): ταῖς τῶν βασάνων τρικυμίαις (4 Maccabees 7:2). \"Breaker\"; κῦμα has its own gloss."
+
 - lemma: "τριμερίζω"
   senses:
     - sense: divide-in-three
@@ -1528,6 +1644,12 @@
     - sense: three-times
       gloss: ["three times"]
       why: "Three times (Matthew 26:34 τρὶς ἀπαρνήσῃ με; 2 Corinthians 11:25): προσεκύνησεν αὐτῷ τρίς (1 Kingdoms 20:41). (LXX form supplied.)"
+
+- lemma: "τρισάθλιος"
+  senses:
+    - sense: thrice-wretched
+      gloss: ["thrice-wretched"]
+      why: "(LXX, supplied.) Three times unhappy (τρίς \"thrice\" + ἄθλιος \"wretched\"): πολλάκις τρισαθλία (4 Maccabees 16:6)."
 
 - lemma: "τρισαλιτήριος"
   senses:
@@ -1661,6 +1783,12 @@
       gloss: ["put to flight", "puts to flight", "putting to flight"]
       why: "(LXX, supplied.) To make turn, put to flight (from τροπή \"rout\"); middle, of a victor: ἐτροπώσατο αὐτούς (2 Kingdoms 8:1), David put the foreigners to flight. \"Put to flight\" keeps it apart from τρέπω and τροπή \"rout\"."
 
+- lemma: "τροφεῖον"
+  senses:
+    - sense: nurture-due
+      gloss: ["nurture-due", "nurture-dues"]
+      why: "(LXX, supplied.) What is owed for rearing, the return for nurture (τροφή \"nourishment\"): καὶ τροφεῖα (4 Maccabees 15:13). \"Nurture-due\", since ἀνατρέφω has \"nurture\"."
+
 - lemma: "τροφεύω"
   senses:
     - sense: nurse
@@ -1687,11 +1815,29 @@
       gloss: ["nurse-carry", "nurse-carried", "nurse-carries", "nurse-carrying"]
       why: "(LXX, supplied.) To carry and feed as a nurse does a child (τροφός + φορέω): Deuteronomy 1:31 ὡς ἐτροφοφόρησέν σε Κύριος ὁ θεός σου ὡς εἴ τις τροφοφορήσει ἄνθρωπος τὸν υἱὸν αὐτοῦ; Acts 13:18 in some witnesses. \"Nurse-carry\" keeps both parts of the compound and is apart from τροφεύω \"nurse\"."
 
+- lemma: "τροχαντήρ"
+  senses:
+    - sense: roller
+      gloss: ["roller", "rollers"]
+      why: "(LXX, supplied.) Of τροχός \"wheel\" (τρέχω, run), something that turns, in the list of tortures: τροχαντῆρας (4 Maccabees 8:13). \"Roller\"."
+
 - lemma: "τροχιά"
   senses:
     - sense: wheel-track
       gloss: ["wheel track", "wheel tracks"]
       why: "(LXX form supplied.) A wheel rut, track: ὀρθὰς τροχιὰς ποίει σοῖς ποσίν (Proverbs 4:26, quoted at Hebrews 12:13); 2:15; 4:11; 5:6, 21. \"Wheel track\" because τρίβος has \"path\", ἴχνος \"track\" and ὁδός \"way\"; from τροχός \"wheel\"."
+
+- lemma: "τροχιαῖος"
+  senses:
+    - sense: wheel-like
+      gloss: ["wheel-like"]
+      why: "(LXX, supplied.) Of or like a wheel (τροχός \"wheel\"): ἐπὶ τὸν τροχιαῖον σφῆνα (4 Maccabees 11:10)."
+
+- lemma: "τροχίζω"
+  senses:
+    - sense: rack
+      gloss: ["rack", "racked", "racks", "racking"]
+      why: "(LXX, supplied.) To torture on the wheel, the verb of τροχός \"wheel\": τούτους τροχισθέντας ἀναιρεθῆναι (4 Maccabees 5:3). \"Rack\" because τροχός has \"wheel\"."
 
 - lemma: "τροχίσκος"
   senses:
@@ -1864,6 +2010,7 @@
 - lemma: "τύπτω"
   senses:
     - sense: beat
+      verb: ["beat", "beat", "beaten"]
       gloss: ["beat", "beat", "beaten", "beats", "beating"]
       why: "To strike, beat (Exodus 2:11 ἄνθρωπον Αἰγύπτιον τύπτοντά τινα Ἐβραῖον; 2:13 Διὰ τί σὺ τύπτεις τὸν πλησίον; Matthew 24:49; Acts 23:2-3). \"Beat\" keeps it apart from πατάσσω \"strike\", πλήσσω \"smite\" and παίω \"hit\". κόπτω has a sense \"beat\" too, of oil beaten out (Exodus 27:20 κεκομμένον); the two share the English, and the alignment shows which is which."
 
@@ -1872,6 +2019,12 @@
     - sense: tyrannize
       gloss: ["tyrannize", "tyrannized", "tyrannizes", "tyrannizing"]
       why: "(LXX, supplied.) To rule as a tyrant (τύραννος): ὃς τυραννεῖ πτωχὸς ὢν ἔθνους πενιχροῦ (Proverbs 28:15)."
+
+- lemma: "τυραννικός"
+  senses:
+    - sense: tyrannical
+      gloss: ["tyrannical"]
+      why: "(LXX, supplied.) Of a tyrant (τύραννος): τυραννικὴ γὰρ ἦν ἡ διάθεσις (3 Maccabees 3:8). \"Tyrannical\" from τύραννος."
 
 - lemma: "τυραννίς"
   senses:
@@ -1929,6 +2082,12 @@
       verb: ["make sightless", "made sightless", "made sightless"]
       gloss: ["make sightless", "made sightless", "makes sightless", "making sightless"]
       why: "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. Put to the owner and confirmed (2026-12-07, #86, O57): the New Testament verb will read so too."
+
+- lemma: "τῦφος"
+  senses:
+    - sense: conceit
+      gloss: ["conceit", "conceits"]
+      why: "(LXX, supplied.) Smoke, vanity, conceit (τύφω \"smoke\"): τύφοις φερόμενοι παλαιοτέροις (3 Maccabees 3:18). \"Conceit\" for the swollen pride."
 
 - lemma: "τύχη"
   senses:

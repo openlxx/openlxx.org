@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosias", 3]
+    - ["Ioseias", [3, name, "Ἰωσείας"]]
     - ["made", 2]
     - ["the phasek", 4, [5, phasek, "φάσεκ"]]
     - ["to the lord", [6, absorbed], 7]
@@ -155,7 +155,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosias", 3]
+    - ["Ioseias", [3, name, "Ἰωσείας"]]
     - ["gave firstfruits", [2, give-firstfruits, "ἀπάρχομαι"]]
     - ["to the sons", 4, 5]
     - ["of the people", 6, 7]
@@ -528,7 +528,7 @@
     - ["in", 22]
     - ["Ierousalem", [23, name, "Ἰερουσαλήμ"]]
     - ["the king", 25, 26]
-    - ["Iosias", 27]
+    - ["Ioseias", [27, name, "Ἰωσείας"]]
     - ["set on fire,", [24, set-on-fire, "ἐμπυρίζω"]]
     - ["so that", 28]
     - ["he/she/it may establish", [29, establish]]
@@ -655,7 +655,7 @@
     - ["Euphrates,", 14]
     - ["and", 15]
     - ["king", 17]
-    - ["Iosias", 18]
+    - ["Ioseias", [18, name, "Ἰωσείας"]]
     - ["went", 16]
     - ["for", [19, for]]
     - ["meeting", [20, meeting, "συνάντησις"]]
@@ -703,7 +703,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosias", 4]
+    - ["Ioseias", [4, name, "Ἰωσείας"]]
     - ["did not turn back", 2, 3]
     - ["his", 7]
     - ["face", [5, absorbed], 6]
@@ -735,7 +735,7 @@
     - ["shot arrows", [2, shoot-arrows, "τοξεύω"]]
     - ["upon", 5]
     - ["king", 6]
-    - ["Iosias;", 7]
+    - ["Ioseias;", [7, name, "Ἰωσείας"]]
     - ["and", 8]
     - ["the king", 10, 11]
     - ["said", 9]
@@ -788,7 +788,7 @@
     - ["Ierousalem", [38, name, "Ἰερουσαλήμ"]]
     - ["mourned", [39, mourn, "πενθέω"]]
     - ["upon", 40]
-    - ["Iosias.", 41]
+    - ["Ioseias.", [41, name, "Ἰωσείας"]]
 
 - verse: 25
   status: draft
@@ -797,7 +797,7 @@
     - ["Ieremias", [3, name, "Ἰερεμίας"]]
     - ["wailed", [2, wail, "θρηνέω"]]
     - ["upon", 4]
-    - ["Iosias,", 5]
+    - ["Ioseias,", [5, name, "Ἰωσείας"]]
     - ["and", 6]
     - ["all", 8]
     - ["the rulers", 9, 10]
@@ -806,7 +806,7 @@
     - ["said", 7]
     - ["dirge", [14, dirge, "θρῆνος"]]
     - ["upon", 15]
-    - ["Iosias", 16]
+    - ["Ioseias", [16, name, "Ἰωσείας"]]
     - ["until", 17]
     - ["the today,", 18, 19]
     - ["and", 20]

@@ -167,7 +167,7 @@ const IRREGULAR: [string, string, string][] = (
 const DOUBLE = (
   "permit commit admit submit occur prefer refer regret beget transfer forget begin compel " +
   "repel rebel control patrol equip omit upset abet befit abhor " +
-  "excel extol allot forbid"
+  "excel extol allot forbid impel"
 ).split(" ");
 const NO_DOUBLE: string[] = [];
 // Longer verbs ending consonant-vowel-consonant with the stress before the
@@ -193,7 +193,7 @@ const STRESS_INITIAL = (
   // Psalms of Solomon
   "level " +
   // the deuterocanon (#66)
-  "liken neighbor pilot redden imprison recover clatter"
+  "liken neighbor pilot redden imprison recover clatter pester embolden bluster administer prohibit discover"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>

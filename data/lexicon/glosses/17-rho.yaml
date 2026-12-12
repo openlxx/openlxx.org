@@ -135,6 +135,12 @@
       gloss: ["Rhagau"]
       why: "Greek Ῥαγαύ (Genesis 11:18), transliterated by the #182 scheme: Rhagau."
 
+- lemma: "Ῥαγεθλωμῶν"
+  senses:
+    - sense: name
+      gloss: ["Rhagethlomon"]
+      why: "(LXX, supplied.) Greek Ῥαγεθλωμῶν (1 Esdras 5:17), transliterated by the #182 scheme: Rhagethlomon."
+
 - lemma: "Ῥάγεμ"
   senses:
     - sense: name
@@ -227,6 +233,18 @@
     - sense: idle
       gloss: ["idle", "idled", "idles", "idling"]
       why: "(LXX, supplied.) To take things easy, be slack, idle (Genesis 42:1 Ἵνα τί ῥᾳθυμεῖτε; Jacob to his sons, sitting still in the famine)."
+
+- lemma: "ῥᾳθυμία"
+  senses:
+    - sense: leisure
+      gloss: ["leisure"]
+      why: "(LXX, supplied.) Ease, taking it easy (ῥᾴδιος \"easy\" + θυμός): ἀντὶ εὐωχίας καὶ νεωτερικῆς ῥᾳθυμίας (3 Maccabees 4:8). \"Leisure\" for the carefree ease."
+
+- lemma: "Ῥάθυμος"
+  senses:
+    - sense: name
+      gloss: ["Rhathymos"]
+      why: "Greek Ῥάθυμος (1 Esdras 2:16, 17, 25, 30), a name as Swete's capital prints it, transliterated by the #182 scheme: Rhathymos."
 
 - lemma: "ῥαίνω"
   senses:
@@ -569,6 +587,13 @@
       gloss: ["Rhaphe"]
       why: "Greek Ῥαφή (1 Chronicles 8:2), transliterated by the #182 scheme: Rhaphe."
 
+- lemma: "Ῥαφία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Rhaphia"]
+      why: "Greek Ῥαφία (3 Maccabees 1:1), transliterated by the #182 scheme: Rhaphia. A place: μέχρι τῶν κατὰ Ῥαφίαν τόπων, the places about it."
+
 - lemma: "Ῥαφιδείν"
   senses:
     - sense: name
@@ -860,6 +885,12 @@
       gloss: ["thing", "things"]
       why: "The matter an utterance speaks of, a thing done, a use the Septuagint's Greek shares with the New Testament: as object of ποιέω (Genesis 34:19 and 44:7, 17 ποιῆσαι τὸ ῥῆμα τοῦτο; 39:9 ποιήσω τὸ ῥῆμα τὸ πονηρὸν τοῦτο; Luke 2:15 ἴδωμεν τὸ ῥῆμα τοῦτο τὸ γεγονός). \"Make this utterance\" would say speaking, not doing. Chosen by override; the unbracketed \"thing\" is no other lemma's gloss."
 
+- lemma: "Ῥησαῖος"
+  senses:
+    - sense: name
+      gloss: ["Rhesaios"]
+      why: "(LXX, supplied.) Greek Ῥησαῖος, from the genitive Ῥησαίου (1 Esdras 5:8), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Rhesaios."
+
 - lemma: "Ῥησεί"
   senses:
     - sense: name
@@ -1004,6 +1035,12 @@
       gloss: ["Rhobe"]
       why: "Greek Ῥόβε (Joshua 13:21), transliterated by the #182 scheme: Rhobe. One person in the Greek: καὶ τὸν Ῥόβε ἄρχοντα ἔναρα (Joshua 13:21)."
 
+- lemma: "Ῥοβοάβ"
+  senses:
+    - sense: name
+      gloss: ["Rhoboab"]
+      why: "(LXX, supplied.) Greek Ῥοβοάβ (1 Esdras 5:11), transliterated by the #182 scheme: Rhoboab."
+
 - lemma: "Ῥοβοάμ"
   senses:
     - sense: name
@@ -1044,6 +1081,18 @@
     - sense: rose
       gloss: ["rose", "roses"]
       why: "(LXX, supplied.) A rose: κύκλῳ ῥόδα πεπασμένα (Esther 1:6). It shares the spelling \"rose\" with the past of \"rise\" (ἀνατέλλω and others), a different English word; unavoidable."
+
+- lemma: "ῥοδοφόρος"
+  senses:
+    - sense: rose-bearing
+      gloss: ["rose-bearing"]
+      why: "ῥόδον + φέρω: τὴν ὀνομαζομένην ... ῥοδοφόρον (3 Maccabees 7:17). \"rose-bearing\". (LXX, supplied.)"
+
+- lemma: "Ῥόειμος"
+  senses:
+    - sense: name
+      gloss: ["Rhoeimos"]
+      why: "(LXX, supplied.) Greek Ῥόειμος, from the genitive Ῥοείμου (1 Esdras 5:8), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Rhoeimos."
 
 - lemma: "ῥοιζέω"
   senses:
@@ -1303,6 +1352,12 @@
     - sense: vigor
       gloss: ["vigor"]
       why: "(LXX, supplied.) Bodily strength, vigor: καίπερ οὖσα τῇ ῥώμῃ ἀσθενής (Proverbs 6:8c, of the bee); not the city Ῥώμη the table guessed. \"Vigor\" because ἰσχύς has \"strength\" and κράτος \"might\"."
+
+- lemma: "ῥώννυμι"
+  senses:
+    - sense: invigorate
+      gloss: ["invigorate", "invigorated", "invigorates", "invigorating"]
+      why: "To strengthen; the perfect passive, to be strong, prevail: τῶν πραγμάτων μᾶλλον ἐρρωμένων τῷ Ἀντιόχῳ (3 Maccabees 1:4); the imperative ἔρρωσθε, farewell (Acts 15:29). \"Invigorate\" because ἐνισχύω has \"strengthen\"."
 
 - lemma: "ῥώξ"
   senses:

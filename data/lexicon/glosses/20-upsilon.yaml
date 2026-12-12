@@ -225,6 +225,12 @@
       gloss: ["wooded"]
       why: "(LXX, supplied.) Woody, overgrown with wood (ὕλη): ὅτε ἤμην ὑλώδης λίαν (Job 29:5), Job remembering his prosperity. Unsure of the figure (luxuriant, thriving); the word is rendered as it stands."
 
+- lemma: "ὑμέναιος"
+  senses:
+    - sense: wedding-song
+      gloss: ["wedding song", "wedding songs"]
+      why: "(LXX, supplied.) The wedding song (Ὑμήν, the wedding cry): θρῆνον ἀνθ’ ὑμεναίων (3 Maccabees 4:6). \"Wedding song\" for the song sung at weddings."
+
 - lemma: "ὑμέτερος"
   senses:
     - sense: your
@@ -249,6 +255,13 @@
       gloss: ["hymned"]
       why: "(LXX, supplied.) Praised in hymns, to be hymned, the verbal adjective of ὑμνέω \"hymn\", beside εὐλογητός and αἰνετός: εὐλογητὸς εἶ ... καὶ ὑμνητὸς καὶ δεδοξασμένος (Daniel 3:56; also 3:54). It shares \"hymned\" with ὑμνέω's past, its own root, as εὐλογητός shares \"blessed\" with εὐλογέω."
 
+- lemma: "ὑμνογράφος"
+  senses:
+    - sense: hymn-writer
+      person: true
+      gloss: ["hymn writer", "hymn writers"]
+      why: "(LXX, supplied.) A writer of hymns (ὕμνος + γράφω): τὸν ὑμνογράφον ... Δαυείδ (4 Maccabees 18:15)."
+
 - lemma: "ὕμνος"
   senses:
     - sense: hymn
@@ -262,6 +275,12 @@
       verb: ["sing hymns", "sang hymns", "sung hymns"]
       gloss: ["sing hymns", "sang hymns", "sung hymns", "sings hymns", "singing hymns"]
       why: "(LXX, supplied.) To sing hymns (ὕμνος + ᾠδή): πάντες οὗτοι ... ὑμνῳδοῦντες ἐν οἴκῳ θεοῦ (1 Chronicles 25:6). Kept apart from ὑμνέω \"hymn\" and ᾄδω \"sing\"; the phrase shares \"sing\" with ᾄδω, unavoidably."
+
+- lemma: "ὑπαγορεύω"
+  senses:
+    - sense: dictate
+      gloss: ["dictate", "dictated", "dictates", "dictating"]
+      why: "(LXX, supplied.) To speak beneath, prompt, dictate what is to be done (ὑπό + ἀγορεύω \"speak\"): καθὼς ἂν οἱ ἱερεῖς ... ὑπαγορεύσωσιν ἀναλίσκεσθαι (1 Esdras 6:30). \"Dictate\"; the noun προσταγή has \"dictate\" too, the two not meeting in one verse."
 
 - lemma: "ὑπάγω"
   senses:
@@ -317,6 +336,14 @@
       gloss: ["estate", "estates"]
       why: "(LXX, supplied.) What one has, property, the noun of ὑπάρχω \"belong\": ταῦτα ἀπὸ τῆς ὑπάρξεως τοῦ βασιλέως (2 Chronicles 35:7), the king's gift of animals; Acts 2:45; Hebrews 10:34. \"Estate\" because \"possessions\" is κατάσχεσις's, \"property\" κτῆσις's and \"belongings\" ἀπαρτία's."
 
+- lemma: "ὕπαρχος"
+  senses:
+    - sense: deputy
+      person: true
+      plural: "deputies"
+      gloss: ["deputy", "deputies"]
+      why: "(LXX, supplied.) One ruling under another (ὑπό + ἄρχω \"rule\"), a lieutenant governor: Ζοροβαβέλ, ὕπαρχον δὲ τῆς Ἰουδαίας (1 Esdras 6:27). \"Deputy\" keeps it apart from ἔπαρχος \"governor\"."
+
 - lemma: "ὑπάρχω"
   senses:
     - sense: belong
@@ -333,6 +360,20 @@
       person: true
       gloss: ["consul", "consuls"]
       why: "(LXX, supplied.) Highest; as a noun, a highest official, the later Greek title of the Roman consul: one of Nebuchadnezzar's ranks, σατράπας, στρατηγούς, τοπάρχας καὶ ὑπάτους (Daniel 3:2, 3, 27). \"Consul\", the title's later English. Put to the owner and confirmed (2026-12-07, #86, O57): the Greek may mean only \"highest [officials]\"."
+
+- lemma: "ὑπείκω"
+  senses:
+    - sense: submit
+      dative: "to"
+      gloss: ["submit", "submitted", "submits", "submitting"]
+      why: "To yield, give way, with the dative (εἴκω \"yield\" with ὑπό; Hebrews 13:17): μηδὲ αὐταῖς ὑπείκειν (4 Maccabees 6:35), reason not yielding to pleasures. \"Submit\" because ἐπιδίδωμι has \"yield\" and another lemma \"give way\". (LXX form supplied.)"
+
+- lemma: "ὑπεκρέω"
+  senses:
+    - sense: slip-away
+      intransitive: true
+      gloss: ["slip away", "slipped away", "slips away", "slipping away"]
+      why: "(LXX, supplied.) ῥέω \"flow\" with ὑπό and ἐκ, to steal away: σκυθρωπῶς ὑπεκρέων (3 Maccabees 5:34)."
 
 - lemma: "ὑπεναντίος"
   senses:
@@ -410,6 +451,12 @@
       gloss: ["protection", "protections"]
       why: "(LXX, supplied.) A holding of a shield over, protection, the noun of ὑπερασπίζω \"shield\": ἔδωκάς μοι ὑπερασπισμὸν σωτηρίας μου (2 Kingdoms 22:36). \"Protection\" because \"shielding\" is a form of the verb's gloss."
 
+- lemma: "ὑπερασπίστεια"
+  senses:
+    - sense: protection
+      gloss: ["protection"]
+      why: "(LXX, supplied.) Swete's ὑπερασπίστεια, an abstract noun of ὑπερασπίζω \"shield\" (-εια), standing among the titles of the mother: καὶ ὑπερασπίστεια τῆς εὐσεβείας (4 Maccabees 15:29). Rendered as the abstract \"protection\" the form gives; the list of vocatives around it may want a person noun, an open question."
+
 - lemma: "ὑπερασπιστής"
   senses:
     - sense: protector
@@ -433,6 +480,18 @@
     - sense: surpassingly
       gloss: ["surpassingly"]
       why: "(LXX form supplied.) Beyond measure: ὀλίγα ὧν ἡμάρτηκας μεμαστίγωσαι, μεγάλως ὑπερβαλλόντως λελάληκας (Job 15:11); 2 Corinthians 11:23 ἐν πληγαῖς ὑπερβαλλόντως. The adverb of ὑπερβάλλω."
+
+- lemma: "ὑπερβάλλω"
+  senses:
+    - sense: surpass
+      gloss: ["surpass", "surpassed", "surpasses", "surpassing"]
+      why: "To throw beyond, exceed; the participle, surpassing: ὑπερβάλλοντι καταπεπληγμένοι φόβῳ (3 Maccabees 2:23); 2 Corinthians 9:14; Ephesians 1:19. \"Surpass\" is also ὑπερέχω's; the two lemmas do not meet in one verse, and the alignment shows which."
+
+- lemma: "ὑπερβολή"
+  senses:
+    - sense: excess
+      gloss: ["excess", "excesses"]
+      why: "(LXX, supplied.) A throwing beyond, excess (ὑπερβάλλω): καθ’ ὑπερβολὴν οὔσας (4 Maccabees 3:18), 2 Corinthians 1:8 καθ’ ὑπερβολήν. Shares \"excess\" with περισσεία."
 
 - lemma: "ὑπερδυναμόω"
   senses:
@@ -482,6 +541,10 @@
       verb: ["act arrogantly", "acted arrogantly", "acted arrogantly"]
       gloss: ["act arrogantly", "acted arrogantly", "acts arrogantly", "acting arrogantly"]
       why: "(LXX, supplied.) To be overweening, behave arrogantly (ὑπερήφανος \"arrogant\"): ὅτι ὑπερηφάνησαν ἐπ’ αὐτούς (2 Esdras 19:10), the Egyptians against Israel."
+    - sense: treat-arrogantly
+      verb: ["treat arrogantly", "treated arrogantly", "treated arrogantly"]
+      gloss: ["treat arrogantly", "treated arrogantly", "treats arrogantly", "treating arrogantly"]
+      why: "(LXX, supplied.) Transitive, to treat with arrogance, slight, used in the passive: δι’ ἑκατέρου γὰρ ὡς ὁμοίως ὁ νόμος ὑπερηφανεῖται (4 Maccabees 5:21), the law is treated arrogantly. \"Act arrogantly\" has no passive."
 
 - lemma: "ὑπερηφανία"
   senses:
@@ -583,12 +646,26 @@
       gloss: ["overabound", "overabounded", "overabounds", "overabounding"]
       why: "To have more than enough, overabound (ὑπέρ + πλεονάζω \"abound\"): ἐὰν ὑπερπλεονάσῃ ὁ ἄνθρωπος, ἐξαμαρτάνει (Psalms of Solomon 5:19); 1 Timothy 1:14. \"Overabound\" keeps πλεονάζω's English with ὑπέρ."
 
+- lemma: "ὑπερτήκω"
+  senses:
+    - sense: melt-through
+      verb: ["melt through", "melted through", "melted through"]
+      gloss: ["melt through", "melted through", "melts through", "melting through"]
+      why: "(LXX, supplied.) Melt (τήκω) beyond (ὑπέρ), utterly: διὰ τοῦ πυρὸς ὑπερτηκόμενος (4 Maccabees 7:12). \"Melt through\"."
+
 - lemma: "ὑπερτίθημι"
   senses:
     - sense: put-off
       verb: ["put off", "put off", "put off"]
       gloss: ["put off", "puts off", "putting off"]
       why: "(LXX, supplied.) Middle, to put off, postpone, set aside: ὑπερτίθενται λογισμοὺς οἱ μὴ τιμῶντες συνέδρια (Proverbs 15:22)."
+
+- lemma: "ὑπερτιμάω"
+  senses:
+    - sense: esteem-highly
+      verb: ["esteem highly", "esteemed highly", "esteemed highly"]
+      gloss: ["esteem highly", "esteemed highly", "esteems highly", "esteeming highly"]
+      why: "(LXX, supplied.) Honor (τιμάω) beyond (ὑπέρ): τὸ πλῆθος τοσούτων ἀδελφῶν ὑπερτιμῶν (4 Maccabees 8:5). \"Esteem highly\"."
 
 - lemma: "ὑπερυμνητός"
   senses:
@@ -623,6 +700,14 @@
       gloss: ["terrifying"]
       why: "(LXX, supplied.) Exceedingly fearful (ὑπέρ + φόβος), of the fourth beast: καὶ ὑπερφόβου (Daniel 7:19 Old Greek). \"Terrifying\" because φοβερός has \"fearful\"."
 
+- lemma: "ὑπερφρονέω"
+  senses:
+    - sense: look-down-on
+      verb: ["look down on", "looked down on", "looked down on"]
+      genitive: ""
+      gloss: ["look down on", "looked down on", "looks down on", "looking down on"]
+      why: "(LXX, supplied.) To think oneself above, scorn, with a genitive (ὑπέρ + φρονέω \"think\"): γυναικὸς νοῦς ... ὑπερεφρόνησεν ἀλγηδόνων (4 Maccabees 14:11; 16:2). The genitive is its object, so no \"of\". \"Look down on\", since περιφρονέω has \"disdain\"."
+
 - lemma: "ὑπερφωνέω"
   senses:
     - sense: sound-out
@@ -642,6 +727,13 @@
       verb: ["pour over", "poured over", "poured over"]
       gloss: ["pour over", "poured over", "pours over", "pouring over"]
       why: "(LXX, supplied.) To pour over, overflow: ὑπερεχύθη ὕδωρ ἐπὶ κεφαλήν μου (Lamentations 3:54). χέω with \"over\" for ὑπέρ; ὑπερεκχέω has \"pour out over\"."
+
+- lemma: "ὑπέρχομαι"
+  senses:
+    - sense: go-under
+      verb: ["go under", "went under", "gone under"]
+      gloss: ["go under", "went under", "goes under", "going under", "gone under"]
+      why: "(LXX, supplied.) To go under, enter (ὑπό + ἔρχομαι \"go\"): γαμικὸν ὑπεληλυθυῖαι παστόν (3 Maccabees 4:6), brides who had entered the bridal chamber. \"Go under\" keeps the ὑπό."
 
 - lemma: "ὑπερωμία"
   senses:
@@ -736,6 +828,13 @@
       gloss: ["by"]
       why: "With the genitive: the agent, \"by\" (Genesis 26:29 εὐλογητὸς ὑπὸ Κυρίου, \"blessed by [the] Lord\"; Matthew 1:22; 4:1). The generator picks it for a genitive object. It shares \"by\" with κατά of place (Genesis 21:14); English has no other word for the agent."
 
+- lemma: "ὑποβάλλω"
+  senses:
+    - sense: lay-under
+      verb: ["lay under", "laid under", "laid under"]
+      gloss: ["lay under", "laid under", "lays under", "laying under"]
+      why: "(LXX, supplied.) To put or lay under (ὑπό + βάλλω \"cast\"), of a building's foundations: ναὸν ὑποβάλλονται (1 Esdras 2:18), they are laying under a temple, laying its footing. The middle is rendered active."
+
 - lemma: "ὑποβλέπω"
   senses:
     - sense: look-askance
@@ -823,6 +922,12 @@
     - sense: underlay
       gloss: ["underlay", "underlays"]
       why: "(LXX, supplied.) Something put under (ὑποτίθημι), a stand or tray: one of the lampstand's utensils, τὰ ὑποθέματα αὐτῆς (Exodus 25:38). \"Underlay\" says what the Greek says; στηρίζω has \"support\" and βάσις should take \"base\"."
+
+- lemma: "ὑπόθεσις"
+  senses:
+    - sense: theme
+      gloss: ["theme", "themes"]
+      why: "(LXX, supplied.) What is laid down as the ground of a discourse, its subject (ὑπό + τίθημι): ἀρξαμένων τῆς ὑποθέσεως (4 Maccabees 1:12)."
 
 - lemma: "ὑποκαίω"
   senses:
@@ -934,6 +1039,14 @@
       gloss: ["unfasten", "unfastened", "unfastens", "unfastening"]
       why: "(LXX, supplied.) To loose from under, untie a sandal and take it off: ὑπολύσει τὸ ὑπόδημα αὐτοῦ (Deuteronomy 25:9), and the house τοῦ ὑπολυθέντος τὸ ὑπόδημα (25:10). \"Unfasten\" keeps it apart from λύω \"untie\" and ἐκλύω \"loosen\"."
 
+- lemma: "ὑπομαστίαιος"
+  senses:
+    - sense: suckling
+      person: true
+      plural: "sucklings"
+      gloss: ["suckling", "sucklings"]
+      why: "(LXX, supplied.) At the breast (ὑπό + μαστός \"breast\"): μέχρι τῶν ὑπομαστιαίων (3 Maccabees 3:27), down to the babes at the breast. \"Suckling\" for the child under the breast."
+
 - lemma: "ὑπομένω"
   senses:
     - sense: wait
@@ -954,6 +1067,13 @@
     - sense: record
       gloss: ["record", "records"]
       why: "(LXX, supplied.) A reminder, a written memorandum, record (ὑπό + μιμνῄσκω \"remind\"): Jehoshaphat ἐπὶ τῶν ὑπομνημάτων (2 Kingdoms 8:16), the king's recorder, \"upon the records\". \"Record\" keeps it apart from μνημόσυνον \"memorial\"."
+
+- lemma: "ὑπομνηματίζομαι"
+  senses:
+    - sense: put-on-record
+      verb: ["put on record", "put on record", "put on record"]
+      gloss: ["put on record", "puts on record", "putting on record"]
+      why: "(LXX, supplied.) To enter in a memorandum, record (ὑπόμνημα \"record\"): τόπος ἐν ᾧ ὑπομνημάτιστο τάδε (1 Esdras 6:23), a pluperfect passive, \"had been put on record\". \"Put on record\" keeps it apart from the noun ὑπόμνημα \"record\"."
 
 - lemma: "ὑπομνηματισμός"
   senses:
@@ -978,7 +1098,7 @@
 - lemma: "ὑπομονή"
   senses:
     - sense: endurance
-      gloss: ["endurance"]
+      gloss: ["endurance", "endurances"]
       why: "Steadfast remaining, endurance (Luke 21:19; Romans 5:3-4; Hebrews 12:1): ὡς σκιὰ αἱ ἡμέραι ἡμῶν ἐπὶ γῆς καὶ οὐκ ἔστιν ὑπομονή (1 Chronicles 29:15), our days have no abiding."
 
 - lemma: "ὑπονοέω"
@@ -1026,6 +1146,13 @@
       verb: ["turn reddish", "turned reddish", "turned reddish"]
       gloss: ["turn reddish", "turned reddish", "turns reddish", "turning reddish"]
       why: "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24)."
+
+- lemma: "ὑπορρίπτω"
+  senses:
+    - sense: throw-under
+      verb: ["throw under", "threw under", "thrown under"]
+      gloss: ["throw under", "threw under", "thrown under", "throws under", "throwing under"]
+      why: "(LXX, supplied.) To throw beneath (ῥίπτω \"throw\" with ὑπό): διὰ κακοτέχνων ὀργάνων καταφλέγοντες αὐτὸν ὑπερίπτοσαν (4 Maccabees 6:25), the fire thrown under him; Swete prints one ρ, after the augment."
 
 - lemma: "ὑποσκελίζω"
   senses:
@@ -1138,6 +1265,12 @@
       gloss: ["endure", "endured", "endures", "enduring"]
       why: "To bear up under, endure (1 Corinthians 10:13; 2 Timothy 3:11; 1 Peter 2:19): the bronze altar μικρὸν τοῦ μὴ δύνασθαι τὴν ὁλοκαύτωσιν ... ὑπενεγκεῖν (3 Kingdoms 8:64), too small to bear them. \"Endure\" because ἀναβαστάζω has \"bear up\"."
 
+- lemma: "ὑπόφρικος"
+  senses:
+    - sense: shivering
+      gloss: ["shivering"]
+      why: "ὑπό + φρίξ shudder, somewhat shuddering: ὑπόφρικον καὶ τὸ τοῦ βασιλέως σῶμα ἐγενήθη (3 Maccabees 6:20). \"shivering\". (LXX, supplied.)"
+
 - lemma: "ὑποχείριος"
   senses:
     - sense: subject
@@ -1202,6 +1335,12 @@
       transliterated: true
       gloss: ["hyssopos"]
       why: "A small bushy plant used for sprinkling (Exodus 12:22 δέσμην ὑσσώπου, dipped in the pascha's blood; John 19:29; Hebrews 9:19). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: hyssopos. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
+
+- lemma: "ὕστατος"
+  senses:
+    - sense: last
+      gloss: ["last"]
+      why: "(LXX, supplied.) Superlative of ὕστερος, the very last: ὑστάτην βίου ῥοπήν (3 Maccabees 5:49). Shares \"last\" with ἔσχατος."
 
 - lemma: "ὑστερέω"
   senses:
@@ -1295,11 +1434,25 @@
       gloss: ["set under", "sets under", "setting under"]
       why: "(LXX sense.) The middle future with an accusative thing and a dative: to set something under as a support for someone, to post: καὶ ὑποστήσομαι τῷ οἴκῳ μου ἀνάστημα (Zechariah 9:8), \"I will set under for my house [a] standing thing\", God posting a guard about his house. \"Set under\" is the transitive of \"stand under\"; the dative takes \"for\". Chosen by form row."
 
+- lemma: "ὑφοράω"
+  senses:
+    - sense: suspect
+      gloss: ["suspect", "suspected", "suspects", "suspecting"]
+      why: "(LXX, supplied.) To look at from under, eye with suspicion (ὑπό + ὁράω \"see\"): παρ’ ἕκαστα ὑφορώμενοι (3 Maccabees 3:23). \"Suspect\" for the look from under."
+
 - lemma: "Ὑχοῦε"
   senses:
     - sense: name
       gloss: ["Hychoue"]
       why: "Greek Ὑχοῦε (Ezekiel 23:23), transliterated by the #182 scheme: Hychoue."
+
+- lemma: "ὑψαυχενέω"
+  senses:
+    - sense: lift-neck
+      dative: "against"
+      verb: ["lift neck", "lifted neck", "lifted neck"]
+      gloss: ["lift neck", "lifted neck", "lifts neck", "lifting neck"]
+      why: "(LXX, supplied.) To carry the neck high, be haughty (ὑψηλός \"high\" + αὐχήν \"neck\"): βασιλεῦσιν ... ὑψαυχενοῦντες (3 Maccabees 3:19). \"Lift neck\" keeps the αὐχήν, with \"against\" for the dative of those defied."
 
 - lemma: "ὑψηλοκάρδιος"
   senses:

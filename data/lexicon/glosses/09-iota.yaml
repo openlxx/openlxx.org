@@ -93,12 +93,25 @@
       gloss: ["Iaddai"]
       why: "Greek Ἰαδδαί (1 Chronicles 27:21), transliterated by the #182 scheme: Iaddai."
 
+- lemma: "Ἰαδδούς"
+  senses:
+    - sense: name
+      gloss: ["Iaddous"]
+      why: "(LXX, supplied.) Greek Ἰαδδούς (1 Esdras 5:38), transliterated by the #182 scheme: Iaddous."
+
 - lemma: "Ἰαδειά"
   senses:
     - sense: name
       person: true
       gloss: ["Iadeia"]
       why: "Greek Ἰαδειά (1 Chronicles 24:20), transliterated by the #182 scheme: Iadeia."
+
+- lemma: "Ἰάδεινος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iadeinos"]
+      why: "Greek Ἰάδεινος (1 Esdras 9:48), transliterated by the #182 scheme: Iadeinos. One person: a man named in the list of 1 Esdras 9:48."
 
 - lemma: "Ἰαδίας"
   senses:
@@ -430,6 +443,13 @@
       gloss: ["Iariel"]
       why: "Greek Ἰαριήλ (Joshua 15:56), transliterated by the #182 scheme: Iariel."
 
+- lemma: "Ἰαρσούβοος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iarsouboos"]
+      why: "Greek Ἰαρσούβοος (1 Esdras 9:48), transliterated by the #182 scheme: Iarsouboos. One person: a man named in the list of 1 Esdras 9:48."
+
 - lemma: "Ἰάσα"
   senses:
     - sense: name
@@ -503,6 +523,13 @@
       gloss: ["Iasoubei"]
       why: "Greek Ἰασουβεί (Numbers 26:24), transliterated by the #182 scheme: Iasoubei."
 
+- lemma: "Ἰάσουβος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iasoubos"]
+      why: "Greek Ἰάσουβος (1 Esdras 9:30), transliterated by the #182 scheme: Iasoubos. One person: a man named in the list of 1 Esdras 9:30."
+
 - lemma: "Ἰασούδ"
   senses:
     - sense: name
@@ -548,6 +575,13 @@
     - sense: name
       gloss: ["Iassour"]
       why: "(LXX, supplied.) Swete's Ἰασσούρ (1 Chronicles 7:1), spelled otherwise than Ἰασούφ: a different form of the name, so its own lemma (#197). Greek Ἰασσούρ, transliterated by the #182 scheme: Iassour."
+
+- lemma: "Ἰάσων"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iason"]
+      why: "Greek Ἰάσων (4 Maccabees 4:16), transliterated by the #182 scheme: Iason. One person in the Greek: Ἰάσονα τὸν ἀδελφὸν αὐτοῦ (4 Maccabees 4:16)."
 
 - lemma: "ἰατής"
   senses:
@@ -798,6 +832,12 @@
       gloss: ["commoner", "commoners"]
       why: "(LXX form supplied.) A private person, not a ruler or expert: βασιλεῖς καὶ ἰδιῶται (Proverbs 6:8b, kings and private people alike); Acts 4:13; 1 Corinthians 14:16. \"Commoner\" fits the contrast with kings."
 
+- lemma: "ἰδιωτικός"
+  senses:
+    - sense: private
+      gloss: ["private"]
+      why: "(LXX, supplied.) Belonging to a private person (ἰδιώτης \"private person\"): πολλὰς ἰδιωτικῶν χρημάτων μυριάδας (4 Maccabees 4:3), τὰ ἰδιωτικὰ ... χρήματα (4:6), deposits not the temple's own."
+
 - lemma: "Ἰδούδ"
   senses:
     - sense: name
@@ -811,6 +851,12 @@
       person: true
       gloss: ["Idouda"]
       why: "(LXX, supplied.) Swete's Ἰδουδά (1 Chronicles 2:32), spelled otherwise than Ἰαδᾶε: a different form of the name, so its own lemma (#197). Greek Ἰδουδά, transliterated by the #182 scheme: Idouda."
+
+- lemma: "Ἰδούηλος"
+  senses:
+    - sense: name
+      gloss: ["Idouelos"]
+      why: "(LXX, supplied.) Greek Ἰδούηλος (1 Esdras 8:45; Ἰδούηλον, accusative), transliterated by the #182 scheme: Idouelos."
 
 - lemma: "Ἱδουία"
   senses:
@@ -848,6 +894,13 @@
       person: true
       gloss: ["Hidouraam"]
       why: "(LXX, supplied.) Swete's Ἱδουραάμ (1 Chronicles 18:10), spelled otherwise than Ἰεδδουράν: a different form of the name, so its own lemma (#197). Greek Ἱδουραάμ, transliterated by the #182 scheme: Hidouraam."
+
+- lemma: "ἱδρόω"
+  senses:
+    - sense: sweat
+      intransitive: true
+      gloss: ["sweat", "sweated", "sweats", "sweating"]
+      why: "(LXX, supplied.) To sweat (ἱδρώς \"sweat\"), of David after battle: ἱδρῶν καὶ σφόδρα κεκμηκώς (4 Maccabees 3:8). Shares \"sweat\" with its noun ἱδρώς."
 
 - lemma: "ἱδρύω"
   senses:
@@ -998,6 +1051,19 @@
       gloss: ["Iedaia"]
       why: "Greek Ἰεδαιά (2 Esdras 13:10), transliterated by the #182 scheme: Iedaia."
 
+- lemma: "Ἰεδαῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iedaios"]
+      why: "Greek Ἰεδαῖος (1 Esdras 9:30), transliterated by the #182 scheme: Iedaios. One person: a man named in the list of 1 Esdras 9:30."
+
+- lemma: "Ἰέδδος"
+  senses:
+    - sense: name
+      gloss: ["Ieddos"]
+      why: "(LXX, supplied.) Greek Ἰέδδος, from the genitive Ἰέδδου (1 Esdras 5:24), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Ieddos."
+
 - lemma: "Ἰεδδουράν"
   senses:
     - sense: name
@@ -1062,6 +1128,13 @@
       gloss: ["Iezei"]
       why: "Greek Ἰέζει (Joshua 17:2), transliterated by the #182 scheme: Iezei."
 
+- lemma: "Ἰεζείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iezeias"]
+      why: "Greek Ἰεζείας (1 Esdras 9:26), transliterated by the #182 scheme: Iezeias. One person: a man named in the list of 1 Esdras 9:26."
+
 - lemma: "Ἰεζειήλ"
   senses:
     - sense: name
@@ -1095,12 +1168,25 @@
       gloss: ["Iezel"]
       why: "Greek Ἰεζήλ (1 Chronicles 12:4), transliterated by the #182 scheme: Iezel."
 
+- lemma: "Ἰέζηλος"
+  senses:
+    - sense: name
+      gloss: ["Iezelos"]
+      why: "(LXX, supplied.) Greek Ἰέζηλος (1 Esdras 8:38; Ἰεζήλου, genitive; nominative inferred; declined, unlike Ἰεζήλ, so its own lemma), transliterated by the #182 scheme: Iezelos."
+
 - lemma: "Ἰεζονίας"
   senses:
     - sense: name
       person: true
       gloss: ["Iezonias"]
       why: "Greek Ἰεζονίας (Jeremiah 40:8), transliterated by the #182 scheme: Iezonias."
+
+- lemma: "Ἰεζόρικλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iezoriklos"]
+      why: "Greek Ἰεζόρικλος (1 Esdras 9:27), transliterated by the #182 scheme: Iezoriklos. One person: a man named in the list of 1 Esdras 9:27."
 
 - lemma: "Ἰεζραέλ"
   senses:
@@ -1121,6 +1207,12 @@
       person: true
       gloss: ["Ieela"]
       why: "Greek Ἰεηλά (2 Esdras 2:56), transliterated by the #182 scheme: Ieela."
+
+- lemma: "Ἰέηλος"
+  senses:
+    - sense: name
+      gloss: ["Ieelos"]
+      why: "(LXX, supplied.) Greek Ἰέηλος (1 Esdras 8:93; Ἰεήλου, genitive; nominative inferred; declined, unlike Ἰεήλ, so its own lemma), transliterated by the #182 scheme: Ieelos."
 
 - lemma: "Ἰέθ"
   senses:
@@ -1182,6 +1274,12 @@
       gloss: ["Iethet"]
       why: "(LXX, supplied.) Swete's Ἰεθέτ (1 Chronicles 1:51), spelled otherwise than Ἰεβέρ: a different form of the name, so its own lemma (#197). Greek Ἰεθέτ, transliterated by the #182 scheme: Iethet."
 
+- lemma: "Ἰέθηλος"
+  senses:
+    - sense: name
+      gloss: ["Iethelos"]
+      why: "(LXX, supplied.) Greek Ἰέθηλος (1 Esdras 8:35; Ἰεθήλου, genitive; nominative inferred), transliterated by the #182 scheme: Iethelos."
+
 - lemma: "Ἰέθηρ"
   senses:
     - sense: name
@@ -1235,6 +1333,12 @@
       person: true
       gloss: ["Ieiel"]
       why: "Greek Ἰειήλ (1 Chronicles 15:18), transliterated by the #182 scheme: Ieiel."
+
+- lemma: "Ἰειηλεί"
+  senses:
+    - sense: name
+      gloss: ["Ieielei"]
+      why: "(LXX, supplied.) Greek Ἰειηλεί (1 Esdras 5:33), transliterated by the #182 scheme: Ieielei."
 
 - lemma: "Ἰεισιήλ"
   senses:
@@ -1496,11 +1600,24 @@
       gloss: ["serve as priest", "served as priest", "serves as priest", "serving as priest"]
       why: "To be priest, serve as priest (Luke 1:8, Zechariah ἐν τῷ ἱερατεύειν αὐτόν): ἱερατεύειν μοι \"to serve as priest to me\" (Exodus 28:1, 3-4, 41; 29:1, 44). One verb phrase for one Greek verb, as ἱεράτευμα's entry gives it; the dative is the one served."
 
+- lemma: "ἱερατικός"
+  senses:
+    - sense: priestly
+      gloss: ["priestly"]
+      why: "(LXX, supplied.) Of a priest (ἱερεύς), priestly: τὴν ἱερατικὴν στολὴν ἐν τίνι λατρεύουσιν (1 Esdras 4:54), the robe the priests serve in. Adjective of ἱερατεία \"priestly office\"."
+
 - lemma: "Ἰερδεβλάθαν"
   senses:
     - sense: name
       gloss: ["Ierdeblathan"]
       why: "Greek Ἰερδεβλάθαν (4 Kingdoms 25:6), transliterated by the #182 scheme: Ierdeblathan."
+
+- lemma: "Ἰερεήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iereel"]
+      why: "Greek Ἰερεήλ (1 Esdras 9:21), transliterated by the #182 scheme: Iereel. One person: a man named in the list of 1 Esdras 9:21."
 
 - lemma: "ἱερεία"
   senses:
@@ -1588,6 +1705,12 @@
       gloss: ["priest", "priests"]
       why: "Priest (Genesis 14:18, Melchizedek priest of God the most high; Hebrews 7:1)."
 
+- lemma: "Ἰέρεχος"
+  senses:
+    - sense: name
+      gloss: ["Ierechos"]
+      why: "(LXX, supplied.) Greek Ἰέρεχος, from the genitive Ἰερέχου (1 Esdras 5:23), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Ierechos."
+
 - lemma: "Ἰεριήλ"
   senses:
     - sense: name
@@ -1607,6 +1730,13 @@
       place: true
       gloss: ["Iericho"]
       why: "Greek Ἰεριχώ (Numbers 22:1), transliterated by the #182 scheme: Iericho. Swete also prints Ἰερειχώ, a spelling of the same form (ει and ι), kept under this lemma. A place in the Greek: νεανίσκοι εἰς Ἰερειχώ καὶ εἰσήλθοσαν (Joshua 2:1)."
+
+- lemma: "Ἰερμά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ierma"]
+      why: "Greek Ἰερμά (1 Esdras 9:26), transliterated by the #182 scheme: Ierma. One person: a man named in the list of 1 Esdras 9:26."
 
 - lemma: "Ἰερμειά"
   senses:
@@ -1649,11 +1779,28 @@
       gloss: ["Ieroboam"]
       why: "Greek Ἰεροβοάμ (1 Kingdoms 12:11), transliterated by the #182 scheme: Ieroboam. A person: Ἰεροβοὰμ υἱοῦ Σολομῶντος (2 Kingdoms 8:7)."
 
+- lemma: "ἱερόδουλος"
+  senses:
+    - sense: sacred-bondman
+      person: true
+      plural: "sacred bondmen"
+      gloss: ["sacred bondman", "sacred bondmen"]
+      why: "(LXX, supplied.) A bondman of a sanctuary (ἱερός \"sacred\" + δοῦλος \"bondman\"): εἶπεν τοῖς Λευείταις, ἱεροδούλοις τοῦ Ἰσραήλ (1 Esdras 1:3). The English joins the glosses of its two parts."
+
+- lemma: "ἱεροπρεπής"
+  senses:
+    - sense: reverend
+      gloss: ["reverend"]
+      why: "(LXX, supplied.) Befitting (πρέπω) what is ἱερός \"sacred\": ὁ ἱεροπρεπὴς νεανίας (4 Maccabees 9:25). \"Reverend\"."
+
 - lemma: "ἱερός"
   senses:
     - sense: sacred
       gloss: ["sacred"]
       why: "Sacred, belonging to the gods or God, of things set apart for worship (Joshua 6:8 ἑπτὰ σάλπιγγας ἱεράς, the priests' trumpets; 1 Corinthians 9:13 τὰ ἱερά; 2 Timothy 3:15 ἱερὰ γράμματα). \"Sacred\" keeps it apart from ἅγιος \"holy\"."
+    - sense: sacred-place
+      gloss: ["sacred place", "sacred places"]
+      why: "(LXX, supplied.) The neuter τὸ ἱερόν with its article and no noun, the sacred place where God is served: στήσας τοὺς ἱερεῖς ... ἐν τῷ ἱερῷ τοῦ κυρίου (1 Esdras 1:2), ἐμίαναν τὸ ἱερὸν τοῦ κυρίου τὸ ἁγιαζόμενον (1:49), περικύκλῳ τοῦ ἁγίου ἱεροῦ (1:53). \"Sacred place\" joins the adjective's gloss to what it names and keeps it apart from ναός."
 
 - lemma: "Ἱεροσόλυμα"
   senses:
@@ -1661,6 +1808,36 @@
       plural: "Hierosolyma"
       gloss: ["Hierosolyma"]
       why: "Greek Ἱεροσόλυμα, transliterated by the #182 scheme: Hierosolyma. Swete's Ἰερουσαλήμ is a different form of the name and its own lemma (#182)."
+
+- lemma: "Ἰεροσολυμείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Ierosolymeitai"
+      gloss: ["Ierosolymeites", "Ierosolymeitai"]
+      why: "(LXX, supplied.) Greek Ἰεροσολυμείτης, one of Ἰεροσόλυμα, as Swete prints it: τοὺς Ἰεροσολυμείτας (4 Maccabees 18:5). Transliterated by the #182 scheme as a gentilic: Ierosolymeites, plural Ierosolymeitai, the Greek plural."
+
+- lemma: "Ἱεροσολυμίτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Hierosolymitai"
+      gloss: ["Hierosolymites", "Hierosolymitai"]
+      why: "Greek Ἱεροσολυμίτης (Mark 1:5; John 7:25), one of Ἱεροσόλυμα Hierosolyma, transliterated by the #182 scheme: Hierosolymites, plural Hierosolymitai, the Greek plural. Swete's Ἰεροσολυμεῖται (4 Maccabees 4:22) is the breathing and ει/ι spelling of the same word."
+
+- lemma: "ἱεροστάτης"
+  senses:
+    - sense: temple-warden
+      person: true
+      gloss: ["temple warden", "temple wardens"]
+      why: "(LXX, supplied.) One set over the sacred place (ἱερός \"sacred\" + ἵστημι \"set\"), an officer of the temple: συνεργοῦντες τοῖς πρεσβυτέροις τῶν Ἰουδαίων καὶ ἱεροστάταις (1 Esdras 7:2), beside the elders. \"Temple warden\" is free."
+
+- lemma: "ἱερουργία"
+  senses:
+    - sense: sacred-service
+      gloss: ["sacred service"]
+      why: "(LXX, supplied.) The performing of sacred rites (ἱερός + ἔργον): χρήματα εἰς τὴν ἱερουργίαν (4 Maccabees 3:20)."
 
 - lemma: "Ἰερουσαλήμ"
   senses:
@@ -1676,6 +1853,19 @@
       person: true
       gloss: ["Ieroussa"]
       why: "(LXX, supplied.) Swete's Ἰερουσσά (2 Chronicles 27:1), spelled otherwise than Ἐρούς: a different form of the name, so its own lemma (#197). Greek Ἰερουσσά, transliterated by the #182 scheme: Ieroussa. A woman in the Greek: μητρὸς αὐτοῦ Ἰερουσσὰ θυγάτηρ Σαδώρ (2 Chronicles 27:1)."
+
+- lemma: "ἱεροψάλτης"
+  senses:
+    - sense: sacred-praise-singer
+      person: true
+      gloss: ["sacred praise-singer", "sacred praise-singers"]
+      why: "(LXX, supplied.) A singer of the sanctuary's praise (ἱερός \"sacred\" + ψάλτης, from ψάλλω \"sing praise\"): οἱ ἱεροψάλται υἱοὶ Ἀσάφ (1 Esdras 1:15). The English joins the glosses of its parts; ψαλτῳδός is \"psalm-singer\" and ᾠδός \"singer\"."
+
+- lemma: "ἱερόψυχος"
+  senses:
+    - sense: sacred-souled
+      gloss: ["sacred-souled"]
+      why: "(LXX, supplied.) Of sacred soul (ἱερός \"sacred\" + ψυχή \"soul\"), in address: ὦ μήτηρ ἱερόψυχε (4 Maccabees 17:4)."
 
 - lemma: "ἱερωσύνη"
   senses:
@@ -1808,6 +1998,12 @@
       gloss: ["Iescha"]
       why: "Greek Ἰεσχά (Genesis 11:29), transliterated by the #182 scheme: Iescha."
 
+- lemma: "Ἰετάμαρος"
+  senses:
+    - sense: name
+      gloss: ["Ietamaros"]
+      why: "(LXX, supplied.) Greek Ἰετάμαρος (1 Esdras 8:32; Ἰεταμάρου, genitive; nominative inferred), transliterated by the #182 scheme: Ietamaros."
+
 - lemma: "Ἰετούρ"
   senses:
     - sense: name
@@ -1919,6 +2115,12 @@
       gloss: ["Iesou"]
       why: "Greek Ἰησού (2 Esdras 21:26), transliterated by the #182 scheme: Iesou."
 
+- lemma: "Ἰησουείς"
+  senses:
+    - sense: name
+      gloss: ["Iesoueis"]
+      why: "(LXX, supplied.) Greek Ἰησουείς (1 Esdras 5:26), transliterated by the #182 scheme: Iesoueis."
+
 - lemma: "Ἰησουνεί"
   senses:
     - sense: name
@@ -2007,6 +2209,12 @@
       person: true
       gloss: ["Ikemias"]
       why: "Greek Ἰκεμίας (1 Chronicles 23:19), transliterated by the #182 scheme: Ikemias."
+
+- lemma: "ἱκετεία"
+  senses:
+    - sense: pleading
+      gloss: ["pleading", "pleadings"]
+      why: "(LXX, supplied.) The supplication of a ἱκέτης: πολύδακρυν ἱκετίαν (3 Maccabees 5:25), spelled with ι. \"Pleading\" keeps it apart from ἱκετηρία \"entreaty\" and δέησις \"supplication\"."
 
 - lemma: "ἱκετεύω"
   senses:
@@ -2391,6 +2599,12 @@
       gloss: ["Ioudaios", "Ioudaioi"]
       why: "Greek Ἰουδαῖος (4 Kingdoms 16:6), transliterated by the #182 scheme: Ioudaios, plural Ioudaioi, the Greek plural."
 
+- lemma: "Ἰουδαϊσμός"
+  senses:
+    - sense: ioudaismos
+      gloss: ["Ioudaismos"]
+      why: "(LXX, supplied.) The Jews' way of life and worship, the noun of Ἰουδαΐζω (Galatians 1:13-14): ἐξόμνυσθαι τὸν Ἰουδαισμόν (4 Maccabees 4:26). Transliterated by the #182 scheme: Ioudaismos, as the capitalized lemma is a name for the lint."
+
 - lemma: "Ἰουδαιστί"
   senses:
     - sense: in-judean
@@ -2423,6 +2637,13 @@
     - sense: name
       gloss: ["Ioudin"]
       why: "Greek Ἰουδίν (Genesis 26:34), transliterated by the #182 scheme: Ioudin."
+
+- lemma: "Ἰουνά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iouna"]
+      why: "Greek Ἰουνά (1 Esdras 9:34), transliterated by the #182 scheme: Iouna. One person: a man named in the list of 1 Esdras 9:34."
 
 - lemma: "Ἰουρεί"
   senses:
@@ -2466,6 +2687,12 @@
       verb: ["ride", "rode", "ridden"]
       gloss: ["ride", "rode", "ridden", "rides", "riding"]
       why: "(LXX, supplied.) To ride a horse or drive a chariot (ἵππος \"horse\"): καὶ ἵππευσεν καὶ ἐπορεύθη Εἰού (4 Kingdoms 9:16). The verb of ἱππεύς \"horseman\"."
+
+- lemma: "ἱππικός"
+  senses:
+    - sense: mounted
+      gloss: ["mounted"]
+      why: "Of horses, of the horsemen (ἵππος): δυνάμεσιν πεζικαῖς καὶ ἱππικαῖς (3 Maccabees 1:1); the neuter as a noun, the cavalry (Revelation 9:16). \"Mounted\" because ἵππος has \"cavalry\"."
 
 - lemma: "ἱππόδρομος"
   senses:
@@ -2565,6 +2792,12 @@
       gloss: ["Isaias"]
       why: "(LXX, supplied.) Swete's Ἰσαίᾳ (2 Chronicles 34:20), spelled otherwise than Ἀσαίας: a different form of the name, so its own lemma (#197). Greek Ἰσαίας, transliterated by the #182 scheme: Isaias."
 
+- lemma: "Ἰσάκειος"
+  senses:
+    - sense: name
+      gloss: ["Isakeios"]
+      why: "(LXX, supplied.) An adjective of Ἰσαάκ: τῷ Ἰσακείῳ λογισμῷ (4 Maccabees 7:14). Greek Ἰσάκειος, transliterated by the #182 scheme: Isakeios."
+
 - lemma: "Ἰσαμουήλ"
   senses:
     - sense: name
@@ -2578,12 +2811,24 @@
       gloss: ["Isana"]
       why: "Greek Ἰσανά (2 Esdras 13:6), transliterated by the #182 scheme: Isana."
 
+- lemma: "ἰσάστερος"
+  senses:
+    - sense: star-equal
+      gloss: ["star-equal"]
+      why: "(LXX, supplied.) Equal to the stars (ἴσος + ἀστήρ): τοὺς ἰσαστέρους ἑπτὰ παῖδας (4 Maccabees 17:5), beside the moon and stars of the same verse."
+
 - lemma: "Ἰσβακώμ"
   senses:
     - sense: name
       person: true
       gloss: ["Isbakom"]
       why: "Greek Ἰσβακώμ (1 Chronicles 26:7), transliterated by the #182 scheme: Isbakom."
+
+- lemma: "Ἰσδαήλ"
+  senses:
+    - sense: name
+      gloss: ["Isdael"]
+      why: "(LXX, supplied.) Greek Ἰσδαήλ (1 Esdras 5:33), transliterated by the #182 scheme: Isdael."
 
 - lemma: "Ἰσειά"
   senses:
@@ -2636,6 +2881,13 @@
       gloss: ["Ismaelites", "Ismaelitai"]
       why: "Greek Ἰσμαηλίτης (Genesis 37:25), transliterated by the #182 scheme: Ismaelites, plural Ismaelitai, the Greek plural."
 
+- lemma: "Ἰσμάηλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ismaelos"]
+      why: "Greek Ἰσμάηλος (1 Esdras 9:22), transliterated by the #182 scheme: Ismaelos. One person: a man named in the list of 1 Esdras 9:22."
+
 - lemma: "Ἰσμασαριά"
   senses:
     - sense: name
@@ -2664,6 +2916,40 @@
       verb: ["have equal force", "had equal force", "had equal force"]
       gloss: ["have equal force", "had equal force", "has equal force", "having equal force"]
       why: "(LXX, supplied.) To be of equal power, mean as much (ἴσος + δύναμαι): οὐ γὰρ ἰσοδυναμεῖ αὐτὰ ἐν ἑαυτοῖς ... λεγόμενα καὶ ὅταν μεταχθῇ εἰς ἑτέραν γλῶσσαν (Sirach Prologue 13), words said in their own tongue do not carry equal force when carried over into another."
+
+- lemma: "ἰσοδύναμος"
+  senses:
+    - sense: equivalent
+      dative: "to"
+      gloss: ["equivalent"]
+      why: "(LXX, supplied.) Of equal force or worth (ἴσος + δύναμις): ἰσοδύναμον τὸ ποτὸν αἵματι (4 Maccabees 3:15), the drink equal to blood."
+
+- lemma: "ἰσονομέω"
+  senses:
+    - sense: deal-equitably
+      intransitive: true
+      verb: ["deal equitably", "dealt equitably", "dealt equitably"]
+      gloss: ["deal equitably", "dealt equitably", "deals equitably", "dealing equitably"]
+      why: "(LXX, supplied.) To hold to equal law, to deal fairly (ἴσος \"equal\" and νόμος \"law\"): δικαιοσύνην παιδεύει, ὥστε διὰ πάντων τῶν ἠθῶν ἰσονομεῖν (4 Maccabees 5:24)."
+
+- lemma: "ἰσόπαλις"
+  senses:
+    - sense: equally-matched
+      gloss: ["equally-matched"]
+      why: "(LXX, supplied.) Evenly matched as in wrestling (ἴσος \"equal\" + πάλη \"wrestling\"): τῆς ἰσοπάλιδος καμίνου (4 Maccabees 13:9), the furnace that matched the three youths. Renders both parts."
+
+- lemma: "ἰσόπεδος"
+  senses:
+    - sense: level
+      gloss: ["level"]
+      why: "(LXX, supplied.) ἴσος + πέδον \"ground\", flat to the ground: ἰσόπεδον πυρὶ καὶ δόρατι στήσεσθαι (3 Maccabees 5:43)."
+
+- lemma: "ἰσοπολίτης"
+  senses:
+    - sense: equal-citizen
+      person: true
+      gloss: ["equal citizen", "equal citizens"]
+      why: "(LXX, supplied.) One with equal rights of citizenship (ἴσος + πολίτης): τούτους ἰσοπολίτας Ἀλεξανδρεῦσιν εἶναι (3 Maccabees 2:30). \"Equal citizen\" keeps both parts."
 
 - lemma: "ἴσος"
   senses:
@@ -2759,6 +3045,12 @@
       gloss: ["Isseier"]
       why: "(LXX, supplied.) Swete's Ἰσσειήρ (1 Chronicles 7:13), spelled otherwise than Ἴσσααρ: a different form of the name, so its own lemma (#197). Greek Ἰσσειήρ, transliterated by the #182 scheme: Isseier."
 
+- lemma: "Ἰστάκαλκος"
+  senses:
+    - sense: name
+      gloss: ["Istakalkos"]
+      why: "(LXX, supplied.) Greek Ἰστάκαλκος (1 Esdras 8:42; Ἰστακάλκου, genitive; nominative inferred), transliterated by the #182 scheme: Istakalkos."
+
 - lemma: "ἵστημι"
   senses:
     - sense: stand
@@ -2779,6 +3071,12 @@
     - sense: sheet
       gloss: ["sheet", "sheets"]
       why: "(LXX, supplied.) A web, a woven cloth, a sail (from ἱστός \"loom\"): the hangings of the court of the tabernacle (Exodus 27:9-15; 35-38). \"Sheet\" for the woven cloth, kept apart from αὐλαία \"curtain\", καταπέτασμα \"veil\" and ἐπίσπαστρον \"screen\". Tabernacle term."
+
+- lemma: "ἱστορέω"
+  senses:
+    - sense: narrate
+      gloss: ["narrate", "narrated", "narrates", "narrating"]
+      why: "(LXX, supplied.) To inquire into and set down an account (ἵστωρ \"one who knows\"): ἐν τῇ βύβλῳ τῶν ἱστορουμένων, τὰ νῦν ἱστόρηται ἐν τῷ βυβλίῳ (1 Esdras 1:33), τὰ δὲ ἱστορηθέντα περὶ αὐτοῦ (1:42). \"Narrate\", since ἀναγράφω has \"write up\"."
 
 - lemma: "ἱστορία"
   senses:
@@ -2934,7 +3232,7 @@
 - lemma: "ἰχώρ"
   senses:
     - sense: ooze
-      gloss: ["ooze"]
+      gloss: ["ooze", "oozes"]
       why: "(LXX, supplied.) The fluid running from sores: ἵνα τὸν ἰχῶρα ξύῃ (Job 2:8), βώλακας γῆς ἀπὸ ἰχῶρος ξύων (7:5). Ooze, the plain English for the matter that runs out."
 
 - lemma: "Ἰώ"
@@ -3047,6 +3345,19 @@
       person: true
       gloss: ["Ioanas"]
       why: "Greek Ἰωανάς (1 Chronicles 6:9), transliterated by the #182 scheme: Ioanas."
+
+- lemma: "Ἰωάνης"
+  senses:
+    - sense: name
+      gloss: ["Ioanes"]
+      why: "(LXX, supplied.) Greek Ἰωάνης (1 Esdras 8:41; with one ν: its own lemma), transliterated by the #182 scheme: Ioanes."
+
+- lemma: "Ἰωάννης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ioannes"]
+      why: "Greek Ἰωάννης (1 Esdras 9:29), transliterated by the #182 scheme: Ioannes. One person: a man named in the list of 1 Esdras 9:29."
 
 - lemma: "Ἰωανού"
   senses:
@@ -3205,6 +3516,13 @@
       gloss: ["Iodan"]
       why: "Greek Ἰῶδαν (2 Chronicles 29:12), transliterated by the #182 scheme: Iodan."
 
+- lemma: "Ἰώδανος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iodanos"]
+      why: "Greek Ἰώδανος (1 Esdras 9:19), transliterated by the #182 scheme: Iodanos. One person: a man named in the list of 1 Esdras 9:19."
+
 - lemma: "Ἰωζαβάδ"
   senses:
     - sense: name
@@ -3218,6 +3536,13 @@
       person: true
       gloss: ["Iozabath"]
       why: "Greek Ἰωζαβάθ (1 Chronicles 26:4), transliterated by the #182 scheme: Iozabath."
+
+- lemma: "Ἰώζαβδος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iozabdos"]
+      why: "Greek Ἰώζαβδος (1 Esdras 9:23), transliterated by the #182 scheme: Iozabdos. One person: a man named in the list of 1 Esdras 9:23."
 
 - lemma: "Ἰωζάρα"
   senses:
@@ -3253,6 +3578,12 @@
       person: true
       gloss: ["Iolam"]
       why: "Greek Ἰωλάμ (1 Chronicles 26:3), transliterated by the #182 scheme: Iolam."
+
+- lemma: "Ἰώλαμος"
+  senses:
+    - sense: name
+      gloss: ["Iolamos"]
+      why: "(LXX, supplied.) Greek Ἰώλαμος, from the genitive Ἰωλάμου (1 Esdras 5:12), the only form that occurs; the nominative is inferred (second declension). Transliterated by the #182 scheme: Iolamos."
 
 - lemma: "Ἰωμάν"
   senses:
@@ -3302,6 +3633,19 @@
       gloss: ["Ionathan"]
       why: "Greek Ἰωναθάν (Judges 18:30), transliterated by the #182 scheme: Ionathan."
 
+- lemma: "Ἰωνάθας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ionathas"]
+      why: "Greek Ἰωνάθας (1 Esdras 9:14), transliterated by the #182 scheme: Ionathas. One person: the subject of a verb with others named (1 Esdras 9:14)."
+
+- lemma: "Ἰώναθος"
+  senses:
+    - sense: name
+      gloss: ["Ionathos"]
+      why: "(LXX, supplied.) Greek Ἰώναθος (1 Esdras 8:35; Ἰωνάθου, genitive; nominative inferred), transliterated by the #182 scheme: Ionathos."
+
 - lemma: "Ἰωνάν"
   senses:
     - sense: name
@@ -3344,6 +3688,13 @@
       gloss: ["Ioreib"]
       why: "Greek Ἰωρείβ (2 Esdras 21:5), transliterated by the #182 scheme: Ioreib."
 
+- lemma: "Ἰώριβος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ioribos"]
+      why: "Greek Ἰώριβος (1 Esdras 9:19), transliterated by the #182 scheme: Ioribos. One person: a man named in the list of 1 Esdras 9:19."
+
 - lemma: "Ἰωσαβαίθ"
   senses:
     - sense: name
@@ -3358,6 +3709,12 @@
       person: true
       gloss: ["Iosabee"]
       why: "Greek Ἰωσάβεε (4 Kingdoms 11:2), transliterated by the #182 scheme: Iosabee. A woman in the Greek: καὶ ἔλαβεν Ἰωσάβεε θυγάτηρ τοῦ (4 Kingdoms 11:2)."
+
+- lemma: "Ἰωσαβεές"
+  senses:
+    - sense: name
+      gloss: ["Iosabees"]
+      why: "(LXX, supplied.) Greek Ἰωσαβεές (1 Esdras 8:64; indeclinable; a different form from Ἰωσάβεε, so its own lemma), transliterated by the #182 scheme: Iosabees."
 
 - lemma: "Ἰωσαδάκ"
   senses:
@@ -3386,6 +3743,12 @@
       person: true
       gloss: ["Iosaphat"]
       why: "Greek Ἰωσαφάτ (2 Kingdoms 8:16), transliterated by the #182 scheme: Iosaphat."
+
+- lemma: "Ἰωσαφίας"
+  senses:
+    - sense: name
+      gloss: ["Iosaphias"]
+      why: "(LXX, supplied.) Greek Ἰωσαφίας (1 Esdras 8:39; Ἰωσαφίου, genitive; nominative inferred), transliterated by the #182 scheme: Iosaphias."
 
 - lemma: "Ἰωσεδέκ"
   senses:
