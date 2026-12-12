@@ -593,6 +593,12 @@
       gloss: ["Ablaa"]
       why: "Greek Ἀβλαά (4 Kingdoms 23:33), transliterated by the #182 scheme: Ablaa."
 
+- lemma: "ἀβλαβής"
+  senses:
+    - sense: harm-free
+      gloss: ["harm-free"]
+      why: "(LXX, supplied.) Without harm (βλάβη), neither doing nor taking it: ἥλιον δὲ ἀβλαβῆ, a sun that does no harm (Wisdom 18:3); ἵνα οἱ σοὶ παῖδες φυλαχθῶσιν ἀβλαβεῖς (19:6). \"Harm-free\" covers both, and keeps it apart from ἀκέραιος \"harmless\"."
+
 - lemma: "ἀβοήθητος"
   senses:
     - sense: helpless
@@ -704,6 +710,12 @@
       gloss: ["good", "better"]
       why: "Good. It shares \"good\" with καλός (Genesis 1); the alignment shows which word stands behind it. Whether to separate them (\"good\" / \"beautiful\" or \"fine\") is a decision for the owner."
 
+- lemma: "ἀγαθότης"
+  senses:
+    - sense: goodness
+      gloss: ["goodness"]
+      why: "(LXX, supplied.) The quality of the good (ἀγαθός + -της): φρονήσατε περὶ τοῦ κυρίου ἐν ἀγαθότητι (Wisdom 1:1), \"think concerning the lord in goodness\". \"Goodness\" is also ἀγαθωσύνη's gloss; the owner allows lemmas to share a gloss (#86, O1), and the two are not known to meet in one verse."
+
 - lemma: "ἀγαθόω"
   senses:
     - sense: deal-well
@@ -768,6 +780,14 @@
     - sense: statue
       gloss: ["statue", "statues"]
       why: "(LXX, supplied.) A statue of a god, an image set up for honor: ἐπερωτήσουσιν τοὺς θεοὺς αὐτῶν καὶ τὰ ἀγάλματα αὐτῶν (Isaiah 19:3); πάντα τὰ ἀγάλματα αὐτῆς (21:9). \"Statue\" keeps it apart from εἰκών, εἴδωλον and γλυπτόν."
+
+- lemma: "ἀγανακτέω"
+  senses:
+    - sense: be-vexed
+      intransitive: true
+      verb: ["be vexed", "was vexed", "been vexed"]
+      gloss: ["be vexed", "is vexed", "are vexed", "was vexed", "were vexed", "been vexed", "being vexed"]
+      why: "(LXX, supplied.) To be vexed, chafe in anger, with κατά + genitive of its object: ἀγανακτήσει κατ’ αὐτῶν ὕδωρ θαλάσσης (Wisdom 5:22), \"water of sea will be vexed against them\". \"Be vexed\" because βαρυθυμέω has \"be indignant\" and ὀργίζω, θυμόω are the words of anger."
 
 - lemma: "ἀγαπάω"
   senses:
@@ -930,6 +950,12 @@
       gloss: ["Hageraios", "Hageraioi"]
       why: "Greek Ἁγεραῖος (1 Chronicles 5:20), transliterated by the #182 scheme: Hageraios, plural Hageraioi, the Greek plural."
 
+- lemma: "ἀγερωχία"
+  senses:
+    - sense: haughtiness
+      gloss: ["haughtiness"]
+      why: "(LXX, supplied.) Lordly pride, haughty bearing (ἀγέρωχος \"lordly\"): μηδεὶς ἡμῶν ἄμοιρος ἔστω τῆς ἡμετέρας ἀγερωχίας (Wisdom 2:9), the revelry of the ungodly. \"Haughtiness\" because ὑπερηφανία has \"arrogance\" and ἀλαζονεία \"bragging\"."
+
 - lemma: "ἁγιάζω"
   senses:
     - sense: sanctify
@@ -1067,6 +1093,12 @@
     - sense: unknowing
       gloss: ["unknowing"]
       why: "(LXX, supplied.) Lack of knowledge: ἐν ἀγνωσίᾳ ῥήματα βαρύνει (Job 35:16); 1 Corinthians 15:34, 1 Peter 2:15. \"Unknowing\" because ἄγνοια has \"ignorance\"."
+
+- lemma: "ἄγνωστος"
+  senses:
+    - sense: unknown
+      gloss: ["unknown"]
+      why: "Not known, γνωστός \"known\" with ἀ-: ὁδηγὸν μὲν ἀγνώστου ὁδοιπορίας, a guide of unknown wayfaring (Wisdom 18:3); Acts 17:23 Ἀγνώστῳ θεῷ."
 
 - lemma: "ἄγονος"
   senses:
@@ -1438,6 +1470,12 @@
       gloss: ["Adeia"]
       why: "Greek Ἀδειά (2 Esdras 8:9), transliterated by the #182 scheme: Adeia."
 
+- lemma: "ἄδεια"
+  senses:
+    - sense: impunity
+      gloss: ["impunity"]
+      why: "(LXX, supplied.) Freedom from fear, leave to act without penalty (ἀ- + δέος \"fear\"): οὐδὲ εὐλαβούμενός τινα ἐφ’ οἷς ἡμάρτανον ἄδειαν ἐδίδους (Wisdom 12:11), God not giving leave for their sins. \"Impunity\" names the freedom from penalty the verse denies."
+
 - lemma: "Ἀδειήλ"
   senses:
     - sense: name
@@ -1493,6 +1531,12 @@
       person: true
       gloss: ["darling", "darlings"]
       why: "(LXX, supplied.) A diminutive of ἀδελφός \"brother\", properly a brother's son, nephew; the Song uses it throughout for the bride's lover, ὁ ἀδελφιδός μου (Song 1:13 and some thirty times), as it calls the bride ἀδελφή μου νύμφη (4:9). \"Darling\" because \"beloved\" is ἀγαπητός's; it loses the kinship of the Greek. For the owner: \"kinsman\" or \"nephew\" would be more etymological but mislead in the Song."
+
+- lemma: "ἀδελφοκτόνος"
+  senses:
+    - sense: brother-killing
+      gloss: ["brother-killing"]
+      why: "(LXX, supplied.) Killing a brother (ἀδελφός + κτείνω): ἀδελφοκτόνοις συναπώλετο θυμοῖς (Wisdom 10:3), of the unrighteous one who perished with his furies. \"Brother-killing\" renders both parts of the compound."
 
 - lemma: "ἀδελφός"
   senses:
@@ -1553,6 +1597,12 @@
       gloss: ["indissoluble"]
       why: "(LXX, supplied.) Not to be undone, indissoluble (ἀ- + διαλύω \"undo\"): the opening of the undergarment, its edge ἀδιάλυτον, that it may not come apart (Exodus 39:23; compare 28:32 ἵνα μὴ ῥαγῇ). Tabernacle term."
 
+- lemma: "ἀδιάπτωτος"
+  senses:
+    - sense: unfailing
+      gloss: ["unfailing"]
+      why: "(LXX, supplied.) Not falling away (ἀ- + διαπίπτω \"fall through, fail\"): ἀδιάπτωτος ἡ ῥίζα τῆς φρονήσεως (Wisdom 3:15), the root that does not give way. \"Unfailing\"."
+
 - lemma: "Ἀδιήλ"
   senses:
     - sense: name
@@ -1598,6 +1648,12 @@
       gloss: ["Adin"]
       why: "Greek Ἀδίν (2 Esdras 2:15), transliterated by the #182 scheme: Adin."
 
+- lemma: "ἀδόκητος"
+  senses:
+    - sense: unlooked-for
+      gloss: ["unlooked-for"]
+      why: "(LXX, supplied.) Not looked for, unforeseen (δοκέω \"think, expect\" with ἀ-): φόβοι δὲ ἐπέστησαν ἀδόκητοι (Wisdom 18:17). \"Unlooked-for\" because παράδοξος has \"unexpected\"."
+
 - lemma: "ἀδόκιμος"
   senses:
     - sense: unapproved
@@ -1616,6 +1672,12 @@
       owner: person
       gloss: ["musing", "musings"]
       why: "(LXX, supplied.) Long talk with oneself, musing, the outpouring of a troubled mind (1 Kingdoms 1:16, Hannah: ἐκ πλήθους ἀδολεσχίας μου ἐκτέτακα ἕως νῦν). The noun of ἀδολεσχέω \"muse\", whose participle \"musing\" it shares as cognates do (compare εὐχή and εὔχομαι \"vow\")."
+
+- lemma: "ἀδόλως"
+  senses:
+    - sense: guilelessly
+      gloss: ["guilelessly"]
+      why: "(LXX, supplied.) Adverb of ἄδολος, without δόλος \"guile\": ἀδόλως τε ἔμαθον (Wisdom 7:13), of how wisdom was learned."
 
 - lemma: "ἀδοξέω"
   senses:
@@ -1651,6 +1713,12 @@
     - sense: name
       gloss: ["Adramelech"]
       why: "Greek Ἀδραμέλεχ (4 Kingdoms 17:31), transliterated by the #182 scheme: Adramelech."
+
+- lemma: "ἀδρανής"
+  senses:
+    - sense: feeble
+      gloss: ["feeble", "most feeble"]
+      why: "(LXX, supplied.) Without strength to act (ἀ- + δραίνω \"be able to do\"): τὸ ἀδρανέστατον ταῖς χερσὶν (Wisdom 13:19), the idol with no power in its hands. \"Feeble\"; its opposite εὐδράνεια is \"potency\"."
 
 - lemma: "ἁδρός"
   senses:
@@ -2123,6 +2191,18 @@
       gloss: ["Athamein"]
       why: "Greek Ἀθαμείν (3 Kingdoms 8:2), transliterated by the #182 scheme: Athamein."
 
+- lemma: "ἀθανασία"
+  senses:
+    - sense: immortality
+      gloss: ["immortality"]
+      why: "(LXX, supplied.) Deathlessness (ἀθάνατος \"immortal\"): ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης (Wisdom 3:4); ἀθανασία γάρ ἐστιν ἐν μνήμῃ αὐτῆς (4:1); 1 Corinthians 15:53-54. \"Immortality\", the noun of the adjective's \"immortal\"."
+
+- lemma: "ἀθάνατος"
+  senses:
+    - sense: immortal
+      gloss: ["immortal"]
+      why: "(LXX, supplied.) Not subject to death (ἀ- + θάνατος): δικαιοσύνη γὰρ ἀθάνατός ἐστιν (Wisdom 1:15). \"Immortal\", which keeps θάνατος \"death\" free for the noun."
+
 - lemma: "Ἀθανεί"
   senses:
     - sense: name
@@ -2201,6 +2281,18 @@
     - sense: rejection
       gloss: ["rejection", "rejections"]
       why: "A setting aside, annulling, the noun of ἀθετέω \"reject\" (Hebrews 7:18 ἀθέτησις ... προαγούσης ἐντολῆς; 9:26). In 1 Kingdoms 24:11 David's denial: οὐκ ἔστιν κακία ἐν τῇ χειρί μου οὐδὲ ἀσέβεια καὶ ἀθέτησις, a breaking of faith with his lord. \"Rejection\" keeps it with its verb."
+
+- lemma: "ἀθεώρητος"
+  senses:
+    - sense: unviewed
+      gloss: ["unviewed"]
+      why: "(LXX, supplied.) Not seen, not to be seen (ἀ- + θεωρέω \"view\"): σκιρτώντων ζῴων δρόμος ἀθεώρητος (Wisdom 17:19). \"Unviewed\" follows θεωρέω \"view\" and keeps it apart from ἀφανής \"unseen\"."
+
+- lemma: "ἆθλον"
+  senses:
+    - sense: prize
+      gloss: ["prize", "prizes"]
+      why: "(LXX, supplied.) The prize of a contest: τὸν τῶν ἀμιάντων ἄθλων ἀγῶνα νικήσασα (Wisdom 4:2), virtue winning the contest for undefiled prizes. \"Prize\"."
 
 - lemma: "ἀθουκιείν"
   senses:
@@ -2327,6 +2419,12 @@
       verb: ["defer to", "deferred to", "deferred to"]
       gloss: ["defer to", "deferred to", "defers to", "deferring to"]
       why: "(LXX, supplied.) To feel awe or respect before, to have regard for: αἰδεῖσθαι πρόσωπον ἐν κρίσει οὐ καλόν (Proverbs 24:23), favoring a person in judgment. \"Defer to\" keeps it apart from ἐντρέπω \"respect\" and σέβομαι \"revere\". Deponent."
+
+- lemma: "ἀΐδιος"
+  senses:
+    - sense: perpetual
+      gloss: ["perpetual"]
+      why: "Lasting always (ἀεί): ἀπαύγασμα γάρ ἐστιν φωτὸς ἀιδίου (Wisdom 7:26); Romans 1:20, Jude 6. \"Perpetual\", to keep it apart from αἰώνιος \"everlasting\" in the same book (Wisdom 8:13)."
 
 - lemma: "αἰδοῖον"
   senses:
@@ -2772,6 +2870,12 @@
       gloss: ["prefer", "preferred", "prefers", "preferring"]
       why: "To choose, take for oneself, prefer (Genesis 30:20, Leah: now my man αἱρετιεῖ με; Matthew 12:18 ὃν ᾑρέτισα). \"Prefer\" keeps it apart from ἐκλέγω \"choose\"."
 
+- lemma: "αἱρετίς"
+  senses:
+    - sense: chooser
+      gloss: ["chooser"]
+      why: "(LXX, supplied.) A feminine agent noun of αἱρέω \"choose\": wisdom is αἱρετὶς τῶν ἔργων αὐτοῦ (Wisdom 8:4), the one who chooses among God's works."
+
 - lemma: "αἱρετός"
   senses:
     - sense: preferable
@@ -2915,6 +3019,12 @@
       genitive: "for"
       gloss: ["responsible"]
       why: "(LXX, supplied.) Being the cause of something, answerable for it, with the genitive: ἐγώ εἰμι αἴτιος τῶν ψυχῶν οἴκου τοῦ πατρός σου, David to Abiathar, \"I am responsible for the souls of house of your father\" (1 Kingdoms 22:22); Hebrews 5:9 αἴτιος σωτηρίας. \"Responsible\" keeps it apart from αἰτία \"charge\"."
+
+- lemma: "αἰφνίδιος"
+  senses:
+    - sense: sudden
+      gloss: ["sudden"]
+      why: "Unforeseen, sudden (αἴφνης \"suddenly\"): αἰφνίδιος γὰρ αὐτοῖς καὶ ἀπροσδόκητος φόβος ἐπῆλθεν (Wisdom 17:15), beside ἀπροσδόκητος \"unawaited\"; Luke 21:34. \"Sudden\" is used by no other lemma."
 
 - lemma: "Αἰχιοζά"
   senses:
@@ -3061,6 +3171,12 @@
       gloss: ["fruitless"]
       why: "(LXX, supplied.) Without fruit: ἐν γῇ ἀνύδρῳ καὶ ἀκάρπῳ (Jeremiah 2:6); Matthew 13:22; Jude 12. \"Fruitless\" beside ἀκαρπία \"fruitlessness\"."
 
+- lemma: "ἀκαταμάχητος"
+  senses:
+    - sense: unconquerable
+      gloss: ["unconquerable"]
+      why: "(LXX, supplied.) Not to be fought down (ἀ- + καταμάχομαι): λήμψεται ἀσπίδα ἀκαταμάχητον ὁσιότητα (Wisdom 5:19). \"Unconquerable\"."
+
 - lemma: "Ἁκατάν"
   senses:
     - sense: name
@@ -3135,6 +3251,12 @@
       verb: ["be listless", "was listless", "been listless"]
       gloss: ["be listless", "was listless", "were listless", "is listless", "are listless", "been listless", "being listless"]
       why: "(LXX, supplied.) To be without care or heart, sink into weariness, be listless (ἀ- + κῆδος \"care\"; the verb of ἀκηδία \"listlessness\"): ἐν τῷ ἀκηδιάσαι τὴν καρδίαν μου (Psalm 60:3). \"Be listless\" keeps the pair with ἀκηδία visible and keeps it apart from κάμνω \"be weary\" and ἐκλύω \"faint\"."
+
+- lemma: "ἀκηλίδωτος"
+  senses:
+    - sense: unspotted
+      gloss: ["unspotted"]
+      why: "(LXX, supplied.) Without stain (ἀ- + κηλιδόω \"stain\"): ἡλικία γήρως βίος ἀκηλίδωτος (Wisdom 4:9); of the mirror of God's working in 7:26. \"Unspotted\"."
 
 - lemma: "ἀκιδωτός"
   senses:
@@ -3216,6 +3338,18 @@
       gloss: ["report", "reports"]
       why: "What is heard about something, a report, rumor (Exodus 23:1 Οὐ παραδέξῃ ἀκοὴν ματαίαν, \"You will not admit vain report\"; John 12:38 and Romans 10:16 quoting Isaiah 53:1, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν; Matthew 4:24 ἡ ἀκοὴ αὐτοῦ). \"Hearing\" there would say a sense was received, not a story. Chosen by word override. Shares \"report\" with the verb ἀπαγγέλλω; English uses the one word for both."
 
+- lemma: "ἀκοίμητος"
+  senses:
+    - sense: sleepless
+      gloss: ["sleepless"]
+      why: "(LXX, supplied.) Not put to sleep (κοιμάω, with privative ἀ-): ἀκοίμητον τὸ ἐκ ταύτης φέγγος (Wisdom 7:10), a light that never goes out."
+
+- lemma: "ἀκοινώνητος"
+  senses:
+    - sense: unshareable
+      gloss: ["unshareable"]
+      why: "(LXX, supplied.) Not to be shared (ἀ- + κοινωνέω \"share\"): τὸ ἀκοινώνητον ὄνομα λίθοις καὶ ξύλοις περιέθεσαν (Wisdom 14:21), the name of God that belongs to no other. \"Unshareable\" is used by no other lemma."
+
 - lemma: "ἀκόλαστος"
   senses:
     - sense: unrestrained
@@ -3248,6 +3382,12 @@
       person: true
       gloss: ["hurler", "hurlers"]
       why: "(LXX, supplied.) A javelin man, one who throws (ἀκοντίζω \"hurl\"): the Philistine shooters who found Saul, οἱ ἀκοντισταί, ἄνδρες τοξόται (1 Kingdoms 31:3). \"Hurler\" ties it to its verb and keeps it apart from τοξότης \"archer\" beside it."
+
+- lemma: "ἀκοπιάτως"
+  senses:
+    - sense: untiringly
+      gloss: ["untiringly"]
+      why: "(LXX, supplied.) Without labor or weariness (ἀ- + κοπιάω \"toil\"): ἕτοιμον ἄρτον αὐτοῖς ἀπ’ οὐρανοῦ ἔπεμψας ἀκοπιάτως (Wisdom 16:20). \"Untiringly\" is used by no other lemma."
 
 - lemma: "Ἄκορ"
   senses:
@@ -3308,6 +3448,13 @@
     - sense: involuntarily
       gloss: ["involuntarily"]
       why: "(LXX, supplied.) Against or without one's will, unintentionally: Ψυχὴ ἐὰν ἁμάρτῃ ... ἀκουσίως \"If soul sin ... involuntarily\" (Leviticus 4:2, 13, 22, 27, the sin offering for sins not meant). The opposite of ἑκουσίως \"voluntarily\" (Hebrews 10:26), so \"involuntarily\" pairs with it."
+
+- lemma: "ἀκουστής"
+  senses:
+    - sense: listener
+      person: true
+      gloss: ["listener", "listeners"]
+      why: "(LXX, supplied.) One who hears (ἀκούω): God is τῆς γλώσσης ἀκουστής (Wisdom 1:6), beside μάρτυς and ἐπίσκοπος. \"Listener\" because ἀκροατής has \"hearer\" and ἀκούω \"hear\"."
 
 - lemma: "ἀκουστός"
   senses:
@@ -3438,6 +3585,12 @@
       gloss: ["extremity", "extremities"]
       why: "(LXX, supplied.) A projecting end, extremity; of a sacrificial animal the extremities, the feet: σὺν τῇ κεφαλῇ καὶ τοῖς ἀκρωτηρίοις \"with the head and the extremities\" (Leviticus 4:11). From ἄκρον \"top\", kept apart from it and from πούς \"foot\"."
 
+- lemma: "ἀκτίς"
+  senses:
+    - sense: ray
+      gloss: ["ray", "rays"]
+      why: "(LXX, supplied.) A beam of light: ὁμίχλη ... διωχθεῖσα ὑπὸ ἀκτίνων ἡλίου (Wisdom 2:4), mist chased by the sun's rays. \"Ray\"."
+
 - lemma: "ἀκύμαντος"
   senses:
     - sense: waveless
@@ -3471,6 +3624,12 @@
       gloss: ["Hakob"]
       why: "(LXX, supplied.) Swete's Ἁκώβ (2 Esdras 13:21), spelled otherwise than Κώς: a different form of the name, so its own lemma (#197). Greek Ἁκώβ, transliterated by the #182 scheme: Hakob."
 
+- lemma: "ἀκώλυτος"
+  senses:
+    - sense: unhindered
+      gloss: ["unhindered"]
+      why: "(LXX, supplied.) Not hindered (κωλύω \"hinder\", with privative ἀ-): one of the marks of wisdom's spirit, ἀκώλυτον (Wisdom 7:22)."
+
 - lemma: "ἄκων"
   senses:
     - sense: unwilling
@@ -3503,6 +3662,12 @@
     - sense: name
       gloss: ["Halae"]
       why: "Greek Ἁλάε (4 Kingdoms 17:6), transliterated by the #182 scheme: Halae."
+
+- lemma: "ἀλαζονεία"
+  senses:
+    - sense: bragging
+      gloss: ["bragging", "braggings"]
+      why: "(LXX, supplied.) Boastful pretension (ἀλαζών \"braggart\"); Swete prints ἀλαζονία: τί πλοῦτος μετὰ ἀλαζονίας συμβέβληται ἡμῖν; (Wisdom 5:8); James 4:16, 1 John 2:16. \"Bragging\", the noun of ἀλαζονεύομαι \"brag\"; ὑπερηφανία has \"arrogance\"."
 
 - lemma: "ἀλαζονεύομαι"
   senses:
@@ -3803,6 +3968,12 @@
       gloss: ["rather"]
       why: "The strong adversative, usually after a negative: \"not ... rather\" (Genesis 17:5, 15; 18:15 Οὐχί, ἀλλὰ ἐγέλασας \"No, rather you laughed\"). Not \"but\", which δέ always takes so the two stay apart (see δέ); \"rather\" keeps the correction ἀλλά makes. The owner may prefer a different split."
 
+- lemma: "ἀλλαγή"
+  senses:
+    - sense: alternation
+      gloss: ["alternation", "alternations"]
+      why: "(LXX, supplied.) An exchange, one thing taking another's place (ἀλλάσσω \"change\"): τροπῶν ἀλλαγάς (Wisdom 7:18), the solstices succeeding one another. \"Alternation\", not \"change\", which is ἀλλάσσω's own gloss."
+
 - lemma: "ἄλλαγμα"
   senses:
     - sense: exchange
@@ -3818,6 +3989,12 @@
       dative: "for"
       gloss: ["exchange", "exchanged", "exchanges", "exchanging"]
       why: "To give one thing for another, exchange, with the price in the dative (Exodus 13:13, ὄνου ἀλλάξεις προβάτῳ, \"you will exchange for sheep\"; Romans 1:23). Chosen by the form rows."
+
+- lemma: "ἀλλαχῇ"
+  senses:
+    - sense: elsewhere
+      gloss: ["elsewhere"]
+      why: "(LXX, supplied.) In another place (ἄλλος): καὶ ἄλλος ἀλλαχῇ ῥιφεὶς ἡμίθνητος, one thrown here, another elsewhere (Wisdom 18:18)."
 
 - lemma: "Ἀλλήλ"
   senses:
@@ -3985,6 +4162,12 @@
       gloss: ["thresh", "threshed", "threshes", "threshing"]
       why: "To thresh, tread out grain: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; 1 Corinthians 9:10. Its noun ἅλων is \"threshing floor\": the English shares the stem as the Greek does."
 
+- lemma: "ἀλόγιστος"
+  senses:
+    - sense: irrational
+      gloss: ["irrational"]
+      why: "(LXX, supplied.) Without reckoning or reason (ἀ- + λογίζομαι \"reckon\"): ὡς παισὶν ἀλογίστοις (Wisdom 12:25). \"Irrational\" keeps it apart from ἄλογος \"unreasoning\" and ἀσύνετος \"unintelligent\"."
+
 - lemma: "ἄλογος"
   senses:
     - sense: speechless
@@ -4066,6 +4249,12 @@
     - sense: chainwork
       gloss: ["chainwork"]
       why: "(LXX, supplied.) Made like a chain, of chain links (ἅλυσις \"chain\"), used as a noun: the gold cords of the oracle, ἔργον ἁλυσιδωτοῦ \"work of chainwork\" and τὰ ἁλυσιδωτά \"the chainwork\" (Exodus 28:22, 24; 36-39). Use this English in every tabernacle chapter."
+
+- lemma: "ἅλυσις"
+  senses:
+    - sense: chain
+      gloss: ["chain", "chains"]
+      why: "A chain, a bond: μιᾷ γὰρ ἁλύσει σκότους πάντες ἐδέθησαν (Wisdom 17:18); Mark 5:3-4; Acts 12:6-7. \"Chain\" is used by no other lemma."
 
 - lemma: "Ἀλφάαδ"
   senses:
@@ -4288,6 +4477,12 @@
       gloss: ["Amar"]
       why: "Greek Ἀμάρ (1 Chronicles 6:70), transliterated by the #182 scheme: Amar."
 
+- lemma: "ἀμάραντος"
+  senses:
+    - sense: unfading
+      gloss: ["unfading"]
+      why: "Not withering (μαραίνω \"wither\", with privative ἀ-): Λαμπρὰ καὶ ἀμάραντός ἐστιν ἡ σοφία (Wisdom 6:12); 1 Peter 1:4."
+
 - lemma: "Ἀμαρεί"
   senses:
     - sense: name
@@ -4473,6 +4668,12 @@
       gloss: ["Ambrei"]
       why: "Greek Ἀμβρεί (4 Kingdoms 8:26), transliterated by the #182 scheme: Ambrei. One person in the Greek: Γοθολία θυγάτηρ Ἀμβρεὶ βασιλέως Ἰσραήλ (4 Kingdoms 8:26)."
 
+- lemma: "ἀμβρόσιος"
+  senses:
+    - sense: ambrosial
+      gloss: ["ambrosial"]
+      why: "(LXX, supplied.) Immortal, divine, the adjective of ἀμβροσία (ἀ- + βροτός \"mortal\"), said in Greek of the food of the gods: γένος ἀμβροσίας τροφῆς, of the food from heaven (Wisdom 19:21). \"Ambrosial\" is the English word made from it."
+
 - lemma: "ἀμέθυστος"
   senses:
     - sense: amethystos
@@ -4480,6 +4681,12 @@
       plural: "amethystoi"
       gloss: ["amethystos", "amethystoi"]
       why: "The purple stone (Revelation 21:20); the third stone of the oracle's third row (Exodus 28:19; 36:19). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: amethystos, plural amethystoi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
+
+- lemma: "ἀμείδητος"
+  senses:
+    - sense: unsmiling
+      gloss: ["unsmiling"]
+      why: "(LXX, supplied.) Not smiling (ἀ- + μειδάω \"smile\"): ἀμειδήτοις κατηφῆ προσώποις (Wisdom 17:4). \"Unsmiling\" is used by no other lemma."
 
 - lemma: "Ἀμειήλ"
   senses:
@@ -4581,6 +4788,12 @@
       gloss: ["Ameramos"]
       why: "Greek Ἀμεραμώς (2 Esdras 20:5), transliterated by the #182 scheme: Ameramos."
 
+- lemma: "ἀμέριμνος"
+  senses:
+    - sense: carefree
+      gloss: ["carefree"]
+      why: "Without μέριμνα \"care\": ὁ ἀγρυπνήσας δι’ αὐτὴν ταχέως ἀμέριμνος ἔσται (Wisdom 6:15); of wisdom's spirit, ἀμέριμνον (7:23); Matthew 28:14."
+
 - lemma: "Ἀμεσουλά"
   senses:
     - sense: name
@@ -4668,6 +4881,12 @@
     - sense: reaping
       gloss: ["reaping"]
       why: "(LXX, supplied.) Reaping, the gathering of a harvest (Genesis 45:6, no plowing nor reaping). \"Reaping\" keeps it apart from θερισμός \"harvest\"."
+
+- lemma: "ἀμίαντος"
+  senses:
+    - sense: undefiled
+      gloss: ["undefiled"]
+      why: "(LXX, supplied.) Unstained, undefiled (ἀ- + μιαίνω \"defile\"): μακαρία στεῖρα ἡ ἀμίαντος (Wisdom 3:13); τῶν ἀμιάντων ἄθλων (4:2); Hebrews 7:26, 13:4. \"Undefiled\", the negative of μιαίνω \"defile\"."
 
 - lemma: "Ἀμιήλ"
   senses:
@@ -4764,11 +4983,23 @@
       gloss: ["ewe lamb", "ewe lambs"]
       why: "(LXX, supplied.) A female lamb (Genesis 21:28-30; 2 Kingdoms 12:3, the poor man's one ewe lamb)."
 
+- lemma: "ἀμνησία"
+  senses:
+    - sense: unmindfulness
+      gloss: ["unmindfulness"]
+      why: "(LXX, supplied.) Want of remembrance (ἀ- + μιμνῄσκω \"remember\"): χάριτος ἀμνησία (Wisdom 14:26). \"Unmindfulness\" because λήθη has \"forgetfulness\"."
+
 - lemma: "ἀμνήστευτος"
   senses:
     - sense: unbetrothed
       gloss: ["unbetrothed"]
       why: "(LXX, supplied.) Not promised in marriage, unbetrothed (Exodus 22:16 παρθένον ἀμνήστευτον). The negative of μνηστεύω \"betroth\" (Luke 1:27)."
+
+- lemma: "ἀμνηστία"
+  senses:
+    - sense: oblivion
+      gloss: ["oblivion"]
+      why: "(LXX, supplied.) Not remembering (μιμνῄσκω with ἀ-): τῶν συμβεβηκότων ἀμνηστίαν ἐνέβαλεν, cast in oblivion of what had happened (Wisdom 19:4). \"Oblivion\" because λήθη has \"forgetfulness\"."
 
 - lemma: "ἀμνός"
   senses:
@@ -4782,6 +5013,18 @@
       person: true
       gloss: ["Amnon"]
       why: "Greek Ἀμνών (2 Kingdoms 3:2), transliterated by the #182 scheme: Amnon."
+
+- lemma: "ἄμοιρος"
+  senses:
+    - sense: without-share
+      gloss: ["without share"]
+      why: "(LXX, supplied.) Having no part (ἀ- + μοῖρα \"portion\"), with the genitive of what one lacks: μηδεὶς ἡμῶν ἄμοιρος ἔστω τῆς ἡμετέρας ἀγερωχίας (Wisdom 2:9), \"let no one of us be without share of our haughtiness\". \"Without share\", so the genitive's \"of\" reads."
+
+- lemma: "ἀμόλυντος"
+  senses:
+    - sense: unsoiled
+      gloss: ["unsoiled"]
+      why: "(LXX, supplied.) Not stained (μολύνω \"soil\", with privative ἀ-): among the marks of wisdom's spirit, ἀμόλυντον (Wisdom 7:22)."
 
 - lemma: "Ἀμορεί"
   senses:
@@ -4835,6 +5078,12 @@
       plural: "Amorrei"
       gloss: ["Amorrei"]
       why: "(LXX, supplied.) Swete's Ἀμορρεί (Judges 10:8), an indeclinable form of the name beside the declined Ἀμορραῖος: a different form of the name, so its own lemma (#197). Greek Ἀμορρεί, transliterated by the #182 scheme: Amorrei, the same in the plural."
+
+- lemma: "ἄμορφος"
+  senses:
+    - sense: formless
+      gloss: ["formless"]
+      why: "(LXX, supplied.) Without shape (ἀ- + μορφή \"form\"): κτίσασα τὸν κόσμον ἐξ ἀμόρφου ὕλης (Wisdom 11:17). \"Formless\" keeps the link with μορφή \"form\"."
 
 - lemma: "ἄμπελος"
   senses:
@@ -4896,6 +5145,12 @@
       gloss: ["untold"]
       why: "(LXX, supplied.) Beyond telling, past counting: ἐπὶ ἀμυθήτῳ βροτῷ (Job 36:28), πηλὸς ἀμύθητος (41:30). \"Untold\": ἀναρίθμητος and ἀριθμητός are the counting words."
 
+- lemma: "ἄμυνα"
+  senses:
+    - sense: repulse
+      gloss: ["repulse"]
+      why: "(LXX, supplied.) A warding off (ἀμύνω \"ward off\"): ὁπλοποιήσει τὴν κτίσιν εἰς ἄμυναν ἐχθρῶν (Wisdom 5:17), \"will arm the creation for repulse of enemies\". \"Repulse\", the driving back, because ἀμύνομαι has \"requite\"."
+
 - lemma: "ἀμύνομαι"
   senses:
     - sense: requite
@@ -4947,6 +5202,12 @@
       verb: ["enwrap", "enwrapped", "enwrapped"]
       gloss: ["enwrap", "enwrapped", "enwraps", "enwrapping"]
       why: "(LXX, supplied.) To put clothing around (ἀμφί \"around\"), clothe (Matthew 6:30; 11:8): ὅσοι ἠμφιέσαντο οἱ υἱοὶ Ἰσραὴλ λόγους (4 Kingdoms 17:9), words wrapped up as in a garment. \"Enwrap\" keeps it apart from ἐνδύω \"clothe\" and περιβάλλω."
+
+- lemma: "ἀμφιλαφής"
+  senses:
+    - sense: wide-spreading
+      gloss: ["wide-spreading"]
+      why: "(LXX, supplied.) Spreading on both sides, thick-branched (ἀμφί + λαμβάνω): περὶ ἀμφιλαφεῖς κλάδους (Wisdom 17:18). \"Wide-spreading\" is used by no other lemma."
 
 - lemma: "ἀμφίταπος"
   senses:
@@ -5245,6 +5506,12 @@
       gloss: ["tree-vine", "tree-vines"]
       why: "(LXX, supplied.) A vine trained up a tree (ἀνά + δένδρον \"tree\"): ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς, καὶ αἱ ἀναδενδράδες αὐτῆς τὰς κέδρους τοῦ θεοῦ (Psalm 79:11), of the vine out of Egypt. \"Tree-vine\" keeps the δένδρον in it and stays apart from κλῆμα \"vine-branch\", ἕλιξ \"tendril\" and παραφυάς \"side-shoot\"."
 
+- lemma: "ἀνάδυσις"
+  senses:
+    - sense: emergence
+      gloss: ["emergence"]
+      why: "(LXX, supplied.) A coming up out of something (ἀναδύω \"come up, emerge\"): ἐκ δὲ προυφεστῶτος ὕδατος ξηρᾶς ἀνάδυσις γῆς, an emergence of dry land out of water (Wisdom 19:7)."
+
 - lemma: "ἀναζεύγνυμι"
   senses:
     - sense: break-camp
@@ -5427,6 +5694,13 @@
       gloss: ["backrest", "backrests"]
       why: "(LXX, supplied.) Something to lean back on (ἀνακλίνω), the back of a seat: ἀνάκλιτον αὐτοῦ χρυσοῦν (Song 3:10), of Solomon's litter. Unsure whether the noun or the neuter of the adjective ἀνάκλιτος; read as a noun."
 
+- lemma: "ἀνακόπτω"
+  senses:
+    - sense: beat-back
+      verb: ["beat back", "beat back", "beaten back"]
+      gloss: ["beat back", "beats back", "beating back", "beaten back"]
+      why: "(LXX, supplied.) To beat back, check, stop short (κόπτω \"strike\" with ἀνα- \"back\"): μεταξὺ στὰς ἀνέκοψε τὴν ὀργήν, standing between he beat back the wrath (Wisdom 18:23)."
+
 - lemma: "ἀνακράζω"
   senses:
     - sense: shout-out
@@ -5514,6 +5788,26 @@
       verb: ["reckon up", "reckoned up", "reckoned up"]
       gloss: ["reckon up", "reckoned up", "reckons up", "reckoning up"]
       why: "To reckon up, think over (ἀνά + λογίζομαι \"reckon\"): ἀνελογισάμην τὰ κρίματα τοῦ θεοῦ (Psalms of Solomon 8:7); Hebrews 12:3. \"Reckon up\" keeps λογίζομαι's English with a particle for ἀνά, as ἀναλαμβάνω \"take up\" does; \"consider\" and \"ponder\" are other verbs'."
+
+- lemma: "ἀναλόγως"
+  senses:
+    - sense: analogously
+      gloss: ["analogously"]
+      why: "(LXX, supplied.) In proportion, by analogy (ἀνά + λόγος): ἐκ γὰρ μεγέθους καλλονῆς κτισμάτων ἀναλόγως ὁ γενεσιουργὸς αὐτῶν θεωρεῖται (Wisdom 13:5), the maker seen by reasoning from the creatures. \"Analogously\" is the English word made from the Greek."
+
+- lemma: "ἀναλύω"
+  senses:
+    - sense: return
+      intransitive: true
+      gloss: ["return", "returned", "returns", "returning"]
+      why: "(LXX, supplied.) To loose again; intransitive, to loose from a place and so depart, come back: οὐκ ἐγνώσθη ὁ ἀναλύσας ἐξ ᾅδου (Wisdom 2:1), \"the one having returned out of hades\"; Luke 12:36 πότε ἀναλύσῃ ἐκ τῶν γάμων. \"Return\"."
+    - sense: dissolve
+      verb: ["dissolve", "dissolved", "dissolved"]
+      gloss: ["dissolve", "dissolved", "dissolves", "dissolving"]
+      why: "(LXX, supplied.) Transitive, to loose up, undo; the passive of the air closing behind an arrow: τμηθεὶς ὁ ἀὴρ εὐθέως εἰς ἑαυτὸν ἀνελύθη (Wisdom 5:12), \"the air having been cut was dissolved into itself at once\". \"Dissolve\", the loosening of what was cut."
+    - sense: loose
+      gloss: ["loose", "loosed", "looses", "loosing"]
+      why: "To unloose, set free (ἀνά + λύω \"loose\"): οὐδὲ ἀναλύει ψυχὴν παραλημφθεῖσαν (Wisdom 16:14), no human can set free a soul taken away by death. \"Loose\" follows λύω and keeps it apart from ἀπολύω \"release\"."
 
 - lemma: "ἀνάλωσις"
   senses:
@@ -5621,6 +5915,11 @@
       intransitive: true
       gloss: ["refuse", "refused", "refuses", "refusing"]
       why: "(LXX, supplied.) To throw the head back, the Greek gesture of \"no\", and so to refuse (Exodus 22:17 ἐὰν δὲ ἀνανεύων ἀνανεύσῃ, \"if but refusing he/she/it refuse\", the participle beside its own verb for emphasis, as καταλαμβάνων καταλήμψῃ, 1 Kingdoms 30:8)."
+    - sense: nod-up
+      intransitive: true
+      verb: ["nod up", "nodded up", "nodded up"]
+      gloss: ["nod up", "nodded up", "nods up", "nodding up"]
+      why: "(LXX sense.) The head moved up (ἀνά + νεύω \"nod\"), not in refusal but lifted: κατακαμπτόμενος πολλῷ δεσμῷ σιδήρου, εἰς τὸ ἀνανεῦσαί με (Odes 8:10), said by one bent down by many iron bonds, so of lifting the head. \"Nod up\" keeps νεύω \"nod\" in view; ἀναβλέπω has \"look up\"."
 
 - lemma: "Ἀνανιά"
   senses:
@@ -5660,6 +5959,12 @@
     - sense: installation
       gloss: ["installation", "installations"]
       why: "(LXX, supplied.) A leading up (ἀνά + ἄγω), the bringing forward of one into office: ἐν ἀνάξει χριστοῦ αὐτοῦ (Psalms of Solomon 18:6), at the installation of his anointed. \"Installation\" because ἀνάγω has \"lead up\" and \"bring up\" is another verb's; unsure whether the word means the anointed one's appearing or his enthronement, and \"installation\" leans to the second."
+
+- lemma: "ἀνάπαλιν"
+  senses:
+    - sense: conversely
+      gloss: ["conversely"]
+      why: "(LXX, supplied.) Back again, the other way round (ἀνά + πάλιν): φλόγες ἀνάπαλιν, flames for their part, against their nature (Wisdom 19:21)."
 
 - lemma: "ἀνάπαυμα"
   senses:
@@ -5716,6 +6021,13 @@
       gloss: ["recline", "reclined", "reclines", "reclining"]
       why: "(LXX form supplied.) To fall back, lie down, recline (Genesis 49:9 ἀναπεσὼν ἐκοιμήθης ὡς λέων; Luke 11:37; John 13:25)."
 
+- lemma: "ἀναπλάσσω"
+  senses:
+    - sense: form-up
+      verb: ["form up", "formed up", "formed up"]
+      gloss: ["form up", "formed up", "forms up", "forming up"]
+      why: "(LXX, supplied.) To form, mold up (ἀνά + πλάσσω \"form\"), in the middle with the same sense: ἐκ τοῦ αὐτοῦ πηλοῦ ἀνεπλάσατο (Wisdom 15:7), the potter shaping vessels from one clay. \"Form up\" renders the ἀνά as ἀνανεύω \"nod up\" does, beside πλάσσω \"form\"."
+
 - lemma: "ἀναπληρόω"
   senses:
     - sense: fill-up
@@ -5735,6 +6047,12 @@
       verb: ["draw breath", "drew breath", "drawn breath"]
       gloss: ["draw breath", "drew breath", "drawn breath", "draws breath", "drawing breath"]
       why: "(LXX, supplied.) To breathe again, take breath: οὐκ ἐᾷ γάρ με ἀναπνεῦσαι (Job 9:18). Draw breath, kept apart from ἐμφυσάω."
+
+- lemma: "ἀναποδισμός"
+  senses:
+    - sense: reversal
+      gloss: ["reversal"]
+      why: "(LXX, supplied.) A stepping back (ἀναποδίζω \"step back\"): οὐκ ἔστιν ἀναποδισμὸς τῆς τελευτῆς ἡμῶν (Wisdom 2:5), no going back from death. \"Reversal\"."
 
 - lemma: "ἀναποιέω"
   senses:
@@ -5939,12 +6257,24 @@
       verb: ["upset", "upset", "upset"]
       why: "To overturn: δόσις λάθριος ἀνατρέπει ὀργάς (Proverbs 21:14); Titus 1:11 ὅλους οἴκους ἀνατρέπουσιν, 2 Timothy 2:18. \"Upset\" in its old sense (turn over) keeps it apart from καταστρέφω \"overturn\" and ἀναστρέφω \"turn over\"."
 
+- lemma: "ἀνατρέφω"
+  senses:
+    - sense: nurture
+      gloss: ["nurture", "nurtured", "nurtures", "nurturing"]
+      why: "To bring up, rear (τρέφω \"feed\"): ἐν σπαργάνοις ἀνετράφην (Wisdom 7:4), of an infant; Acts 7:20-21, 22:3."
+
 - lemma: "ἀνατροπή"
   senses:
     - sense: upturning
       dative: "with"
       gloss: ["upturning", "upturnings"]
       why: "(LXX, supplied.) An overturning, upset (ἀνατρέπω): ὁ ποτίζων τὸν πλησίον αὐτοῦ ἀνατροπῇ θολερᾷ (Habakkuk 2:15), a drink stirred up to its dregs. \"Upturning\" because its verb ἀνατρέπω has \"upset\" and καταστροφή \"overturning\"."
+
+- lemma: "ἀνατυπόω"
+  senses:
+    - sense: reproduce
+      gloss: ["reproduce", "reproduced", "reproduces", "reproducing"]
+      why: "(LXX, supplied.) To shape again, model an image of (ἀνά + τύπος \"figure\"), in the middle: τὴν πόρρωθεν ὄψιν ἀνατυπωσάμενοι (Wisdom 14:17), of the king's likeness made from afar. \"Reproduce\" is used by no other lemma."
 
 - lemma: "ἀναφαίνω"
   senses:
@@ -6114,6 +6444,12 @@
       gloss: ["unroll", "unrolled", "unrolls", "unrolling"]
       why: "(LXX, supplied.) To roll up or unroll (ἀνά + εἰλέω \"roll\"); of the scroll spread out before the prophet, written front and back: ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ (Ezekiel 2:10). Kin to ἐνειλέω \"enfold\"."
 
+- lemma: "ἀνεκλιπής"
+  senses:
+    - sense: unfailing
+      gloss: ["unfailing"]
+      why: "(LXX, supplied.) Not failing (ἐκλείπω \"fail\", with privative ἀ-): ἀνεκλιπὴς γὰρ θησαυρός ἐστιν (Wisdom 7:14), πλοῦτος ἀνεκλιπής (8:18)."
+
 - lemma: "ἀνελεημόνως"
   senses:
     - sense: unmercifully
@@ -6131,6 +6467,12 @@
     - sense: hopeless
       gloss: ["hopeless"]
       why: "(LXX, supplied.) Without hope, not hoped for (ἀ- + ἐλπίς): ἔθνος ἀνέλπιστον (Isaiah 18:2)."
+
+- lemma: "ἀνελπίστως"
+  senses:
+    - sense: unexpectedly
+      gloss: ["unexpectedly"]
+      why: "(LXX, supplied.) Beyond hope or expectation (ἀ- + ἐλπίζω): ἔδωκας αὐτοῖς δαψιλὲς ὕδωρ ἀνελπίστως (Wisdom 11:7). \"Unexpectedly\": water given when none was looked for."
 
 - lemma: "ἄνεμος"
   senses:
@@ -6151,11 +6493,23 @@
       gloss: ["wind-blighted"]
       why: "(LXX, supplied.) Spoiled by wind (ἄνεμος + φθείρω), of ears of grain blasted by the east wind (Genesis 41:6-27)."
 
+- lemma: "ἀνεμπόδιστος"
+  senses:
+    - sense: unhindered
+      gloss: ["unhindered"]
+      why: "(LXX, supplied.) Not hindered, with nothing in the way (ἐμποδίζω \"hinder\", ἐν ποσί \"at the feet\"): ἐξ ἐρυθρᾶς θαλάσσης ὁδὸς ἀνεμπόδιστος (Wisdom 19:7)."
+
 - lemma: "ἀνεξέλεγκτος"
   senses:
     - sense: unreproved
       gloss: ["unreproved"]
       why: "(LXX, supplied.) Not reproved, uncorrected (ἀ- + ἐξελέγχω, the verb of ἐλέγχω \"reprove\"): παιδεία δὲ ἀνεξέλεγκτος πλανᾶται (Proverbs 10:17). Two endings, so feminine there."
+
+- lemma: "ἀνεξικακία"
+  senses:
+    - sense: forbearance
+      gloss: ["forbearance"]
+      why: "(LXX, supplied.) Patience under wrong (ἀνέχομαι \"bear with\" + κακόν): δικάσωμεν τὴν ἀνεξικακίαν αὐτοῦ (Wisdom 2:19). \"Forbearance\"."
 
 - lemma: "ἀνεξιχνίαστος"
   senses:
@@ -6359,6 +6713,9 @@
       verb: ["leave off", "left off", "left off"]
       gloss: ["leave off", "left off", "leaves off", "leaving off"]
       why: "(LXX sense, supplied.) To let up, desist from doing something, with the genitive infinitive: καὶ ἀνῆκεν τοῦ ἐξελθεῖν (1 Kingdoms 23:13), Saul gave up going out after David. \"Leave off\" (stop doing); \"spare\" and \"abandon\" would name an object. Chosen by word override."
+    - sense: slacken
+      gloss: ["slacken", "slackened", "slackens", "slackening"]
+      why: "To let go slack, relax, the opposite of ἐπιτείνω \"stretch\": ἡ γὰρ κτίσις ... ἐπιτείνεται εἰς κόλασιν ... καὶ ἀνίεται εἰς εὐεργεσίαν (Wisdom 16:24), creation tightened to punish and slackened to do good, the figure of a string. \"Slacken\", shared with χαλάω; the two do not meet in one verse."
 
 - lemma: "ἀνίπταμαι"
   senses:
@@ -6451,11 +6808,24 @@
       gloss: ["lawlessness", "lawlessnesses"]
       why: "Lawlessness, the state of being without law (ἀ- + νόμος): Genesis 19:15 ταῖς ἀνομίαις τῆς πόλεως; Matthew 7:23; 1 John 3:4. The plural, \"lawlessnesses\", is kept as the Greek has it."
 
+- lemma: "ἀνόμοιος"
+  senses:
+    - sense: unlike
+      dative: ""
+      gloss: ["unlike"]
+      why: "(LXX, supplied.) Not alike (ἀ- + ὅμοιος), with the dative of the thing compared: ἀνόμοιος τοῖς ἄλλοις ὁ βίος αὐτοῦ (Wisdom 2:15), \"his life [is] unlike the others\". \"Unlike\", which takes no \"to\" (so `dative: \"\"`)."
+
 - lemma: "ἄνομος"
   senses:
     - sense: lawless
       gloss: ["lawless"]
       why: "Without law, lawless (ἀ- + νόμος): ψυχὴ ἡ ἄνομος \"the lawless soul\" that swears rashly (Leviticus 5:4); Mark 15:28; 1 Corinthians 9:21. The adjective of ἀνομία \"lawlessness\"."
+
+- lemma: "ἀνόνητος"
+  senses:
+    - sense: profitless
+      gloss: ["profitless"]
+      why: "(LXX, supplied.) Without benefit (ἀ- + ὀνίνημι \"benefit\"): οἱ κόποι ἀνόνητοι (Wisdom 3:11). \"Profitless\" because ἀνωφελής (Wisdom 1:11) has \"unavailing\"."
 
 - lemma: "ἀνορθόω"
   senses:
@@ -6538,6 +6908,13 @@
       gloss: ["take away in turn", "took away in turn", "taken away in turn", "takes away in turn", "taking away in turn"]
       why: "(LXX, supplied.) To take away in return, remove in turn (ἀντί + ἀναιρέω): τὴν εὐχαριστίαν ... ἐκ τῶν ἀνθρώπων ἀνταναιροῦντες (Esther E:4), the ungrateful removing thanks. \"In turn\" renders the ἀντί."
 
+- lemma: "ἀντανακλάω"
+  senses:
+    - sense: bend-back
+      verb: ["bend back", "bent back", "bent back"]
+      gloss: ["bend back", "bent back", "bends back", "bending back"]
+      why: "(LXX, supplied.) To bend back again (ἀντί + ἀνά + κλάω \"break, bend\"), of an echo thrown back: ἀντανακλωμένη ἐκ κοιλότητος ὀρέων ἠχώ (Wisdom 17:19). \"Bend back\" is used by no other lemma."
+
 - lemma: "ἀντανίστημι"
   senses:
     - sense: stand-up-in-turn
@@ -6592,6 +6969,13 @@
       gloss: ["requite", "requited", "requites", "requiting"]
       why: "(LXX, supplied.) To pay back in return (ἀντί + ἀποτίνω \"make good\"): καὶ Κύριος ἀνταποτίσει αὐτῷ ἀγαθά (1 Kingdoms 24:19), Saul's wish for David. \"Requite\" keeps it apart from ἀνταποδίδωμι \"pay back\", ἀποδίδωμι \"repay\" and ἀποτίνω \"make good\"."
 
+- lemma: "ἀντερείδω"
+  senses:
+    - sense: vie
+      dative: "with"
+      gloss: ["vie", "vied", "vies", "vying"]
+      why: "(LXX, supplied.) To set oneself against, contend with (ἀντί + ἐρείδω \"press\"), in the middle with a dative: ἀντερείδεται μὲν χρυσουργοῖς καὶ ἀργυροχόοις (Wisdom 15:9), the potter competing with the goldworkers. \"Vie\" because ἀντίζηλος has \"rival\"."
+
 - lemma: "ἀντέχω"
   senses:
     - sense: cling
@@ -6599,6 +6983,14 @@
       verb: ["cling", "clung", "clung"]
       gloss: ["cling", "clung", "clings", "clinging"]
       why: "Middle, to hold on to, cling to, with the genitive: ἀνθέξεται κρίματος ἡ χείρ μου, \"my hand will cling to judgment\" (Deuteronomy 32:41); Matthew 6:24; Titus 1:9. \"Cling\" keeps it apart from ἐπιλαμβάνω \"take hold\" and κρατέω \"hold\". (LXX form supplied.)"
+
+- lemma: "ἀντηχέω"
+  senses:
+    - sense: resound-back
+      intransitive: true
+      verb: ["resound back", "resounded back", "resounded back"]
+      gloss: ["resound back", "resounded back", "resounds back", "resounding back"]
+      why: "(LXX, supplied.) To sound in answer, echo (ἠχέω \"resound\" with ἀντί): ἀντήχει δ’ ἀσύμφωνος ἐχθρῶν ἡ βοή (Wisdom 18:10). \"Resound back\" keeps ἠχέω's gloss and gives ἀντί its \"back\"."
 
 - lemma: "ἀντί"
   senses:
@@ -6748,6 +7140,14 @@
       gloss: ["opposition", "oppositions"]
       why: "(LXX, supplied.) A leading out against, hostile array, opposition: this nation alone set ἐν ἀντιπαραγωγῇ, in opposition to every man (Esther B.5). A rare word; \"opposition\" is the plain sense of the parts (ἀντί + παράγω)."
 
+- lemma: "ἀντιπαρέρχομαι"
+  senses:
+    - sense: come-alongside
+      intransitive: true
+      verb: ["come alongside", "came alongside", "come alongside"]
+      gloss: ["come alongside", "came alongside", "comes alongside", "coming alongside"]
+      why: "To come over against, come alongside (ἀντί + παρά + ἔρχομαι): τὸ ἔλεος γάρ σου ἀντιπαρῆλθεν καὶ ἰάσατο αὐτούς (Wisdom 16:10), mercy coming to meet the bitten; Luke 10:31-32. \"Come alongside\" keeps the παρά and keeps it apart from παρέρχομαι."
+
 - lemma: "ἀντιπίπτω"
   senses:
     - sense: fall-opposite
@@ -6799,6 +7199,14 @@
       gloss: ["brace up", "braced up", "braces up", "bracing up"]
       why: "(LXX, supplied.) To set a support against, prop up (ἀντί + στηρίζω \"support\"): ὅταν πέσῃ οὐ καταραχθήσεται, ὅτι Κύριος ἀντιστηρίζει χεῖρα αὐτοῦ (Psalm 36:24). \"Brace up\" keeps it apart from στηρίζω \"support\", ὑποστηρίζω \"uphold\", ἐπιστηρίζω \"lean\" and ὑπερείδω \"underprop\"; the noun ἔνδεσμος has \"brace\"."
 
+- lemma: "ἀντισχύω"
+  senses:
+    - sense: prevail-against
+      genitive: ""
+      verb: ["prevail against", "prevailed against", "prevailed against"]
+      gloss: ["prevail against", "prevailed against", "prevails against", "prevailing against"]
+      why: "(LXX, supplied.) To be strong against (ἀντί + ἰσχύω), with the genitive of what is opposed: σοφίας δὲ οὐκ ἀντισχύει κακία (Wisdom 7:30)."
+
 - lemma: "ἀντιτάσσω"
   senses:
     - sense: range-against
@@ -6820,6 +7228,13 @@
       gloss: ["draw", "drew", "drawn", "draws", "drawing"]
       why: "To draw water (Genesis 24:13, 20; John 2:8-9; 4:7, 15). Kept apart from ὑδρεύομαι \"fetch water\"."
 
+- lemma: "ἀντοφθαλμέω"
+  senses:
+    - sense: outface
+      dative: ""
+      gloss: ["outface", "outfaced", "outfaces", "outfacing"]
+      why: "(LXX, supplied.) To look in the eye, face down (ἀντί + ὀφθαλμός), with a dative: οὔτε βασιλεὺς ἢ τύραννος ἀντοφθαλμῆσαι δυνήσεταί σοι (Wisdom 12:14). \"Outface\" keeps the eye-to-eye standing against; the dative is its object."
+
 - lemma: "ἄντρον"
   senses:
     - sense: cavern
@@ -6837,6 +7252,12 @@
     - sense: barefoot
       gloss: ["barefoot"]
       why: "(LXX, supplied.) Unshod, barefoot (ἀ- + ὑποδέω \"bind under, shoe\"): David going up the ascent of the olives, αὐτὸς ἐπορεύετο ἀνυπόδετος (2 Kingdoms 15:30)."
+
+- lemma: "ἀνυπόκριτος"
+  senses:
+    - sense: unfeigned
+      gloss: ["unfeigned"]
+      why: "(LXX, supplied.) Without playacting (ἀ- + ὑποκρίνομαι \"play a part\"): περιθήσεται κόρυθα κρίσιν ἀνυπόκριτον (Wisdom 5:18); Romans 12:9, 1 Timothy 1:5. \"Unfeigned\"."
 
 - lemma: "ἀνυπομόνητος"
   senses:
@@ -6899,6 +7320,12 @@
       gloss: ["Anon"]
       why: "Greek Ἀνών (Joshua 15:50), transliterated by the #182 scheme: Anon."
 
+- lemma: "ἀνώνυμος"
+  senses:
+    - sense: nameless
+      gloss: ["nameless"]
+      why: "(LXX, supplied.) Without a name (ἀ- + ὄνομα \"name\"): ἡ γὰρ τῶν ἀνωνύμων εἰδώλων θρησκεία (Wisdom 14:27). \"Nameless\" is used by no other lemma."
+
 - lemma: "ἀνώτερος"
   senses:
     - sense: higher
@@ -6957,6 +7384,12 @@
     - sense: plea
       gloss: ["plea", "pleas"]
       why: "(LXX, supplied.) What one asks as fitting, a plea, beside αἴτημα \"request\": τί τὸ αἴτημά σου καὶ τί τὸ ἀξίωμά σου; (Esther 7:2; 5:3, 7; 7:3). \"Assessment\" would make Esther's petition a valuation. \"Plea\" is no other lemma's gloss."
+
+- lemma: "ἀξίως"
+  senses:
+    - sense: worthily
+      gloss: ["worthily"]
+      why: "Adverb of ἄξιος \"worthy\": ἐνθυμηθῆναι ἀξίως τῶν δεδομένων (Wisdom 7:15); Romans 16:2, Colossians 1:10."
 
 - lemma: "ἄξων"
   senses:
@@ -7145,6 +7578,14 @@
       gloss: ["act shamelessly", "acted shamelessly", "acts shamelessly", "acting shamelessly"]
       why: "(LXX, supplied.) To behave without shame (ἀπό + ἀναισχυντέω, ἀναίσχυντος \"shameless\"): ὄψις πόρνης ἐγένετό σοι, ἀπηναισχύντησας πρὸς πάντας (Jeremiah 3:3). The verb as \"act shamelessly\", beside ἀναιδής \"shameless\" (an adjective of another root)."
 
+- lemma: "ἀπανίστημι"
+  senses:
+    - sense: rise-away
+      intransitive: true
+      verb: ["rise away", "rose away", "risen away"]
+      gloss: ["rise away", "rose away", "risen away", "rises away", "rising away"]
+      why: "(LXX, supplied.) Middle and second aorist intransitive, to rise up and leave (ἀπό + ἀνίστημι): πνεῦμα ... ἀπαναστήσεται ἀπὸ λογισμῶν ἀσυνέτων (Wisdom 1:5). \"Rise away\", the parts of the compound."
+
 - lemma: "ἀπαντάω"
   senses:
     - sense: meet
@@ -7183,6 +7624,12 @@
     - sense: once
       gloss: ["once"]
       why: "Once, a single time (Genesis 18:32 ἔτι ἅπαξ \"yet once\", as Hebrews 12:26-27; 9:7)."
+
+- lemma: "ἀπαραίτητος"
+  senses:
+    - sense: inexorable
+      gloss: ["inexorable"]
+      why: "(LXX, supplied.) Not to be begged off, not to be averted (ἀ- + παραιτέομαι \"beg off\"): ἀπαραίτητον ἔνδειαν (Wisdom 16:4), ὄμβροις διωκόμενοι ἀπαραιτήτοις (16:16). \"Inexorable\" is used by no other lemma."
 
 - lemma: "ἀπαραλλάκτως"
   senses:
@@ -7235,6 +7682,12 @@
       gloss: ["deceive", "deceived", "deceives", "deceiving"]
       why: "(Supplied in Genesis 3:13.) To deceive (1 Timothy 2:14; Ephesians 5:6). The compound ἐξαπατάω (2 Corinthians 11:3, retelling Genesis 3:13) will need its own gloss, such as \"deceive thoroughly\", so the difference shows."
 
+- lemma: "ἀπαύγασμα"
+  senses:
+    - sense: radiance
+      gloss: ["radiance"]
+      why: "What beams out from a light (ἀπό + αὐγάζω \"shine\"): ἀπαύγασμα γάρ ἐστιν φωτὸς ἀιδίου (Wisdom 7:26); Hebrews 1:3. \"Radiance\" is also τηλαύγησις's gloss; lemmas may share a gloss (owner, #86, O1), and the two do not meet in one verse."
+
 - lemma: "ἀπαυτομολέω"
   senses:
     - sense: defect-away
@@ -7267,6 +7720,18 @@
     - sense: unpersuadable
       gloss: ["unpersuadable"]
       why: "(LXX, supplied.) Not to be persuaded (ἀ- + πείθω), and so disobedient, the adjective of ἀπειθέω \"disobey\": Moses to the people, Ἀκούσατέ μου, οἱ ἀπειθεῖς \"Hear me, the unpersuadable\" (Numbers 20:10); Luke 1:17; Romans 1:30; Titus 1:16. \"Unpersuadable\" because ἀνήκοος already has \"disobedient\"."
+
+- lemma: "ἀπεικάζω"
+  senses:
+    - sense: represent
+      gloss: ["represent", "represented", "represents", "representing"]
+      why: "(LXX, supplied.) To make a likeness of, portray (ἀπό + εἰκάζω \"liken\"): ἀπείκασεν αὐτὸ εἰκόνι ἀνθρώπου (Wisdom 13:13), the woodworker carving an image. \"Represent\"; the noun ἀπείκασμα is \"representation\"."
+
+- lemma: "ἀπείκασμα"
+  senses:
+    - sense: representation
+      gloss: ["representation", "representations"]
+      why: "(LXX, supplied.) A likeness made, a copy (ἀπεικάζω \"represent\"): ἀπεικάσματα ζῴων (Wisdom 13:10), among the works of hands called gods. \"Representation\" keeps the link with ἀπεικάζω."
 
 - lemma: "ἀπειλέω"
   senses:
@@ -7385,6 +7850,12 @@
       gloss: ["uncleansed around"]
       why: "(LXX, supplied.) Not cleansed around, the negative of περικαθαρίζω \"cleanse around\": καὶ περικαθαριεῖτε τὴν ἀκαθαρσίαν αὐτοῦ· ὁ καρπὸς αὐτοῦ τρία ἔτη ἔσται ὑμῖν ἀπερικάθαρτος (Leviticus 19:23), the fruit of new trees for three years, the verb and its negative side by side. Kept apart from ἀπερίτμητος \"uncircumcised\", which the Greek does not use here."
 
+- lemma: "ἀπερίσπαστος"
+  senses:
+    - sense: undistracted
+      gloss: ["undistracted"]
+      why: "(LXX, supplied.) Not drawn away (ἀ- + περισπάω \"draw around, distract\"): ἵνα μὴ ... ἀπερίσπαστοι γένωνται τῆς σῆς εὐεργεσίας (Wisdom 16:11). \"Undistracted\" is used by no other lemma."
+
 - lemma: "ἀπερίτμητος"
   senses:
     - sense: uncircumcised
@@ -7397,6 +7868,12 @@
       intransitive: true
       gloss: ["go away", "goes away", "going away", "went away", "gone away"]
       why: "(Supplied in Genesis 3:19.) To go away, depart. \"Go away\" keeps the ἀπο- of the compound against πορεύομαι \"go\"."
+
+- lemma: "ἀπεχθῶς"
+  senses:
+    - sense: hostilely
+      gloss: ["hostilely"]
+      why: "(LXX, supplied.) In a hostile, hateful way, the adverb of ἀπεχθής \"hated, hostile\" (ἀπέχθεια \"enmity\"): ἐπεὶ ἀπεχθῶς προσεδέχοντο τοὺς ἀλλοτρίους (Wisdom 19:15). \"Hostilely\" because μισητός has \"hateful\"."
 
 - lemma: "ἀπέχω"
   senses:
@@ -7421,6 +7898,18 @@
       gloss: ["east wind", "east winds"]
       why: "(LXX, supplied.) The wind from the sunrise (ἀπὸ ἡλίου), and so the east as a quarter: the side of the court τῷ πρὸς ἀπηλιώτην, \"toward east wind\" (Exodus 27:11; 38). Kept apart from ἀνατολή \"east\" (the rising) and from νότος \"south\", βορρᾶς \"north\", λίψ \"southwest\", θάλασσα \"sea\" (west)."
 
+- lemma: "ἀπήμαντος"
+  senses:
+    - sense: harmless
+      gloss: ["harmless"]
+      why: "(LXX, supplied.) Without πῆμα \"harm\": among the marks of wisdom's spirit, ἀπήμαντον (Wisdom 7:22). \"Harmless\" is also ἀκέραιος's gloss; lemmas may share a gloss (owner, #86, O1)."
+
+- lemma: "ἀπηνής"
+  senses:
+    - sense: ruthless
+      gloss: ["ruthless", "most ruthless"]
+      why: "(LXX, supplied.) Harsh, unkind, cruel: κτύπος ἀπηνής, ὠρυομένων ἀπηνεστάτων θηρίων φωνή (Wisdom 17:19). \"Ruthless\" because χαλεπός has \"harsh\"."
+
 - lemma: "ἄπιος"
   senses:
     - sense: pear-tree
@@ -7432,6 +7921,19 @@
     - sense: name
       gloss: ["Apis"]
       why: "Greek Ἆπις (Jeremiah 46:15), transliterated by the #182 scheme: Apis."
+
+- lemma: "ἀπιστέω"
+  senses:
+    - sense: disbelieve
+      dative: ""
+      gloss: ["disbelieve", "disbelieved", "disbelieves", "disbelieving"]
+      why: "(LXX, supplied.) Not to believe, with the dative of the one not believed (ἄπιστος): ἐμφανίζεται δὲ τοῖς μὴ ἀπιστοῦσιν αὐτῷ (Wisdom 1:2), \"to the [ones] not disbelieving him\"; Luke 24:11, Romans 3:3. \"Disbelieve\", the negative of πιστεύω \"believe\"."
+
+- lemma: "ἀπιστία"
+  senses:
+    - sense: unbelief
+      gloss: ["unbelief"]
+      why: "Want of faith, unfaithfulness (ἀ- + πίστις \"faith\"): φθορά, ἀπιστία, τάραχος (Wisdom 14:25); Mark 6:6; Romans 3:3. \"Unbelief\" because ἀσυνθεσία has \"faithlessness\"."
 
 - lemma: "ἄπιστος"
   senses:
@@ -7478,6 +7980,12 @@
       gloss: ["simply"]
       why: "Simply, sincerely, without guile: ὃς πορεύεται ἁπλῶς (Proverbs 10:9); James 1:5, God who gives to all ἁπλῶς. The adverb of ἁπλοῦς \"simple\"."
 
+- lemma: "ἄπνοος"
+  senses:
+    - sense: breathless
+      gloss: ["breathless"]
+      why: "(LXX, supplied.) Without breath (ἀ- + πνέω \"breathe\"): νεκρᾶς εἰκόνος εἶδος ἄπνουν (Wisdom 15:5). \"Breathless\" is used by no other lemma."
+
 - lemma: "ἀπό"
   senses:
     - sense: from
@@ -7516,6 +8024,12 @@
       verb: ["look attentively", "looked attentively", "looked attentively"]
       gloss: ["look attentively", "looked attentively", "looks attentively", "looking attentively"]
       why: "(LXX sense.) To look off from all else at one thing, to give it one's attention: ὕστερον ἐγὼ μετενόησα, ἀπέβλεψα τοῦ ἐκλέξασθαι παιδείαν (Proverbs 24:32), where \"looked away\" would read as turning from it. \"Look attentively\" because εἰσβλέπω has \"look intently\" and ἐπιβλέπω \"gaze\". Chosen by the form row ἀπέβλεψα."
+
+- lemma: "ἀπόβλημα"
+  senses:
+    - sense: castoff
+      gloss: ["castoff", "castoffs"]
+      why: "(LXX, supplied.) What is thrown away (ἀποβάλλω \"cast off\"): τὰ δὲ ἀποβλήματα τῆς ἐργασίας (Wisdom 13:12), the leftover wood of the work. \"Castoff\" keeps the root of casting away."
 
 - lemma: "ἀπογαλακτίζω"
   senses:
@@ -7994,6 +8508,12 @@
       gloss: ["defense", "defenses"]
       why: "(LXX, supplied.) A plea made in defense, the noun of ἀπολογέομαι \"make defense\": ὅτι πρὸς σὲ ἀπεκάλυψα τὰ ἀπολογήματά μου (Jeremiah 20:12). \"Plea\" is ἀξίωμα's."
 
+- lemma: "ἀπολογία"
+  senses:
+    - sense: defense
+      gloss: ["defense", "defenses"]
+      why: "A speech made in one's defense (ἀπολογέομαι): οἱ διδαχθέντες αὐτὰ εὑρήσουσιν ἀπολογίαν (Wisdom 6:10); Acts 22:1, 1 Peter 3:15. \"Defense\" is also ἀπολόγημα's gloss; lemmas may share a gloss (owner, #86, O1)."
+
 - lemma: "ἀπόλοιπος"
   senses:
     - sense: remainder
@@ -8208,6 +8728,12 @@
       verb: ["throw away", "threw away", "thrown away"]
       gloss: ["throw away", "threw away", "thrown away", "throws away", "throwing away"]
       why: "To throw off, throw away (Exodus 22:31 τῷ κυνὶ ἀπορίψατε αὐτό, Swete's spelling with one ρ; Acts 27:43, of those who threw themselves overboard). Kept apart from ῥίπτω, the simple verb."
+
+- lemma: "ἀπόρροια"
+  senses:
+    - sense: emanation
+      gloss: ["emanation", "emanations"]
+      why: "(LXX, supplied.) A flowing off (ἀπό + ῥέω \"flow\"): wisdom is ἀπόρροια τῆς τοῦ παντοκράτορος δόξης (Wisdom 7:25). \"Emanation\", not \"outflow\", which is ἔκρυσις's gloss."
 
 - lemma: "ἀποσάσσω"
   senses:
@@ -8488,6 +9014,18 @@
       gloss: ["make good", "made good", "makes good", "making good"]
       why: "To pay what is owed, make good a loss (Genesis 31:39 ἐγὼ ἀπετίννυον ἀπ’ ἐμαυτοῦ, from the -νυμι form ἀποτιννύω; Philemon 19 ἐγὼ ἀποτίσω). \"Make good\" because \"repay\" is ἀποδίδωμι's and \"pay back\" ἀνταποδίδωμι's."
 
+- lemma: "ἀπότομος"
+  senses:
+    - sense: severe
+      gloss: ["severe"]
+      why: "(LXX, supplied.) Cut off sheer (ἀποτέμνω \"cut off\"), and so harsh, unsparing: ὀξυνεῖ δὲ ἀπότομον ὀργὴν εἰς ῥομφαίαν (Wisdom 5:20). \"Severe\"."
+
+- lemma: "ἀποτόμως"
+  senses:
+    - sense: severely
+      gloss: ["severely"]
+      why: "(LXX, supplied.) The adverb of ἀπότομος \"severe\": ποταμοὶ δὲ συνκλύσουσιν ἀποτόμως (Wisdom 5:22); 2 Corinthians 13:10, Titus 1:13. \"Severely\"."
+
 - lemma: "ἀποτρέχω"
   senses:
     - sense: run-off
@@ -8603,6 +9141,12 @@
       verb: ["part off", "parted off", "parted off"]
       gloss: ["part off", "parted off", "parts off", "parting off"]
       why: "To separate off, part from (ἀπό + χωρίζω \"detach\"; Acts 15:39, Paul and Barnabas parted; Revelation 6:14): the bull of the sin offering κατακαυθήσεται ἐν τῷ ἀποκεχωρισμένῳ τοῦ οἴκου (Ezekiel 43:21), in the parted-off [place] of the house. \"Part off\" because χωρίζω has \"detach\", διαχωρίζω \"separate\" and ἀφορίζω \"set apart\". (LXX form supplied.)"
+
+- lemma: "ἀπροσδόκητος"
+  senses:
+    - sense: unawaited
+      gloss: ["unawaited"]
+      why: "(LXX, supplied.) Not looked for (ἀ- + προσδοκάω \"look for\"): αἰφνίδιος γὰρ αὐτοῖς καὶ ἀπροσδόκητος φόβος ἐπῆλθεν (Wisdom 17:15). \"Unawaited\" renders the προσδοκάω and keeps it apart from παράδοξος \"unexpected\" and ἀδόκητος \"unlooked-for\"."
 
 - lemma: "Ἁπταλείμ"
   senses:
@@ -9004,6 +9548,13 @@
       gloss: ["silver"]
       why: "Made of silver (Exodus 20:23; Acts 19:24)."
 
+- lemma: "ἀργυροχόος"
+  senses:
+    - sense: silver-caster
+      person: true
+      gloss: ["silver-caster", "silver-casters"]
+      why: "(LXX, supplied.) One who pours silver, a silversmith (ἄργυρος + χέω \"pour\"): χρυσουργοῖς καὶ ἀργυροχόοις (Wisdom 15:9). \"Silver-caster\" renders both halves and keeps it apart from ἀργυροκόπος \"silversmith\"."
+
 - lemma: "ἀργυρώνητος"
   senses:
     - sense: bought-with-silver
@@ -9350,6 +9901,12 @@
     - sense: harmony
       gloss: ["harmony", "harmonies"]
       why: "(LXX sense, supplied.) In music, a fitting together of notes, a tuned melody: καὶ φωνὴν ἁρμονίας ἀνεκρούοντο (Ezekiel 23:42), at the sisters' feast. Chosen by word override."
+
+- lemma: "ἁρμόνιος"
+  senses:
+    - sense: harmonious
+      gloss: ["harmonious"]
+      why: "(LXX, supplied.) Fitted together, suited (ἁρμονία \"joining\"): πρὸς πᾶσαν ἁρμόνιον γεῦσιν (Wisdom 16:20), the manna suited to every taste. \"Harmonious\" is used by no other lemma."
 
 - lemma: "Ἀρνά"
   senses:
@@ -10338,6 +10895,12 @@
       gloss: ["Aseir"]
       why: "Greek Ἀσείρ (Exodus 6:24), transliterated by the #182 scheme: Aseir. One person in the Greek: Θάαθ υἱοῦ Ἀσεὶρ υἱοῦ Ἀβιασὰρ (1 Chronicles 6:37)."
 
+- lemma: "ἀσέλγεια"
+  senses:
+    - sense: licentiousness
+      gloss: ["licentiousness"]
+      why: "Unbridled conduct, wantonness: μοιχεία καὶ ἀσέλγεια (Wisdom 14:26); Mark 7:22; Galatians 5:19. \"Licentiousness\" is used by no other lemma."
+
 - lemma: "Ἀσελδώ"
   senses:
     - sense: name
@@ -10522,6 +11085,12 @@
       gloss: ["Astherou"]
       why: "Greek Ἀσθηρού (2 Esdras 4:6), transliterated by the #182 scheme: Astherou."
 
+- lemma: "ἆσθμα"
+  senses:
+    - sense: panting
+      gloss: ["panting", "pantings"]
+      why: "(LXX, supplied.) Hard breathing, a panting breath: πυρπνόον φυσῶντας ἆσθμα (Wisdom 11:18), beasts blowing fire-breathing breath. \"Panting\" keeps it apart from πνοή and πνεῦμα."
+
 - lemma: "Ἀσιά"
   senses:
     - sense: name
@@ -10534,6 +11103,12 @@
     - sense: hasida
       gloss: ["hasida"]
       why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: πτέρυξ τερπομένων, ἐὰν συλλάβῃ ἁσιδὰ καὶ νεσσά (Job 39:13), in the passage on birds, beside νεσσά. The Greek does not translate it, so the English transliterates it by the #182 scheme: hasida. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
+- lemma: "ἀσίδηρος"
+  senses:
+    - sense: ironless
+      gloss: ["ironless"]
+      why: "(LXX, supplied.) Without iron (ἀ- + σίδηρος \"iron\"): εἰς τὴν ἀσίδηρον εἱρκτήν (Wisdom 17:16), the darkness as a jail with no iron bars. \"Ironless\" renders both halves."
 
 - lemma: "Ἁσιήλ"
   senses:
@@ -10830,6 +11405,12 @@
       gloss: ["comely"]
       why: "Of the town, refined, and so well-formed, comely, of a child (Exodus 2:2 ἰδόντες δὲ αὐτὸ ἀστεῖον; quoted in Acts 7:20 ἀστεῖος τῷ θεῷ and Hebrews 11:23). \"Comely\" keeps it apart from καλός \"fair\" and ὡραῖος \"beautiful\"."
 
+- lemma: "ἄστεκτος"
+  senses:
+    - sense: unbearable
+      gloss: ["unbearable"]
+      why: "(LXX, supplied.) Not to be borne (ἀ- + στέγω \"bear up, endure\"): ὅτι ἄστεκτος ἡ μεγαλοπρεπία τῆς δόξης σου (Odes 8:5), beside ἀνυπόστατος \"irresistible\". \"Unbearable\" is used by no other lemma."
+
 - lemma: "ἀστήρ"
   senses:
     - sense: star
@@ -11110,6 +11691,12 @@
       gloss: ["Hatamei"]
       why: "Greek Ἁταμεί (1 Chronicles 4:19), transliterated by the #182 scheme: Hatamei."
 
+- lemma: "ἀταξία"
+  senses:
+    - sense: disarray
+      gloss: ["disarray"]
+      why: "(LXX, supplied.) Want of order (ἀ- + τάξις \"order\"): γάμων ἀταξία (Wisdom 14:26). \"Disarray\" because ἀκαταστασία has \"disorder\"."
+
 - lemma: "ἀτάρ"
   senses:
     - sense: however
@@ -11194,6 +11781,25 @@
       gloss: ["bereave", "bereaved", "bereaves", "bereaving"]
       why: "(LXX, supplied.) To make childless, bereave; passive, to be bereaved of children (Genesis 27:45 μή ποτε ἀτεκνωθῶ ἀπὸ τῶν δύο ὑμῶν). From ἄτεκνος \"childless\" (Luke 20:28)."
 
+- lemma: "ἀτέλεστος"
+  senses:
+    - sense: unfinished
+      gloss: ["unfinished"]
+      why: "(LXX, supplied.) Not brought to an end (ἀ- + τελέω): τέκνα δὲ μοιχῶν ἀτέλεστα ἔσται (Wisdom 3:16); περικλασθήσονται κλῶνες ἀτέλεστοι (4:5), branches broken off before their growth is done. \"Unfinished\"."
+
+- lemma: "ἀτελής"
+  senses:
+    - sense: unfinished
+      gloss: ["unfinished"]
+      why: "(LXX, supplied.) Not brought to its end (ἀ- + τέλος): ἀτελέσιν ὥραις καρποφοροῦντα φυτά (Wisdom 10:7), plants bearing fruit that never ripens. \"Unfinished\" keeps the link with τέλος \"end\"."
+
+- lemma: "ἀτενίζω"
+  senses:
+    - sense: look-intently
+      verb: ["look intently", "looked intently", "looked intently"]
+      gloss: ["look intently", "looked intently", "looks intently", "looking intently"]
+      why: "To fix the eyes on, look intently (ἀτενής \"strained, intent\"): οὐκ εἰμὶ ἄξιος ἀτενίσαι καὶ ἰδεῖν τὸ ὕψος τοῦ οὐρανοῦ (Odes 8:9), beside ἰδεῖν \"see\"; Luke 4:20; Acts 1:10; 3:4. \"Look intently\" because ἐπιβλέπω has \"gaze\" and κατεμβλέπω \"stare at\"."
+
 - lemma: "Ἀτήρ"
   senses:
     - sense: name
@@ -11213,6 +11819,12 @@
     - sense: dishonor
       gloss: ["dishonor", "dishonored", "dishonors", "dishonoring"]
       why: "To dishonor, treat with contempt (Genesis 16:4-5, Sarai slighted in Hagar's eyes; Romans 1:24; James 2:6)."
+
+- lemma: "ἀτίμητος"
+  senses:
+    - sense: priceless
+      gloss: ["priceless"]
+      why: "(LXX, supplied.) Beyond any τιμή \"price\": οὐδὲ ὡμοίωσα αὐτῇ λίθον ἀτίμητον (Wisdom 7:9)."
 
 - lemma: "ἀτιμία"
   senses:
@@ -11364,6 +11976,13 @@
     - sense: self-willed
       gloss: ["self-willed"]
       why: "(LXX form supplied.) Self-pleasing, stubborn, arrogant (Genesis 49:3, 7, of Reuben and of the fury of Simeon and Levi; Titus 1:7; 2 Peter 2:10)."
+
+- lemma: "αὐθέντης"
+  senses:
+    - sense: perpetrator
+      person: true
+      gloss: ["perpetrator", "perpetrators"]
+      why: "(LXX, supplied.) One who does a deed with his own hand, above all a killing (αὐτός + the root of ἀνύω \"accomplish\"): αὐθέντας γονεῖς ψυχῶν ἀβοηθήτων (Wisdom 12:6), parents who killed helpless souls. \"Perpetrator\" keeps the doer of the deed without naming the deed."
 
 - lemma: "αὐθημερινός"
   senses:
@@ -11561,6 +12180,12 @@
       gloss: ["same"]
       why: "Identifying, with the article: ὁ αὐτός \"the same\" (Hebrews 13:8); ἐπὶ τὸ αὐτό \"upon the same [place]\", together (Genesis 29:2, the flocks at the well; Acts 2:1). Chosen by word override."
 
+- lemma: "αὐτοσχεδίως"
+  senses:
+    - sense: haphazardly
+      gloss: ["haphazardly"]
+      why: "(LXX, supplied.) Offhand, as it happens (αὐτοσχέδιος \"improvised\"): ὅτι αὐτοσχεδίως ἐγενήθημεν (Wisdom 2:2), the ungodly saying they came to be by chance. \"Haphazardly\"."
+
 - lemma: "αὐτοῦ"
   senses:
     - sense: right-here
@@ -11690,6 +12315,12 @@
       gloss: ["Apharpha"]
       why: "Greek Ἀφαρφά (4 Kingdoms 5:12), transliterated by the #182 scheme: Apharpha."
 
+- lemma: "ἀφεγγής"
+  senses:
+    - sense: lightless
+      gloss: ["lightless"]
+      why: "(LXX, supplied.) Without light (ἀ- + φέγγος \"light\"): ἀφεγγεῖ λήθης παρακαλύμματι (Wisdom 17:3). \"Lightless\" is used by no other lemma."
+
 - lemma: "ἄφεδρος"
   senses:
     - sense: menstruation
@@ -11757,6 +12388,24 @@
       genitive: ""
       gloss: ["head", "headed", "heads", "heading"]
       why: "(LXX, supplied.) To lead, be at the head of, with the genitive of those led (Exodus 11:8 πᾶς ὁ λαός σου οὗ σὺ ἀφηγῇ, \"all your people which you head\"). The verb \"head\" keeps it apart from ἡγέομαι and ὁδηγέω; it shares its spelling with the noun κεφαλή \"head\", a different part of speech."
+
+- lemma: "ἀφθαρσία"
+  senses:
+    - sense: incorruption
+      gloss: ["incorruption"]
+      why: "(LXX, supplied.) The state of not perishing (ἄφθαρτος, φθορά \"corruption\"): ὁ θεὸς ἔκτισεν τὸν ἄνθρωπον ἐπ’ ἀφθαρσίᾳ (Wisdom 2:23); 1 Corinthians 15:42, 53-54. \"Incorruption\", against φθορά \"corruption\"."
+
+- lemma: "ἄφθαρτος"
+  senses:
+    - sense: incorruptible
+      gloss: ["incorruptible"]
+      why: "Not liable to decay, φθαρτός \"corruptible\" with ἀ-: τὸ ἄφθαρτον νόμου φῶς (Wisdom 18:4); Romans 1:23; 1 Corinthians 15:52; 1 Peter 1:4."
+
+- lemma: "ἀφθόνως"
+  senses:
+    - sense: ungrudgingly
+      gloss: ["ungrudgingly"]
+      why: "(LXX, supplied.) Without φθόνος \"envy, grudging\": ἀφθόνως τε μεταδίδωμι (Wisdom 7:13), of wisdom shared freely."
 
 - lemma: "ἄφθορος"
   senses:
@@ -11995,12 +12644,25 @@
       gloss: ["Hachamei"]
       why: "Greek Ἁχαμεί (1 Chronicles 27:32), transliterated by the #182 scheme: Hachamei."
 
+- lemma: "ἀχανής"
+  senses:
+    - sense: yawning
+      gloss: ["yawning"]
+      why: "(LXX, supplied.) Gaping wide, vast (χαίνω \"gape\"): ἀχανεῖ περιβληθέντες σκότει, wrapped in yawning darkness (Wisdom 19:17). \"Yawning\" because χάσκω has \"gape\"."
+
 - lemma: "Ἀχάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Achar"]
       why: "Greek Ἀχάρ (Joshua 7:1), transliterated by the #182 scheme: Achar."
+
+- lemma: "ἀχάριστος"
+  senses:
+    - sense: ungrateful
+      person: true
+      gloss: ["ungrateful"]
+      why: "Without thanks, ungrateful (ἀ- + χάρις): ἀχαρίστου γὰρ ἐλπίς (Wisdom 16:29), of the ungrateful one; Luke 6:35; 2 Timothy 3:2. \"Ungrateful\" is used by no other lemma."
 
 - lemma: "Ἀχάς"
   senses:
@@ -12383,6 +13045,18 @@
       place: true
       gloss: ["Achor"]
       why: "Greek Ἀχώρ (Joshua 7:24), transliterated by the #182 scheme: Achor. A place in the Greek: τῆς φάραγγος Ἀχώρ καὶ καταβαίνει (Joshua 15:7)."
+
+- lemma: "ἀψευδής"
+  senses:
+    - sense: unlying
+      gloss: ["unlying"]
+      why: "Without ψεῦδος \"lie\": ἔδωκεν τῶν ὄντων γνῶσιν ἀψευδῆ (Wisdom 7:17); Titus 1:2, of God. \"Unlying\" keeps the privative form and stays apart from ἀληθής \"true\"."
+
+- lemma: "ἄψυχος"
+  senses:
+    - sense: soulless
+      gloss: ["soulless"]
+      why: "Without soul, lifeless (ἀ- + ψυχή): προσευχόμενος οὐκ αἰσχύνεται τῷ ἀψύχῳ προσλαλῶν (Wisdom 13:17), of the idol; 1 Corinthians 14:7 τὰ ἄψυχα φωνὴν διδόντα. \"Soulless\" keeps the link with ψυχή \"soul\"."
 
 - lemma: "Ἄωδ"
   senses:

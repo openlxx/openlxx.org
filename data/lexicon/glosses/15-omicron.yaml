@@ -92,6 +92,12 @@
       gloss: ["guide", "guides"]
       why: "A leader of the way, guide (ὁδός + ἄγω; Matthew 15:14; 23:16; Acts 1:16): οἱ ὁδηγοὶ ἀναβαίνοντες μετ’ ἐμοῦ (2 Esdras 8:1). Shares \"guide\" with its verb ὁδηγέω, as φυτόν \"plant\" with φυτεύω: English uses one word for the guide and guiding."
 
+- lemma: "ὁδοιπορία"
+  senses:
+    - sense: wayfaring
+      gloss: ["wayfaring", "wayfarings"]
+      why: "Journeying, travel (ὁδός + πορεία): ὁδηγὸν μὲν ἀγνώστου ὁδοιπορίας (Wisdom 18:3), παράδοξον ὁδοιπορίαν (19:5); John 4:6; 2 Corinthians 11:26. \"Wayfaring\" keeps it apart from ὁδός \"way\"."
+
 - lemma: "ὁδοιπόρος"
   senses:
     - sense: traveler
@@ -329,6 +335,12 @@
       gloss: ["Ozonias"]
       why: "Greek Ὀζονίας (4 Kingdoms 25:23), transliterated by the #182 scheme: Ozonias."
 
+- lemma: "ὄζος"
+  senses:
+    - sense: knot
+      gloss: ["knot", "knots"]
+      why: "(LXX, supplied.) A knot or knob in wood, where a branch grew: ξύλον σκολιὸν καὶ ὄζοις συμπεφυκός (Wisdom 13:13). \"Knot\"."
+
 - lemma: "Ὀζούζ"
   senses:
     - sense: name
@@ -444,6 +456,13 @@
     - sense: inhabited
       gloss: ["inhabited"]
       why: "(LXX, supplied.) Inhabited, fit for dwelling: οἰκίαν οἰκητὴν ἐν πόλει τετειχισμένῃ (Leviticus 25:29), an inhabited house in a walled city. The verbal adjective of οἰκέω \"dwell\"."
+
+- lemma: "οἰκήτωρ"
+  senses:
+    - sense: dweller
+      person: true
+      gloss: ["dweller", "dwellers"]
+      why: "(LXX, supplied.) One who lives in a place (οἰκέω \"dwell\"): τοὺς παλαιοὺς οἰκήτορας τῆς ἁγίας σου γῆς (Wisdom 12:3). \"Dweller\" keeps the link with οἰκέω and stays apart from κάτοικος \"inhabitant\"."
 
 - lemma: "οἰκία"
   senses:
@@ -792,6 +811,12 @@
       gloss: ["fewness"]
       why: "(LXX, supplied.) Smallness of number, fewness (ὀλίγος \"few\"): τὴν ὀλιγότητα τῶν ἡμερῶν μου ἀνάγγειλόν μοι (Psalm 101:24)."
 
+- lemma: "ὀλιγοχρόνιος"
+  senses:
+    - sense: short-lived
+      gloss: ["short-lived"]
+      why: "(LXX, supplied.) Of short time (ὀλίγος + χρόνος): ἄνθρωπος ἀσθενὴς καὶ ὀλιγοχρόνιος (Wisdom 9:5). It shares \"short-lived\" with ὀλιγόβιος, as lemmas may (owner, #86, O1)."
+
 - lemma: "ὀλιγοψυχέω"
   senses:
     - sense: be-fainthearted
@@ -1078,6 +1103,12 @@
       gloss: ["with one accord"]
       why: "With one mind, with one accord, all together (Exodus 19:8, the whole people answered ὁμοθυμαδόν; Acts 1:14; 2:46; Romans 15:6). Kept apart from ἅμα \"together\". (LXX form supplied.)"
 
+- lemma: "ὁμοιοπαθής"
+  senses:
+    - sense: like-suffering
+      gloss: ["like-suffering"]
+      why: "Having the same experiences, subject to the same (ὅμοιος + πάθος): ἐπὶ τὴν ὁμοιοπαθῆ κατέπεσον γῆν (Wisdom 7:3); Acts 14:15, James 5:17."
+
 - lemma: "ὅμοιος"
   senses:
     - sense: like
@@ -1215,6 +1246,12 @@
       gloss: ["unripe grape", "unripe grapes"]
       why: "(LXX, supplied.) A sour, unripe grape: ὥσπερ ὄμφαξ ὀδοῦσι βλαβερὸν (Proverbs 10:26)."
 
+- lemma: "ὅμως"
+  senses:
+    - sense: nevertheless
+      gloss: ["nevertheless"]
+      why: "All the same, yet: ἀλλ’ ὅμως ἐπὶ τούτοις ἐστὶν μέμψις ὀλίγη (Wisdom 13:6); John 12:42, 1 Corinthians 14:7. \"Nevertheless\" keeps it apart from πλήν and ἀλλά."
+
 - lemma: "ὄναγρος"
   senses:
     - sense: wild-ass
@@ -1245,6 +1282,12 @@
     - sense: reproach
       gloss: ["reproach", "reproaches"]
       why: "Reproach, disgrace (Genesis 30:23, Rachel: Ἀφεῖλεν ὁ θεός μου τὸ ὄνειδος; 34:14; Luke 1:25, Elizabeth's same words)."
+
+- lemma: "ὄνειρος"
+  senses:
+    - sense: dream
+      gloss: ["dream", "dreams"]
+      why: "(LXX, supplied.) A dream: φαντασίαι μὲν ὀνείρων (Wisdom 18:17), οἱ γὰρ ὄνειροι θορυβήσαντες αὐτούς (18:19). Shares \"dream\" with ἐνύπνιον (lemmas may share a gloss, owner 2026-12-05, #86, O1); they do not meet in one verse."
 
 - lemma: "ὄνησις"
   senses:
@@ -1483,6 +1526,12 @@
       gloss: ["weapon", "weapons"]
       why: "A tool, and in the plural arms, weapons (1 Kingdoms 17:7 ὁ αἴρων τὰ ὅπλα αὐτοῦ, Goliath's armor-bearer; John 18:3; Romans 6:13; 13:12 τὰ ὅπλα τοῦ φωτός; 2 Corinthians 10:4). (LXX form supplied.)"
 
+- lemma: "ὁπλοποιέω"
+  senses:
+    - sense: arm
+      gloss: ["arm", "armed", "arms", "arming"]
+      why: "(LXX, supplied.) To make into weapons (ὅπλον + ποιέω): ὁπλοποιήσει τὴν κτίσιν εἰς ἄμυναν ἐχθρῶν (Wisdom 5:17), \"will arm the creation\". \"Arm\"."
+
 - lemma: "ὁπλοφόρος"
   senses:
     - sense: weapon-bearer
@@ -1649,6 +1698,12 @@
     - sense: hill-country
       gloss: ["hill country"]
       why: "Mountainous; ἡ ὀρεινή (γῆ), the hill country (Genesis 14:10, the ones left fled into the hill country; Luke 1:39, 65). Swete spells it ὀρινή."
+
+- lemma: "ὄρεξις"
+  senses:
+    - sense: appetite
+      gloss: ["appetite", "appetites"]
+      why: "A reaching out, a desire (ὀρέγω \"reach\"): ὄρεξις πορισμῶν (Wisdom 14:2), εἰς ἐπιθυμίαν ὀρέξεως (16:2), τὴν ἀναγκαίαν ὄρεξιν (16:3); Romans 1:27. \"Appetite\" because ἐπιθυμία, beside it in 16:2, has \"desire\"."
 
 - lemma: "Ὀρέχ"
   senses:
@@ -1885,6 +1940,12 @@
     - sense: limit
       gloss: ["limit", "limits"]
       why: "(LXX, supplied.) A boundary, limit; of time, a set term (Exodus 9:5 ἔδωκεν ὁ θεὸς ὅρον λέγων Ἐν τῇ αὔριον, God setting the time of the plague). Not ὄρος \"mountain\"; ὅριον is \"border\"."
+
+- lemma: "ὄροφος"
+  senses:
+    - sense: ceiling
+      gloss: ["ceiling", "ceilings"]
+      why: "(LXX, supplied.) The roof of a house, seen from within: κατακλεισθέντες ὀρόφοις (Wisdom 17:2), shut in under roofs. \"Ceiling\" because στέγη has \"roof\"; ὀρόφωμα shares it, a word of the same make, and they do not meet in one verse."
 
 - lemma: "ὀρόφωμα"
   senses:

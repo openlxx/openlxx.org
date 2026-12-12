@@ -704,6 +704,12 @@
       gloss: ["divine"]
       why: "Of God, divine (Exodus 31:3 and 35:31 πνεῦμα θεῖον σοφίας, filling Bezalel; 2 Peter 1:3-4 τῆς θείας δυνάμεως, θείας φύσεως; Acts 17:29 τὸ θεῖον). Its neuter θεῖον is spelled like θεῖον \"sulfur\": choose this lemma by word override where the adjective is meant. (LXX form supplied.)"
 
+- lemma: "θειότης"
+  senses:
+    - sense: divinity
+      gloss: ["divinity"]
+      why: "The being divine, divine nature (θεῖος \"divine\"): τὸν τῆς θειότητος νόμον (Wisdom 18:9); Romans 1:20."
+
 - lemma: "Θειράς"
   senses:
     - sense: name
@@ -853,6 +859,12 @@
       gloss: ["Thema"]
       why: "Greek Θέμα (2 Esdras 2:53), transliterated by the #182 scheme: Thema."
 
+- lemma: "Θεμάν"
+  senses:
+    - sense: name
+      gloss: ["Theman"]
+      why: "Greek Θεμάν (Odes 6:3, ὁ θεὸς ἐκ Θεμὰν ἥξει), transliterated by the #182 scheme: Theman. Swete prints ε here, not the αι of Θαιμάν, so it is its own lemma, as Θεμανός is beside Θαιμανός."
+
 - lemma: "Θεμανός"
   senses:
     - sense: name
@@ -909,6 +921,13 @@
     - sense: pious
       gloss: ["pious"]
       why: "Revering God, pious (Exodus 18:21, ἄνδρας δυνατούς, θεοσεβεῖς, the judges Jethro advises; John 9:31). \"Pious\", the adjective of θεοσέβεια \"piety\", for the same reason: the gloss does not name God, whom the Greek names only inside the compound."
+
+- lemma: "θεοτόκος"
+  senses:
+    - sense: god-bearer
+      person: true
+      gloss: ["God-bearer", "God-bearers"]
+      why: "(LXX, supplied.) She who bears God (θεός + τίκτω \"bear\"), a title of Maria in the heading Προσευχὴ Μαρίας τῆς θεοτόκου (Odes 11:1). \"God-bearer\" renders both halves of the compound as they stand: θεός is \"God\" and τόκος the bearing."
 
 - lemma: "Θερά"
   senses:
@@ -1056,6 +1075,12 @@
     - sense: hot
       gloss: ["hot"]
       why: "(LXX, supplied.) Warm, hot: the Gibeonites' loaves, θερμοὺς ἐφωδιάσθημεν αὐτούς, \"hot we were supplied [with] them\" on the day they set out (Joshua 9:12). Cf. θέρμη \"heat\" (Acts 28:3)."
+
+- lemma: "θερμότης"
+  senses:
+    - sense: heat
+      gloss: ["heat"]
+      why: "(LXX, supplied.) Hotness (θερμός \"hot\"): ὁμίχλη ... ὑπὸ θερμότητος αὐτοῦ βαρυνθεῖσα (Wisdom 2:4), mist weighed down by the sun's heat. \"Heat\" because θέρμη has \"warmth\"."
 
 - lemma: "θέρος"
   senses:
@@ -1309,6 +1334,9 @@
     - sense: afflict
       gloss: ["afflict", "afflicted", "afflicts", "afflicting"]
       why: "To press, squeeze, and so afflict, oppress (Exodus 3:9, the oppression with which the Egyptians afflict them; 2 Corinthians 4:8; 2 Thessalonians 1:6). The verb of θλῖψις \"affliction\". (LXX form supplied.)"
+    - sense: squeeze
+      gloss: ["squeeze", "squeezed", "squeezes", "squeezing"]
+      why: "To press, squeeze a material with the hands: κεραμεὺς ἁπαλὴν γῆν θλίβων (Wisdom 15:7), the potter working soft clay. \"Squeeze\", shared with ἀποθλίβω, a word of the same root; they do not meet in one verse. Chosen by override where nothing is afflicted."
 
 - lemma: "θλιμμός"
   senses:
@@ -1372,6 +1400,12 @@
     - sense: name
       gloss: ["Thoedomor"]
       why: "Greek Θοεδομόρ (2 Chronicles 8:4), transliterated by the #182 scheme: Thoedomor."
+
+- lemma: "θοίνη"
+  senses:
+    - sense: repast
+      gloss: ["repast", "repasts"]
+      why: "(LXX, supplied.) A feast, a meal: σπλαγχνοφάγων ἀνθρωπίνων σαρκῶν θοῖναν καὶ αἵματος (Wisdom 12:5). \"Repast\" keeps it apart from ἑορτή \"feast\" and συμπόσιον \"banquet\"."
 
 - lemma: "Θόκε"
   senses:
@@ -1446,6 +1480,10 @@
       verb: ["be in uproar", "was in uproar", "been in uproar"]
       gloss: ["be in uproar", "is in uproar", "are in uproar", "was in uproar", "were in uproar", "been in uproar", "being in uproar"]
       why: "To make a din; middle and passive, to be thrown into confusion, be in uproar (θόρυβος \"uproar\"): the crowd θορυβούμενον at Jairus's house (Matthew 9:23; Mark 5:39; Acts 20:10 μὴ θορυβεῖσθε); Judges 3:26 Ehud escaped ἕως ἐθορυβοῦντο, while Eglon's servants were in confusion. The active \"set in uproar\" (Acts 17:5) will be its own sense. (LXX form supplied.)"
+    - sense: set-in-uproar
+      verb: ["set in uproar", "set in uproar", "set in uproar"]
+      gloss: ["set in uproar", "sets in uproar", "setting in uproar"]
+      why: "The active, transitive: to throw others into confusion: οἱ γὰρ ὄνειροι θορυβήσαντες αὐτούς (Wisdom 18:19); Acts 17:5 ἐθορύβουν τὴν πόλιν. Chosen by override."
 
 - lemma: "θόρυβος"
   senses:
@@ -1554,6 +1592,18 @@
       gloss: ["dirge", "dirges"]
       why: "(LXX, supplied.) A song of lament for the dead, dirge (θρηνέω \"wail\"): ἐθρήνησεν Δαυεὶδ τὸν θρῆνον τοῦτον ἐπὶ Σαούλ (2 Kingdoms 1:17)."
 
+- lemma: "θρησκεία"
+  senses:
+    - sense: religion
+      gloss: ["religion", "religions"]
+      why: "Religious service, cult, worship: εἰς ἐπίτασιν δὲ θρησκείας (Wisdom 14:18), ἡ γὰρ τῶν ἀνωνύμων εἰδώλων θρησκεία (14:27); Acts 26:5; James 1:26-27. \"Religion\" because λατρεία has \"service\" and προσκυνέω \"worship\"."
+
+- lemma: "θρησκεύω"
+  senses:
+    - sense: venerate
+      gloss: ["venerate", "venerated", "venerates", "venerating"]
+      why: "(LXX, supplied.) To practice religious observance toward, worship with rites (θρησκεία \"religion\"): ἐθρήσκευον ἄλογα ἑρπετά (Wisdom 11:15). \"Venerate\" keeps it apart from προσκυνέω \"worship\"."
+
 - lemma: "θρίξ"
   senses:
     - sense: hair
@@ -1577,6 +1627,12 @@
     - sense: throne
       gloss: ["throne", "thrones"]
       why: "A seat of state, a throne (Genesis 41:40 πλὴν τὸν θρόνον ὑπερέξω σου ἐγώ, Pharaoh above Joseph only in the throne; Matthew 5:34; Revelation 4:2)."
+
+- lemma: "θροῦς"
+  senses:
+    - sense: din
+      gloss: ["din"]
+      why: "(LXX, supplied.) A confused noise, a murmur of voices: θροῦς γογγυσμῶν οὐκ ἀποκρύπτεται (Wisdom 1:10). \"Din\" because γογγυσμός has \"murmuring\"."
 
 - lemma: "θρυλέω"
   senses:
@@ -1629,6 +1685,13 @@
       gloss: ["slain beast", "slain beasts"]
       why: "(LXX, supplied.) An animal slaughtered, for sacrifice or for the table (Genesis 43:16 σφάξον θύματα, Joseph's steward preparing the midday meal). From θύω; \"slain beast\" keeps it apart from θυσία \"sacrifice\" and σφάζω \"slaughter\"."
 
+- lemma: "θυμήρης"
+  senses:
+    - sense: delightful
+      comparative: "more delightful"
+      gloss: ["delightful", "more delightful"]
+      why: "(LXX, supplied.) Pleasing to the heart (θυμός + ἀραρίσκω \"fit\"): κλῆρος ἐν ναῷ Κυρίου θυμηρέστερος (Wisdom 3:14). \"Delightful\" because ἀρεστός has \"pleasing\"."
+
 - lemma: "θυμίαμα"
   senses:
     - sense: incense
@@ -1655,7 +1718,7 @@
 - lemma: "θυμός"
   senses:
     - sense: fury
-      gloss: ["fury"]
+      gloss: ["fury", "furies"]
       why: "Passion, hot anger, fury (Genesis 27:45 τὸν θυμὸν καὶ τὴν ὀργὴν τοῦ ἀδελφοῦ σου; Romans 2:8 θυμὸς καὶ ὀργή; Revelation 14:10). \"Fury\" keeps it apart from ὀργή \"wrath\" where the two stand together."
 
 - lemma: "θυμόω"

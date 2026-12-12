@@ -1,0 +1,2082 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Wisdom of Solomon (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# Wisdom 1
+- word: "wis.1.2#5"
+  tag: "V-PAP-DPM"
+  why: "τοῖς μὴ πειράζουσιν: the participle after its article, \"the [ones] not testing\", not the indicative."
+- word: "wis.1.6#3"
+  after: "[is]"
+  why: "φιλάνθρωπον γὰρ πνεῦμα σοφία: a verbless clause, wisdom the subject; it does not read without the linking verb."
+- word: "wis.1.6#11"
+  english: "his/its"
+  why: "αὐτοῦ is the blasphemer's (βλάσφημον), not wisdom's: the open form, not \"its\"."
+- word: "wis.1.6#15"
+  english: "his/its"
+  why: "αὐτοῦ is the blasphemer's, as in the clause before: the open form, not \"its\"."
+- word: "wis.1.6#16"
+  after: "[is]"
+  why: "τῶν νεφρῶν αὐτοῦ μάρτυς ὁ θεός: a verbless clause; it does not read without the linking verb."
+- word: "wis.1.7#2"
+  tag: "N-NSN"
+  why: "πνεῦμα Κυρίου is the subject of πεπλήρωκεν, not its object (the neuter was read as accusative)."
+- word: "wis.1.7#9"
+  tag: "V-PAP-NSN"
+  why: "τὸ συνέχον τὰ πάντα is the subject of ἔχει; γνῶσιν is the object."
+- word: "wis.1.10#4"
+  english: "listens to"
+  why: "ἀκροᾶται τὰ πάντα: the accusative of what is heard; \"listens all the [things]\" does not read."
+- word: "wis.1.11#16"
+  tag: "N-NSN"
+  why: "στόμα δὲ καταψευδόμενον is the subject of ἀναιρεῖ, ψυχήν its object (the neuter was read as accusative)."
+- word: "wis.1.11#18"
+  tag: "V-PDP-NSN"
+  why: "καταψευδόμενον agrees with στόμα, the subject."
+- word: "wis.1.12#11"
+  helper: "with"
+  why: "ἔργοις χειρῶν ὑμῶν: the dative of means, drawing destruction with the works of the hands; \"to works\" makes the works the recipient."
+- verse: "wis.1.14"
+  why: "εἰς τὸ εἶναι τὰ πάντα: the gerund with its subject τὰ πάντα as a possessive; the rules wrote \"into all the's [things] being\" (rule fault: the possessive of a subject made of article + πᾶς with a supplied [things]). Written by the rules otherwise, with three choices the pin carries: \"[are]\" in the verbless σωτήριοι αἱ γενέσεις τοῦ κόσμου, which does not read without it; κόσμος the world God created, not adornment; ᾅδου βασίλειον the neuter as a noun, \"royal residence\", not the adjective."
+  literal:
+    - ["for", 2]
+    - ["he/she/it created", 1]
+    - ["into", 3]
+    - ["all", 7]
+    - ["the [things]'", 6]
+    - ["being,", [4, infinitive], 5]
+    - ["and", 8]
+    - ["salvific", [9, salvific, "σωτήριος"]]
+    - ["[are]"]
+    - ["the geneses", 10, [11, genesis, "γένεσις"]]
+    - ["of the world,", 12, [13, world]]
+    - ["and", 14]
+    - ["[there]"]
+    - ["is not", 15, 16]
+    - ["in", 17]
+    - ["them", 18]
+    - ["drug", [19, drug, "φάρμακον"]]
+    - ["of destruction,", [20, destruction, "ὄλεθρος"]]
+    - ["nor", 21]
+    - ["of hades", 22]
+    - ["royal residence", [23, royal-residence]]
+    - ["upon", 24]
+    - ["earth;", 25]
+- verse: "wis.1.15"
+  why: "δικαιοσύνη γὰρ ἀθάνατός ἐστιν: the predicate adjective before ἐστιν goes after it; the rules kept \"righteousness immortal is\" (the adjective form ἀθάνατος is read masculine first), and with a feminine tag made it attributive, \"immortal righteousness is\". Rule fault: a two-ending predicate adjective before a third person εἰμί after its subject."
+  literal:
+    - ["for", 2]
+    - ["righteousness", 1]
+    - ["is", 4]
+    - ["immortal;", [3, immortal, "ἀθάνατος"]]
+- word: "wis.1.16#11"
+  sense: account
+  why: "φίλον ἡγησάμενοι αὐτόν: to account him a friend, not to govern."
+# Wisdom 2
+- word: "wis.2.1#9"
+  subject: ""
+  why: "Ὀλίγος ἐστὶν καὶ λυπηρὸς ὁ βίος ἡμῶν: ὁ βίος is the subject; the pronoun \"He\" from the masculine ὀλίγος gave the verb a second, false subject."
+- verse: "wis.2.3"
+  why: "οὗ σβεσθέντος, a genitive absolute with the relative as its subject (\"which having been quenched\"), and τέφρα ἀποβήσεται τὸ σῶμα, τὸ σῶμα the subject and τέφρα the predicate. The rules wrote \"of which of having been quenched ash will turn out the body\": the absolute given two \"of\"s, and the ash made the subject (a reversed role). Rule faults: a relative as a genitive absolute's subject; an anarthrous predicate before a verb of becoming with the articular subject after it. Written by the rules otherwise."
+  literal:
+    - ["which", 1]
+    - ["having been quenched", [2, quench, "σβέννυμι"]]
+    - ["the body", 5, 6]
+    - ["will turn out", 4]
+    - ["ash,", [3, ash, "τέφρα"]]
+    - ["and", 7]
+    - ["the spirit", 8, 9]
+    - ["will spread", [10, spread, "διαχέω"]]
+    - ["as", 11]
+    - ["slack", [12, slack, "χαῦνος"]]
+    - ["air.", 13]
+- verse: "wis.2.18"
+  why: "εἰ γάρ ἐστιν ὁ δίκαιος υἱὸς θεοῦ: ὁ δίκαιος the subject, υἱὸς θεοῦ the predicate; the rules kept \"if the righteous son of God is\", which reads as one subject that exists. And ἀνθεστηκότων, a participle with no article standing as a noun, takes \"[ones]\" (\"out of hand of having withstood\" does not read). Rule faults: an anarthrous predicate after the copula's articular subject; a bare substantival participle. Written by the rules otherwise."
+  literal:
+    - ["For", 2]
+    - ["if", 1]
+    - ["the righteous", 4, 5]
+    - ["is", 3]
+    - ["son", 6]
+    - ["of God,", 7]
+    - ["he/she/it will lay hold", [8, lay-hold, "ἀντιλαμβάνω"]]
+    - ["of him,", 9]
+    - ["and", 10]
+    - ["will deliver", 11]
+    - ["him", 12]
+    - ["out of", 13]
+    - ["hand", 14]
+    - ["of [ones] having withstood.", [15, withstand, "ἀνθίστημι"]]
+- word: "wis.2.2#10"
+  sense: exist
+  why: "ὡς οὐχ ὑπάρξαντες: as not having existed, beside ἐγενήθημεν, ἐσόμεθα; not \"belonged\"."
+- word: "wis.2.2#12"
+  after: "[is]"
+  why: "καπνὸς ἡ πνοὴ ἐν ῥισὶν ἡμῶν: a verbless clause; it does not read without the linking verb."
+- word: "wis.2.2#20"
+  after: "[is]"
+  why: "ὁ λόγος σπινθήρ: a verbless clause; it does not read without the linking verb."
+- word: "wis.2.2#23"
+  tag: "N-DSF"
+  why: "ἐν κινήσει: the noun κίνησις after ἐν, not the future of κινέω."
+- word: "wis.2.5#3"
+  after: "[is]"
+  why: "σκιᾶς γὰρ πάροδος ὁ βίος ἡμῶν: a verbless clause; it does not read without the linking verb."
+- word: "wis.2.6#5"
+  tag: "T-GPN"
+  why: "τῶν ὄντων ἀγαθῶν: the neuter article of the good things that are, not persons."
+- word: "wis.2.6#6"
+  tag: "V-PAP-GPN"
+  why: "ὄντων agrees with the neuter ἀγαθῶν."
+- word: "wis.2.6#7"
+  helper: ""
+  why: "ἀγαθῶν is the adjective of τῶν ὄντων, all one genitive object of ἀπολαύσωμεν; no second \"of\"."
+- word: "wis.2.6#13"
+  helper: "in"
+  why: "ὡς νεότητι: as in youth, the dative of time; \"as to youth\" does not read."
+- word: "wis.2.7#2"
+  tag: "A-GSM"
+  why: "πολυτελοῦς agrees with οἴνου: \"of costly wine\", not a second genitive."
+- word: "wis.2.8#3"
+  helper: "with"
+  why: "ῥόδων κάλυξιν: the dative of what one is wreathed with (στέφω); \"to buds\" does not read."
+- verse: "wis.2.10"
+  why: "μὴ φεισώμεθα after a comma in a run of hortatory first plurals (καταδυναστεύσωμεν, μηδὲ ... ἐντραπῶμεν): \"let us not spare\", not the fear \"lest\" the rules gave (\"lest we spare widows\", a reversed sense). Rule fault: μή + first plural subjunctive is \"let us not\" only opening its sentence or after καί, not after a comma in asyndeton. Written by the rules otherwise."
+  literal:
+    - ["Let us oppress", [1, oppress, "καταδυναστεύω"]]
+    - ["righteous", 3]
+    - ["needy,", [2, needy, "πένης"]]
+    - ["let us not spare", [4, not], [5, spare, "φείδομαι"]]
+    - ["widows,", 6]
+    - ["nor", 7]
+    - ["of old man", [8, old-man, "πρεσβύτης"]]
+    - ["let us respect", [9, respect, "ἐντρέπω"]]
+    - ["long-timed", [11, long-timed, "πολυχρόνιος"]]
+    - ["gray hairs;", [10, gray-hair, "πολιά"]]
+- word: "wis.2.12#17"
+  tag: "N-APN"
+  why: "ἁμαρτήματα is the object of ὀνειδίζει (\"he/she/it taunts us with offenses\"), not its subject."
+- word: "wis.2.12#22"
+  tag: "N-APN"
+  why: "ἁμαρτήματα is the object of ἐπιφημίζει, not its subject."
+- word: "wis.2.14#1"
+  subject: "he/she/it"
+  why: "ἐγένετο ἡμῖν εἰς ἔλεγχον: the righteous one of 2:12-13 came to be a censure to us; the impersonal \"it\" hides the person the next clause names (βαρύς ἐστιν)."
+- word: "wis.2.15#1"
+  sense: because
+  why: "ὅτι gives the reason he is heavy to look at; βλεπόμενος before it is no verb of seeing with a content clause."
+- word: "wis.2.15#4"
+  english: "others"
+  after: "[is]"
+  why: "τοῖς ἄλλοις is plural, \"the others\"; and the clause ἀνόμοιος τοῖς ἄλλοις ὁ βίος αὐτοῦ is verbless and does not read without the linking verb."
+- word: "wis.2.15#9"
+  after: "[are]"
+  why: "ἐξηλλαγμέναι αἱ τρίβοι αὐτοῦ: a verbless clause, the participle the predicate; it does not read without the linking verb."
+- word: "wis.2.17#4"
+  after: "[are]"
+  why: "εἰ οἱ λόγοι αὐτοῦ ἀληθεῖς: a verbless clause; it does not read without the linking verb."
+- word: "wis.2.19#1"
+  helper: "with"
+  why: "ὕβρει καὶ βασάνῳ: datives of means, testing him with insolence and torment."
+- word: "wis.2.19#3"
+  helper: "with"
+  why: "βασάνῳ: the dative of means, as ὕβρει."
+- word: "wis.2.20#4"
+  english: "him/it"
+  why: "αὐτόν is the righteous one (2:18-19), not θάνατος: the open form, not \"it\"."
+- word: "wis.2.20#7"
+  english: "his/its"
+  why: "αὐτοῦ ἐπισκοπή: the righteous one's visitation, beside λόγων αὐτοῦ: the open form, not \"its\"."
+- word: "wis.2.21#2"
+  subject: "they"
+  why: "ταῦτα is the object of ἐλογίσαντο, \"These [things] they reckoned\"; without the pronoun ταῦτα reads as the subject."
+- word: "wis.2.24#1"
+  helper: "by"
+  why: "φθόνῳ διαβόλου: the dative of cause, death came in by envy of devil; \"to envy\" makes the envy the goal."
+- word: "wis.2.24#8"
+  sense: world
+  why: "εἰς τὸν κόσμον: into the world, not adornment."
+# Wisdom 3
+- verse: "wis.3.2"
+  why: "ἐλογίσθη κάκωσις ἡ ἔξοδος αὐτῶν: ἡ ἔξοδος αὐτῶν is the subject of the passive, κάκωσις its predicate; the rules wrote \"mistreatment was reckoned their exodus\", the predicate as subject (a reversed role). Rule fault: a passive of reckoning or naming with an anarthrous predicate before its articular subject. Written by the rules otherwise."
+  literal:
+    - ["They seemed", 1]
+    - ["in", 2]
+    - ["eyes", 3]
+    - ["of witless", 4]
+    - ["to have died,", 5]
+    - ["and", 6]
+    - ["their", 11]
+    - ["exodus", [9, absorbed], [10, exodus, "ἔξοδος"]]
+    - ["was reckoned", 7]
+    - ["mistreatment,", [8, mistreatment, "κάκωσις"]]
+- word: "wis.3.1#3"
+  after: "[are]"
+  why: "Δικαίων δὲ ψυχαὶ ἐν χειρὶ θεοῦ: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.3#4"
+  after: "[was]"
+  why: "ἡ ἀφ’ ἡμῶν πορεία σύντριμμα: a verbless clause going on from ἐλογίσθη; it does not read without the linking verb."
+- word: "wis.3.4#11"
+  after: "[is]"
+  why: "ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.6#10"
+  tag: "N-GSF"
+  why: "ὁλοκάρπωμα θυσίας: the genitive, \"whole fruit offering of sacrifice\", not an accusative plural."
+- word: "wis.3.9#17"
+  after: "[are]"
+  why: "χάρις καὶ ἔλεος τοῖς ἐκλεκτοῖς αὐτοῦ: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.9#19"
+  english: "choice [ones]"
+  why: "τοῖς ἐκλεκτοῖς: the plural adjective as a noun, persons; \"choice\" alone reads as a noun of choosing."
+- word: "wis.3.9#20"
+  english: "his/its"
+  why: "αὐτοῦ is the lord's (ἐπ’ αὐτῷ), not ἀγάπη's: the open form, not \"its\"."
+- word: "wis.3.10#13"
+  helper: "from"
+  why: "τοῦ κυρίου ἀποστάντες: the genitive of separation; \"the lord having withdrawn\" makes the lord the one withdrawing."
+- word: "wis.3.11#6"
+  after: "[is]"
+  why: "ὁ ἐξουθενῶν ταλαίπωρος: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.11#9"
+  after: "[is]"
+  why: "κενὴ ἡ ἐλπὶς αὐτῶν: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.3.11#15"
+  after: "[are]"
+  why: "οἱ κόποι ἀνόνητοι: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.11#18"
+  after: "[are]"
+  why: "ἄχρηστα τὰ ἔργα αὐτῶν: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.3.12#6"
+  after: "[are]"
+  why: "πονηρὰ τὰ τέκνα αὐτῶν: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.3.13#2"
+  after: "[is]"
+  why: "μακαρία στεῖρα ἡ ἀμίαντος: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.3.15#5"
+  after: "[is]"
+  why: "ὁ καρπὸς εὐκλεής: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.16#8"
+  tag: "A-GSF"
+  why: "παρανόμου agrees with κοίτης: \"lawbreaking couch\"."
+- word: "wis.3.17#10"
+  after: "[is]"
+  why: "ἄτιμον ἐπ’ ἐσχάτων τὸ γῆρας αὐτῶν: a verbless clause; it does not read without the linking verb."
+- word: "wis.3.19#4"
+  after: "[are]"
+  why: "χαλεπὰ τὰ τέλη: a verbless clause, the predicate first; it does not read without the linking verb."
+# Wisdom 4
+- word: "wis.4.1#1"
+  after: "[is]"
+  why: "κρείσσων ἀτεκνία μετὰ ἀρετῆς: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.4.1#12"
+  sense: both
+  why: "καὶ παρὰ θεῷ ... καὶ παρὰ ἀνθρώποις: \"both ... and\"."
+- word: "wis.4.5#6"
+  after: "[is]"
+  why: "ὁ καρπὸς αὐτῶν ἄχρηστος: a verbless clause; it does not read without the linking verb."
+- word: "wis.4.8#1"
+  after: "[is]"
+  why: "γῆρας γὰρ τίμιον οὐ τὸ πολυχρόνιον: a verbless clause; it does not read without the linking verb."
+- word: "wis.4.8#8"
+  helper: "by"
+  why: "ἀριθμῷ ἐτῶν μεμέτρηται: the dative of means, measured by number of years."
+- word: "wis.4.10#5"
+  subject: "he"
+  why: "εὐάρεστος ... γενόμενος ἠγαπήθη: the masculine participle gives the gender; without the pronoun the clause has no subject."
+- word: "wis.4.11#2"
+  sense: lest
+  why: "μὴ κακία ἀλλάξῃ: a purpose to prevent after ἡρπάγη, \"lest\"; the rule misses it past the comma."
+- word: "wis.4.11#4"
+  sense: change
+  why: "ἀλλάξῃ σύνεσιν αὐτοῦ: to alter his intelligence, not to exchange it for something."
+- word: "wis.4.12#9"
+  tag: "N-GSF"
+  why: "ῥεμβασμὸς ἐπιθυμίας: the genitive, \"roving of desire\", the subject of μεταλλεύει; not an accusative plural."
+- word: "wis.4.13#6"
+  sense: long
+  why: "χρόνους μακρούς: long times, not \"farther\"."
+- word: "wis.4.15#1"
+  sense: that
+  why: "ὅτι gives what the peoples did not perceive or lay to mind (4:14 μὴ νοήσαντες, μηδὲ θέντες ἐπὶ διανοίᾳ): a content clause."
+- word: "wis.4.15#4"
+  after: "[are]"
+  why: "χάρις καὶ ἔλεος ἐν τοῖς ἐκλεκτοῖς αὐτοῦ: a verbless clause; it does not read without the linking verb."
+- word: "wis.4.15#7"
+  english: "choice [ones]"
+  why: "τοῖς ἐκλεκτοῖς: the plural adjective as a noun, persons."
+- word: "wis.4.15#8"
+  english: "his/its"
+  why: "αὐτοῦ is the lord's (4:14 Κυρίῳ), not grace's: the open form."
+- word: "wis.4.15#13"
+  english: "devout [ones]"
+  why: "τοῖς ὁσίοις: the plural adjective as a noun, persons."
+- word: "wis.4.15#14"
+  english: "his/its"
+  why: "αὐτοῦ is the lord's, as before: the open form."
+- verse: "wis.4.16"
+  why: "κατακρινεῖ δὲ δίκαιος καμών τοὺς ζῶντας ἀσεβεῖς: δίκαιος καμών (the masculine adjective and its participle, nominative) is the subject, τοὺς ζῶντας ἀσεβεῖς the object; the rules wrote \"But he will condemn righteous having been weary\", the righteous read as the one condemned (a false role). Rule fault: a substantive adjective with its participle after the verb is not taken as the subject. Written by the rules otherwise."
+  literal:
+    - ["But", 2]
+    - ["righteous", 3]
+    - ["having been weary", [4, be-weary, "κάμνω"]]
+    - ["will condemn", 1]
+    - ["the [ones] living", 5, 6]
+    - ["ungodly,", 7]
+    - ["and", 8]
+    - ["youth", [9, youth, "νεότης"]]
+    - ["having been finished", [10, finish, "τελέω"]]
+    - ["quickly", [11, quickly, "ταχύς"]]
+    - ["many-yeared", [12, many-yeared, "πολυετής"]]
+    - ["old age", [13, old-age, "γῆρας"]]
+    - ["of unrighteous.", [14, unrighteous, "ἄδικος"]]
+- word: "wis.4.17#9"
+  subject: "he/she/it"
+  why: "τί ἐβουλεύσατο: the verb has its own subject (the lord, named after the next verb); \"what planned\" does not read."
+- verse: "wis.4.20"
+  why: "ἐλέγξει αὐτοὺς ἐξ ἐναντίας τὰ ἀνομήματα αὐτῶν: the subject τὰ ἀνομήματα αὐτῶν moved before the verb without its possessive, which the rules left at the end (\"out of opposite their\"). Rule fault: a subject's possessive after it is left behind when the subject moves past a prepositional phrase. Written by the rules otherwise."
+  literal:
+    - ["They will come", 1]
+    - ["in", 2]
+    - ["tally", [3, tally, "συλλογισμός"]]
+    - ["of their", 5]
+    - ["offenses", 4]
+    - ["timid,", 6]
+    - ["and", 7]
+    - ["their", 14]
+    - ["lawless deeds", [12, absorbed], [13, lawless-deed, "ἀνόμημα"]]
+    - ["will reprove", 8]
+    - ["them", 9]
+    - ["out of", 10]
+    - ["opposite.", 11]
+# Wisdom 5
+- verse: "wis.5.11"
+  why: "πληγῇ δὲ μαστιζόμενον ταρσῶν πνεῦμα κοῦφον καὶ σχιζόμενον βίᾳ ῥοίζου, κινουμένων πτερύγων διωδεύθη: πνεῦμα κοῦφον, the air the bird flies through, is the subject of διωδεύθη, with its two participles; the rules left it after the participles and gave the verb \"he/she/it\", so the air had no verb and the verb a second subject. πληγῇ is the blow of the pinions (sense blow, not plague), its dative of means \"by\"; πνεῦμα here is wind, κοῦφος nimble. Rule fault: a neuter subject after its own participles across a comma. Written by the rules otherwise."
+  literal:
+    - ["or", 1]
+    - ["as", 2]
+    - ["fowl", 3]
+    - ["having flown through", [4, fly-through, "διίπταμαι"]]
+    - ["air", 5]
+    - ["nothing", [6, nothing]]
+    - ["proof", [8, proof, "τεκμήριον"]]
+    - ["of course", [9, course, "πορεία"]]
+    - ["is found,", [7, find, "εὑρίσκω"]]
+    - ["but", 11]
+    - ["nimble", [15, nimble, "κοῦφος"]]
+    - ["wind", [14, wind]]
+    - ["being whipped", [12, whip, "μαστίζω"]]
+    - ["by blow", [10, blow]]
+    - ["of pinions", [13, pinion, "ταρσός"]]
+    - ["and", 16]
+    - ["being split", [17, split, "σχίζω"]]
+    - ["with violence", [18, violence, "βία"]]
+    - ["of whir,", [19, whir, "ῥοῖζος"]]
+    - ["wings", 21]
+    - ["moving", [20, move, "κινέω"]]
+    - ["was traveled through,", [22, travel-through, "διοδεύω"]]
+    - ["and", 23]
+    - ["after", [24, after]]
+    - ["this", 25]
+    - ["sign", 28]
+    - ["of foothold", [29, foothold, "ἐπίβασις"]]
+    - ["was not found", 26, 27]
+    - ["in", 30]
+    - ["it;", 31]
+- word: "wis.5.1#18"
+  english: "his/its"
+  why: "τοὺς πόνους αὐτοῦ: the righteous one's labors (αὐτόν before it), not the face's: the open form."
+- word: "wis.5.4#4"
+  sense: lifetime
+  why: "τὸν βίον αὐτοῦ: his life, as ὁ βίος in 2:1-5, not his livelihood."
+- word: "wis.5.5#8"
+  english: "holy [ones]"
+  why: "ἐν ἁγίοις: the plural adjective as a noun, beside ἐν υἱοῖς θεοῦ."
+- word: "wis.5.7#3"
+  helper: "with"
+  why: "ἐνεπλήσθημεν τρίβοις: the dative of what one is filled with."
+- word: "wis.5.8#11"
+  tag: "V-RMI-3S"
+  sense: contribute
+  why: "τί πλοῦτος ... συμβέβληται ἡμῖν: the perfect middle, what wealth has contributed to us; not a passive \"been assisted\"."
+- word: "wis.5.9#2"
+  tag: "D-NPN"
+  why: "ἐκεῖνα πάντα is the subject of παρῆλθεν (a neuter plural with a singular verb), not its object."
+- word: "wis.5.9#3"
+  tag: "A-NPN"
+  why: "πάντα agrees with ἐκεῖνα, the subject."
+- word: "wis.5.10#2"
+  tag: "N-NSF"
+  why: "ναῦς is singular, the ship that leaves no track (ἧς ... αὐτῆς)."
+- word: "wis.5.13#2"
+  sense: also
+  why: "οὕτως καὶ ἡμεῖς: \"so also we\"."
+- word: "wis.5.14#3"
+  after: "[is]"
+  why: "ἐλπὶς ἀσεβοῦς ὡς ... χνοῦς: a verbless clause; it does not read without the linking verb."
+- word: "wis.5.15#11"
+  after: "[is]"
+  why: "ἐν Κυρίῳ ὁ μισθὸς αὐτῶν: a verbless clause; it does not read without the linking verb."
+- word: "wis.5.15#15"
+  after: "[is]"
+  why: "ἡ φροντὶς αὐτῶν παρὰ Ὑψίστῳ: a verbless clause; it does not read without the linking verb."
+- word: "wis.5.16#5"
+  sense: kingship
+  why: "τὸ βασίλειον τῆς εὐπρεπείας: the neuter as a noun, the royal dignity received from the lord's hand, beside τὸ διάδημα; not the adjective."
+- word: "wis.5.16#17"
+  helper: "with"
+  why: "τῇ δεξιᾷ σκεπάσει: the dative of means, sheltering with the right hand."
+- word: "wis.5.16#22"
+  helper: "with"
+  why: "τῷ βραχίονι ὑπερασπιεῖ: the dative of means, shielding with the arm."
+- word: "wis.5.19#2"
+  sense: shield
+  why: "ἀσπίδα beside θώρακα and κόρυθα: armor, a shield, not the snake."
+- word: "wis.5.20#7"
+  sense: battle-alongside
+  why: "συνεκπολεμήσει αὐτῷ ... ἐπὶ τοὺς παράφρονας: the world fights beside him (the dative) against the deranged (ἐπί); the first sense's \"against\" before \"with him\" would set the world against him."
+- word: "wis.5.20#11"
+  sense: world
+  why: "ὁ κόσμος, the world that fights beside him, not adornment."
+- word: "wis.5.12#6"
+  sense: target
+  why: "ἐπὶ σκοπόν: the mark a shaft is shot at."
+- word: "wis.5.21#1"
+  subject: ""
+  why: "εὔστοχοι βολίδες ἀστραπῶν, after the verb, is the subject of πορεύσονται; the pronoun \"They\" gave it a second subject and left the darts as if its object."
+- word: "wis.5.21#3"
+  tag: "N-NPF"
+  why: "βολίδες ἀστραπῶν is the subject of πορεύσονται, not its object."
+- word: "wis.5.21#13"
+  sense: target
+  why: "ἐπὶ σκοπόν: the mark the lightnings leap at."
+- word: "wis.5.22#3"
+  sense: stone-throwing
+  why: "πετροβόλου θυμοῦ: the adjective with θυμοῦ, not the noun \"stone-thrower\"."
+- verse: "wis.5.23"
+  why: "ἐρημώσει πᾶσα τὴν γῆν ἀνομία: πᾶσα is nominative with ἀνομία, \"all lawlessness\", the subject; the rules wrote \"all will lay waste the earth lawlessness\", πᾶσα alone as the subject and ἀνομία left over. Rule fault: a subject split by the verb's object (πᾶσα ... ἀνομία) is not joined. πνεῦμα δυνάμεως is the subject of ἀντιστήσεται (the neuter otherwise read as its object). Written by the rules otherwise."
+  literal:
+    - ["spirit", 3]
+    - ["of power", 4]
+    - ["will withstand", [1, withstand, "ἀνθίστημι"]]
+    - ["them,", 2]
+    - ["and", 5]
+    - ["as", 6]
+    - ["whirlwind", 7]
+    - ["will winnow", [8, winnow-out, "ἐκλικμάω"]]
+    - ["them", 9]
+    - ["out;", {cont: 8}]
+    - ["and", 10]
+    - ["all", 12]
+    - ["lawlessness", 15]
+    - ["will lay waste", [11, lay-waste, "ἐρημόω"]]
+    - ["the earth,", 13, 14]
+    - ["and", 16]
+    - ["the misdoing", 17, [18, misdoing, "κακοπραγία"]]
+    - ["will overturn", [19, overturn, "περιτρέπω"]]
+    - ["thrones", 20]
+    - ["of potentates.", [21, potentate, "δυνάστης"]]
+# Wisdom 18
+- word: "wis.18.1#18"
+  sense: also-that
+  why: "ὅτι μὲν οὖν κἀκεῖνοι ἐπεπόνθεισαν: the καί of the crasis is \"also\", those too had suffered; \"that and those had suffered\" joined nothing."
+- word: "wis.18.2#10"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "τοῦ διενεχθῆναι χάριν: the preposition χάριν after its genitive, \"for sake of having been at odds\", not the noun \"grace\" as the infinitive's subject."
+- verse: "wis.18.4"
+  why: "οἱ κατακλείστους φυλάξαντες τοὺς υἱούς σου: the article is the participle's, with κατακλείστους its predicate (the article-disagrees check fails on it); ἄξιοι ... ἐκεῖνοι is verbless and needs \"[were]\"; δι’ ὧν takes up the sons (\"whom\"), and τὸ ἄφθαρτον νόμου φῶς is the subject of ἤμελλεν, so the rules' \"he/she/it was about ... light to be given\" had no subject. Written by the same rules."
+  literal:
+    - ["On one hand", 2]
+    - ["for", 3]
+    - ["those", 4]
+    - ["[were]"]
+    - ["worthy", 1]
+    - ["to be deprived", [5, deprive, "στερέω"]]
+    - ["of light", 6]
+    - ["and", 7]
+    - ["to be imprisoned", [8, imprison, "φυλακίζω"]]
+    - ["in darkness,", 9]
+    - ["the [ones] having guarded", 10, [12, guard, "φυλάσσω"]]
+    - ["your", 15]
+    - ["sons", [13, absorbed], 14]
+    - ["confined,", [11, confined, "κατάκλειστος"]]
+    - ["through", 16]
+    - ["whom", 17]
+    - ["the incorruptible", 19, 20]
+    - ["light", 22]
+    - ["of law", 21]
+    - ["was about", 18]
+    - ["to be given", [25, give, "δίδωμι"]]
+    - ["to the age.", 23, 24]
+- verse: "wis.18.5"
+  why: "βουλευσαμένους αὐτούς ... ἀπώλεσας: αὐτούς is the object of ἀπώλεσας with its participle before it, so \"Having planned them\" made them what was planned; τὰ τῶν ὁσίων ... νήπια and τὸ αὐτῶν ... πλῆθος are article, genitive and noun split by a verb (\"the of the devout\", \"the of them\"); ἑνὸς ἐκτεθέντος τέκνου καὶ σωθέντος is a genitive absolute. Written by the same rules: the genitive after its noun, the possessive before it."
+  literal:
+    - ["Them", 2]
+    - ["having planned", [1, plan, "βουλεύω"]]
+    - ["to kill", 6]
+    - ["the infants", 3, [7, infant, "νήπιος"]]
+    - ["of the devout,", 4, [5, devout, "ὅσιος"]]
+    - ["and", 8]
+    - ["one", 9]
+    - ["child", 11]
+    - ["having been put out", 10]
+    - ["and", 12]
+    - ["having been saved,", [13, save, "σῴζω"]]
+    - ["into", 14]
+    - ["censure", [15, censure, "ἔλεγχος"]]
+    - ["their", [16, absorbed], 17]
+    - ["multitude", 19]
+    - ["of children", 20]
+    - ["you removed,", [18, remove, "ἀφαιρέω"]]
+    - ["and", 21]
+    - ["with one accord", 22]
+    - ["you destroyed", [23, destroy, "ἀπόλλυμι"]]
+    - ["in", 24]
+    - ["violent", [26, violent, "σφοδρός"]]
+    - ["water.", 25]
+- word: "wis.18.6#10"
+  english: "which"
+  why: "οἷς ... ὅρκοις: the relative is attracted to the oaths, a thing, not a person (\"whom\")."
+- word: "wis.18.7#1"
+  sense: expect
+  why: "προσεδέχθη ... σωτηρία: the deliverance was awaited by the people, προσδέχομαι \"expect\", not \"welcome\"."
+- word: "wis.18.7#8"
+  helper: "of"
+  why: "ἐχθρῶν δὲ ἀπωλία: the genitive before its noun; without \"of\", \"enemies ruin\" read as a verb with its subject."
+- word: "wis.18.8#6"
+  helper: "by"
+  why: "τούτῳ ἡμᾶς προσκαλεσάμενος ἐδόξασας: the dative of means, \"by this\"."
+- verse: "wis.18.9"
+  why: "ἐθυσίαζον ὅσιοι παῖδες ἀγαθῶν: the subject after its verb stayed there, so \"they were making sacrifice devout servants\" made the children the sacrifice; παῖδες ἀγαθῶν are children (παῖς child); τοὺς ἁγίους is the subject of μεταλήμψεσθαι and τῶν αὐτῶν ... ἀγαθῶν καὶ κινδύνων its genitive object (\"in\"); πατέρων ... προαναμελπόντων is a genitive absolute. Written by the same rules: the subject before its verb, καί ... καί \"both ... and\"."
+  literal:
+    - ["For", 2]
+    - ["devout", [4, devout, "ὅσιος"]]
+    - ["children", [5, child, "παῖς"]]
+    - ["of good", 6]
+    - ["secretly", 1]
+    - ["were making sacrifice,", [3, make-sacrifice, "θυσιάζω"]]
+    - ["and", 7]
+    - ["the law", 8, 11]
+    - ["of the divinity", 9, [10, divinity, "θειότης"]]
+    - ["in", 12]
+    - ["concord", [13, concord, "ὁμόνοια"]]
+    - ["arranged,", [14, arrange, "διατίθημι"]]
+    - ["the holy", 23, 24]
+    - ["to take part", [22, take-part, "μεταλαμβάνω"]]
+    - ["similarly", 17]
+    - ["in the same", 15, [16, same]]
+    - ["both", [18, both]]
+    - ["good", 19]
+    - ["and", 20]
+    - ["dangers,", [21, danger, "κίνδυνος"]]
+    - ["fathers", 25]
+    - ["already", 26]
+    - ["singing beforehand", [27, sing-beforehand, "προαναμέλπω"]]
+    - ["lauds.", [28, laud, "αἶνος"]]
+- verse: "wis.18.10"
+  why: "ἀντήχει δ’ ἀσύμφωνος ἐχθρῶν ἡ βοή: the adjective before the subject made the verb \"she was resounding back\" with \"the cry\" after it as if its object; the subject moves before its verb, with its adjective. διεφέρετο is carried about (of the sound), not \"excelled\", and θρηνουμένων παίδων are children, a genitive with \"of\". Written by the same rules."
+  literal:
+    - ["But", 2]
+    - ["the discordant", 5, [3, discordant, "ἀσύμφωνος"]]
+    - ["cry", [6, cry, "βοή"]]
+    - ["of enemies", 4]
+    - ["was resounding back,", [1, resound-back, "ἀντηχέω"]]
+    - ["and", 7]
+    - ["piteous", [8, piteous, "οἰκτρός"]]
+    - ["was being carried about", [9, carry-about]]
+    - ["of children", [11, child]]
+    - ["being wailed.", [10, wail, "θρηνέω"]]
+- word: "wis.18.15#9"
+  tag: "A-GPM"
+  sense: royal
+  why: "ἐκ θρόνων βασιλείων: the adjective agreeing with θρόνων, \"royal thrones\", not the noun \"royal residence\"."
+- word: "wis.18.15#13"
+  sense: midst
+  why: "εἰς μέσον τῆς ... γῆς: into the midst of the land, not \"between\"."
+- word: "wis.18.15#15"
+  lemma: "ὀλέθριος"
+  tag: "A-GSF"
+  sense: destructive
+  why: "τῆς ὀλεθρίας ... γῆς: the adjective agreeing with γῆς, not the noun ὀλεθρία \"perdition\"."
+- word: "wis.18.17#3"
+  sense: showing
+  why: "φαντασίαι ὀνείρων: what dreams show, not \"pomps\"."
+- word: "wis.18.18#10"
+  subject: ""
+  why: "ἄλλος ... ἐνεφάνιζεν: ἄλλος is the verb's stated subject; no second pronoun."
+- word: "wis.18.19#4"
+  sense: set-in-uproar
+  why: "θορυβήσαντες αὐτούς: the active with an object, \"having set them in uproar\"."
+- verse: "wis.18.20"
+  why: "Ἥψατο δὲ καὶ δικαίων πεῖρα θανάτου: πεῖρα is the subject, left after the verb's genitive object, so \"he/she/it touched ... proof\" had another actor; καί is \"also\". Written by the same rules: the subject before its verb."
+  literal:
+    - ["But", 2]
+    - ["also", [3, also]]
+    - ["proof", [5, proof, "πεῖρα"]]
+    - ["of death", 6]
+    - ["touched", 1]
+    - ["righteous,", 4]
+    - ["and", 7]
+    - ["shattering", [8, shattering, "θραῦσις"]]
+    - ["in", 9]
+    - ["wilderness", 10]
+    - ["came to be", 11]
+    - ["of multitude;", 12]
+    - ["rather", 13]
+    - ["not", 14]
+    - ["upon", 15]
+    - ["much", 16]
+    - ["the wrath", 18, 19]
+    - ["stayed.", 17]
+- verse: "wis.18.21"
+  why: "δεικνὺς ὅτι σός ἐστιν θεράπων: σός is the predicate's possessive, \"that he/she/it is your attendant\"; the rules wrote \"that your is attendant\". κομίσας is \"having gotten\" (κομίζω get), not \"recovered\". Written by the same rules."
+  literal:
+    - ["For", 2]
+    - ["blameless", 4]
+    - ["man", 3]
+    - ["having hastened", 1]
+    - ["fought in front,", [5, fight-in-front, "προμαχέω"]]
+    - ["the weapon", 6, [10, weapon, "ὅπλον"]]
+    - ["of the own", 7, 8]
+    - ["ministry", 9]
+    - ["prayer", 11]
+    - ["and", 12]
+    - ["of incense", 13]
+    - ["appeasement", [14, appeasement, "ἐξιλασμός"]]
+    - ["having gotten;", [15, get, "κομίζω"]]
+    - ["he/she/it withstood", 16]
+    - ["the fury", 17, [18, fury, "θυμός"]]
+    - ["and", 19]
+    - ["boundary", 20]
+    - ["laid on", [21, lay-on, "ἐπιτίθημι"]]
+    - ["the calamity,", 22, [23, calamity, "συμφορά"]]
+    - ["showing", [24, show, "δείκνυμι"]]
+    - ["that", 25]
+    - ["he/she/it is", 27]
+    - ["your", 26]
+    - ["attendant.", 28]
+- word: "wis.18.22#10"
+  helper: "by"
+  why: "οὐχ ὅπλων ἐνεργείᾳ: the dative of means, \"by operation\", as ἰσχύι \"by strength\" before it."
+- word: "wis.18.22#12"
+  helper: "by"
+  why: "λόγῳ τὸν κολάζοντα ὑπέταξεν: the dative of means, \"by word\"."
+- word: "wis.18.24#8"
+  sense: world
+  why: "ἐπὶ ... ποδήρους ἐνδύματος ἦν ὅλος ὁ κόσμος: the whole world was on the robe, not \"adornment\"."
+- word: "wis.18.24#22"
+  english: "his/its"
+  why: "κεφαλῆς αὐτοῦ: the head of the one wearing the robe, named verses before; the open form, not \"its\"."
+- verse: "wis.18.25"
+  why: "ταῦτα δὲ ἐφοβήθησαν: ταῦτα is the object, \"but these they feared\", not the subject; ἦν ... μόνη ἡ πεῖρα ... ἱκανή: ἡ πεῖρα is the subject, so \"she was\" had a second one. Written by the same rules."
+  literal:
+    - ["To these", 1]
+    - ["the [one] ravaging", 3, 4]
+    - ["ceded,", [2, cede, "εἴκω"]]
+    - ["but", 6]
+    - ["these", 5]
+    - ["they feared;", 7]
+    - ["for", 9]
+    - ["the proof", 11, [12, proof, "πεῖρα"]]
+    - ["of the wrath", 13, 14]
+    - ["alone", [10, alone, "μόνος"]]
+    - ["was", 8]
+    - ["sufficient.", [15, sufficient, "ἱκανός"]]
+# Wisdom 19
+- word: "wis.19.1#12"
+  sense: also
+  why: "αὐτῶν καὶ τὰ μέλλοντα: καί is \"also\", their future too."
+- word: "wis.19.2#1"
+  sense: that
+  why: "προῄδει ... ὅτι: what he knew beforehand, a content clause in the verse after the verb of knowing."
+- verse: "wis.19.5"
+  why: "πειράσῃ and εὕρωσι are subjunctives of the ἵνα clause of the verse before (\"may\"); ξένον ... θάνατον is a strange death (ξένος strange), split by the verb, so \"those strange may find death\" gave the adjective to the people. Written by the same rules: the adjective before its noun."
+  literal:
+    - ["and", 1]
+    - ["on one hand", 3]
+    - ["your", 5]
+    - ["people", [2, absorbed], 4]
+    - ["unexpected", [6, unexpected, "παράδοξος"]]
+    - ["wayfaring", [7, wayfaring, "ὁδοιπορία"]]
+    - ["may test,", [8, test, "πειράζω"]]
+    - ["but", 10]
+    - ["those", 9]
+    - ["may find", [12, find, "εὑρίσκω"]]
+    - ["strange", [11, strange]]
+    - ["death.", 13]
+- word: "wis.19.11#4"
+  tag: "V-2AAI-3P"
+  why: "εἶδον: narrative, \"they saw\", the people of the verses before."
+- word: "wis.19.11#5"
+  sense: also
+  why: "εἶδον καὶ νέαν γένεσιν: καί is \"also\", as well as the frogs and gnats before."
+- word: "wis.19.13#19"
+  helper: "for"
+  why: "ἔπασχον ταῖς ἰδίαις αὐτῶν πονηρίαις: the dative of cause, \"for their own malices\"."
+- word: "wis.19.14#12"
+  sense: strange
+  why: "εὐεργέτας ξένους: the adjective with the benefactors, \"strange\", not \"guest\"."
+- verse: "wis.19.8"
+  why: "οἱ τῇ σῇ σκεπαζόμενοι χειρί: the subject of διῆλθον is article, participle and its dative split around it, which the rules wrote \"they went through the to your [one] being sheltered with hand\". Written by the same rules: the subject before its verb, the dative with \"by\"."
+  literal:
+    - ["through", 1]
+    - ["which", 2]
+    - ["the [ones]", 5]
+    - ["being sheltered", [8, shelter, "σκεπάζω"]]
+    - ["by your", [6, absorbed], 7]
+    - ["hand", 9]
+    - ["went through", 4]
+    - ["nationwide,", [3, nationwide, "πανεθνεί"]]
+    - ["having viewed", 10]
+    - ["wonderful", 11]
+    - ["wonders.", 12]
+- verse: "wis.19.16"
+  why: "οἱ δὲ μετὰ ἑορτασμάτων εἰσδεξάμενοι τοὺς ἤδη τῶν αὐτῶν μετεσχηκότας δικαίων: the article τούς governs μετεσχηκότας past ἤδη and the genitive object, which the rules split (\"the already\"); δεινοῖς ... πόνοις is one dative split by the verb. Written by the same rules."
+  literal:
+    - ["but", 2]
+    - ["they", [1, pronoun]]
+    - ["having received in", [5, receive-in, "εἰσδέχομαι"]]
+    - ["with", 3]
+    - ["festivities", [4, festivity, "ἑόρτασμα"]]
+    - ["the [ones]", 6]
+    - ["already", 7]
+    - ["having partaken", [10, partake, "μετέχω"]]
+    - ["of the same", 8, [9, same]]
+    - ["righteous [things]", 11]
+    - ["mistreated", 13]
+    - ["with terrible", [12, terrible, "δεινός"]]
+    - ["pains.", [14, pain, "πόνος"]]
+- word: "wis.19.17#3"
+  sense: also
+  why: "ἐπλήγησαν δὲ καὶ ἀορασίᾳ: καί is \"also\", with blindness too."
+- word: "wis.19.17#18"
+  english: "his/its"
+  why: "ἕκαστος τῶν αὐτοῦ θυρῶν: each one's own doors; the open form, not \"its\" from the darkness before."
+- word: "wis.19.18#12"
+  sense: rhythm
+  why: "ἐν ψαλτηρίῳ φθόγγοι τοῦ ῥυθμοῦ: the rhythm of music, not \"fashion\"."
+- word: "wis.19.18#15"
+  sense: alter
+  why: "τὸ ὄνομα διαλλάσσουσιν: the notes change the name of the rhythm, \"alter\", not \"reconcile\"."
+- word: "wis.19.20#1"
+  tag: "N-NSN"
+  why: "πῦρ ἴσχυσεν: the neuter is the subject, \"fire had strength\", not an object with \"he/she/it\"."
+# Wisdom 6
+- word: "wis.6.5#5"
+  helper: ""
+  why: "ἐπιστήσεται ὑμῖν: the dative is what the judgment comes to stand over, \"will stand over you\"; \"stand over to you\" does not read."
+- word: "wis.6.9#7"
+  after: "[are]"
+  why: "πρὸς ὑμᾶς οὖν ... οἱ λόγοι μου: a verbless clause; it does not read without the linking verb."
+- word: "wis.6.15#5"
+  after: "[is]"
+  why: "τὸ γὰρ ἐνθυμηθῆναι περὶ αὐτῆς φρονήσεως τελειότης: the articular infinitive is the subject of a verbless clause; it does not read without the linking verb."
+- word: "wis.6.18#3"
+  after: "[is]"
+  why: "φροντὶς δὲ παιδείας ἀγάπη: a verbless link of the chain (6:17-20); it does not read without the linking verb."
+- word: "wis.6.18#5"
+  after: "[is]"
+  why: "ἀγάπη δὲ τήρησις νόμων αὐτῆς: a verbless link of the chain; it does not read without the linking verb."
+- word: "wis.6.18#12"
+  after: "[is]"
+  why: "προσοχὴ δὲ νόμων βεβαίωσις ἀφθαρσίας: a verbless link of the chain; it does not read without the linking verb."
+- word: "wis.6.22#12"
+  helper: "from"
+  why: "οὐκ ἀποκρύψω ὑμῖν μυστήρια: the dative of the persons the mysteries are kept from; \"conceal to you\" says the opposite."
+- word: "wis.6.23#3"
+  helper: ""
+  why: "φθόνῳ τετηκότι συνοδεύσω: the dative is the companion of συνοδεύω \"journey with\", whose gloss carries the \"with\"; \"to envy\" made it a recipient."
+- word: "wis.6.23#10"
+  helper: "with"
+  why: "οὐ κοινωνήσει σοφίᾳ: the dative of the partner in association, \"associate with wisdom\"; \"by wisdom\" made it the means."
+- word: "wis.6.24#3"
+  after: "[is]"
+  why: "πλῆθος δὲ σοφῶν σωτηρία κόσμου: a verbless clause; it does not read without the linking verb."
+- word: "wis.6.24#5"
+  sense: world
+  why: "σωτηρία κόσμου: the world kept safe by the wise, not adornment."
+- word: "wis.6.24#7"
+  after: "[is]"
+  why: "βασιλεὺς φρόνιμος εὐσταθία δήμου: a verbless clause; it does not read without the linking verb."
+- word: "wis.6.25#3"
+  helper: "by"
+  why: "παιδεύεσθε τοῖς ῥήμασίν μου: the dative of means after the passive, \"be disciplined by my utterances\"."
+# Wisdom 7
+- word: "wis.7.6#4"
+  after: "[is]"
+  why: "μία δὲ πάντων εἴσοδος εἰς τὸν βίον: a verbless clause; it does not read without the linking verb."
+- word: "wis.7.6#7"
+  sense: lifetime
+  why: "εἰς τὸν βίον: entry into life, not livelihood."
+- word: "wis.7.8#3"
+  helper: ""
+  why: "προέκρινα αὐτὴν σκήπτρων: the genitive of what wisdom is ranked above, carried by the gloss \"rank above\"."
+- word: "wis.7.8#5"
+  helper: ""
+  why: "καὶ θρόνων: joined to σκήπτρων, the genitive of what wisdom is ranked above."
+- word: "wis.7.8#9"
+  sense: account
+  why: "πλοῦτον οὐδὲν ἡγησάμην: ἡγέομαι with a predicate, \"I accounted wealth nothing\", not \"governed\"."
+- word: "wis.7.8#11"
+  sense: comparison
+  why: "ἐν συγκρίσει αὐτῆς: wealth set beside wisdom, comparison, not the interpretation of a dream."
+- word: "wis.7.9#11"
+  after: "[is]"
+  why: "ὁ πᾶς χρυσὸς ἐν ὄψει αὐτῆς ψάμμος ὀλίγη: a verbless clause; it does not read without the linking verb."
+- word: "wis.7.12#7"
+  sense: govern
+  why: "αὐτῶν ἡγεῖται σοφία: ἡγέομαι with the genitive of those led, \"wisdom governs them\"; \"goes ahead of them\" read as \"because of them\"."
+- word: "wis.7.12#9"
+  tag: "V-IAI-1S"
+  why: "ἠγνόουν: the speaker, as εὐφράνθην before it in the verse (\"I was gladdened\"), not \"they\"."
+- word: "wis.7.16#3"
+  after: "[are]"
+  why: "ἐν γὰρ χειρὶ αὐτοῦ καὶ ἡμεῖς καὶ οἱ λόγοι ἡμῶν: a verbless clause; it does not read without the linking verb."
+- word: "wis.7.16#5"
+  sense: both
+  why: "καὶ ἡμεῖς καὶ οἱ λόγοι ἡμῶν: καί ... καί, \"both ... and\"."
+- word: "wis.7.17#10"
+  sense: constitution
+  why: "σύστασιν κόσμου: the frame of the world beside the working of its elements, not a league."
+- word: "wis.7.17#11"
+  sense: world
+  why: "σύστασιν κόσμου: the world, not adornment."
+- word: "wis.7.18#7"
+  sense: turning
+  why: "τροπῶν ἀλλαγάς: the turnings of the year beside the changes of the seasons, not routs in battle."
+- word: "wis.7.20#7"
+  tag: "N-APF"
+  why: "πνευμάτων βίας: the accusative plural, one more object of εἰδέναι in the list, \"of spirits violences\", not the genitive singular."
+- word: "wis.7.25#21"
+  subject: ""
+  why: "οὐδὲν μεμιαμμένον ... παρεμπίπτει: οὐδέν is the subject; \"it\" doubled it."
+- word: "wis.7.27#5"
+  subject: "she"
+  why: "μία δὲ οὖσα πάντα δύναται: the feminine participle οὖσα gives the gender, as μένουσα gives \"she renovates\" in the same verse."
+- word: "wis.7.29#12"
+  sense: compare
+  why: "φωτὶ συνκρινομένη: wisdom set beside light, compared, not interpreted."
+- word: "wis.7.29#13"
+  subject: "she"
+  why: "φωτὶ συνκρινομένη εὑρίσκεται προτέρα: the feminine participle gives the gender; with no pronoun \"former is found\" made προτέρα the subject."
+# Wisdom 8
+- word: "wis.8.1#6"
+  tag: "N-ASN"
+  why: "εἰς πέρας: the accusative after εἰς, \"from boundary into boundary\"; read as nominative it became the subject."
+- word: "wis.8.2#2"
+  sense: like
+  why: "Ταύτην ἐφίλησα: wisdom held dear, not kissed."
+- word: "wis.8.7#18"
+  lemma: "ἀνδρεία"
+  tag: "N-ASF"
+  why: "δικαιοσύνην καὶ ἀνδρείαν: the noun, manliness, in a list of virtues, not the adjective."
+- word: "wis.8.7#19"
+  helper: "than"
+  why: "ὧν χρησιμώτερον οὐδέν: the genitive of comparison after the comparative, \"than which\"."
+- word: "wis.8.8#9"
+  tag: "A-APN"
+  english: "ancient [things]"
+  why: "οἶδεν τὰ ἀρχαῖα ... εἰκάζειν: the neuter object of εἰκάζειν, the ancient things beside τὰ μέλλοντα; read as nominative it became the subject of οἶδεν, and \"the ancients\" made persons of them."
+- word: "wis.8.9#9"
+  subject: "he/she/it"
+  why: "ὅτι ἔσται μοι σύμβουλος ἀγαθῶν: wisdom (ταύτην) will be the counselor; σύμβουλος is the predicate, not a subject."
+- word: "wis.8.13#11"
+  sense: leave-over
+  why: "μνήμην αἰώνιον τοῖς μετ’ ἐμὲ ἀπολείψω: a memory left to those after, not falling short."
+- word: "wis.8.17#10"
+  sense: that
+  why: "φροντίσας ... ὅτι: the content of the thought, \"having taken thought that\"."
+- word: "wis.8.19#1"
+  sense: child
+  why: "παῖς δὲ ἤμην εὐφυής: the speaker as a child, not a servant."
+- word: "wis.8.19#5"
+  helper: ""
+  why: "ψυχῆς ... ἔλαχον ἀγαθῆς: the genitive object of λαγχάνω, \"I obtained by lot good soul\"."
+- word: "wis.8.19#8"
+  helper: ""
+  why: "ἀγαθῆς agrees with ψυχῆς, the genitive object of λαγχάνω."
+- word: "wis.8.20#5"
+  tag: "V-2AAI-1S"
+  why: "ἀγαθὸς ὢν ἦλθον: the speaker, as ἤμην and ἔλαχον in the verse before, not \"they\"."
+- word: "wis.8.21#23"
+  tag: "V-2AAI-1S"
+  why: "ἐνέτυχον τῷ κυρίῳ καὶ ἐδεήθην: the speaker, as ἐδεήθην joined to it, not \"they\"."
+# Wisdom 9
+- word: "wis.9.3#2"
+  english: "may administer"
+  subject: "he/she/it"
+  why: "διέπῃ goes on the ἵνα clause of the verse before (ἵνα δεσπόζῃ), a subjunctive of purpose: \"may\"."
+- word: "wis.9.3#4"
+  sense: world
+  why: "διέπῃ τὸν κόσμον: the world, not adornment."
+- word: "wis.9.3#14"
+  english: "may judge"
+  subject: "he/she/it"
+  why: "κρίνῃ goes on the ἵνα clause of the verse before, a subjunctive of purpose: \"may\"."
+- word: "wis.9.9#3"
+  after: "[is]"
+  why: "καὶ μετὰ σοῦ ἡ σοφία ...: a verbless clause; it does not read without the linking verb."
+- word: "wis.9.9#16"
+  sense: world
+  why: "ὅτε ἐποίεις τὸν κόσμον: the world God made, not adornment."
+- word: "wis.9.9#19"
+  after: "[is]"
+  why: "τί ἀρεστὸν ἐν ὀφθαλμοῖς σου: a verbless indirect question; it does not read without the linking verb."
+- word: "wis.9.9#25"
+  after: "[is]"
+  why: "τί εὐθὲς ἐν ἐντολαῖς σου: a verbless indirect question; it does not read without the linking verb."
+- word: "wis.9.10#15"
+  helper: ""
+  why: "συνπαροῦσά μοι: the dative of the companion, carried by the gloss \"be alongside\"."
+- word: "wis.9.11#6"
+  tag: "V-PAI-3S"
+  why: "οἶδε ... καὶ συνίει: the present beside οἶδε, \"knows ... and comprehends\", not the imperfect."
+- word: "wis.9.14#3"
+  after: "[are]"
+  why: "λογισμοὶ γὰρ θνητῶν δειλοί: a verbless clause; it does not read without the linking verb."
+- word: "wis.9.14#6"
+  after: "[are]"
+  why: "ἐπισφαλεῖς αἱ ἐπίνοιαι ἡμῶν: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.9.15#3"
+  tag: "N-NSN"
+  why: "φθαρτὸν γὰρ σῶμα βαρύνει ψυχήν: σῶμα is the subject, ψυχήν the object (the neuter was read as accusative)."
+- word: "wis.9.16#14"
+  sense: the
+  english: "the [things]"
+  why: "τὰ δὲ ἐν οὐρανοῖς: the article with its prepositional phrase, the things in the heavens, as τὰ ἐπὶ γῆς before it; not the pronoun \"they\"."
+# Wisdom 14
+- word: "wis.14.2#6"
+  sense: think-up
+  why: "ἐκεῖνο ... ὄρεξις πορισμῶν ἐπενόησεν: desire thought up the ship, devised it; nothing was detected."
+- word: "wis.14.5#22"
+  helper: "by"
+  why: "σχεδίᾳ: the means of their rescue, by raft, after διελθόντες κλύδωνα."
+- word: "wis.14.8#2"
+  tag: "A-NSN"
+  why: "τὸ χειροποίητον: the nominative the sentence opens with, taken up by αὐτό; the article is neuter."
+- word: "wis.14.8#4"
+  after: "[is]"
+  why: "ἐπικατάρατον αὐτὸ καὶ ὁ ποιήσας αὐτό: a verbless clause, \"cursed it and the one having made it\" does not read."
+- word: "wis.14.8#17"
+  sense: other-god
+  why: "τὸ δὲ φθαρτὸν θεὸς ὠνομάσθη: the perishable thing named a god, an idol, not the God of Israel."
+- word: "wis.14.9#4"
+  before: "[are]"
+  why: "ἐν ἴσῳ γὰρ μισητὰ θεῷ καὶ ὁ ἀσεβῶν καὶ ἡ ἀσέβεια αὐτοῦ: a verbless clause; it does not read without the linking verb."
+- word: "wis.14.12#4"
+  before: "[is]"
+  why: "Ἀρχὴ γὰρ πορνείας ἐπίνοια εἰδώλων: a verbless clause, predicate first; it does not read without the linking verb."
+- word: "wis.14.12#9"
+  before: "[are]"
+  why: "εὑρέσεις δὲ αὐτῶν φθορὰ ζωῆς: a verbless clause; it does not read without the linking verb."
+- word: "wis.14.14#1"
+  helper: "by"
+  why: "κενοδοξίᾳ ἀνθρώπων εἰσῆλθεν: the cause, by the vainglory of humans."
+- word: "wis.14.14#6"
+  sense: world
+  why: "εἰσῆλθεν εἰς κόσμον: idols came into the world, not into adornment."
+- word: "wis.14.14#13"
+  sense: think-up
+  why: "σύντομον αὐτῶν τέλος ἐπενοήθη: their end was devised, thought up, not detected."
+- word: "wis.14.16#13"
+  helper: "by"
+  why: "τυράννων ἐπιταγαῖς ἐθρησκεύετο: by the behests of tyrants, the agent's means after a passive."
+- word: "wis.14.17#21"
+  sense: make
+  why: "ἐμφανῆ εἰκόνα ... ἐποίησαν: they made an image, a thing made, not a deed done."
+- word: "wis.14.20#4"
+  sense: draw-on
+  why: "τὸ πλῆθος ἐφελκόμενον: the crowd drawn on by the image's grace, a passive of attracting, not lingering."
+- word: "wis.14.21#12"
+  sense: tyranny
+  why: "ἢ συμφορᾷ ἢ τυραννίδι δουλεύσαντες: serving calamity or tyranny, a state beside συμφορά, not a princess."
+- word: "wis.14.24#7"
+  tag: "V-PAI-3P"
+  why: "οὔτε βίους οὔτε γάμους καθαροὺς ἔτι φυλάσσουσιν: the main verb, they keep, not a dative participle."
+- word: "wis.14.25#4"
+  subject: ""
+  why: "πάντα δ’ ἐπιμὶξ ἔχει: πάντα is the subject; a pronoun beside it made a second subject."
+- word: "wis.14.30#6"
+  after: "[things]"
+  why: "τὰ δίκαια, neuter, the just penalties that will pursue them, not the righteous persons."
+- word: "wis.14.19#5"
+  before: "[one]"
+  after: "[sway]"
+  why: "κρατοῦντι: the one in power, whom the craftsman wishes to please; \"to holding\" does not read."
+- word: "wis.14.19#8"
+  sense: force
+  why: "ἐξεβιάσατο ... τὴν ὁμοιότητα ἐπὶ τὸ κάλλιον: he forced the likeness toward the more beautiful, nothing forced out."
+- word: "wis.14.19#9"
+  helper: "with"
+  why: "τῇ τέχνῃ: the means, with his craft."
+- word: "wis.14.22#10"
+  lemma: "γνῶσις"
+  tag: "N-ASF"
+  why: "τὴν τοῦ θεοῦ γνῶσιν: the noun, the knowledge of God, with its article τήν; not the verb γνῶσιν."
+- verse: "wis.14.1"
+  why: "Πλοῦν τις ... ἐπιβοᾶται: the comparison σαθρότερον ... πλοίου and the participle phrase τοῦ φέροντος αὐτὸν πλοίου came out \"of the carrying him more decayed than ship\" (rule fault: an article + participle + its object + the article's noun, here a genitive of comparison). Written by the rules otherwise: the ship carrying him after \"than\", and ἄγρια with its noun κύματα."
+  literal:
+    - ["Voyage", 1]
+    - ["one", 2]
+    - ["again", 3]
+    - ["getting ready", [4, get-ready, "στέλλω"]]
+    - ["and", 5]
+    - ["being about", 7]
+    - ["to travel through", [8, travel-through, "διοδεύω"]]
+    - ["wild", 6]
+    - ["waves,", 9]
+    - ["cries out upon", [16, cry-out-upon, "ἐπιβοάω"]]
+    - ["tree", 15]
+    - ["more decayed", [14, decayed, "σαθρός"]]
+    - ["than the", 10]
+    - ["ship", 13]
+    - ["carrying", [11, carry, "φέρω"]]
+    - ["him.", 12]
+- verse: "wis.14.6"
+  why: "The genitive absolute ἀρχῆς γὰρ ἀπολλυμένων ὑπερηφάνων γιγάντων (a time genitive, then the participle and its subject) and the dative phrase τῇ σῇ κυβερνηθεῖσα χειρί came out \"of beginning of perishing of arrogant giants\" and \"to your [one] having been piloted with hand\" (rule faults: a genitive absolute after a time genitive with its subject after the participle; article + possessive + participle + the article's noun). Written by the rules otherwise; σχεδίας is the genitive singular after ἐπί."
+  literal:
+    - ["And", 1]
+    - ["for", 3]
+    - ["at beginning,", 2]
+    - ["arrogant", [5, arrogant, "ὑπερήφανος"]]
+    - ["giants", [6, giant, "γίγας"]]
+    - ["perishing,", [4, perish, "ἀπόλλυμι"]]
+    - ["the hope", 7, 8]
+    - ["of the world", 9, [10, world]]
+    - ["having taken refuge", [13, take-refuge, "καταφεύγω"]]
+    - ["upon", 11]
+    - ["raft", [12, raft, "σχεδία"]]
+    - ["left over", [14, leave-over, "ἀπολείπω"]]
+    - ["to the age", 15, 16]
+    - ["seed", 17]
+    - ["of genesis,", 18]
+    - ["having been piloted", [21, pilot, "κυβερνάω"]]
+    - ["by your", [19, absorbed], 20]
+    - ["hand.", 22]
+- verse: "wis.14.15"
+  why: "ἀώρῳ γὰρ πένθει τρυχόμενος πατήρ ... ἐτίμησεν: the father is the subject, worn down by grief; the rules wrote \"of the being worn down\" and \"he/she/it honored\" (rule fault: an anarthrous participle before its subject noun read into the genitive article phrase after it). Written by the rules otherwise: the participle phrase τοῦ ταχέως ἀφαιρεθέντος τέκνου as the object's genitive, and θεός an idol, \"god\"."
+  literal:
+    - ["For", 2]
+    - ["being worn down", [4, wear-down, "τρύχω"]]
+    - ["by untimely", [1, untimely, "ἄωρος"]]
+    - ["mourning,", [3, mourning, "πένθος"]]
+    - ["father", 5]
+    - ["having made", 11]
+    - ["image", 10]
+    - ["of the", 6]
+    - ["child", 9]
+    - ["having been removed", [8, remove, "ἀφαιρέω"]]
+    - ["quickly,", [7, quickly, "ταχύς"]]
+    - ["honored", [19, honor, "τιμάω"]]
+    - ["the at that time", 12, 13]
+    - ["dead", 14]
+    - ["human", 15]
+    - ["now", 16]
+    - ["as", 17]
+    - ["god,", [18, other-god]]
+    - ["and", 20]
+    - ["handed over", 21]
+    - ["to the subjects", 22, [23, subject, "ὑποχείριος"]]
+    - ["mysteries", 24]
+    - ["and", 25]
+    - ["rites;", [26, rite, "τελετή"]]
+- verse: "wis.14.18"
+  why: "ἡ τοῦ τεχνίτου προετρέψατο φιλοτιμία: the subject is split around its verb; the rules wrote \"the of the craftsman impelled ambition\" (rule fault: article + genitive + verb + the article's noun). Written by the rules otherwise, with καί \"also\" before the object it stresses."
+  literal:
+    - ["But", 3]
+    - ["into", 1]
+    - ["intensifying", [2, intensifying, "ἐπίτασις"]]
+    - ["of religion", 4]
+    - ["the", 8]
+    - ["ambition", [12, ambition, "φιλοτιμία"]]
+    - ["of the craftsman", 9, [10, craftsman, "τεχνίτης"]]
+    - ["impelled", [11, impel, "προτρέπω"]]
+    - ["also", [5, also]]
+    - ["the [ones] being ignorant.", 6, [7, be-ignorant, "ἀγνοέω"]]
+- verse: "wis.14.27"
+  why: "παντὸς ἀρχὴ κακοῦ καὶ αἰτία καὶ πέρας ἐστίν: the predicate of ἐστίν is \"beginning of every bad\"; the rules kept the order, \"the idols of every beginning of bad ... is\", which hangs παντός on the idols (rule fault: a predicate noun with a genitive split around it before εἰμί). Written by the rules otherwise."
+  literal:
+    - ["For", 2]
+    - ["the religion", 1, 6]
+    - ["of the nameless", 3, [4, nameless, "ἀνώνυμος"]]
+    - ["idols", 5]
+    - ["is", 14]
+    - ["beginning", 8]
+    - ["of every", [7, every]]
+    - ["bad", 9]
+    - ["and", 10]
+    - ["charge", 11]
+    - ["and", 12]
+    - ["boundary;", 13]
+# Wisdom 6-9: pinned verses
+- verse: "wis.6.6"
+  why: "ὁ γὰρ ἐλάχιστος συγγνωστός ἐστιν ἐλέους: the predicate adjective stood before the verb after its articular subject, so \"the least pardonable is of mercy\" made it attributive (rule fault: a predicate adjective between an articular adjective subject and εἰμί). The predicate goes after the verb."
+  literal:
+    - ["For", 2]
+    - ["the least", 1, 3]
+    - ["is", 5]
+    - ["pardonable", [4, pardonable, "συγγνωστός"]]
+    - ["of mercy,", 6]
+    - ["but", 8]
+    - ["mighty", 7]
+    - ["mightily", [9, mightily, "δυνατῶς"]]
+    - ["will be examined;", [10, examine, "ἐτάζω"]]
+- verse: "wis.6.7"
+  why: "ὑποστελεῖται πρόσωπον ὁ πάντων δεσπότης: the subject after a neuter object stayed in place with \"he/she/it\", reading as the master shrunk from (rule fault: the subject past an anarthrous neuter object of a middle verb); and μέγεθος, the accusative of what is regarded, became the subject of ἐντραπήσεται. The subject goes before its verb; ἐντρέπω in its sense \"respect\" takes μέγεθος as object, \"nor will he/she/it respect greatness\"."
+  literal:
+    - ["for", 2]
+    - ["the master", 5, 7]
+    - ["of all", 6]
+    - ["will not shrink from", 1, [3, shrink-from, "ὑποστέλλω"]]
+    - ["face,", 4]
+    - ["nor will he/she/it respect", [8, nor], [9, respect, "ἐντρέπω"]]
+    - ["greatness;", 10]
+    - ["because", [11, because]]
+    - ["small", 12]
+    - ["and", 13]
+    - ["great", 14]
+    - ["he", 15]
+    - ["made,", 16]
+    - ["and", [18, and]]
+    - ["similarly", 17]
+    - ["he/she/it takes forethought for", 19]
+    - ["concerning", 20]
+    - ["all;", 21]
+- verse: "wis.6.12"
+  why: "Λαμπρὰ καὶ ἀμάραντός ἐστιν ἡ σοφία: two predicate adjectives joined by καί before the copula; the rule moved only the second, \"Bright and the wisdom is unfading\" (rule fault: predicate members joined by καί before a third person copula whose subject follows). Both go after the verb."
+  literal:
+    - ["The wisdom", 5, 6]
+    - ["is", 4]
+    - ["bright", 1]
+    - ["and", 2]
+    - ["unfading,", [3, unfading, "ἀμάραντος"]]
+    - ["and", 7]
+    - ["easily", [8, easily, "εὐχερῶς"]]
+    - ["he/she/it is viewed", [9, view, "θεωρέω"]]
+    - ["by", [10, by]]
+    - ["the [ones] loving", 11, 12]
+    - ["it;", 13]
+- verse: "wis.6.17"
+  why: "ἀρχὴ γὰρ αὐτῆς ἡ ἀληθεστάτη παιδείας ἐπιθυμία: article + adjective + genitive + noun left the genitive before its noun, and the verbless clause had no linking verb (rule fault: a genitive between an article's adjective and its noun). The genitive goes after its noun, as after article + genitive + noun, and the clause takes \"[is]\", without which it does not read."
+  literal:
+    - ["For", 2]
+    - ["its", 3]
+    - ["beginning", 1]
+    - ["[is]"]
+    - ["the most true", 4, [5, "true", "ἀληθής"]]
+    - ["desire", 7]
+    - ["of discipline,", 6]
+- verse: "wis.6.19"
+  why: "ἀφθαρσία δὲ ἐγγὺς εἶναι ποιεῖ θεοῦ: ποιέω with an infinitive is causative \"make\", not \"do\", and ἐγγύς governs θεοῦ across the verb (rule fault: an improper preposition separated from its genitive). Written with \"[one]\" for the unstated object of \"makes\", without which it does not read."
+  literal:
+    - ["but", 2]
+    - ["incorruption", 1]
+    - ["makes", [5, make]]
+    - ["[one]"]
+    - ["to be", 4]
+    - ["near", 3]
+    - ["God;", 6]
+- verse: "wis.7.2"
+  why: "ἡδονῆς ὕπνῳ συνελθούσης: a genitive absolute with its dative between subject and participle; the rules wrote \"pleasure to sleep of having come together\" (rule fault: a genitive absolute's subject separated from its participle by a dative). Written as a genitive absolute, the dative \"with\" of company; δεκαμηνιαίῳ χρόνῳ the dative of time, \"in\"."
+  literal:
+    - ["in ten-month", [1, ten-month, "δεκαμηνιαῖος"]]
+    - ["time,", 2]
+    - ["having been congealed", [3, congeal, "πήγνυμι"]]
+    - ["in", 4]
+    - ["blood", 5]
+    - ["out of", 6]
+    - ["seed", 7]
+    - ["of man", 8]
+    - ["and", 9]
+    - ["pleasure", [10, pleasure, "ἡδονή"]]
+    - ["having come together", [12, come-together, "συνέρχομαι"]]
+    - ["with sleep;", 11]
+- verse: "wis.7.3"
+  why: "καὶ ἐγὼ δέ: καί is adverbial \"also\" beside δέ, but δέ did not move before it (\"also but I\"); ἐπὶ τὴν ὁμοιοπαθῆ κατέπεσον γῆν and πρώτην φωνὴν τὴν ὁμοίαν πᾶσιν ἴσα κλαίων split their noun phrases around the verb (rule fault: hyperbaton, an article and adjective parted from their noun by the verb), giving \"I fell down earth\" and \"first like voice all equal weeping\". The phrases are joined; the participle goes first with its object."
+  literal:
+    - ["But", 3]
+    - ["also", [1, also]]
+    - ["I", 2]
+    - ["having come to be", 4]
+    - ["drew", [5, draw, "σπάω"]]
+    - ["the common", 6, 7]
+    - ["air,", 8]
+    - ["and", 9]
+    - ["I fell down", [13, fall-down, "καταπίπτω"]]
+    - ["upon", 10]
+    - ["the like-suffering", 11, [12, like-suffering, "ὁμοιοπαθής"]]
+    - ["earth,", 14]
+    - ["weeping", 21]
+    - ["first", 15]
+    - ["voice,", 16]
+    - ["the like", [17, the], [18, like, "ὅμοιος"]]
+    - ["to all,", 19]
+    - ["equal;", 20]
+- verse: "wis.7.5"
+  why: "ἑτέραν ἔσχεν γενέσεως ἀρχήν: the adjective and genitive parted from their noun by the verb (rule fault: hyperbaton), \"other had of genesis beginning\". The noun phrase goes whole after the verb."
+  literal:
+    - ["For", 2]
+    - ["no one", 1]
+    - ["king", 3]
+    - ["had", 5]
+    - ["other", 4]
+    - ["beginning", 7]
+    - ["of genesis;", 6]
+- verse: "wis.7.10"
+  why: "ὅτι ἀκοίμητον τὸ ἐκ ταύτης φέγγος: a predicate adjective before its articular subject with a prepositional phrase between article and noun; the rules wrote \"sleepless out of this brightness\", the article unrendered and no linking verb (rule fault: the predicate-first verbless clause past article + prepositional phrase + noun). Written as the verbless clause \"sleepless [is] the brightness out of this\"."
+  literal:
+    - ["beyond", 1]
+    - ["health", [2, health, "ὑγίεια"]]
+    - ["and", 3]
+    - ["shapeliness", [4, shapeliness, "εὐμορφία"]]
+    - ["I loved", 5]
+    - ["it,", 6]
+    - ["and", 7]
+    - ["I preferred", [8, prefer, "προαιρέω"]]
+    - ["it", 9]
+    - ["in place of", 10]
+    - ["light", 11]
+    - ["to have,", 12]
+    - ["because", [13, because]]
+    - ["sleepless", [14, sleepless, "ἀκοίμητος"]]
+    - ["[is]"]
+    - ["the brightness", [15, the], 18]
+    - ["out of", 16]
+    - ["this.", 17]
+- verse: "wis.7.15"
+  why: "ὅτι αὐτὸς καὶ τῆς σοφίας ὁδηγός ἐστιν καὶ τῶν σοφῶν διορθωτής: a reason (God guides wisdom), not the content of the speech, and καί ... καί \"both ... and\"; the rules kept the predicate nouns before the copula with their genitives first, \"he and of the wisdom guide is and of the wise corrector\" (rule fault: a predicate noun with a fronted genitive before a third person copula). The predicates go after the verb, each genitive after its noun."
+  literal:
+    - ["But", 2]
+    - ["to me", 1]
+    - ["may", 3]
+    - ["God", [4, unrendered], 5]
+    - ["give", {cont: 3}]
+    - ["to say", 6]
+    - ["according to", 7]
+    - ["resolution", 8]
+    - ["and", 9]
+    - ["to ponder", [10, ponder, "ἐνθυμέομαι"]]
+    - ["worthily", 11]
+    - ["of the [things] given,", 12, [13, give, "δίδωμι"]]
+    - ["because", [14, because]]
+    - ["he", 15]
+    - ["is", 20]
+    - ["both", [16, both]]
+    - ["guide", [19, guide, "ὁδηγός"]]
+    - ["of the wisdom", 17, 18]
+    - ["and", 21]
+    - ["corrector", [24, corrector, "διορθωτής"]]
+    - ["of the wise.", 22, 23]
+- verse: "wis.7.22"
+  why: "ἡ γὰρ πάντων τεχνῖτις ἐδίδαξέν με σοφία: σοφία is the subject in apposition to ἡ τεχνῖτις; διδάσκω takes two accusatives, so the rules read the nominative as a second object, \"taught me wisdom\" (rule fault: a nominative after the object pronoun of a verb of two accusatives). Ἔστιν ... πνεῦμα is existential, \"[there] is\"."
+  literal:
+    - ["for", 2]
+    - ["the craftswoman", 1, [4, craftswoman, "τεχνῖτις"]]
+    - ["of all,", 3]
+    - ["wisdom,", 7]
+    - ["taught", 5]
+    - ["me.", 6]
+    - ["For", 9]
+    - ["[there]"]
+    - ["is", 8]
+    - ["in", 10]
+    - ["it", 11]
+    - ["intellectual", [13, intellectual, "νοερός"]]
+    - ["spirit,", 12]
+    - ["holy,", 14]
+    - ["only-born,", [15, only-begotten, "μονογενής"]]
+    - ["many-parted,", [16, many-parted, "πολυμερής"]]
+    - ["thin,", 17]
+    - ["nimble,", [18, nimble, "εὐκίνητος"]]
+    - ["distinct,", [19, distinct, "τρανός"]]
+    - ["unsoiled,", [20, unsoiled, "ἀμόλυντος"]]
+    - ["clear,", [21, clear, "σαφής"]]
+    - ["harmless,", [22, harmless, "ἀπήμαντος"]]
+    - ["good-loving,", 23]
+    - ["keen,", 24]
+    - ["unhindered,", [25, unhindered, "ἀκώλυτος"]]
+    - ["beneficent,", [26, beneficent, "εὐεργετικός"]]
+- verse: "wis.7.23"
+  why: "διὰ πάντων χωροῦν πνευμάτων νοερῶν καθαρῶν λεπτοτάτων: πάντων agrees with πνευμάτων across the participle (rule fault: hyperbaton, πᾶς parted from its noun); the rules wrote \"through all containing of intellectual spirits\". χωρέω here is intransitive \"advance\", the noun phrase whole after it."
+  literal:
+    - ["human-loving,", [1, human-loving, "φιλάνθρωπος"]]
+    - ["firm,", [2, firm, "βέβαιος"]]
+    - ["safe,", 3]
+    - ["carefree,", [4, carefree, "ἀμέριμνος"]]
+    - ["all-powerful,", [5, all-powerful, "παντοδύναμος"]]
+    - ["all-overseeing,", [6, all-overseeing, "πανεπίσκοπος"]]
+    - ["and", 7]
+    - ["advancing", [10, advance, "χωρέω"]]
+    - ["through", 8]
+    - ["all", 9]
+    - ["intellectual", [12, intellectual, "νοερός"]]
+    - ["clean", [13, clean, "καθαρός"]]
+    - ["most thin", [14, thin, "λεπτός"]]
+    - ["spirits.", 11]
+- verse: "wis.7.24"
+  why: "πάσης γὰρ κινήσεως κινητικώτερον σοφία: a verbless clause with its genitive of comparison before the comparative and its subject last; the rules wrote \"of every movement more mobile wisdom\" (rule fault: a fronted genitive of comparison in a verbless clause whose subject follows). Written \"wisdom [is] more mobile than every movement\"; χωρεῖ is intransitive \"advance\"."
+  literal:
+    - ["For", 2]
+    - ["wisdom", 5]
+    - ["[is]"]
+    - ["more mobile", [4, mobile, "κινητικός"]]
+    - ["than every", [1, every]]
+    - ["movement,", [3, movement, "κίνησις"]]
+    - ["but", 7]
+    - ["he/she/it pervades", [6, pervade, "διήκω"]]
+    - ["and", 8]
+    - ["advances", [9, advance]]
+    - ["through", 10]
+    - ["all", 11]
+    - ["because of", [12, because-of]]
+    - ["the cleanness.", 13, 14]
+- verse: "wis.7.28"
+  why: "τὸν σοφίᾳ συνοικοῦντα: article + dative + participle; the article cannot agree with the dative after it (check error article-disagrees), and the rules wrote \"the by wisdom dwelling with\" (rule fault: an article's participle with its dative object between). Written \"the [one] dwelling with wisdom\", the object fronted before the verb put after it as the rules put a fronted object."
+  literal:
+    - ["for", 2]
+    - ["God", [4, unrendered], 5]
+    - ["loves", 3]
+    - ["nothing", [1, nothing]]
+    - ["if", 6]
+    - ["not", 7]
+    - ["the [one]", 8]
+    - ["dwelling with", [10, dwell-with, "συνοικέω"]]
+    - ["wisdom.", 9]
+- verse: "wis.7.30"
+  why: "τοῦτο μὲν γὰρ διαδέχεται νύξ: τοῦτο (the light of 7:29) is the object, νύξ the subject; the rules wrote \"this night takes over\", the demonstrative read as night's (rule fault: an accusative demonstrative before its verb and a nominative after it). Likewise σοφίας, the genitive object of ἀντισχύω, goes after its verb."
+  literal:
+    - ["on one hand", 2]
+    - ["for", 3]
+    - ["night", 5]
+    - ["takes over", [4, take-over, "διαδέχομαι"]]
+    - ["this,", 1]
+    - ["but", 7]
+    - ["wickedness", 10]
+    - ["does not prevail against", 8, [9, prevail-against, "ἀντισχύω"]]
+    - ["wisdom.", 6]
+- verse: "wis.8.5"
+  why: "τί σοφίας πλουσιώτερον τῆς τὰ πάντα ἐργαζομένης: σοφίας is the genitive of comparison and τῆς ... ἐργαζομένης its apposition; the rules put \"than\" on the apposition, \"what of wisdom more rich than the [one] working\", which compares wisdom with the one working (rule fault: a fronted genitive of comparison with an articular apposition after the comparative). The verbless question takes \"[is]\"."
+  literal:
+    - ["But", 2]
+    - ["if", 1]
+    - ["wealth", 3]
+    - ["is", 4]
+    - ["desirable", [5, desirable, "ἐπιθυμητός"]]
+    - ["asset", 6]
+    - ["in", 7]
+    - ["lifetime,", [8, lifetime, "βίος"]]
+    - ["what", 9]
+    - ["[is]"]
+    - ["more rich", [11, rich, "πλούσιος"]]
+    - ["than wisdom,", 10]
+    - ["the [one] working", 12, [15, work, "ἐργάζομαι"]]
+    - ["all", 14]
+    - ["the [things]?", 13]
+- verse: "wis.8.6"
+  why: "τίς αὐτῆς τῶν ὄντων μᾶλλόν ἐστιν τεχνῖτις: αὐτῆς is the genitive of comparison with μᾶλλον and τῶν ὄντων the genitive of τεχνῖτις; the rules wrote \"who of it of the [ones] being more is craftswoman\" (rule fault: a genitive of comparison before μᾶλλον). Each genitive goes after the word that governs it."
+  literal:
+    - ["But", 2]
+    - ["if", 1]
+    - ["prudence", [3, prudence, "φρόνησις"]]
+    - ["works,", 4]
+    - ["who", 5]
+    - ["more", 9]
+    - ["than it", 6]
+    - ["is", 10]
+    - ["craftswoman", [11, craftswoman, "τεχνῖτις"]]
+    - ["of the [ones] being?", 7, 8]
+- verse: "wis.9.1"
+  why: "Θεὲ πατέρων καὶ Κύριε τοῦ ἐλέους σου: two vocatives joined by καί; Swete's capital Κύριε after καί was taken to open speech, \"and, Lord\" (rule fault: a capital vocative after καί in an address). The address goes on with \"and lord\"; ὁ ποιήσας τὰ πάντα is God's making, \"make\", not \"do\"."
+  literal:
+    - ["God", 1]
+    - ["of fathers", 2]
+    - ["and", 3]
+    - ["lord", 4]
+    - ["of your", 7]
+    - ["mercy,", [5, absorbed], 6]
+    - ["the [one] having made", 8, [9, make]]
+    - ["all", 11]
+    - ["the [things]", 10]
+    - ["in", 12]
+    - ["your", 14]
+    - ["word,", 13]
+- verse: "wis.9.6"
+  why: "τῆς ἀπὸ σοῦ σοφίας ἀπούσης: a genitive absolute with article + prepositional phrase + noun; the rules wrote \"of the [one] from you of wisdom being absent\" (rule fault: a genitive absolute whose subject has a prepositional phrase between article and noun). Written as a genitive absolute, the noun after its article and the phrase after the noun."
+  literal:
+    - ["for", 2]
+    - ["and if", 1]
+    - ["one", 3]
+    - ["be", 4]
+    - ["perfect", 5]
+    - ["in", 6]
+    - ["sons", 7]
+    - ["of humans,", 8]
+    - ["the", [9, the]]
+    - ["wisdom", 12]
+    - ["from", 10]
+    - ["you", 11]
+    - ["being absent", [13, be-absent, "ἄπειμι (I)"]]
+    - ["into", 14]
+    - ["nothing", [15, nothing]]
+    - ["he/she/it will be reckoned.", 16]
+- verse: "wis.9.12"
+  why: "καὶ ἔσται προσδεκτὰ τὰ ἔργα μου: the subject τὰ ἔργα follows the predicate after the copula; the rules gave the verb \"he/she/it\" and left \"my works\" after the predicate (rule fault: an articular neuter plural subject after copula + predicate adjective). The subject goes before the verb."
+  literal:
+    - ["and", 1]
+    - ["my", 6]
+    - ["works", [4, absorbed], 5]
+    - ["will be", 2]
+    - ["agreeable,", [3, agreeable, "προσδεκτός"]]
+    - ["and", 7]
+    - ["I will judge between", [8, judge-between, "διακρίνω"]]
+    - ["your", 11]
+    - ["people", [9, absorbed], 10]
+    - ["justly,", 12]
+    - ["and", 13]
+    - ["I will be", 14]
+    - ["worthy", 15]
+    - ["of thrones", 16]
+    - ["of my", 18]
+    - ["father.", 17]
+- verse: "wis.9.18"
+  why: "αἱ τρίβοι τῶν ἐπὶ γῆς: the moved subject left its genitive's prepositional phrase behind, \"the paths of the [ones] were rectified upon earth\" (rule fault: an articular genitive with a prepositional phrase in a subject that moves); and τὰ ἀρεστά σου ἐδιδάχθησαν ἄνθρωποι, the thing taught before a passive of teaching with its subject after, read as \"your pleasing humans\" (rule fault: the retained accusative of a passive of διδάσκω). The subject goes before each verb, the retained accusative after it."
+  literal:
+    - ["And", 1]
+    - ["so", 2]
+    - ["the paths", 4, [5, path, "τρίβος"]]
+    - ["of the [ones]", 6]
+    - ["upon", 7]
+    - ["earth", 8]
+    - ["were rectified,", [3, rectify, "διορθόω"]]
+    - ["and", 9]
+    - ["humans", 14]
+    - ["were taught", 13]
+    - ["your", 12]
+    - ["pleasing [things],", [10, absorbed], 11]
+    - ["and", 15]
+    - ["by the wisdom", 16, 17]
+    - ["they were saved.", [18, save, "σῴζω"]]
+# Wisdom 7 (γνῶσιν)
+- word: "wis.7.17#7"
+  lemma: "γνῶσις"
+  tag: "N-ASF"
+  why: "ἔδωκεν ... γνῶσιν ἀψευδῆ: the noun, object of ἔδωκεν with its adjective, not the subjunctive of γινώσκω (no ἵνα or ἐάν here)."
+# Wisdom 15
+- word: "wis.15.1#11"
+  helper: "with"
+  why: "ἐλέει διοικῶν τὰ πάντα: the dative of manner, governing with mercy; \"to mercy\" makes mercy the one governed."
+- word: "wis.15.3#4"
+  after: "[is]"
+  why: "τὸ γὰρ ἐπίστασθαί σε ὁλόκληρος δικαιοσύνη: a verbless clause, the articular infinitive its subject; it does not read without the linking verb."
+- word: "wis.15.3#12"
+  before: "[is]"
+  why: "καὶ εἰδέναι σου τὸ κράτος ῥίζα ἀθανασίας: the second verbless clause of the verse; it does not read without the linking verb."
+- word: "wis.15.4#3"
+  subject: ""
+  why: "ἐπλάνησεν: its subject is ἐπίνοια after it; a pronoun beside it made a second subject."
+- word: "wis.15.4#14"
+  helper: "with"
+  why: "εἶδος σπιλωθὲν χρώμασιν διηλλαγμένοις: daubed with varied colors, the means."
+- word: "wis.15.4#15"
+  sense: alter
+  why: "χρώμασιν διηλλαγμένοις: colors changed one from another, varied; nothing reconciled."
+- word: "wis.15.6#6"
+  after: "[are]"
+  why: "κακῶν ἐρασταὶ ἄξιοί τε τοιούτων ἐλπίδων καὶ οἱ δρῶντες ...: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.15.7#6"
+  sense: squeeze
+  why: "κεραμεὺς ἁπαλὴν γῆν θλίβων: the potter pressing soft clay, not afflicting it."
+- word: "wis.15.7#16"
+  sense: same
+  english: "same"
+  why: "ἐκ τοῦ αὐτοῦ πηλοῦ: αὐτός with the article is \"the same\", the one clay of both kinds of vessel (as in 15:8), not \"his\"."
+- word: "wis.15.7#38"
+  sense: usage
+  why: "τίς ἑκάστου ἐστὶν ἡ χρῆσις: the use each vessel is for, not a lending."
+- word: "wis.15.7#40"
+  before: "[is]"
+  why: "κριτὴς ὁ πηλουργός: a verbless clause, the predicate first; \"judge the clayworker\" reads as a command."
+- word: "wis.15.9#25"
+  sense: account
+  why: "δόξαν ἡγεῖται: he counts it glory, accounts; he does not go ahead."
+- word: "wis.15.9#26"
+  sense: that
+  why: "δόξαν ἡγεῖται ὅτι κίβδηλα πλάσσει: the content of what he counts glory, that he molds counterfeits."
+- word: "wis.15.10#1"
+  after: "[is]"
+  why: "σποδὸς ἡ καρδία αὐτοῦ: a verbless clause; it does not read without the linking verb."
+- word: "wis.15.10#7"
+  after: "[is]"
+  why: "καὶ γῆς εὐτελεστέρα ἡ ἐλπὶς αὐτοῦ: the second verbless clause; it does not read without the linking verb."
+- word: "wis.15.10#11"
+  helper: "than"
+  why: "πηλοῦ τε ἀτιμότερος: the genitive of comparison before its comparative, as γῆς εὐτελεστέρα before it."
+- word: "wis.15.10#13"
+  after: "[is]"
+  why: "πηλοῦ τε ἀτιμότερος ὁ βίος αὐτοῦ: the third verbless clause; it does not read without the linking verb."
+- word: "wis.15.10#16"
+  english: "his/its"
+  why: "αὐτοῦ, the potter's as in the two clauses before; the nearest noun, πηλός, is a thing."
+- word: "wis.15.11#8"
+  sense: breathe-into
+  why: "τὸν ἐμπνεύσαντα αὐτῷ ψυχήν: the one who breathed a soul into him, transitive, not drawing breath."
+- word: "wis.15.13#8"
+  sense: matter
+  why: "ὕλης γεώδους: the earthy stuff the vessels are made of, matter, not brushwood."
+- word: "wis.15.14#3"
+  before: "[are]"
+  why: "πάντες δὲ ἀφρονέστατοι ... οἱ ἐχθροὶ τοῦ λαοῦ σου: a verbless clause; it does not read without the linking verb."
+- word: "wis.15.15#2"
+  sense: also
+  why: "ὅτι καὶ πάντα τὰ εἴδωλα: καί stresses the idols, also all of them; there is nothing for \"and\" to join."
+- word: "wis.15.15#5"
+  tag: "N-APN"
+  why: "τὰ εἴδωλα ... ἐλογίσαντο θεούς: the idols are the object they reckoned gods; read as nominative they became the reckoners."
+- word: "wis.15.15#9"
+  sense: other-god
+  why: "ἐλογίσαντο θεούς: the idols counted gods, not the God of Israel."
+- word: "wis.15.15#13"
+  sense: usage
+  why: "οὔτε ὀμμάτων χρῆσις εἰς ὅρασιν: no use of eyes for seeing, not a lending."
+- word: "wis.15.16#18"
+  sense: other-god
+  why: "πλάσαι θεόν: a human forming a god like himself, an idol."
+- word: "wis.15.17#4"
+  tag: "A-ASN"
+  after: "[thing]"
+  why: "νεκρὸν ἐργάζεται: the dead thing he works, the object; read as nominative it made the maker dead."
+- word: "wis.15.18#13"
+  subject: "they"
+  why: "ἀνοίᾳ γὰρ συγκρινόμενα τῶν ἄλλων ἐστὶ χείρονα: the neuter plural ζῷα is the subject, with the singular verb; \"he/she/it\" hid that."
+- word: "wis.15.19#7"
+  lemma: "ὄψις"
+  tag: "N-DSF"
+  why: "ὡς ἐν ζῴων ὄψει: in the look of animals, the noun after ἐν; not the verb \"you will see\"."
+- word: "wis.15.19#20"
+  english: "his/its"
+  why: "τὴν εὐλογίαν αὐτοῦ: the blessing of the θεός named just before, a person; the rules took the nearer thing ἔπαινον."
+- verse: "wis.15.8"
+  why: "τὸ τῆς ψυχῆς ἀπαιτηθεὶς χρέος: the participle sits between the article with its genitive and its noun, and the rules wrote \"the of the soul having been demanded back debt\" (rule fault: article + genitive + participle + the article's noun; compare 14:18). Written by the rules otherwise: μετ’ ὀλίγον \"after few\" (μετά with the accusative), ὅς \"who\" of the potter, and θεός an idol, \"god\"."
+  literal:
+    - ["and", 1]
+    - ["evil-toiling", [2, evil-toiling, "κακόμοχθος"]]
+    - ["vain", [4, vain, "μάταιος"]]
+    - ["god", [3, other-god]]
+    - ["out of", 5]
+    - ["the same", 6, [7, same]]
+    - ["he forms", [8, form, "πλάσσω"]]
+    - ["of clay,", 9]
+    - ["who", 10]
+    - ["before", 11]
+    - ["small", 12]
+    - ["out of", 13]
+    - ["earth", 14]
+    - ["having come to be", [15, come-to-be, "γίνομαι"]]
+    - ["after", [16, after]]
+    - ["few", 17]
+    - ["goes", 18]
+    - ["out of", 19]
+    - ["which", 20]
+    - ["he/she/it was taken,", [21, take, "λαμβάνω"]]
+    - ["having been demanded back", [25, demand-back, "ἀπαιτέω"]]
+    - ["the", 22]
+    - ["debt", [26, debt, "χρέος"]]
+    - ["of the soul.", 23, 24]
+- word: "wis.15.11#9"
+  helper: ""
+  why: "τὸν ἐμπνεύσαντα αὐτῷ ψυχήν: the one breathed into, after \"breathe into\"; a second \"to\" doubles it."
+# Wisdom 10
+- word: "wis.10.1#4"
+  sense: world
+  why: "πρωτόπλαστον πατέρα κόσμου: the father of the world, the ordered whole that was made; not adornment."
+- word: "wis.10.1#10"
+  english: "him"
+  why: "ἐξείλατο αὐτόν: the masculine takes up πατέρα, the one subject of the verse; \"it\" read it as the transgression."
+- word: "wis.10.3#10"
+  sense: perish-together
+  why: "συναπώλετο: the middle, he perished together with his fratricidal rages; he did not destroy them."
+- word: "wis.10.8#16"
+  sense: leave-over
+  why: "τῆς ἀφροσύνης ἀπέλιπον τῷ βίῳ μνημόσυνον: they left behind a memorial of their folly to life; not \"fell short\"."
+- word: "wis.10.11#3"
+  sense: overmaster
+  why: "ἐν πλεονεξίᾳ κατισχυόντων αὐτόν: those overpowering him in their greed; not \"making him strong\"."
+- word: "wis.10.12#17"
+  sense: all
+  english: "than all"
+  why: "παντὸς δυνατωτέρα: a genitive of comparison after the comparative, mightier than all."
+- word: "wis.10.14#2"
+  english: "him"
+  why: "συνκατέβη αὐτῷ: the masculine pronoun runs on from αὐτόν in 10.12-13, the righteous man; not \"him/it\" with λάκκον nearest."
+- word: "wis.10.14#7"
+  sense: bond
+  why: "ἐν δεσμοῖς: in bonds, the prisoner's chains, with the pit; not bundles."
+- word: "wis.10.14#9"
+  sense: let-go
+  why: "οὐκ ἀφῆκεν αὐτόν: she did not let him go, did not leave him; not \"forgive\"."
+- word: "wis.10.14#10"
+  english: "him"
+  why: "αὐτόν: the same masculine person as συνκατέβη αὐτῷ; \"it\" took the pit or bonds."
+- word: "wis.10.14#13"
+  english: "to him"
+  why: "ἤνεγκεν αὐτῷ: the same person; the rules left it open with σκῆπτρα nearest."
+- word: "wis.10.14#18"
+  english: "of [the ones] tyrannizing"
+  why: "ἐξουσίαν τυραννούντων αὐτοῦ: authority over those lording it over him; the participle is a substantive."
+- word: "wis.10.14#19"
+  english: "him"
+  why: "τυραννούντων αὐτοῦ: the genitive object of the verb of ruling, the same person."
+- word: "wis.10.14#25"
+  english: "him"
+  why: "τοὺς μωμησαμένους αὐτόν: those who found fault with him, the same person."
+- word: "wis.10.14#28"
+  english: "to him"
+  why: "ἔδωκεν αὐτῷ δόξαν: the same person; the rules left it open."
+- word: "wis.10.17#16"
+  tag: "N-GSF"
+  why: "εἰς σκέπην ἡμέρας καὶ εἰς φλόγα ἄστρων τὴν νύκτα: a shelter of day beside a flame of stars by night; the genitive singular, not the accusative plural."
+# Wisdom 11
+- word: "wis.11.14#4"
+  sense: exposure
+  why: "τὸν ἐν ἐκθέσει πάλαι ῥιφέντα: the one cast out long ago in exposure, an infant put out; not a setting forth."
+- word: "wis.11.14#7"
+  sense: renounce
+  why: "ἀπεῖπον χλευάζοντες: whom they had renounced, sneering; ἀπεῖπον with an accusative person is to disown, not to forbid."
+- word: "wis.11.15#11"
+  sense: unreasoning
+  why: "ἐθρήσκευον ἄλογα ἑρπετά: reptiles without reason, as ἀλόγων ζῴων later in the verse; not speechless."
+- word: "wis.11.17#11"
+  sense: world
+  why: "κτίσασα τὸν κόσμον ἐξ ἀμόρφου ὕλης: the world created out of formless matter; not adornment."
+- word: "wis.11.17#14"
+  sense: matter
+  why: "ἐξ ἀμόρφου ὕλης: formless matter, the stuff the world is made from; not wood."
+- word: "wis.11.22#8"
+  sense: world
+  why: "ὅλος ὁ κόσμος ἐναντίον σου: the whole world before you, as a grain in the scale; not adornment."
+- word: "wis.11.24#15"
+  sense: anything
+  why: "οὐδὲ γὰρ ἂν μισῶν τι κατεσκεύασας: hating anything, the indefinite object; not \"one\" person."
+- word: "wis.11.24#10"
+  sense: make
+  why: "οὐδὲν βδελύσσῃ ὧν ἐποίησας: nothing of what you made, the things that exist; ἐποίησας of creation."
+- verse: "wis.11.25"
+  why: "πῶς δὲ ἔμεινεν ἄν τι εἰ μὴ σὺ ἠθέλησας: a past unreal condition, ἄν with the aorist, \"how would anything have stayed\"; the rules left ἄν unrendered, made τι \"one\" and \"would not have wanted\" of the protasis (rule fault: ἄν with an aorist indicative apodosis before εἰ μή). Written by the rules otherwise, with τὸ μὴ κληθέν \"the [thing] not called\"."
+  literal:
+    - ["But", 2]
+    - ["how", 1]
+    - ["would", [4, unrendered]]
+    - ["anything", [5, anything]]
+    - ["have stayed", 3]
+    - ["if", 6]
+    - ["you", 8]
+    - ["had not wanted,", 7, 9]
+    - ["or", 10]
+    - ["the [thing] not", 11, 12]
+    - ["having been called", 13]
+    - ["by", [14, by]]
+    - ["you", 15]
+    - ["was it maintained?", [16, maintain, "διατηρέω"]]
+- verse: "wis.11.26"
+  why: "ὅτι σά ἐστιν: a neuter plural subject with a singular verb, πάντα taken up as σά, \"they are yours\"; the rules wrote \"your he/she/it is\" (rule fault: a neuter plural predicate possessive with ἐστιν). Written by the rules otherwise."
+  literal:
+    - ["But", 2]
+    - ["you spare", [1, spare, "φείδομαι"]]
+    - ["all,", 3]
+    - ["because", [4, because]]
+    - ["they are", 6]
+    - ["yours,", 5]
+    - ["Soul-loving", [8, soul-loving, "φιλόψυχος"]]
+    - ["master.", 7]
+# Wisdom 12
+- verse: "wis.12.7"
+  why: "ἡ παρὰ σοὶ πασῶν τιμιωτάτη γῆ is the subject of δέξηται, the land most precious of all before you; the rules made a \"she\" subject and left \"the [one] beside you ... earth\" after the object. Written by the rules otherwise."
+  literal:
+    - ["so that", 1]
+    - ["the", 7]
+    - ["earth", 12]
+    - ["beside", 8]
+    - ["you", 9]
+    - ["most precious", [11, precious, "τίμιος"]]
+    - ["of all", 10]
+    - ["may receive", 4]
+    - ["worthy", [2, worthy, "ἄξιος"]]
+    - ["exile", [3, exile, "ἀποικία"]]
+    - ["of servants", 6]
+    - ["of God.", 5]
+- word: "wis.12.10#10"
+  sense: that
+  why: "οὐκ ἀγνοῶν ὅτι: not ignorant that, the content of what he knew; not a cause."
+- word: "wis.12.10#21"
+  sense: that
+  why: "καὶ ὅτι οὐ μὴ ἀλλαγῇ: the second thing he was not ignorant of, as the first ὅτι."
+- word: "wis.12.15#15"
+  sense: account
+  why: "ἀλλότριον ἡγούμενος τῆς σῆς δυνάμεως: accounting it foreign to your power; not governing."
+- verse: "wis.12.16"
+  why: "καὶ τὸ πάντων σε δεσπόζειν πάντων φείδεσθαι ποιεῖ: the articular infinitive with σε as its subject and πάντων as its object is the subject of ποιεῖ, which makes [you] spare all; the rules wrote \"the of all you to be master\" and \"he/she/it does\" (rule fault: an articular infinitive with its genitive object and accusative subject between article and infinitive). The verbless first clause takes [is]."
+  literal:
+    - ["For", 2]
+    - ["your", 4]
+    - ["strength", [1, absorbed], 3]
+    - ["[is]"]
+    - ["beginning", 6]
+    - ["of righteousness,", 5]
+    - ["and", 7]
+    - ["your", 10]
+    - ["being master", [8, infinitive], [11, be-master, "δεσπόζω"]]
+    - ["of all", 9]
+    - ["makes", [14, make]]
+    - ["[you]"]
+    - ["spare", [13, spare, "φείδομαι"]]
+    - ["all;", 12]
+- word: "wis.12.19#10"
+  sense: that
+  why: "ἐδίδαξας ... ὅτι δεῖ: you taught that it is needful, the content of the teaching."
+- word: "wis.12.21#2"
+  sense: how-much
+  why: "μετὰ πόσης ἀκριβείας: with how much exactness, a singular abstract; not \"how many\"."
+- verse: "wis.12.24"
+  why: "τῶν πλάνης ὁδῶν μακρότερον: a genitive of comparison, farther than the ways of error, with πλάνης between article and noun; νηπίων δίκην ἀφρόνων: δίκην with a genitive, like witless infants. The rules wrote \"of the of error of ways\" and \"of infants justice\" (rule fault: a genitive of comparison after a comparative adverb, and an article with a genitive inside it). Written by the rules otherwise."
+  literal:
+    - ["For", 2]
+    - ["also", [1, also]]
+    - ["farther", [6, farther, "μακρός"]]
+    - ["than the ways", 3, 5]
+    - ["of error", 4]
+    - ["they wandered,", 7]
+    - ["thinking", [9, think, "ὑπολαμβάνω"]]
+    - ["gods", 8]
+    - ["the [things]", 10]
+    - ["also", [11, also]]
+    - ["in", 12]
+    - ["animals", [13, animal, "ζῷον"]]
+    - ["of the enemies", 14, 15]
+    - ["ignoble,", [16, ignoble, "ἄτιμος"]]
+    - ["having been deceived", [20, deceive, "ψεύδω"]]
+    - ["like", [18, like, "δίκη"]]
+    - ["witless", 19]
+    - ["infants.", 17]
+- word: "wis.12.25#4"
+  sense: child
+  why: "ὡς παισὶν ἀλογίστοις: as to unreasoning children, with νηπίων in 12.24; not servants."
+- word: "wis.12.26#1"
+  sense: the
+  english: "the [ones]"
+  why: "οἱ δὲ ... μὴ νουθετηθέντες: the article with its participle, those not admonished, the subject of πειράσουσιν."
+- word: "wis.12.27#10"
+  sense: deem
+  why: "οὓς ἐδόκουν θεούς: those they deemed gods, δοκέω with a double accusative; not \"seeming\"."
+- word: "wis.12.27#16"
+  english: "whom"
+  why: "ἰδόντες ὃν πάλαι ἠρνοῦντο εἰδέναι θεόν: the one whom they had long denied knowing, God."
+# Wisdom 13
+- word: "wis.13.2#19"
+  sense: world
+  why: "φωστῆρας οὐρανοῦ πρυτάνεις κόσμου: the lights of heaven as presiders over the world; not adornment."
+- word: "wis.13.3#10"
+  sense: how-much
+  english: "by how much"
+  why: "πόσῳ ... βελτίων: a dative of the measure of difference with the comparative, by how much better."
+- word: "wis.13.4#10"
+  sense: how-much
+  english: "by how much"
+  why: "πόσῳ ... δυνατώτερος: the dative of measure with the comparative, as in 13.3."
+- word: "wis.13.7#12"
+  sense: that
+  why: "πείθονται τῇ ὄψει ὅτι καλά: they are persuaded by the sight that the things seen are beautiful; the content, not a cause."
+- word: "wis.13.9#17"
+  tag: "V-2AAI-3P"
+  why: "πῶς τάχιον οὐχ εὗρον: the same subject as ἴσχυσαν and δύνωνται, they; not \"I\"."
+- word: "wis.13.10#28"
+  tag: "A-GSF"
+  why: "χειρὸς ἔργον ἀρχαίας: the work of an ancient hand, the adjective with χειρός; not an accusative plural."
+- word: "wis.13.13#19"
+  english: "his"
+  why: "ἐν ἐπιμελείᾳ ἀργίας αὐτοῦ: the woodcutter's idleness, the subject of ἔγλυψεν; not the wood's."
+- word: "wis.13.16#10"
+  sense: be-unable
+  why: "ἀδυνατεῖ ἑαυτῷ βοηθῆσαι: it is unable to help itself, with the infinitive; not \"is impossible\"."
+# Wisdom 16
+- word: "wis.16.1#4"
+  after: "[things]"
+  why: "δι’ ὁμοίων: through like things, a neuter plural with no noun; \"through like\" does not read."
+- word: "wis.16.3#23"
+  sense: strange
+  why: "ξένης μετάσχωσι γεύσεως: a strange taste, the adjective of a thing, not a guest."
+- word: "wis.16.12#7"
+  subject: ""
+  why: "οὔτε βοτάνη οὔτε μάλαγμα ἐθεράπευσεν: the herb and the poultice are the subject before the verb; a pronoun made a second one."
+- word: "wis.16.14#5"
+  helper: "by"
+  why: "ἀποκτέννει μὲν τῇ κακίᾳ αὐτοῦ: he kills by his wickedness, the means."
+- word: "wis.16.14#12"
+  subject: ""
+  why: "ἐξελθὸν δὲ πνεῦμα οὐκ ἀναστρέφει: πνεῦμα is the subject before the verb; \"it\" doubled it."
+- word: "wis.16.14#14"
+  sense: loose
+  why: "οὐδὲ ἀναλύει ψυχὴν παραλημφθεῖσαν: he does not set loose a soul taken away; transitive, not returning."
+- word: "wis.16.15#6"
+  sense: impossible
+  why: "τὴν δὲ σὴν χεῖρα φυγεῖν ἀδύνατόν ἐστιν: to flee your hand is impossible, the neuter predicate of a deed, not powerless."
+- word: "wis.16.16#11"
+  sense: strange
+  helper: "by"
+  why: "ξένοις ὑετοῖς ... διωκόμενοι: pursued by strange rains, the adjective of a thing and the means after a passive."
+- word: "wis.16.16#18"
+  helper: ""
+  why: "ὄμβροις ... ἀπαραιτήτοις: the adjective of the rainstorms after its noun, with no helper of its own."
+- word: "wis.16.16#20"
+  helper: "by"
+  why: "πυρὶ καταναλισκόμενοι: consumed by fire, the means after a passive."
+- word: "wis.16.18#20"
+  helper: "by"
+  why: "θεοῦ κρίσει ἐλαύνονται: driven by God's judgment, the means after a passive."
+- word: "wis.16.24#6"
+  sense: make
+  why: "σοι τῷ ποιήσαντι: to you, the one having made creation, a making, not a deed done."
+- word: "wis.16.24#15"
+  sense: slacken
+  why: "ἐπιτείνεται ... καὶ ἀνίεται: stretched tight to punish and slackened to do good, the figure of a string; nothing spared."
+- word: "wis.16.25#7"
+  sense: transmute
+  why: "εἰς πάντα μεταλλευομένη: creation changed into all things, not mined."
+- word: "wis.16.26#24"
+  subject: ""
+  why: "τὸ ῥῆμά σου ... διατηρεῖ: your utterance is the subject before the verb; a pronoun made a second one."
+- word: "wis.16.27#13"
+  subject: ""
+  why: "τὸ γὰρ ... μὴ φθειρόμενον ... ἐτήκετο: the articular participle at the verse's head is the subject; a pronoun made a second one."
+- verse: "wis.16.2"
+  why: "ἀνθ’ ἧς κολάσεως: ἀντί with a relative and its noun, \"in place of which chastisement\"; the phrase rule for ἀνθ’ ὧν read it \"Because of chastisement\" and dropped the relative (rule fault: ἀνθ’ ἧς/ὧν with a noun after it). Written by the rules otherwise, with ξένος the adjective of a thing, \"strange\"."
+  literal:
+    - ["In place of", [1, in-place-of]]
+    - ["which", 2]
+    - ["chastisement", [3, chastisement, "κόλασις"]]
+    - ["having done kindness", [4, do-kindness, "εὐεργετέω"]]
+    - ["your", 7]
+    - ["people,", [5, absorbed], 6]
+    - ["into", 8]
+    - ["desire", 9]
+    - ["of appetite", [10, appetite, "ὄρεξις"]]
+    - ["strange", [11, strange, "ξένος"]]
+    - ["tasting,", [12, tasting, "γεῦσις"]]
+    - ["nourishment", 13]
+    - ["you prepared", 14]
+    - ["quail;", [15, quail, "ὀρτυγομήτρα"]]
+- verse: "wis.16.5"
+  why: "ἐπῆλθεν θηρίων θυμός: the subject after its verb with its genitive before it stayed in place, and the verb took \"he\" from the predicate adjective δεινός; σκολιῶν ... ὄφεων is split around its verb (rule faults: a subject with a fronted genitive after its verb; an adjective and its noun split by the verb). Written by the rules otherwise, with δήγμασιν the means, \"by stings\"."
+  literal:
+    - ["For", 2]
+    - ["also", [1, also]]
+    - ["when", 3]
+    - ["terrible", [5, terrible, "δεινός"]]
+    - ["fury", 8]
+    - ["of beasts", 7]
+    - ["came over", [6, come-over, "ἐπέρχομαι"]]
+    - ["to them,", 4]
+    - ["and", [10, and]]
+    - ["by stings", [9, sting, "δῆγμα"]]
+    - ["of crooked", [11, crooked, "σκολιός"]]
+    - ["serpents", 13]
+    - ["they were being ravaged,", [12, ravage, "διαφθείρω"]]
+    - ["not", 14]
+    - ["up to", 15]
+    - ["end", 16]
+    - ["your", 20]
+    - ["wrath", [18, absorbed], 19]
+    - ["stayed;", 17]
+- verse: "wis.16.17"
+  why: "ἐν τῷ πάντα σβεννύντι ὕδατι: article + the participle's object + participle + the article's noun, \"in the water quenching all\"; the rules wrote \"in the [one] quenching all water\" and the check fails on the article before πάντα (rule fault: article + object + participle + noun). Written by the rules otherwise, with κόσμος the world, not adornment."
+  literal:
+    - ["For", 2]
+    - ["the most unexpected,", 1, [3, unexpected, "παράδοξος"]]
+    - ["in", 4]
+    - ["the", 5]
+    - ["water", 8]
+    - ["quenching", [7, quench, "σβέννυμι"]]
+    - ["all", 6]
+    - ["more", [9, more]]
+    - ["the fire", 11, 12]
+    - ["was operating,", [10, operate, "ἐνεργέω"]]
+    - ["for", 14]
+    - ["the world", 15, [16, world]]
+    - ["is", 17]
+    - ["defending", [13, defending, "ὑπέρμαχος"]]
+    - ["of righteous.", 18]
+- verse: "wis.16.22"
+  why: "ὅτι τοὺς τῶν ἐχθρῶν καρποὺς κατέφθειρε πῦρ: the object stands before the verb and its subject πῦρ after it; the rules wrote \"the fruits of the enemies it ruined fire\", which can be read with the fruits ruining (rule fault: an articular object before the verb with an anarthrous neuter subject after it). Written by the rules otherwise, with ὑπέμεινε \"braved\", snow not melting in fire."
+  literal:
+    - ["But", 2]
+    - ["snow", 1]
+    - ["and", 3]
+    - ["crystal", [4, crystal, "κρύσταλλος"]]
+    - ["braved", [5, brave, "ὑπομένω"]]
+    - ["fire", 6]
+    - ["and", 7]
+    - ["was not melting,", 8, [9, melt, "τήκω"]]
+    - ["so that", 10]
+    - ["they may know", [11, know, "γινώσκω"]]
+    - ["that", 12]
+    - ["fire", 18]
+    - ["being flared", [19, flare, "φλέγω"]]
+    - ["in", 20]
+    - ["the hail", 21, [22, hail, "χάλαζα"]]
+    - ["and", 23]
+    - ["in", 24]
+    - ["the rains", 25, [26, rain, "ὑετός"]]
+    - ["flashing through", [27, flash-through, "διαστράπτω"]]
+    - ["ruined", [17, ruin, "καταφθείρω"]]
+    - ["the fruits", 13, 16]
+    - ["of the enemies;", 14, 15]
+- verse: "wis.16.21"
+  why: "ἡ μὲν γὰρ ὑπόστασίς σου: the article was read as the pronoun \"she\" before the possessive, and ὑπηρετῶν as the genitive plural of ὑπηρέτης \"of underlings\" (rule fault: an article + μέν γάρ + noun + enclitic possessive). Written by the rules otherwise, ὑπηρετῶν the participle with its dative."
+  literal:
+    - ["On one hand", 2]
+    - ["for", 3]
+    - ["your", 5]
+    - ["substance", [1, absorbed], 4]
+    - ["your", [6, absorbed], 7]
+    - ["sweetness", [8, sweetness, "γλυκύτης"]]
+    - ["to", [9, to]]
+    - ["children", 10]
+    - ["disclosed,", [11, disclose, "ἐμφανίζω"]]
+    - ["but", 13]
+    - ["doing service", [17, do-service, "ὑπηρετέω"]]
+    - ["to the desire", 12, 16]
+    - ["of the [one] offering", 14, [15, offer, "προσφέρω"]]
+    - ["to", [18, to]]
+    - ["which", 19]
+    - ["one", 20]
+    - ["was wishing", 21]
+    - ["he/she/it was being remixed.", [22, remix, "μετακιρνάω"]]
+# Wisdom 17
+- word: "wis.17.1#1"
+  after: "[are]"
+  why: "Μεγάλαι γάρ σου αἱ κρίσεις καὶ δυσδιήγητοι: a verbless clause, the predicate first; it does not read without the linking verb."
+- word: "wis.17.2#10"
+  sense: long
+  why: "μακρᾶς ... νυκτός: a long night, not a farther one."
+- word: "wis.17.2#14"
+  helper: "by"
+  why: "κατακλεισθέντες ὀρόφοις: shut in by roofs, the means after a passive."
+- word: "wis.17.3#7"
+  helper: "by"
+  why: "ἀφεγγεῖ λήθης παρακαλύμματι ἐσκορπίσθησαν: scattered by a lightless covering of forgetfulness, the means after a passive."
+- word: "wis.17.3#14"
+  helper: "by"
+  why: "ἰνδάλμασιν ἐκταρασσόμενοι: disturbed by phantoms, the means after a passive."
+- word: "wis.17.4#16"
+  helper: "with"
+  why: "ἀμειδήτοις κατηφῆ προσώποις: apparitions downcast with unsmiling faces, the dative of respect."
+- word: "wis.17.5#13"
+  sense: brave
+  why: "οὔτε ἄστρων ἔκλαμπροι φλόγες καταυγάζειν ὑπέμενον: the stars' flames did not dare, braved, to light the night; nothing waited."
+- word: "wis.17.6#1"
+  subject: ""
+  why: "διεφαίνετο ... αὐτομάτη πυρά: the bonfire after the verb is its subject; \"she\" from the adjective made a second one."
+- word: "wis.17.6#16"
+  sense: account
+  why: "ἡγοῦντο χείρω τὰ βλεπόμενα: they counted the things seen worse; nobody governed."
+- word: "wis.17.9#7"
+  sense: make-afraid
+  subject: ""
+  why: "εἰ μηδὲν αὐτοὺς ταραχῶδες ἐφόβει: the active, nothing turbulent frightening them, μηδέν the subject; \"it was fearing them\" reversed who feared and doubled the subject."
+- word: "wis.17.9#9"
+  helper: "by"
+  why: "κνωδάλων παρόδοις ... ἐκσεσοβημένοι: scared off by the passing of vermin, the means after a passive."
+- word: "wis.17.9#12"
+  helper: "by"
+  why: "ἑρπετῶν συριγμοῖς ἐκσεσοβημένοι: scared off by the hissings of creeping things."
+- word: "wis.17.11#13"
+  helper: "by"
+  why: "συνεχομένη τῇ συνειδήσει: restrained by the conscience, the means after a passive."
+- word: "wis.17.15#3"
+  helper: "by"
+  why: "τέρασιν ἠλαύνοντο φαντασμάτων: driven by wonders of specters, the means after a passive."
+- word: "wis.17.16#3"
+  english: "who"
+  why: "ὃς δή ποτ’ οὖν ἦν ἐκεῖ καταπίπτων: whoever fell down there, a person; the gloss \"which\" asked for an antecedent thing."
+- word: "wis.17.18#1"
+  helper: "with"
+  why: "μιᾷ γὰρ ἁλύσει σκότους πάντες ἐδέθησαν: bound with one chain, the means."
+- word: "wis.17.18#19"
+  sense: rhythm
+  why: "ῥυθμὸς ὕδατος πορευομένου βίᾳ: the measured beat of rushing water, beside the other sounds of the list, not fashion."
+- word: "wis.17.19#4"
+  helper: "of"
+  why: "κτύπος ἀπηνὴς καταριπτομένων πετρῶν: the crash of rocks flung down, the genitive of κτύπος, not a genitive absolute."
+- word: "wis.17.19#7"
+  helper: "of"
+  why: "σκιρτώντων ζῴων δρόμος: the race of leaping animals, the genitive of δρόμος."
+- word: "wis.17.19#22"
+  subject: ""
+  why: "παρέλυσεν αὐτοὺς ἐκφοβοῦντα: its subject is the list of sounds before it, each with ἤ; a pronoun made another."
+- verse: "wis.17.13"
+  why: "τῆς παρεχούσης τὴν βάσανον αἰτίας: article + participle + its object + the article's noun; the rules wrote \"of the [one] granting the torment charges\", the noun cut off as if a second object (rule fault: as 16:17). Written by the rules otherwise."
+  literal:
+    - ["but", 2]
+    - ["inside", [1, inside, "ἔνδοθεν"]]
+    - ["being", 3]
+    - ["less", [4, less, "ἥσσων"]]
+    - ["the expectation", 5, [6, expectation, "προσδοκία"]]
+    - ["more many", 7]
+    - ["reckons", 8]
+    - ["the ignorance", 9, 10]
+    - ["of the", 11]
+    - ["charge", 15]
+    - ["granting", [12, grant, "παρέχω"]]
+    - ["the torment.", 13, [14, torment, "βάσανος"]]
+- verse: "wis.17.14"
+  why: "οἱ δὲ τὴν ἀδύνατον ὄντως νύκτα ... τὸν αὐτὸν ὕπνον κοιμώμενοι: the subject is the article with its participle at the end, the night an accusative of time; the rules wrote \"But the the powerless really night\" and the check fails on the doubled word (rule fault: article + an article phrase + participle, the participle's article first). Written by the rules otherwise, with \"[through]\" for the accusative of time, which does not read without it."
+  literal:
+    - ["But", 2]
+    - ["the [ones]", 1]
+    - ["lying down", [16, lie-down, "κοιμάομαι"]]
+    - ["the same", 13, [14, same]]
+    - ["sleep", [15, sleep, "ὕπνος"]]
+    - ["[through]"]
+    - ["the", 3]
+    - ["really", 5]
+    - ["powerless", [4, powerless, "ἀδύνατος"]]
+    - ["night", 6]
+    - ["and", 7]
+    - ["having come over", [12, come-over, "ἐπέρχομαι"]]
+    - ["out of", 8]
+    - ["nooks", [11, nook, "μυχός"]]
+    - ["of powerless", [9, powerless, "ἀδύνατος"]]
+    - ["hades,", 10]
+- verse: "wis.17.20"
+  why: "λαμπρῷ κατελάμπετο φωτί and ἀνεμποδίστοις συνείχετο ἔργοις: each verb stands between its dative noun and that noun's adjective; the rules wrote \"to bright was being lit up to light\" (rule fault: an adjective and its dative noun split by the verb). Written by the rules otherwise, with κόσμος the world and the datives the means, \"with\"; the second verb shares the world as subject."
+  literal:
+    - ["For", 2]
+    - ["the whole", 3, 1]
+    - ["world", [4, world]]
+    - ["was being lit up", [6, light-up, "καταλάμπω"]]
+    - ["with bright", [5, bright, "λαμπρός"]]
+    - ["light,", 7]
+    - ["and", 8]
+    - ["was being restrained", 10]
+    - ["with unhindered", [9, unhindered, "ἀνεμπόδιστος"]]
+    - ["works;", 11]
+- verse: "wis.17.21"
+  why: "εἰκὼν τοῦ μέλλοντος αὐτοὺς διαδέχεσθαι σκότους: article + participle + its words + the article's noun; the rules wrote \"of the [one] being about them to take over of darkness\" (rule fault: as 17:13). Written by the rules otherwise, with νύξ the subject of ἐπέτατο after it."
+  literal:
+    - ["but", 2]
+    - ["to alone", 1]
+    - ["those", 3]
+    - ["had been stretched", [4, stretch, "ἐπιτείνω"]]
+    - ["heavy", [5, heavy, "βαρύς"]]
+    - ["night,", 6]
+    - ["image", 7]
+    - ["of the", 8]
+    - ["darkness", 12]
+    - ["being about", 9]
+    - ["to take over", [11, take-over, "διαδέχομαι"]]
+    - ["them;", 10]
+    - ["but", 14]
+    - ["to themselves", 13]
+    - ["they were", 15]
+    - ["heavier", [16, heavy, "βαρύς"]]
+    - ["than darkness.", 17]

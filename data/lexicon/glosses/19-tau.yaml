@@ -311,6 +311,12 @@
       gloss: ["pickle", "pickled", "pickles", "pickling"]
       why: "(LXX, supplied.) To preserve by salting or drying (τάριχος, salted fish): the women ἀπ’ αὐτῶν ταριχεύουσαι, putting up in brine the meat of the sacrifices (Epistle of Jeremiah 1:27). \"Pickle\" keeps it apart from ἁλίζω \"salt\"."
 
+- lemma: "ταρσός"
+  senses:
+    - sense: pinion
+      gloss: ["pinion", "pinions"]
+      why: "(LXX, supplied.) A flat frame of feathers, the spread of a wing: πληγῇ δὲ μαστιζόμενον ταρσῶν πνεῦμα κοῦφον (Wisdom 5:11), air lashed by the stroke of wings. \"Pinion\" because πτέρυξ, in the same verse, is \"wing\"."
+
 - lemma: "τάρταρος"
   senses:
     - sense: tartarus
@@ -393,6 +399,12 @@
       gloss: ["moat", "moats"]
       why: "(LXX, supplied.) A ditch, moat: τὴν γῆν τοῦ Νεβρὼδ ἐν τῇ τάφρῳ αὐτῆς (Micah 5:6)."
 
+- lemma: "τάχα"
+  senses:
+    - sense: maybe
+      gloss: ["maybe"]
+      why: "Perhaps (from ταχύς \"quick\"): καὶ γὰρ αὐτοὶ τάχα πλανῶνται (Wisdom 13:6); Romans 5:7, Philemon 15. \"Maybe\" keeps it apart from ἴσως \"perhaps\"."
+
 - lemma: "ταχινός"
   senses:
     - sense: swift
@@ -463,6 +475,12 @@
       gloss: ["wall", "walls"]
       why: "A wall, of a city or as here of water (Exodus 14:22, 29, τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων; Acts 9:25; Hebrews 11:30)."
 
+- lemma: "τεκμήριον"
+  senses:
+    - sense: proof
+      gloss: ["proof", "proofs"]
+      why: "(LXX, supplied.) A sure mark, a token one can go by: οὐθὲν εὑρίσκεται τεκμήριον πορείας (Wisdom 5:11); Acts 1:3. \"Proof\" because σημεῖον, in the same verse, is \"sign\"."
+
 - lemma: "τέκνον"
   senses:
     - sense: child
@@ -475,6 +493,12 @@
     - sense: bear-children
       gloss: ["bear children", "bore children", "borne children", "bears children", "bearing children"]
       why: "(LXX, supplied.) To produce children, bear children (Genesis 11:30, Sarai \"was not bearing children\"; 16:1). Built on τέκνον \"child\"; \"bear\" as τίκτω."
+
+- lemma: "τεκνοφόνος"
+  senses:
+    - sense: child-murdering
+      gloss: ["child-murdering"]
+      why: "(LXX, supplied.) Killing children (τέκνον + φονεύω \"murder\"): τεκνοφόνους τελετάς (Wisdom 14:23). \"Child-murdering\" renders both halves, φόνος being \"murder\"."
 
 - lemma: "τεκταίνω"
   senses:
@@ -810,12 +834,25 @@
       gloss: ["four-rowed"]
       why: "(LXX, supplied.) Of four rows (τέσσαρες + στίχος \"row\"): ὕφασμα κατάλιθον τετράστιχον \"weaving set with stones, four-rowed\" (Exodus 28:17; 36:17)."
 
+- lemma: "τέφρα"
+  senses:
+    - sense: ash
+      gloss: ["ash", "ashes"]
+      why: "(LXX, supplied.) Ash, what fire leaves: οὗ σβεσθέντος τέφρα ἀποβήσεται τὸ σῶμα (Wisdom 2:3). \"Ash\"."
+
 - lemma: "τεχνάζω"
   senses:
     - sense: use-craft
       verb: ["use craft", "used craft", "used craft"]
       gloss: ["use craft", "used craft", "uses craft", "using craft"]
       why: "(LXX, supplied.) To contrive by art, use craft (τέχνη \"craft\"): ἴδετε, τεχνάσασθε, οἱ πλανώμενοι (Isaiah 46:5). \"Use craft\" keeps it apart from μηχανεύομαι \"contrive\", μηχανάομαι \"devise\" and μεθοδεύω \"scheme\", and keeps the τέχνη of the Greek."
+
+- lemma: "τεχνάομαι"
+  senses:
+    - sense: work-artfully
+      verb: ["work artfully", "worked artfully", "worked artfully"]
+      gloss: ["work artfully", "worked artfully", "works artfully", "working artfully"]
+      why: "(LXX, supplied.) To make by art, work with craft (τέχνη \"craft\"): τεχνησάμενος εὐπρεπῶς κατεσκεύασεν (Wisdom 13:11). \"Work artfully\" keeps it apart from τεκταίνω \"craft\" and μηχανάομαι \"devise\"."
 
 - lemma: "τέχνη"
   senses:
@@ -831,11 +868,25 @@
       gloss: ["craftsman", "craftsmen"]
       why: "One who practices a craft (τέχνη), a craftsman: the carved image, ἔργον χειρῶν τεχνιτῶν (Deuteronomy 27:15); Acts 19:24, 38; Hebrews 11:10. (LXX form supplied.)"
 
+- lemma: "τεχνῖτις"
+  senses:
+    - sense: craftswoman
+      person: true
+      plural: "craftswomen"
+      gloss: ["craftswoman", "craftswomen"]
+      why: "(LXX, supplied.) The feminine of τεχνίτης \"craftsman\": ἡ γὰρ πάντων τεχνῖτις ἐδίδαξέν με σοφία (Wisdom 7:22), τίς αὐτῆς τῶν ὄντων μᾶλλόν ἐστιν τεχνῖτις; (8:6)."
+
 - lemma: "τήγανον"
   senses:
     - sense: pan
       gloss: ["pan", "pans"]
       why: "(LXX, supplied.) A shallow pan for frying or baking (Leviticus 2:5 θυσία ἀπὸ τηγάνου, the grain offering made on a pan). \"Pan\" alone; πυρεῖον \"firepan\" and θυΐσκη \"incense-pan\" are other vessels."
+
+- lemma: "τηκτός"
+  senses:
+    - sense: meltable
+      gloss: ["meltable"]
+      why: "(LXX, supplied.) Able to be melted, the verbal adjective of τήκω \"melt\": τηκτὸν εὔτηκτον κρυσταλλοειδὲς γένος (Wisdom 19:21)."
 
 - lemma: "τήκω"
   senses:
@@ -873,6 +924,12 @@
       verb: ["keep", "kept", "kept"]
       gloss: ["keep", "kept", "keeps", "keeping"]
       why: "To keep a word or command, hold to it (John 14:15 τὰς ἐντολὰς τὰς ἐμὰς τηρήσετε; 1 John 2:3): τοὺς λόγους μου οὐκ ἐτήρησεν, God of Saul (1 Kingdoms 15:11). \"Watched\" there would say he only looked on. Chosen by word override."
+
+- lemma: "τήρησις"
+  senses:
+    - sense: keeping
+      gloss: ["keeping"]
+      why: "A guarding, keeping (τηρέω \"keep\"): ἀγάπη δὲ τήρησις νόμων αὐτῆς (Wisdom 6:18); 1 Corinthians 7:19. It shares \"keeping\" with διατήρησις, as lemmas may (owner, #86, O1)."
 
 - lemma: "τιάρα"
   senses:
@@ -1579,6 +1636,12 @@
       gloss: ["turning", "turnings"]
       why: "A turning of the heavens: Deuteronomy 33:14 γενημάτων ἡλίου τροπῶν, \"of produce of turnings of sun\", the sun's yearly turns; James 1:17 τροπῆς ἀποσκίασμα. Chosen by word override."
 
+- lemma: "τρόπις"
+  senses:
+    - sense: keel
+      gloss: ["keel", "keels"]
+      why: "(LXX, supplied.) A ship's keel: οὐδὲ ἀτραπὸν τρόπιος αὐτῆς ἐν κύμασιν (Wisdom 5:10). \"Keel\"."
+
 - lemma: "τρόπος"
   senses:
     - sense: manner
@@ -1719,6 +1782,13 @@
       gloss: ["delight", "delights"]
       why: "(Supplied in Genesis 3:23-24.) Luxury, delight, soft living (Luke 7:25; 2 Peter 2:13). In Genesis 3:23-24 the Septuagint translates the name Eden by its meaning: \"the paradise of the delight\". \"Delight\" (not \"luxury\") because it is a translation of the place name; the New Testament uses may want \"luxury\" as a second sense."
 
+- lemma: "τρύχω"
+  senses:
+    - sense: wear-down
+      verb: ["wear down", "wore down", "worn down"]
+      gloss: ["wear down", "wore down", "worn down", "wears down", "wearing down"]
+      why: "(LXX, supplied.) To wear out, waste, distress: καὶ ἀπόντες δὲ καὶ παρόντες ὁμοίως ἐτρύχοντο (Wisdom 11:11). \"Wear down\" keeps it apart from κατατρίβω \"wear out\"."
+
 - lemma: "τρώγλη"
   senses:
     - sense: burrow
@@ -1776,6 +1846,12 @@
       gloss: ["pattern", "patterns"]
       why: "An impression, figure, and so a pattern to follow: ὅρα ποιήσεις κατὰ τὸν τύπον τὸν δεδειγμένον σοι ἐν τῷ ὄρει (Exodus 25:40), quoted in Acts 7:44 and Hebrews 8:5 \"according to the pattern\". Kept apart from παράδειγμα \"model\" (25:9). Other New Testament senses (a mark, John 20:25; a type, Romans 5:14) may become their own senses."
 
+- lemma: "τυπόω"
+  senses:
+    - sense: impress
+      gloss: ["impress", "impressed", "impresses", "impressing"]
+      why: "(LXX, supplied.) To shape by stamping a form (τύπος \"impression\"): ἐμπειρίᾳ ἀνέσεως ἐτύπωσεν αὐτό (Wisdom 13:13). \"Impress\" keeps the root of τύπος and stays apart from ἐκτυπόω \"figure\"."
+
 - lemma: "τύπτω"
   senses:
     - sense: beat
@@ -1794,6 +1870,9 @@
       person: true
       gloss: ["princess", "princesses"]
       why: "(LXX, supplied.) Properly sovereignty, absolute rule; at Esther 1:18 it names persons, women of rank: αἱ τυραννίδες αἱ λοιπαὶ τῶν ἀρχόντων ... ἀτιμάσαι τοὺς ἄνδρας αὐτῶν, the princes' wives. \"Princess\" for that use; a sense \"sovereignty\" may be needed in other books. Unsure: flagged for the owner, and confirmed (2026-12-07, #86, O55)."
+    - sense: tyranny
+      gloss: ["tyranny", "tyrannies"]
+      why: "The rule of a τύραννος \"tyrant\", absolute power: ἢ συμφορᾷ ἢ τυραννίδι δουλεύσαντες ἄνθρωποι (Wisdom 14:21), beside συμφορά \"calamity\", a state served, not a woman. \"Tyranny\" is used by no other lemma; chosen by override."
 
 - lemma: "τύραννος"
   senses:

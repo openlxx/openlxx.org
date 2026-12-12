@@ -265,6 +265,13 @@
       gloss: ["copper", "coppers"]
       why: "(LXX, supplied.) A vessel of bronze, a copper pot or boiler (χαλκός \"bronze\"): εἰς τὸ χαλκίον, between the cauldron and the kettle (1 Kingdoms 2:14). \"Copper\", the old English name of such a boiler, keeps it apart from λέβης \"cauldron\", χύτρα \"kettle\" and χαλκός \"bronze\"."
 
+- lemma: "χαλκοπλάστης"
+  senses:
+    - sense: bronze-molder
+      person: true
+      gloss: ["bronze-molder", "bronze-molders"]
+      why: "(LXX, supplied.) One who molds bronze (χαλκός \"bronze\" + πλάσσω): χαλκοπλάστας τε μιμεῖται (Wisdom 15:9). \"Bronze-molder\" renders both halves and keeps it apart from χαλκεύς \"smith\"."
+
 - lemma: "χαλκός"
   senses:
     - sense: bronze
@@ -665,6 +672,12 @@
       gloss: ["Chattous"]
       why: "Greek Χαττούς (1 Chronicles 3:22), transliterated by the #182 scheme: Chattous."
 
+- lemma: "χαῦνος"
+  senses:
+    - sense: slack
+      gloss: ["slack"]
+      why: "(LXX, supplied.) Loose, porous, without substance: τὸ πνεῦμα διαχυθήσεται ὡς χαῦνος ἀήρ (Wisdom 2:3). \"Slack\"."
+
 - lemma: "χαυών"
   senses:
     - sense: chavon
@@ -741,6 +754,12 @@
     - sense: wintry
       gloss: ["wintry"]
       why: "(LXX, supplied.) Of winter, wintry, stormy (χειμών \"winter\"): καὶ ὁ καιρὸς χειμερινός (2 Esdras 10:13, Ezra 10:13), the season of rains."
+
+- lemma: "χειμέριος"
+  senses:
+    - sense: wintry
+      gloss: ["wintry"]
+      why: "(LXX, supplied.) Of winter (χειμών \"winter\"): ὡς χειμέριος πάχνη (Wisdom 16:29). \"Wintry\", shared with χειμερινός, a word of the same make; they do not meet in one verse."
 
 - lemma: "χειμών"
   senses:
@@ -1199,6 +1218,12 @@
       gloss: ["cape", "capes"]
       why: "(LXX, supplied.) A thick woolen outer garment: δισσὰς χλαίνας ἐποίησεν τῷ ἀνδρὶ αὐτῆς (Proverbs 31:22). \"Cape\" because μανδύας has \"cloak\" and περίβλημα \"mantle\"."
 
+- lemma: "χλευάζω"
+  senses:
+    - sense: sneer
+      gloss: ["sneer", "sneered", "sneers", "sneering"]
+      why: "To jest at, mock (χλεύη \"jest\"): τὸν γὰρ ἐν ἐκθέσει πάλαι ῥιφέντα ἀπεῖπον χλευάζοντες (Wisdom 11:14); Acts 17:32. \"Sneer\" keeps it apart from καταμωκάομαι \"scoff\" and μυκτηρίζω \"deride\"."
+
 - lemma: "χλεύασμα"
   senses:
     - sense: mockery
@@ -1222,6 +1247,12 @@
     - sense: green-growth
       gloss: ["green growth", "green growths"]
       why: "(LXX, supplied.) The first green shoots of grass and grain: ὡς ἐξ ὑετοῦ χλόης ἀπὸ γῆς (2 Kingdoms 23:4). \"Green growth\" because χόρτος has \"grass\" and χλωρός \"green\"; not the name Χλόη (1 Corinthians 1:11)."
+
+- lemma: "χλοηφόρος"
+  senses:
+    - sense: green-bearing
+      gloss: ["green-bearing"]
+      why: "(LXX, supplied.) Bearing green growth (χλόη \"green shoot\" + φέρω): καὶ χλοηφόρον πεδίον ἐκ κλύδωνος βιαίου (Wisdom 19:7)."
 
 - lemma: "χλωρίζω"
   senses:
@@ -1614,6 +1645,14 @@
       gloss: ["divine answer", "divine answers"]
       why: "A divine response, an oracle (χρηματίζω \"warn by revelation\"): βασιλέως χρηματισμός (Proverbs 31:1); Romans 11:4 ὁ χρηματισμός. \"Divine answer\" because λόγιον has \"oracle\" and ἀπόφθεγμα \"pronouncement\". (LXX form supplied.)"
 
+- lemma: "χρησιμεύω"
+  senses:
+    - sense: be-useful
+      intransitive: true
+      verb: ["be useful", "was useful", "been useful"]
+      gloss: ["be useful", "is useful", "are useful", "was useful", "were useful", "been useful", "being useful"]
+      why: "(LXX, supplied.) To serve, be of use (χρήσιμος \"useful\"): πολύγονον δὲ ἀσεβῶν πλῆθος οὐ χρησιμεύσει (Wisdom 4:3). \"Be useful\"."
+
 - lemma: "χρησιμολογέω"
   senses:
     - sense: speak-usefully
@@ -1632,6 +1671,9 @@
     - sense: lending
       gloss: ["lending", "lendings"]
       why: "(LXX, supplied.) A lending, a loan, the noun of κίχρημι \"lend\", whose participle it shares: κἀγὼ κιχρῶ αὐτὸν τῷ κυρίῳ ..., χρῆσιν τῷ κυρίῳ, Hannah's son \"lending to the Lord\" (1 Kingdoms 1:28). \"Loan\" is δάνειον's."
+    - sense: usage
+      gloss: ["usage", "usages"]
+      why: "The use made of a thing, its employment (χράομαι \"use\"): τίς ἑκάστου ἐστὶν ἡ χρῆσις (Wisdom 15:7), which vessel serves which use; οἷς οὔτε ὀμμάτων χρῆσις εἰς ὅρασιν (15:15), idols with no use of eyes. \"Usage\" because χράομαι has \"use\"; chosen by override where no lending is meant."
 
 - lemma: "χρηστεύομαι"
   senses:
@@ -1655,6 +1697,12 @@
     - sense: kindliness
       gloss: ["kindliness"]
       why: "Goodness, kindness: τῇ πλείστῃ τῶν εὐεργετούντων χρηστότητι (Esther E:2; E:10); Romans 2:4; Galatians 5:22. \"Kindliness\" because \"kindness\" is ἐλεημοσύνη's and \"goodness\" ἀγαθωσύνη's."
+
+- lemma: "χρηστῶς"
+  senses:
+    - sense: excellently
+      gloss: ["excellently"]
+      why: "(LXX, supplied.) Adverb of χρηστός in its sense \"excellent\": διοικεῖ τὰ πάντα χρηστῶς (Wisdom 8:1)."
 
 - lemma: "χρίσις"
   senses:
@@ -1734,6 +1782,13 @@
     - sense: gold-embossed
       gloss: ["gold-embossed"]
       why: "(LXX, supplied.) Worked in relief in gold (χρυσός + τορευτός \"embossed\"): δύο χερουβεὶμ χρυσοτορευτά, the two cherubim of the propitiatory (Exodus 25:18)."
+
+- lemma: "χρυσουργός"
+  senses:
+    - sense: goldworker
+      person: true
+      gloss: ["goldworker", "goldworkers"]
+      why: "(LXX, supplied.) A worker in gold (χρυσός + ἔργον): ἀντερείδεται μὲν χρυσουργοῖς καὶ ἀργυροχόοις (Wisdom 15:9). \"Goldworker\" renders both halves."
 
 - lemma: "χρυσοῦς"
   senses:
@@ -1941,6 +1996,10 @@
     - sense: contain
       gloss: ["contain", "contained", "contains", "containing"]
       why: "To make room for, hold, contain (Genesis 13:6, the land was not containing them; John 2:6; 21:25). \"Contain\" for the transitive sense; the intransitive \"go, advance\" (Matthew 15:17) will be its own sense."
+    - sense: advance
+      intransitive: true
+      gloss: ["advance", "advanced", "advances", "advancing"]
+      why: "To go forward, make one's way, intransitive: of wisdom's spirit, διὰ πάντων χωροῦν πνευμάτων (Wisdom 7:23), διήκει δὲ καὶ χωρεῖ διὰ πάντων (7:24); Matthew 15:17. Chosen by word override."
 
 - lemma: "Χωρήβ"
   senses:

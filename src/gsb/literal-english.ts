@@ -193,7 +193,7 @@ const STRESS_INITIAL = (
   // Psalms of Solomon
   "level " +
   // the deuterocanon (#66)
-  "liken neighbor"
+  "liken neighbor pilot redden imprison recover clatter"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>

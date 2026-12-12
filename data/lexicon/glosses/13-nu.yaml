@@ -765,6 +765,12 @@
       gloss: ["graze", "grazed", "grazes", "grazing"]
       why: "(LXX, supplied.) To pasture, graze (a flock), transitive (Genesis 36:24 ὅτε ἔνεμεν τὰ ὑποζύγια, \"when he was grazing the beasts of burden\"). Kept apart from βόσκω \"pasture\" and ποιμαίνω."
 
+- lemma: "νεόκτιστος"
+  senses:
+    - sense: newly-created
+      gloss: ["newly created"]
+      why: "(LXX, supplied.) Newly created (νέος + κτίζω): νεοκτίστους θυμοῦ πλήρεις θῆρας ἀγνώστους (Wisdom 11:18). \"Newly created\" renders both parts and keeps the link with κτίζω \"create\"."
+
 - lemma: "νεομηνία"
   senses:
     - sense: new-moon
@@ -976,6 +982,18 @@
       gloss: ["spin", "spun", "spins", "spinning"]
       why: "To spin thread (Matthew 6:28; Luke 12:27; Exodus 26:31, βύσσου νενησμένης \"of fine linen spun\"; 35:25-26). Kept apart from κλώθω \"twist\" and διανήθω \"spin through\"."
 
+- lemma: "νηκτός"
+  senses:
+    - sense: swimming
+      gloss: ["swimming"]
+      why: "(LXX, supplied.) Swimming, the verbal adjective of νήχω \"swim\": νηκτὰ μετέβαινεν ἐπὶ γῆς (Wisdom 19:19). Shares \"swimming\" with νήχομαι's participle; they do not meet in one verse."
+
+- lemma: "νηπιοκτόνος"
+  senses:
+    - sense: infant-killing
+      gloss: ["infant-killing"]
+      why: "(LXX, supplied.) Killing infants (νήπιος + κτείνω): εἰς ἔλεγχον νηπιοκτόνου διατάγματος (Wisdom 11:7). \"Infant-killing\" renders both parts."
+
 - lemma: "νήπιος"
   senses:
     - sense: infant
@@ -1143,6 +1161,12 @@
       gloss: ["Noere"]
       why: "Greek Νοερέ (2 Kingdoms 23:28), transliterated by the #182 scheme: Noere."
 
+- lemma: "νοερός"
+  senses:
+    - sense: intellectual
+      gloss: ["intellectual"]
+      why: "(LXX, supplied.) Of the νοῦς \"mind\", endowed with mind: πνεῦμα νοερόν (Wisdom 7:22), πνευμάτων νοερῶν (7:23). \"Intellectual\", apart from συνετός \"intelligent\"."
+
 - lemma: "νοέω"
   senses:
     - sense: perceive
@@ -1170,6 +1194,18 @@
       gloss: ["intelligently"]
       why: "(LXX, supplied.) With understanding: νοητῶς νόει τὰ παρατιθέμενά σοι (Proverbs 23:1). The adverb of νοητός, from νοέω \"perceive\"; kept apart from ὁρατικός \"perceptive\"."
 
+- lemma: "νοθεύω"
+  senses:
+    - sense: adulterate
+      gloss: ["adulterate", "adulterated", "adulterates", "adulterating"]
+      why: "(LXX, supplied.) To make bastard, to corrupt a marriage (νόθος \"bastard\"): ἢ νοθεύων ὀδυνᾷ (Wisdom 14:24), beside the killing in ambush. \"Adulterate\" keeps the sense of making spurious and keeps it apart from μοιχεύω."
+
+- lemma: "νόθος"
+  senses:
+    - sense: bastard
+      gloss: ["bastard"]
+      why: "(LXX, supplied.) Born out of wedlock, spurious: ἐκ νόθων μοσχευμάτων (Wisdom 4:3), of the children of adulterers; Hebrews 12:8. \"Bastard\"."
+
 - lemma: "νομάς"
   senses:
     - sense: grazing
@@ -1188,6 +1224,12 @@
     - sense: pasture
       gloss: ["pasture", "pastures"]
       why: "Pasture, grazing ground (Genesis 47:4 οὐ γάρ ἐστιν νομὴ τοῖς κτήνεσιν, \"for there is not pasture for the livestock\"; John 10:9). The spreading of a sore (2 Timothy 2:17) will be its own sense. (LXX form supplied.)"
+
+- lemma: "νομίζω"
+  senses:
+    - sense: presume
+      gloss: ["presume", "presumed", "presumes", "presuming"]
+      why: "To hold as custom or belief, consider (νόμος): φωστῆρας οὐρανοῦ πρυτάνεις κόσμου θεοὺς ἐνόμισαν (Wisdom 13:2), taking the lights of heaven for gods; Matthew 5:17, Acts 16:13. \"Presume\" keeps it apart from οἴομαι \"suppose\", δοκέω \"deem\" and ὑπολαμβάνω \"think\"."
 
 - lemma: "νόμιμος"
   senses:
@@ -1291,6 +1333,14 @@
       gloss: ["diseased"]
       why: "(LXX, supplied.) Sickly, of disease (νόσος): ἐν θανάτῳ νοσερῷ ἀποθανοῦνται (Jeremiah 14:15; 16:4)."
 
+- lemma: "νοσέω"
+  senses:
+    - sense: be-sick
+      intransitive: true
+      verb: ["be sick", "was sick", "been sick"]
+      gloss: ["be sick", "is sick", "are sick", "was sick", "were sick", "been sick", "being sick"]
+      why: "To be ill (νόσος \"sickness\"): ψυχῆς νοσούσης (Wisdom 17:8), and with an accusative of the thing one is sick of, καταγέλαστον εὐλάβειαν ἐνόσουν (17:8); 1 Timothy 6:4. \"Be sick\" because ἄρρωστος has \"sick\" as an adjective and ἐνοχλέω \"ail\"."
+
 - lemma: "νόσος"
   senses:
     - sense: disease
@@ -1347,6 +1397,12 @@
     - sense: name
       gloss: ["Noua"]
       why: "Greek Νουά (Numbers 26:33), transliterated by the #182 scheme: Noua."
+
+- lemma: "νουθεσία"
+  senses:
+    - sense: admonition
+      gloss: ["admonition", "admonitions"]
+      why: "A putting in mind, admonition (νοῦς + τίθημι): εἰς νουθεσίαν δὲ πρὸς ὀλίγον ἐταράχθησαν (Wisdom 16:6); 1 Corinthians 10:11; Ephesians 6:4. \"Admonition\", shared with νουθέτημα and νουθέτησις, words of the same make; they do not meet in one verse."
 
 - lemma: "νουθετέω"
   senses:

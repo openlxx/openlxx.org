@@ -105,6 +105,13 @@
       gloss: ["already"]
       why: "Already, now by this time (Genesis 27:36 ἤδη δεύτερον τοῦτο; John 4:35). (LXX form supplied.)"
 
+- lemma: "ἥδομαι"
+  senses:
+    - sense: take-pleasure
+      verb: ["take pleasure", "took pleasure", "taken pleasure"]
+      gloss: ["take pleasure", "took pleasure", "taken pleasure", "takes pleasure", "taking pleasure"]
+      why: "(LXX, supplied.) To be pleased, enjoy (ἡδονή \"pleasure\", ἡδύς \"sweet\"): εἰ οὖν ἥδεσθε ἐπὶ θρόνοις καὶ σκήπτροις (Wisdom 6:21)."
+
 - lemma: "ἡδονή"
   senses:
     - sense: pleasure
@@ -393,6 +400,12 @@
       gloss: ["tame"]
       why: "(LXX, supplied.) Tame, gentle, peaceable, of animals and of a land at peace: τήν τε βασιλείαν ἥμερον καὶ πορευτὴν ... παρεξόμενος (Esther B:2). Two endings."
 
+- lemma: "ἡμερόω"
+  senses:
+    - sense: tame
+      gloss: ["tame", "tamed", "tames", "taming"]
+      why: "(LXX, supplied.) To make tame or gentle (ἥμερος \"tame\"): ποτὲ μὲν γὰρ ἡμεροῦτο φλόξ (Wisdom 16:18). \"Tame\" follows ἥμερος; shared with δαμάζω, and the two do not meet in one verse."
+
 - lemma: "ἡμέτερος"
   senses:
     - sense: our
@@ -404,6 +417,12 @@
     - sense: half-boiled
       gloss: ["half-boiled"]
       why: "(LXX, supplied.) Half-boiled, half-cooked (ἡμι- + ἑφθός \"boiled\"): ὡς σευτλίον ἡμίεφθον (Isaiah 51:20), of Jerusalem's sons lying limp."
+
+- lemma: "ἡμίθνητος"
+  senses:
+    - sense: half-dead
+      gloss: ["half-dead"]
+      why: "(LXX, supplied.) Half dead (ἥμισυς \"half\" + θνητός): καὶ ἄλλος ἀλλαχῇ ῥιφεὶς ἡμίθνητος (Wisdom 18:18)."
 
 - lemma: "ἡμίονος"
   senses:
@@ -641,11 +660,23 @@
       gloss: ["tranquil"]
       why: "(LXX, supplied.) Quiet, at rest: ἐπὶ τὸν ταπεινὸν καὶ ἡσύχιον (Isaiah 66:2); 1 Timothy 2:2; 1 Peter 3:4. \"Tranquil\" because the noun ἡσυχία has \"quiet\"."
 
+- lemma: "ἥσυχος"
+  senses:
+    - sense: calm
+      gloss: ["calm"]
+      why: "(LXX, supplied.) Quiet, still, at rest: ἡσύχου γὰρ σιγῆς περιεχούσης τὰ πάντα (Wisdom 18:14). \"Calm\" because ἡσύχιος has \"tranquil\" and ἡσυχία \"quiet\"; καταπρᾳΰνω's verb \"calm down\" is another word."
+
 - lemma: "Ἠτάμ"
   senses:
     - sense: name
       gloss: ["Etam"]
       why: "Greek Ἠτάμ (Judges 15:8), transliterated by the #182 scheme: Etam."
+
+- lemma: "ἤτοι"
+  senses:
+    - sense: or-else
+      gloss: ["or else"]
+      why: "Or, in a run of alternatives, often with a little stress (ἤ + τοι): ἢ νεοκτίστους ... θῆρας ἀγνώστους, ἤτοι πυρπνόον φυσῶντας ἆσθμα, ἢ ... (Wisdom 11:18); Romans 6:16 ἤτοι ἁμαρτίας ... ἢ ὑπακοῆς. \"Or else\" keeps it apart from plain ἤ \"or\"."
 
 - lemma: "ἡττάω"
   senses:

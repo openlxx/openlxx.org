@@ -1,0 +1,502 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Odes (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# Odes 9
+- word: "odes.9.26#12"
+  after: "[is]"
+  why: "καὶ αἰνετὸν καὶ δεδοξασμένον τὸ ὄνομά σου: a verbless clause, \"and laudable and glorified your name\" does not read."
+- word: "odes.9.27#12"
+  after: "[are]"
+  why: "πάντα τὰ ἔργα σου ἀληθινά: a verbless clause."
+- word: "odes.9.27#16"
+  after: "[are]"
+  why: "εὐθεῖαι αἱ ὁδοί σου: a verbless clause, the predicate first."
+- word: "odes.9.27#23"
+  after: "[are]"
+  why: "πᾶσαι αἱ κρίσεις σου ἀληθεῖς: a verbless clause."
+- word: "odes.9.36#1"
+  english: "to whom"
+  why: "οἷς takes up Ἀβραάμ, Ἰσαάκ and Ἰσραήλ of the verse before, persons (rule 16a: \"who\"/\"whom\" for persons); the rule looks only in its own verse."
+- word: "odes.9.43#6"
+  after: "[things]"
+  why: "τὰ θαυμάσιά σου: the neuter plural adjective with no noun, \"your marvelous [things]\"."
+# Odes 10
+- word: "odes.10.83#2"
+  tag: "N-NSM"
+  why: "εὐλογείτω Ἰσραὴλ τὸν κύριον: the indeclinable name is the subject of the third person imperative (τὸν κύριον is the object), as ἡ γῆ in 10:74; the rule kept the Greek order, \"Let bless Israel the lord\"."
+# Odes 11
+- word: "odes.11.1#2"
+  lemma: "Μαρία"
+  tag: "N-GSF"
+  why: "Μαρίας τῆς θεοτόκου: the genitive of the woman's name Μαρία, with the feminine article and title after it; not the man Μαρίας of 2 Chronicles 31:15, the form's first reading."
+- word: "odes.11.47#4"
+  tag: "N-NSN"
+  why: "ἠγαλλίασεν τὸ πνεῦμά μου: the spirit is the subject of the intransitive verb, as ἡ ψυχή μου in 11:46; read as an object, \"he/she/it was overjoyed my spirit\" (wrong actor)."
+- word: "odes.11.49#2"
+  subject: ""
+  why: "ἐποίησέν μοι μεγάλα ὁ δυνατός: the subject ὁ δυνατός stands after the verb's dative and neuter object and the rule did not move it, so \"he made ... the mighty\" said the subject twice; the Greek order is kept with no pronoun (rule fault: a subject after a dative pronoun and a neuter object)."
+- word: "odes.11.49#4"
+  after: "[things]"
+  why: "μεγάλα: the neuter plural adjective with no noun, \"great [things]\"."
+- word: "odes.11.49#8"
+  after: "[is]"
+  why: "καὶ ἅγιον τὸ ὄνομα αὐτοῦ: a verbless clause, the predicate first."
+- word: "odes.11.51#5"
+  english: "his/its"
+  why: "ἐν βραχίονι αὐτοῦ: the nearest noun is κράτος, not the referent; the open form (rule 16a)."
+- word: "odes.11.53#1"
+  after: "[ones]"
+  why: "πεινῶντας: the accusative participle with no article or noun is the object fronted before ἐνέπλησεν; \"Hungering he/she/it filled\" read it as the subject's."
+- word: "odes.11.53#5"
+  after: "[ones]"
+  why: "πλουτοῦντας: the accusative participle is the object fronted before ἐξαπέστειλεν, as πεινῶντας."
+- word: "odes.11.54#1"
+  subject: "he/she/it"
+  why: "ἀντελάβετο Ἰσραὴλ παιδὸς αὐτοῦ: the verb takes the genitive, Ἰσραήλ with its apposition παιδὸς αὐτοῦ is its object; the rule made Israel the subject (wrong actor)."
+- word: "odes.11.54#2"
+  tag: "N-GSM"
+  why: "Ἰσραὴλ παιδὸς αὐτοῦ: the genitive object of ἀντελάβετο, in apposition with παιδός."
+# Odes 13
+- word: "odes.13.69#2"
+  sense: raise
+  why: "ἤγειρεν κέρας σωτηρίας: raised up a horn, not woke."
+- verse: "odes.13.70"
+  why: "διὰ στόματος τῶν ἁγίων τῶν ἀπ’ αἰῶνος προφητῶν αὐτοῦ: article + adjective + article + prepositional phrase + noun is one phrase, \"his/its holy prophets from age\"; the rule split it as \"the holy from age of its prophets\" (holy ones apart from the prophets) and took αἰῶνος as αὐτοῦ's antecedent. Rule fault: the article + prepositional phrase + noun rule does not reach past an adjective with its own article before it."
+  literal:
+    - ["just as", 1]
+    - ["he/she/it spoke", 2]
+    - ["through", 3]
+    - ["mouth", 4]
+    - ["of his/its", 11]
+    - ["holy", [5, absorbed], 6]
+    - ["prophets", 10]
+    - ["from", [7, attributive], 8]
+    - ["age,", 9]
+- word: "odes.13.72#11"
+  english: "his/its"
+  why: "διαθήκης ἁγίας αὐτοῦ: the nearest noun is ἔλεος, not the referent; the open form (rule 16a)."
+- word: "odes.13.78#10"
+  sense: rising
+  why: "ἀνατολὴ ἐξ ὕψους: a rising from height that visits, not the quarter of the sky."
+- word: "odes.13.79#8"
+  helper: ""
+  why: "τοῖς ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις: the participle is the article's, which already has \"to\"; a second \"to\" read \"to being seated\"."
+- word: "odes.13.79#10"
+  sense: steer
+  why: "τοῦ κατευθῦναι τοὺς πόδας ἡμῶν: transitive, to steer our feet; the intransitive sense made the feet its subject."
+# Odes 14
+- word: "odes.14.14#1"
+  tag: "N-VSM"
+  why: "Κύριε υἱὲ μονογενή Ἰησοῦ Χριστέ: the vocative of Ἰησοῦς beside the vocatives Κύριε, υἱέ, Χριστέ, not the genitive."
+- word: "odes.14.19#6"
+  sense: world
+  why: "τὰς ἁμαρτίας τοῦ κόσμου: the sins of the world, its people."
+- word: "odes.14.21#6"
+  sense: world
+  why: "τὰς ἁμαρτίας τοῦ κόσμου: as 14:19."
+- word: "odes.14.28#4"
+  helper: ""
+  why: "θεοῦ πατρός: πατρός is in apposition with θεοῦ, \"of God father\", not a second genitive \"of God of father\"."
+- word: "odes.14.32#3"
+  sense: also
+  why: "καὶ τὴν ἡμέραν ταύτην: καί adds this day to the others, \"also\"; nothing is joined by \"and\"."
+- word: "odes.14.35#4"
+  after: "[is]"
+  why: "καὶ αἰνετὸν καὶ δεδοξασμένον τὸ ὄνομά σου: a verbless clause, as 9:26."
+- word: "odes.14.41#6"
+  tag: "V-2AAI-1S"
+  why: "ἥμαρτόν σοι: the speaker of ἐγὼ εἶπα (14:40) and ἐλέησόν με, \"I sinned\"; the speech opened in the verse before."
+- word: "odes.14.44#3"
+  after: "[is]"
+  why: "ὅτι παρὰ σοὶ πηγὴ ζωῆς: a verbless clause."
+# Odes 1
+- word: "odes.1.3#2"
+  before: "[is]"
+  why: "Κύριος συντρίβων πολέμους: verbless clause, the participle is the predicate."
+- word: "odes.1.3#6"
+  english: "him/it"
+  why: "ὄνομα αὐτῷ: the nearest noun is ὄνομα itself, not the referent; the open form."
+- word: "odes.1.6#5"
+  subject: ""
+  why: "ἡ δεξιά σου, Κύριε, δεδόξασται: the right hand is the subject, before the vocative; no pronoun."
+- word: "odes.1.6#13"
+  subject: ""
+  why: "ἡ δεξιά σου χείρ, Κύριε, ἔθραυσεν: the hand is the subject, before the vocative; no pronoun."
+- word: "odes.1.7#2"
+  english: "by the"
+  why: "τῷ πλήθει τῆς δόξης σου: the dative of means, \"by the multitude\"; \"to the multitude\" does not read."
+- verse: "odes.1.8"
+  why: "ἐπάγη ὡσεὶ τεῖχος τὰ ὕδατα: the waters are the subject, ὡσεὶ τεῖχος only the comparison; the rules made \"wall\" the subject (rule fault: a subject after ὡσεί + noun is not moved)."
+  literal:
+    - ["And", 1]
+    - ["through", 2]
+    - ["spirit", 3]
+    - ["of your", 6]
+    - ["fury", [4, absorbed], 5]
+    - ["the water", 8, 9]
+    - ["stood apart;", 7]
+    - ["the waters", 13, 14]
+    - ["were congealed", [10, congeal, "πήγνυμι"]]
+    - ["as it were", 11]
+    - ["wall,", 12]
+    - ["the waves", 16, 17]
+    - ["were congealed", [15, congeal, "πήγνυμι"]]
+    - ["in [the] midst", 18, [19, midst]]
+    - ["of the sea.", 20, 21]
+- word: "odes.1.9#13"
+  sense: short-sword
+  why: "ἀνελῶ τῇ μαχαίρῃ μου: the enemy's weapon, with the sword."
+- word: "odes.1.11#12"
+  after: "[ones]"
+  why: "ἐν ἁγίοις: the substantival adjective; \"in holy\" does not read."
+- word: "odes.1.13#4"
+  english: "by your"
+  why: "τῇ δικαιοσύνῃ σου: the dative of means; \"guided to your righteousness\" would make it the goal."
+- word: "odes.1.14#2"
+  tag: "N-NPN"
+  why: "ἤκουσαν ἔθνη: the nations are the subject who heard, not the object."
+# Odes 2
+- word: "odes.2.2#8"
+  subject: ""
+  why: "καταβήτω ὡς δρόσος τὰ ῥήματά μου: the subject τὰ ῥήματά μου follows, as with προσδοκάσθω."
+- word: "odes.2.5#9"
+  sense: pervert
+  why: "γενεὰ σκολιὰ καὶ διεστραμμένη: a perverted generation, not turned aside from a task."
+- word: "odes.2.6#8"
+  sense: not
+  why: "λαὸς μωρὸς καὶ οὐχὶ σοφός: \"and not wise\"; the separate \"no\" reads oddly."
+- word: "odes.2.10#10"
+  after: "[place]"
+  why: "ἐν ἀνύδρῳ: the adjective used as a noun, a waterless place, beside ἐν τῇ ἐρήμῳ; \"in waterless\" does not read."
+- word: "odes.2.12#10"
+  sense: other-god
+  why: "θεὸς ἀλλότριος: a foreign god, lower case as the gloss has it for gods other than the God of Israel."
+- word: "odes.2.13#7"
+  sense: land
+  why: "τὴν ἰσχὺν τῆς γῆς: the heights of the land he brought them up on."
+- word: "odes.2.15#23"
+  helper: ""
+  why: "ἀπὸ θεοῦ σωτῆρος αὐτοῦ: σωτῆρος is in apposition to θεοῦ, \"from God his savior\"; the rules gave \"from God of his savior\", making God the savior's own."
+- word: "odes.2.16#4"
+  after: "[ones]"
+  why: "ἐπ’ ἀλλοτρίοις: the adjective used as a noun; \"upon foreign\" does not read."
+- word: "odes.2.17#12"
+  after: "[ones]"
+  why: "καινοὶ καὶ πρόσφατοι ἥκασιν: the adjectives used as a noun are the subject, \"new and fresh [ones] have come\"."
+- word: "odes.2.20#15"
+  after: "[things]"
+  why: "ἐπ’ ἐσχάτων: the adjective used as a noun with no noun of its own; \"upon last\" does not read."
+- word: "odes.2.21#6"
+  sense: other-god
+  why: "ἐπ’ οὐ θεῷ: a no-god; not the God of Israel."
+- word: "odes.2.22#18"
+  sense: set-aflame
+  why: "φλέξει θεμέλια ὀρέων: the fire will set the foundations aflame; with the intransitive sense the neuter plural object was made the subject."
+- word: "odes.2.25#15"
+  sense: settled
+  english: "settled"
+  why: "καθεστηκότος πρεσβυτέρου: the intransitive perfect, an old man settled in years; \"having installed\" made him the one who installs."
+- word: "odes.2.25#16"
+  helper: ""
+  after: "[one]"
+  why: "μετὰ καθεστηκότος πρεσβυτέρου: the adjective used as a noun, an older one, the head of the phrase after μετά, beside νεανίσκος and παρθένος; \"of older\" does not read."
+- word: "odes.2.27#20"
+  before: "[is]"
+  why: "Ἡ χεὶρ ἡμῶν ὑψηλή: the adjective after the articular noun is the predicate of a verbless clause, \"Our hand [is] high\"."
+- word: "odes.2.27#22"
+  sense: not
+  why: "καὶ οὐχὶ Κύριος ἐποίησεν: \"and not [the] lord made\"; the separate \"no\" reads as an answer and loses the denial."
+- word: "odes.2.30#7"
+  subject: ""
+  why: "δύο μετακινήσουσιν μυριάδας: δύο is the subject; the rule added \"they\"."
+- word: "odes.2.30#13"
+  sense: sell
+  why: "ἀπέδετο (Swete's spelling of the middle ἀπέδοτο): the middle of ἀποδίδωμι is \"sell\", God selling them, beside παρέδωκεν \"handed over\"."
+- word: "odes.2.35#13"
+  after: "[is]"
+  why: "ἐγγὺς ἡμέρα ἀπωλίας αὐτῶν: verbless clause, does not read without the verb."
+- word: "odes.2.35#15"
+  sense: ruin
+  why: "ἡμέρα ἀπωλίας αὐτῶν: the day of their ruin, beside ἡμέρα ἐκδικήσεως; not a loss suffered."
+- word: "odes.2.35#19"
+  tag: "A-NPN"
+  after: "[things]"
+  why: "πάρεστιν ἕτοιμα ὑμῖν: the neuter plural ἕτοιμα is the subject, \"ready [things] are present to you\"; \"ready are present\" does not read."
+- word: "odes.2.38#7"
+  tag: "V-PAI-2P"
+  why: "ὧν τὸ στέαρ ... ἐσθίετε: indicative in the relative clause, beside ἐπίνετε, not a command."
+- word: "odes.2.39#22"
+  subject: "[there]"
+  why: "οὐκ ἔστιν ὁ ἐκ τῶν χειρῶν μου ἐξαιρούμενος: existential, \"[there] is not the [one] taking out\"; the rules made the participle the subject of \"is not\"."
+- word: "odes.2.40#11"
+  helper: "by"
+  why: "ὀμοῦμαι τῇ δεξιᾷ μου: the oath by the right hand; \"swear to my right\" does not say what is sworn by."
+- word: "odes.2.41#2"
+  sense: sharpen
+  why: "παροξυνῶ ὡς ἀστραπὴν τὴν μάχαιράν μου: to whet a blade, \"sharpen\"."
+- word: "odes.2.41#15"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "καὶ ἐκδικήσει, καὶ ἀνταποδώσει: the future of ἐκδικέω beside ἀνταποδώσει, not the dative of the noun ἐκδίκησις."
+- word: "odes.2.43#32"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  subject: "he/she/it"
+  why: "καὶ ἐκδικήσει, καὶ ἀνταποδώσει: the future of ἐκδικέω beside ἀνταποδώσει, not the noun ἐκδίκησις; after the passive ἐκδικεῖται whose subject is τὸ αἷμα, the open pronoun, so the blood does not avenge."
+- word: "odes.2.43#47"
+  sense: land
+  why: "τὴν γῆν τοῦ λαοῦ αὐτοῦ: the land of his people."
+# Odes 3
+- word: "odes.3.2#4"
+  after: "[one]"
+  why: "οὐκ ἔστιν ἅγιος: the adjective as a noun, \"holy [one]\"."
+- word: "odes.3.2#9"
+  subject: "[there]"
+  why: "οὐκ ἔστιν δίκαιος ὡς ὁ θεὸς ἡμῶν: \"[there] is not righteous [one]\"."
+- word: "odes.3.2#10"
+  after: "[one]"
+  why: "οὐκ ἔστιν δίκαιος: the adjective as a noun."
+- word: "odes.3.2#17"
+  after: "[one]"
+  why: "οὐκ ἔστιν ἅγιος: the adjective as a noun."
+- word: "odes.3.3#2"
+  tag: "V-PNM-2P"
+  why: "μὴ καυχᾶσθε: a prohibition beside μὴ λαλεῖτε, \"do not boast\"."
+- word: "odes.3.3#16"
+  after: "[is]"
+  why: "θεὸς γνώσεων Κύριος: verbless, does not read without the verb."
+- word: "odes.3.9#13"
+  before: "[is]"
+  why: "οὐκ ἐν ἰσχύι δυνατὸς ἀνήρ: verbless, does not read without the verb."
+- word: "odes.3.10#8"
+  after: "[is]"
+  why: "Κύριος ἅγιος: verbless, does not read without the verb."
+- word: "odes.3.10#77"
+  tag: "A-GSM"
+  why: "χριστοῦ αὐτοῦ: his anointed (king), masculine, not the neuter of an anointed thing."
+- word: "odes.3.10#78"
+  english: "his/its"
+  why: "χριστοῦ αὐτοῦ: the nearest noun (a thing) gave \"of it\"; open form."
+# Odes 4
+- word: "odes.4.2#21"
+  sense: await
+  why: "ἔμεινα τοῦ ποιῆσαι σταφυλήν: waiting for something, with an accusative or infinitive; \"await\" (owner, 2026-12-05, #86)."
+- word: "odes.4.4#12"
+  sense: await
+  why: "ἔμεινα ἵνα ποιήσῃ σταφυλήν: waiting for something; \"await\" (owner, 2026-12-05, #86)."
+- word: "odes.4.6#2"
+  sense: abandon
+  why: "ἀνήσω τὸν ἀμπελῶνά μου: the vineyard is given up to thorns (it will not be cut or hoed); \"spare\" reversed the sense."
+- word: "odes.4.7#12"
+  after: "[is]"
+  why: "καὶ ἄνθρωπος τοῦ Ἰούδα νεόφυτον ἠγαπημένον: the second clause shares ἐστιν and does not read without it."
+- word: "odes.4.7#16"
+  sense: await
+  why: "ἔμεινα τοῦ ποιῆσαι κρίσιν: waiting for something; \"await\" (owner, 2026-12-05, #86)."
+- word: "odes.4.8#16"
+  sense: question
+  why: "μὴ οἰκήσετε μόνοι ἐπὶ τῆς γῆς;: μή asks a question expecting \"no\"; \"you will not dwell ...?\" turned it into a question expecting \"yes\" (the μή-question rule does not fire after the ἵνα clause before it)."
+- word: "odes.4.9b#5"
+  subject: ""
+  why: "ὀρθρίζει τὸ πνεῦμά μου: the subject is stated after the verb; no doubled pronoun."
+- word: "odes.4.9b#14"
+  after: "[are]"
+  why: "διότι φῶς τὰ προστάγματά σου: verbless; \"since light your ordinances\" does not read."
+- word: "odes.4.11#2"
+  after: "[is]"
+  why: "ὑψηλός σου ὁ βραχίων: verbless, predicate first."
+- word: "odes.4.11#21"
+  subject: ""
+  why: "πῦρ τοὺς ὑπεναντίους ἔδεται: the subject πῦρ is stated; no doubled pronoun."
+- word: "odes.4.16#10"
+  lemma: "παιδεία"
+  tag: "N-NSF"
+  after: "[was]"
+  why: "ἡ παιδία σου: Swete's spelling of παιδεία \"discipline\" with the feminine article, not the neuter plural \"little children\" (as isa.26.16); verbless, \"[was]\" as ἐμνήσθην."
+# Odes 5
+- word: "odes.5.10#11"
+  sense: vow
+  why: "ὅσα ηὐξάμην ἀποδώσω σοι: what I vowed I will pay (as jonah.2.9)."
+# Odes 6
+- verse: "odes.6.2"
+  why: "ἐν ὀργῇ ἐλέους μνησθήσῃ: ἐλέους is the genitive object of μνησθήσῃ, \"in wrath you will remember mercy\"; standing before the verb it was read as the genitive of ὀργῇ (\"in wrath of mercy\") (rule fault: a genitive object before its verb; as hab.3.2). Otherwise as generated."
+  literal:
+    - ["Lord,", 1]
+    - ["I have hearkened", [2, hearken, "εἰσακούω"]]
+    - ["your", 5]
+    - ["hearing", [3, absorbed], 4]
+    - ["and", 6]
+    - ["I feared;", [7, fear, "φοβέω"]]
+    - ["I considered", [8, consider, "κατανοέω"]]
+    - ["your", 11]
+    - ["works", [9, absorbed], 10]
+    - ["and", 12]
+    - ["I was amazed.", [13, be-amazed, "ἐξίστημι"]]
+    - ["In [the] midst", 14, [15, midst]]
+    - ["of two", 16]
+    - ["animals", 17]
+    - ["you will be known,", [18, know, "γινώσκω"]]
+    - ["in", 19]
+    - ["the years'", 22, 23]
+    - ["drawing near", [20, infinitive], 21]
+    - ["you will be recognized;", [24, recognize, "ἐπιγινώσκω"]]
+    - ["in", 25]
+    - ["the season's", 28, 29]
+    - ["being present", [26, infinitive], 27]
+    - ["you will be shown openly,", [30, show-openly, "ἀναδείκνυμι"]]
+    - ["in", 31]
+    - ["my", 36]
+    - ["soul's", [34, absorbed], 35]
+    - ["being troubled", [32, infinitive], [33, trouble, "ταράσσω"]]
+    - ["in", 37]
+    - ["wrath", 38]
+    - ["you will remember", [40, remember, "μιμνῄσκω"]]
+    - ["mercy.", 39]
+- word: "odes.6.3#18"
+  english: "his/its"
+  why: "ἡ ἀρετὴ αὐτοῦ: the pronoun takes up ὁ θεός / ὁ ἅγιος; the nearest noun (ὄρος) gave \"its\"; the open form (rule 16a)."
+- word: "odes.6.3#21"
+  english: "his/its"
+  why: "αἰνέσεως αὐτοῦ: as αὐτοῦ before; the open form."
+- word: "odes.6.3#22"
+  after: "[is]"
+  why: "καὶ αἰνέσεως αὐτοῦ πλήρης ἡ γῆ: verbless, predicate first; does not read without the verb."
+- word: "odes.6.5#9"
+  after: "[are]"
+  why: "ἐν πεδίλοις οἱ πόδες αὐτοῦ: verbless; \"in sandals his/its feet\" does not read."
+- word: "odes.6.6#18"
+  tag: "N-APF"
+  why: "πορίας αἰωνίους αὐτοῦ: accusative plural, agreeing with αἰωνίους; read as the genitive singular it gave \"of course ... everlasting\"."
+- word: "odes.6.7#3"
+  tag: "V-2AAI-1S"
+  why: "ἀντὶ κόπων εἶδον: the one praying speaks (6:2 εἰσακήκοα, 6:16 ἐφυλαξάμην), \"I saw\" (as hab.3.7)."
+- word: "odes.6.8#6"
+  sense: question
+  why: "μὴ ἐν ποταμοῖς ὁ θυμός σου;: μή asks a question expecting \"no\", as the μή before it; \"Not in rivers ...?\" turned it into a question expecting \"yes\"."
+- word: "odes.6.8#8"
+  after: "[is]"
+  why: "μὴ ἐν ποταμοῖς ὁ θυμός σου;: a verbless question; \"in rivers your fury?\" does not read."
+- word: "odes.6.13#17"
+  sense: bond
+  why: "ἐξήγειρας δεσμούς σου ἕως τραχήλου: bonds, fetters, not bundles (as hab.3.13)."
+- word: "odes.6.17#13"
+  tag: "N-NSN"
+  why: "ψεύσεται ἔργον ἐλαίας: the work of the olive is the subject, \"will lie\"; as an accusative the verb got \"he/she/it\" (as hab.3.17)."
+- word: "odes.6.17#17"
+  tag: "N-NPN"
+  why: "τὰ πεδία οὐ ποιήσει βρῶσιν: the plains are the subject (neuter plural with a singular verb) (as hab.3.17)."
+- word: "odes.6.17#21"
+  tag: "V-IAI-3P"
+  why: "ἐξέλειπον ἀπὸ βρώσεως πρόβατα: the sheep are the subject, third plural."
+- word: "odes.6.19#1"
+  after: "[is]"
+  why: "Κύριος ὁ θεός μου δύναμίς μου: verbless (as hab.3.19)."
+- word: "odes.6.19#8"
+  lemma: "τάσσω"
+  tag: "V-FAI-3S"
+  why: "καὶ τάξει τοὺς πόδας μου: the future of τάσσω, \"and he/she/it will appoint my feet\"; not the noun τάξις as in 6:11 (as hab.3.19)."
+# Odes 7
+- word: "odes.7.11#18"
+  after: "[ones]"
+  why: "μετὰ κατοικούντων: the participle with no article or noun is the persons residing; \"with residing\" does not read."
+- word: "odes.7.12#1"
+  tag: "V-IAI-1S"
+  why: "ἐξέλειπον ἐκ τῆς συγγενείας μου: Hezekias speaks of himself (7:10 Ἐγὼ εἶπα), first singular; the speech opened two verses before."
+- word: "odes.7.12#6"
+  tag: "V-2AAI-1S"
+  why: "κατέλειπον τὸ λοιπὸν τῆς ζωῆς μου: first singular, as ἐξέλειπον before it (Swete's ει for ι, as isa.38.12)."
+- word: "odes.7.12#19"
+  sense: dissolve
+  why: "ὁ καταλύων σκηνὴν πήξας: taking down a tent once pitched, \"dissolving\"; not lodging (as isa.38.12)."
+- word: "odes.7.12#29"
+  sense: loom
+  why: "ὡς ἱστός, ἐρίθου ἐγγιζούσης ἐκτεμεῖν: the weaver's loom about to be cut off; not a mast (as isa.38.12)."
+- word: "odes.7.19#14"
+  tag: "R-NPN"
+  why: "παιδία ..., ἃ ἀναγγελεῖ: the relative is the subject of ἀναγγελεῖ (neuter plural with a singular verb), the children declare; not its object (as isa.38.19)."
+# Odes 8
+- word: "odes.8.1#21"
+  helper: ""
+  why: "τοῦ σπέρματος αὐτῶν τοῦ δικαίου: the attributive article and adjective agree with σπέρματος, \"their seed the righteous\"; \"of the righteous\" read it as a second genitive of persons (rule fault: an attributive after a noun with a possessive)."
+- word: "odes.8.3#5"
+  helper: "by"
+  why: "ὁ πεδήσας τὴν θάλασσαν τῷ λόγῳ: the dative of means, \"by the word\"."
+- word: "odes.8.3#16"
+  helper: "by"
+  why: "σφραγισάμενος τῷ φοβερῷ καὶ ἐνδόξῳ ὀνόματί σου: the dative of means, sealed by the name."
+- word: "odes.8.3#19"
+  helper: ""
+  why: "τῷ φοβερῷ καὶ ἐνδόξῳ ὀνόματί σου: the two adjectives share the one article and its helper."
+- word: "odes.8.4#1"
+  english: "whom"
+  why: "ὃν πάντα φρίττει: ὅν takes up the lord addressed in 8:1-3, a person; the rule looks only in its own verse."
+- word: "odes.8.4#2"
+  tag: "A-NPN"
+  why: "ὃν πάντα φρίττει καὶ τρέμει: πάντα is the subject (neuter plural with singular verbs), ὅν the object."
+- word: "odes.8.4#3"
+  english: "bristle"
+  why: "πάντα φρίττει: a neuter plural subject takes the plural English verb (rule fault: the neuter plural rule does not reach a subject between a relative and its verb)."
+- word: "odes.8.4#5"
+  english: "tremble"
+  why: "πάντα ... τρέμει: as φρίττει, the plural English verb."
+- verse: "odes.8.5"
+  why: "ἡ ὀργὴ τῆς ἐπὶ ἁμαρτωλοὺς ἀπειλῆς σου: the article and its noun ἀπειλῆς frame the prepositional phrase, \"the wrath of your threat upon sinners\"; the rules made τῆς a person, \"the wrath of the [one] upon sinners of your threat\" (rule fault: article + prepositional phrase + noun with a possessive after the noun, in the genitive). Otherwise as generated."
+  literal:
+    - ["because", [1, because]]
+    - ["unbearable", [2, unbearable, "ἄστεκτος"]]
+    - ["[is]"]
+    - ["the grandeur", 3, [4, grandeur, "μεγαλοπρέπεια"]]
+    - ["of your", 7]
+    - ["glory,", [5, absorbed], 6]
+    - ["and", 8]
+    - ["irresistible", [9, irresistible, "ἀνυπόστατος"]]
+    - ["[is]"]
+    - ["the wrath", 10, 11]
+    - ["of your", 16]
+    - ["threat", [12, absorbed], 15]
+    - ["upon", 13]
+    - ["sinners;", [14, sinner]]
+- word: "odes.8.6#4"
+  after: "[is]"
+  why: "ἀμέτρητόν τε καὶ ἀνεξιχνίαστον τὸ ἔλεος: verbless, the predicates first; does not read without the verb."
+- word: "odes.8.9#2"
+  tag: "V-2AAI-1S"
+  why: "διότι ἥμαρτον: the one praying speaks (8:8 ἐμοὶ τῷ ἁμαρτωλῷ, 8:9 ἀνομίαι μου), \"I sinned\"."
+- word: "odes.8.10#2"
+  helper: "with"
+  why: "κατακαμπτόμενος πολλῷ δεσμῷ σιδήρου: the dative of means, bent down with the bond."
+- word: "odes.8.10#3"
+  sense: bond
+  why: "δεσμῷ σιδήρου: a bond, fetter of iron, not a bundle."
+- word: "odes.8.10#7"
+  sense: nod-up
+  why: "εἰς τὸ ἀνανεῦσαί με, after κατακαμπτόμενος: the head lifted up, not refusing."
+- word: "odes.8.10#27"
+  sense: do
+  why: "τὸ πονηρὸν ... ἐποίησα: an evil deed done, \"did\" (the ποιέω rule does not look past ἐνώπιόν σου)."
+- verse: "odes.8.11"
+  why: "δεόμενος τῆς παρὰ σοῦ χρηστότητος: the article and its noun frame the prepositional phrase, \"begging the kindliness from you\"; the rules made τῆς a person, \"begging the [one] from you of kindliness\" (rule fault: article + prepositional phrase + noun, in the genitive after a verb taking it). Otherwise as generated."
+  literal:
+    - ["And", 1]
+    - ["now", 2]
+    - ["I incline", [3, incline, "κλίνω"]]
+    - ["knee", 4]
+    - ["of heart,", 5]
+    - ["begging", 6]
+    - ["the", 7]
+    - ["kindliness", 10]
+    - ["from", [8, from]]
+    - ["you;", 9]
+- word: "odes.8.13#12"
+  helper: "with"
+  why: "μὴ συναπολέσῃς με ταῖς ἀνομίαις μου: the dative after συν-, destroyed together with my lawlessnesses."
+- word: "odes.8.13#20"
+  sense: keep
+  subject: ""
+  why: "μηδὲ ... τηρήσῃς τὰ κακά μοι: a prohibition (μηδέ + second person subjunctive), keep the bad [things] for me; with the participle between, the rule gave a statement \"you watch\"."
+- word: "odes.8.14#4"
+  english: "may show"
+  subject: "you"
+  why: "καὶ ἐν ἐμοὶ δείξῃς: the subjunctive of a wish, joined to the prohibitions before; \"you show\" made it a statement."

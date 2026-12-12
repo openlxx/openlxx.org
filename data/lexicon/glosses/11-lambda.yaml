@@ -144,6 +144,12 @@
       gloss: ["covertly"]
       why: "(LXX form supplied.) Unseen, by stealth (from λανθάνω \"escape notice\"): the enticer to other gods speaks λάθρα, \"covertly\" (Deuteronomy 13:6, Swete without iota subscript; Matthew 1:19; John 11:28). \"Covertly\" keeps it apart from κρυφῇ \"secretly\"."
 
+- lemma: "λαθραῖος"
+  senses:
+    - sense: secret
+      gloss: ["secret"]
+      why: "(LXX, supplied.) Hidden, done in secret (λάθρα \"secretly\"): φθέγμα λαθραῖον κενὸν οὐ πορεύσεται (Wisdom 1:11). \"Secret\"."
+
 - lemma: "λαθραίως"
   senses:
     - sense: stealthily
@@ -1224,6 +1230,14 @@
       gloss: ["ridge", "ridges"]
       why: "(LXX, supplied.) A crest, ridge (properly a mane): ἀπὸ τῆς λοφιᾶς τῆς φερούσης ἐπὶ λίβα (Joshua 15:2), καὶ ἀπὸ τῆς λοφιᾶς τῆς θαλάσσης (15:5), the tongue of land where the Salt Sea's border starts. \"Ridge\" as the Greek word's own sense."
 
+- lemma: "λοχάω"
+  senses:
+    - sense: lie-in-wait
+      intransitive: true
+      verb: ["lie in wait", "lay in wait", "lain in wait"]
+      gloss: ["lie in wait", "lay in wait", "lain in wait", "lies in wait", "lying in wait"]
+      why: "(LXX, supplied.) To lie in wait for (λόχος \"ambush\"): ἕτερος δ’ ἕτερον ἢ λοχῶν ἀναιρεῖ (Wisdom 14:24). \"Lie in wait\" because ἐνεδρεύω and ἐνέδρα have \"ambush\" and ἀγρεύω \"waylay\"."
+
 - lemma: "λοχεύω"
   senses:
     - sense: bear-young
@@ -1246,6 +1260,12 @@
       plural: "Lydoi"
       gloss: ["Lydos", "Lydoi"]
       why: "Greek Λυδός (Jeremiah 46:9), transliterated by the #182 scheme: Lydos, plural Lydoi, the Greek plural."
+
+- lemma: "λυθρώδης"
+  senses:
+    - sense: gory
+      gloss: ["gory"]
+      why: "(LXX, supplied.) Full of gore (λύθρον \"gore\"): ποταμοῦ αἵματι λυθρώδει ταραχθέντες (Wisdom 11:6). \"Gory\"."
 
 - lemma: "λύκος"
   senses:
