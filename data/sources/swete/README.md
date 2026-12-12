@@ -767,10 +767,10 @@ The owner changed three things:
   no lemma for them, because its lemmas come only from the other Greek tables.
 - **Misprints kept as printed** (Lev 5:18 `ὑ ἱερεὺς`, 6:11 `αὐτοὺ`, 17:2
   `Δάλησον`, 23:13 `ἳν`; Josh 10:5 `καὶ·`, 15:8 `προσώπον`, 18:14 `το`, 19:37
-  `Ἀσσαρέι`; Hos 13:14 `μοῦ`, Amos 8:11 `Κύριου·`, Jonah 4:2 `οἷ`, Zech 9:15
-  `Κύριὸς`): the Greek stays as printed. The literal layer glosses the
-  intended word by a word override (or the verse's pin), whose `why` names the
-  misprint.
+  `Ἀσσαρέι`; 1 Kgdms 25:10 `αὐτσῦ`; Hos 13:14 `μοῦ`, Amos 8:11 `Κύριου·`,
+  Jonah 4:2 `οἷ`, Zech 9:15 `Κύριὸς`): the Greek stays as printed. The literal
+  layer glosses the intended word by a word override, a form row or the
+  verse's pin, whose `why` names the misprint.
 
 `books.tsv` gives Daniel's manuscript as 87 (Holmes–Parsons 88).
 
