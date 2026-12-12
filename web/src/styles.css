@@ -960,6 +960,16 @@ button.w,
   font-family: var(--sans);
   font-size: 0.9375rem;
 }
+/* one group per edition, never merged (#217) */
+.compare legend {
+  padding: 0;
+  font-weight: 600;
+}
+.compare fieldset p {
+  flex-basis: 100%;
+  margin-block: 0;
+  color: var(--text-secondary);
+}
 .compare label {
   display: inline-flex;
   align-items: center;
@@ -986,13 +996,18 @@ button.w,
   box-shadow: inset 3px 0 0 var(--accent);
 }
 .compare .kind,
+.compare .edition,
 .compare .unknown {
   font-family: var(--sans);
   font-size: 0.8125rem;
   color: var(--text-secondary);
 }
-.compare .kind {
+.compare .kind,
+.compare .edition {
   display: block;
+}
+.compare .edition {
+  font-weight: normal;
 }
 .compare .unknown {
   font-style: italic;

@@ -106,6 +106,14 @@ export function expandWitnesses(s: string): string[] {
 }
 
 /**
+ * The leaf's witnesses extant on the whole page: `expandWitnesses` with those
+ * printed in parentheses, extant on part of it only, left out
+ * (`A(M)Na-i(m)n-q` A N a-i n-q).
+ */
+export const wholeWitnesses = (s: string): string[] =>
+  expandWitnesses(s.replace(/\([^()]*\)/gu, ""));
+
+/**
  * The sigla of a run as printed (`MNdefh-kmpr-vyb₂`, `N*tv*`, `18.70.128`),
  * one witness each; a range (`h-k`) is every witness of the leaf (WITNESSES,
  * `expandWitnesses`) from one to the other, or the letters between where an

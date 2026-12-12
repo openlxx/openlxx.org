@@ -9,7 +9,7 @@ import sqlite3 from "sqlite3";
 import { plainText } from "../src/council/footnotes.js";
 import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
-import { BM_BOOKS } from "../src/gsb/brooke-mclean.js";
+import { BM_BOOKS, wholeWitnesses } from "../src/gsb/brooke-mclean.js";
 
 /**
  * The editions besides Swete's apparatus (#217), each shown on its own in
@@ -230,6 +230,18 @@ export async function queryStudy(
      WHERE l.source <> 'swete' AND b.slug IN (SELECT value FROM json_each(?))`,
     slugs
   );
+  // The manuscripts printed above Brooke–McLean's notes on each verse's pages.
+  const bmLeaves = await db.all<{ ref: string; collated: string }[]>(
+    `SELECT DISTINCT w.ref, l.collated
+     FROM witness_readings w
+     JOIN witness_leaves l ON l.source = w.source AND l.book = w.book AND l.leaf = w.leaf
+     JOIN verses v ON v.ref = w.ref
+     JOIN books b ON b.id = v.book
+     WHERE w.source = 'brooke-mclean' AND l.collated IS NOT NULL
+       AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?`,
+    slugs,
+    ...ids
+  );
   return assembleStudy(
     chapters,
     words,
@@ -238,7 +250,23 @@ export async function queryStudy(
     files,
     variants,
     verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n]))),
-    new Set(gathered.map((g) => `${g.source} ${g.book}`))
+    new Set(gathered.map((g) => `${g.source} ${g.book}`)),
+    bmExtant(bmLeaves)
+  );
+}
+
+/**
+ * Each verse's manuscripts extant on the whole of every Brooke–McLean page
+ * its notes are on, by ref, from each page's printed list (COLLATED).
+ */
+export function bmExtant(
+  rows: readonly { ref: string; collated: string }[]
+): Map<string, string[]> {
+  return new Map(
+    [...groupBy([...rows], (r) => r.ref)].map(([ref, rs]) => {
+      const [first, ...rest] = rs.map((r) => wholeWitnesses(r.collated));
+      return [ref, first.filter((m) => rest.every((ms) => ms.includes(m)))];
+    })
   );
 }
 
@@ -356,7 +384,9 @@ export function assembleStudy(
   variantRows: VariantRow[] = [],
   coverage: ReadonlyMap<string, Coverage> = new Map(),
   /** `<source> <book>` for each other edition's book gathered (witness_leaves). */
-  gathered: ReadonlySet<string> = new Set()
+  gathered: ReadonlySet<string> = new Set(),
+  /** Each verse's manuscripts extant on its Brooke–McLean pages (`bmExtant`). */
+  extant: ReadonlyMap<string, string[]> = new Map()
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
   const variantsOf = groupBy(
@@ -466,6 +496,7 @@ export function assembleStudy(
         ...(variants.length && { variants }),
         ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
         ...Object.fromEntries(others),
+        ...(extant.has(item.ref) && { brookeMcLeanExtant: extant.get(item.ref) }),
       };
       return verse;
     });
