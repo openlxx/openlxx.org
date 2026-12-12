@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { bmCli, bmRows, bmStem } from "./brooke-mclean-cli.js";
 import {
   BM_APPARATUS,
+  BM_B_ALONE,
+  bmBAlone,
+  bmBAloneReport,
   BM_BOOKS,
   bmManuscript,
   expandWitnesses,
@@ -11,6 +14,7 @@ import {
   wholeWitnesses,
 } from "./brooke-mclean.js";
 import { readText } from "./core.js";
+import type { ApparatusRow } from "./witnesses.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 
 const W = expandWitnesses("AMNa-km-ya₂b₂e₂");
@@ -142,5 +146,61 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       2,
       "unknown book 'nosuch': use its id in data/books.tsv (ruth, 1kgdms, 3kgdms)\n",
     ]);
+  });
+});
+
+describe("where B stands alone in Brooke–McLean (#217, #222 rule 5)", () => {
+  // book|ref|leaf|line|note|lemma|common|words|matched|witness|kind|op|reading|marks|status
+  const note = (witness: string, kind: string, reading = "x"): ApparatusRow =>
+    Object.fromEntries(
+      ROWS_HEADER.split("\t").map((c, i) => [
+        c,
+        `ruth|1:1|241|2|1|λ|1:1|3|λόγος|${witness}|${kind}||${reading}||ok`.split("|")[i] ?? "",
+      ])
+    );
+  const page = new Map([["ruth:241", "ABa-d(e)"]]);
+  it("reads `rell` as the page's other manuscripts, B and those named left out", () => {
+    const rows = [note("A", "substitution", "y"), note("rell", "substitution", "z")];
+    expect(bmBAlone(rows, page)).toEqual([
+      [
+        "ruth.1.1",
+        "3",
+        "λόγος",
+        "241",
+        "2",
+        "1",
+        "alone",
+        "",
+        "y A | z a b c d",
+        "",
+        "ABa-d(e)",
+        "margin",
+      ],
+    ]);
+  });
+  it("leaves b (b′ and 𝑏 together) out of `rell` where either is named", () => {
+    const rows = [note("𝑏", "substitution", "y"), note("rell", "substitution", "z")];
+    expect(bmBAlone(rows, page)[0][8]).toBe("y 𝑏 | z A a c d");
+  });
+  it("counts a manuscript on the page and not cited as reading B's text", () => {
+    expect(bmBAlone([note("A", "substitution"), note("a", "substitution")], page)).toEqual([]);
+  });
+  it("finds B nearly alone, first hands only", () => {
+    const rows = [
+      note("A", "substitution", "y"),
+      note("c", "agrees", ""),
+      note("dᵃ", "agrees", ""),
+      note("rell", "substitution", "z"),
+    ];
+    // rell: a b d (c is named; dᵃ is a corrector, but d is named in the note)
+    expect(bmBAlone(rows, page)).toEqual([]);
+    const near = bmBAlone(
+      [...rows.slice(0, 2), note("d*", "substitution", "z"), note("rell", "substitution", "z")],
+      page
+    );
+    expect(near[0].slice(6, 9)).toEqual(["nearly alone", "c", "y A | z d* a b"]);
+  });
+  it("is committed for Ruth and 1-4 Kingdoms", () => {
+    expect(readText(BM_B_ALONE)).toBe(bmBAloneReport());
   });
 });

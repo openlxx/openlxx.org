@@ -279,6 +279,17 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   text is 87), Genesis to 46:28 and Psalms 105:27-137:6 (his text is not B
   there), and notes where B's first hand differs from our text. Evidence
   only: the text we print does not change.
+- `reports/brooke-mclean-b-alone.tsv` (#217) — the same report on
+  Brooke–McLean's notes (Ruth, 1-4 Kingdoms; `sources/brooke-mclean/apparatus/`),
+  kept apart from Swete's, with the same columns and thresholds. Swete collates
+  only A there, so his report finds nothing in those books. The manuscripts
+  extant on a leaf are those printed above its notes, less any in parentheses
+  (extant on part of the page only), and `collated` is that line as printed.
+  `rell` stands for every one of them the note does not name (b, b′ and 𝑏
+  together, is named by either), `omn` for all; B is in neither. `against`
+  lists `rell` and `omn` by their manuscripts. For #222 rule 5: outside the
+  revised stretches (`reports/kaige/revised.tsv`) each row is for the owner,
+  never changed automatically.
 - `reports/swete-unresolved.tsv` (#272) — every reading Swete abbreviates
   (a word cut off, `γηρ.`; an ending, `-μενη`; an ellipsis, `...`) that our
   words at the lemma do not complete unambiguously, for review (written by

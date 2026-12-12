@@ -12,6 +12,13 @@
 import { existsSync, readdirSync } from "node:fs";
 import { readText } from "./core.js";
 import type { ApparatusFile, EntryLine, Note, Reading } from "./swete-apparatus.js";
+import {
+  B_ALONE_HEADER,
+  bAlone,
+  readApparatusRows,
+  type ApparatusRow,
+  type Notation,
+} from "./witnesses.js";
 
 export const BM_ROOT = "data/sources/brooke-mclean";
 export const BM_APPARATUS = `${BM_ROOT}/apparatus`;
@@ -371,4 +378,65 @@ export function readBmLeaves(book: string, dir = BM_APPARATUS): [number, BmLeaf]
       return m ? [[Number(m[1]), parseBmLeaf(readText(`${d}/${f}`))] as [number, BmLeaf]] : [];
     })
     .sort((a, b) => a[0] - b[0]);
+}
+
+/** Where B stands alone in Brooke–McLean's notes (#217, #222 rule 5), beside Swete's report. */
+export const BM_B_ALONE = "data/reports/brooke-mclean-b-alone.tsv";
+
+/** Brooke–McLean's sigla for `bAlone`: `c₂*` is c₂'s first hand, `c₂ᵃ` a corrector. */
+const BM_NOTATION: Notation = {
+  manuscript: bmManuscript,
+  firstHand: (w) => /^[*?]*$/u.test(w.slice(bmManuscript(w).length)),
+  extantOn: wholeWitnesses,
+};
+
+/**
+ * `bAlone` on Brooke–McLean's rows, with PAGES each leaf's printed list of
+ * manuscripts (`book:leaf`). Its `rell` is every manuscript on the whole
+ * page the note doesn't name, `omn` every one; B, whose text is the
+ * lemma, is in neither.
+ */
+export function bmBAlone(
+  rows: readonly ApparatusRow[],
+  pages: ReadonlyMap<string, string | null>
+): string[][] {
+  const notes = new Map<string, ApparatusRow[]>();
+  for (const r of rows) {
+    const k = `${r.book}\t${r.leaf}\t${r.line}\t${r.note}`;
+    notes.set(k, [...(notes.get(k) ?? []), r]);
+  }
+  const expanded = [...notes.values()].flatMap((note) => {
+    // (b is b′ and 𝑏 together: naming either takes b out of `rell`)
+    const named = new Set(
+      note
+        .filter((r) => !ALL.has(r.witness))
+        .map((r) => bmManuscript(r.witness).replace(/^(?:b′|𝑏)$/u, "b"))
+    );
+    return note.flatMap((r) => {
+      if (!ALL.has(r.witness)) return [r];
+      const extant = wholeWitnesses(pages.get(`${r.book}:${Number(r.leaf)}`) ?? "");
+      return extant
+        .filter((m) => m !== "B" && (r.witness === "omn" || !named.has(m)))
+        .map((m) => ({ ...r, witness: m }));
+    });
+  });
+  return bAlone(expanded, pages, BM_NOTATION);
+}
+
+/** The text of BM_B_ALONE, from the committed rows and leaf files, book by book. */
+export function bmBAloneReport(): string {
+  const lines = readdirSync(BM_APPARATUS)
+    .filter((f) => /^[0-9]+-.+\.tsv$/u.test(f))
+    .sort()
+    .flatMap((f) => {
+      const book = f.replace(/^[0-9]+-|\.tsv$/gu, "");
+      const pages = new Map(
+        readBmLeaves(book).map(([leaf, l]): [string, string | null] => [
+          `${book}:${leaf}`,
+          l.printed,
+        ])
+      );
+      return bmBAlone(readApparatusRows(`${BM_APPARATUS}/${f}`), pages);
+    });
+  return [B_ALONE_HEADER, ...lines].map((l) => l.join("\t") + "\n").join("");
 }
