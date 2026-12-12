@@ -9,6 +9,7 @@ import {
   B_ALONE,
   bAlone,
   bAloneReport,
+  runningTexts,
   firstHand,
   inScope,
   resolveReading,
@@ -187,5 +188,60 @@ describe("the committed report", () => {
   });
   it("lists the abbreviated readings left unresolved (make gsb)", () => {
     expect(readFileSync(UNRESOLVED, "utf8")).toBe(unresolvedReport());
+  });
+});
+
+describe("runningTexts (#217)", () => {
+  // book|ref|leaf|line|note|lemma|common|words|matched|witness|kind|op|reading|marks|status
+  const r = (
+    words: string,
+    witness: string,
+    kind: string,
+    op: string,
+    reading: string,
+    status = "ok"
+  ) => row(`ruth|1:1|570|1|1|λ|1:1|${words}|x|${witness}|${kind}|${op}|${reading}||${status}`);
+  const verse = {
+    ref: "ruth.1.1",
+    sweteRef: "1:1",
+    words: ["καὶ", "ἐγένετο", "ἐν", "τῷ", "κρίνειν"],
+    leaves: [570],
+  };
+  const margin = new Map([["ruth:570", "AF"]]);
+  it("applies each collated manuscript's first-hand readings to our words", () => {
+    const rows = [
+      r("2", "A", "substitution", "", "εγενηθη"),
+      r("3", "A", "addition", "pr", "εν ταις ημεραις"),
+      r("1", "Aᵃ", "omission", "om", ""),
+      r("5", "F", "omission", "om", ""),
+    ];
+    expect(runningTexts([verse], rows, margin)).toEqual([
+      ["swete", "A", "ruth.1.1", "καὶ εγενηθη εν ταις ημεραις ἐν τῷ κρίνειν", "complete"],
+      ["swete", "F", "ruth.1.1", "καὶ ἐγένετο ἐν τῷ", "complete"],
+    ]);
+  });
+  it("gives no text where a reading is abbreviated past completing, or a note isn't placed", () => {
+    const abbreviated = [r("2", "A", "substitution", "", "γεν.")];
+    expect(runningTexts([verse], abbreviated, margin)[0]).toEqual([
+      "swete",
+      "A",
+      "ruth.1.1",
+      null,
+      "abbreviated",
+    ]);
+    const unplaced = [r("", "F", "substitution", "", "y", "unmatched")];
+    expect(runningTexts([verse], unplaced, margin)[1].slice(3)).toEqual([null, "unplaced"]);
+    const across = [row("ruth|1:1|570|1|1|λ|1:1|5-1:2#1|x|A|omission|om|||ok")];
+    expect(runningTexts([verse], across, margin)[0].slice(3)).toEqual([null, "spans"]);
+  });
+  it("leaves out a verse whose leaves don't all say which manuscripts are collated", () => {
+    expect(runningTexts([verse], [], new Map([["ruth:570", null]]))).toEqual([]);
+    // and a manuscript collated on only one of its leaves
+    const two = { ...verse, leaves: [570, 571] };
+    const m = new Map([
+      ["ruth:570", "AF"],
+      ["ruth:571", "A"],
+    ]);
+    expect(runningTexts([two], [], m).map((t) => t[1])).toEqual(["A"]);
   });
 });

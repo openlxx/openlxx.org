@@ -333,6 +333,21 @@ describe("gsb-db on data/", () => {
     ).toEqual([["literal", "draft", "generated"]]);
   });
 
+  // A's running text from Swete's notes (#217): ours with A's readings applied.
+  it("gives each collated manuscript's running text", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT text, status FROM witness_texts WHERE manuscript = 'A' AND ref = 'ruth.1.1'"
+      )
+    ).toEqual([
+      [
+        "Καὶ ἐγένετο εν ταις ημεραις ἐν τῷ κρίνειν τοὺς κριτὰς καὶ ἐγένετο λιμὸς ἐν τῇ γῇ καὶ ἐπορεύθη ἀνὴρ ἀπὸ Βηθλεεμ τῆς Ἰούδα τοῦ παροικῆσαι ἐν ἀγρῷ Μωάβ αὐτὸς καὶ ἡ γυνὴ αὐτοῦ καὶ οἱ δυο υἱοὶ αὐτοῦ",
+        "complete",
+      ],
+    ]);
+  });
+
   // Swete's unaccented capitals are said by their recorded accented form (#162).
   it("gives every word in capitals an audio file", async () => {
     const rows = await q(
