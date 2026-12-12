@@ -4,7 +4,14 @@
 
 import { describe, expect, it } from "vitest";
 import { ROWS_HEADER } from "./swete-apparatus.js";
-import { type BmLeafFacts, LUCIANIC, dictionary, lucianicOutputs, spelling } from "./lucianic.js";
+import {
+  type BmLeafFacts,
+  LUCIANIC,
+  dictionary,
+  groupOf,
+  lucianicOutputs,
+  spelling,
+} from "./lucianic.js";
 import type { ApparatusRow } from "./witnesses.js";
 
 // book|ref|leaf|line|note|lemma|common|words|matched|witness|kind|op|reading|marks|status
@@ -103,6 +110,13 @@ describe("rule 4", () => {
     expect(text).toContain("10\t2\tκαί Ποιήσω");
   });
 
+  it("gives a left-out word's closing point to the words put in for it", () => {
+    const { text } = run(
+      ["b", "o"].map((w) => bm(w, "ναας|10:2|6|Ναάς|W|substitution||αυτου||ok"))
+    );
+    expect(text).toContain("10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ Αυτου.\n");
+  });
+
   it("does not apply a divided group, a parenthesis naming a witness, or a verse outside the stretch", () => {
     const tie = run([
       sub("b"),
@@ -123,5 +137,42 @@ describe("rule 4", () => {
     expect(spelling("συνλυσων")).toBe(spelling("συλλυσων"));
     expect(spelling("οὐχ")).toBe(spelling("οὐκ"));
     expect(spelling("ἐστιν")).toBe(spelling("εστι"));
+  });
+
+  it("reads Judges with its own group, g l n o w and the uncials K and Z, into its own report", () => {
+    expect(groupOf("judg").mss).toEqual(["54", "59", "75", "82", "w", "K", "Z"]);
+    expect(groupOf("2kgdms").mss).toEqual(LUCIANIC);
+    const judg =
+      "ref\tn\tpre\tword\tpost\n" +
+      ["Καὶ", "ἐγένετο", "μετὰ", "τὴν", "τελευτὴν"]
+        .map((w, i) => `judg.1.1\t${i + 1}\t\t${w}\t`)
+        .join("\n") +
+      "\n";
+    const bmJ = (w: string) =>
+      `judg|1:1|138|1|1|εγενετο|1:1|2|ἐγένετο|${w}|substitution||εγενηθη||ok`;
+    const hpJ = (ms: string) =>
+      `judg|1:1|160|1|1|ἐγένετο|1:1|2|ἐγένετο|${ms}|substitution||εγενηθη||ok`;
+    const extant = new Map<number, BmLeafFacts>([
+      [138, { extant: new Set(["54", "59", "75", "82", "w"]), notes: new Map() }],
+    ]);
+    const out = new Map(
+      lucianicOutputs(
+        () => judg,
+        [{ id: "judg", stem: "07-judg" }],
+        [{ book: "judg", from: "1:1", to: "21:25" }],
+        dictionary([]),
+        {
+          bm: () => ["g", "l", "w"].map(bmJ).map(row),
+          hp: () => [hpJ("54")].map(row),
+          leaves: () => extant,
+        },
+        "data/reports/lucianic-judges.tsv"
+      )
+    );
+    const report = (out.get("data/reports/lucianic-judges.tsv") ?? "").split("\n")[1].split("\t");
+    // g (54, in both editions, once), l (59) and w against n (75) and o (82) silent; K and Z not on the page
+    expect(report.slice(4, 8)).toEqual(["adopted", "", "54 59 w", "75 82"]);
+    expect(out.get("data/text/07-judg.tsv")).toContain("Καὶ εγενηθη μετὰ");
+    expect(out.has("data/reports/lucianic-kingdoms.tsv")).toBe(false);
   });
 });
