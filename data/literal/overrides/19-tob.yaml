@@ -1,0 +1,890 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Tobit (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# Tobit 12
+- word: "tob.12.7#3"
+  before: "[is]"
+  why: "μυστήριον βασιλέως καλὸν κρύψαι is a verbless clause, \"Mystery of king good to hide\" does not read."
+- word: "tob.12.7#15"
+  tag: "A-NSN"
+  why: "κακόν is the subject of εὑρήσει (κακὸν οὐχ εὑρήσει ὑμᾶς: bad will not find you); read as its object, \"bad he/she/it will not find you\" gave a wrong actor."
+- verse: "tob.12.8"
+  why: "ἀγαθὸν τὸ ὀλίγον μετὰ δικαιοσύνης ἢ πολὺ μετὰ ἀδικίας: the rules read τὸ ὀλίγον as an attributive of the ἀγαθόν before it (\"few good\"), where ἀγαθόν is the predicate of the verbless clause and τὸ ὀλίγον its subject; and ἤ after a positive adjective compares (good ... than), here and in καλὸν ποιῆσαι ἐλεημοσύνην ἢ θησαυρίσαι χρυσίον. Rule fault: an article + adjective after a predicate adjective opening a verbless clause."
+  literal:
+    - ["Good", 1]
+    - ["[is]"]
+    - ["prayer", 2]
+    - ["with", 3]
+    - ["fast", [4, fast, "νηστεία"]]
+    - ["and", 5]
+    - ["kindness", [6, kindness, "ἐλεημοσύνη"]]
+    - ["and", 7]
+    - ["righteousness;", 8]
+    - ["good", 9]
+    - ["[is]"]
+    - ["the", 10]
+    - ["few", 11]
+    - ["with", 12]
+    - ["righteousness", 13]
+    - ["than", [14, than]]
+    - ["much", 15]
+    - ["with", 16]
+    - ["unrighteousness;", 17]
+    - ["good", 18]
+    - ["[is]"]
+    - ["to do", [19, do]]
+    - ["kindness", 20]
+    - ["than", [21, than]]
+    - ["to treasure up", [22, treasure-up, "θησαυρίζω"]]
+    - ["gold.", 23]
+- word: "tob.12.9#15"
+  subject: ""
+  why: "οἱ ποιοῦντες ἐλεημοσύνας καὶ δικαιοσύνας is the stated subject of πλησθήσονται before it; no second \"they\"."
+- word: "tob.12.13#19"
+  sense: do-good
+  why: "ἀγαθοποιῶν here has no object (οὐκ ἔλαθές με ἀγαθοποιῶν): \"doing good\", not \"doing good to\"."
+- verse: "tob.12.17"
+  why: "τὸν δὲ θεὸν εὐλογεῖτε: the object before its imperative kept in Greek order gave \"but God bless\", which reads as a wish with God its subject; the imperative goes before its object. Rule fault: an articular accusative before a second person imperative."
+  literal:
+    - ["And", 1]
+    - ["he/she/it said", 2]
+    - ["to them,", 3]
+    - ["Do not fear,", 4, 5]
+    - ["peace", 6]
+    - ["will be", 8]
+    - ["to you;", 7]
+    - ["but", 10]
+    - ["bless", 12]
+    - ["God", [9, unrendered], 11]
+    - ["into", 13]
+    - ["the age,", 14, 15]
+- word: "tob.12.19#10"
+  tag: "V-2AAI-1S"
+  why: "ἔπιον goes with ἔφαγον before it, first singular: the angel speaks (οὐκ ἔφαγον οὐδὲ ἔπιον, I did not eat nor drink); \"they\" was a wrong person."
+# Tobit 13
+- word: "tob.13.2#13"
+  subject: "[there]"
+  why: "οὐκ ἔστιν ὃς ἐκφεύξεται is existential (there is not who will flee); \"and is not who\" does not read."
+- word: "tob.13.4#12"
+  after: "[is]"
+  why: "καθότι αὐτὸς κύριος ἡμῶν is a verbless clause: \"inasmuch as he our lord\" does not read."
+- word: "tob.13.4#17"
+  after: "[is]"
+  why: "καὶ θεὸς αὐτὸς πατὴρ ἡμῶν is a verbless clause; the linking word after αὐτός leaves the Greek order."
+- word: "tob.13.5#18"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ἐὰν σκορπισθῆτε ἐν αὐτοῖς: the adverb, where ever you are scattered, not the relative \"which\"."
+- word: "tob.13.6#86"
+  lemma: "θέλω"
+  tag: "V-FAI-3S"
+  why: "εἰ θελήσει ὑμᾶς καὶ ποιήσει: the future of θέλω beside ποιήσει, not the dative of the noun θέλησις."
+- word: "tob.13.7#17"
+  english: "his/its"
+  why: "αὐτοῦ follows τῷ βασιλεῖ τοῦ οὐρανοῦ, not the heaven nearest it; the open form."
+- word: "tob.13.11#4"
+  subject: ""
+  why: "ἔθνη πολλά before it is the subject of ἥξει (a neuter plural with a singular verb); no second subject \"he/she/it\"."
+- word: "tob.13.12#1"
+  after: "[are]"
+  why: "ἐπικατάρατοι πάντες οἱ μισοῦντές σε is a verbless curse, as the blessing beside it has ἔσονται."
+- word: "tob.13.14#11"
+  after: "[are]"
+  why: "μακάριοι ὅσοι ἐλυπήθησαν is a verbless clause, as ὦ μακάριοι before it."
+- word: "tob.13.16#4"
+  helper: "with"
+  why: "The dative of the material Ierousalem will be built with (σαπφείρῳ καὶ σμαράγδῳ), as χρυσίῳ καθαρῷ \"with pure gold\" in the verse."
+- word: "tob.13.16#6"
+  helper: "with"
+  why: "The dative of the material, joined to σαπφείρῳ."
+- word: "tob.13.16#8"
+  helper: "with"
+  why: "λίθῳ ἐντίμῳ, the dative of the material the walls are built with."
+- word: "tob.13.17#5"
+  helper: "with"
+  why: "The dative of the stones the streets are inlaid with (βηρύλλῳ ... ψηφολογηθήσονται)."
+- word: "tob.13.17#7"
+  helper: "with"
+  why: "The dative of the stones, joined to βηρύλλῳ."
+- word: "tob.13.17#9"
+  helper: "with"
+  why: "The dative of the stones, joined to βηρύλλῳ."
+- word: "tob.13.17#12"
+  subject: ""
+  why: "αἱ πλατεῖαι Ἰερουσαλήμ, opening the verse, is the stated subject; no second \"they\"."
+# Tobit 14
+- word: "tob.14.2#7"
+  sense: lose
+  why: "ἀπώλεσεν τὰς ὄψεις: he lost his sight, not destroyed it."
+- word: "tob.14.4#15"
+  sense: that
+  why: "ὅσα ἐλάλησεν Ἰωνᾶς ... περὶ Νινευὴ ὅτι καταστραφήσεται: what Ionas spoke, that it will be overturned; a content clause, not a reason."
+- word: "tob.14.4#27"
+  sense: that
+  why: "καὶ ὅτι goes on with what the speaker is persuaded of (πέπεισμαι ... ὅτι): that our brothers will be scattered."
+- word: "tob.14.4#53"
+  subject: "he/she/it"
+  why: "ἔρημος is of two endings and gives no gender: the subject (Ἰεροσόλυμα or ὁ οἶκος) stays open."
+- word: "tob.14.7#3"
+  tag: "A-NPN"
+  why: "πάντα τὰ ἔθνη is the subject of εὐλογήσουσιν, Κύριον its object; read as the object, \"they will bless all the nations\" gave a wrong actor."
+- word: "tob.14.7#4"
+  tag: "T-NPN"
+  why: "The article of πάντα τὰ ἔθνη, the subject."
+- word: "tob.14.7#5"
+  tag: "N-NPN"
+  why: "πάντα τὰ ἔθνη is the subject of εὐλογήσουσιν, Κύριον its object."
+- word: "tob.14.8#9"
+  subject: ""
+  why: "ἃ ἐλάλησεν ὁ προφήτης is the subject of ἔσται; no pronoun before it."
+- word: "tob.14.8#10"
+  before: "[the things]"
+  why: "The headless relative ἅ is the subject: \"will be which the prophet spoke\" does not read."
+- word: "tob.14.10#13"
+  subject: ""
+  why: "μηκέτι αὐλισθῆτε is a prohibition (μηκέτι + aorist subjunctive): no longer stay overnight; \"you stay\" read as a statement."
+- word: "tob.14.10#67"
+  sense: into
+  why: "ἐνέπεσεν εἰς τὴν παγίδα: fell into the trap, motion into, not the purpose \"for\" of παγίς's field."
+- word: "tob.14.13#16"
+  helper: "of"
+  why: "Τωβεὶτ τοῦ πατρὸς αὐτοῦ is genitive with its apposition: he inherited their substance and [that] of Tobeit his father, not Tobeit himself."
+# Tobit 4
+- word: "tob.4.1#11"
+  sense: entrust
+  subject: "he/she/it"
+  why: "παρέθετο, the middle, entrusted for keeping (παρεθέμην Γαβαήλῳ, 4:20); Γαβαήλ after it is the one it was entrusted to, not the subject, so the verb keeps its own open pronoun."
+- word: "tob.4.1#12"
+  helper: "to"
+  why: "The indeclinable Γαβαήλ is the dative of the one entrusted with the silver, as the declined Γαβαήλῳ shows at 4:20; read as the subject it made Gabael the depositor."
+- word: "tob.4.2#8"
+  sense: why
+  why: "τί with a negated verb that has its own object (Τωβίαν) asks a reason: why do I not call."
+- word: "tob.4.2#17"
+  tag: "V-AAS-1S"
+  why: "ὑποδείξω after ἵνα is the aorist subjunctive; the pronoun αὐτῷ between kept the rule from seeing it."
+- word: "tob.4.3#12"
+  subject: ""
+  why: "καὶ μὴ ὑπερίδῃς is a prohibition beside the imperatives θάψον and τίμα; the ἐάν clause before it ended at θάψον, so it takes no subject pronoun. Works around the rule that lets a καί part after a comma continue the condition."
+- word: "tob.4.4#3"
+  sense: that
+  why: "ὅτι after μνήσθητι (with the vocative παιδίον between) gives what to remember, a content clause."
+- word: "tob.4.4#15"
+  english: "her/it"
+  why: "αὐτήν is the one buried; the nearest feminine, κοιλίᾳ \"belly\", is not it, so the open form."
+- word: "tob.4.5#5"
+  helper: ""
+  why: "Κυρίου τοῦ θεοῦ ἡμῶν is the genitive object of μνημόνευε, put before it; \"of the lord\" read as a genitive of ἡμέρας. The verb takes its genitive with no \"of\" (4:19 μνημόνευε τῶν ἐντολῶν μου)."
+- word: "tob.4.5#27"
+  helper: "in"
+  why: "ταῖς ὁδοῖς with πορευθῇς is the way one walks in, not a goal: \"go in the ways\"."
+- word: "tob.4.7#26"
+  helper: ""
+  why: "παντὸς πτωχοῦ is one phrase after ἀπό, πᾶς with its adjective: \"from any poor\", with no second \"of\"."
+- word: "tob.4.8#14"
+  subject: ""
+  why: "ὀλίγον, before it, is the subject of ὑπάρχῃ (ἐὰν ὀλίγον σοι ὑπάρχῃ, \"if few belong to you\"), as πολλά is of ὑπάρχει at 4:21; the verb takes no pronoun of its own."
+- word: "tob.4.12#46"
+  sense: that
+  why: "ὅτι after μνήσθητι (with the vocative παιδίον between) gives what to remember, a content clause."
+- word: "tob.4.12#63"
+  tag: "N-NSN"
+  why: "τὸ σπέρμα αὐτῶν is the subject of κληρονομήσει; read as an accusative it left the verb a second subject, \"their seed he/she/it will inherit\"."
+- word: "tob.4.13#11"
+  helper: "in"
+  why: "τῇ καρδίᾳ σου is where the haughtiness is, a dative of respect: \"act haughtily in your heart\"."
+- word: "tob.4.13#34"
+  after: "[is]"
+  why: "ἐν τῇ ὑπερηφανίᾳ ἀπωλία ... is verbless and does not read as a clause without a linking verb."
+- word: "tob.4.13#42"
+  after: "[is]"
+  why: "καὶ ἐν τῇ ἀχρεότητι ἐλάττωσις ... is verbless, the second half of the same nominal sentence."
+- word: "tob.4.14#10"
+  subject: ""
+  why: "μισθός, opening the verse, is the subject of μὴ αὐλισθήτω; the verb takes no pronoun of its own."
+- word: "tob.4.15#5"
+  sense: do
+  subject: ""
+  why: "ὃ μισεῖς μηδενὶ ποιήσῃς: a prohibition (μηδενί + the second person aorist subjunctive), and what is hated is a deed, so \"do\"; no subject pronoun."
+- word: "tob.4.16#17"
+  subject: ""
+  why: "The relative ὃ (with πᾶν) is the subject of περισσεύσῃ; the verb takes no pronoun of its own."
+- word: "tob.4.18#4"
+  helper: ""
+  why: "παντὸς φρονίμου is one phrase after παρά, πᾶς with its adjective: \"from every prudent\", with no second \"of\"."
+- word: "tob.4.19#30"
+  subject: ""
+  why: "πᾶν ἔθνος, right before it, is the subject of οὐκ ἔχει; the verb takes no pronoun of its own."
+- word: "tob.4.21#7"
+  subject: ""
+  why: "πολλά after it is the subject of ὑπάρχει (\"many belong to you\"); ὑπάρχω takes no object, so the verb takes no pronoun of its own."
+- word: "tob.4.21#9"
+  tag: "A-NPN"
+  why: "πολλά is the subject of ὑπάρχει, a neuter plural nominative, not an object; ὑπάρχω takes none."
+# Tobit 5
+- word: "tob.5.4#6"
+  subject: "he/she/it"
+  why: "εὗρεν continues the one who went to seek (ἐπορεύθη ζητῆσαι ἄνθρωπον); Ῥαφαήλ after it is the man found, its object, as ὃς ἦν ἄγγελος shows. Read as the subject it said Raphael found."
+- word: "tob.5.6#10"
+  helper: "in"
+  why: "τῆς ὁδοῦ is the genitive object of ἐμπειρῶ, put before it; the verb's genitive is \"in\" (experienced in the way)."
+- word: "tob.5.13#1"
+  english: "who"
+  why: "ὃς δέ opening the sentence, with no antecedent, is the relative standing for the one who answers, as ὁ δέ does; the speaker is a person, so \"who\", not \"which\"."
+- word: "tob.5.14#23"
+  sense: happen
+  after: "[to be]"
+  why: "τυγχάνεις with the predicate ἀδελφός μου and no participle: \"you happen [to be] my brother\"; nothing is happened upon."
+- word: "tob.5.14#28"
+  sense: fair
+  why: "καλῆς καὶ ἀγαθῆς: two lemmas that share \"good\" meet in one phrase, so καλός takes its sense \"fair\" here."
+- word: "tob.5.15#4"
+  english: "what"
+  why: "τίνα agrees with μισθόν, a thing: \"what wage\", not \"whom\"."
+- word: "tob.5.15#17"
+  sense: also
+  why: "ὡς καί: \"as also to my son\", καί adverbial."
+- word: "tob.5.18#11"
+  sense: why
+  why: "Τί with a verb that has its own object (τὸ παιδίον ἡμῶν) asks a reason: why did you send out."
+- word: "tob.5.19#5"
+  tag: "V-AAO-3S"
+  why: "φθάσαι beside γένοιτο in the same wish is the aorist optative: \"may silver not come first\"."
+- word: "tob.5.19#1"
+  tag: "N-NSN"
+  why: "ἀργύριον is the subject of the wish φθάσαι, with τῷ ἀργυρίῳ its dative; read as an accusative it left the optative a second subject."
+- word: "tob.5.20#12"
+  subject: ""
+  why: "τοῦτο, right before it, is the subject of ὑπάρχει; the verb takes no pronoun of its own."
+- verse: "tob.5.17"
+  why: "ὁ δὲ ἐν τῷ οὐρανῷ οἰκῶν θεός: an article, a prepositional phrase, a participle, then the article's noun; the rules made the article a pronoun, \"but he in the heaven God dwelling\", a second subject. Written by the same rules with the noun after its article (rule fault: article + phrase + participle + noun)."
+  literal:
+    - ["They were pleased", 1]
+    - ["so;", 2]
+    - ["and", 3]
+    - ["he/she/it said", 4]
+    - ["to", [5, to]]
+    - ["Tobias,", [6, name, "Τωβίας"]]
+    - ["Ready", 7]
+    - ["come to be", 8]
+    - ["to", [9, to]]
+    - ["the way;", 10, 11]
+    - ["and", 12]
+    - ["may you be prospered.", [13, prosper, "εὐοδόω"]]
+    - ["And", 14]
+    - ["his", 18]
+    - ["son", [16, absorbed], 17]
+    - ["prepared", 15]
+    - ["the [things] to", 19, [20, to]]
+    - ["the way;", 21, 22]
+    - ["and", 23]
+    - ["his", 28]
+    - ["father", [26, absorbed], 27]
+    - ["said", 24]
+    - ["to him,", 25]
+    - ["Go", 29]
+    - ["with", 30]
+    - ["the human;", 31, 32]
+    - ["but", 34]
+    - ["the", 33]
+    - ["God", 39]
+    - ["dwelling", 38]
+    - ["in", 35]
+    - ["the heaven", 36, 37]
+    - ["will prosper", [40, prosper, "εὐοδόω"]]
+    - ["your", 43]
+    - ["way,", [41, absorbed], 42]
+    - ["and", 44]
+    - ["let", [48, travel-together, "συμπορεύομαι"]]
+    - ["his", 47]
+    - ["angel", [45, absorbed], 46]
+    - ["travel together", {cont: 48}]
+    - ["with you.", 49]
+    - ["And", 50]
+    - ["both", 52]
+    - ["went forth", 51]
+    - ["to go away,", 53]
+    - ["and", 54]
+    - ["the dog", 55, 56]
+    - ["of the lad", 57, [58, lad, "παιδάριον"]]
+    - ["with", 59]
+    - ["them.", 60]
+- word: "tob.5.21#16"
+  english: "him/it"
+  why: "αὐτόν is the one who will come; the nearest masculine, λόγον, is not it, so the open form."
+- word: "tob.5.22#12"
+  subject: "he/she/it"
+  why: "ὑποστρέψει ὑγιαίνων is said of the one traveling, not of ἡ ὁδός, the subject of the clause before; with no pronoun it read as the way returning."
+# Tobit 6
+- word: "tob.6.4#16"
+  sense: throw-up
+  why: "ἀνέβαλεν αὐτὸν ἐπὶ τὴν γῆν: the fish flung up onto the land, not a garment thrown on."
+- verse: "tob.6.8"
+  why: "ἐάν τινα ὀχλῇ δαιμόνιον ἢ πνεῦμα πονηρόν: the subject δαιμόνιον ἢ πνεῦμα πονηρόν stands after the verb with τινα its object before it; the rules left \"if one he/she/it harass demon or evil spirit\" (or, with a tag, \"one demon\"). οὐ μηκέτι is one doubled negation, οὐ unrendered (\"not ... no longer\" cancels in English). Written by the same rules with the subject before its verb."
+  literal:
+    - ["And", 1]
+    - ["he/she/it said", 2]
+    - ["to him/it,", 3]
+    - ["The heart", 4, 5]
+    - ["and", 6]
+    - ["the liver,", 7, [8, liver, "ἧπαρ"]]
+    - ["if", [9, if]]
+    - ["demon", 12]
+    - ["or", 13]
+    - ["evil", 15]
+    - ["spirit", 14]
+    - ["harass", [11, harass, "ὀχλέω"]]
+    - ["one;", 10]
+    - ["but", 17]
+    - ["these", 16]
+    - ["to smoke", [18, smoke, "καπνίζω"]]
+    - ["in sight of", 19]
+    - ["human", 20]
+    - ["or", 21]
+    - ["woman,", 22]
+    - ["and", 23]
+    - ["he/she/it be harassed", [24, unrendered], [26, harass, "ὀχλέω"]]
+    - ["no longer.", 25]
+- word: "tob.6.11#20"
+  helper: "by"
+  why: "ὀνόματι is a dative of respect, \"by name\", not a recipient."
+- word: "tob.6.12#12"
+  sense: fall-to
+  why: "ἐπιβάλλει with the dative σοί: the inheritance falls to Tobias by right; nothing is cast."
+- word: "tob.6.12#30"
+  subject: ""
+  why: "τὸ κοράσιον is the subject of ἐστιν; the verb takes no pronoun of its own."
+- word: "tob.6.13#41"
+  sense: than
+  why: "ἤ after σοὶ καθήκει compares: fitting to you rather than to any human, \"than every human\"."
+- verse: "tob.6.14"
+  why: "ἀκήκοα ἐγὼ τὸ κοράσιον δεδόσθαι: τὸ κοράσιον is the subject of the infinitive, not part of the speaker's subject; the rules moved it with ἐγώ, \"I the girl have heard\". Written by the same rules with the infinitive's subject after the verb of hearing."
+  literal:
+    - ["At that time", 1]
+    - ["the lad", 3, 4]
+    - ["said", 2]
+    - ["to the angel,", 5, 6]
+    - ["Azarias", [7, name, "Ἀζαρίας"]]
+    - ["brother,", 8]
+    - ["I", 10]
+    - ["have heard", 9]
+    - ["the girl", 11, 12]
+    - ["to have been given", [13, give, "δίδωμι"]]
+    - ["to seven", 14]
+    - ["men,", 15]
+    - ["and", 16]
+    - ["all", 17]
+    - ["in", 18]
+    - ["the bridal chamber", 19, [20, bridal-chamber, "νυμφών"]]
+    - ["having perished.", [21, perish, "ἀπόλλυμι"]]
+- word: "tob.6.15#14"
+  sense: also
+  why: "καθὼς καί: \"just as also the former\", καί adverbial."
+- word: "tob.6.15#18"
+  tag: "N-NSN"
+  why: "δαιμόνιον is the subject of φιλεῖ and αὐτήν its object; read as an accusative it left the verb a second subject."
+- word: "tob.6.15#21"
+  tag: "R-NSN"
+  why: "ὃ is the subject of οὐκ ἀδικεῖ, with οὐδένα its object: \"which does not wrong anyone\"."
+- word: "tob.6.15#23"
+  subject: ""
+  why: "The relative ὃ is the subject of ἀδικεῖ; the verb takes no pronoun of its own."
+- word: "tob.6.18#4"
+  tag: "N-NSN"
+  why: "τὸ δαιμόνιον is the subject of ὀσφρανθήσεται, the demon smells the smoke and flees; read as the object it made someone else smell the demon."
+# Tobit 1
+- word: "tob.1.2#1"
+  english: "who"
+  why: "ὅς is masculine, the relative of Τωβεὶτ and his line in 1:1 (persons); the nearest masculine word is the tribe's name, which gave \"which\"."
+- word: "tob.1.2#15"
+  tag: "N-GSF"
+  why: "Κυδιώς is the genitive after ἐκ δεξιῶν (with τῆς Νεφθαλείμ after it): \"out of right of Kydios\"; as an indeclinable it took no \"of\"."
+- word: "tob.1.6#7"
+  helper: "at"
+  why: "ταῖς ἑορταῖς is a dative of time, not an apposition to Ἰεροσολύμοις: \"at the feasts\"; with no helper it read as the object of \"was going\"."
+- word: "tob.1.7#2"
+  tag: "V-IAI-1S"
+  why: "ἐδίδουν: first singular, the speaker's own giving, as the first singular ἀπεπρατιζόμην, ἐπορευόμην, ἐδαπάνων of the verse; read as third plural it named others as the givers."
+- word: "tob.1.7#16"
+  tag: "V-IAI-1S"
+  why: "ἐδίδουν: first singular, as ἀπεπρατιζόμην and ἐπορευόμην after it in the verse."
+- word: "tob.1.8#4"
+  tag: "V-IAI-1S"
+  why: "ἐδίδουν: first singular, the speaker's giving (ἐδίδουν, 1:7; κατελείφθην in this verse)."
+- word: "tob.1.8#5"
+  english: "to whom"
+  why: "οἷς καθήκει: a masculine plural, the persons to whom the third tenth was fitting; \"to which\" made them things."
+- word: "tob.1.9#17"
+  english: "her/it"
+  why: "ἐξ αὐτῆς: the nearest feminine noun is πατριᾶς, a thing, which gave \"it\"; the open form, as Ἅνναν is also before it."
+# Tobit 1:16-22
+- word: "tob.1.16#8"
+  tag: "V-IAI-1S"
+  why: "ἐποίουν: first singular, the speaker's kindnesses to \"my brothers\", as ἐδίδουν (1:17) and ἔθαψα (1:18); read as third plural it named others."
+- word: "tob.1.17#4"
+  tag: "V-IAI-1S"
+  why: "ἐδίδουν: first singular, \"my breads\" given by the speaker (1:16-18 his own deeds)."
+- word: "tob.1.17#18"
+  tag: "V-IAI-1S"
+  why: "ἐθεώρουν: first singular, the speaker seeing one of \"my kind\" (person-unsure), as ἔθαψα in 1:18."
+- word: "tob.1.17#26"
+  tag: "V-IAI-1S"
+  why: "ἔθαπτον: first singular, the speaker burying (person-unsure); 1:18 ἔθαψα and 1:19 θάπτω say so."
+- word: "tob.1.22#2"
+  sense: beseech
+  why: "ἠξίωσεν περὶ ἐμοῦ: asked on the speaker's behalf, not deemed him worthy."
+- word: "tob.1.22#7"
+  tag: "V-2AAI-1S"
+  why: "ἦλθον: first singular, the speaker returning to Nineue after Achiacharos asked for him (περὶ ἐμοῦ); person-unsure gave \"they\"."
+# Tobit 2
+- word: "tob.2.1#3"
+  tag: "V-2AAI-1S"
+  why: "κατῆλθον εἰς τὸν οἶκόν μου: first singular, the speaker coming down to his own house; read as third plural it named others."
+- word: "tob.2.2#26"
+  sense: await
+  why: "μένω σε: transitive, \"I await you\"; \"stay you\" does not read."
+- word: "tob.2.7#12"
+  english: "him/it"
+  why: "αὐτόν is the dead man of 2:3-4; the nearest masculine noun is ἥλιος, a thing, which gave \"it\": the open form."
+- word: "tob.2.9#20"
+  tag: "A-NSN"
+  why: "ἀκάλυπτον ἦν: the predicate of τὸ πρόσωπόν μου, a nominative, so that it goes after the copula."
+- word: "tob.2.11#9"
+  after: "[things]"
+  why: "ἐν τοῖς γυναικείοις: article and adjective with no noun; \"in the womanly\" does not read."
+- word: "tob.2.12#13"
+  sense: also
+  why: "καὶ ἔριφον after προσδόντες: \"having given besides also kid\", adverbial καί; \"and kid\" joined nothing."
+- word: "tob.2.13#11"
+  after: "[is]"
+  why: "Πόθεν τὸ ἐρίφιον; is verbless: \"From where [is] the little kid?\"."
+- word: "tob.2.14#12"
+  tag: "V-IAI-1S"
+  why: "ἐπίστευον αὐτῇ: first singular, the speaker not believing his woman (she answers him, εἶπέν μοι); read as third plural it named others."
+- word: "tob.2.14#15"
+  tag: "V-IAI-1S"
+  why: "ἔλεγον: first singular, the speaker, as ἐπίστευον before it."
+- word: "tob.2.14#21"
+  tag: "V-IAI-1S"
+  why: "ἠρυθρίων: first singular, the speaker, as ἐπίστευον and ἔλεγον before it."
+- word: "tob.2.14#39"
+  after: "[are]"
+  why: "ἰδοὺ γνωστὰ πάντα μετὰ σοῦ is verbless; \"Behold known all with you\" does not read."
+# Tobit 3
+- word: "tob.3.2#14"
+  before: "[are]"
+  why: "πάντα τὰ ἔργα σου καὶ πᾶσαι αἱ ὁδοί σου ἐλεημοσύναι καὶ ἀλήθεια is verbless: \"all your works and all your ways [are] kindnesses and truth\"."
+- word: "tob.3.3#9"
+  helper: ""
+  why: "ἐκδικῇς takes its object in the dative here: \"do not avenge my sins\", not \"to my sins\"."
+- word: "tob.3.3#13"
+  helper: ""
+  why: "τοῖς ἀγνοήμασίν μου, the second object of ἐκδικῇς, as ταῖς ἁμαρτίαις."
+- word: "tob.3.6#24"
+  sense: than
+  why: "λυσιτελεῖ μοι ἀποθανεῖν ἢ ζῆν: ἤ compares the two after a verb of profit, \"to die than to live\"; \"or\" said either was profitable."
+- word: "tob.3.7#6"
+  helper: "to"
+  why: "τῇ θυγατρὶ Ῥαγουὴλ Σάρρᾳ is one dative after συνέβη, Σάρρᾳ in apposition: \"to the daughter of Rhagouel, Sarra\"."
+- word: "tob.3.7#9"
+  helper: ""
+  why: "Σάρρᾳ is in apposition to τῇ θυγατρί, which carries the helper."
+- word: "tob.3.8#35"
+  helper: "from"
+  why: "ἑνὸς αὐτῶν is the genitive object of ὠνάσθης, before its verb: \"from one of them\", not \"of\"."
+- word: "tob.3.9#1"
+  sense: why
+  why: "τί ἡμᾶς μαστιγοῖς; asks the reason: \"Why\"."
+- word: "tob.3.9#3"
+  tag: "V-PAI-2S"
+  why: "μαστιγοῖς: present indicative, a plain question; read as subjunctive it gave \"shall\"."
+- word: "tob.3.10#24"
+  english: "his/its"
+  why: "τὸ γῆρας αὐτοῦ: the nearest noun is ὄνειδος, a thing, which gave \"its\"; τῷ πατρί μου is before it: the open form."
+- word: "tob.3.11#15"
+  after: "[is]"
+  why: "καὶ εὐλογητὸν τὸ ὄνομά σου is verbless: \"and blessed [is] your holy name\"."
+- word: "tob.3.14#5"
+  tag: "A-NSF"
+  why: "καθαρά εἰμι: a feminine nominative predicate, the speaker Sarra; read as a neuter plural it stayed before the verb."
+- word: "tob.3.17#30"
+  sense: fall-to
+  why: "Τωβίᾳ ἐπιβάλλει κληρονομῆσαι αὐτήν: it falls to Tobias, not \"casts\"."
+- word: "tob.1.21#3"
+  subject: ""
+  why: "ἡμέραι πεντήκοντα is the subject of διῆλθον, which the rules leave after it (a numeral after its noun); with \"they\" it read as persons going through fifty days."
+- word: "tob.1.22#31"
+  subject: "he/she/it"
+  why: "ἦν δὲ ἐξάδελφός μου: ἐξάδελφός μου is the predicate, the subject unstated; with no pronoun it read as \"my first cousin was\"."
+- word: "tob.2.8#3"
+  sense: near
+  english: "near"
+  before: "[ones]"
+  why: "οἱ πλησίον: the adverb with the article, \"the [ones] near\", not the noun \"neighbor\"; the plural adjective rule gave \"nears\"."
+- word: "tob.3.15#28"
+  tag: "N-NSN"
+  why: "παιδίον is the subject of οὐχ ὑπάρχει αὐτῷ (as ἀδελφός and υἱός after it); read as accusative it left \"he/she/it does not belong to him little child\"."
+- word: "tob.3.15#29"
+  tag: "R-NSN"
+  why: "ὃ κληρονομήσει αὐτόν: the relative is the subject, the child who will inherit him; read as accusative it made the child the one inherited."
+- word: "tob.3.17#29"
+  helper: "to"
+  why: "Τωβίᾳ is the dative of the impersonal ἐπιβάλλει, \"to Tobias\"; without a helper it read as the subject."
+- verse: "tob.3.13"
+  why: "με after ἀκοῦσαι is the infinitive's subject, the speaker hearing disgrace, not its object (\"to hear me\"); μὴ ... μηκέτι is one doubled negation, μή rendered \"at all\" as after a negative word (rule fault: a first person pronoun between an anarthrous transitive infinitive and its object)."
+  literal:
+    - ["Say", 1]
+    - ["to release", 2]
+    - ["me", 3]
+    - ["from", 4]
+    - ["the earth", 5, 6]
+    - ["and", 7]
+    - ["me", 10]
+    - ["no longer", 11]
+    - ["to hear", 9]
+    - ["at all", [8, at-all]]
+    - ["disgrace.", 12]
+- verse: "tob.3.15"
+  why: "καὶ μηκέτι ἀκοῦσαί με ὀνειδισμόν: με is the infinitive's subject, the speaker hearing disgrace, not its object (\"to hear me disgrace\"); the rest as generated (rule fault: a first person pronoun between an anarthrous transitive infinitive and its object)."
+  literal:
+    - ["and", 1]
+    - ["I did not stain", 2, [3, stain, "μολύνω"]]
+    - ["my", 6]
+    - ["name", [4, absorbed], 5]
+    - ["not even", 7]
+    - ["the name", 8, 9]
+    - ["of my", 12]
+    - ["father", [10, absorbed], 11]
+    - ["in", 13]
+    - ["the earth", 14, 15]
+    - ["of my", 18]
+    - ["captivity.", [16, absorbed], [17, captivity, "αἰχμαλωσία"]]
+    - ["I am", 20]
+    - ["only-born", 19]
+    - ["to my", 23]
+    - ["father,", [21, absorbed], 22]
+    - ["and", 24]
+    - ["little child", 28]
+    - ["does not belong", 25, 26]
+    - ["to him", 27]
+    - ["who", 29]
+    - ["will inherit", 30]
+    - ["him,", 31]
+    - ["not even", 32]
+    - ["brother", 33]
+    - ["near", 34]
+    - ["not even", 35]
+    - ["son", 38]
+    - ["belonging", 36]
+    - ["to him", 37]
+    - ["so that", 39]
+    - ["I may keep safe", [40, keep-safe, "συντηρέω"]]
+    - ["myself", [41, myself, "ἐμαυτοῦ"]]
+    - ["to him", 42]
+    - ["woman.", 43]
+    - ["Already", 44]
+    - ["they perished", [45, perish]]
+    - ["to me", 46]
+    - ["seven;", 47]
+    - ["why", [48, why-phrase], [49, why]]
+    - ["to me", 50]
+    - ["to live?", 51]
+    - ["And", 52]
+    - ["if", 53]
+    - ["he/she/it does not seem", 54, 55]
+    - ["to you", 56]
+    - ["to kill", 57]
+    - ["me,", 58]
+    - ["enjoin", [59, enjoin, "ἐπιτάσσω"]]
+    - ["to gaze", 60]
+    - ["upon", 61]
+    - ["me", 62]
+    - ["and", 63]
+    - ["to have mercy on", 64]
+    - ["me,", 65]
+    - ["and", 66]
+    - ["me", 69]
+    - ["no longer", 67]
+    - ["to hear", 68]
+    - ["disgrace.", 70]
+# Tobit 7
+- verse: "tob.7.1"
+  why: "καὶ ἐχαιρέτισεν αὐτὸν καὶ αὐτὸς αὐτούς: Sarra greeted him, and he them. The rules took καὶ αὐτός as the subject of ἐχαιρέτισεν (\"also he greeted him them\"), a wrong actor; the verb goes on from ὑπήντησεν with no pronoun, and καὶ αὐτὸς αὐτούς is its own clause with the verb left out. Rule fault: καὶ αὐτός + an accusative after a verb with its object is a new elliptical clause, not the verb's subject."
+  literal:
+    - ["And", 1]
+    - ["he/she/it came", 2]
+    - ["into", 3]
+    - ["Ekbatana", [4, name, "Ἐκβάτανα"]]
+    - ["and", 5]
+    - ["arrived", 6]
+    - ["into", 7]
+    - ["the house", 8, 9]
+    - ["of Rhagouel,", [10, name, "Ῥαγουήλ"]]
+    - ["and", 11]
+    - ["but", 13]
+    - ["Sarra", 12]
+    - ["came to meet", 14]
+    - ["him;", 15]
+    - ["and", 16]
+    - ["greeted", [17, greet, "χαιρετίζω"]]
+    - ["him", 18]
+    - ["and", 19]
+    - ["he", 20]
+    - ["them.", 21]
+    - ["And", 22]
+    - ["he/she/it brought", 23]
+    - ["them", 24]
+    - ["in", {cont: 23}]
+    - ["into", 25]
+    - ["the house.", 26, 27]
+- word: "tob.7.2#7"
+  sense: how
+  why: "Ὡς opening an exclamation, \"How like\", not a comparison."
+- word: "tob.7.2#8"
+  after: "[is]"
+  why: "Ὡς ὅμοιος ὁ νεανίσκος ... is a verbless exclamation; \"How like the youth\" does not read as a clause."
+- word: "tob.7.2#11"
+  tag: "N-DSM"
+  why: "Τωβεὶτ is the dative ὅμοιος takes, in apposition with τῷ ἀνεψιῷ μου (like Tobeit my cousin); read as the genitive of νεανίσκος (\"the youth of Tobeit\") it said something the Greek does not."
+- word: "tob.7.7#9"
+  sense: fair
+  why: "τοῦ καλοῦ καὶ ἀγαθοῦ ἀνθρώπου: καλός and ἀγαθός share \"good\" and meet here, so καλός takes its sense \"fair\"."
+- word: "tob.7.7#17"
+  sense: lose
+  why: "Τωβεὶτ ἀπώλεσεν τοὺς ὀφθαλμοὺς ἑαυτοῦ: he lost his eyes (his sight), not destroyed them."
+- verse: "tob.7.11"
+  why: "σὺ δὲ ἀδελφὸς εἶ αὐτῆς, καὶ αὐτή σού ἐστιν: the rules gave \"you brother are of it, and she of you is\", taking αὐτῆς for a thing and keeping the genitives before their verbs; αὐτῆς is the possessive of ἀδελφός (a kin noun: her brother), σου the predicate genitive (she is of you). Κομίζου αὐτήν had \"Get it\" (κρίσιν nearest) where the one taken is a woman: the open \"her/it\". ἕως ἂν στήσητε καὶ σταθῆτε: the active aorist of ἵστημι is transitive, \"establish\", and its passive with it, not \"you stand ... you be stood\". Rule fault: a genitive pronoun after a predicate kin noun and εἰμί."
+  literal:
+    - ["I gave", 1]
+    - ["my", 4]
+    - ["little child", [2, absorbed], 3]
+    - ["to seven", 5]
+    - ["men,", 6]
+    - ["and", 7]
+    - ["at what time", 8]
+    - ["if", [9, if]]
+    - ["they were entering", [10, enter, "εἰσπορεύομαι"]]
+    - ["to", [11, to]]
+    - ["her/it,", 12]
+    - ["they were dying", [13, die, "ἀποθνῄσκω"]]
+    - ["under", 14]
+    - ["night.", 15]
+    - ["Rather", 16]
+    - ["the now", 17, 18]
+    - ["having", 19]
+    - ["gladly", 20]
+    - ["come to be.", 21]
+    - ["And", 22]
+    - ["Tobias", [24, name, "Τωβίας"]]
+    - ["said,", 23]
+    - ["I do not taste", 25, [26, taste, "γεύομαι"]]
+    - ["anything", [27, anything]]
+    - ["here", 28]
+    - ["until", 29]
+    - ["ever", 30]
+    - ["you establish", [31, establish, "ἵστημι"]]
+    - ["and", 32]
+    - ["you be established", [33, establish]]
+    - ["to", [34, to]]
+    - ["me.", 35]
+    - ["And", 36]
+    - ["Rhagouel", [38, name, "Ῥαγουήλ"]]
+    - ["said,", 37]
+    - ["Get", [39, get, "κομίζω"]]
+    - ["her/it", 40]
+    - ["from", 41]
+    - ["the now", 42, 43]
+    - ["according to", 44]
+    - ["the judgment;", 45, 46]
+    - ["but", 48]
+    - ["you", 47]
+    - ["are", 50]
+    - ["her", 51]
+    - ["brother,", 49]
+    - ["and", 52]
+    - ["she", 53]
+    - ["is", 55]
+    - ["of you;", 54]
+    - ["but", 57]
+    - ["the merciful", 56, 58]
+    - ["God", 59]
+    - ["will prosper", [60, prosper, "εὐοδόω"]]
+    - ["to you", 61]
+    - ["the most good.", 62, [63, good, "καλός"]]
+- word: "tob.7.17#10"
+  subject: ""
+  why: "ὁ κύριος τοῦ οὐρανοῦ καὶ τῆς γῆς δῴη σοι: the lord is the optative's stated subject before it; the rules added \"he/she/it\" after it (\"the lord ... may he/she/it give\")."
+# Tobit 8
+- word: "tob.8.3#4"
+  tag: "T-NSN"
+  why: "τὸ δαιμόνιον is the subject of ὠσφράνθη (the demon smelled the odor); read as its object the verse said \"he/she/it smelled the demon\", a wrong actor."
+- word: "tob.8.3#5"
+  tag: "N-NSN"
+  why: "τὸ δαιμόνιον is the subject of ὠσφράνθη (the demon smelled the odor), not its object."
+- word: "tob.8.5#13"
+  after: "[is]"
+  why: "καὶ εὐλογητὸν τὸ ὄνομά σου ... is a verbless clause; \"and blessed your holy name\" does not read as one."
+- word: "tob.8.6#2"
+  sense: make
+  why: "σὺ ἐποίησας Ἀδάμ: God's making of a person, \"made\", not \"did\"."
+- word: "tob.8.6#26"
+  tag: "A-ASM"
+  sense: alone
+  why: "μόνον agrees with τὸν ἄνθρωπον, the human alone, not the adverb \"only\"."
+- word: "tob.8.7#20"
+  english: "her"
+  helper: "with"
+  why: "αὐτῇ συνκαταγηρᾶσαι: to grow old together with her, τὴν ἀδελφήν μου ταύτην of the same verse; the rules took ἀληθείας as nearest and wrote \"to her/it\"."
+- word: "tob.8.10#2"
+  sense: lest
+  why: "Μὴ καὶ οὗτος ἀποθάνῃ: μή + a third person subjunctive outside a subordinate clause, a fear, \"lest\"; the καί between hid it from the rule."
+- word: "tob.8.10#3"
+  sense: also
+  why: "καὶ οὗτος: this one also, the adverbial καί."
+- word: "tob.8.20#15"
+  english: "him/it"
+  why: "μὴ ἐξελθεῖν αὐτόν: the one who may not go forth is the one spoken to (αὐτῷ); the rules took γάμου as nearest and wrote \"it\": the open form."
+- verse: "tob.8.15"
+  why: "εὐλογείτωσάν σε οἱ ἅγιοί σου ..., πάντες οἱ ἄγγελοί σου καὶ οἱ ἐκλεκτοί σου εὐλογείτωσάν σε: the second subject stands before its verb after a comma, and the rules put \"let\" between its members (\"all your angels and let your choice bless you\"), cutting the angels off from their verb; οἱ ἅγιοι and οἱ ἐκλεκτοί, adjectives with no noun, take \"[ones]\". Rule fault: \"let\" before a third person imperative's whole subject when the subject stands before the verb."
+  literal:
+    - ["And", 1]
+    - ["Rhagouel", [3, name, "Ῥαγουήλ"]]
+    - ["blessed", 2]
+    - ["God", [4, unrendered], 5]
+    - ["saying,", 6]
+    - ["You", 9]
+    - ["are", 8]
+    - ["blessed", 7]
+    - ["God", [10, unrendered], 11]
+    - ["in", 12]
+    - ["every", [13, every]]
+    - ["blessing;", 14]
+    - ["and", 15]
+    - ["let", [16, bless, "εὐλογέω"]]
+    - ["your", 20]
+    - ["holy", [18, absorbed], 19]
+    - ["[ones]"]
+    - ["and", 21]
+    - ["all", 22]
+    - ["your", 25]
+    - ["creations", [23, absorbed], [24, creation, "κτίσις"]]
+    - ["bless", {cont: 16}]
+    - ["you,", 17]
+    - ["let", [34, bless, "εὐλογέω"]]
+    - ["all", 26]
+    - ["your", 29]
+    - ["angels", [27, absorbed], 28]
+    - ["and", 30]
+    - ["your", 33]
+    - ["choice", [31, absorbed], 32]
+    - ["[ones]"]
+    - ["bless", {cont: 34}]
+    - ["you", 35]
+    - ["into", 36]
+    - ["the ages.", 37, 38]
+# Tobit 9
+- word: "tob.9.5#13"
+  english: "who"
+  why: "ὃς δὲ προήνεγκεν: the relative takes up Γαβαήλ, a person; the rules wrote \"which\" from χειρόγραφον."
+# Tobit 10
+- word: "tob.10.5#5"
+  sense: that
+  why: "Οὐ μέλει μοι ... ὅτι: the ὅτι clause is what is of concern, \"that\", not a reason."
+- word: "tob.10.5#6"
+  sense: let-go
+  why: "ἀφῆκά σε: I let you go, not \"forgave you\"."
+- word: "tob.10.7#22"
+  tag: "N-GSF"
+  helper: "by"
+  why: "ἡμέρας τε ... τὰς δὲ νύκτας: the genitive of time, by day, against the accusative nights; read as an accusative plural it was \"days bread\"."
+- word: "tob.10.12#21"
+  english: "her/it"
+  why: "ἐφίλησεν αὐτήν: the one kissed is the daughter of the verse; the rules took ἀκοήν as nearest and wrote \"it\": the open form."
+- word: "tob.10.12#62"
+  english: "her/it"
+  why: "μὴ λυπήσῃς αὐτήν: the daughter just handed over; the rules took παρακαταθήκῃ as nearest and wrote \"it\": the open form."
+- verse: "tob.10.11"
+  why: "Εὐοδώσει ὑμᾶς, τέκνα, ὁ θεὸς τοῦ οὐρανοῦ: the subject stands after the vocative, so the rules left it unmoved and gave the verb a pronoun of its own (\"He/she/it will prosper you, children, God of the heaven\"). Rule fault: a subject after a vocative set off by commas."
+  literal:
+    - ["and", 1]
+    - ["having blessed", 2]
+    - ["them", 3]
+    - ["he sent out", 4]
+    - ["saying,", 5]
+    - ["God", [9, unrendered], 10]
+    - ["of the heaven", 11, 12]
+    - ["will prosper", [6, prosper, "εὐοδόω"]]
+    - ["you,", 7]
+    - ["children,", 8]
+    - ["before", 13]
+    - ["my", [14, infinitive], 15]
+    - ["dying.", 16]
+# Tobit 11
+- word: "tob.11.1#16"
+  tag: "N-ASM"
+  why: "κατευλόγει Ῥαγουὴλ καὶ Ἔδναν τὴν γυναῖκα αὐτοῦ: Rhagouel is the object, joined by καί to the accusative Ἔδναν; read as the subject the verse said Rhagouel was blessing, a wrong actor."
+- word: "tob.11.2#10"
+  sense: let-go
+  why: "πῶς ἀφῆκες τὸν πατέρα σου: how you left (let go) your father, not \"forgave\"."
+- word: "tob.11.5#9"
+  sense: child
+  why: "τὸν παῖδα αὐτῆς: her son Tobias (11:6 ὁ υἱός μου), her child, not a servant."
+- word: "tob.11.8#11"
+  sense: rub
+  why: "δηχθεὶς διατρίψει: stung by the gall he will rub (his eyes, 11:12 διέτριψε τοὺς ὀφθαλμοὺς αὐτοῦ), not pass time."
+- word: "tob.11.14#10"
+  after: "[is]"
+  why: "καὶ εὐλογητὸν τὸ ὄνομά σου εἰς τοὺς αἰῶνας is a verbless clause; \"and blessed your name\" does not read as one."
+- word: "tob.11.15#24"
+  after: "[things]"
+  why: "τὰ μεγαλεῖα, an adjective with no noun: \"the magnificent having come to be\" does not read."
+- verse: "tob.11.17"
+  why: "πᾶσι τοῖς ἐν Νινευὴ ἀδελφοῖς αὐτοῦ: the article's noun ἀδελφοῖς comes after its prepositional phrase; because the phrase holds a name the rules gave \"to all the [things] in Nineue his brothers\", things for persons. Rule fault: article + preposition + a name + the article's noun (the ppAttribute rule excludes names)."
+  literal:
+    - ["and", 1]
+    - ["Tobeit", [2, name, "Τωβείτ"]]
+    - ["was acknowledging", [3, acknowledge, "ἐξομολογέω"]]
+    - ["in sight of", 4]
+    - ["him", 5]
+    - ["because", [6, because]]
+    - ["God", [9, unrendered], 10]
+    - ["had mercy on", 7]
+    - ["them.", 8]
+    - ["And", 11]
+    - ["as", 12]
+    - ["Tobeit", [14, name, "Τωβείτ"]]
+    - ["drew near", 13]
+    - ["to Sarra", 15]
+    - ["his", 18]
+    - ["bride,", [16, absorbed], 17]
+    - ["he blessed", [19, bless, "κατευλογέω"]]
+    - ["her", 20]
+    - ["saying,", 21]
+    - ["May you come", [22, come, "ἔρχομαι"]]
+    - ["being healthy,", [23, be-healthy, "ὑγιαίνω"]]
+    - ["daughter;", 24]
+    - ["blessed", 25]
+    - ["[is]"]
+    - ["God,", [26, unrendered], 27]
+    - ["who", 28]
+    - ["brought", 29]
+    - ["you", 30]
+    - ["to", [31, to]]
+    - ["us,", 32]
+    - ["and", 33]
+    - ["your", 36]
+    - ["father", [34, absorbed], 35]
+    - ["and", 37]
+    - ["your", 40]
+    - ["mother.", [38, absorbed], 39]
+    - ["And", 41]
+    - ["joy", 43]
+    - ["came to be", 42]
+    - ["to all", 44]
+    - ["his", 49]
+    - ["brothers", [45, absorbed], 48]
+    - ["in", 46]
+    - ["Nineue.", [47, name, "Νινευή"]]

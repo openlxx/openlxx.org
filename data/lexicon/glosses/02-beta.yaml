@@ -162,6 +162,13 @@
       gloss: ["Bagosi"]
       why: "Greek Βαγοσί (2 Esdras 20:16), transliterated by the #182 scheme: Bagosi."
 
+- lemma: "Βαγώας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bagoas"]
+      why: "Greek Βαγώας (Judith 12:13), transliterated by the #182 scheme: Bagoas. One person in the Greek: Βαγώᾳ τῷ εὐνούχῳ (Judith 12:11), a title in apposition."
+
 - lemma: "Βαδαιά"
   senses:
     - sense: name
@@ -667,6 +674,13 @@
       gloss: ["Baithoron"]
       why: "Greek Βαιθωρών (Joshua 16:3), transliterated by the #182 scheme: Baithoron. A place in the Greek: τῶν ὁρίων Βαιθωρὼν τὴν κάτω (Joshua 16:3)."
 
+- lemma: "Βαικτειλαίθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baikteilaith"]
+      why: "Greek Βαικτειλαίθ (Judith 2:21), transliterated by the #182 scheme: Baikteilaith. A place in the Greek: τοῦ πεδίου Βαικτειλαίθ, ἀπὸ Βαικτειλαίθ (Judith 2:21)."
+
 - lemma: "Βαιλασώρ"
   senses:
     - sense: name
@@ -679,6 +693,13 @@
       place: true
       gloss: ["Baileim"]
       why: "Greek Βαιλείμ (1 Chronicles 5:23), transliterated by the #182 scheme: Baileim. A place in the Greek: Βασὰν ἕως Βαιλεὶμ καὶ Σανεὶρ (1 Chronicles 5:23)."
+
+- lemma: "Βαιλμάιν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bailmain"]
+      why: "Greek Βαιλμάιν (Judith 4:4), transliterated by the #182 scheme: Bailmain. A place in the Greek: εἰς πᾶν ὅριον Σαμαρίας καὶ Κωνὰ καὶ Βαιθωρὼν καὶ Βαιλμάιν (Judith 4:4)."
 
 - lemma: "Βαιμών"
   senses:
@@ -718,6 +739,41 @@
       place: true
       gloss: ["Baisoba"]
       why: "Greek Βαισωβά (2 Chronicles 8:3), transliterated by the #182 scheme: Baisoba. A place in the Greek: Σαλωμὼν εἰς Βαισωβὰ καὶ κατίσχυσεν (2 Chronicles 8:3)."
+
+- lemma: "Βαιτανή"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baitane"]
+      why: "Greek Βαιτανή (Judith 1:9), transliterated by the #182 scheme: Baitane. A place in the Greek: ἕως Ἰερουσαλὴμ καὶ Βαιτανὴ καὶ Χελούς (Judith 1:9)."
+
+- lemma: "Βαιτομαισθάιμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baitomaisthaim"]
+      why: "Greek Βαιτομαισθάιμ (Judith 4:6), transliterated by the #182 scheme: Baitomaisthaim. A place in the Greek: τοῖς κατοικοῦσι Βαιτουλουὰ καὶ Βαιτομαισθάιμ (Judith 4:6)."
+
+- lemma: "Βαιτομασθάιμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baitomasthaim"]
+      why: "(LXX, supplied.) Greek Βαιτομασθάιμ (Judith 15:4), transliterated by the #182 scheme: Baitomasthaim. A place in the Greek: ἀπέστειλεν Ὀζείας εἰς Βαιτομασθάιμ (Judith 15:4)."
+
+- lemma: "Βαιτουλουά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baitouloua"]
+      why: "Greek Βαιτουλουά (Judith 4:6), transliterated by the #182 scheme: Baitouloua. Swete prints this form once; elsewhere in Judith the town is Βαιτυλουά (with Βετυλουά, ε for αι, under that lemma), but ου for υ changes the transliteration, so this form is its own lemma (rule 8). A place in the Greek: τοῖς κατοικοῦσι Βαιτουλουά (Judith 4:6)."
+
+- lemma: "Βαιτυλουά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Baityloua"]
+      why: "Greek Βαιτυλουά (Judith 8:3), transliterated by the #182 scheme: Baityloua. A place: ἐν Βαιτυλουὰ τῇ πόλει αὐτοῦ (Judith 8:3), οἱ κατοικοῦντες ἐν Βαιτυλουά (8:11)."
 
 - lemma: "Βαιφάλαδ"
   senses:
@@ -890,6 +946,12 @@
       person: true
       gloss: ["Balam"]
       why: "(LXX, supplied.) Swete's Βαλάμ (1 Chronicles 7:13), an indeclinable form of the name beside the declined Βάλλα: a different form of the name, so its own lemma (#197). Greek Βαλάμ, transliterated by the #182 scheme: Balam."
+
+- lemma: "Βαλαμών"
+  senses:
+    - sense: name
+      gloss: ["Balamon"]
+      why: "Greek Βαλαμών (Judith 8:3), transliterated by the #182 scheme: Balamon."
 
 - lemma: "Βαλανᾶς"
   senses:
@@ -1370,6 +1432,9 @@
     - sense: baggage
       gloss: ["baggage"]
       why: "Weight, heaviness (βαρύς \"heavy\"), and so the heavy goods a people carries on the march: καὶ ἔθηκαν τὰ τέκνα καὶ τὴν κτῆσιν καὶ τὸ βάρος ἔμπροσθεν αὐτῶν (Judges 18:21). \"Baggage\" because \"weight\" is ὁλκή's and \"burden\" γόμος's; the New Testament's weight or burden (2 Corinthians 4:17; Galatians 6:2) may become its own sense."
+    - sense: heaviness
+      gloss: ["heaviness"]
+      why: "The weight of a mass pressing down, not goods carried: οὔτε τὰ ὄρη τὰ ὑψηλὰ οὔτε αἱ φάραγγες οὔτε οἱ βουνοὶ ὑποστήσονται τὸ βάρος αὐτῶν (Judith 7:4), an army so many the hills cannot bear it. \"Heaviness\" because \"weight\" is ὁλκή's and \"burden\" γόμος's."
 
 - lemma: "Βαρούχ"
   senses:
@@ -1929,6 +1994,13 @@
       gloss: ["Belaan"]
       why: "Greek Βελαάν (3 Kingdoms 15:27), transliterated by the #182 scheme: Belaan."
 
+- lemma: "Βελβάιμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Belbaim"]
+      why: "Greek Βελβάιμ (Judith 7:3), transliterated by the #182 scheme: Belbaim. A place in the Greek: ἐπὶ Δωθάειμ ἕως Βελβάιμ (Judith 7:3)."
+
 - lemma: "Βελεισά"
   senses:
     - sense: name
@@ -2285,6 +2357,14 @@
       plural: "beryllia"
       gloss: ["beryllion", "beryllia"]
       why: "(LXX, supplied.) The second stone of the oracle's fourth row (Exodus 28:20; 36:20); βήρυλλος (Revelation 21:20) is the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: beryllion, plural beryllia, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
+
+- lemma: "βήρυλλος"
+  senses:
+    - sense: beryllos
+      transliterated: true
+      plural: "berylloi"
+      gloss: ["beryllos", "berylloi"]
+      why: "(LXX, supplied.) A precious stone: αἱ πλατεῖαι Ἰερουσαλὴμ βηρύλλῳ καὶ ἄνθρακι ... ψηφολογηθήσονται (Tobit 13:17); Revelation 21:20. A stone keeps the name the Greek gives it, transliterated by the #182 scheme, lowercase, as βηρύλλιον beryllion and σμάραγδος smaragdos (#215): beryllos, plural berylloi."
 
 - lemma: "Βηρώθ"
   senses:

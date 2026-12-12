@@ -57,6 +57,13 @@
       gloss: ["Nabaal"]
       why: "Greek Ναβαάλ (Joshua 19:15), transliterated by the #182 scheme: Nabaal."
 
+- lemma: "Ναβάδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nabad"]
+      why: "Greek Ναβάδ (Tobit ℵ 11:18), transliterated by the #182 scheme: Nabad. One person in the Greek: Ἀχεικὰρ καὶ Ναβὰδ οἱ ἐξάδελφοι αὐτοῦ (Tobit ℵ 11:18)."
+
 - lemma: "Ναβάθ"
   senses:
     - sense: name
@@ -486,6 +493,13 @@
     - sense: name
       gloss: ["Nasarach"]
       why: "Greek Νασαράχ (Isaiah 37:38), transliterated by the #182 scheme: Nasarach."
+
+- lemma: "Νασβᾶς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nasbas", "Nasbas's"]
+      why: "Greek Νασβᾶς (Tobit 11:18), transliterated by the #182 scheme: Nasbas. One person in the Greek: Νασβᾶς ὁ ἐξάδελφος αὐτοῦ (Tobit 11:18)."
 
 - lemma: "Νασείβ"
   senses:
@@ -969,6 +983,12 @@
       gloss: ["fresh field", "fresh fields"]
       why: "(LXX, supplied.) Newly plowed land, the object of νεόω \"break fallow\": Νεώσατε ἑαυτοῖς νεώματα (Jeremiah 4:3). \"Fresh field\" keeps it apart from the verb."
 
+- lemma: "νεωστί"
+  senses:
+    - sense: newly
+      gloss: ["newly"]
+      why: "(LXX, supplied.) Adverb from νέος \"new\": lately, just now (Judith 4:3 νεωστὶ πᾶς ὁ λαὸς συνελέλεκτο). \"Newly\" because προσφάτως, beside it in the verse, has \"recently\" and ἀρτίως \"lately\"."
+
 - lemma: "νή"
   senses:
     - sense: by
@@ -1097,6 +1117,14 @@
       place: true
       gloss: ["Nineue"]
       why: "Greek Νινευή (Genesis 10:11), transliterated by the #182 scheme: Nineue. A place in the Greek: πορεύθητι εἰς Νινευὴ τὴν πόλιν (Jonah 1:2)."
+
+- lemma: "Νινευήτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Nineuetai"
+      gloss: ["Nineuetes", "Nineuetai"]
+      why: "Greek Νινευήτης, one of Νινευή: ἐκ Νινευητῶν αἰχμαλώτων (Tobit ℵ 2:2), transliterated by the #182 scheme: Nineuetes, plural Nineuetai, the Greek plural."
 
 - lemma: "νίπτω"
   senses:
@@ -1487,6 +1515,12 @@
       person: true
       gloss: ["bridegroom", "bridegrooms"]
       why: "(LXX, supplied as to this form.) The bridegroom, and so a daughter's husband to her father: ὁ πατὴρ τῆς νεάνιδος πρὸς τὸν νυμφίον αὐτοῦ (Judges 19:5), the young woman's father to the Levite; Matthew 9:15; 25:1-10; John 3:29. \"Bridegroom\" as in the New Testament; γαμβρός keeps its own word."
+
+- lemma: "νυμφών"
+  senses:
+    - sense: bridal-chamber
+      gloss: ["bridal chamber", "bridal chambers"]
+      why: "(LXX, supplied.) From νύμφη \"bride\": the room where a married couple first sleep: ὅταν εἰσέλθῃς εἰς τὸν νυμφῶνα (Tobit 6:17), ἀπέθανον ἐν τοῖς νυμφῶσιν αὐτῶν (Tobit ℵ 6:14). It shares \"bridal chamber\" with παστός."
 
 - lemma: "νῦν"
   senses:

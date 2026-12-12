@@ -970,6 +970,13 @@
       gloss: ["tone", "tones"]
       why: "A sound, a musical tone, a voice (φθέγγομαι): εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν (Psalm 18:5, quoted in Romans 10:18); 1 Corinthians 14:7 διαστολὴν τοῖς φθόγγοις. \"Tone\" because ἦχος has \"sound\", φωνή \"voice\" and ῥῆμα \"utterance\"."
 
+- lemma: "φθονέω"
+  senses:
+    - sense: be-envious
+      verb: ["be envious", "was envious", "been envious"]
+      gloss: ["be envious", "is envious", "was envious", "were envious", "been envious", "being envious"]
+      why: "To bear ill will at another's good, begrudge (φθόνος \"envy\"): μὴ φθονεσάτω σου ὁ ὀφθαλμὸς ἐν τῷ ποιεῖν σε ἐλεημοσύνην (Tobit 4:7, 16), the eye that grudges alms; Galatians 5:26. \"Be envious\" keeps the verb apart from ζηλόω \"envy\" and the noun φθόνος \"envy\"."
+
 - lemma: "φθόνος"
   senses:
     - sense: envy
@@ -1027,6 +1034,12 @@
     - sense: human-loving
       gloss: ["human-loving"]
       why: "(LXX, supplied.) Loving humans (φίλος + ἄνθρωπος), kindly: φιλάνθρωπον γὰρ πνεῦμα σοφία (Wisdom 1:6). \"Human-loving\", the parts of the compound, since ἄνθρωπος is \"human\"."
+
+- lemma: "φιλελεήμων"
+  senses:
+    - sense: mercy-loving
+      gloss: ["mercy-loving"]
+      why: "(LXX, supplied.) Loving mercy, given to mercy (φίλος + ἐλεήμων): γενοῦ φιλελεήμων καὶ δίκαιος (Tobit 14:9). \"Mercy-loving\" keeps both parts; ἐλεήμων has \"merciful\"."
 
 - lemma: "φιλεχθρέω"
   senses:

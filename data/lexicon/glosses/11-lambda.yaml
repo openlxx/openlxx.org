@@ -232,6 +232,10 @@
       actor: person
       gloss: ["take", "took", "taken", "takes", "taking"]
       why: "To take, receive. \"Take\" in Genesis 2-3; \"receive\" (John 1:12) will be its own sense."
+    - sense: take-hold
+      verb: ["take hold", "took hold", "taken hold"]
+      gloss: ["take hold", "took hold", "taken hold", "takes hold", "taking hold"]
+      why: "The middle with a genitive object: to take hold of: ἐλάβετο αὐτοῦ (Tobit ℵ 11:11). Shares \"take hold\" with ἐπιλαμβάνω."
 
 - lemma: "Λάμεχ"
   senses:
@@ -429,6 +433,12 @@
       person: true
       gloss: ["Lapheidoth"]
       why: "Greek Λαφειδώθ (Judges 4:4), transliterated by the #182 scheme: Lapheidoth."
+
+- lemma: "λαφυρεύω"
+  senses:
+    - sense: plunder
+      gloss: ["plunder", "plundered", "plunders", "plundering"]
+      why: "(LXX, supplied.) To take plunder, from λάφυρον \"plunder\" (Judith 15:11, ἐλαφύρευσεν πᾶς ὁ λαὸς τὴν παρεμβολήν, the camp stripped for thirty days). \"Plunder\" follows its noun λάφυρον; the verb διαρπάζω has \"plunder\" too, and the two do not meet in one verse."
 
 - lemma: "λάφυρον"
   senses:
@@ -750,6 +760,13 @@
     - sense: white
       gloss: ["white"]
       why: "White (Genesis 30:35, 37; 31:8; 49:12; Matthew 5:36; 17:2; Revelation 1:14)."
+
+- lemma: "λεύκωμα"
+  senses:
+    - sense: white-film
+      plural: "white films"
+      gloss: ["white film", "white films"]
+      why: "(LXX, supplied.) From λευκός \"white\", a white thing; here the white films over the eyes: ἀποβαλεῖται τὰ λευκώματα (Tobit 11:8), ἐλεπίσθη ... τὰ λευκώματα (11:13), peeled from the corners of the eyes."
 
 - lemma: "λεχώ"
   senses:
@@ -1310,6 +1327,15 @@
     - sense: untying
       gloss: ["untying", "untyings"]
       why: "A loosing, release, and so the solving of a riddle: τίς οἶδεν λύσιν ῥήματος (Ecclesiastes 8:1); 1 Corinthians 7:27 μὴ ζήτει λύσιν. The noun of λύω \"untie\", whose -ing form it shares, as ἐπιτίμησις \"rebuking\" shares its verb's."
+
+- lemma: "λυσιτελέω"
+  senses:
+    - sense: be-advantageous
+      # Impersonal: λυσιτελεῖ "it is advantageous", with the dative of the person and an infinitive for what is advantageous (Tobit ℵ 3:6 διὸ λυσιτελεῖ μοι ἀποθανεῖν); never a subject of its own here.
+      subject: "it"
+      verb: ["be advantageous", "was advantageous", "been advantageous"]
+      gloss: ["be advantageous", "is advantageous", "was advantageous", "been advantageous", "being advantageous"]
+      why: "To pay for the outlay (λύω + τέλος), to be worth it, advantageous; impersonal, with the dative of the person and an infinitive: διὸ λυσιτελεῖ μοι ἀποθανεῖν μᾶλλον ἢ ζῆν (Tobit ℵ 3:6), \"therefore it is advantageous to me to die rather than to live\"; Luke 17:2 λυσιτελεῖ αὐτῷ. \"Be advantageous\" because συμφέρω has \"profit\" and ὠφελέω \"avail\". (LXX form supplied.)"
 
 - lemma: "λύτρον"
   senses:

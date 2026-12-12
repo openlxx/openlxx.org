@@ -1312,6 +1312,13 @@
       gloss: ["Saraoureites", "Saraoureitai"]
       why: "Greek Σαραουρείτης (2 Kingdoms 23:33), transliterated by the #182 scheme: Saraoureites, plural Saraoureitai, the Greek plural."
 
+- lemma: "Σαρασαδαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sarasadai"]
+      why: "Greek Σαρασαδαί (Judith 8:1), transliterated by the #182 scheme: Sarasadai. One person: υἱοῦ Σαρασαδαί in Ioudeith's genealogy (Judith 8:1), a singular υἱός before the name as its genitive."
+
 - lemma: "Σαράσαρ"
   senses:
     - sense: name
@@ -1466,6 +1473,13 @@
     - sense: name
       gloss: ["Sarsousein"]
       why: "Greek Σαρσουσείν (Joshua 19:5), transliterated by the #182 scheme: Sarsousein."
+
+- lemma: "Σαρχεδών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sarchedon"]
+      why: "Greek Σαρχεδών, the nominative of Σαρχεδόνος (Tobit ℵ 2:1), transliterated by the #182 scheme: Sarchedon. The nominative is not printed in these chapters, so assumed from the genitive; a different form from Σαχερδονός. One person in the Greek: ἐπὶ Σαρχεδόνος βασιλέως (Tobit ℵ 2:1)."
 
 - lemma: "Σαρών"
   senses:
@@ -1746,6 +1760,13 @@
     - sense: clearly
       gloss: ["clearly"]
       why: "(LXX, supplied.) Clearly, plainly, for certain (σαφής \"clear\"): ἀληθῶς σαφῶς ὁ λόγος, the report about the apostate city found true (Deuteronomy 13:14)."
+
+- lemma: "Σαχερδονός"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sacherdonos"]
+      why: "Greek Σαχερδονός (Tobit 1:21), transliterated by the #182 scheme: Sacherdonos. One person in the Greek: ἐβασίλευσεν Σαχερδονὸς υἱὸς αὐτοῦ (Tobit ℵ 1:21)."
 
 - lemma: "σαχώχ"
   senses:
@@ -2303,12 +2324,25 @@
       gloss: ["Semeiramoth"]
       why: "Greek Σεμειραμώθ (1 Chronicles 15:18), transliterated by the #182 scheme: Semeiramoth."
 
+- lemma: "Σεμέλιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Semelios"]
+      why: "(LXX, supplied.) Greek Σεμελίου (Tobit ℵ 5:14), the genitive of Σεμέλιος, transliterated by the #182 scheme: Semelios. One person in the Greek: τοὺς δύο υἱοὺς Σεμελίου τοῦ μεγάλου (Tobit ℵ 5:14)."
+
 - lemma: "Σεμέν"
   senses:
     - sense: name
       person: true
       gloss: ["Semen"]
       why: "Greek Σεμέν (1 Chronicles 4:17), transliterated by the #182 scheme: Semen."
+
+- lemma: "Σεμεός"
+  senses:
+    - sense: name
+      gloss: ["Semeos"]
+      why: "Greek Σεμεός, printed in the genitive Σεμεοῦ (Tobit 5:14: τοὺς υἱοὺς Σεμεοῦ τοῦ μεγάλου); the nominative is not printed and is taken from the -οῦ genitive. Transliterated by the #182 scheme: Semeos."
 
 - lemma: "Σεμερών"
   senses:
@@ -3169,6 +3203,12 @@
     - sense: compounding
       gloss: ["compounding", "compoundings"]
       why: "(LXX, supplied.) A preparing, making up (σκευάζω), here of perfumed oil: σκευασίαν ἔλαιον ἡδύσματος (Ecclesiastes 10:1). \"Compounding\" because ἑτοιμασία has \"preparation\"."
+
+- lemma: "σκεύασμα"
+  senses:
+    - sense: utensil
+      gloss: ["utensil", "utensils"]
+      why: "(LXX, supplied.) A thing prepared or fitted out, from σκευάζω \"make ready\": in the plural the furnishings and utensils of a tent (Judith 15:11, πάντα τὰ σκευάσματα αὐτοῦ). \"Utensil\" keeps it apart from σκεῦος and κατασκευή."
 
 - lemma: "σκευαστός"
   senses:
@@ -4090,6 +4130,12 @@
       gloss: ["rare"]
       why: "(LXX, supplied.) Rare, scarce: σπάνιον εἴσαγε σὸν πόδα πρὸς σεαυτοῦ φίλον (Proverbs 25:17), set your foot seldom in a friend's house."
 
+- lemma: "σπάνις"
+  senses:
+    - sense: scarcity
+      gloss: ["scarcity", "scarcities"]
+      why: "(LXX, supplied.) Lack, scarcity: Judith 8:9 ἐπὶ τῇ σπάνει τῶν ὑδάτων, the scarcity of the waters; the noun of σπάνιος \"rare\"."
+
 - lemma: "σπαράσσω"
   senses:
     - sense: convulse
@@ -4131,6 +4177,12 @@
       verb: ["draw", "drew", "drawn"]
       gloss: ["draw", "drew", "drawn", "draws", "drawing"]
       why: "To pull, draw a sword: τὴν ῥομφαίαν ἐσπασμένην ἐν τῇ χειρὶ αὐτοῦ (Numbers 22:23, 31); Mark 14:47 σπασάμενος τὴν μάχαιραν. It shares \"draw\" with ἀντλέω, drawing water: no other English word is said of a sword; the alignment shows which Greek word stands behind it. (LXX form supplied.)"
+
+- lemma: "σπεῖρα"
+  senses:
+    - sense: cohort
+      gloss: ["cohort", "cohorts"]
+      why: "(LXX, supplied.) Anything wound round, a coil; of soldiers, a body of men, a company: ἐξήλθοσαν κατὰ σπείρας ἐπὶ τὰς ἀναβάσεις (Judith 14:11); Matthew 27:27, John 18:3. \"Cohort\" because other lemmas have \"company\", \"troop\" and \"band\"."
 
 - lemma: "σπείρω"
   senses:
@@ -4229,6 +4281,13 @@
     - sense: ashes
       gloss: ["ashes"]
       why: "Ashes (Genesis 18:27 γῆ καὶ σποδός \"earth and ashes\"; Matthew 11:21; Hebrews 9:13). A singular noun in Greek; English says \"ashes\"."
+
+- lemma: "σποδόω"
+  senses:
+    - sense: cover-with-ashes
+      verb: ["cover with ashes", "covered with ashes", "covered with ashes"]
+      gloss: ["cover with ashes", "covered with ashes", "covers with ashes", "covering with ashes"]
+      why: "(LXX, supplied.) The verb of σποδός \"ashes\": to strew with ashes, in mourning (Judith 4:11 ἐσποδώσαντο τὰς κεφαλὰς αὐτῶν, the middle of one's own head). \"Cover with ashes\" to keep σποδός's English."
 
 - lemma: "σπονδεῖον"
   senses:
@@ -4363,6 +4422,13 @@
     - sense: pot
       gloss: ["pot", "pots"]
       why: "A jar, pot (Exodus 16:33, the golden pot for the manna; Hebrews 9:4 στάμνος χρυσῆ). \"Pot\" because ὑδρία has \"jar\"."
+
+- lemma: "στασιάζω"
+  senses:
+    - sense: revolt
+      intransitive: true
+      gloss: ["revolt", "revolted", "revolts", "revolting"]
+      why: "(LXX, supplied.) To form a faction, rise against (from στάσις): ἀνθ’ ὧν ἐστασίασαν καὶ οὐκ ἀπήντησαν τῷ προσώπῳ σου ἐν εἰρήνῃ (Judith 7:15), a people that would not come out in peace. The same English as its compound καταστασιάζω, which says the same thing; the two do not meet in one verse."
 
 - lemma: "στάσις"
   senses:
@@ -4813,6 +4879,12 @@
       gloss: ["conjecturer", "conjecturers"]
       why: "(LXX, supplied.) One who aims at, guesses, a diviner by conjecture (στοχάζομαι \"aim at, guess\"): καὶ προφήτην καὶ στοχαστὴν καὶ πρεσβύτερον (Isaiah 3:2). \"Conjecturer\" keeps the Greek root's guessing and keeps it apart from μάντις \"diviner\"."
 
+- lemma: "στραγγαλάω"
+  senses:
+    - sense: strangle
+      gloss: ["strangle", "strangled", "strangles", "strangling"]
+      why: "(LXX, supplied.) To strangle, choke (στραγγάλη \"halter\"): εἷς ἐκ τοῦ ἔθνους ἡμῶν ... ἐστραγγάληται (Tobit ℵ 2:3)."
+
 - lemma: "στραγγαλιά"
   senses:
     - sense: tangle
@@ -4824,6 +4896,12 @@
     - sense: twisted-chain
       gloss: ["twisted chain", "twisted chains"]
       why: "(LXX, supplied.) Something twisted or knotted (στραγγάλη \"twisted cord\"), here an ornament of twisted work: παρὲξ τῶν μηνίσκων καὶ τῶν στραγγαλίδων (Judges 8:26), among the Midianite kings' finery. \"Twisted chain\" keeps the twist the Greek names; \"twisted\" is also in συστρέφω's \"twist together\", another word."
+
+- lemma: "στραγγαλόω"
+  senses:
+    - sense: garrote
+      gloss: ["garrote", "garroted", "garrotes", "garroting"]
+      why: "(LXX, supplied.) From στραγγάλη \"halter, cord\": to strangle with a cord: εἷς ἐκ τοῦ γένους ἡμῶν ἐστραγγαλωμένος ἔρριπται ἐν τῇ ἀγορᾷ (Tobit 2:3). \"Garrote\" keeps it apart from ἄγχω \"throttle\" and ἀπάγχω \"strangle\"."
 
 - lemma: "στραγγαλώδης"
   senses:
@@ -4843,6 +4921,12 @@
     - sense: warfare
       gloss: ["warfare", "warfares"]
       why: "Military service, an expedition, warfare (2 Corinthians 10:4; 1 Timothy 1:18): ὁ δοῦλός σου ἐξῆλθεν ἐπὶ τὴν στρατείαν τοῦ πολέμου (3 Kingdoms 20:39). \"Warfare\" because στρατεύομαι has \"campaign\" and πόλεμος \"war\". (LXX form supplied.)"
+
+- lemma: "στράτευμα"
+  senses:
+    - sense: campaign
+      gloss: ["campaign", "campaigns"]
+      why: "An armed force or expedition, from στρατεύω \"wage war\": θαυμαστὸς ἐν στρατεύμασιν πολέμου (Judith 11:8). \"Campaign\", the force sent out to war, apart from δύναμις \"army\" and στρατιά \"host\"; shares \"campaign\" with the verb στρατεύομαι."
 
 - lemma: "στρατεύομαι"
   senses:
@@ -5006,6 +5090,13 @@
       gloss: ["bedding", "beddings"]
       why: "(LXX, supplied.) What is spread to lie on, a mattress, bedding (Genesis 49:4, τότε ἐμίανας τὴν στρωμνήν). \"Bedding\" because κλίνη has \"bed\" and κοίτη \"couch\"."
 
+- lemma: "στρώννυμι"
+  senses:
+    - sense: spread
+      verb: ["spread", "spread", "spread"]
+      gloss: ["spread", "spreads", "spreading"]
+      why: "(LXX, supplied.) To spread, strew, lay out a covering: ἔστρωσεν αὐτῇ κατέναντι Ὀλοφέρνου χαμαὶ τὰ κώδια (Judith 12:15); Mark 11:8. \"Spread\" as διαχέω; the two do not meet in one verse."
+
 - lemma: "στρωννύω"
   senses:
     - sense: strew
@@ -5063,6 +5154,12 @@
       verb: ["be with", "was with", "been with"]
       gloss: ["be with", "was with", "were with", "been with", "being with"]
       why: "(LXX, supplied.) To come together with, be with, and so to have intercourse with (Genesis 19:5 ἵνα συγγενώμεθα αὐτοῖς). \"Be with\" keeps the Greek's restraint."
+    - sense: come-together
+      dative: ""
+      intransitive: true
+      verb: ["come together", "came together", "come together"]
+      gloss: ["come together", "came together", "comes together", "coming together"]
+      why: "To come together, of a man and a woman, with μετά + genitive of the partner: ἦν κατεπίθυμος σφόδρα τοῦ συγγενέσθαι μετ’ αὐτῆς (Judith 12:16). Chosen by word override where μετά names the partner, so the English does not say \"be with with her\"."
 
 - lemma: "συγγνώμη"
   senses:
@@ -5155,6 +5252,14 @@
       verb: ["go down with", "went down with", "gone down with"]
       gloss: ["go down with", "went down with", "gone down with", "goes down with", "going down with"]
       why: "(LXX, supplied.) To go down together with (σύν + καταβαίνω \"go down\"): οὐδὲ συνκαταβήσεται αὐτῷ ἡ δόξα αὐτοῦ (Psalm 48:18); Acts 25:5. Swete prints the unassimilated συνκατ-; the lemma has the usual συγκατ-."
+
+- lemma: "συγκαταγηράσκω"
+  senses:
+    - sense: grow-aged-together
+      intransitive: true
+      verb: ["grow aged together", "grew aged together", "grown aged together"]
+      gloss: ["grow aged together", "grew aged together", "grown aged together", "grows aged together", "growing aged together"]
+      why: "(LXX, supplied.) σύν + καταγηράσκω, to grow old along with someone, who is in the dative: αὐτῇ συνκαταγηρᾶσαι (Tobit 8:7; Swete prints συν- unassimilated). \"Grow aged\" as καταγηράω, \"together\" for σύν."
 
 - lemma: "συγκατακληρονομέω"
   senses:
@@ -6212,11 +6317,25 @@
       gloss: ["lodge with", "lodged with", "lodges with", "lodging with"]
       why: "(LXX, supplied.) To share one's quarters with, live with: φίλῳ δὲ θυμώδει μὴ συναυλίζου (Proverbs 22:24). The compound of αὐλίζομαι \"stay overnight\"; \"lodge with\" (for keeping house together) stays apart from καταλύω \"lodge\" by its \"with\". Deponent."
 
+- lemma: "συναφίστημι"
+  senses:
+    - sense: withdraw-together
+      verb: ["withdraw together", "withdrew together", "withdrawn together"]
+      gloss: ["withdraw together", "withdrew together", "withdrawn together", "withdraws together", "withdrawing together"]
+      why: "(LXX, supplied.) σύν + ἀφίστημι \"withdraw\": to withdraw along with others, to join in falling away: πᾶσαι αἱ φυλαὶ αἱ συναποστᾶσαι (Tobit 1:5), the tribes that fell away with Nephthaleim from the house of Ierousalem. \"Withdraw together\" keeps it beside ἀφίστημι \"withdraw\"."
+
 - lemma: "σύναψις"
   senses:
     - sense: alliance
       gloss: ["alliance", "alliances"]
       why: "(LXX, supplied.) A joining together, the noun of συνάπτω \"join\": Zimri's plotting, τὰς συνάψεις αὐτοῦ ἃς συνῆψεν (3 Kingdoms 16:20), \"his alliances which he joined\". \"Alliance\" because σύνοδος has \"conjunction\", σύμβλησις \"junction\" and συστροφή \"conspiracy\"."
+
+- lemma: "συνδάκνω"
+  senses:
+    - sense: bite-together
+      verb: ["bite together", "bit together", "bitten together"]
+      gloss: ["bite together", "bit together", "bitten together", "bites together", "biting together"]
+      why: "(LXX, supplied.) σύν + δάκνω \"bite\", of eyes stung all at once: ὡς δὲ συνεδήχθησαν (Tobit 11:12), after δηχθείς (11:8)."
 
 - lemma: "συνδειπνέω"
   senses:
@@ -6249,6 +6368,12 @@
       gloss: ["fellow bondman", "fellow bondmen"]
       why: "A fellow slave, colleague in service (σύν + δοῦλος \"bondman\"; Matthew 18:28-33; Colossians 1:7; Revelation 6:11): the Persian officials καὶ οἱ κατάλοιποι σύνδουλοι αὐτῶν (2 Esdras 4:7, 9, 17, 23; 5:3, 6). \"Fellow bondman\" keeps δοῦλος's English. (LXX form supplied.)"
 
+- lemma: "συνδρομή"
+  senses:
+    - sense: running-together
+      gloss: ["running together", "runnings together"]
+      why: "(LXX, supplied.) A running together of people (σύν + δρόμος \"running\"): ἐγένετο συνδρομὴ ἐν τῇ παρεμβολῇ (Judith 10:18), the camp crowding to see Judith. \"Running together\", apart from συνέλευσις \"concourse\"."
+
 - lemma: "συνδυάζω"
   senses:
     - sense: consort
@@ -6277,6 +6402,12 @@
       verb: ["sit in council", "sat in council", "sat in council"]
       gloss: ["sit in council", "sat in council", "sits in council", "sitting in council"]
       why: "(LXX, supplied.) To sit together in council (σύν + ἕδρα \"seat\", the verb of συνέδριον): καὶ συνήδρευσαν οἱ ὄντες ἐκεῖ πάντες οἱ υἱοὶ Ἰσραήλ (Susanna 28), the people gathering to judge. Shares \"sit in council\" with συνεδριάζω, of the same root and sense; they do not meet in a verse."
+
+- lemma: "συνεδρία"
+  senses:
+    - sense: session
+      gloss: ["session", "sessions"]
+      why: "(LXX, supplied.) A sitting together in council (σύν + ἕδρα \"seat\"): λόγος ὃν ἐλάλησεν Ἀχιὼρ ἐν τῇ συνεδρείᾳ σου (Judith 11:9), Swete's ει spelling. \"Session\", the sitting, apart from συνέδριον \"council\", the body."
 
 - lemma: "συνεδριάζω"
   senses:
@@ -6636,6 +6767,12 @@
       gloss: ["dwell with", "dwelt with", "dwells with", "dwelling with"]
       why: "To live together with, dwell with, of marriage (Genesis 20:3 συνῳκηκυῖα ἀνδρί; 1 Peter 3:7). Built on οἰκέω \"dwell\"."
 
+- lemma: "συνοίκησις"
+  senses:
+    - sense: cohabitation
+      gloss: ["cohabitation"]
+      why: "(LXX, supplied.) From συνοικέω \"dwell with\": living together as husband and wife: συνγραφὴν βιβλίου συνοικήσεως (Tobit ℵ 7:13), the written contract of the marriage. It shares \"cohabitation\" with συμβίωσις."
+
 - lemma: "συνοικίζω"
   senses:
     - sense: cohabit
@@ -6773,6 +6910,11 @@
       verb: ["run with", "ran with", "run with"]
       gloss: ["run with", "ran with", "runs with", "running with"]
       why: "(LXX, supplied.) To run together, run along with (σύν + τρέχω \"run\"): εἰ ἐθεώρεις κλέπτην, συνέτρεχες αὐτῷ (Psalm 49:18); Mark 6:33; Acts 3:11; 1 Peter 4:4. With the dative of the companion, \"run with\"."
+    - sense: run-together
+      intransitive: true
+      verb: ["run together", "ran together", "run together"]
+      gloss: ["run together", "ran together", "runs together", "running together"]
+      why: "(LXX sense.) To run together to one place, with no companion named: συνδραμοῦνται ἐπὶ τὴν σκηνὴν Ὀλοφέρνου (Judith 14:3); συνέδραμον πάντες (Judith 13:13). Chosen in the form row or by word override."
 
 - lemma: "συντριβή"
   senses:
@@ -7496,6 +7638,13 @@
     - sense: embody
       gloss: ["embody", "embodied", "embodies", "embodying"]
       why: "(LXX, supplied.) To make into a body, give body to, and so to build up the sick back into health (σῶμα \"body\" + ποιέω \"make\"): τὸ κακῶς ἔχον οὐκ ἐσωματοποιήσατε (Ezekiel 34:4), of the shepherds who did not tend the sick sheep. \"Embody\" keeps both parts of the compound (em- \"into\" + body); \"restore\" is ἀποκαθίστημι's and \"heal\" ἰάομαι's. For the owner: the English \"embody\" now usually means \"personify\"."
+
+- lemma: "σωματοφύλαξ"
+  senses:
+    - sense: bodyguard
+      person: true
+      gloss: ["bodyguard", "bodyguards"]
+      why: "(LXX, supplied.) A guard of the body (σῶμα + φύλαξ): προσέταξεν Ὀλοφέρνης τοῖς σωματοφύλαξιν (Judith 12:7). \"Bodyguard\" keeps it apart from φύλαξ \"guard\"."
 
 - lemma: "Σωμήρ"
   senses:

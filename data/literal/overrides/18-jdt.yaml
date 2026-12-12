@@ -1,0 +1,1284 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Judith (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# Judith 4
+- word: "jdt.4.1#26"
+  tag: "A-APN"
+  why: "πάντα τὰ ἱερὰ αὐτῶν is the object of ἐσκύλευσεν; read as its subject it said \"all despoiled\"."
+- word: "jdt.4.4#8"
+  tag: "N-GSF"
+  why: "Κωνά, joined by καί to Σαμαρίας, is a genitive of ὅριον with it, one of the places sent into; read as the subject of ἀπέστειλαν it named the places as the senders."
+- word: "jdt.4.4#10"
+  tag: "N-GSF"
+  why: "Βαιθωρών, in the list after ὅριον Σαμαρίας καὶ Κωνά, is a genitive of ὅριον, a place sent into, not the subject."
+- word: "jdt.4.4#12"
+  tag: "N-GSF"
+  why: "Βαιλμάιν, in the list after ὅριον Σαμαρίας, is a genitive of ὅριον, a place sent into, not the subject."
+- word: "jdt.4.4#14"
+  tag: "N-GSF"
+  why: "Ἰερειχώ, in the list after ὅριον Σαμαρίας, is a genitive of ὅριον, a place sent into, not the subject."
+- word: "jdt.4.6#29"
+  tag: "ADV"
+  sense: near
+  why: "τοῦ πλησίον Δωθάειμ: the adverb \"near\" with the genitive name, the article making it attributive to πεδίου, not ὁ πλησίον \"the neighbor\"."
+- word: "jdt.4.12#4"
+  helper: "with"
+  why: "σάκκῳ is the dative of the thing thrown around the altar, \"with bag\", not a recipient \"to bag\"."
+# Judith 12
+- word: "jdt.12.1#12"
+  sense: lay-out
+  why: "καταστρῶσαι αὐτῇ ἀπὸ τῶν ὀψοποιημάτων: to lay out a meal for her, not to lay her low."
+- word: "jdt.12.3#21"
+  subject: "[there]"
+  why: "οὐ γάρ ἐστιν μεθ’ ἡμῶν ἐκ τοῦ ἔθνους σου: an existential εἰμί with a partitive ἐκ phrase for its subject; \"he/she/it is not with us\" names no one the Greek names."
+- word: "jdt.12.4#29"
+  subject: "he/she/it"
+  why: "ἃ ἐβουλεύσατο: the relative is the object, so the verb needs its own subject; the rules gave \"which planned\"."
+- word: "jdt.12.5#21"
+  sense: watch
+  why: "πρὸς τὴν ἑωθινὴν φυλακήν: the watch of the night, a time, not custody."
+- word: "jdt.12.7#18"
+  sense: during
+  why: "κατὰ νύκτα: by night, the time of her going out."
+- word: "jdt.12.8#19"
+  english: "his/its"
+  why: "τοῦ λαοῦ αὐτοῦ: the rules took the nearest noun, ἀνάστημα, and gave \"its\"; the open form."
+- word: "jdt.12.9#5"
+  helper: "in"
+  why: "παρέμενεν τῇ σκηνῇ: the dative of place where she stayed, \"in\", not \"to\"."
+- word: "jdt.12.9#8"
+  lemma: "ὅς"
+  tag: "R-GSM"
+  why: "μέχρι οὗ: \"up to which [time]\", the relative after μέχρι as after ἕως (ἕως οὗ \"until which\"), not the adverb \"where\"."
+- word: "jdt.12.9#9"
+  sense: bring-forward
+  why: "προσηνέγκατο τὴν τροφὴν αὐτῆς: the middle, she brought her food to herself; not an offering."
+- word: "jdt.12.9#12"
+  english: "her/its"
+  why: "τὴν τροφὴν αὐτῆς: the rules took σκηνή, a thing, and gave \"its\"; the open form."
+- word: "jdt.12.9#13"
+  sense: toward
+  why: "πρὸς ἑσπέραν: toward evening, a time."
+- word: "jdt.12.10#13"
+  english: "his/its"
+  why: "τοῖς δούλοις αὐτοῦ: the rules took πότον, a thing, and gave \"its\"; the open form."
+- word: "jdt.12.10#20"
+  sense: usage
+  why: "εἰς τὴν χρῆσιν: the use, the service of the feast, not a loan."
+- word: "jdt.12.12#1"
+  after: "[it is]"
+  why: "ἰδοὺ γὰρ αἰσχρὸν τῷ προσώπῳ ἡμῶν εἰ ...: a verbless clause; \"behold ugly in our face\" does not read."
+- word: "jdt.12.15#4"
+  helper: "with"
+  why: "ἐκοσμήθη τῷ ἱματισμῷ: the dative of means, decked with the clothing."
+- verse: "jdt.12.18"
+  why: "ἐμεγαλύνθη τὸ ζῆν μου: the articular infinitive is the verb's subject; the rules gave \"he/she/it was magnified to live of me\", a subject the Greek does not have (rule fault: an articular infinitive with a possessive after a passive is not taken as its subject). Pinned with the gerund the rules give elsewhere, \"my living\"."
+  literal:
+    - ["And", 1]
+    - ["Ioudeith", [3, name, "Ἰουδείθ"]]
+    - ["said,", 2]
+    - ["I will drink", [4, drink, "πίνω"]]
+    - ["indeed,", 5]
+    - ["lord,", 6]
+    - ["because", [7, because]]
+    - ["my", 11]
+    - ["living", [9, infinitive], 10]
+    - ["was magnified", [8, magnify, "μεγαλύνω"]]
+    - ["in", 12]
+    - ["me", 13]
+    - ["today", 14]
+    - ["beside", 15]
+    - ["all", 16]
+    - ["the days", 17, 18]
+    - ["of my", 21]
+    - ["genesis.", [19, absorbed], 20]
+
+# Judith 7
+- word: "jdt.7.1#1"
+  sense: the
+  english: "on the"
+  why: "τῇ ἐπαύριον: the dative of time, \"on the morrow\"; the article was read as a pronoun \"she\" with \"to\", since ἐπαύριον's dative field does not reach it when the word is tagged ADV (as Leviticus 23:11)."
+- word: "jdt.7.3#6"
+  tag: "ADV"
+  sense: near
+  why: "πλησίον Βαιτυλουά: the adverb \"near\" with the name, not the noun ὁ πλησίον \"neighbor\"."
+- word: "jdt.7.4#39"
+  sense: stand-up-to
+  why: "ὑποστήσονται τὸ βάρος αὐτῶν: transitive, with an object the hills must bear, \"stand up to\"."
+- word: "jdt.7.4#41"
+  sense: heaviness
+  why: "τὸ βάρος αὐτῶν: the weight of an army pressing on the hills, not its baggage."
+- word: "jdt.7.10#22"
+  english: "which"
+  why: "ἐν οἷς: the relative takes up τοῖς ὕψεσι τῶν ὀρέων, heights of mountains, not persons."
+- word: "jdt.7.10#24"
+  tag: "V-PAI-3P"
+  why: "ἐν οἷς αὐτοὶ ἐνοικοῦσιν: the finite verb of the relative clause with its subject αὐτοί, not the dative participle."
+- word: "jdt.7.10#30"
+  tag: "A-NSN"
+  why: "οὐ γὰρ ἔστιν εὐχερὲς προσβῆναι: the neuter predicate of ἔστιν, whose subject is the infinitive."
+- word: "jdt.7.10#29"
+  subject: "it"
+  why: "οὐ γὰρ ἔστιν εὐχερὲς προσβῆναι: the subject of ἔστιν is the infinitive προσβῆναι, with the neuter εὐχερές agreeing, so \"it\", not a person."
+- word: "jdt.7.13#14"
+  sense: surrender
+  why: "ἐκδώσουσι τὴν πόλιν αὐτῶν: a besieged city given up to the enemy."
+- word: "jdt.7.13#27"
+  tag: "ADV"
+  sense: near
+  why: "τὰς πλησίον κορυφάς: the adverb between article and noun, \"the near summits\", not \"neighbors\"."
+- word: "jdt.7.18#29"
+  tag: "ADV"
+  sense: near
+  why: "ἥ ἐστιν πλησίον Χούς: the adverb \"near\" with the name, not the noun \"neighbor\"."
+- word: "jdt.7.19#23"
+  subject: "it"
+  why: "οὐκ ἦν διαφυγεῖν: the infinitive is the subject of ἦν, \"it was not to elude\"; no person is meant."
+- word: "jdt.7.20#25"
+  tag: "A-NPN"
+  why: "πάντα τὰ ἀγγεῖα αὐτῶν τῶν ὑδάτων is the subject of ἐξέλειπεν (the containers failed the residents); read as the object it said a person failed the containers."
+- word: "jdt.7.20#27"
+  tag: "N-NPN"
+  why: "τὰ ἀγγεῖα, the subject of ἐξέλειπεν with πάντα."
+- word: "jdt.7.21#7"
+  subject: "they"
+  why: "καὶ οὐκ εἶχον πεῖν: the people had nothing to drink, not the pits of the clause before; the plural pronoun the ending gives."
+- word: "jdt.7.26#6"
+  sense: surrender
+  why: "ἔκδοσθε τὴν πόλιν πᾶσαν εἰς προνομήν: give the city up to the enemy, as 7:13."
+- word: "jdt.7.28#18"
+  sense: punish
+  why: "ὃς ἐκδικεῖ ἡμᾶς κατὰ τὰς ἁμαρτίας ἡμῶν: God bringing on the speakers the penalty of their own sins; \"avenges us\" would say he acts for them."
+- word: "jdt.7.32#7"
+  english: "himself/itself"
+  why: "εἰς τὴν ἑαυτοῦ παρεμβολήν: the reflexive of a verb with no stated subject; the open form, not \"itself\" from the people."
+- verse: "jdt.7.2"
+  why: "χιλιάδες ἀνδρῶν πεζῶν ἑκατὸν ἑβδομήκοντα: the numeral counts χιλιάδες, standing after χιλιάδες' genitive; the rule moved it before πεζῶν, \"thousands of men of one hundred seventy footmen\", which counts the footmen. Rule fault: a numeral after a genitive that follows χιλιάδες belongs to χιλιάδες."
+  literal:
+    - ["And", 1]
+    - ["every", [7, every]]
+    - ["their", 10]
+    - ["mighty", 9]
+    - ["man", 8]
+    - ["broke camp", [2, break-camp, "ἀναζεύγνυμι"]]
+    - ["in", 3]
+    - ["that", 6]
+    - ["day;", [4, absorbed], 5]
+    - ["and", 11]
+    - ["their", 14]
+    - ["power", [12, absorbed], 13]
+    - ["of men", 15]
+    - ["of warriors", [16, warrior, "πολεμιστής"]]
+    - ["one hundred", 20]
+    - ["seventy", 21]
+    - ["thousands", 17]
+    - ["of men", 18]
+    - ["footmen", [19, footman, "πεζός"]]
+    - ["and", 22]
+    - ["of horsemen", [23, horseman, "ἱππεύς"]]
+    - ["twelve", [25, teen-phrase], [26, teen]]
+    - ["thousands,", 24]
+    - ["apart from", 27]
+    - ["the baggage", 28, [29, baggage, "ἀποσκευή"]]
+    - ["of the men", 30, 31]
+    - ["who", 32]
+    - ["were", 33]
+    - ["footmen", [34, footman, "πεζός"]]
+    - ["in", 35]
+    - ["them,", 36]
+    - ["much", 38]
+    - ["multitude", 37]
+    - ["exceedingly.", 39]
+- verse: "jdt.7.17"
+  why: "χιλιάδες πέντε υἱῶν Ἀσσούρ: πέντε counts χιλιάδες, \"five thousands of sons\"; the rule read it with υἱῶν, \"thousands of five sons\", a false number. Rule fault: a numeral right after χιλιάδες (or another noun of its case) belongs to it even with a genitive after."
+  literal:
+    - ["And", 1]
+    - ["encampment", [3, encampment, "παρεμβολή"]]
+    - ["of sons", 4]
+    - ["of Ammon", [5, name, "Ἀμμών"]]
+    - ["departed,", [2, depart, "ἀπαίρω"]]
+    - ["and", 6]
+    - ["with", 7]
+    - ["them", 8]
+    - ["five", 10]
+    - ["thousands", 9]
+    - ["of sons", 11]
+    - ["of Assour,", [12, name, "Ἀσσούρ"]]
+    - ["and", 13]
+    - ["they pitched camp", [14, pitch-camp, "παρεμβάλλω"]]
+    - ["in", 15]
+    - ["the vale", 16, [17, vale, "αὐλών"]]
+    - ["and", 18]
+    - ["overtook first", [19, overtake-first, "προκαταλαμβάνω"]]
+    - ["the waters", 20, 21]
+    - ["and", 22]
+    - ["the springs", 23, 24]
+    - ["of the waters", 25, 26]
+    - ["of the sons", 27, 28]
+    - ["of Israel.", 29]
+- verse: "jdt.7.20"
+  why: "ἐξέλειπεν πάντας τοὺς κατοικοῦντας Βαιτυλουὰ πάντα τὰ ἀγγεῖα αὐτῶν τῶν ὑδάτων: the neuter plural πάντα τὰ ἀγγεῖα is the subject (the containers failed the residents), the masculine accusative the object; the rules kept the order with \"he/she/it failed\", making a person the actor, even with the tags set. Rule fault: a neuter plural subject after an accusative object of persons. Also ἡμέρας τριάκοντα τέσσαρες, the compound numeral before its noun, as the rules move one."
+  literal:
+    - ["And", 1]
+    - ["every", [5, every]]
+    - ["encampment", [6, encampment, "παρεμβολή"]]
+    - ["of Assour", [7, name, "Ἀσσούρ"]]
+    - ["stayed", 2]
+    - ["round about", 3]
+    - ["them,", 4]
+    - ["the footmen", 8, [9, footman, "πεζός"]]
+    - ["and", 10]
+    - ["chariots", [11, chariot, "ἅρμα"]]
+    - ["and", 12]
+    - ["their", 15]
+    - ["horsemen,", [13, absorbed], 14]
+    - ["thirty", 17]
+    - ["four", 18]
+    - ["days;", 16]
+    - ["and", 19]
+    - ["all", 25]
+    - ["their", 28]
+    - ["containers", [26, absorbed], 27]
+    - ["of the waters", 29, 30]
+    - ["failed", [20, fail, "ἐκλείπω"]]
+    - ["all", 21]
+    - ["the [ones] residing", 22, 23]
+    - ["Baityloua,", [24, name, "Βαιτυλουά"]]
+- word: "jdt.12.10#14"
+  helper: ""
+  why: "τοῖς δούλοις αὐτοῦ μόνοις: μόνοις agrees with δούλοις and takes no second \"to\"."
+- word: "jdt.12.15#7"
+  helper: "with"
+  why: "καὶ παντὶ τῷ κόσμῳ: the second dative of means, with all the adornment, as τῷ ἱματισμῷ before it."
+- word: "jdt.12.15#10"
+  tag: "T-DSM"
+  why: "τῷ κόσμῳ τῷ γυναικείῳ: the attributive article agrees with κόσμῳ, masculine."
+- word: "jdt.12.15#11"
+  tag: "A-DSM"
+  why: "γυναικείῳ agrees with κόσμῳ, masculine: the womanly adornment."
+# Judith 10
+- word: "jdt.10.2#10"
+  english: "her/its"
+  why: "αὐτῆς: the nearest feminine is πτώσεως, a thing, which gave \"its maid\"; the open form, not the referent."
+- word: "jdt.10.2#30"
+  english: "her/its"
+  why: "αὐτῆς: \"its feasts\" took a thing for the antecedent; the open form."
+- word: "jdt.10.3#6"
+  sense: put-on
+  why: "ἐνδεδύκει with the garment as object: the sack she had put on, not \"clothed\" (a person)."
+- word: "jdt.10.3#20"
+  helper: "with"
+  why: "μύρῳ after ἐχρίσατο is the means of anointing: \"with thick perfume\", not \"to\"."
+- word: "jdt.10.3#35"
+  sense: put-on
+  why: "ἐνεδύσατο τὰ ἱμάτια: the middle with the garments as object, she put them on."
+- word: "jdt.10.3#40"
+  english: "her/its"
+  why: "αὐτῆς: \"its gladness\" took εὐφροσύνης itself, a thing; the open form."
+- word: "jdt.10.4#36"
+  english: "her/it"
+  why: "αὐτήν: the rules found a thing for the feminine; the open form."
+- word: "jdt.10.5#25"
+  english: "her/its"
+  why: "αὐτῆς: \"its containers\" took a thing nearest; the open form."
+- word: "jdt.10.7#3"
+  tag: "V-2AAI-3P"
+  why: "ἴδον: the verbs after it (ἐθαύμασαν, εἶπαν) are third plural, the men of the city; the rule chose the same reading with no cue."
+- word: "jdt.10.7#16"
+  sense: marvel
+  why: "ἐθαύμασαν ἐπί: the object is ἐπί's phrase, so \"marveled\", not \"marveled at upon\"."
+- word: "jdt.10.7#20"
+  english: "her/its"
+  why: "αὐτῆς: \"its beauty\" took a thing nearest; the open form."
+- word: "jdt.10.10#25"
+  tag: "N-ASN"
+  why: "τὸ ὄρος is what she went down (κατέβη with the accusative of the way); read as the subject it said \"the mountain went down\"."
+- word: "jdt.10.10#33"
+  english: "her/it"
+  why: "αὐτήν: the rules gave \"it\" from a thing; the open form."
+- word: "jdt.10.12#2"
+  sense: seize
+  why: "συνέλαβον αὐτήν: the watch takes hold of her, \"seized\", not \"conceived\"."
+- word: "jdt.10.18#14"
+  english: "her/its"
+  why: "αὐτῆς: \"its arrival\" took a thing nearest; the open form."
+- word: "jdt.10.18#18"
+  english: "her/it"
+  why: "αὐτήν: \"encircling it\" took a thing nearest; the open form."
+- word: "jdt.10.19#2"
+  sense: marvel
+  why: "ἐθαύμαζον ἐπί: the object is ἐπί's phrase, so \"were marveling\", not \"marveling at upon\"."
+- word: "jdt.10.22#14"
+  before: "[were]"
+  why: "καὶ λαμπάδες ἀργυραῖ προάγουσαι αὐτοῦ is a clause with no verb; \"and silver torches leading forward\" does not read as a sentence."
+- word: "jdt.10.22#15"
+  english: "him/it"
+  why: "αὐτοῦ: the nearest neuter is προσκήνιον, a thing; the open form."
+- word: "jdt.10.23#7"
+  tag: "N-NSF"
+  why: "Ἰουδεὶθ is the subject of ἦλθεν (she falls and worships after it); after πρόσωπον αὐτοῦ the name rule read it as a genitive, \"face of Ioudeith\": a wrong actor (rule fault: an indeclinable name after a noun with its own possessive)."
+- word: "jdt.10.23#12"
+  sense: marvel
+  why: "ἐθαύμασαν ἐπί: the object is ἐπί's phrase, so \"marveled\", not \"marveled at upon\"."
+- word: "jdt.10.23#26"
+  sense: raise
+  why: "ἤγειραν αὐτήν: she had fallen on her face, they raise her up; not \"woke\"."
+- word: "jdt.10.23#30"
+  english: "his/its"
+  why: "αὐτοῦ: \"its bondmen\" took προσώπου, a thing; the open form."
+# Judith 11
+- word: "jdt.11.7#29"
+  sense: also
+  why: "ἀλλὰ καί after οὐ μόνον: \"but also\", not \"rather and\"."
+- word: "jdt.11.10#11"
+  english: "him/it"
+  why: "αὐτόν is τὸν λόγον; \"him\" from the rules names a person; the open form."
+- word: "jdt.11.10#17"
+  subject: "he/she/it"
+  why: "ἐστιν ἀληθής: ἀληθής has one form for masculine and feminine, so it gives no gender; the rule's \"she\" is not in the Greek."
+- word: "jdt.11.10#26"
+  sense: grow-mighty
+  why: "κατισχύει ῥομφαία ἐπ’ αὐτούς: the sword prevails against them, intransitive; \"make strong\" needs an object."
+- word: "jdt.11.12#19"
+  sense: specify
+  why: "διεστείλατο: what God laid down for them not to eat, \"specified\", not \"parted\"."
+- word: "jdt.11.12#28"
+  sense: decide
+  why: "διέγνωσαν δαπανῆσαι: with an infinitive, they resolved to spend; \"knew thoroughly to spend\" does not read."
+- word: "jdt.11.14#6"
+  sense: also
+  why: "ὅτι καὶ οἱ ἐκεῖ κατοικοῦντες: \"because also the [ones] there\", καί adverbial."
+- word: "jdt.11.17#44"
+  tag: "N-APN"
+  why: "τὰ ἁμαρτήματα αὐτῶν is the object of ἐποίησαν; read as its subject it said \"when their offenses did\"."
+- word: "jdt.11.19#5"
+  sense: midst
+  why: "διὰ μέσου τῆς Ἰουδαίας: through the midst of Ioudaia, not \"between\"."
+- word: "jdt.11.20#15"
+  subject: "they"
+  sense: marvel
+  why: "ἐθαύμασαν after ἤρεσαν οἱ λόγοι: the plural verb is the hearers', not the words'; with no pronoun it read as \"her words ... marveled\". ἐπί takes the object, so \"marveled\"."
+- verse: "jdt.12.16"
+  why: "καιρὸν τοῦ ἀπατῆσαι αὐτήν: she is the one he would deceive, the infinitive's object; the rules took the one pronoun after a noun of time as its subject, \"her deceiving\" (rule fault: a transitive infinitive's pronoun after καιρός), and neither an english nor a helper override undoes it. Pinned with \"of deceiving her\"; also τοῦ συγγενέσθαι μετ’ αὐτῆς in sense come-together (\"be with with her\" doubles \"with\"), and εἶδεν αὐτήν open, \"her/it\" (the rules took ἡμέρας, a thing)."
+  literal:
+    - ["And", 1]
+    - ["having gone in", 2]
+    - ["Ioudeith", [4, name, "Ἰουδείθ"]]
+    - ["reclined,", 3]
+    - ["and", 5]
+    - ["the heart", 7, 8]
+    - ["of Olophernes", [9, name, "Ὀλοφέρνης"]]
+    - ["was amazed", 6]
+    - ["upon", 10]
+    - ["her,", 11]
+    - ["his", 15]
+    - ["soul", [13, absorbed], 14]
+    - ["was shaken;", 12]
+    - ["and", 16]
+    - ["he was", 17]
+    - ["desirous", [18, desirous, "κατεπίθυμος"]]
+    - ["exceedingly", 19]
+    - ["to come together", [20, infinitive], [21, come-together, "συγγίνομαι"]]
+    - ["with", 22]
+    - ["her,", 23]
+    - ["and", 24]
+    - ["was watching", [25, watch, "τηρέω"]]
+    - ["season", 26]
+    - ["of deceiving", [27, infinitive], [28, deceive, "ἀπατάω"]]
+    - ["her", 29]
+    - ["from", 30]
+    - ["which", 31]
+    - ["day", 32]
+    - ["he/she/it saw", 33]
+    - ["her/it.", 34]
+# Judith 15
+- word: "jdt.15.5#13"
+  sense: cut-to-pieces
+  why: "κόπτω of soldiers pursuing a routed army (ἐπέπεσον ἐπ’ αὐτοὺς καὶ ἔκοπτον αὐτούς ἕως Χωβά): they cut them down, not bewail them."
+- word: "jdt.15.5#19"
+  sense: also
+  why: "ὡσαύτως δὲ καί: adverbial καί, \"likewise also\", not a second \"and\"."
+- word: "jdt.15.5#50"
+  helper: "with"
+  why: "πληγῇ μεγάλῃ is the means of ὑπερεκέρασαν: \"with great plague\", not \"to\"."
+- word: "jdt.15.7#16"
+  tag: "N-NPF"
+  why: "ἐπαύλεις is joined by καί to αἱ κῶμαι, the nominative subject of ἐκράτησαν."
+- word: "jdt.15.7#22"
+  subject: ""
+  why: "αἱ κῶμαι καὶ ἐπαύλεις is the stated subject of ἐκράτησαν; a \"they\" after it made the villages read as the object."
+- word: "jdt.15.7#25"
+  subject: "[there]"
+  why: "ἦν γὰρ πλῆθος πολύ: existential εἰμί with its noun after it; \"for was much multitude\" does not read."
+- word: "jdt.15.7#27"
+  tag: "N-NSN"
+  why: "πλῆθος is the subject of the existential ἦν, nominative."
+- word: "jdt.15.10#23"
+  helper: ""
+  why: "παρὰ τῷ παντοκράτορι κυρίῳ: κυρίῳ stands in apposition under the one παρά; a second helper \"to\" split it from \"the Almighty\"."
+- word: "jdt.15.11#24"
+  lemma: "κλίνη"
+  tag: "N-APF"
+  why: "τὰς κλίνας after τὰς, in a list of the tent's goods: the noun κλίνη \"bed\", not the participle of κλίνω."
+- word: "jdt.15.11#40"
+  english: "her/its"
+  why: "αὐτῆς after ἡμίονον: the nearest thing gave \"its mule\"; λαβοῦσα αὕτη names a woman, so the open form."
+- word: "jdt.15.11#45"
+  english: "her/its"
+  why: "αὐτῆς after ἁμάξας: the nearest thing gave \"its wagons\"; λαβοῦσα αὕτη names a woman, so the open form."
+- word: "jdt.15.12#15"
+  sense: chorus
+  why: "ἐποίησαν αὐτῇ χορὸν ἐξ αὐτῶν: a band made up out of the women, the chorus, not a dance."
+- word: "jdt.15.13#2"
+  after: "[themselves with]"
+  why: "ἐστεφανώσαντο τὴν ἐλαίαν, middle with the accusative of what is put on: they crowned themselves with the olive; \"crowned the olive\" said they crowned the tree."
+# Judith 16
+- word: "jdt.16.1#22"
+  tag: "V-PMM-2P"
+  why: "ἐπικαλεῖσθε joined by καί to the imperative ὑψοῦτε in a string of commands: the imperative."
+- word: "jdt.16.1#25"
+  english: "his/its"
+  why: "αὐτοῦ of the one praised (τῷ θεῷ μου, τῷ κυρίῳ, αὐτῷ); the nearest thing αἶνον gave \"its name\", so the open form."
+- word: "jdt.16.2#4"
+  after: "[is]"
+  why: "θεὸς συντρίβων πολέμους Κύριος is verbless; \"God crushing wars [the] lord\" does not read as a clause."
+- word: "jdt.16.3#11"
+  english: "his/its"
+  why: "αὐτοῦ of Ἀσσούρ, who comes with an army; the open form, not \"its\"."
+- word: "jdt.16.3#17"
+  tag: "N-APM"
+  why: "χειμάρρους is the accusative plural object of ἐνέφραξεν (τὸ πλῆθος αὐτῶν is the subject): \"stopped up torrents\"."
+- word: "jdt.16.7#9"
+  sense: ail
+  why: "τῶν πονούντων ἐν Ἰσραήλ: those in distress, intransitive \"ail\", not \"toil\"."
+- word: "jdt.16.9#2"
+  tag: "N-NSN"
+  why: "τὸ σανδάλιον αὐτῆς is the subject of ἥρπασεν (ὀφθαλμόν is the object); read as accusative it made a \"he/she/it\" snatch."
+- word: "jdt.16.9#9"
+  tag: "N-NSN"
+  why: "τὸ κάλλος αὐτῆς is the subject of ᾐχμαλώτισεν (ψυχήν is the object)."
+- word: "jdt.16.15#1"
+  tag: "N-NPN"
+  why: "ὄρη is the subject of σαλευθήσεται (a neuter plural with a singular verb), not an object of a \"he/she/it\"."
+- word: "jdt.16.16#2"
+  tag: "A-NSN"
+  after: "[is]"
+  why: "μικρὸν πᾶσα θυσία: verbless, μικρόν the predicate; \"[is]\" so it reads as a clause."
+- word: "jdt.16.16#9"
+  tag: "A-NSN-S"
+  after: "[is]"
+  why: "ἐλάχιστον πᾶν στέαρ: verbless, ἐλάχιστον the predicate of στέαρ, not its attribute."
+- word: "jdt.16.16#19"
+  after: "[is]"
+  why: "ὁ δὲ φοβούμενος τὸν κύριον μέγας: verbless, μέγας the predicate; \"[is]\" so it reads as a clause."
+- word: "jdt.16.17#9"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "Κύριος Παντοκράτωρ ἐκδικήσει αὐτούς: the future of ἐκδικέω with its subject and object, not the dative of ἐκδίκησις."
+- word: "jdt.16.19#22"
+  english: "his/its"
+  why: "αὐτοῦ of the bedchamber's owner (Ὀλοφέρνου earlier in the verse); the nearest thing gave \"its\", so the open form."
+- word: "jdt.16.19#27"
+  subject: "he/she/it"
+  why: "ἔδωκεν at the end of the clause after τὸ κωνώπιον ...: with no pronoun it read as if the gnat net gave."
+- word: "jdt.16.21#24"
+  subject: "he/she/it"
+  why: "ἐγένετο ... ἔνδοξος: personal, the predicate ἔνδοξος of the one named before (Ἰουδείθ), not the impersonal \"it came to be\"."
+- word: "jdt.16.23#18"
+  sense: let-go
+  why: "ἀφῆκεν τὴν ἅβραν αὐτῆς ἐλευθέραν: she released her maid free, not forgave her."
+- word: "jdt.16.24#17"
+  tag: "A-DPM"
+  why: "πᾶσι τοῖς ἔγγιστα: persons, those nearest of kin, masculine."
+- word: "jdt.16.24#18"
+  english: "the [ones]"
+  why: "τοῖς ἔγγιστα: the article with the adverb stands for persons, \"the [ones] nearest\", as τοῖς ἔγγιστα later in the verse."
+- word: "jdt.16.24#19"
+  english: "nearest"
+  why: "ἔγγιστα, the superlative adverb of ἐγγύς: \"nearest\", its own gloss."
+- word: "jdt.16.24#21"
+  helper: ""
+  why: "τοῦ ἀνδρὸς αὐτῆς is in apposition to Μανασσῆ: \"Manasse her man\", not \"of her man\"."
+# Judith 5
+- word: "jdt.5.1#25"
+  tag: "A-GSN"
+  why: "ὑψηλοῦ agrees with ὄρους (neuter), an adjective, not a genitive noun \"of high\"."
+- word: "jdt.5.3#9"
+  after: "[is]"
+  why: "τίς ὁ λαὸς οὗτος, a verbless question: \"what this people\" does not read."
+- word: "jdt.5.3#19"
+  after: "[are]"
+  why: "τίνες ἃς κατοικοῦσιν πόλεις, a verbless question: \"who which they reside cities\" does not read."
+- word: "jdt.5.3#31"
+  after: "[is]"
+  why: "ἐν τίνι τὸ κράτος αὐτῶν, a verbless question: \"in what their might\" does not read."
+- word: "jdt.5.5#35"
+  tag: "ADV"
+  sense: near
+  why: "πλησίον σοῦ οἰκοῦντος: the adverb \"near\" with the genitive, the people living near Olophernes, not ὁ πλησίον \"the neighbor\"."
+- word: "jdt.5.12#11"
+  helper: "with"
+  why: "πληγαῖς is the dative of the means of striking, \"with plagues\", not \"to plagues\"."
+- word: "jdt.5.14#9"
+  tag: "N-GSF"
+  why: "Καδὴς Βαρνή, joined by καί to τοῦ Σεινά, is a genitive of ὁδόν, the way of Seina and of Kades Barne; read as the subject of ἤγαγεν it named the place as the one leading."
+- word: "jdt.5.19#12"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ... ἐκεῖ: the adverb \"where\" (ἐκεῖ takes it up), not the relative \"which\"."
+- word: "jdt.5.19#18"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "τὴν Ἰερουσαλὴμ οὗ τὸ ἁγίασμα αὐτῶν: the adverb \"where\", not the relative \"of which\"."
+- word: "jdt.5.19#20"
+  after: "[is]"
+  why: "οὗ τὸ ἁγίασμα αὐτῶν is verbless: \"where their sanctuary\" does not read."
+- word: "jdt.5.19#28"
+  subject: "he/she/it"
+  why: "ὅτι ἦν ἔρημος: ἔρημος is of two endings, masculine or feminine, so it gives the verb no gender; the rule's \"he\" is not in the Greek."
+- word: "jdt.5.20#14"
+  tag: "V-PAI-3P"
+  why: "ἁμαρτάνουσιν, joined by καί to ἐστιν after εἰ, is the finite verb \"they sin\", not the dative participle."
+- word: "jdt.5.20#20"
+  sense: inspect
+  why: "ἐπισκεψόμεθα with ὅτι: to look into and find out, \"inspect\", not \"visit\"."
+- word: "jdt.5.20#21"
+  sense: that
+  why: "ὅτι after ἐπισκεψόμεθα gives what is found by looking, a content clause \"that\"."
+- verse: "jdt.5.22"
+  why: "The subject phrases cannot be moved whole by the rules: πᾶς ὁ λαὸς ὁ κυκλῶν τὴν σκηνὴν καὶ περιεστώς keeps περιεστώς with its noun, and οἱ κατοικοῦντες τὴν παραλίαν καὶ τὴν Μωάβ keeps its objects with the participle (the rules left \"said the coastal and Moab\", as if spoken to). Written by the same rules otherwise."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["as", 3]
+    - ["Achior", [5, name, "Ἀχιώρ"]]
+    - ["ceased", 4]
+    - ["speaking", 6]
+    - ["these", 9]
+    - ["words,", [7, absorbed], 8]
+    - ["and", 10]
+    - ["all", 12]
+    - ["the people", 13, 14]
+    - ["the [one] encircling", 15, [16, encircle, "κυκλόω"]]
+    - ["the tent", 17, 18]
+    - ["and", 19]
+    - ["having stood around", [20, stand-around, "περιΐστημι"]]
+    - ["murmured;", [11, murmur, "γογγύζω"]]
+    - ["and", 21]
+    - ["the nobles", 23, 24]
+    - ["of Olophernes", [25, name, "Ὀλοφέρνης"]]
+    - ["and", 26]
+    - ["all", 27]
+    - ["the [ones] residing", 28, 29]
+    - ["the coastal", 30, [31, coastal, "παράλιος"]]
+    - ["and", 32]
+    - ["Moab", [33, unrendered], [34, name, "Μωάβ"]]
+    - ["said", 22]
+    - ["to cut", [35, cut-up, "συγκόπτω"]]
+    - ["him", 36]
+    - ["up", {cont: 35}]
+# Judith 6
+- word: "jdt.6.2#34"
+  after: "[is]"
+  why: "τίς ὁ θεός, a verbless question: \"who God\" does not read."
+- word: "jdt.6.3#13"
+  sense: stand-up-to
+  why: "ὑποστήσονται with an object, τὸ κράτος τῶν ἵππων: to hold out against, \"stand up to\"."
+- word: "jdt.6.4#26"
+  tag: "N-NSN"
+  why: "τὸ ἴχνος τῶν ποδῶν αὐτῶν is the subject of ἀντιστήσεται (the middle takes no object here); read as its object the verse said \"he/she/it will not withstand the track\"."
+- word: "jdt.6.9#4"
+  helper: "in"
+  why: "τῇ καρδίᾳ σου is where the hoping is, \"in your heart\", not \"to your heart\"."
+- word: "jdt.6.9#7"
+  sense: that
+  why: "ὅτι after ἐλπίζεις gives what is hoped, a content clause \"that\"."
+- word: "jdt.6.10#14"
+  sense: seize
+  why: "συλλαβεῖν τὸν Ἀχιώρ: to lay hold of a man, \"seize\", not \"conceive\"."
+- word: "jdt.6.11#2"
+  sense: seize
+  why: "συνέλαβον αὐτόν: they laid hold of Achior, \"seize\", not \"conceive\"."
+- word: "jdt.6.13#10"
+  sense: let-go
+  why: "ἀφῆκαν ἐρριμμένον: they let him go, left lying, not \"forgave\"."
+- word: "jdt.6.15#1"
+  english: "who"
+  why: "οἳ takes up τοὺς ἄρχοντας, persons named in the verse (Ozias, Chabreis, Charmeis): \"who\" (rule 16a), not \"which\"."
+- verse: "jdt.6.21"
+  why: "ὅλην τὴν νύκτα ἐκείνην: the rules set ὅλην before βοήθειαν (also feminine accusative) as \"whole aid\"; it goes with νύκτα, \"that whole night\". Written by the same rules otherwise."
+  literal:
+    - ["And", 1]
+    - ["Ozias", 4]
+    - ["took", 2]
+    - ["him", 3]
+    - ["along", {cont: 2}]
+    - ["out of", 5]
+    - ["the assembly", 6, 7]
+    - ["into", 8]
+    - ["his", 10]
+    - ["house,", 9]
+    - ["and", 11]
+    - ["made", 12]
+    - ["drinking party", [13, drinking-party, "πότος"]]
+    - ["to the elders;", 14, [15, elder]]
+    - ["and", 16]
+    - ["they called upon", [17, call-upon, "ἐπικαλέω"]]
+    - ["God", [18, unrendered], 19]
+    - ["of Israel", 20]
+    - ["into", 21]
+    - ["aid", 22]
+    - ["that", 26]
+    - ["whole", 23]
+    - ["night.", [24, absorbed], 25]
+- verse: "jdt.15.1"
+  why: "οἱ ἐν τοῖς σκηνώμασιν ὄντες: the article's participle ὄντες stands after its prepositional phrase; the rules moved the article and phrase as the subject but left ὄντες after the verb (\"the [ones] in the tentings heard being\"). Written with the participle in its phrase; the rule should take a participle after article + phrase into the subject."
+  literal:
+    - ["And", 1]
+    - ["as", 2]
+    - ["the [ones] being", 4, 8]
+    - ["in", 5]
+    - ["the tentings", 6, [7, tenting, "σκήνωμα"]]
+    - ["heard,", 3]
+    - ["they were amazed", 9]
+    - ["upon", 10]
+    - ["the [thing] having come to be,", 11, 12]
+- word: "jdt.16.3#14"
+  tag: "N-NSN"
+  why: "τὸ πλῆθος αὐτῶν is the subject of ἐνέφραξεν; read as accusative it gave the verb a \"he/she/it\"."
+- word: "jdt.16.24#26"
+  english: "nearest"
+  why: "ἔγγιστα, the superlative adverb of ἐγγύς: \"nearest\", its own gloss."
+- word: "jdt.12.8#9"
+  sense: steer
+  why: "κατευθῦναι τὴν ὁδὸν αὐτῆς: transitive, with the way as object; \"go straight her way\" is the intransitive sense."
+# Judith 13
+- verse: "jdt.13.2"
+  why: "ἦν γὰρ περικεχυμένος αὐτῷ ὁ οἶνος: the wine is the subject of the periphrastic verb; the rules took the masculine participle as the verb's gender cue and gave \"he was poured around to him the wine\" (rule fault: a periphrastic participle's subject after it). Pinned with the subject moved before the verb, as the rules move it elsewhere."
+  literal:
+    - ["But", 2]
+    - ["Ioudeith", [3, name, "Ἰουδείθ"]]
+    - ["was reserved", [1, reserve, "ὑπολείπω"]]
+    - ["alone", [4, alone, "μόνος"]]
+    - ["in", 5]
+    - ["the tent,", 6, 7]
+    - ["and", 8]
+    - ["Olophernes", [9, name, "Ὀλοφέρνης"]]
+    - ["having fallen prostrate", [10, fall-prostrate, "προπίπτω"]]
+    - ["upon", 11]
+    - ["the bed", 12, 13]
+    - ["of himself;", 14]
+    - ["for", 16]
+    - ["the wine", 19, 20]
+    - ["was", 15]
+    - ["poured around", [17, pour-around, "περιχέω"]]
+    - ["to him.", 18]
+- word: "jdt.13.3#26"
+  english: "her/its"
+  why: "τὴν προσευχὴν αὐτῆς: the rules took ἡμέραν, a thing, and gave \"its\"; the open form."
+- word: "jdt.13.4#22"
+  english: "his/its"
+  why: "τὴν κλίνην αὐτοῦ: the rules took κοιτῶνι, a thing, and gave \"its\"; the open form."
+- word: "jdt.13.5#2"
+  after: "[is]"
+  why: "ὅτι νῦν καιρὸς ἀντιλαβέσθαι: a verbless clause; \"because now season to lay hold\" does not read."
+- word: "jdt.13.7#3"
+  helper: "to"
+  why: "ἐγγίσασα τῆς κλίνης: the genitive of the place approached, \"drawn near to the bed\"."
+- word: "jdt.13.7#6"
+  helper: ""
+  why: "ἐδράξατο τῆς κόμης: the genitive is the object grasped."
+- word: "jdt.13.7#13"
+  sense: make-strong
+  why: "Κραταίωσόν με: the active imperative with an object, \"make me strong\"."
+- word: "jdt.13.9#18"
+  tag: "A-ASN"
+  why: "μετ’ ὀλίγον: the accusative after μετά, \"after a little\" (time)."
+- word: "jdt.13.9#24"
+  english: "her/its"
+  why: "τῇ ἅβρᾳ αὐτῆς: the rules took στρωμνῆς, a thing, and gave \"its\"; the open form."
+- word: "jdt.13.11#16"
+  after: "[is]"
+  why: "μεθ’ ἡμῶν ὁ θεὸς ὁ θεὸς ἡμῶν: a verbless clause; \"with us God our God to make\" does not read."
+- word: "jdt.13.11#34"
+  sense: also
+  why: "καθὰ καὶ σήμερον: καί is adverbial, \"as also today\"."
+- word: "jdt.13.13#2"
+  sense: run-together
+  why: "συνέδραμον πάντες: they ran together to the gate, with no companion named."
+- word: "jdt.13.13#23"
+  sense: light
+  why: "ἅψαντες πῦρ: having lit a fire, not touched it."
+- word: "jdt.13.15#29"
+  english: "his/its"
+  why: "ταῖς μέθαις αὐτοῦ: the rules took κωνώπιον, a thing, and gave \"its\"; the open form."
+- word: "jdt.13.16#21"
+  english: "his/its"
+  why: "ἀπώλειαν αὐτοῦ: the rules took πρόσωπον, a thing, and gave \"its\"; the open form."
+- word: "jdt.13.16#25"
+  tag: "N-ASN"
+  why: "οὐκ ἐποίησεν ἁμάρτημα: the neuter after the verb is its object; the rules made it the subject, \"offense did not make\"."
+- word: "jdt.13.18#33"
+  sense: steer
+  why: "κατεύθυνέν σε: transitive, with an object; \"went straight you\" is the intransitive sense."
+- word: "jdt.13.20#30"
+  helper: ""
+  why: "ἐπεξῆλθες πτώματι ἡμῶν: the dative is what she went out against, \"went out against our downfall\"."
+- word: "jdt.15.9#3"
+  tag: "V-2AAI-3P"
+  why: "ὡς δὲ εἰσῆλθον πρὸς αὐτήν: the elders and senate of 15:8 went in, third plural (εὐλόγησαν ... πάντες follows)."
+# Judith 5 (review)
+- word: "jdt.5.8#25"
+  subject: "they"
+  why: "ἔφυγον after ἐξέβαλον αὐτούς: with no pronoun, \"and fled\" read as continuing the ones casting out; the pronoun of the ending is put back."
+- verse: "jdt.13.12"
+  why: "οἱ ἄνδρες τῆς πόλεως αὐτῆς τὴν φωνὴν αὐτῆς: the genitive is the men's, moving with them as the subject; the rules left it after ἤκουσαν as its genitive object, \"the men heard her/its city her/its voice\" (rule fault: a verb taking a genitive with its subject's genitive and an accusative object after). Pinned with the subject phrase whole."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["as", 3]
+    - ["the men", 5, 6]
+    - ["of her/its", 9]
+    - ["city", [7, absorbed], 8]
+    - ["heard", 4]
+    - ["her/its", 12]
+    - ["voice,", [10, absorbed], 11]
+    - ["they were diligent", [13, be-diligent, "σπουδάζω"]]
+    - ["to go down", [14, infinitive], 15]
+    - ["upon", 16]
+    - ["the gate", 17, 18]
+    - ["of their", 21]
+    - ["city,", [19, absorbed], 20]
+    - ["and", 22]
+    - ["called together", 23]
+    - ["the elders", 24, [25, elder]]
+    - ["of the city.", 26, 27]
+- word: "jdt.13.16#24"
+  subject: "he/she/it"
+  why: "καὶ οὐκ ἐποίησεν ἁμάρτημα μετ’ ἐμοῦ: joined by καί to ἠπάτησεν, whose subject is τὸ πρόσωπόν μου; with no pronoun the English made the face the doer. The open pronoun."
+# Judith 8
+- word: "jdt.8.1#7"
+  tag: "N-NSF"
+  why: "Ἰουδεὶθ θυγάτηρ Μεραρεί: the name is the subject of ἤκουσεν, with θυγάτηρ in apposition, not a genitive of ἡμέραις (\"heard in those days of Ioudeith\" made the daughter of Merarei a second person)."
+- word: "jdt.8.2#5"
+  after: "[was]"
+  why: "καὶ ὁ ἀνὴρ αὐτῆς Μανασσῆς τῆς φυλῆς αὐτῆς: a verbless clause, \"And her man Manasses of her tribe\" does not read as a sentence."
+- word: "jdt.8.3#7"
+  tag: "N-ASN"
+  why: "ἐπὶ τοῦ δεσμεύοντος τὸ δράγμα: τὸ δράγμα is the participle's object, \"the [one] binding the sheaf\", not the subject of ἐπέστη (a sheaf does not stand over anyone)."
+- word: "jdt.8.3#20"
+  subject: "he/she/it"
+  why: "ἔπεσεν after ὁ καύσων ἦλθεν: without its pronoun the burning heat read as the one who fell and expired."
+- word: "jdt.8.3#30"
+  english: "his/its"
+  why: "ἐν Βαιτυλουὰ τῇ πόλει αὐτοῦ: the nearest noun is the place, which gave \"its city\"; the open form, as the Greek leaves it."
+- word: "jdt.8.3#33"
+  english: "him/it"
+  why: "ἔθαψαν αὐτόν: the rules took a thing nearest (\"buried it\"); the open form."
+- word: "jdt.8.7#30"
+  subject: "he/she/it"
+  why: "καὶ ἔμενεν ἐπ’ αὐτῶν after Μανασσῆς ... ὑπελείπετο: without its pronoun Manasses read as the one staying on the property."
+- word: "jdt.8.9#23"
+  tag: "N-NSF"
+  why: "καὶ ἤκουσεν πάντας τοὺς λόγους Ἰουδεὶθ οὓς ἐλάλησεν ... Ὀζείας: the name is the subject of ἤκουσεν, the words those Ozias spoke; as a genitive (\"the words of Ioudeith which Ozias spoke\") the verse said the words were hers."
+- word: "jdt.8.11#2"
+  tag: "V-2AAI-3P"
+  why: "ἦλθον πρὸς αὐτήν: the elders called in 8:10 come, third plural; nothing in the verse says \"I\"."
+- word: "jdt.8.11#11"
+  helper: ""
+  why: "Ἀκούσατε δή μου: μου is the object of ἀκούω, \"Hear me\" as at 8:32; past δή it took \"of\"."
+- word: "jdt.8.11#19"
+  after: "[is]"
+  why: "ὅτι οὐκ εὐθὴς ὁ λόγος ὑμῶν: a verbless clause, \"because not upright your word\" does not read."
+- word: "jdt.8.11#45"
+  tag: "V-2AAI-2P"
+  why: "καὶ εἴπατε ἐκδώσειν: in the list of what the elders did (ἐλαλήσατε, ἐστήσατε), \"you said\", not the imperative \"say\"."
+- word: "jdt.8.12#6"
+  english: "who"
+  why: "τίνες ἐστὲ ὑμεῖς οἵ: the relative takes up ὑμεῖς, persons: \"who\"."
+- word: "jdt.8.14#19"
+  sense: make
+  why: "ὃς ἐποίησεν τὰ πάντα ταῦτα: God's making of all things, a thing made (README, ποιέω)."
+- word: "jdt.8.16#16"
+  after: "[is]"
+  why: "ὅτι οὐχ ὡς ἄνθρωπος ὁ θεὸς ἀπειληθῆναι: a verbless clause, \"not as human God to be threatened\" does not read."
+- word: "jdt.8.18#3"
+  subject: "[there]"
+  why: "οὐκ ἀνέστη ... οὐδὲ ἔστιν ... οὔτε φυλὴ οὔτε πατριά ...: the subjects come after both verbs; \"he/she/it\" read as another subject beside them."
+- word: "jdt.8.18#9"
+  subject: "[there]"
+  why: "οὐδὲ ἔστιν ... οὔτε φυλή: existential, the subjects after it; \"he/she/it is\" read as another subject."
+- word: "jdt.8.18#34"
+  helper: ""
+  why: "ἐν ταῖς πρότερον ἡμέραις: ἐν governs the noun, \"in the former days\"; ἡμέρα's dative \"on\" doubled the preposition."
+- word: "jdt.8.20#4"
+  sense: other-god
+  why: "ἕτερον θεὸν οὐκ ἐπέγνωμεν πλὴν αὐτοῦ: a god other than the God of Israel, lowercase (data/AGENTS.md rule 9, O8)."
+- word: "jdt.8.20#11"
+  sense: that
+  why: "ἐλπίζομεν ὅτι οὐχ ὑπερόψεται: what is hoped, a content clause, \"that\"."
+- word: "jdt.8.21#14"
+  after: "[things]"
+  why: "τὰ ἅγια ἡμῶν: the adjective stands as a noun; \"our holy will be pillaged\" does not read."
+- word: "jdt.8.21#17"
+  subject: "he/she/it"
+  why: "καὶ ζητήσει after προνομευθήσεται τὰ ἅγια: without its pronoun the holy [things] read as the ones seeking."
+- word: "jdt.8.24#8"
+  sense: that
+  why: "ἐπιδειξώμεθα τοῖς ἀδελφοῖς ἡμῶν, ὅτι: what is shown, a content clause, \"that\"."
+- word: "jdt.8.24#17"
+  after: "[things]"
+  why: "καὶ τὰ ἅγια καὶ ὁ οἶκος: the adjective stands as a noun; \"the holy and the house\" does not read."
+- word: "jdt.8.25#13"
+  sense: also
+  why: "καθὰ καὶ τοὺς πατέρας ἡμῶν: adverbial καί, \"according as also our fathers\"."
+- word: "jdt.8.26#4"
+  sense: with
+  why: "ὅσα ἐποίησεν μετὰ Ἀβραάμ: μετά with the genitive (Ἀβραάμ shows no case), \"with Abraam\", not \"after\"."
+- word: "jdt.8.26#20"
+  helper: ""
+  why: "τῷ Ἰακὼβ ... ποιμαίνοντι: the participle agrees with Ἰακώβ, \"to Iakob ... tending\"; a second \"to\" made it another person."
+- word: "jdt.8.28#9"
+  helper: "with"
+  why: "ἀγαθῇ καρδίᾳ ἐλάλησας: a dative of manner, \"with good heart\", not \"to\"."
+- word: "jdt.8.32#12"
+  subject: ""
+  why: "πρᾶγμα ὃ ἀφίξεται: the relative is the subject, \"which will reach\"."
+- word: "jdt.8.33#22"
+  tag: "V-2AAI-2P"
+  why: "μεθ’ ἃς εἴπατε παραδώσειν: \"after which you said\", the elders' past oath, not the imperative \"say\"."
+- word: "jdt.8.35#13"
+  after: "[is]"
+  why: "καὶ Κύριος ὁ θεὸς ἔμπροσθέν σου: a verbless clause, \"and the lord God ahead of you\" does not read."
+- word: "jdt.8.36#9"
+  lemma: "διάταξις"
+  tag: "N-APF"
+  why: "ἐπὶ τὰς διατάξεις αὐτῶν: the noun after its article, \"upon their dispositions\", not the verb διατάσσω."
+- verse: "jdt.8.15"
+  why: "ἐν αἷς θέλει σκεπάσαι ἡμέραις: the relative's noun stands at the end of its clause; the rules gave it the dative \"with\" (\"to shelter with days\"), which read as an instrument. Written by the rules with ἡμέραις after its relative, and ἢ καί \"or also\"."
+  literal:
+    - ["Because", [1, because]]
+    - ["if", [2, if]]
+    - ["he/she/it does not wish", 3, 4]
+    - ["in", 5]
+    - ["the five", 6, 7]
+    - ["days", 8]
+    - ["to help", 9]
+    - ["us,", 10]
+    - ["he", 11]
+    - ["has", 12]
+    - ["the authority", 13, 14]
+    - ["in", 15]
+    - ["which", 16]
+    - ["days", 19]
+    - ["he/she/it wants", 17]
+    - ["to shelter,", [18, shelter, "σκεπάζω"]]
+    - ["or", 20]
+    - ["also", [21, also]]
+    - ["to exterminate", [22, exterminate, "ὀλεθρεύω"]]
+    - ["us", 23]
+    - ["before", 24]
+    - ["face", 25]
+    - ["of our", 28]
+    - ["enemies.", [26, absorbed], 27]
+- verse: "jdt.8.19"
+  why: "ὧν χάριν ἐδόθησαν ... οἱ πατέρες ἡμῶν: the postposed preposition χάριν goes before its genitive (as ἕνεκεν does by rule), and the subject before its passive verb, which the rules did not move past the fronted phrase (\"they were given ... our fathers\")."
+  literal:
+    - ["for sake of", [2, for-sake-of, "χάριν"]]
+    - ["which", 1]
+    - ["our", 11]
+    - ["fathers", [9, absorbed], 10]
+    - ["were given", 3]
+    - ["into", 4]
+    - ["sword", 5]
+    - ["and", 6]
+    - ["into", 7]
+    - ["prey,", [8, prey, "διαρπαγή"]]
+    - ["and", 12]
+    - ["fell", 13]
+    - ["great", 15]
+    - ["corpse", 14]
+    - ["in sight of", 16]
+    - ["our", 19]
+    - ["enemies.", [17, absorbed], 18]
+- verse: "jdt.8.30"
+  why: "ἠνάγκασαν ποιῆσαι ἡμᾶς καθά: ἡμᾶς is the object of ἠνάγκασαν, \"coerced us\", and ποιῆσαι with καθά is \"to do\"; the rules gave \"coerced to make us\", making us the thing made."
+  literal:
+    - ["Rather", 1]
+    - ["the people", 2, 3]
+    - ["was thirsty", [4, be-thirsty, "διψάω"]]
+    - ["exceedingly,", 5]
+    - ["and", 6]
+    - ["they coerced", [7, coerce, "ἀναγκάζω"]]
+    - ["us", 9]
+    - ["to do", [8, do]]
+    - ["according as", 10]
+    - ["we spoke", 11]
+    - ["to them,", 12]
+    - ["and", 13]
+    - ["to bring on", 14]
+    - ["upon", 15]
+    - ["us", 16]
+    - ["oath", 17]
+    - ["which", 18]
+    - ["we will not transgress.", 19, [20, transgress, "παραβαίνω"]]
+# Judith 9
+- word: "jdt.9.1#19"
+  subject: ""
+  why: "καὶ ἦν ἄρτι προσφερόμενον ... τὸ θυμίαμα: the incense is the subject, after the verb; \"it was\" added a second one."
+- word: "jdt.9.2#16"
+  english: "who"
+  why: "ἀλλογενῶν, οἵ: the relative takes up the aliens, persons: \"who\"."
+- word: "jdt.9.4#22"
+  sense: also
+  why: "οἳ καὶ ἐζήλωσαν: adverbial καί inside the relative clause, \"who also envied\"."
+- word: "jdt.9.4#44"
+  english: "to me"
+  why: "εἰσάκουσον ἐμοῦ τῆς χήρας: ἐμοῦ is the object, with τῆς χήρας in apposition, \"to me the widow\"; as a possessive (\"my widow\") the verse said something else."
+- word: "jdt.9.8#1"
+  after: "[is]"
+  why: "Κύριος ὄνομά σοι: present, the name God has; the rule took the time of ἐβουλεύσαντο later in the verse and gave \"[was]\"."
+- word: "jdt.9.8#25"
+  after: "[things]"
+  why: "βεβηλῶσαι τὰ ἅγιά σου: the adjective stands as a noun; \"to profane your holy\" does not read."
+- word: "jdt.9.8#38"
+  helper: "with"
+  why: "καταβαλεῖν σιδήρῳ κέρας: a dative of means, \"with iron\", not \"to iron\"."
+- word: "jdt.9.11#6"
+  after: "[is]"
+  why: "οὐ γὰρ ἐν πλήθει τὸ κράτος σου: a verbless clause, \"For not in multitude your might\" does not read."
+- word: "jdt.9.11#13"
+  before: "[ones]"
+  why: "ἐν ἰσχύουσιν: a participle standing as a noun, \"in [ones] having strength\"."
+- word: "jdt.9.4#23"
+  subject: ""
+  why: "οἳ καὶ ἐζήλωσαν: the relative is the subject, \"who also envied\"; \"they\" doubled it."
+- word: "jdt.9.4#45"
+  english: "the"
+  why: "ἐμοῦ τῆς χήρας: the article of the apposition, \"me the widow\"; the rules absorbed it as if before a possessive."
+- word: "jdt.9.13#29"
+  subject: ""
+  why: "οἳ κατὰ ... ἐβουλεύσαντο σκληρά: the relative is the subject, \"who ... planned\"; \"they\" doubled it."
+- word: "jdt.9.13#12"
+  english: "who"
+  why: "αὐτῶν, οἵ: the relative takes up the enemies, persons: \"who\"."
+- word: "jdt.9.14#2"
+  sense: make
+  why: "ποίησον ... ἐπίγνωσιν: knowledge brought about, a thing made, \"make recognition\"."
+- word: "jdt.9.14#25"
+  subject: "[there]"
+  why: "καὶ οὐκ ἔστιν ἄλλος ὑπερασπίζων: existential; \"he is not another\" read ἄλλος as a predicate of someone else."
+# Judith 1
+- word: "jdt.1.1#6"
+  english: "who"
+  why: "ὃς after Ναβουχοδονοσόρ, a person (ὃς ἐβασίλευσεν, a king); the comma between kept the rule from the name and gave \"which\"."
+- word: "jdt.1.1#19"
+  english: "who"
+  why: "ὃς after Ἀρφαξάδ, a person (ὃς ἐβασίλευσεν Μήδων, a king); the comma between kept the rule from the name and gave \"which\"."
+- word: "jdt.1.4#22"
+  english: "him/it"
+  why: "δυνατῶν αὐτοῦ, the mighty of the builder or of the city; the rule took the nearest noun, a thing, and said \"of it\": the open form."
+- word: "jdt.1.4#24"
+  lemma: "διάταξις"
+  tag: "N-APF"
+  why: "διατάξεις here is the noun, joined by καί to ἐξόδους under εἰς with its genitive τῶν πεζῶν, not the verb \"you will arrange\" (no second person in the verse)."
+- word: "jdt.1.4#27"
+  english: "his/its"
+  why: "τῶν πεζῶν αὐτοῦ, the footmen of the builder or of the city; the rule took the nearest thing and said \"its\": the open form."
+- word: "jdt.1.5#10"
+  sense: against
+  why: "ἐποίησεν πόλεμον ... πρὸς βασιλέα Ἀρφαξάδ: war made against a king; \"made war to\" does not say it."
+- word: "jdt.1.5#20"
+  helper: "in"
+  why: "τοῦτό ἐστιν τοῖς ὁρίοις Ῥαγαύ: a dative of place naming where the plain is; \"to the borders\" reads as motion."
+- word: "jdt.1.6#23"
+  helper: "in"
+  why: "καὶ πεδίῳ, a dative of place: in the plain; \"to plain\" reads as motion."
+- word: "jdt.1.6#24"
+  helper: ""
+  why: "Ἀριὼχ ὁ βασιλεὺς Ἐλυμαίων is a nominative (ὁ βασιλεύς), one more of those who met him, not a genitive of πεδίῳ: \"plain of Arioch\" made him the plain's owner."
+- word: "jdt.1.12#18"
+  english: "his/its"
+  why: "τῆς βασιλείας αὐτοῦ, the kingdom of the one swearing; the rule took θρόνου, a thing, and said \"its\": the open form."
+- word: "jdt.1.13#7"
+  sense: against
+  why: "παρετάξατο ... πρὸς Ἀρφαξὰδ βασιλέα: drawn up in battle order against a king, as πρός in 1:5."
+- word: "jdt.1.13#20"
+  english: "his/its"
+  why: "ἐν τῷ πολέμῳ αὐτοῦ: the war of the one made strong; the rule took the nearest thing and said \"its\": the open form."
+- word: "jdt.1.13#22"
+  sense: turn-over
+  why: "ἀνέστρεψεν πᾶσαν τὴν δύναμιν Ἀρφαξάδ, transitive with an army as object: overturned it, not \"came back\"."
+# Judith 2
+- word: "jdt.2.1#7"
+  helper: "on"
+  why: "δευτέρᾳ καὶ εἰκάδι τοῦ πρώτου μηνός, a dative date, the twenty-second of the month: \"on\", as the rule gives before τοῦ μηνός."
+- word: "jdt.2.1#9"
+  helper: "on"
+  why: "εἰκάδι, the second half of the dative date δευτέρᾳ καὶ εἰκάδι: \"on\"."
+- word: "jdt.2.5#24"
+  sense: rely
+  why: "ἄνδρας πεποιθότας ἐν ἰσχύι αὐτῶν: the second perfect of πείθω is to rely, trust, not \"having persuaded\"."
+- word: "jdt.2.8#15"
+  helper: "with"
+  why: "ποταμὸς ... τοῖς νεκροῖς αὐτῶν πληρωθήσεται: the dative is what the river will be filled with; \"to their dead\" says otherwise."
+- word: "jdt.2.13#7"
+  sense: certain
+  why: "ἕν τι τῶν ῥημάτων, one certain of the words; τι as \"one\" after ἕν said \"one one\"."
+- word: "jdt.2.13#21"
+  sense: lengthen
+  why: "οὐ μακρυνεῖς τοῦ ποιῆσαι αὐτά: not to be long, draw out the time, in doing them; \"go far\" reads as distance."
+- word: "jdt.2.16#8"
+  sense: range
+  why: "πολέμου πλῆθος συντάσσεται: a multitude ranged for war, the battle order; \"is directed\" is συντάσσω's commanding."
+- word: "jdt.2.21#17"
+  tag: "ADV"
+  sense: near
+  why: "πλησίον τοῦ ὄρους, the adverb with a genitive, near the mountain, not the noun \"neighbor\"."
+- word: "jdt.2.21#18"
+  helper: ""
+  why: "τοῦ ὄρους is governed by πλησίον \"near\"; \"near of the mountain\" does not read."
+- word: "jdt.2.21#25"
+  helper: ""
+  why: "τῆς ἄνω Κιλικίας, one phrase, the upper Kilikia; \"of the above of Kilikia\" split it in two."
+- word: "jdt.2.28#6"
+  english: "his/its"
+  why: "φόβος καὶ τρόμος αὐτοῦ, the fear of the one marching; the rule took τρόμος, a thing, and said \"its\": the open form."
+- word: "jdt.2.28#36"
+  subject: ""
+  why: "οἱ κατοικοῦντες ἐν Ἀζώτῳ καὶ Ἀσκάλωνι is the stated subject of ἐφοβήθησαν; \"they\" doubled it."
+# Judith 3
+- word: "jdt.3.1#6"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς, a dative of manner: angels sent with peaceable words."
+- word: "jdt.3.3#30"
+  subject: ""
+  why: "καθ’ ὃ ἂν ἀρέσκῃ σοι: the relative ὃ is the subject of ἀρέσκῃ; \"he/she/it\" added a second."
+- word: "jdt.3.8#30"
+  tag: "N-NPN"
+  why: "πάντα τὰ ἔθνη is the subject of λατρεύωσι, joined by καί to πᾶσαι αἱ γλῶσσαι; read as accusative it said \"they may serve all the nations\"."
+- word: "jdt.3.8#42"
+  sense: for
+  why: "ἐπικαλέσωνται αὐτὸν εἰς θεόν, εἰς of what one is taken for: call on him for god."
+- word: "jdt.3.8#43"
+  sense: other-god
+  why: "θεόν of Nabouchodonosor called upon as a god, not the God of Israel (#86, O8)."
+- word: "jdt.3.9#6"
+  tag: "ADV"
+  sense: near
+  why: "πλησίον τῆς Δωταίας, the adverb with a genitive, near Dotaia; read as the noun it became the subject: \"neighbor of Dotaia came\"."
+- word: "jdt.3.9#7"
+  helper: ""
+  why: "τῆς Δωταίας is governed by πλησίον \"near\"."
+- word: "jdt.3.10#7"
+  helper: ""
+  why: "Σκυθῶν πόλεως, one place, the city of the Skythai, joined to Γαιβαί under ἀνὰ μέσον; with both helpers it read \"and of Skythai of city\"."
+- word: "jdt.3.10#8"
+  helper: ""
+  why: "πόλεως is governed by ἀνὰ μέσον with Γαιβαί, \"between Gaibai and Skythai city\"."
+- word: "jdt.3.10#22"
+  english: "his/its"
+  why: "τῆς δυνάμεως αὐτοῦ, the power of the one encamped; the rule took a thing and said \"its\": the open form."
+# Judith 14
+- word: "jdt.14.1#8"
+  helper: ""
+  why: "Ἀκούσατε δή μου: the genitive is the one heard, \"hear me\"."
+- word: "jdt.14.2#4"
+  sense: ever
+  why: "ἡνίκα ἐάν: indefinite \"when ever\" (as Deuteronomy 25:19)."
+- verse: "jdt.14.4"
+  why: "ἐπακολουθήσαντες ὑμεῖς καὶ πάντες οἱ κατοικοῦντες πᾶν ὅριον Ἰσραήλ: πᾶν ὅριον is the object of κατοικοῦντες; the rules moved the participle after the subject and before it, \"having followed after every border of Israel\", which says they followed a border (rule fault: a fronted participle's subject phrase holding another participle's object). Pinned with the participle after the whole subject."
+  literal:
+    - ["And", 1]
+    - ["you", 3]
+    - ["and", 4]
+    - ["all", 5]
+    - ["the [ones] residing", 6, 7]
+    - ["every", [8, every]]
+    - ["border", [9, border, "ὅριον"]]
+    - ["of Israel", 10]
+    - ["having followed after", [2, follow-after, "ἐπακολουθέω"]]
+    - ["lay", [11, lay-low, "καταστρώννυμι"]]
+    - ["them", 12]
+    - ["low", {cont: 11}]
+    - ["in", 13]
+    - ["their", 16]
+    - ["ways.", [14, absorbed], 15]
+- word: "jdt.14.6#8"
+  tag: "N-GSM"
+  why: "ἐκ τοῦ οἴκου Ὀζεία: the genitive of the house's owner (Swete's -α genitive), not a vocative."
+- word: "jdt.14.6#33"
+  english: "his/its"
+  why: "τὸ πνεῦμα αὐτοῦ: the rules took a thing nearest and gave \"its\"; the open form."
+- word: "jdt.14.7#3"
+  tag: "V-2AAI-3P"
+  why: "ὡς δὲ ἀνέλαβον αὐτόν: third plural, they took him up; the one who falls at her feet is the one taken up."
+- word: "jdt.14.8#21"
+  subject: "she"
+  why: "ὅσα ἦν πεποιηκυῖα: the feminine participle gives the periphrastic verb its subject; the rules gave none, \"as many as was having done\"."
+- word: "jdt.14.10#11"
+  subject: ""
+  why: "ἰδὼν δὲ Ἀχιὼρ ... ἐπίστευσεν: Achior, stated with the participle, is the verb's subject; no second pronoun."
+- word: "jdt.14.15#12"
+  english: "him/it"
+  why: "εὗρεν αὐτόν: the rules took κοιτῶνα, a thing, and gave \"it\"; the open form."
+- word: "jdt.14.15#24"
+  english: "him/it"
+  why: "ἀπ’ αὐτοῦ: the rules took a thing and gave \"it\"; the open form."
+- word: "jdt.14.18#18"
+  after: "[is]"
+  why: "ἰδοὺ Ὀλοφέρνης χαμαί: a verbless clause; \"behold Olophernes groundward\" does not read."
+- verse: "jdt.14.19"
+  why: "οἱ ἄρχοντες τῆς δυνάμεως Ἀσσούρ: the name is the genitive of δυνάμεως, in the subject phrase; the rules left it after the moved subject as the genitive of τὰ ῥήματα, \"the utterances of Assour\" (rule fault: an indeclinable genitive name at the end of a moved subject). Pinned with the name in its phrase."
+  literal:
+    - ["But", 2]
+    - ["as", 1]
+    - ["the rulers", 6, 7]
+    - ["of the power", 8, 9]
+    - ["of Assour", [10, name, "Ἀσσούρ"]]
+    - ["heard", 3]
+    - ["the utterances,", 4, 5]
+    - ["their", 13]
+    - ["tunics", [11, absorbed], 12]
+    - ["they tore apart,", [14, tear-apart, "διαρρήγνυμι"]]
+    - ["and", 15]
+    - ["their", 17]
+    - ["soul", [18, absorbed], 19]
+    - ["was troubled", 16]
+    - ["exceedingly,", 20]
+    - ["and", 21]
+    - ["their", 23]
+    - ["outcry", 24]
+    - ["and", 25]
+    - ["great", 27]
+    - ["cry", [26, cry, "βοή"]]
+    - ["came to be", 22]
+    - ["exceedingly", 28]
+    - ["in [the] midst", 29, [30, midst]]
+    - ["of the encampment.", 31, 32]
+# Judith 1-3 pins
+- verse: "jdt.1.11"
+  why: "πάντες οἱ κατοικοῦντες πᾶσαν τὴν γῆν is the subject with its participle's object; the rules left πᾶσαν τὴν γῆν after the verb as a second object (\"slighted all the earth the utterance\", rule fault: an articular participle subject after an active verb keeps its own accusative when another accusative follows). αὐτόν is Nabouchodonosor or his utterance's speaker, open \"him/it\" (the rule took πόλεμον, \"it\"). ἀνέστρεψαν τοὺς ἀγγέλους, transitive of persons: \"turned back\"."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the [ones] residing", 4, 5]
+    - ["all", 6]
+    - ["the earth", 7, 8]
+    - ["slighted", [2, slight, "φαυλίζω"]]
+    - ["the utterance", 9, 10]
+    - ["of Nabouchodonosor", [11, name, "Ναβουχοδονοσόρ"]]
+    - ["king", 12]
+    - ["of Assyrioi", [13, name, "Ἀσσύριος"]]
+    - ["and", 14]
+    - ["did not come together", 15, 16]
+    - ["to him", 17]
+    - ["for", [18, for]]
+    - ["the war,", 19, 20]
+    - ["because", [21, because]]
+    - ["they did not fear", 22, 23]
+    - ["him/it", 24]
+    - ["rather", 25]
+    - ["he/she/it was", 26]
+    - ["in front of", 27]
+    - ["them", 28]
+    - ["as", 29]
+    - ["equal", [31, equal, "ἴσος"]]
+    - ["man,", 30]
+    - ["and", 32]
+    - ["they turned back", [33, turn-back, "ἀναστρέφω"]]
+    - ["his", 36]
+    - ["angels", [34, absorbed], 35]
+    - ["empty", 37]
+    - ["in", 38]
+    - ["dishonor", 39]
+    - ["before", 40]
+    - ["their", 42]
+    - ["face.", 41]
+- verse: "jdt.2.15"
+  why: "ἱππεῖς τοξότας μυρίους δισχιλίους: one count, twelve thousand mounted archers; the rules moved μυρίους alone before τοξότας (\"horsemen ten thousand archers two thousand\", two counts). The compound numeral goes whole before its nouns, as the rules do for one noun (rule fault: a compound numeral after two nouns in apposition)."
+  literal:
+    - ["and", 1]
+    - ["he/she/it numbered", [2, number, "ἀριθμέω"]]
+    - ["choice", 3]
+    - ["men", 4]
+    - ["into", 5]
+    - ["array,", [6, array, "παράταξις"]]
+    - ["inasmuch as", 7]
+    - ["his", 12]
+    - ["lord", [10, absorbed], 11]
+    - ["ordered", 8]
+    - ["to him,", 9]
+    - ["into", 13]
+    - ["myriads", 14]
+    - ["twelve", [15, teen-phrase], [16, teen]]
+    - ["and", 17]
+    - ["ten thousand", 20]
+    - ["two thousand", [21, two-thousand, "δισχίλιοι"]]
+    - ["horsemen", 18]
+    - ["archers,", [19, archer, "τοξότης"]]
+- verse: "jdt.2.20"
+  why: "πολὺς ὁ ἐπίμικτος ... συνεξῆλθον: the clause has its verb, a plural for the collective; the rules took the clause as verbless and supplied \"[is]\" (\"much [is] the mixed company ... went out\", rule fault: a collective subject with a plural verb after a comparison is not seen as the verb's)."
+  literal:
+    - ["And", 1]
+    - ["much", 2]
+    - ["the mixed company", 3, [4, mixed-company, "ἐπίμικτος"]]
+    - ["as", 5]
+    - ["locust", [6, locust, "ἀκρίς"]]
+    - ["went out with", [7, go-out-with, "συνεξέρχομαι"]]
+    - ["them,", 8]
+    - ["and", 9]
+    - ["as", 10]
+    - ["the sand", 11, 12]
+    - ["of the earth,", 13, 14]
+    - ["for", 16]
+    - ["[there]"]
+    - ["was not", 15, 17]
+    - ["number", 18]
+    - ["from", 19]
+    - ["their", 21]
+    - ["multitude.", 20]
+- verse: "jdt.2.23"
+  why: "υἱοὺς πάντας Ῥασσείς, all the sons of Rhasseis; πρὸς νότον τῆς Χαλδαίων, a feminine article with no noun of its own before a masculine plural genitive, the land of the Chaldaioi, with \"[land]\" supplied: the rules gave \"to south of the of Chaldaioi\" and an article-disagrees error."
+  literal:
+    - ["And", 1]
+    - ["he/she/it broke through", [2, break-through, "διακόπτω"]]
+    - ["Phoud", [3, unrendered], [4, name, "Φούδ"]]
+    - ["and", 5]
+    - ["Loud,", [6, name, "Λούδ"]]
+    - ["and", 7]
+    - ["they pillaged", [8, pillage, "προνομεύω"]]
+    - ["all", 10]
+    - ["sons", 9]
+    - ["of Rhasseis", [11, name, "Ῥασσείς"]]
+    - ["and", 12]
+    - ["sons", 13]
+    - ["of Ismael", [14, name, "Ἰσμαήλ"]]
+    - ["the [ones] according to", 15, 16]
+    - ["face", 17]
+    - ["of the wilderness", 18, 19]
+    - ["to", [20, to]]
+    - ["south", 21]
+    - ["of the [land]", 22]
+    - ["of Chaldaioi.", [23, name, "Χαλδαῖος"]]
+- verse: "jdt.3.7"
+  why: "αὐτοὶ καὶ πᾶσα ἡ περίχωρος αὐτῶν, the subject in two members after the verb and its object pronoun; the rules moved only part of it (\"they and all received him their surrounding region\", rule fault: a subject of members joined by καί after a verb's object pronoun moves whole)."
+  literal:
+    - ["and", 1]
+    - ["they", 4]
+    - ["and", 5]
+    - ["all", 6]
+    - ["their", 9]
+    - ["surrounding region", [7, absorbed], 8]
+    - ["received", 2]
+    - ["him", 3]
+    - ["with", 10]
+    - ["crowns", [11, crown, "στέφανος"]]
+    - ["and", 12]
+    - ["dances", 13]
+    - ["and", 14]
+    - ["drums.", [15, drum, "τύμπανον"]]

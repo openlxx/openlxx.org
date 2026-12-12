@@ -268,6 +268,13 @@
       gloss: ["Damasek"]
       why: "(LXX, supplied.) Swete's Δαμάσεκ (3 Kingdoms 11:24), an indeclinable form of the name beside the declined Δαμασκός: a different form of the name, so its own lemma (#197). Greek Δαμάσεκ, transliterated by the #182 scheme: Damasek."
 
+- lemma: "Δαμασκηνή"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Damaskene"]
+      why: "Greek Δαμασκηνή (Judith 1:12), transliterated by the #182 scheme: Damaskene; the region named from Δαμασκός, its own lemma as a different form. A place in the Greek: τὰ ὅρια τῆς Κιλικίας καὶ Δαμασκηνῆς καὶ Συρίας (Judith 1:12)."
+
 - lemma: "Δαμασκός"
   senses:
     - sense: name
@@ -1304,6 +1311,9 @@
       intransitive: true
       gloss: ["subsist", "subsisted", "subsists", "subsisting"]
       why: "(LXX, supplied.) Middle, to lead one's life, live in a manner: οἱ ὑπὸ φρύγανα ἄγρια διῃτῶντο (Job 30:7), outcasts living under wild brush. \"Subsist\" because ζάω has \"live\", βιόω \"live out\" and κατοικέω \"reside\"."
+    - sense: arbitrate
+      gloss: ["arbitrate", "arbitrated", "arbitrates", "arbitrating"]
+      why: "(LXX sense, supplied.) The active, to act as arbiter, decide a dispute; the passive, to be brought to terms by arbitration: Judith 8:16 οὐδ’ ὡς υἱὸς ἀνθρώπου διαιτηθῆναι, beside ἀπειληθῆναι \"to be threatened\", of God, who is not pressed into terms. From δίαιτα, an arbitration as well as a way of life."
 
 - lemma: "διακαθιζάνω"
   senses:
@@ -1326,6 +1336,21 @@
       verb: ["bend over", "bent over", "bent over"]
       gloss: ["bend over", "bent over", "bends over", "bending over"]
       why: "(LXX, supplied.) To bend across, stretch oneself over: Elisha on the dead boy, καὶ διέκαμψεν ἐπ’ αὐτόν (4 Kingdoms 4:34). \"Bend over\" keeps κάμπτω \"bend\" and sets it apart from συγκάμπτω \"bend together\"."
+
+- lemma: "διακαρτερέω"
+  senses:
+    - sense: hold-out
+      intransitive: true
+      verb: ["hold out", "held out", "held out"]
+      gloss: ["hold out", "held out", "holds out", "holding out"]
+      why: "(LXX, supplied.) To hold out to the end (διά + καρτερέω): διακαρτερήσωμεν ἔτι πέντε ἡμέρας (Judith 7:30), a city under siege waiting five more days. The same English as καρτερέω \"hold out\", the simple verb it strengthens; the two do not meet in one verse."
+
+- lemma: "διακατέχω"
+  senses:
+    - sense: occupy
+      verb: ["occupy", "occupied", "occupied"]
+      gloss: ["occupy", "occupied", "occupies", "occupying"]
+      why: "(LXX, supplied.) To hold (κατέχω) through (διά), keep in one's possession: διακατασχεῖν τὰς ἀναβάσεις τῆς ὀρινῆς, to hold the ascents of the hill country against an enemy (Judith 4:7). \"Occupy\" because κατέχω has \"hold fast\" and κρατέω \"hold\"; ναίω shares \"occupy\" (allowed, #86 O1)."
 
 - lemma: "διάκενος"
   senses:
@@ -1388,6 +1413,13 @@
       gloss: ["hear out", "heard out", "hears out", "hearing out"]
       why: "To hear through to the end, give a full hearing, as a judge does (Deuteronomy 1:16 Διακούετε ἀνὰ μέσον τῶν ἀδελφῶν ὑμῶν; Acts 23:35 Διακούσομαί σου, Felix to Paul). \"Hear out\" keeps it apart from ἀκούω \"hear\" and εἰσακούω \"hearken\"."
 
+- lemma: "διακρατέω"
+  senses:
+    - sense: hold-firm
+      verb: ["hold firm", "held firm", "held firm"]
+      gloss: ["hold firm", "held firm", "holds firm", "holding firm"]
+      why: "(LXX, supplied.) To hold (κρατέω) through (διά), keep a firm hold of: πᾶς ἀνὴρ σφενδονήτης διεκράτησαν τὴν ἀνάβασιν αὐτῶν (Judith 6:12), the slingers holding the way up against those climbing it. \"Hold firm\" because κρατέω has \"hold\" and κατέχω \"hold fast\"."
+
 - lemma: "διακρίνω"
   senses:
     - sense: judge-between
@@ -1418,6 +1450,12 @@
     - sense: peep
       gloss: ["peep", "peeped", "peeps", "peeping"]
       why: "(LXX, supplied.) To stoop and look through: Μελχόλ ... διέκυπτεν διὰ τῆς θυρίδος (2 Kingdoms 6:16). \"Peep\" because παρακύπτω has \"peer\"."
+
+- lemma: "διακωλύω"
+  senses:
+    - sense: prevent
+      gloss: ["prevent", "prevented", "prevents", "preventing"]
+      why: "(LXX, supplied.) To hinder (κωλύω) thoroughly, stop someone from going on: ἦν εὐχερῶς διακωλῦσαι αὐτοὺς προσβαίνοντας (Judith 4:7). \"Prevent\" because κωλύω has \"keep back\" and ἐμποδίζω \"hinder\"."
 
 - lemma: "διαλαμβάνω"
   senses:
@@ -1457,6 +1495,13 @@
     - sense: white-flecked
       gloss: ["white-flecked"]
       why: "(LXX, supplied.) Marked through with white, flecked with white (Genesis 30:33-35, 39-40; 31:10-12, Jacob's wage among Laban's flocks). A compound of λευκός \"white\"; \"white-flecked\" keeps it apart from ῥαντός \"speckled\" and ποικίλος \"many-colored\"."
+
+- lemma: "διαλιμπάνω"
+  senses:
+    - sense: leave-off
+      verb: ["leave off", "left off", "left off"]
+      gloss: ["leave off", "left off", "leaves off", "leaving off"]
+      why: "(LXX, supplied.) δια + λιμπάνω, a present of λείπω \"leave\": to leave off for a while, to cease, with a participle of what is not left off: τὰς δὲ νύκτας οὐ διελίμπανεν θρηνοῦσα (Tobit 10:7)."
 
 - lemma: "διαλλάσσω"
   senses:
@@ -1872,6 +1917,13 @@
       gloss: ["convulse", "convulsed", "convulses", "convulsing"]
       why: "To shake through and through: πολύ μου τὰ ὀστᾶ διέσεισεν (Job 4:14); Luke 3:14 μηδένα διασείσητε, \"extort\", a later sense. Convulse, because shake belongs to σαλεύω and quake to σείω."
 
+- lemma: "διασκάπτω"
+  senses:
+    - sense: dig-apart
+      verb: ["dig apart", "dug apart", "dug apart"]
+      gloss: ["dig apart", "dug apart", "digs apart", "digging apart"]
+      why: "(LXX, supplied.) σκάπτω 'dig' with διά 'through, apart': to dig a thing to pieces, of cities pulled down, διέσκαψε πάσας τὰς πόλεις τὰς ὑψηλάς (Judith 2:24). 'Dig apart' because κατασκάπτω is 'dig down' and διορύσσω 'dig through'."
+
 - lemma: "διασκεδάζω"
   senses:
     - sense: break-up
@@ -2137,6 +2189,9 @@
       verb: ["pass time", "passed time", "passed time"]
       gloss: ["pass time", "passed time", "passes time", "passing time"]
       why: "(LXX, supplied.) To wear away time, stay on somewhere (Leviticus 14:8, the cleansed leper διατρίψει ἔξω τοῦ οἴκου αὐτοῦ ἑπτὰ ἡμέρας; John 3:22; Acts 14:3). \"Pass time\" because \"spend time\" is καταγίνομαι's."
+    - sense: rub
+      gloss: ["rub", "rubbed", "rubs", "rubbing"]
+      why: "The verb's first sense, to rub hard, wear by rubbing: of eyes stung by the gall, διέτριψε τοὺς ὀφθαλμοὺς αὐτοῦ (Tobit 11:12), and with no object, δηχθεὶς διατρίψει (11:8)."
 
 - lemma: "διατυπόω"
   senses:
@@ -2399,6 +2454,10 @@
       verb: ["arouse", "aroused", "aroused"]
       gloss: ["arouse", "aroused", "arouses", "arousing"]
       why: "To rouse thoroughly, wake up (διά + ἐγείρω): διεγερθεὶς Μαρδοχαῖος (Esther A:11), roused from his dream; Mark 4:39; 2 Peter 1:13. \"Arouse\" because ἐγείρω has \"wake\" and ἐκκινέω \"rouse\"."
+    - sense: raise-up
+      verb: ["raise up", "raised up", "raised up"]
+      gloss: ["raise up", "raised up", "raises up", "raising up"]
+      why: "Of a thing made to rise, not woken: πύλας διεγειρομένας εἰς ὕψος πηχῶν ἑβδομήκοντα (Judith 1:4), gates raised up to a height of seventy cubits. 'Raise up', shared with ἐξανίστημι (#86, O1); they do not meet in one verse."
 
 - lemma: "διεκβάλλω"
   senses:
@@ -2577,6 +2636,10 @@
       verb: ["put apart", "put apart", "put apart"]
       gloss: ["put apart", "puts apart", "putting apart"]
       why: "(LXX sense.) Transitive, of things: to set apart into portions; the prophet's shaved hair, λήμψῃ ζυγὸν σταθμίων καὶ διαστήσεις αὐτούς (Ezekiel 5:1). \"Set at odds\" is for people; \"put apart\" because διαιρέω has \"divide\", διαστέλλω \"part\" and ἀφορίζω \"set apart\". Chosen in the form row."
+    - sense: decide
+      verb: ["decide", "decided", "decided"]
+      gloss: ["decide", "decided", "decides", "deciding"]
+      why: "Transitive aorist: to set apart and so settle, decide a matter: ἕως ἂν διαστήσῃς τὰ πρὸς ἐμέ (Tobit ℵ 7:11), until you decide the matters concerning me. It shares \"decide\" with another lemma; the alignment shows which."
 
 - lemma: "δικάζω"
   senses:
@@ -2709,6 +2772,12 @@
       gloss: ["control", "controlled", "controls", "controlling"]
       why: "(LXX, supplied.) To manage a household (διά + οἰκέω), and so to administer, govern: Ναβουχοδονοσὸρ βασιλεὺς διοικῶν πόλεις καὶ χώρας (Old Greek, Daniel 3:1). \"Control\" because οἰκονομέω has \"administer\", χειρίζω \"manage\" and others \"govern\" and \"direct\"; its noun διοικητής is \"administrator\". Put to the owner and confirmed (2026-12-07, #86, O57): \"control\" was chosen only to keep one English word per Greek word."
 
+- lemma: "διοίκησις"
+  senses:
+    - sense: administration
+      gloss: ["administration", "administrations"]
+      why: "(LXX, supplied.) The managing of a household or realm (διά + οἰκέω), administration: ἐπὶ πᾶσαν τὴν διοίκησιν (Tobit 1:21). \"Administration\" matches διοικητής \"administrator\"."
+
 - lemma: "διοικητής"
   senses:
     - sense: administrator
@@ -2735,6 +2804,12 @@
       verb: ["perish utterly", "perished utterly", "perished utterly"]
       gloss: ["perish utterly", "perished utterly", "perishes utterly", "perishing utterly"]
       why: "The middle, to perish utterly, as ἀπόλλυμι's middle is \"perish\": διώλλυντο ἔντρομοι (Wisdom 17:10), the Egyptians in the darkness. \"Perish utterly\" keeps the διά, as the active sense keeps it in \"destroy thoroughly\"."
+
+- lemma: "διόπερ"
+  senses:
+    - sense: wherefore
+      gloss: ["wherefore"]
+      why: "διό with the intensive -περ, for which very reason: Judith 8:17 διόπερ ἀναμένοντες τὴν παρ’ αὐτοῦ σωτηρίαν; 1 Corinthians 8:13. It shares \"wherefore\" with διό, of which it is the stronger form."
 
 - lemma: "διοράω"
   senses:
@@ -3398,6 +3473,7 @@
 - lemma: "δύνω"
   senses:
     - sense: set
+      intransitive: true
       gloss: ["set", "sets", "setting"]
       why: "Of the sun, to go down, set (Genesis 28:11 ἔδυ γὰρ ὁ ἥλιος; Mark 1:32; Luke 4:40). Its noun δυσμή is \"setting\". (LXX form supplied.)"
     - sense: sink
@@ -3405,6 +3481,10 @@
       verb: ["sink", "sank", "sunk"]
       gloss: ["sink", "sank", "sunk", "sinks", "sinking"]
       why: "(LXX sense, supplied.) Of things in water, to go under, sink (Exodus 15:10 ἔδυσαν ὡσεὶ μόλιβος, \"they sank like lead\"); the same going down as the sun's setting."
+    - sense: put-on
+      verb: ["put on", "put on", "put on"]
+      gloss: ["put on", "puts on", "putting on"]
+      why: "(LXX sense, supplied.) To get into a garment, put it on: Judith 9:1 ὃν ἐδεδύκει σάκκον, the sackcloth which she had put on. The same going into as the sun's setting, used of clothing as its compound ἐνδύω \"put on\", whose gloss it shares."
 
 - lemma: "δύο"
   senses:
@@ -3485,6 +3565,12 @@
       verb: ["have hard labor", "had hard labor", "had hard labor"]
       gloss: ["have hard labor", "had hard labor", "has hard labor", "having hard labor"]
       why: "(LXX, supplied.) To be in hard labor, to give birth with difficulty (Genesis 35:16-17, Rachel bearing Benjamin; δυσ- \"ill\" + τόκος \"birth\")."
+
+- lemma: "Δύστρος"
+  senses:
+    - sense: name
+      gloss: ["Dystros"]
+      why: "Greek Δύστρος, a month's name: ἐν τῇ ἑβδόμῃ τοῦ Δύστρου (Tobit ℵ 2:12), transliterated by the #182 scheme: Dystros."
 
 - lemma: "δύσχρηστος"
   senses:
@@ -3604,3 +3690,10 @@
       owner: person
       gloss: ["gift", "gifts"]
       why: "Gift, offering (Matthew 5:23; Hebrews 11:4, Abel's gifts)."
+
+- lemma: "Δωταία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Dotaia"]
+      why: "Greek Δωταία (Judith 3:9), transliterated by the #182 scheme: Dotaia; Swete's form, not Δωθάειμ. A place in the Greek: πλησίον τῆς Δωταίας, ἥ ἐστιν ἀπέναντι τοῦ πρίονος (Judith 3:9)."
