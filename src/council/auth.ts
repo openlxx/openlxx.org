@@ -190,7 +190,12 @@ export const requireAdmin: express.RequestHandler[] = [
     if (res.locals.member?.role === "admin") {
       next();
     } else {
-      res.status(403).type("text/plain").send("Only council admins can open this page.\n");
+      res
+        .status(403)
+        .type("text/plain")
+        .send(
+          "Only council admins can open this page. Return to /review/ or sign in with an admin account.\n"
+        );
     }
   },
 ];

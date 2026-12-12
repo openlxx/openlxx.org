@@ -58,7 +58,18 @@ const Terms = () => (
   </section>
 );
 
-const NewPassword = () => (
+type JoinField = "name" | "password" | "cc0" | "terms";
+
+function joinInvalid(a: Extract<Account, { form: "join" }>): JoinField | null {
+  if (a.invalid) return a.invalid;
+  if (!a.error) return null;
+  if (/\bpassword\b/i.test(a.error)) return "password";
+  if (/\bCC0\b/i.test(a.error)) return "cc0";
+  if (/\bterms\b/i.test(a.error)) return "terms";
+  return "name";
+}
+
+const NewPassword = ({ invalid }: { invalid?: boolean }) => (
   <div className="field">
     <label htmlFor="password">Password</label>
     <p className="hint" id="password-hint">
@@ -71,7 +82,9 @@ const NewPassword = () => (
       autoComplete="new-password"
       required
       minLength={MIN_PASSWORD}
-      aria-describedby="password-hint"
+      aria-invalid={invalid || undefined}
+      aria-describedby={invalid ? "password-hint form-error" : "password-hint"}
+      autoFocus={invalid || undefined}
     />
   </div>
 );
@@ -102,7 +115,7 @@ function Form({ account: a }: { account: Account }) {
   switch (a.form) {
     case "sign-in":
       return (
-        <form method="post" className="account-form">
+        <form method="post" className="account-form" data-submit-guard="">
           <p className="lede">
             For council members. Everyone can read the review pages without signing in.
           </p>
@@ -140,9 +153,10 @@ function Form({ account: a }: { account: Account }) {
           </p>
         </form>
       );
-    case "join":
+    case "join": {
+      const bad = joinInvalid(a);
       return (
-        <form method="post" className="account-form">
+        <form method="post" className="account-form" data-submit-guard="">
           <p className="lede">
             {a.invitedBy ? `${a.invitedBy} invited you` : "You are invited"} to help write the
             readable English of the Greek Source Bible.
@@ -161,14 +175,25 @@ function Form({ account: a }: { account: Account }) {
               required
               maxLength={40}
               defaultValue={a.name}
-              aria-describedby="name-hint"
+              aria-invalid={bad === "name" || undefined}
+              aria-describedby={bad === "name" ? "name-hint form-error" : "name-hint"}
+              autoFocus={bad === "name" || undefined}
             />
           </div>
-          <NewPassword />
+          <NewPassword invalid={bad === "password"} />
           <ConfirmPassword error={a.confirmError} />
           <div className="field">
             <label className="check">
-              <input type="checkbox" name="cc0" value="yes" required defaultChecked={a.cc0} />{" "}
+              <input
+                type="checkbox"
+                name="cc0"
+                value="yes"
+                required
+                defaultChecked={a.cc0}
+                aria-invalid={bad === "cc0" || undefined}
+                aria-describedby={bad === "cc0" ? "form-error" : undefined}
+                autoFocus={bad === "cc0" || undefined}
+              />{" "}
               <span>
                 I dedicate my versions and comments to the public domain under CC0 1.0, and I
                 understand they are public, with my display name.
@@ -184,9 +209,9 @@ function Form({ account: a }: { account: Account }) {
                 value="yes"
                 required
                 defaultChecked={a.terms}
-                aria-invalid={a.invalid === "terms" || undefined}
-                aria-describedby={a.invalid === "terms" ? "form-error" : undefined}
-                autoFocus={a.invalid === "terms"}
+                aria-invalid={bad === "terms" || undefined}
+                aria-describedby={bad === "terms" ? "form-error" : undefined}
+                autoFocus={bad === "terms" || undefined}
               />{" "}
               <span>I agree to the council’s terms above.</span>
             </label>
@@ -197,12 +222,13 @@ function Form({ account: a }: { account: Account }) {
           </button>
         </form>
       );
+    }
     case "reset":
       return (
-        <form method="post" className="account-form">
+        <form method="post" className="account-form" data-submit-guard="">
           <p className="lede">For {a.name}. Saving it signs you out everywhere else.</p>
           <Csrf token={a.csrf} />
-          <NewPassword />
+          <NewPassword invalid={Boolean(a.error)} />
           <ConfirmPassword error={a.confirmError} />
           <Problem error={a.error} />
           <button type="submit" className="button primary">
@@ -212,7 +238,7 @@ function Form({ account: a }: { account: Account }) {
       );
     case "account":
       return (
-        <form method="post" action={SIGN_OUT} className="account-form">
+        <form method="post" action={SIGN_OUT} className="account-form" data-submit-guard="">
           <p className="lede">
             Signed in as <b>{a.name}</b>
             {a.admin ? ", an admin" : ""}.

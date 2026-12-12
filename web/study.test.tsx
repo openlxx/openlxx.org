@@ -133,7 +133,9 @@ describe("the study edition from the database", () => {
       ...study.items.slice(1),
     ];
     const html = renderToString(<App page={{ kind: "study", chapter: { ...study, items } }} />);
-    expect(html).toContain('<p class="en rd"><span class="seg">In the beginning</span> ');
+    expect(html).toContain(
+      '<p class="en rd"><span class="visually-hidden layer-label">Readable: </span><span class="seg">In the beginning</span> '
+    );
     expect(html).toContain('<span class="seg">the earth.</span> <!-- -->Amen.</p>');
     // The footnote's marker follows its word, its note below the readable English.
     expect(html).toContain(
@@ -142,7 +144,9 @@ describe("the study edition from the database", () => {
     expect(html).toContain('<ol class="footnotes rd" aria-label="Footnotes to verse 1">');
     expect(html).toContain('<span class="fn-words">God</span>: <!-- -->θεός</li>');
     // A plain-string readable verse prints as before.
-    expect(html).toContain(`<p class="en rd">${v2.readable}</p>`);
+    expect(html).toContain(
+      `<p class="en rd"><span class="visually-hidden layer-label">Readable: </span>${v2.readable}</p>`
+    );
   });
 
   it("marks the words other manuscripts read otherwise, from Swete's apparatus (#217)", async () => {
@@ -282,7 +286,9 @@ describe("the study edition from the database", () => {
     ]);
     const html = renderToString(<CompareWitnesses verse={v1} />);
     expect(html).toContain("Swete&#x27;s text");
-    expect(html).toContain('<td class="differs"><span lang="grc">Βηθλεεμ</span>');
+    expect(html).toContain(
+      '<td class="differs" data-label="A (Swete)"><span lang="grc">Βηθλεεμ</span>'
+    );
     expect(html).not.toContain("gathered yet");
   });
 

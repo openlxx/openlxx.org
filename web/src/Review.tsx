@@ -33,6 +33,19 @@ import { FootnoteList, FootnoteMark, FootnoteText, type ShownNote, shownNotes } 
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
 
+const DATE_SHORT = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
+const DATE_TIME = new Intl.DateTimeFormat("en-US", {
+  dateStyle: "long",
+  timeStyle: "short",
+  timeZone: "UTC",
+});
+
+/** "Nov 30, 2026" (shared with Attention.tsx and Members.tsx). */
+export const formatDate = (iso: string): string => DATE_SHORT.format(new Date(iso));
+
+/** "November 30, 2026 at 2:05 PM UTC". */
+export const formatDateTime = (iso: string): string => `${DATE_TIME.format(new Date(iso))} UTC`;
+
 /** "31 verses: 1 accepted, 12 in review, 18 without a version" */
 function tally(council: Council, verses: StudyVerse[]): string {
   const count = (k: Stage["kind"]) => verses.filter((v) => stage(council, v.ref).kind === k).length;
@@ -98,7 +111,10 @@ function ChapterPage({ review, verses }: { review: Review; verses: StudyVerse[] 
         )}
       </p>
       {council.you && (
-        <p className="notice needs-you">
+        <p
+          className="notice needs-you"
+          data-next-needs-you={needy[0] ? `#${needy[0].anchor}` : undefined}
+        >
           {needy.length === 0 ? (
             "Nothing in this chapter is waiting for your approval."
           ) : (
@@ -174,9 +190,12 @@ function VersePage({
   const threads = council.threads?.[verse.ref] ?? [];
   const [prev, next] = [verses[at - 1], verses[at + 1]];
   const shown = shownVersion(versions, council, true);
+  const openThreads = threads.filter((t) => !t.resolved).length;
+  const hasWrite = Boolean(council.csrf || shown || council.suggestion || council.precedents);
+  const defaultTab = hasWrite ? "write" : "threads";
   return (
     <>
-      <p className="subline">
+      <p className="subline" data-next-needs-you={council.next?.href}>
         Verse {at + 1} of {verses.length}
         {prev && (
           <>
@@ -202,6 +221,10 @@ function VersePage({
               <a href={council.next.href}>Next verse that needs you: {council.next.title}</a>
             </>
           )}
+        {" · "}
+        <a href={`${chapterHref(slug, chapter.label)}#${verse.anchor}`}>Read</a>
+        {" · "}
+        <a href={`${studyHref(slug, chapter.label)}#${verse.anchor}`}>Study</a>
       </p>
       <div className="title-row">
         <h1>{title}</h1>
@@ -217,7 +240,77 @@ function VersePage({
           label={backLabel}
         />
       </div>
-      <div className="detail">
+      {council.csrf && (
+        <details className="review-guide">
+          <summary>Review guide</summary>
+          <ul>
+            <li>
+              <b>Versions:</b> saving adds a new version and carries alignment over for words you
+              keep; earlier versions stay as they are.
+            </li>
+            <li>
+              <b>Footnotes:</b> select words and choose Add footnote, or write{" "}
+              <code>[the words](the footnote)</code>.
+            </li>
+            <li>
+              <b>AI suggestions:</b> replaces the editor text with an unsaved draft and marks the
+              version as started from an AI suggestion.
+            </li>
+            <li>
+              <b>Alignment:</b> pair Greek words with the English that renders them, or mark added
+              English as supplied. Every word on both sides needs a group before approval.
+            </li>
+            <li>
+              <b>Threads:</b> select words in any layer to start a thread on them, or open Start a
+              thread.
+            </li>
+            <li>
+              <b>Approvals:</b> a version is accepted when every active member approves it.
+            </li>
+            <li>
+              <b>Shortcuts:</b> press <kbd>p</kbd> for previous verse, <kbd>n</kbd> for next verse,
+              and <kbd>j</kbd> for the next verse that needs you.
+            </li>
+          </ul>
+        </details>
+      )}
+      <nav className="review-tabs" aria-label="Verse sections" data-review-tabs="">
+        {hasWrite && (
+          <button
+            type="button"
+            className="review-tab"
+            data-tab-target="write"
+            aria-pressed={defaultTab === "write" ? "true" : "false"}
+          >
+            Write &amp; Align
+          </button>
+        )}
+        <button
+          type="button"
+          className="review-tab"
+          data-tab-target="threads"
+          aria-pressed={defaultTab === "threads" ? "true" : "false"}
+        >
+          Threads ({openThreads})
+        </button>
+        <button
+          type="button"
+          className="review-tab"
+          data-tab-target="versions"
+          aria-pressed="false"
+        >
+          Versions ({versions.length})
+        </button>
+        <button
+          type="button"
+          className="review-tab"
+          data-tab-target="approvals"
+          aria-pressed="false"
+        >
+          Approvals
+        </button>
+      </nav>
+      <div className="detail" data-active-tab={defaultTab}>
         <Threads
           verse={verse}
           threads={threads}
@@ -297,14 +390,16 @@ function ThreadLink({
   threads,
   page,
   className,
+  announce = true,
   children,
 }: {
   threads: Thread[];
   page: string;
   className: string;
+  announce?: boolean;
   children: ReactNode;
 }) {
-  const many = threads.length > 1;
+  const many = announce && threads.length > 1;
   return (
     <a
       className={className}
@@ -326,14 +421,12 @@ function ThreadLink({
 function GreekWord({
   n,
   i,
-  anchor,
   threads,
   page,
   children,
 }: {
   n: number;
   i: number;
-  anchor: string;
   threads: Thread[];
   page: string;
   children: ReactNode;
@@ -345,7 +438,6 @@ function GreekWord({
       role="button"
       tabIndex={i === 0 ? 0 : -1}
       aria-expanded="false"
-      aria-controls={`${anchor}-details`}
       data-s={n}
       data-e={n}
       data-threads={on ? threads.map((t) => t.id).join(" ") : undefined}
@@ -353,7 +445,7 @@ function GreekWord({
     >
       {children}
       {on && (
-        <span className="visually-hidden">
+        <span className="visually-hidden" lang="en">
           {" "}
           ({threads.length === 1 ? "1 thread" : `${threads.length} threads`})
         </span>
@@ -408,27 +500,60 @@ function Marked({
   );
   return runs.map((r, i) => {
     const at = runs.slice(0, i).reduce((n, p) => n + p.units.length, 0);
-    const words = r.units.map((u, j) => (
-      <Fragment key={j}>
-        {j > 0 && " "}
-        <UnitText u={u} />
-        {notes
-          .filter((n) => n.last === at + j + 1)
-          .map((n) => (
-            <FootnoteMark key={n.id} note={n} />
+    if (!r.threads.length) {
+      return (
+        <span key={i}>
+          {i > 0 && " "}
+          {r.units.map((u, j) => (
+            <Fragment key={j}>
+              {j > 0 && " "}
+              <UnitText u={u} />
+              {notes
+                .filter((n) => n.last === at + j + 1)
+                .map((n) => (
+                  <FootnoteMark key={n.id} note={n} />
+                ))}
+            </Fragment>
           ))}
-      </Fragment>
-    ));
+        </span>
+      );
+    }
+    // Split threaded runs whenever a unit has footnotes ending on it so each
+    // FootnoteMark (<a>) renders as a sibling immediately after </ThreadLink>.
+    const chunks = r.units.reduce<
+      readonly { readonly units: readonly Unit[]; readonly marks: readonly ShownNote[] }[]
+    >((acc, u, j) => {
+      const unitNotes = notes.filter((n) => n.last === at + j + 1);
+      const last = acc.at(-1);
+      if (last && last.marks.length === 0) {
+        return [...acc.slice(0, -1), { units: [...last.units, u], marks: unitNotes }];
+      }
+      return [...acc, { units: [u], marks: unitNotes }];
+    }, []);
     return (
       <span key={i}>
         {i > 0 && " "}
-        {r.threads.length ? (
-          <ThreadLink className="threaded" threads={r.threads} page={page}>
-            {words}
-          </ThreadLink>
-        ) : (
-          words
-        )}
+        {chunks.map((chunk, c) => (
+          <Fragment key={c}>
+            {c > 0 && " "}
+            <ThreadLink
+              className="threaded"
+              threads={r.threads}
+              page={page}
+              announce={c === chunks.length - 1}
+            >
+              {chunk.units.map((u, j) => (
+                <Fragment key={j}>
+                  {j > 0 && " "}
+                  <UnitText u={u} />
+                </Fragment>
+              ))}
+            </ThreadLink>
+            {chunk.marks.map((n) => (
+              <FootnoteMark key={n.id} note={n} />
+            ))}
+          </Fragment>
+        ))}
       </span>
     );
   });
@@ -490,7 +615,7 @@ function ReviewVerse({
           verse={verse}
           layer="greek"
           word={(w, i, text) => (
-            <GreekWord n={w.n} i={i} anchor={verse.anchor} threads={greek[i]!} page={page}>
+            <GreekWord n={w.n} i={i} threads={greek[i]!} page={page}>
               {text}
             </GreekWord>
           )}
@@ -660,7 +785,7 @@ function Status({
         needs &&
         !newest!.aligned &&
         (onChapter ? (
-          <a className="button primary" href={`${here}#align`}>
+          <a className="button" href={`${here}#align`}>
             Align v{newest!.number}
             {which}
           </a>
@@ -682,7 +807,8 @@ function Status({
             action="approve"
             number={newest!.number}
             back={onChapter ? verse.anchor : undefined}
-            primary
+            primary={!onChapter}
+            button={onChapter}
           >
             Approve v{newest!.number}
             {which}
@@ -692,6 +818,11 @@ function Status({
         <a className={newest ? "text-button" : "button"} href={`${here}#write`}>
           {newest ? "Revise" : "Write the first version"}
           {which}
+        </a>
+      )}
+      {!csrf && onChapter && (
+        <a className="open-verse" href={here}>
+          Open<span className="visually-hidden"> verse {verse.verse}</span>
         </a>
       )}
       {!csrf && !onChapter && (
@@ -731,6 +862,7 @@ function VerseAction({
   number,
   back,
   primary,
+  button,
   children,
 }: {
   csrf: string;
@@ -739,14 +871,16 @@ function VerseAction({
   number?: number;
   back?: string;
   primary?: boolean;
+  button?: boolean;
   children: ReactNode;
 }) {
+  const buttonClass = primary ? "button primary" : button ? "button" : "text-button";
   return (
     <form method="post" action={`${here}${action}#${back ?? "approvals"}`}>
       <input type="hidden" name="_csrf" value={csrf} />
       {number !== undefined && <input type="hidden" name="number" value={number} />}
       {back && <input type="hidden" name="back" value={back} />}
-      <button type="submit" className={primary ? "button primary" : "text-button"}>
+      <button type="submit" className={buttonClass}>
         {children}
       </button>
     </form>
@@ -778,7 +912,7 @@ function Approvals({
   const { csrf, you } = council;
   const refused = council.view?.refused;
   return (
-    <section aria-labelledby="approvals" className="approvals">
+    <section aria-labelledby="approvals" className="approvals" data-tab="approvals">
       <h2 id="approvals">
         Approvals
         {newest && (
@@ -803,7 +937,7 @@ function Approvals({
               {accepted.forced
                 ? `by ${accepted.forced.by} without full approval`
                 : "by the whole council"}{" "}
-              on <time dateTime={accepted.at}>{SAVED_AT.format(new Date(accepted.at))} UTC</time>.
+              on <time dateTime={accepted.at}>{formatDateTime(accepted.at)}</time>.
               {accepted.forced && (
                 <>
                   {" "}
@@ -812,10 +946,6 @@ function Approvals({
               )}
             </p>
           )}
-          <p className="hint">
-            A version is accepted when every active member approves it. Only a version whose
-            alignment is complete can be approved.
-          </p>
           <ul className="roster">
             {(council.roster ?? []).map((name) => {
               const theirs = approvals.find((a) => a.member === name)?.number;
@@ -882,6 +1012,7 @@ function Approvals({
                     rows={3}
                     required
                     maxLength={MAX_REASON}
+                    aria-invalid={refused?.reason !== undefined ? true : undefined}
                     aria-describedby={refused?.reason !== undefined ? "refused" : undefined}
                     defaultValue={refused?.reason ?? ""}
                   />
@@ -897,12 +1028,6 @@ function Approvals({
     </section>
   );
 }
-
-const SAVED_AT = new Intl.DateTimeFormat("en-US", {
-  dateStyle: "long",
-  timeStyle: "short",
-  timeZone: "UTC",
-});
 
 /** A signed-in member's new version (#118): it starts from the version shown, or the literal. */
 function Write({
@@ -921,7 +1046,7 @@ function Write({
   const shown = shownVersion(versions, council, true);
   const next = (newest?.number ?? 0) + 1;
   return (
-    <section aria-labelledby="write" className="write">
+    <section aria-labelledby="write" className="write" data-tab="write">
       <h2 id="write">Write a new version</h2>
       <form method="post" action={`${here}#versions`} className="account-form version-form">
         <input type="hidden" name="_csrf" value={csrf} />
@@ -935,12 +1060,8 @@ function Write({
           <label htmlFor="text">Readable English</label>
           <p className="hint" id="text-hint">
             {shown
-              ? `Starts from v${shown.number}. Saving adds v${next}, its alignment carried over from v${shown.number} for the words you keep. Earlier versions stay as they are.`
-              : "Starts from the literal. Saving adds v1, aligned to the Greek where it keeps the literal's words."}
-          </p>
-          <p className="hint" id="footnote-hint">
-            To add a footnote, select the words it explains and choose Footnote, then write the
-            note. It is saved as [the words](the footnote).
+              ? `Starts from v${shown.number}; saves as v${next}.`
+              : "Starts from the literal; saves as v1."}
           </p>
           <div className="field-tools">
             <button
@@ -949,7 +1070,7 @@ function Write({
               data-footnote="text"
               aria-describedby="footnote-hint"
             >
-              Footnote
+              Add footnote
             </button>
             <button
               type="button"
@@ -961,10 +1082,13 @@ function Write({
               Suggest with AI
             </button>
           </div>
+          <p className="hint" id="footnote-hint">
+            Select words and choose Add footnote to insert [words](note).
+          </p>
           <p className="hint" id="ai-hint">
             {council.ai
-              ? "Suggest with AI replaces the text with a model's suggestion, for you to check and edit. Nothing is saved until you save it, and the version is marked as started from an AI suggestion."
-              : "AI suggestions are not configured on this server."}
+              ? "Replaces the editor text with an unsaved AI draft."
+              : "AI suggestions aren’t configured on this server. Write the verse yourself, or ask an admin to enable them."}
           </p>
           <textarea
             id="text"
@@ -984,15 +1108,13 @@ function Write({
             {view.draft.error}
           </p>
         )}
-        <button type="submit" className="button">
+        <button type="submit" className="button primary">
           Save as v{next}
         </button>
       </form>
     </section>
   );
 }
-
-const SAVED_ON = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
 
 /**
  * A verse's readable versions (#118), newest first, each with its text, who
@@ -1024,7 +1146,7 @@ function Versions({
     : [find((newest?.number ?? 0) - 1), newest];
   const saved = view.saved;
   return (
-    <section aria-labelledby="versions" className="versions">
+    <section aria-labelledby="versions" className="versions" data-tab="versions">
       <h2 id="versions">Versions{newest && <span className="count"> {versions.length}</span>}</h2>
       {saved && (
         <p className="notice" role="status">
@@ -1066,8 +1188,8 @@ function Versions({
                     <FootnoteList notes={notes} label={`Footnotes to v${v.number}`} />
                     <p className="byline">
                       {v.author} ·{" "}
-                      <time dateTime={v.at} title={`${SAVED_AT.format(new Date(v.at))} UTC`}>
-                        {SAVED_ON.format(new Date(v.at))}
+                      <time dateTime={v.at} title={formatDateTime(v.at)}>
+                        {formatDate(v.at)}
                       </time>{" "}
                       · {names.length ? `approved by ${names.join(", ")}` : "no approvals"}
                       {accepted?.number === v.number && " · accepted"}
@@ -1181,7 +1303,7 @@ function ThreadTitle({ thread: t }: { thread: Thread }) {
 /** "Anna, November 30, 2026 at 2:05 PM UTC" */
 const When = ({ who, at }: { who: string; at: string }) => (
   <>
-    {who}, <time dateTime={at}>{SAVED_AT.format(new Date(at))} UTC</time>
+    {who}, <time dateTime={at}>{formatDateTime(at)}</time>
   </>
 );
 
@@ -1244,34 +1366,71 @@ function ThreadBody({
       )}
       {csrf && (
         <>
-          <form method="post" action={action} className="account-form thread-form">
-            <input type="hidden" name="_csrf" value={csrf} />
-            <div className="field">
-              <label htmlFor={id}>
+          {t.resolved ? (
+            <form method="post" action={action} className="account-form thread-form">
+              <input type="hidden" name="_csrf" value={csrf} />
+              <div className="field">
+                <label htmlFor={id}>
+                  Reply
+                  {which}
+                </label>
+                <textarea
+                  id={id}
+                  name="body"
+                  rows={3}
+                  required
+                  maxLength={MAX_COMMENT}
+                  aria-describedby={refused ? `${id}-error` : undefined}
+                  aria-invalid={refused ? true : undefined}
+                  defaultValue={refused?.body}
+                />
+              </div>
+              {refused && (
+                <p className="error" role="alert" id={`${id}-error`}>
+                  {refused.error}
+                </p>
+              )}
+              <button type="submit" className="button">
                 Reply
                 {which}
-              </label>
-              <textarea
-                id={id}
-                name="body"
-                rows={3}
-                required
-                maxLength={MAX_COMMENT}
-                aria-describedby={refused ? `${id}-error` : undefined}
-                aria-invalid={refused ? true : undefined}
-                defaultValue={refused?.body}
-              />
-            </div>
-            {refused && (
-              <p className="error" role="alert" id={`${id}-error`}>
-                {refused.error}
-              </p>
-            )}
-            <button type="submit" className="button">
-              Reply
-              {which}
-            </button>
-          </form>
+              </button>
+            </form>
+          ) : (
+            <details className="reply-disclosure" open={refused !== undefined || undefined}>
+              <summary className="text-button">
+                Reply
+                {which}
+              </summary>
+              <form method="post" action={action} className="account-form thread-form">
+                <input type="hidden" name="_csrf" value={csrf} />
+                <div className="field">
+                  <label htmlFor={id}>
+                    Reply
+                    {which}
+                  </label>
+                  <textarea
+                    id={id}
+                    name="body"
+                    rows={3}
+                    required
+                    maxLength={MAX_COMMENT}
+                    aria-describedby={refused ? `${id}-error` : undefined}
+                    aria-invalid={refused ? true : undefined}
+                    defaultValue={refused?.body}
+                  />
+                </div>
+                {refused && (
+                  <p className="error" role="alert" id={`${id}-error`}>
+                    {refused.error}
+                  </p>
+                )}
+                <button type="submit" className="button">
+                  Reply
+                  {which}
+                </button>
+              </form>
+            </details>
+          )}
           <form method="post" action={action} className="resolve-form">
             <input type="hidden" name="_csrf" value={csrf} />
             <input type="hidden" name="resolve" value={t.resolved ? "0" : "1"} />
@@ -1330,7 +1489,7 @@ function Threads({
           : "Literal";
   const body = { verse, versions, council, here };
   return (
-    <section aria-labelledby="threads" className="threads">
+    <section aria-labelledby="threads" className="threads" data-tab="threads">
       <h2 id="threads">
         Threads
         {threads.length > 0 && (
@@ -1339,7 +1498,9 @@ function Threads({
       </h2>
       {open.length === 0 && (
         <p className="note">
-          No open threads. Start one on the whole verse or on words of any layer.
+          {csrf
+            ? "No open threads. Start one on the whole verse or on words of any layer."
+            : "No open threads yet."}
         </p>
       )}
       {open.map((t) => (
@@ -1369,8 +1530,14 @@ function Threads({
         </>
       )}
       {csrf && (
-        <div className="panel new-thread-panel">
-          <h3 id="new-thread">Start a thread</h3>
+        <details
+          className="panel new-thread-panel thread-disclosure"
+          id="new-thread-disclosure"
+          open={refused !== undefined || view.layer !== undefined || undefined}
+        >
+          <summary className="button" id="new-thread">
+            Start a thread
+          </summary>
           <form
             method="post"
             action={`${here}threads/`}
@@ -1386,11 +1553,9 @@ function Threads({
                 </label>
               ))}
             </fieldset>
-            <p className="hint">
-              For a thread on words, pick one word, or the first and last of a range.
-              {!offered("readable") &&
-                " The readable layer has no saved version yet: save one to comment on its words."}
-            </p>
+            {!offered("readable") && (
+              <p className="hint">Save a version first to comment on readable words.</p>
+            )}
             {LAYERS.filter((l) => l !== "verse" && offered(l)).map((l) => {
               const words = choices(l);
               const typed = refused?.layer === l ? refused : undefined;
@@ -1463,7 +1628,7 @@ function Threads({
               Start thread
             </button>
           </form>
-        </div>
+        </details>
       )}
     </section>
   );

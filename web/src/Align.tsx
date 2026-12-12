@@ -132,14 +132,13 @@ export function Alignment({
   const next = newest.number + 1;
   const draft = !version.groups?.length;
   return (
-    <section aria-labelledby="align" className="align">
+    <section aria-labelledby="align" className="align" data-tab="write">
       <h2 id="align">
         Alignment <span className="count">v{version.number}</span>
       </h2>
-      <p className="hint">
-        Each group pairs Greek words with the English that renders them. Every word on both sides
-        needs a group before v{version.number} can be approved; English with no Greek behind it is
-        marked supplied.
+      <p className="hint" id="align-how">
+        Select Greek and English words, then pair them. Every word needs a group before v
+        {version.number} can be approved.
       </p>
       {draft && (
         <p className="note">
@@ -189,28 +188,29 @@ export function Alignment({
               );
             })}
           </fieldset>
-          <p className="hint" id="align-how">
-            Select Greek words and the English words that render them, then pair them. A word
-            already in a group moves to the new one.
-          </p>
-          <div className="acts">
+          <div className="acts align-sticky-bar">
             <button type="button" className="button" data-align="pair">
               Pair the selected words
             </button>
             <button type="button" className="text-button" data-align="supplied">
               Mark the selected English as supplied
             </button>
-            <button type="button" className="text-button" data-align="whole">
+            <button
+              type="button"
+              className="text-button"
+              data-align="whole"
+              data-confirm="Replace all existing alignment groups with one whole-verse group?"
+            >
               Pair the whole verse as one group
             </button>
           </div>
           <h3>Groups</h3>
           <GroupList groups={groups} verse={verse} english={english} edit />
-          <button type="submit" className="button">
+          <button type="submit" className="button primary">
             Save alignment as v{next}
           </button>
           <p className="hint">
-            The text stays as v{version.number} has it; v{version.number} stays as it is.
+            Keeps v{version.number}&apos;s text; saves as v{next}.
           </p>
         </form>
       ) : (

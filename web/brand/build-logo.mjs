@@ -23,8 +23,8 @@ mkdirSync(out, { recursive: true });
 const bold = opentype.loadSync("cinzel-700.ttf");
 const semi = opentype.loadSync("cinzel-600.ttf");
 
-const LIGHT = { bg: "#faf7f0", ink: "#1c1914", acc: "#7d2a1a" };
-const DARK = { bg: "#14120f", ink: "#ece5d6", acc: "#f0a98c" };
+const LIGHT = { bg: "#f9fafb", ink: "#14171c", acc: "#1a4678" };
+const DARK = { bg: "#111317", ink: "#eceef2", acc: "#94bef0" };
 const r = (n) => Math.round(n * 100) / 100;
 
 // Lay out text glyph by glyph (kerning plus extra tracking in units of px).
@@ -80,11 +80,11 @@ function seal(heavy) {
   return { lxx: placed(letters, 50, base).d, book, ring, bw, cut };
 }
 
-// colours: an object, or null for a stylesheet that follows the colour scheme.
-function sealSvg(s, colours, { id = "c", bg = null, vb = "-7 -7 114 114" } = {}) {
-  const ink = colours ? colours.ink : "var(--ink)";
-  const acc = colours ? colours.acc : "var(--acc)";
-  const style = colours
+// colors: an object, or null for a stylesheet that follows the color scheme.
+function sealSvg(s, colors, { id = "c", bg = null, vb = "-7 -7 114 114" } = {}) {
+  const ink = colors ? colors.ink : "var(--ink)";
+  const acc = colors ? colors.acc : "var(--acc)";
+  const style = colors
     ? ""
     : `<style>:root{--ink:${LIGHT.ink};--acc:${LIGHT.acc}}@media (prefers-color-scheme:dark){:root{--ink:${DARK.ink};--acc:${DARK.acc}}}</style>`;
   const back = bg ? `<rect x="-7" y="-7" width="114" height="114" fill="${bg}"/>` : "";
@@ -98,16 +98,16 @@ function sealSvg(s, colours, { id = "c", bg = null, vb = "-7 -7 114 114" } = {})
   );
 }
 
-function lockupSvg(s, colours) {
+function lockupSvg(s, colors) {
   const name = placed(textPath(semi, "OpenLXX", 36, 1), 0, 0);
   const capH = -name.box.y1;
   const w = name.box.x2 - name.box.x1;
   const nx = 124 + w / 2;
   const n = placed(textPath(semi, "OpenLXX", 36, 1), nx, 50 + capH / 2);
   const width = 124 + w + 4;
-  const inner = sealSvg(s, colours, { id: "lc", vb: `-7 -7 ${r(width + 7)} 114` }).replace(
+  const inner = sealSvg(s, colors, { id: "lc", vb: `-7 -7 ${r(width + 7)} 114` }).replace(
     "</svg>\n",
-    `<path d="${n.d}" fill="${colours ? colours.ink : "var(--ink)"}"/></svg>\n`
+    `<path d="${n.d}" fill="${colors ? colors.ink : "var(--ink)"}"/></svg>\n`
   );
   return inner;
 }

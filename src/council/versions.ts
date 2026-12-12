@@ -34,7 +34,8 @@ export function versionProblem(text: string): string | null {
   if (!text) return "Write the verse before saving it.";
   if (text.length > MAX_VERSION)
     return `A version can be at most ${MAX_VERSION} characters; this one has ${text.length}.`;
-  if (/[^\P{C}\n]/u.test(text)) return "A version can only have plain text and line breaks.";
+  if (/[^\P{C}\n]/u.test(text))
+    return "Remove unsupported control characters and save again. Only plain text and line breaks are allowed.";
   return parseFootnotes(text).problem;
 }
 

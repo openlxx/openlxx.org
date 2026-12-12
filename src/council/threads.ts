@@ -23,7 +23,8 @@ export function commentProblem(text: string): string | null {
   if (!text) return "Write a comment first.";
   if (text.length > MAX_COMMENT)
     return `A comment can be at most ${MAX_COMMENT} characters; this one has ${text.length}.`;
-  if (/[^\P{C}\n]/u.test(text)) return "A comment can only have plain text and line breaks.";
+  if (/[^\P{C}\n]/u.test(text))
+    return "Remove unsupported control characters and post again. Only plain text and line breaks are allowed.";
   return null;
 }
 
@@ -66,7 +67,7 @@ export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
     const relisted = layer === "readable" && readable !== undefined && listed !== version;
     const at =
       !ref || !item?.words || !item.segments
-        ? "This verse can't take threads."
+        ? "This verse can't take threads. Reload the page or return to the chapter."
         : layer === "readable" && readable === undefined
           ? "Choose words from a saved version of the readable text."
           : relisted
@@ -99,6 +100,8 @@ export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
     res.redirect(303, `${versePage(req)}#thread-${row!.thread}`);
   });
 
+const THREAD_NOT_FOUND = "That thread wasn't found. Reload the page to see current threads.\n";
+
 /**
  * POST /review/<slug>/<chapter>/<verse>/threads/<id>/, behind councilAuth()
  * and requireMember: with RESOLVE ("1" or "0"), resolves or reopens the
@@ -111,8 +114,9 @@ export const threadHandler = (pages: ReviewPages): express.RequestHandler =>
     const db = council(req);
     const member = res.locals.member!.id;
     const back = `${versePage(req)}#thread-${thread}`;
+    const notFound = () => res.status(404).type("text/plain").send(THREAD_NOT_FOUND);
     if (!ref || !thread) {
-      res.sendStatus(404);
+      notFound();
       return;
     }
     if (body.resolve === "1" || body.resolve === "0") {
@@ -122,7 +126,7 @@ export const threadHandler = (pages: ReviewPages): express.RequestHandler =>
         by: body.resolve === "1" ? member : null,
       });
       if (done) res.redirect(303, back);
-      else res.sendStatus(404);
+      else notFound();
       return;
     }
     const comment = cleanComment(text(body.body));
@@ -133,5 +137,5 @@ export const threadHandler = (pages: ReviewPages): express.RequestHandler =>
     }
     const added = await addComment(db, { thread, ref, author: member, body: comment });
     if (added) res.redirect(303, back);
-    else res.sendStatus(404);
+    else notFound();
   });

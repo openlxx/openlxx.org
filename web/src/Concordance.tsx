@@ -195,7 +195,7 @@ export function LemmaBookPage({ lemma, book }: { lemma: string; book: LemmaBook 
     <div className="reading concordance">
       <Crumbs
         root={{ href: CONCORDANCE, label: "Concordance" }}
-        book={{ href: concordanceHref(lemma), english: lemma }}
+        book={{ href: concordanceHref(lemma), english: lemma, lang: "grc" }}
       />
       <h1>
         <span lang="grc">{lemma}</span> in {book.english}

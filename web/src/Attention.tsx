@@ -5,14 +5,7 @@ import type { ReactNode } from "react";
 import type { Attention, AttentionItem } from "./page";
 import { REVIEW } from "./page";
 import { Crumbs } from "./Reading";
-
-const day = (iso: string) =>
-  new Date(iso).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+import { formatDate } from "./Review";
 
 type Of<K> = Extract<AttentionItem, { kind: K }>;
 
@@ -66,6 +59,9 @@ export function AttentionPage({ attention: { members, items } }: { attention: At
             New replies in your threads, new versions of verses you approved, versions waiting for
             your approval and versions waiting for an alignment will show here.
           </p>
+          <p>
+            <a href={REVIEW}>Browse books in review</a>
+          </p>
         </div>
       ) : (
         <>
@@ -88,7 +84,7 @@ export function AttentionPage({ attention: { members, items } }: { attention: At
               ) : (
                 "whole verse"
               ),
-              note: `${t.who} replied · ${day(t.at)}`,
+              note: `${t.who} replied · ${formatDate(t.at)}`,
             })}
           />
           <Group
@@ -97,7 +93,7 @@ export function AttentionPage({ attention: { members, items } }: { attention: At
             items={of("superseded")}
             line={(s) => ({
               what: `you approved v${s.approved}`,
-              note: `v${s.number} by ${s.who} · ${day(s.at)}`,
+              note: `v${s.number} by ${s.who} · ${formatDate(s.at)}`,
             })}
           />
           <Group

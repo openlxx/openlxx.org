@@ -1,40 +1,95 @@
-/* openlxx.org. Design rules from the audit of the old pages (issue #13):
-   role-named color tokens measured in both schemes, rem-based type with
-   1.6 leading and a ~66-character measure, one focus ring of its own,
-   hover only where hover exists, and nothing that scrolls sideways. */
+/* openlxx.org: Archival Rag & Prussian Ink design system.
+   Role-named light-dark() tokens measured in both schemes, dedicated polytonic
+   Greek typography, logical directional properties, hover gated on pointer
+   capability, and mobile-first responsive layouts. */
 
 :root {
   color-scheme: light dark;
 
-  /* Color roles. Each text/background pair is measured in both schemes
-     (WCAG 2): text 14:1+, secondary text 7:1+, accent text 7:1+, borders
-     3:1+ against the page. */
-  --page: light-dark(#faf7f0, #14120f);
-  --surface: light-dark(#f2ede1, #1e1b16);
-  --text: light-dark(#1c1914, #ece5d6);
-  --text-secondary: light-dark(#554c3f, #b9ae9b);
-  --accent: light-dark(#7d2a1a, #f0a98c);
-  --accent-strong: light-dark(#5e1d10, #f7c4ae);
-  --rule: light-dark(#8f8471, #6f6658);
-  --hairline: light-dark(#ddd4c2, #34302a);
-  --focus: light-dark(#1d4ed8, #93b4ff);
-  /* State highlights, never a data tint: the word pointed at (and its English)
-     and the word being said. Body text on each is 8:1+ in both schemes. */
-  --pointed: light-dark(#f6e3a6, #4a3c14);
-  --speaking: light-dark(#cfe2f5, #1c3a5a);
-  --on-accent: light-dark(#ffffff, #14120f);
+  /* Neutrals: cool-mineral rag paper and slate dark mode (OKLCH H ~ 260 deg) */
+  --page: light-dark(#f9fafb, #111317);
+  --surface: light-dark(#eff1f4, #191c22);
+  --raised: light-dark(#ffffff, #22262e);
+  --text: light-dark(#14171c, #eceef2);
+  --text-secondary: light-dark(#4b515c, #c0c5cf);
+  --rule: light-dark(#737a87, #7c8492);
+  --hairline: light-dark(#d5d9e0, #3a404c);
 
+  /* Brand & interactive accent: Prussian Ink (OKLCH H ~ 253 deg) */
+  --accent: light-dark(#1a4678, #94bef0);
+  --accent-strong: light-dark(#113157, #b8d5f7);
+  --accent-solid: light-dark(#1a4678, #235285);
+  --accent-solid-hover: light-dark(#113157, #2d64a0);
+  --on-accent: #ffffff;
+
+  /* Focus ring (OKLCH H ~ 266 deg) */
+  --focus: light-dark(#2550d4, #9ebbff);
+
+  /* Status: success / accepted / diff insert — Laurel Green (H ~ 159 deg) */
+  --success: light-dark(#1a5c3d, #80d6a9);
+  --success-solid: light-dark(#1a5c3d, #216b48);
+  --success-subtle: light-dark(#e6f4ec, #152b20);
+
+  /* Status: danger / error — Manuscript Rubric Carmine (H ~ 25 deg) */
+  --danger: light-dark(#9c2420, #f6a29c);
+  --danger-solid: light-dark(#9c2420, #a82b26);
+  --danger-subtle: light-dark(#fceceb, #321817);
+
+  /* Status: warning / admin override / attention — Burnished Ochre (H ~ 70 deg) */
+  --warning: light-dark(#7a4908, #ebb966);
+  --warning-subtle: light-dark(#fcf3e1, #2e2210);
+
+  /* Progress bar "in review" (explicit solid token, >= 3.2:1 vs hairline) */
+  --progress-review: light-dark(#4d78ad, #6b99cf);
+
+  /* State highlights: word correspondence & Koine audio */
+  --pointed: light-dark(#f6e9be, #3d3316);
+  --pointed-border: light-dark(#8c6e1c, #cfa94a);
+  --speaking: light-dark(#d6e8f7, #18344d);
+
+  /* Overlays & elevation */
+  --scrim: light-dark(rgb(17 19 23 / 0.42), rgb(0 0 0 / 0.68));
+  --shadow: light-dark(0 0.5rem 1.5rem rgb(17 19 23 / 0.14), 0 0.5rem 1.75rem rgb(0 0 0 / 0.55));
+  --shadow-up: light-dark(
+    0 -0.5rem 1.5rem rgb(17 19 23 / 0.16),
+    0 -0.5rem 1.75rem rgb(0 0 0 / 0.6)
+  );
+  --shadow-card: light-dark(0 1px 3px rgb(17 19 23 / 0.06), 0 1px 4px rgb(0 0 0 / 0.35));
+
+  /* Typography */
   --serif:
     "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Gentium Plus", "Noto Serif",
     Georgia, serif;
+  --greek: "Gentium Plus", "Noto Serif", "Palatino Linotype", Palatino, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --measure: 66ch;
+  /* Semantic type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-body: 1.125rem;
+  --text-subhead: 1.25rem;
+  --text-heading: 1.5rem;
+  --text-title: clamp(1.75rem, 1.35rem + 1.6vw, 2.35rem);
+  --text-display: clamp(2.125rem, 1.35rem + 3.4vw, 3.5rem);
+
+  /* Rhythm & layout */
+  --measure: 58ch;
+  --vn-col: 2.75rem;
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
   --space-4: 2.5rem;
   --space-5: 4rem;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --text: light-dark(#000000, #ffffff);
+    --text-secondary: light-dark(#262b33, #e2e5ec);
+    --rule: light-dark(#444a55, #a9b1be);
+    --hairline: light-dark(#737a87, #7c8492);
+  }
 }
 
 *,
@@ -48,16 +103,33 @@ html {
   text-size-adjust: 100%;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   margin: 0;
   background: var(--page);
   color: var(--text);
   font-family: var(--serif);
-  font-size: 1.125rem;
+  font-size: var(--text-body);
   line-height: 1.6;
   overflow-wrap: break-word;
   font-kerning: normal;
   font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+[lang="grc"] {
+  font-family: var(--greek);
+}
+
+code,
+pre,
+kbd,
+.new-link input {
+  font-family: var(--mono);
 }
 
 a {
@@ -78,6 +150,12 @@ a {
   border-radius: 2px;
 }
 
+input[aria-invalid="true"],
+textarea[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -89,18 +167,25 @@ a {
 
 .skip {
   position: absolute;
-  left: var(--space-2);
+  inset-inline-start: var(--space-2);
   top: -4rem;
-  z-index: 10;
+  z-index: 30;
   padding: var(--space-1) var(--space-2);
-  background: var(--page);
+  border: 1px solid var(--rule);
+  border-radius: 0.375rem;
+  background: var(--raised);
   font-family: var(--sans);
+  font-size: var(--text-sm);
 }
 .skip:focus {
   top: var(--space-2);
 }
 
-/* ---- Masthead ------------------------------------------------------- */
+button[hidden] {
+  display: none;
+}
+
+/* ---- Masthead & Mobile Navigation Drawer ---------------------------- */
 
 .masthead {
   display: flex;
@@ -114,18 +199,16 @@ a {
   font-family: var(--sans);
 }
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
   font-family: var(--serif);
   font-size: 1.375rem;
   font-weight: 600;
   letter-spacing: 0.01em;
   color: var(--text);
   text-decoration: none;
-  min-height: 2.75rem;
-  display: inline-flex;
-  align-items: center;
-}
-.wordmark {
-  gap: 0.6rem;
 }
 .wordmark .seal {
   width: 2.5rem;
@@ -135,22 +218,62 @@ a {
 .wordmark span span {
   color: var(--accent);
 }
-.masthead ul {
+
+.masthead-mobile-actions {
+  display: none;
+}
+.mobile-search,
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 0.875rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.mobile-search {
+  border-color: var(--hairline);
+  background: var(--surface);
+}
+@media (hover: hover) {
+  .mobile-search:hover,
+  .menu-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+  }
+}
+
+.masthead nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 var(--space-2);
+  align-items: center;
+  gap: 0.25rem var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
 }
+/* Visual separation between public reading tools and council tools. */
+.masthead li:not(.nav-council) + li.nav-council {
+  margin-inline-start: var(--space-1);
+  padding-inline-start: var(--space-2);
+  border-inline-start: 1px solid var(--hairline);
+}
 /* Section links read as links without hover (touch screens have none):
-   always underlined, the current section's underline in the accent. The
-   sign-in (and, signed in, the account) link is the one action: a .button. */
+   always underlined, the current section's underline in the accent. */
 .masthead nav a {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   color: var(--text);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -163,8 +286,14 @@ a {
 .masthead nav a.button {
   text-decoration: none;
 }
-.masthead nav a.signin {
-  white-space: nowrap;
+.masthead nav a.button[aria-current="page"] {
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+}
+.masthead nav a.attention-link {
+  gap: 0.4rem;
+  color: var(--text);
 }
 @media (hover: hover) {
   .masthead nav a:hover {
@@ -172,6 +301,130 @@ a {
   }
   .masthead nav a.button:hover {
     text-decoration: none;
+  }
+  .masthead nav a.button[aria-current="page"]:hover {
+    border-color: var(--accent-strong);
+    color: var(--accent-strong);
+  }
+}
+
+/* Mobile drawer dialog (<dialog class="site-menu">) */
+.site-menu {
+  margin: 0;
+  margin-inline-start: auto;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(21rem, 90vw);
+  padding: 0;
+  border: 0;
+  border-inline-start: 1px solid var(--hairline);
+  background: var(--raised);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  font-family: var(--sans);
+  overscroll-behavior: contain;
+}
+.site-menu::backdrop {
+  background: var(--scrim);
+}
+.site-menu-inner {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+.site-menu-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  background: var(--raised);
+  border-bottom: 1px solid var(--hairline);
+}
+.site-menu-title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.site-menu-title span {
+  color: var(--accent);
+}
+.site-menu-groups {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) calc(var(--space-3) + env(safe-area-inset-bottom));
+}
+.site-menu-group h2 {
+  margin: 0 0 var(--space-1);
+  padding-inline: 0.75rem;
+  font-family: var(--sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+.site-menu-group ul {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-menu-group a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1);
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.375rem;
+  border-inline-start: 3px solid transparent;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.site-menu-group a[data-current="true"] {
+  background: var(--surface);
+  border-inline-start-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (hover: hover) {
+  .site-menu-group a:hover {
+    background: var(--surface);
+    color: var(--accent);
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .masthead {
+    flex-wrap: nowrap;
+    min-height: 3.5rem;
+    padding: var(--space-1) var(--space-2);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .masthead nav {
+    display: none;
+  }
+  .masthead-mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    flex: none;
+  }
+  .wordmark {
+    font-size: 1.25rem;
+  }
+  .wordmark .seal {
+    width: 2rem;
+    height: 2rem;
   }
 }
 
@@ -183,41 +436,12 @@ main {
   padding: 0 var(--space-3) var(--space-5);
 }
 .hero,
-.section,
-.colophon {
-  max-width: calc(var(--measure) + 2 * var(--space-3));
+.section {
+  max-width: var(--measure);
   margin-inline: auto;
 }
 
-/* ---- Hero ----------------------------------------------------------- */
-
-.hero {
-  padding-block: var(--space-5) var(--space-4);
-}
-.eyebrow {
-  margin: 0 0 var(--space-2);
-  font-family: var(--sans);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-h1 {
-  margin: 0 0 var(--space-3);
-  font-size: clamp(2.25rem, 1.4rem + 3.6vw, 3.75rem);
-  line-height: 1.08;
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  text-wrap: balance;
-}
-.lede {
-  margin: 0 0 var(--space-4);
-  font-size: 1.3125rem;
-  line-height: 1.55;
-  color: var(--text-secondary);
-  text-wrap: pretty;
-}
+/* ---- Buttons & interactive controls --------------------------------- */
 
 .actions {
   display: flex;
@@ -228,42 +452,205 @@ h1 {
 .button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
   min-height: 2.75rem;
   padding: 0.55rem 1.25rem;
   border: 1px solid var(--rule);
   border-radius: 999px;
-  font-family: var(--sans);
-  font-size: 0.9375rem;
-  font-weight: 600;
+  background: var(--page);
   color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
 }
 .button.primary {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
   color: var(--on-accent);
 }
+.button.danger,
+.text-button.danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.play,
+.close {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--page);
+  color: var(--accent);
+  cursor: pointer;
+}
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.25rem 0.875rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+  text-align: start;
+  cursor: pointer;
+}
+.text-button:has(> svg:first-child) {
+  padding-inline-start: 0.72rem;
+}
+.text-button svg {
+  flex: none;
+  color: var(--accent);
+}
+
+/* Active audio playback cue */
+.play[aria-pressed="true"],
+.text-button[aria-pressed="true"],
+button[data-audio][aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--speaking);
+  color: var(--text);
+}
+.play[aria-pressed="true"] svg,
+.text-button[aria-pressed="true"] svg,
+button[data-audio][aria-pressed="true"] svg {
+  color: var(--accent-strong);
+}
+
+/* Tactile press feedback */
+.button,
+.text-button,
+.play,
+.close,
+.menu-toggle,
+.review-tab {
+  -webkit-tap-highlight-color: transparent;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button,
+  .text-button,
+  .play,
+  .close,
+  .menu-toggle,
+  .review-tab {
+    transition: transform 120ms ease-out;
+  }
+  .button:not(:disabled):not([aria-disabled="true"]):active,
+  .text-button:not(:disabled):not([aria-disabled="true"]):active,
+  .play:not(:disabled):not([aria-disabled="true"]):active,
+  .close:not(:disabled):not([aria-disabled="true"]):active,
+  .menu-toggle:not(:disabled):not([aria-disabled="true"]):active,
+  .review-tab:not(:disabled):not([aria-disabled="true"]):active {
+    transform: scale(0.97);
+  }
+}
+
+/* Unified disabled & busy states */
+.button:disabled,
+.button[aria-disabled="true"],
+.text-button:disabled,
+.text-button[aria-disabled="true"],
+.play:disabled,
+.play[aria-disabled="true"],
+.close:disabled,
+.close[aria-disabled="true"] {
+  border-style: dashed;
+  border-color: var(--rule);
+  background: var(--surface);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+  opacity: 0.78;
+}
+label:has(input:disabled) {
+  color: var(--text-secondary);
+  cursor: not-allowed;
+  opacity: 0.78;
+}
+form[aria-busy="true"] button[type="submit"] {
+  opacity: 0.65;
+  cursor: progress;
+}
+
 @media (hover: hover) {
-  .button:hover {
+  .button:not(:disabled):not([aria-disabled="true"]):hover {
     border-color: var(--accent);
     color: var(--accent);
     text-decoration: none;
   }
-  .button.primary:hover {
-    background: var(--accent-strong);
-    border-color: var(--accent-strong);
+  .button.primary:not(:disabled):not([aria-disabled="true"]):hover {
+    background: var(--accent-solid-hover);
+    border-color: var(--accent-solid-hover);
     color: var(--on-accent);
+  }
+  .button.danger:not(:disabled):not([aria-disabled="true"]):hover,
+  .text-button.danger:not(:disabled):not([aria-disabled="true"]):hover {
+    background: var(--danger-subtle);
+    border-color: var(--danger);
+    color: var(--danger);
+  }
+  .play:not(:disabled):not([aria-disabled="true"]):hover,
+  .close:not(:disabled):not([aria-disabled="true"]):hover,
+  .text-button:not(:disabled):not([aria-disabled="true"]):hover {
+    border-color: var(--accent);
   }
 }
 
-/* ---- Genesis 1:1, word for word ------------------------------------- */
+/* ---- Home Lead: Hero + Genesis 1:1 Specimen ------------------------- */
+
+.home-lead {
+  display: grid;
+  gap: var(--space-4);
+  padding-block: var(--space-4) var(--space-4);
+}
+.hero {
+  padding: 0;
+}
+.eyebrow {
+  margin: 0 0 var(--space-1);
+  font-family: var(--sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+h1 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-display);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.lede {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-subhead);
+  line-height: 1.55;
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
 
 .specimen {
-  max-width: 60rem;
-  margin: 0 auto var(--space-5);
-  padding: var(--space-4) var(--space-3);
-  background: var(--surface);
-  border-block: 1px solid var(--hairline);
+  max-width: var(--measure);
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space-3);
+  background: var(--raised);
+  border: 1px solid var(--hairline);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow-card);
   text-align: center;
 }
 .interlinear {
@@ -279,11 +666,12 @@ h1 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.15rem;
+  gap: 0.2rem;
 }
 .interlinear .gr {
-  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.125rem);
-  line-height: 1.2;
+  font-family: var(--greek);
+  font-size: clamp(1.45rem, 1.15rem + 1.2vw, 1.95rem);
+  line-height: 1.25;
 }
 .interlinear .en {
   font-family: var(--sans);
@@ -295,24 +683,40 @@ h1 {
   margin: 0 auto;
   font-size: 1rem;
   color: var(--text-secondary);
+  text-wrap: pretty;
+}
+
+@media (min-width: 62rem) {
+  .home-lead {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: var(--space-4);
+    max-width: 72rem;
+    margin-inline: auto;
+    padding-block: var(--space-5) var(--space-4);
+  }
+  .home-lead .hero,
+  .home-lead .specimen {
+    max-width: none;
+    margin: 0;
+  }
 }
 
 /* ---- Sections ------------------------------------------------------- */
 
 .section {
   padding-block: var(--space-4);
-  border-top: 1px solid var(--hairline);
 }
 h2 {
   margin: 0 0 var(--space-3);
-  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
+  font-size: var(--text-title);
   line-height: 1.2;
   font-weight: 500;
   text-wrap: balance;
 }
 h3 {
   margin: var(--space-3) 0 var(--space-1);
-  font-size: 1.1875rem;
+  font-size: var(--text-subhead);
   line-height: 1.3;
   font-weight: 600;
 }
@@ -323,7 +727,11 @@ dl {
   margin: 0 0 var(--space-2);
 }
 .section p,
-.section li {
+.section li,
+.reading p,
+.reading li,
+.chapter .en,
+.layers dd {
   text-wrap: pretty;
 }
 .note {
@@ -331,22 +739,24 @@ dl {
   font-size: 1rem;
 }
 
-.terms {
+/* Scoped to dl.terms so section.terms on /review/join/ stays normal prose. */
+dl.terms {
   display: grid;
   gap: var(--space-2);
   margin-block: var(--space-3);
 }
-.terms div {
+dl.terms div {
   padding: var(--space-2) var(--space-3);
-  background: var(--surface);
-  border-left: 3px solid var(--accent);
+  background: var(--raised);
+  border: 1px solid var(--hairline);
+  border-radius: 0.625rem;
 }
-.terms dt {
+dl.terms dt {
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
-.terms dd {
+dl.terms dd {
   margin: 0.25rem 0 0;
 }
 
@@ -373,13 +783,17 @@ dl {
 .steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: var(--space-3);
+  gap: var(--space-2);
   padding: 0;
   list-style: none;
   counter-reset: step;
 }
 .steps li {
   counter-increment: step;
+  padding: var(--space-2) var(--space-3);
+  background: var(--raised);
+  border: 1px solid var(--hairline);
+  border-radius: 0.625rem;
 }
 .steps h3 {
   margin-top: 0;
@@ -387,6 +801,7 @@ dl {
 .steps h3::before {
   content: counter(step) ". ";
   color: var(--accent);
+  font-variant-numeric: lining-nums tabular-nums;
 }
 .steps p {
   margin: 0;
@@ -395,13 +810,14 @@ dl {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: var(--space-2);
 }
 .stats div {
-  padding: var(--space-2) var(--space-3);
+  padding: var(--space-2);
   background: var(--surface);
-  border-radius: 0.5rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.625rem;
 }
 .stats dt {
   font-family: var(--sans);
@@ -410,48 +826,75 @@ dl {
 }
 .stats dd {
   margin: 0.25rem 0 0;
-  font-size: 2rem;
+  font-size: 1.875rem;
   line-height: 1.2;
   font-variant-numeric: lining-nums tabular-nums;
 }
 .stats dd span {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   color: var(--text-secondary);
 }
 
-/* ---- Table ---------------------------------------------------------- */
+/* ---- Tables & Scroll-Edge Shadows ----------------------------------- */
 
 .table-scroll {
   overflow-x: auto;
   margin-bottom: var(--space-3);
   border: 1px solid var(--hairline);
   border-radius: 0.5rem;
+  background-color: var(--page);
+  background-image:
+    linear-gradient(to right, var(--page), var(--page)),
+    linear-gradient(to left, var(--page), var(--page)),
+    radial-gradient(
+      farthest-side at 0 50%,
+      light-dark(rgb(17 19 23 / 0.16), rgb(0 0 0 / 0.55)),
+      transparent
+    ),
+    radial-gradient(
+      farthest-side at 100% 50%,
+      light-dark(rgb(17 19 23 / 0.16), rgb(0 0 0 / 0.55)),
+      transparent
+    );
+  background-position:
+    left center,
+    right center,
+    left center,
+    right center;
+  background-repeat: no-repeat;
+  background-size:
+    2rem 100%,
+    2rem 100%,
+    0.85rem 100%,
+    0.85rem 100%;
+  background-attachment: local, local, scroll, scroll;
 }
 table {
   width: 100%;
   min-width: 36rem;
   border-collapse: collapse;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   line-height: 1.45;
 }
 th,
 td {
   padding: 0.6rem 0.8rem;
-  text-align: left;
+  text-align: start;
   vertical-align: top;
   border-bottom: 1px solid var(--hairline);
 }
 thead th {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
 }
 tbody th {
   font-weight: 600;
 }
-thead th:last-child,
-tbody td:last-child {
+/* Scoped solely to the homepage comparison matrix. */
+.compare-home thead th:last-child,
+.compare-home tbody td:last-child {
   background: var(--surface);
 }
 tbody tr:last-child th,
@@ -462,24 +905,29 @@ tbody tr:last-child td {
 /* ---- Colophon ------------------------------------------------------- */
 
 .colophon {
-  padding: var(--space-4) var(--space-3) var(--space-5);
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3);
   border-top: 1px solid var(--hairline);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
+}
+.colophon p {
+  max-width: var(--measure);
 }
 
 /* ---- Reading text (/read/) ------------------------------------------ */
 
 .reading,
 .chapter {
-  max-width: calc(var(--measure) + 2 * var(--space-3));
+  max-width: var(--measure);
   margin-inline: auto;
   padding-block: var(--space-3) var(--space-4);
 }
 .reading h1,
 .chapter h1 {
   margin-bottom: var(--space-2);
-  font-size: clamp(1.875rem, 1.5rem + 1.6vw, 2.5rem);
+  font-size: var(--text-title);
   line-height: 1.15;
 }
 .reading .lede {
@@ -494,7 +942,7 @@ tbody tr:last-child td {
   padding: 0;
   list-style: none;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .crumbs li + li::before {
   content: "›";
@@ -505,6 +953,21 @@ tbody tr:last-child td {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
+}
+@media (max-width: 35.999rem) {
+  .crumbs ol:has(.crumb-parent) li:not(:has(.crumb-parent)) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .crumbs ol:has(.crumb-parent) li:has(.crumb-parent)::before {
+    content: "‹";
+    padding-inline: 0 0.4em;
+    color: var(--text-secondary);
+  }
 }
 
 .books {
@@ -521,7 +984,7 @@ tbody tr:last-child td {
 }
 .books a,
 .books .untranscribed {
-  font-size: 1.125rem;
+  font-size: var(--text-body);
 }
 .books .meta {
   display: block;
@@ -549,6 +1012,7 @@ tbody tr:last-child td {
   justify-content: center;
   min-width: 2.75rem;
   min-height: 2.75rem;
+  padding-inline: 0.5rem;
   border: 1px solid var(--rule);
   border-radius: 0.375rem;
   text-decoration: none;
@@ -565,20 +1029,71 @@ tbody tr:last-child td {
   }
 }
 
-/* A study chapter's options bar: the English layer and the shortcuts. */
+/* ---- Study & Review guides ------------------------------------------ */
+
+.study-guide,
+.review-guide {
+  max-width: var(--measure);
+  margin-block: var(--space-2);
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  font-family: var(--sans);
+  font-size: var(--text-sm);
+}
+.study-guide summary,
+.review-guide summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.25rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+.study-guide[open] summary,
+.review-guide[open] summary {
+  margin-bottom: var(--space-1);
+}
+.study-guide .note,
+.review-guide li {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.review-guide ul {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+}
+.review-guide li {
+  margin-bottom: 0.35rem;
+}
+.review-guide li:last-child,
+.study-guide p:last-child {
+  margin-bottom: 0;
+}
+@media (hover: hover) {
+  .study-guide summary:hover,
+  .review-guide summary:hover {
+    color: var(--accent);
+  }
+}
+
+/* ---- Study Options Bar (Segmented Control + Shortcuts) -------------- */
+
 .options {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
-  gap: 0 var(--space-3);
-  margin-block: var(--space-1);
+  gap: var(--space-2) var(--space-3);
+  margin-block: var(--space-2);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .options fieldset {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-2);
+  flex-direction: column;
+  gap: 0.35rem;
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -586,42 +1101,101 @@ tbody tr:last-child td {
 }
 .options legend {
   padding: 0;
+  font-size: var(--text-xs);
   font-weight: 600;
+  color: var(--text-secondary);
 }
-.options label {
+.options .segmented {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+.options .segmented label {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  min-height: 2.75rem;
+  justify-content: center;
+  min-height: 2.5rem;
+  padding: 0.25rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  color: var(--text-secondary);
+  font-weight: 500;
   cursor: pointer;
 }
-.options input {
-  width: 1.5rem;
-  height: 1.5rem;
+.options .segmented input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
   margin: 0;
-  accent-color: var(--accent);
 }
-.options .text-button {
-  margin-bottom: 0.25rem;
+.options .segmented label:has(input:checked) {
+  border-color: var(--rule);
+  background: var(--raised);
+  color: var(--text);
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+}
+.options .segmented label:has(input:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  z-index: 1;
+}
+@media (hover: hover) {
+  .options .segmented label:not(:has(input:checked)):hover {
+    color: var(--text);
+  }
+}
+@media (max-width: 35.999rem) {
+  .options fieldset {
+    width: 100%;
+  }
+  .options .segmented {
+    display: flex;
+    width: 100%;
+  }
+  .options .segmented label {
+    flex: 1 1 0;
+  }
+}
+@media (pointer: coarse) {
+  .options > .text-button,
+  .keys-open {
+    display: none;
+  }
 }
 
-/* The keyboard shortcuts: a modal dialog, opened by its button or "?". */
-.keys {
-  width: min(26rem, calc(100vw - 2rem));
-  padding: var(--space-2) var(--space-3);
+/* ---- Modal Dialogs (Shortcuts & Confirmation) ----------------------- */
+
+.keys,
+.confirm-dialog {
+  width: min(26rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-3);
   border: 1px solid var(--rule);
-  border-radius: 0.5rem;
-  background: var(--page);
+  border-radius: 0.625rem;
+  background: var(--raised);
   color: var(--text);
+  box-shadow: var(--shadow);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
-.keys::backdrop {
-  background: rgb(0 0 0 / 0.45);
+.keys::backdrop,
+.confirm-dialog::backdrop {
+  background: var(--scrim);
 }
 .keys h2 {
   margin-top: 0;
-  font-size: 1.25rem;
+  font-size: var(--text-subhead);
 }
 .keys dl div {
   display: flex;
@@ -659,17 +1233,45 @@ kbd {
   border-bottom-width: 2px;
   border-radius: 0.25rem;
   background: var(--surface);
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   text-align: center;
 }
 
-/* One verse per row: its number and its English. */
+.confirm-message {
+  margin: 0;
+  line-height: 1.5;
+}
+.confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+.confirm-dialog [data-confirm-ok] {
+  background: var(--danger-solid);
+  border-color: var(--danger-solid);
+  color: var(--on-accent);
+}
+@media (hover: hover) {
+  .confirm-dialog [data-confirm-ok]:not(:disabled):not([aria-disabled="true"]):hover {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: var(--on-accent);
+  }
+}
+
+/* ---- Verses & English Layers ---------------------------------------- */
+
 .verses {
+  container-type: inline-size;
   margin-block: var(--space-2) var(--space-4);
+}
+.verses:has(.vn-alt) {
+  --vn-col: var(--space-5);
 }
 .verse {
   display: grid;
-  grid-template-columns: 2.75rem minmax(0, 1fr);
+  grid-template-columns: var(--vn-col) minmax(0, 1fr);
   column-gap: var(--space-1);
   margin-bottom: 0.4rem;
   scroll-margin-top: var(--space-2);
@@ -683,9 +1285,9 @@ kbd {
   min-height: 1.5rem;
   padding-top: 0.2rem;
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-variant-numeric: lining-nums tabular-nums;
-  text-align: right;
+  text-align: end;
   color: var(--text-secondary);
   text-decoration: none;
 }
@@ -696,16 +1298,18 @@ kbd {
   }
 }
 .verse:target,
-.verse:has(.anchor:target) {
-  background: var(--surface);
+.verse:has(.anchor:target),
+.footnotes li:target {
+  background: var(--pointed);
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: var(--space-1);
 }
-/* A verse's numbers in English Bibles and the Septuagint where they differ
-   from its own (#67), small under it; a chapter with them widens the column. */
-.verses:has(.vn-alt) .verse {
-  grid-template-columns: var(--space-5) minmax(0, 1fr);
+.footnotes li:target {
+  color: var(--text);
 }
 .vn-alt {
   display: block;
+  font-size: 0.75rem;
   line-height: 1.3;
 }
 .vn-alt span {
@@ -725,12 +1329,11 @@ h1 .alt {
   max-width: var(--measure);
 }
 
-/* The English layers: the literal by default, the readable or both side by
-   side as the options bar says. A verse with no readable English has one
-   plain .en, shown whatever is chosen. */
+/* English layers: literal by default, readable or both as chosen. */
 .en.rd,
 .layer-note,
-.verse.layer-heads {
+.verse.layer-heads,
+.layer-label {
   display: none;
 }
 .chapter:has(input[name="layer"][value="readable"]:checked) .en.lit {
@@ -742,24 +1345,24 @@ h1 .alt {
 .chapter:has(input[name="layer"][value="both"]:checked) .layer-note {
   display: block;
 }
-/* Both: the readable is ruled on its left, and the heads say which is which. */
-.chapter:has(input[name="layer"][value="both"]:checked) .verse.layer-heads {
-  display: grid;
+.chapter:has(input[name="layer"][value="both"]:checked) .layer-label {
+  display: inline;
 }
 .chapter:has(input[name="layer"][value="both"]:checked) .en.rd {
-  padding-left: var(--space-1);
-  border-left: 3px solid var(--rule);
+  margin-top: 0.35rem;
+  padding-inline-start: var(--space-1);
+  border-inline-start: 3px solid var(--rule);
 }
 .layer-heads .cols {
   grid-column: 2 / -1;
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
 }
-@media (min-width: 48rem) {
-  .chapter:has(input[name="layer"][value="both"]:checked) {
-    max-width: 72rem;
+@container (min-width: 44rem) {
+  .chapter:has(input[name="layer"][value="both"]:checked) .verse.layer-heads {
+    display: grid;
   }
   .chapter:has(input[name="layer"][value="both"]:checked) .vbody,
   .layer-heads .cols {
@@ -767,15 +1370,25 @@ h1 .alt {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     column-gap: var(--space-3);
   }
+  .chapter:has(input[name="layer"][value="both"]:checked) .en.rd {
+    margin-top: 0;
+  }
   .chapter:has(input[name="layer"][value="both"]:checked) .vbody > :not(.en) {
     grid-column: 1 / -1;
+  }
+  .chapter:has(input[name="layer"][value="both"]:checked) .vbody > .footnotes.rd {
+    grid-column: 2;
+    padding-inline-start: var(--space-1);
+    border-inline-start: 3px solid var(--rule);
   }
 }
 
 .interruption {
-  margin: var(--space-2) 0 var(--space-2) calc(2.75rem + var(--space-1));
+  margin-block: var(--space-2);
+  margin-inline-start: calc(var(--vn-col) + var(--space-1));
+  margin-inline-end: 0;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 
@@ -795,17 +1408,17 @@ h1 .alt {
   text-decoration: none;
 }
 .pager a[rel="next"] {
-  margin-left: auto;
-  text-align: right;
+  margin-inline-start: auto;
+  text-align: end;
 }
 .pager span {
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   color: var(--text-secondary);
 }
 
 .edition {
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .edition a {
   display: inline-flex;
@@ -813,11 +1426,47 @@ h1 .alt {
   min-height: 2.75rem;
 }
 
-/* ---- Study edition (/study/) ---------------------------------------- */
+/* ---- Study Edition (/study/) ---------------------------------------- */
 
 .chapter.study {
   max-width: 72rem;
 }
+.study-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.study-main {
+  min-width: 0;
+}
+.rail-empty {
+  display: none;
+}
+@media (min-width: 64rem) {
+  .study-grid {
+    grid-template-columns: minmax(0, 1fr) 21rem;
+    align-items: start;
+  }
+  .study-rail {
+    position: sticky;
+    top: var(--space-2);
+    max-height: calc(100dvh - 2 * var(--space-2));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .rail-empty {
+    display: block;
+    margin: 0;
+    padding: var(--space-3);
+    border: 1px dashed var(--hairline);
+    border-radius: 0.625rem;
+    color: var(--text-secondary);
+    font-family: var(--sans);
+    font-size: var(--text-sm);
+    line-height: 1.5;
+  }
+}
+
 .study .verse {
   margin-bottom: var(--space-2);
 }
@@ -841,24 +1490,26 @@ h1 .alt {
   display: inline-flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 0.15rem;
   min-width: 1.5rem;
   min-height: 2.75rem;
   margin: 0;
-  padding: 0.125rem 0.375rem;
+  padding: 0.2rem 0.375rem;
   border: 1px solid transparent;
   border-radius: 0.375rem;
   background: none;
   color: var(--text);
   font: inherit;
-  text-align: left;
+  text-align: start;
 }
 button.w,
 .w[role="button"] {
   cursor: pointer;
 }
 .w .g {
+  font-family: var(--greek);
   font-size: 1.375rem;
-  line-height: 1.3;
+  line-height: 1.4;
 }
 /* Other manuscripts read otherwise here (#217): a dotted underline, so the
    mark does not rest on color; the readings are in the word's details. */
@@ -869,7 +1520,7 @@ button.w,
 }
 .w .e {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   line-height: 1.3;
   color: var(--text-secondary);
 }
@@ -880,17 +1531,19 @@ button.w,
   }
 }
 /* Pointed at: tinted and outlined; being said: tinted and underlined, so
-   neither state rests on color alone. The focus ring is its own. */
-.w.pointed,
+   neither state rests on color alone or relies on box-shadow. */
+.w.pointed {
+  background: var(--pointed);
+  border-color: var(--pointed-border);
+}
 .seg.pointed {
   background: var(--pointed);
-}
-.w.pointed {
-  border-color: var(--rule);
+  text-decoration: underline 2px var(--pointed-border);
+  text-underline-offset: 0.2em;
 }
 .w.speaking {
   background: var(--speaking);
-  box-shadow: inset 0 -3px 0 var(--accent);
+  border-bottom: 3px solid var(--accent);
 }
 .w.pointed .e,
 .w.speaking .e {
@@ -899,11 +1552,12 @@ button.w,
 .study .en {
   max-width: var(--measure);
 }
+
 /* A verse's manuscripts (#217): a native disclosure under its English. */
 .witnesses {
   max-width: var(--measure);
   margin-top: 0.25rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   line-height: 1.5;
 }
 .witnesses summary {
@@ -911,7 +1565,7 @@ button.w,
   min-height: 1.5rem;
   padding-block: 0.125rem;
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   color: var(--text-secondary);
   cursor: pointer;
 }
@@ -926,14 +1580,14 @@ button.w,
 .witnesses dl {
   margin: var(--space-1) 0 0;
   padding: var(--space-1) var(--space-2);
-  border-left: 3px solid var(--hairline);
+  border-inline-start: 3px solid var(--hairline);
 }
 .witnesses dl div {
   margin-bottom: 0.5rem;
 }
 .witnesses dt {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
 }
@@ -943,13 +1597,13 @@ button.w,
 }
 .witnesses ul {
   margin: 0.25rem 0 0;
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 .witnesses [lang="grc"] {
   font-size: 1.0625rem;
 }
-/* The compare view (#217): the witnesses picked, side by side. A difference
-   is named in words and set off by a rule, so it does not rest on color. */
+
+/* The compare view (#217): witnesses side by side. */
 .compare fieldset {
   display: flex;
   flex-wrap: wrap;
@@ -958,9 +1612,8 @@ button.w,
   padding: 0;
   border: 0;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
-/* one group per edition, never merged (#217) */
 .compare legend {
   padding: 0;
   font-weight: 600;
@@ -993,13 +1646,13 @@ button.w,
   min-width: 0;
 }
 .compare td.differs {
-  box-shadow: inset 3px 0 0 var(--accent);
+  border-inline-start: 3px solid var(--accent);
 }
 .compare .kind,
 .compare .edition,
 .compare .unknown {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   color: var(--text-secondary);
 }
 .compare .kind,
@@ -1016,108 +1669,124 @@ button.w,
   border-radius: 2px;
 }
 
-.play,
-.close {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  padding: 0;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  background: var(--page);
-  color: var(--accent);
-  cursor: pointer;
-}
-.text-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  min-height: 2.75rem;
-  padding: 0.25rem 0.875rem;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  background: var(--page);
-  color: var(--text);
-  font-family: var(--sans);
-  font-size: 0.9375rem;
-  text-align: left;
-  cursor: pointer;
-}
-.text-button svg {
-  flex: none;
-  color: var(--accent);
-}
-@media (hover: hover) {
-  .play:hover,
-  .close:hover,
-  .text-button:hover {
-    border-color: var(--accent);
-  }
-}
-.error {
+/* Errors (clearly distinguished from neutral callouts and success) */
+.error,
+.account-form .hint.error,
+.error.in-place {
   max-width: var(--measure);
   margin-block: var(--space-1);
   padding: var(--space-1) var(--space-2);
-  border-left: 3px solid var(--accent);
-  background: var(--surface);
+  border: 1px solid var(--danger);
+  border-inline-start: 4px solid var(--danger);
+  border-radius: 0.375rem;
+  background: var(--danger-subtle);
+  color: var(--text);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 
-/* The word's details: a non-modal disclosure inside its verse, over the
-   verses below on a wide screen, a bottom sheet on a narrow one. Never taller
-   than the screen allows: it scrolls inside. */
+/* Word details: static in the desktop study rail, fixed bottom sheet on narrow
+   screens, and anchored popover inside /review/ verses (ReviewWords.tsx). */
 .details {
+  padding: 0 var(--space-2) var(--space-2);
+  border: 1px solid var(--rule);
+  border-radius: 0.625rem;
+  background: var(--raised);
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.5;
+  overscroll-behavior: contain;
+}
+.verse .details {
   position: absolute;
   z-index: 5;
   top: 100%;
-  left: 0;
+  inset-inline-start: 0;
   width: min(32rem, 100%);
   max-height: min(24em, 70dvh);
   overflow-y: auto;
-  overscroll-behavior: contain;
-  padding: var(--space-1) var(--space-2) var(--space-2);
-  border: 1px solid var(--rule);
-  border-radius: 0.5rem;
-  background: var(--surface);
-  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.2);
-  font-size: 1rem;
-  line-height: 1.5;
+  box-shadow: var(--shadow);
 }
-@media (max-width: 45em) {
-  .details {
+@media (max-width: 63.999rem) {
+  .study-rail .details {
     position: fixed;
     top: auto;
-    right: 0;
+    inset-inline: 0;
     bottom: 0;
+    z-index: 20;
     width: auto;
-    max-height: 60dvh;
+    max-height: 55dvh;
+    overflow-y: auto;
+    padding: 0 var(--space-2) calc(var(--space-2) + env(safe-area-inset-bottom));
     border-width: 1px 0 0;
-    border-radius: 0.75rem 0.75rem 0 0;
-    box-shadow: 0 -0.5rem 1.5rem rgb(0 0 0 / 0.25);
+    border-radius: 0.875rem 0.875rem 0 0;
+    box-shadow: var(--shadow-up);
   }
-  /* The sheet covers the lower 60%: the word it is about scrolls above it
-     (Study.tsx), and the last verse has room to. */
-  html:has(.details) {
-    scroll-padding-bottom: 60dvh;
+  .study-rail .details::before {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 0.25rem;
+    margin: 0.5rem auto 0;
+    border-radius: 999px;
+    background: var(--hairline);
   }
-  main:has(.details) {
-    padding-bottom: 60dvh;
+  html:has(.study-rail.has-details) {
+    scroll-padding-bottom: 58dvh;
+  }
+  main:has(.study-rail.has-details) {
+    padding-bottom: 58dvh;
+  }
+}
+@media (max-width: 45em) {
+  .verse .details {
+    position: fixed;
+    top: auto;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 20;
+    width: auto;
+    max-height: 55dvh;
+    padding: 0 var(--space-2) calc(var(--space-2) + env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 0.875rem 0.875rem 0 0;
+    box-shadow: var(--shadow-up);
+  }
+  .verse .details::before {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 0.25rem;
+    margin: 0.5rem auto 0;
+    border-radius: 999px;
+    background: var(--hairline);
+  }
+  html:has(.verse .details) {
+    scroll-padding-bottom: 58dvh;
+  }
+  main:has(.verse .details) {
+    padding-bottom: 58dvh;
   }
 }
 .details p {
   margin: 0 0 var(--space-1);
 }
 .details-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-1);
+  padding: var(--space-2) 0 var(--space-1);
+  margin-bottom: var(--space-1);
+  background: var(--raised);
+  border-bottom: 1px solid var(--hairline);
 }
 .dw {
-  padding-top: 0.4rem;
+  min-width: 0;
+  padding-top: 0.25rem;
   font-size: 1.375rem;
 }
 .dw .lemma {
@@ -1139,7 +1808,7 @@ button.w,
 }
 .details dt {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
 }
@@ -1149,12 +1818,17 @@ button.w,
 .details summary {
   padding-block: 0.5rem;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   cursor: pointer;
+}
+@media (hover: hover) {
+  .details summary:hover {
+    color: var(--accent);
+  }
 }
 .details ul {
   margin: 0 0 var(--space-1);
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 .details li {
   margin-bottom: 0.5rem;
@@ -1164,7 +1838,7 @@ button.w,
   align-items: center;
   min-height: 2.75rem;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 
 /* ---- Concordance (/concordance/) ------------------------------------ */
@@ -1173,6 +1847,7 @@ button.w,
 .listen .meta {
   font-family: var(--sans);
   font-size: 0.875rem;
+  font-variant-numeric: lining-nums tabular-nums;
   color: var(--text-secondary);
 }
 .lemmas {
@@ -1193,7 +1868,7 @@ button.w,
   font-size: 1.1875rem;
 }
 .senses {
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 .senses li {
   margin-bottom: var(--space-1);
@@ -1214,16 +1889,20 @@ button.w,
   min-height: 2.75rem;
   padding-block: 0.6rem;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   cursor: pointer;
 }
-/* Each verse a target of at least 24px, set apart by space, not commas. */
+@media (hover: hover) {
+  .concordance summary:hover {
+    color: var(--accent);
+  }
+}
 .refs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 0.5rem;
+  gap: var(--space-1) var(--space-2);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   font-variant-numeric: lining-nums tabular-nums;
 }
 .refs a {
@@ -1232,10 +1911,6 @@ button.w,
   justify-content: center;
   min-width: 2.75rem;
   min-height: 1.75rem;
-}
-/* Shown by main.tsx once it can play. */
-button[hidden] {
-  display: none;
 }
 .concordance .say .error {
   margin: 0;
@@ -1265,37 +1940,83 @@ button[hidden] {
   margin: 0;
 }
 
-/* ---- Data (/data/) ------------------------------------------------- */
+/* ---- Data & MCP (/data/, /mcp/) ------------------------------------- */
 
 .download {
   margin-block: var(--space-3);
-  padding: var(--space-2) var(--space-3);
-  background: var(--surface);
-  border-left: 3px solid var(--accent);
+  padding: var(--space-3);
+  background: var(--raised);
+  border: 1px solid var(--hairline);
+  border-radius: 0.625rem;
 }
 .download h2 {
   margin-top: 0;
 }
 .download ul {
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 .download li {
   margin-bottom: var(--space-1);
 }
+
+.code-block {
+  margin-block: var(--space-2);
+  border: 1px solid var(--hairline);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  overflow: hidden;
+}
+.code-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 0.35rem 0.75rem;
+  border-bottom: 1px solid var(--hairline);
+  background: var(--raised);
+}
+.code-label {
+  font-family: var(--sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.copy-code {
+  min-height: 2.25rem;
+  padding: 0.15rem 0.75rem;
+  font-size: var(--text-xs);
+}
+.copy-code[data-copied="true"] {
+  border-color: var(--success);
+  background: var(--success-subtle);
+  color: var(--success);
+}
+.code-block pre {
+  margin: 0;
+  padding: var(--space-2);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 .data pre {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.data :not(.code-block) > pre {
   margin: var(--space-1) 0 var(--space-2);
   padding: var(--space-1) var(--space-2);
   background: var(--surface);
   border: 1px solid var(--hairline);
   border-radius: 0.5rem;
-  font-size: 0.875rem;
-  line-height: 1.45;
-  /* Wrapped, never scrolled sideways: the queries are short. */
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
 }
 .data td.num {
-  text-align: right;
+  text-align: end;
   font-variant-numeric: lining-nums tabular-nums;
 }
 
@@ -1313,7 +2034,7 @@ button[hidden] {
 .search-form label,
 .search-form legend {
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 .search-form .field {
@@ -1321,6 +2042,7 @@ button[hidden] {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-1);
+  margin-bottom: var(--space-1);
 }
 .search-form .field label {
   flex-basis: 100%;
@@ -1335,9 +2057,6 @@ button[hidden] {
   background: var(--page);
   color: var(--text);
   font: inherit;
-}
-.search-form .button {
-  cursor: pointer;
 }
 .search-form fieldset {
   display: flex;
@@ -1374,7 +2093,7 @@ button[hidden] {
   font-weight: 600;
 }
 .hits {
-  padding-left: 0;
+  padding-inline-start: 0;
   list-style: none;
 }
 .hits li {
@@ -1386,29 +2105,27 @@ button[hidden] {
   align-items: center;
   min-height: 2.75rem;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .hits p {
   max-width: var(--measure);
   margin: 0 0 0.25rem;
 }
 .hits .gr {
+  font-family: var(--greek);
   font-size: 1.1875rem;
 }
 mark {
   background: var(--pointed);
   color: inherit;
+  font-weight: 600;
+  text-decoration: underline 2px var(--pointed-border);
+  text-underline-offset: 0.18em;
   border-radius: 2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
+/* ---- Poetry (Psalms) ------------------------------------------------ */
 
-/* Poetry (Psalms): a psalm's title set apart in italics, its English too
-   where the whole verse is title. */
 .words .l-t .g,
 .verse.title .en {
   font-style: italic;
@@ -1424,7 +2141,7 @@ mark {
   margin-inline-start: var(--space-3);
 }
 
-/* ---- Council accounts (/review/sign-in/, join, reset) --------------- */
+/* ---- Council Accounts (/review/sign-in/, join, reset) --------------- */
 
 .account-form {
   max-width: 28rem;
@@ -1436,7 +2153,7 @@ mark {
   display: block;
   margin-bottom: 0.3rem;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 .account-form .hint {
@@ -1444,6 +2161,12 @@ mark {
   font-family: var(--sans);
   font-size: 0.875rem;
   color: var(--text-secondary);
+}
+.account-form .field-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-1);
 }
 .account-form input[type="text"],
 .account-form input[type="password"] {
@@ -1474,21 +2197,14 @@ mark {
 }
 .account-form .terms h2 {
   margin: var(--space-3) 0 var(--space-1);
-  font-size: 1.3125rem;
-}
-.account-form .button {
-  cursor: pointer;
-}
-.account-form .button:not(.primary) {
-  background: var(--page);
+  font-size: var(--text-subhead);
 }
 .account-form .hint:last-child {
   margin-top: var(--space-2);
 }
 
-/* ---- Council review (/review/) -------------------------------------- */
+/* ---- Council Review (/review/) -------------------------------------- */
 
-/* A verse's two English layers under its Greek, each with its name. */
 .layers {
   display: grid;
   gap: 0.25rem;
@@ -1500,30 +2216,30 @@ mark {
   column-gap: var(--space-1);
 }
 .layers dt {
+  grid-column: 1;
   padding-top: 0.2rem;
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
 }
 .layers dd {
+  grid-column: 2;
+  max-width: var(--measure);
   margin: 0;
 }
 .layers dd.missing {
   font-style: italic;
   color: var(--text-secondary);
 }
-/* The literal steps back; the readable, the text under review, is ruled. */
 .layers dd.literal {
   color: var(--text-secondary);
 }
 .layers dd.readable {
-  padding-left: var(--space-1);
-  border-left: 3px solid var(--rule);
+  padding-inline-start: var(--space-1);
+  border-inline-start: 3px solid var(--rule);
 }
-/* On a verse's page: which version the readable layer shows (#166). */
 .layers dd.switch {
-  grid-column: 2;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1545,31 +2261,37 @@ mark {
   align-items: center;
   min-height: 2.75rem;
   padding: 0 0.65rem;
+  border: 1px solid transparent;
   border-radius: 999px;
-  font-variant-numeric: lining-nums;
+  font-variant-numeric: lining-nums tabular-nums;
   text-decoration: none;
 }
 .switch a[aria-current] {
+  border-color: var(--rule);
   background: var(--surface);
-  box-shadow: inset 0 0 0 1px var(--rule);
   color: var(--text);
   font-weight: 600;
+}
+@media (hover: hover) {
+  .switch a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
 }
 @media (max-width: 30rem) {
   .layers div {
     grid-template-columns: minmax(0, 1fr);
   }
-  .layers dd.switch {
+  .layers dd {
     grid-column: 1;
   }
 }
 
-/* Under a review page's title: the counts, the links, where to go next. */
 .subline {
   max-width: var(--measure);
   margin: 0 0 var(--space-2);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .subline a {
@@ -1592,7 +2314,6 @@ mark {
   padding-inline-end: var(--space-1);
   border-radius: 0.375rem;
 }
-/* A verse waiting for the signed-in member's approval. */
 .review .verse.needs {
   background: var(--surface);
 }
@@ -1600,21 +2321,78 @@ h2 .count {
   font-family: var(--sans);
   font-size: 1rem;
   font-weight: 400;
+  font-variant-numeric: lining-nums tabular-nums;
   color: var(--text-secondary);
 }
 
-/* A verse's page: the threads beside the work on wide screens. */
+/* Mobile section tabs on a verse's review page (< 62rem) */
+.review-tabs {
+  display: none;
+}
+@media (max-width: 61.999rem) {
+  .review-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 8;
+    display: flex;
+    gap: 0.35rem;
+    overflow-x: auto;
+    margin-block: var(--space-2) var(--space-1);
+    padding: var(--space-1) 0;
+    background: var(--page);
+    border-bottom: 1px solid var(--hairline);
+    font-family: var(--sans);
+  }
+  .review-tab {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.9rem;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    font-variant-numeric: lining-nums tabular-nums;
+    cursor: pointer;
+  }
+  .review-tab[aria-pressed="true"] {
+    border-color: var(--accent-solid);
+    background: var(--accent-solid);
+    color: var(--on-accent);
+  }
+  .detail[data-active-tab] [data-tab] {
+    display: none;
+  }
+  .detail[data-active-tab="write"] [data-tab="write"],
+  .detail[data-active-tab="threads"] [data-tab="threads"],
+  .detail[data-active-tab="versions"] [data-tab="versions"],
+  .detail[data-active-tab="approvals"] [data-tab="approvals"] {
+    display: block;
+  }
+}
+
 .detail {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0 var(--space-4);
 }
 .detail h2 {
   margin: var(--space-3) 0 var(--space-1);
-  font-size: 1.1875rem;
+  font-size: 1.375rem;
+  line-height: 1.25;
   font-weight: 600;
 }
 .detail h3 {
-  font-size: inherit;
+  font-size: 1.0625rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+.detail .work > section + section {
+  margin-top: var(--space-4);
 }
 @media (min-width: 62rem) {
   .detail {
@@ -1623,15 +2401,20 @@ h2 .count {
   }
 }
 
-/* ---- Council members, for admins (/review/members/) ------------------ */
+/* ---- Council Members (/review/members/) ----------------------------- */
 
 .members,
 .progress {
   max-width: 64rem;
 }
+.members .lede,
+.progress .lede,
+.progress .note {
+  max-width: var(--measure);
+}
 .members h2 {
   margin: 0 0 var(--space-2);
-  font-size: 1.25rem;
+  font-size: var(--text-subhead);
 }
 .members .acts {
   display: flex;
@@ -1670,11 +2453,16 @@ h2 .count {
   border-radius: 0.375rem;
   background: var(--page);
   color: var(--text);
-  font-family: ui-monospace, "SF Mono", Menlo, monospace;
-  font-size: 0.875rem;
+  font-size: 1rem;
+}
+@media (min-width: 40rem) {
+  .new-link input {
+    font-size: 0.875rem;
+  }
 }
 .members-more {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3);
   margin-top: var(--space-4);
 }
@@ -1720,15 +2508,19 @@ h2 .count {
   padding: 0;
   list-style: none;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .pending li {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-2);
+  gap: var(--space-1) var(--space-2);
   padding-block: var(--space-1);
   border-top: 1px solid var(--hairline);
+}
+.pending li > span {
+  min-width: 0;
 }
 .pending small {
   display: block;
@@ -1742,8 +2534,8 @@ h2 .count {
   color: var(--text-secondary);
 }
 
-/* A verse's readable versions (#118): the edit form, the history, one
-   version opened and two compared. */
+/* ---- Versions, Diffs & History -------------------------------------- */
+
 .versions {
   max-width: var(--measure);
 }
@@ -1766,12 +2558,14 @@ h2 .count {
   resize: vertical;
 }
 .notice {
+  max-width: var(--measure);
   margin-block: var(--space-1);
   padding: var(--space-1) var(--space-2);
-  border-left: 3px solid var(--rule);
+  border-inline-start: 3px solid var(--rule);
+  border-radius: 0 0.375rem 0.375rem 0;
   background: var(--surface);
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .version-text {
   margin: 0;
@@ -1785,19 +2579,25 @@ h2 .count {
   background: var(--surface);
 }
 .diff del {
-  color: var(--text-secondary);
-  text-decoration-thickness: 1px;
+  background: var(--danger-subtle);
+  color: var(--danger);
+  text-decoration: line-through;
+  padding: 0 0.12em;
+  border-radius: 2px;
 }
 .diff ins {
-  text-decoration-color: var(--accent);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
+  background: var(--success-subtle);
+  color: var(--success);
+  text-decoration: none;
+  border-bottom: 2px solid var(--success);
+  padding: 0 0.12em;
+  border-radius: 2px;
 }
 .history {
   padding-inline-start: 0;
   list-style: none;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .history li {
   display: grid;
@@ -1810,9 +2610,13 @@ h2 .count {
   border-radius: 0.375rem;
   background: var(--surface);
 }
+.history li.current,
+.history li.current + li {
+  border-top-color: transparent;
+}
 .history .v {
   font-weight: 700;
-  font-variant-numeric: lining-nums;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 .history .version-text {
   font-family: var(--serif);
@@ -1838,16 +2642,12 @@ h2 .count {
 .compare-form label {
   display: block;
   margin-bottom: 0.3rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
-.compare-form .button {
-  background: var(--page);
-  cursor: pointer;
-}
 
-/* Comment threads (#120): words with an open thread carry a dotted
-   underline and link to it; each thread lists its comments. */
+/* ---- Comment Threads (#120) ----------------------------------------- */
+
 .threaded,
 .w.threaded .g {
   color: inherit;
@@ -1858,13 +2658,22 @@ h2 .count {
 .w.threaded {
   text-decoration: none;
 }
-/* With the script (council.ts): a thread pointed at or focused, and its words. */
 .threaded.lit,
 .w.threaded.lit {
   background: var(--pointed);
+  color: var(--text);
+}
+.threaded.lit,
+.w.threaded.lit .g {
+  text-decoration-style: solid;
+  text-decoration-thickness: 2px;
+}
+.w.threaded.lit .e {
+  color: var(--text);
 }
 .thread.lit {
   border-color: var(--accent);
+  border-width: 2px;
 }
 .selection-bar {
   margin: var(--space-1) 0 0;
@@ -1879,7 +2688,7 @@ h2 .count {
   margin-block: var(--space-2);
   padding: var(--space-2);
   border: 1px solid var(--hairline);
-  border-radius: 0.375rem;
+  border-radius: 0.5rem;
 }
 .thread h3 {
   margin-top: 0;
@@ -1887,6 +2696,11 @@ h2 .count {
 .thread summary {
   min-height: 1.5rem;
   cursor: pointer;
+}
+@media (hover: hover) {
+  .thread summary:hover {
+    color: var(--accent);
+  }
 }
 .byline {
   margin: 0;
@@ -1906,6 +2720,24 @@ h2 .count {
   margin: 0.25rem 0 0;
   white-space: pre-line;
 }
+
+/* Reply & New-Thread disclosures */
+details.reply-disclosure {
+  margin-top: var(--space-1);
+}
+details.reply-disclosure > summary,
+details.thread-disclosure > summary {
+  list-style: none;
+}
+details.reply-disclosure > summary::-webkit-details-marker,
+details.thread-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+details.reply-disclosure[open] > summary,
+details.thread-disclosure[open] > summary {
+  margin-bottom: var(--space-2);
+}
+
 .account-form.thread-form {
   max-width: var(--measure);
 }
@@ -1924,7 +2756,6 @@ h2 .count {
   width: 100%;
   resize: vertical;
 }
-/* Each word layer's From and To lists (#168), named by the legend. */
 .thread-form .range {
   display: flex;
   flex-wrap: wrap;
@@ -1935,6 +2766,10 @@ h2 .count {
 }
 .thread-form .range[hidden] {
   display: none;
+}
+.thread-form .range .field {
+  min-width: 0;
+  max-width: 100%;
 }
 .thread-form .range legend {
   margin-bottom: 0.3rem;
@@ -1947,13 +2782,9 @@ h2 .count {
 .resolve-form {
   margin-top: var(--space-1);
 }
-.resolve-form .button {
-  background: var(--page);
-  cursor: pointer;
-}
 
-/* Approvals and acceptance (#119): each verse's status, who approves what,
-   and the admin's form to accept without full approval. */
+/* ---- Approvals, Status Chips & Admin Override ----------------------- */
+
 .vstatus {
   display: flex;
   flex-wrap: wrap;
@@ -1961,33 +2792,40 @@ h2 .count {
   gap: 0.5rem 0.75rem;
   margin: 0.75rem 0 0;
   font-family: var(--sans);
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
+/* Status chips: squared non-button tags, never solid CTA pills. */
 .chip {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   min-height: 1.75rem;
-  padding: 0 0.65rem;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  font-size: 0.8125rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--text-xs);
   font-weight: 600;
-  font-variant-numeric: lining-nums;
-  white-space: nowrap;
+  line-height: 1.3;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 .chip.none {
   border-style: dashed;
+  border-color: var(--hairline);
+  background: transparent;
   color: var(--text-secondary);
   font-weight: 500;
 }
 .chip.accepted {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
+  border-color: var(--success);
+  background: var(--success-subtle);
+  color: var(--success);
 }
 .chip.forced {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--warning);
+  background: var(--warning-subtle);
+  color: var(--warning);
 }
 .vstatus .you {
   color: var(--text-secondary);
@@ -1998,6 +2836,21 @@ h2 .count {
 .vstatus a.text-button {
   text-decoration: none;
 }
+a.open-verse {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.25rem;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+@media (hover: hover) {
+  a.open-verse:hover {
+    color: var(--accent);
+  }
+}
+
 .new-thread-panel h3 {
   margin-top: 0;
 }
@@ -2009,18 +2862,19 @@ h2 .count {
   margin: var(--space-1) 0 var(--space-2);
   padding: 0;
   list-style: none;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .roster li {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space-2);
+  gap: var(--space-1) var(--space-2);
   padding-block: 0.45rem;
   border-top: 1px solid var(--hairline);
 }
 .roster li span:last-child {
   color: var(--text-secondary);
-  text-align: right;
+  text-align: end;
 }
 .roster li span.yes {
   color: var(--text);
@@ -2046,12 +2900,13 @@ h2 .count {
 }
 .force > .panel {
   margin: 0;
-  border-color: var(--accent);
+  border-color: var(--warning);
+  background: var(--warning-subtle);
 }
 .force > .panel > legend {
   padding: 0 0.35rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--warning);
 }
 .force .roles {
   display: flex;
@@ -2082,14 +2937,13 @@ h2 .count {
 }
 .members .num,
 .progress .num {
-  text-align: right;
+  text-align: end;
   font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
 }
 
-/* The alignment of a readable version to the Greek (#200): each word a
-   checkbox chip, dashed while it is in no group, with its group's number;
-   below, the groups. An approve control waiting on it says why. */
+/* ---- Alignment Editor (#200) ---------------------------------------- */
+
 .align {
   max-width: var(--measure);
   font-family: var(--sans);
@@ -2114,6 +2968,7 @@ h2 .count {
   padding: 0 0.65rem;
   border: 1px solid var(--rule);
   border-radius: 0.375rem;
+  background: var(--page);
   font-family: var(--serif);
   font-size: 1.0625rem;
   cursor: pointer;
@@ -2125,42 +2980,72 @@ h2 .count {
   accent-color: var(--accent);
 }
 .aw:has(input:checked) {
-  border-color: var(--accent);
+  border-color: var(--pointed-border);
   background: var(--pointed);
+}
+@media (hover: hover) {
+  .aw:hover {
+    border-color: var(--accent);
+  }
 }
 .aw .gnum {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 600;
-  font-variant-numeric: lining-nums;
+  font-variant-numeric: lining-nums tabular-nums;
   color: var(--text-secondary);
 }
 .align .acts {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.25rem var(--space-2);
+  gap: var(--space-1);
+}
+@media (max-width: 47.999rem) {
+  .align-form.has-selection .acts.align-sticky-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 6;
+    margin-inline: calc(-1 * var(--space-2));
+    padding: var(--space-1) var(--space-2) calc(var(--space-1) + env(safe-area-inset-bottom));
+    background: var(--raised);
+    border-top: 1px solid var(--rule);
+    box-shadow: var(--shadow-up);
+  }
 }
 .align-groups {
-  padding-inline-start: 1.75rem;
-  font-size: 0.9375rem;
+  padding-inline-start: 0;
+  list-style: none;
+  counter-reset: align-group;
+  font-size: var(--text-sm);
 }
 .align-groups li {
-  padding-block: 0.25rem;
+  counter-increment: align-group;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem var(--space-1);
+  padding-block: 0.35rem;
+}
+.align-groups li::before {
+  content: counter(align-group) ".";
+  min-width: 1.5rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 .align-groups [lang="grc"] {
-  font-family: var(--serif);
+  font-family: var(--greek);
   font-size: 1.0625rem;
 }
 .align-groups .supplied {
   font-style: italic;
   color: var(--text-secondary);
 }
-.align-groups .text-button {
-  margin-inline-start: var(--space-1);
-}
 .align-left.done {
-  border-left-color: var(--accent);
+  background: var(--success-subtle);
+  border-inline-start: 3px solid var(--success);
+  color: var(--text);
 }
 .blocked {
   display: inline-flex;
@@ -2168,24 +3053,14 @@ h2 .count {
   align-items: center;
   gap: 0.25rem var(--space-1);
 }
-.button[aria-disabled="true"] {
-  border-style: dashed;
-  color: var(--text-secondary);
-  cursor: not-allowed;
-}
-@media (hover: hover) {
-  .button[aria-disabled="true"]:hover {
-    border-color: var(--rule);
-    color: var(--text-secondary);
-  }
-}
 .blocked .hint,
 .align .hint {
   color: var(--text-secondary);
   font-size: 0.875rem;
 }
 
-/* Earlier renderings (#201): each Greek phrase, then how accepted verses rendered it. */
+/* ---- Earlier Renderings & Suggested Version (#201, #202) ------------ */
+
 .renderings {
   max-width: var(--measure);
   font-family: var(--sans);
@@ -2197,14 +3072,14 @@ h2 .count {
 .precedents {
   padding: 0;
   list-style: none;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 .precedents > li {
   padding-block: 0.45rem;
   border-top: 1px solid var(--hairline);
 }
 .precedents .greek {
-  font-family: var(--serif);
+  font-family: var(--greek);
   font-size: 1.0625rem;
 }
 .precedents ul {
@@ -2212,7 +3087,6 @@ h2 .count {
   padding-inline-start: 1.25rem;
 }
 
-/* A suggested version (#202): the verse, then its pieces and their sources. */
 .suggested {
   max-width: var(--measure);
   font-family: var(--sans);
@@ -2227,27 +3101,24 @@ h2 .count {
 }
 .pieces {
   padding-inline-start: 1.75rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
 }
 
-/* ---- Needs attention (/review/attention/, #121) ---------------------- */
+/* ---- Needs Attention (/review/attention/, #121) --------------------- */
 
-.masthead nav a.attention-link {
-  gap: 0.4rem;
-  color: var(--text);
-}
 .attention .count,
 .attention-link .count {
   display: inline-flex;
   align-items: center;
-  min-width: 1.5rem;
   justify-content: center;
+  min-width: 1.5rem;
   padding: 0 0.45rem;
+  border: 1px solid var(--warning);
   border-radius: 999px;
-  background: var(--accent);
-  color: var(--on-accent);
+  background: var(--warning-subtle);
+  color: var(--warning);
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   font-weight: 700;
   font-variant-numeric: lining-nums tabular-nums;
 }
@@ -2256,7 +3127,7 @@ h2 .count {
   align-items: center;
   gap: var(--space-1);
   margin: var(--space-3) 0 var(--space-1);
-  font-size: 1.25rem;
+  font-size: var(--text-subhead);
 }
 .attention-list {
   max-width: var(--measure);
@@ -2287,10 +3158,8 @@ h2 .count {
   color: var(--text-secondary);
 }
 
-/* ---- Council progress (/review/, #122) -------------------------------- */
+/* ---- Council Progress (/review/, #122) ------------------------------ */
 
-/* A verse count's bar: accepted, in review, then the hairline for the rest.
-   The numbers beside it say the same, so the bar is hidden from readers. */
 .progress .bar {
   display: flex;
   min-width: 8rem;
@@ -2299,6 +3168,14 @@ h2 .count {
   overflow: hidden;
   border-radius: 2px;
   background: var(--hairline);
+}
+.progress .bar i {
+  display: block;
+  height: 100%;
+}
+.progress .bar i[style="width:0%"],
+.progress .bar i[style="width: 0%"] {
+  display: none;
 }
 .progress .key {
   display: flex;
@@ -2312,24 +3189,29 @@ h2 .count {
   display: inline-block;
   width: 0.9rem;
   height: 0.9rem;
-  margin-right: 0.35rem;
+  margin-inline-end: 0.35rem;
   vertical-align: -2px;
   border-radius: 2px;
   background: var(--hairline);
 }
 .progress i.accepted {
-  background: var(--accent);
+  background: var(--success);
 }
 .progress i.in-review {
-  background: color-mix(in oklab, var(--accent) 38%, var(--page));
+  background: var(--progress-review);
+}
+.progress
+  .bar
+  i.accepted:not([style="width:0%"]):not([style="width: 0%"])
+  + i.in-review:not([style="width:0%"]):not([style="width: 0%"]) {
+  border-inline-start: 1px solid var(--page);
 }
 
-/* Footnotes in the readable layer (#259): a lettered marker after the
-   footnoted words, linking to its note in a list below the verse or chapter;
-   the note's letter links back. */
+/* ---- Footnotes (#259) ----------------------------------------------- */
+
 .fn-mark {
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: var(--text-xs);
   line-height: 0;
 }
 .fn-mark a {
@@ -2337,8 +3219,7 @@ h2 .count {
   text-decoration: none;
   scroll-margin-top: var(--space-2);
 }
-.fn-mark a:target,
-.footnotes li:target {
+.fn-mark a:target {
   background: var(--pointed);
 }
 .footnotes {
@@ -2346,25 +3227,20 @@ h2 .count {
   margin: var(--space-1) 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.9375rem;
+  font-size: var(--text-sm);
   color: var(--text-secondary);
 }
 .footnotes li {
   scroll-margin-top: var(--space-2);
 }
 .fn-back {
-  margin-right: 0.25em;
+  margin-inline-end: 0.25em;
   font-family: var(--sans);
   font-weight: 600;
 }
 .fn-words {
   font-style: italic;
 }
-.account-form .field-tools {
-  margin-bottom: var(--space-1);
-}
-/* /read/ lists a chapter's footnotes below it; /study/ each verse's below its
-   readable English, shown and hidden with it. */
 .chapter-notes {
   margin-bottom: var(--space-3);
   padding-top: var(--space-2);
@@ -2381,35 +3257,261 @@ h2 .count {
 .chapter:has(input[name="layer"][value="both"]:checked) .footnotes.rd {
   display: block;
 }
-@media (min-width: 48rem) {
-  .chapter:has(input[name="layer"][value="both"]:checked) .vbody > .footnotes.rd {
-    grid-column: 2;
-    padding-left: var(--space-1);
-    border-left: 3px solid var(--rule);
-  }
-}
 
-/* Suggest with AI (#260): a ring while the model answers, spinning unless
-   reduced motion is asked for; the label says "Suggesting…" either way. */
+/* ---- Suggest with AI (#260) ----------------------------------------- */
+
 .text-button[data-ai-suggest][aria-busy="true"] {
   cursor: progress;
 }
-.text-button[data-ai-suggest][aria-busy="true"]::before {
-  content: "";
-  flex: none;
-  width: 1em;
-  height: 1em;
-  border: 2px solid var(--hairline);
-  border-top-color: var(--accent);
-  border-radius: 50%;
-}
 @media (prefers-reduced-motion: no-preference) {
   .text-button[data-ai-suggest][aria-busy="true"]::before {
+    content: "";
+    flex: none;
+    width: 1em;
+    height: 1em;
+    border: 2px solid var(--hairline);
+    border-top-color: var(--accent);
+    border-radius: 50%;
     animation: spin 0.8s linear infinite;
   }
 }
 @keyframes spin {
   to {
     transform: rotate(1turn);
+  }
+}
+
+/* ---- Responsive Stacked Mobile Table Cards (< 40rem) ---------------- */
+
+@media (max-width: 40rem) {
+  .progress .table-scroll,
+  .members .table-scroll,
+  .compare .table-scroll {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .progress table,
+  .members table,
+  .compare table {
+    min-width: 0;
+    display: block;
+  }
+  .progress thead,
+  .members thead,
+  .compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .progress tbody,
+  .members tbody,
+  .compare tbody {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .progress tbody tr,
+  .members tbody tr,
+  .compare tbody tr {
+    display: grid;
+    gap: 0.35rem;
+    padding: var(--space-2);
+    border: 1px solid var(--hairline);
+    border-radius: 0.5rem;
+    background: var(--raised);
+  }
+  .progress tbody th,
+  .progress tbody td,
+  .members tbody th,
+  .members tbody td,
+  .compare tbody td {
+    padding: 0;
+    border: 0;
+  }
+  .progress tbody th[scope="row"],
+  .members tbody th[scope="row"] {
+    font-size: 1.0625rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .progress tbody td,
+  .members tbody td,
+  .compare tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-2);
+    text-align: end;
+  }
+  .progress tbody td[data-label]::before,
+  .members tbody td[data-label]::before,
+  .compare tbody td[data-label]::before {
+    content: attr(data-label);
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-align: start;
+  }
+  .progress tbody td[data-label="Progress"] {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding-block: 0.2rem 0.35rem;
+  }
+  .progress .bar {
+    width: 100%;
+    min-width: 0;
+    margin-top: 0;
+  }
+  .members tbody td[data-label="Actions"] {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+    margin-top: 0.25rem;
+    padding-top: var(--space-1);
+    border-top: 1px solid var(--hairline);
+    text-align: start;
+  }
+  .compare tbody td {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+    padding-block: 0.25rem;
+    text-align: start;
+  }
+  .compare tbody td.differs {
+    padding-inline-start: var(--space-1);
+    border-inline-start: 3px solid var(--accent);
+  }
+}
+
+/* ---- Narrow Mobile Typography & Verse Stacking ---------------------- */
+
+@media (max-width: 35.999rem) {
+  body {
+    font-size: 1.0625rem;
+  }
+  main {
+    padding-inline: var(--space-2);
+  }
+  .colophon {
+    padding-inline: var(--space-2);
+  }
+  .w .g {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .verse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+  .vhead {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .vn {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    justify-self: start;
+    text-align: start;
+  }
+  .vn-alt {
+    display: inline-flex;
+    gap: 0.4rem;
+  }
+  .vn-alt span {
+    display: inline;
+  }
+  .interruption {
+    margin-inline-start: 0;
+  }
+}
+
+/* ---- Touch Target Elevation (Coarse Pointers) ----------------------- */
+
+@media (pointer: coarse) {
+  .vn,
+  .refs a,
+  .subline a,
+  .search .meta a,
+  .witnesses summary,
+  .thread summary,
+  .history a,
+  .fn-back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+  .vn,
+  .fn-back {
+    min-width: 2.25rem;
+  }
+  .fn-mark a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.25rem;
+    min-height: 2.75rem;
+    margin-block: -0.75rem;
+  }
+}
+
+/* ---- Print Stylesheet ----------------------------------------------- */
+
+@media print {
+  :root {
+    color-scheme: light;
+    --page: #ffffff;
+    --surface: #ffffff;
+    --raised: #ffffff;
+    --text: #000000;
+    --text-secondary: #333333;
+    --rule: #444444;
+    --hairline: #999999;
+    --accent: #000000;
+    --accent-strong: #000000;
+  }
+  .masthead,
+  .crumbs,
+  .options,
+  .study-guide,
+  .review-guide,
+  .review-tabs,
+  .pager,
+  .play,
+  .copy-code,
+  .details,
+  .study-rail,
+  dialog {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  .study-grid {
+    display: block;
+  }
+  .verse {
+    break-inside: avoid;
+  }
+  a {
+    color: #000000;
+    text-decoration: underline;
   }
 }

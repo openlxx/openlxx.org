@@ -126,21 +126,29 @@ export function ProgressPage({
           <tbody>
             {rows.map((r) => (
               <tr key={r.key}>
-                <th scope="row">
+                <th scope="row" data-label={what}>
                   <a href={book ? reviewHref(book.slug, r.key) : reviewBookHref(r.key)}>
                     {book ? chapterTitle(book.english, r.name) : r.name}
                   </a>
                 </th>
-                <td>
+                <td data-label="Progress">
                   <span className="bar" aria-hidden="true">
                     <i className="accepted" style={{ width: percent(r.accepted, r.verses) }} />
                     <i className="in-review" style={{ width: percent(r.inReview, r.verses) }} />
                   </span>
                 </td>
-                <td className="num">{n(r.accepted)}</td>
-                <td className="num">{n(r.inReview)}</td>
-                <td className="num">{n(r.verses - r.accepted - r.inReview)}</td>
-                <td className="num">{n(r.threads)}</td>
+                <td className="num" data-label="Accepted">
+                  {n(r.accepted)}
+                </td>
+                <td className="num" data-label="In review">
+                  {n(r.inReview)}
+                </td>
+                <td className="num" data-label="No version yet">
+                  {n(r.verses - r.accepted - r.inReview)}
+                </td>
+                <td className="num" data-label="Open threads">
+                  {n(r.threads)}
+                </td>
               </tr>
             ))}
           </tbody>

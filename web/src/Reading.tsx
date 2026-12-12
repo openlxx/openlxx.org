@@ -68,7 +68,7 @@ export function Crumbs({
   chapter,
 }: {
   root?: { href: string; label: string };
-  book?: { href: string; english: string };
+  book?: { href: string; english: string; lang?: string };
   chapter?: { href: string; title: string };
 }) {
   return (
@@ -79,12 +79,16 @@ export function Crumbs({
         </li>
         {book && (
           <li>
-            <a href={book.href}>{book.english}</a>
+            <a href={book.href} lang={book.lang} className={chapter ? undefined : "crumb-parent"}>
+              {book.english}
+            </a>
           </li>
         )}
         {chapter && (
           <li>
-            <a href={chapter.href}>{chapter.title}</a>
+            <a href={chapter.href} className="crumb-parent">
+              {chapter.title}
+            </a>
           </li>
         )}
       </ol>
@@ -94,9 +98,9 @@ export function Crumbs({
 
 export const DRAFT_NOTE = (
   <>
-    The English is the hyper-literal layer, generated from the Greek by rules and a concordance and
-    not yet reviewed. Words in [brackets] are supplied; the Greek has no word for them. See the{" "}
-    <a href="/#limits">limits</a>.
+    The English is the literal layer, generated from the Greek by rules and a concordance and not
+    yet reviewed. Words in [brackets] are supplied; the Greek has no word for them.{" "}
+    <a href="/#limits">See the project’s limits</a>.
   </>
 );
 
@@ -104,8 +108,8 @@ export const DRAFT_NOTE = (
 const READ_NOTE = (
   <>
     Only the readable English the review council has accepted is shown here. The Greek and the
-    literal English of every verse are on <a href={STUDY}>Study</a>. See the{" "}
-    <a href="/#limits">limits</a>.
+    literal English of every verse are on <a href={STUDY}>Study</a>.{" "}
+    <a href="/#limits">See the project’s limits</a>.
   </>
 );
 
@@ -224,13 +228,13 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
               <VerseNumber verse={item} href={`#${item.anchor}`} />
               {item.readable === null ? (
                 <p className="en missing">
-                  Not yet translated ·{" "}
+                  Not yet accepted ·{" "}
                   <a href={`${study}#${item.anchor}`}>
-                    Study<span className="visually-hidden"> verse {item.verse}</span>
+                    Read literal<span className="visually-hidden"> verse {item.verse}</span>
                   </a>{" "}
                   ·{" "}
                   <a href={reviewHref(slug, chapter.label, item.verse)}>
-                    Review<span className="visually-hidden"> verse {item.verse}</span>
+                    See review<span className="visually-hidden"> verse {item.verse}</span>
                   </a>
                 </p>
               ) : (

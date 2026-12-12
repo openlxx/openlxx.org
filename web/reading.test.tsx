@@ -33,7 +33,7 @@ describe("the reading text from the database", () => {
     expect(html).not.toContain("Show the Greek alongside");
     expect(html).toContain("No verse of this chapter has accepted readable English yet.");
     expect(html).toContain(
-      '<p class="en missing">Not yet translated · <a href="/study/genesis/1/#genesis-1-3">Study<span class="visually-hidden"> verse 3</span></a> · <a href="/review/genesis/1/3/">Review<span class="visually-hidden"> verse 3</span></a></p>'
+      '<p class="en missing">Not yet accepted · <a href="/study/genesis/1/#genesis-1-3">Read literal<span class="visually-hidden"> verse 3</span></a> · <a href="/review/genesis/1/3/">See review<span class="visually-hidden"> verse 3</span></a></p>'
     );
     expect(chapter.prev).toBeNull();
     expect(chapter.next?.href).toBe("/read/genesis/2/");
@@ -124,7 +124,7 @@ describe("the reading text from the database", () => {
     expect(html3).toContain(
       '<a class="vn" href="#psalm-3-1" aria-label="Verse 2, English Bibles 3:1">2<small class="vn-alt"><span>Eng 3:1</span></small><span class="anchor" id="lxx-psalm-3-2"></span></a>'
     );
-    expect(reading.chapters.find((c) => c.title === "Psalms 9")!.alt).toBe("Hebrew 9-10");
+    expect(reading.chapters.find((c) => c.title === "Psalms 9")!.alt).toBe("Hebrew 9–10");
     expect(reading.chapters.find((c) => c.title === "2 Esdras (Ezra-Nehemiah) 14")!.alt).toBe(
       "Nehemiah 4"
     );

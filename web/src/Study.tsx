@@ -61,8 +61,16 @@ export function VerseEnglish({
 }) {
   return (
     <>
-      <p className={readable === null ? "en" : "en lit"}>{literal}</p>
-      {readable !== null && <p className="en rd">{readable}</p>}
+      <p className={readable === null ? "en" : "en lit"}>
+        {readable !== null && <span className="visually-hidden layer-label">Literal: </span>}
+        {literal}
+      </p>
+      {readable !== null && (
+        <p className="en rd">
+          <span className="visually-hidden layer-label">Readable: </span>
+          {readable}
+        </p>
+      )}
       {readable !== null && notes}
     </>
   );
@@ -83,7 +91,7 @@ type Open = { anchor: string; n: number; pinned: boolean } | null;
 
 export const PlayIcon = () => (
   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
-    <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
+    <path d="M5 2.5v11l9-5.5z" fill="currentColor" />
   </svg>
 );
 const StopIcon = () => (
@@ -96,20 +104,50 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   const [open, setOpen] = useState<Open>(null);
   // Words become buttons, and verses get play buttons, only once they can work.
   const [ready, setReady] = useState(false);
+  const railRef = useRef<HTMLElement>(null);
   useEffect(() => setReady(true), []);
   const verses = chapter.items.filter((i) => i.kind === "verse");
   const anyVariants = verses.some((v) => v.variants);
   const anyCoverage = verses.some((v) => v.coverage);
+  const openVerse = open ? verses.find((v) => v.anchor === open.anchor) : undefined;
+  const openWord = openVerse?.words.find((w) => w.n === open!.n);
 
-  // A pinned popup closes on a press outside its verse; it is not modal.
+  const closeOpen = (restoreFocus = false) => {
+    const prev = open;
+    setOpen(null);
+    if (!restoreFocus || !prev) return;
+    const verseEl = document.getElementById(prev.anchor);
+    verseEl?.querySelector<HTMLButtonElement>(`button.w[data-n="${prev.n}"]`)?.focus();
+  };
+
+  // Escape closes any open details; outside pointer press or focus shift closes pinned details.
   useEffect(() => {
-    if (!open?.pinned) return;
-    const onDown = (e: PointerEvent) => {
+    if (!open) return;
+    const onKey = (e: globalThis.KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      e.preventDefault();
+      closeOpen(true);
+    };
+    document.addEventListener("keydown", onKey);
+    if (!open.pinned) return () => document.removeEventListener("keydown", onKey);
+    const isInside = (target: EventTarget | null) => {
+      if (!(target instanceof Node)) return false;
       const verse = document.getElementById(open.anchor);
-      if (verse && !verse.contains(e.target as Node)) setOpen(null);
+      return Boolean(verse?.contains(target) || railRef.current?.contains(target));
+    };
+    const onDown = (e: PointerEvent) => {
+      if (!isInside(e.target)) setOpen(null);
+    };
+    const onFocusIn = (e: FocusEvent) => {
+      if (!isInside(e.target)) setOpen(null);
     };
     document.addEventListener("pointerdown", onDown);
-    return () => document.removeEventListener("pointerdown", onDown);
+    document.addEventListener("focusin", onFocusIn);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("focusin", onFocusIn);
+    };
   }, [open]);
 
   return (
@@ -120,58 +158,83 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
       />
       <p className="eyebrow">Study edition</p>
       <ChapterHeading chapter={chapter} />
-      <p className="note">{DRAFT_NOTE}</p>
-      <p className="note">
-        Under each Greek word is the English it is translated by. Choose a word for its lemma,
-        parsing, sense and audio; in a verse, the arrow keys move from word to word. The play button
-        says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> for its
-        accepted readable English alone.
-      </p>
-      {anyVariants && (
+      <details className="study-guide">
+        <summary>About this edition</summary>
+        <p className="note">{DRAFT_NOTE}</p>
         <p className="note">
-          A dotted underline marks a word where other manuscripts read otherwise, from the notes at
-          the foot of Swete's page; choose the word to see their readings. The text stays Swete's.
+          Under each Greek word is the English it is translated by. Choose a word for its lemma,
+          parsing, sense and audio; in a verse, the arrow keys move from word to word. The play
+          button says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> for
+          its accepted readable English alone.
         </p>
-      )}
-      {anyCoverage && (
-        <p className="note">
-          Open “Manuscripts” under a verse for each manuscript's readings there, and for which
-          manuscripts the notes don't cover.
-        </p>
-      )}
+        {anyVariants && (
+          <p className="note">
+            A dotted underline marks a word where other manuscripts read otherwise, from the notes
+            at the foot of Swete’s page; choose the word to see their readings. The text stays
+            Swete’s.
+          </p>
+        )}
+        {anyCoverage && (
+          <p className="note">
+            Open “Manuscripts” under a verse for each manuscript’s readings there, and for which
+            manuscripts the notes don’t cover.
+          </p>
+        )}
+      </details>
       <noscript>
         <p className="note">The word details and the audio need JavaScript.</p>
       </noscript>
       <p className="edition">
         <a href={reviewHref(chapter.book.slug, chapter.label)}>
-          See the council's review of this chapter
+          See the council’s review of this chapter
         </a>
       </p>
       <Options
         prev={chapter.prev}
         next={chapter.next}
-        other={{ href: chapter.readHref, label: "Read this chapter's accepted English" }}
+        other={{ href: chapter.readHref, label: "Read this chapter’s accepted English" }}
       />
       <LayerNote verses={verses} />
-      <div className="verses">
-        {verses.some((v) => v.readable !== null) && <LayerHeads />}
-        {chapter.items.map((item, i) =>
-          item.kind === "verse" ? (
-            <VerseView
-              key={item.anchor}
-              verse={item}
-              chapter={chapter}
-              open={open?.anchor === item.anchor ? open : null}
-              anyPinned={!!open?.pinned}
-              setOpen={setOpen}
-              ready={ready}
+      <div className="study-grid">
+        <div className="study-main">
+          <div className="verses">
+            {verses.some((v) => v.readable !== null) && <LayerHeads />}
+            {chapter.items.map((item, i) =>
+              item.kind === "verse" ? (
+                <VerseView
+                  key={item.anchor}
+                  verse={item}
+                  open={open?.anchor === item.anchor ? open : null}
+                  anyPinned={!!open?.pinned}
+                  setOpen={setOpen}
+                  ready={ready}
+                />
+              ) : (
+                <p className="interruption" key={i}>
+                  Swete prints {names(item.chapters)} here.
+                </p>
+              )
+            )}
+          </div>
+        </div>
+        <aside
+          ref={railRef}
+          className={openWord ? "study-rail has-details" : "study-rail"}
+          aria-label="Word details"
+        >
+          {openVerse && openWord ? (
+            <WordDetails
+              key={`${openVerse.anchor}-${openWord.n}`}
+              id={`${openVerse.anchor}-details`}
+              {...detailsOf(chapter, openVerse, openWord)}
+              onClose={() => closeOpen(true)}
             />
           ) : (
-            <p className="interruption" key={i}>
-              Swete prints {names(item.chapters)} here.
+            <p className="rail-empty">
+              Choose any Greek word to see its lemma, parsing, sense and Koine audio.
             </p>
-          )
-        )}
+          )}
+        </aside>
       </div>
       <nav className="pager" aria-label="Previous and next chapter">
         {chapter.prev && (
@@ -191,14 +254,12 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
 
 function VerseView({
   verse,
-  chapter,
   open,
   anyPinned,
   setOpen,
   ready,
 }: {
   verse: StudyVerse;
-  chapter: StudyChapter;
   open: Open;
   anyPinned: boolean;
   setOpen: (o: Open) => void;
@@ -215,16 +276,16 @@ function VerseView({
   // the word they are about, and its focus, above the sheet (styles.css).
   const openN = open?.pinned ? open.n : null;
   useEffect(() => {
-    if (openN === null || !window.matchMedia("(max-width: 45em)").matches) return;
+    if (openN === null || !window.matchMedia("(max-width: 62rem)").matches) return;
     buttons.current[verse.words.findIndex((w) => w.n === openN)]?.scrollIntoView({
       block: "nearest",
+      behavior: "instant",
     });
   }, [openN, verse.words]);
 
   const { anchor, words } = verse;
   const variantsOf = (n: number) => verse.variants?.filter((v) => v.from <= n && n <= v.to) ?? [];
   const detailsId = `${anchor}-details`;
-  const openWord = open && words.find((w) => w.n === open.n);
   const spoken = words.filter((w) => w.audio);
   // The English segments of the word pointed at, or being said, are marked too.
   const marked = open?.n ?? speaking;
@@ -242,13 +303,6 @@ function VerseView({
     if (to === undefined) return;
     e.preventDefault();
     focusWord(Math.max(0, Math.min(last, to)));
-  };
-  const close = () => {
-    const i = words.findIndex((w) => w.n === open?.n);
-    setOpen(null);
-    if (i < 0) return;
-    setCurrent(i);
-    buttons.current[i]?.focus();
   };
   const playVerse = () => {
     if (stop.current) return stop.current();
@@ -270,12 +324,6 @@ function VerseView({
     <div
       className={isTitle(verse) ? "verse title" : "verse"}
       id={anchor}
-      onKeyDown={(e) => {
-        if (e.key === "Escape" && open) {
-          e.preventDefault();
-          close();
-        }
-      }}
       onPointerLeave={(e) => {
         if (e.pointerType === "mouse" && open && !open.pinned) setOpen(null);
       }}
@@ -287,6 +335,7 @@ function VerseView({
             type="button"
             className="play"
             aria-label={`${playing ? "Stop" : "Play"} verse ${verse.verse}`}
+            aria-pressed={playing}
             onClick={playVerse}
           >
             {playing ? <StopIcon /> : <PlayIcon />}
@@ -303,6 +352,7 @@ function VerseView({
             ) : (
               <button
                 type="button"
+                data-n={w.n}
                 ref={(el) => {
                   buttons.current[i] = el;
                 }}
@@ -314,7 +364,7 @@ function VerseView({
                 }
                 tabIndex={i === current ? 0 : -1}
                 aria-expanded={open?.n === w.n}
-                aria-controls={detailsId}
+                aria-controls={open?.n === w.n ? detailsId : undefined}
                 onFocus={() => setCurrent(i)}
                 onPointerEnter={(e) => {
                   if (e.pointerType === "mouse" && !anyPinned)
@@ -326,7 +376,9 @@ function VerseView({
               >
                 {text}
                 {variantsOf(w.n).length > 0 && (
-                  <span className="visually-hidden">, other manuscripts differ</span>
+                  <span className="visually-hidden" lang="en">
+                    , other manuscripts differ
+                  </span>
                 )}
               </button>
             )
@@ -394,19 +446,11 @@ function VerseView({
         {ready && <WitnessPanel verse={verse} />}
         {failed && (
           <p className="error" role="alert">
-            Couldn't play this verse's audio. Check your connection and try again.{" "}
+            Couldn’t play this verse’s audio. Check your connection and try again.{" "}
             <button type="button" className="text-button" onClick={playVerse}>
               Try again
             </button>
           </p>
-        )}
-        {openWord && (
-          <WordDetails
-            key={openWord.n}
-            id={detailsId}
-            {...detailsOf(chapter, verse, openWord)}
-            onClose={close}
-          />
         )}
       </div>
     </div>
@@ -545,7 +589,7 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
               notes={verse.brookeMcLean}
               uncovered="Not covered: this part was published after 1930, or the edition never reached this book."
               empty="No Greek manuscript reads otherwise here."
-              intro="Sigla as the edition prints them: capitals are uncials, small letters minuscules, numbers Holmes–Parsons manuscripts it cites; rell is the rest. A manuscript not named reads as printed, small spelling differences aside."
+              intro="Sigla as the edition prints them: capitals are uncials (capital-letter codices), small letters minuscules (cursive manuscripts), numbers Holmes–Parsons manuscripts; rell is the rest. An unlisted manuscript on the page reads as printed, small spelling differences aside."
             />
           </dd>
         </div>
@@ -557,7 +601,7 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
               notes={verse.holmesParsons}
               uncovered="Not gathered yet."
               empty="No variants recorded for this verse."
-              intro="Greek manuscripts by their Holmes–Parsons number (II is B, III is A), and Greek Fathers. Its notes compare the Sixtine edition, not Swete's text, so a manuscript not named reads the Sixtine, which can differ from ours."
+              intro="Greek manuscripts by their Holmes–Parsons number (II is B, III is A), and Greek Fathers. Collated against the Sixtine edition rather than Swete’s text, so unlisted manuscripts follow the Sixtine."
             />
           </dd>
         </div>
@@ -584,16 +628,14 @@ const COMPARED: readonly {
     source: "brooke-mclean",
     name: "Brooke–McLean",
     field: "brookeMcLean",
-    about:
-      "It prints B, as Swete does. A manuscript listed on its page and not cited reads as printed, small spelling differences aside; any other has its noted places only.",
+    about: "Prints B; unlisted page manuscripts read as printed, others show noted places only.",
     uncovered: "Brooke–McLean's public-domain volumes don't cover this book.",
   },
   {
     source: "holmes-parsons",
     name: "Holmes–Parsons",
     field: "holmesParsons",
-    about:
-      "Its notes compare the Sixtine edition, not Swete's text, so each manuscript has its noted places only.",
+    about: "Collated against the Sixtine; noted places only.",
     uncovered: "Holmes–Parsons doesn't cover this book.",
   },
 ];
@@ -680,9 +722,14 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
             {edition(shown[0]) && ` (${edition(shown[0])})`}. The editions print the readings
             unaccented. Correctors&apos; readings are listed above, not here.
           </p>
-          <div className="table-scroll">
+          <div
+            className="table-scroll"
+            role="region"
+            aria-labelledby={`${verse.anchor}-compare`}
+            tabIndex={0}
+          >
             <table>
-              <caption className="visually-hidden">
+              <caption id={`${verse.anchor}-compare`} className="visually-hidden">
                 Verse {verse.verse} in{" "}
                 {listed(shown.map((id) => name(id) + (edition(id) ? ` (${edition(id)})` : "")))}
               </caption>
@@ -700,7 +747,13 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
                 {places.map((p) => (
                   <tr key={p.from}>
                     {p.cells.map((cell, i) => (
-                      <td key={shown[i]} className={cell.kind ? "differs" : undefined}>
+                      <td
+                        key={shown[i]}
+                        className={cell.kind ? "differs" : undefined}
+                        data-label={
+                          name(shown[i]) + (about(shown[i]) ? ` (${about(shown[i])})` : "")
+                        }
+                      >
                         {cell.words === null ? (
                           <span className="unknown">{`Not in ${edition(shown[i])}'s notes`}</span>
                         ) : cell.words.length ? (
@@ -879,17 +932,31 @@ export function WordDetails({
   children?: ReactNode;
 }) {
   const [failed, setFailed] = useState<string | null>(null);
+  const [playingFile, setPlayingFile] = useState<string | null>(null);
+  const stopAudio = useRef<Stop | null>(null);
+  useEffect(() => () => stopAudio.current?.(), []);
   const say = (file: string) => {
+    if (playingFile === file && stopAudio.current) {
+      stopAudio.current();
+      return;
+    }
     setFailed(null);
-    play(
+    setPlayingFile(file);
+    stopAudio.current = play(
       [file],
       () => {},
-      (bad) => bad && setFailed(file)
+      (bad) => {
+        stopAudio.current = null;
+        setPlayingFile((cur) => (cur === file ? null : cur));
+        if (bad) setFailed(file);
+      }
     );
   };
   const used = lemma?.senses.find((s) => s.sense === word.sense);
   const others = lemma?.senses.filter((s) => s !== used) ?? [];
   const same = word.audio && word.audio === lemma?.audio;
+  const wordPlaying = word.audio !== undefined && playingFile === word.audio;
+  const lemmaPlaying = lemma?.audio !== undefined && playingFile === lemma.audio;
   return (
     <section id={id} className="details" aria-label={`${word.word}: details`}>
       <div className="details-head">
@@ -911,15 +978,27 @@ export function WordDetails({
       {(word.audio || lemma?.audio) && (
         <p className="say">
           {word.audio && (
-            <button type="button" className="text-button" onClick={() => say(word.audio!)}>
-              <PlayIcon /> {same ? "Play" : "Play the word"} <span lang="grc">{word.word}</span>{" "}
-              <span className="ipa">/{word.ipa}/</span>
+            <button
+              type="button"
+              className="text-button"
+              aria-pressed={wordPlaying}
+              onClick={() => say(word.audio!)}
+            >
+              {wordPlaying ? <StopIcon /> : <PlayIcon />}{" "}
+              {wordPlaying ? (same ? "Stop" : "Stop the word") : same ? "Play" : "Play the word"}{" "}
+              <span lang="grc">{word.word}</span> <span className="ipa">/{word.ipa}/</span>
             </button>
           )}
           {lemma?.audio && !same && (
-            <button type="button" className="text-button" onClick={() => say(lemma.audio!)}>
-              <PlayIcon /> Play the lemma <span lang="grc">{word.lemma}</span>{" "}
-              <span className="ipa">/{lemma.ipa}/</span>
+            <button
+              type="button"
+              className="text-button"
+              aria-pressed={lemmaPlaying}
+              onClick={() => say(lemma.audio!)}
+            >
+              {lemmaPlaying ? <StopIcon /> : <PlayIcon />}{" "}
+              {lemmaPlaying ? "Stop the lemma" : "Play the lemma"}{" "}
+              <span lang="grc">{word.lemma}</span> <span className="ipa">/{lemma.ipa}/</span>
             </button>
           )}
         </p>

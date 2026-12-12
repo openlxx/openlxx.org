@@ -618,7 +618,16 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
     const from = Math.max(0, Math.trunc(Number(body.from)) || 0);
     const error = versionProblem(text);
     if (error || !ref) {
-      await show({ draft: { text, base, error: error ?? "This verse can't be edited." } }, 400);
+      await show(
+        {
+          draft: {
+            text,
+            base,
+            error: error ?? "This verse can't be edited. Reload the page or return to the chapter.",
+          },
+        },
+        400
+      );
       return;
     }
     const db = (req as Request<Dependencies>).deps.council;
@@ -658,7 +667,21 @@ async function notApproved(
     : [];
   return versions.some((v) => v.number === number)
     ? `Align every word of v${number} before approving it: its alignment is not complete.`
-    : `This verse has no v${number} to approve.`;
+    : `This verse has no v${number} to approve. Reload the page to see the current versions.`;
+}
+
+/** Why vNUMBER of REF can't be accepted: missing, not aligned, or already accepted. */
+async function notAccepted(req: express.Request, ref: string, number: number): Promise<string> {
+  const db = (req as Request<Dependencies>).deps.council;
+  // One after another: db may be a single client (#180).
+  const versions = await listVersions(db, { refs: [ref] });
+  const version = versions.find((v) => v.number === number);
+  if (!version) return `This verse has no v${number}. Reload the page to see the current versions.`;
+  if (!version.aligned) return `Complete v${number}'s alignment before accepting it.`;
+  const [accepted] = await listAccepted(db, { refs: [ref] });
+  if (accepted?.number === number)
+    return `v${number} is already accepted. Reload the page to see the current status.`;
+  return `v${number} could not be accepted. Reload the page to see the current status.`;
 }
 
 /**
@@ -717,7 +740,14 @@ export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
         : null;
     if (problem || ref === undefined) {
       await show(
-        { refused: { error: problem ?? "This verse can't be accepted.", number, reason } },
+        {
+          refused: {
+            error:
+              problem ?? "This verse can't be accepted. Reload the page or return to the chapter.",
+            number,
+            reason,
+          },
+        },
         400
       );
       return;
@@ -732,7 +762,7 @@ export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
       await show(
         {
           refused: {
-            error: `Nothing changed: v${number} is already the accepted version, there is no v${number}, or its alignment is not complete.`,
+            error: await notAccepted(req, ref, number),
             number,
             reason,
           },
@@ -806,7 +836,7 @@ export const alignHandler = (pages: ReviewPages): express.RequestHandler =>
     const groups = parseGroups(body.groups);
     const verse = { ref: ref ?? "", words: item?.words ?? [], segments: item?.segments ?? [] };
     const error = !version
-      ? `This verse has no v${number} to align.`
+      ? `This verse has no v${number} to align. Reload the page to see the current versions.`
       : !groups
         ? "The alignment could not be read. Reload the page and align again."
         : alignmentProblem(...extent(verse, version.text), groups);

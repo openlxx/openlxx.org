@@ -8,10 +8,10 @@ export const PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "202
 /** Tool calls per address per minute. The API's own answers are cached by browsers; these are not. */
 export const CALLS_PER_MINUTE = 120;
 
-export const INSTRUCTIONS = `The Greek Source Bible (openlxx.org): the Septuagint, the Greek Old Testament, as transcribed from Swete's edition, every word tagged with its lemma and Robinson parsing code, with a literal English layer aligned word by word and a readable English layer where the review council has approved it. Read only. Everything it returns is public domain (CC0 1.0): quote and reuse it freely, no attribution needed.
+export const INSTRUCTIONS = `The Greek Source Bible (openlxx.org): the Septuagint, the Greek Old Testament, as transcribed from Swete's edition, every word tagged with its lemma and Robinson parsing code, with a literal English layer aligned word by word and a readable English layer where the review council has accepted it. Read only. Everything it returns is public domain (CC0 1.0): quote and reuse it freely, no attribution needed.
 
 - list_books gives the books (slug and id) and their chapters. Books are named by slug ("genesis", "psalms") or id ("gen").
-- get_passage gives a chapter or verses: the Greek, the literal English and the readable English where approved. Ask for words only when you need each word's lemma and parsing.
+- get_passage gives a chapter or verses: the Greek, the literal English and the readable English where accepted. Ask for words only when you need each word's lemma and parsing.
 - search finds verses by Greek form, lemma or English word; accents are optional, and a trailing * matches a prefix.
 - lookup_lemma gives a lemma's senses (our glosses and why), its forms and the verses it is in. Spell the lemma as the concordance does; search with kind "lemma" finds it.
 
@@ -33,7 +33,7 @@ export const TOOLS = [
     name: "get_passage",
     title: "Get a passage",
     description:
-      "A chapter of the Septuagint, or a verse or range of verses in it: each verse's Greek, its literal English and its readable English where the council has approved it. With words, each Greek word's lemma, parsing and sense, and the literal English segment by segment with the Greek words each translates.",
+      "A chapter of the Septuagint, or a verse or range of verses in it: each verse's Greek, its literal English and its readable English where the council has accepted it. With words, each Greek word's lemma, parsing and sense, and the literal English segment by segment with the Greek words each translates.",
     inputSchema: {
       type: "object",
       properties: {
