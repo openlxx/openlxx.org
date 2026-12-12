@@ -330,6 +330,19 @@ describe("the study edition from the database", () => {
     expect(none).toContain("Holmes–Parsons doesn&#x27;t cover this book.");
   });
 
+  it("carries each witness's family into the compare view (#217, rule 21)", async () => {
+    const { chapters } = await readReading(DB);
+    const [k10] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "2 Kingdoms 10")
+    );
+    const v1 = k10.items[0] as StudyVerse;
+    expect(v1.families).toMatchObject({ B: "kaige", "bm:o": "Lucianic", "hp:19": "Lucianic" });
+    const html = renderToString(<CompareWitnesses verse={v1} />);
+    expect(html).toContain("Swete&#x27;s text<!-- --> (B, kaige)");
+    expect(html).toContain("o<!-- --> (Lucianic)");
+  });
+
   it("reads Brooke–McLean's hands, rell and omn for the compare view (#217)", () => {
     const words = ["καὶ", "εἶπεν", "αὐτῷ"].map((word, i) => ({ n: i + 1, word }));
     const verse = {

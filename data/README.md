@@ -59,6 +59,15 @@ tags `N-OI`, or a declined one whose concordance sense is marked
 hand; `make gsb/lint` checks every other such gloss against the same scheme,
 lowercase (#177, #215).
 
+`witness-families.tsv` records each witness's family (#217, rule 21):
+`source, manuscript, book, from, to, family, basis`, a manuscript by its
+source's siglum (`brooke-mclean c₂`, `holmes-parsons 82`, `swete 87`), over a
+book (`from` and `to` empty) or a stretch of it, with its Greek-internal basis.
+B's kaige stretches are not listed here: they come from
+`reports/kaige/revised.tsv`. Both load into `witness_families` in the
+database, and the compare view names each witness's family. A family is
+evidence about a witness; it never makes us prefer the Hebrew.
+
 Segments, refs and names are defined once, in
 [`segments.schema.json`](schema/segments.schema.json). Each file's first line
 names its schema, so an editor with a YAML language server checks it as you

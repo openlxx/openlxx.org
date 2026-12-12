@@ -10,6 +10,8 @@ import { plainText } from "../src/council/footnotes.js";
 import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
 import { BM_BOOKS, wholeWitnesses } from "../src/gsb/brooke-mclean.js";
+import { familiesAt, type FamilyRow } from "../src/gsb/families.js";
+import { witnessId, type Source } from "./src/compare.js";
 
 /**
  * The editions besides Swete's apparatus (#217), each shown on its own in
@@ -242,6 +244,14 @@ export async function queryStudy(
     slugs,
     ...ids
   );
+  // Each witness's family in these books (#217, rule 21).
+  const families = await db.all<FamilyRow[]>(
+    `SELECT f.source, f.manuscript, f.book, coalesce(f.first, '') AS "from",
+            coalesce(f.last, '') AS "to", f.family, f.basis
+     FROM witness_families f JOIN books b ON b.id = f.book
+     WHERE b.slug IN (SELECT value FROM json_each(?))`,
+    slugs
+  );
   return assembleStudy(
     chapters,
     words,
@@ -251,7 +261,8 @@ export async function queryStudy(
     variants,
     verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n]))),
     new Set(gathered.map((g) => `${g.source} ${g.book}`)),
-    bmExtant(bmLeaves)
+    bmExtant(bmLeaves),
+    families
   );
 }
 
@@ -268,6 +279,20 @@ export function bmExtant(
       return [ref, first.filter((m) => rest.every((ms) => ms.includes(m)))];
     })
   );
+}
+
+/** A verse's witnesses' families by compare-view id (`witnessId`), where it has any. */
+function familiesOf(
+  rows: readonly FamilyRow[],
+  ref: string
+): { families?: Record<string, string> } {
+  if (!rows.length) return {};
+  const [book, ...cv] = ref.split(".");
+  const at = [...familiesAt(rows, book, cv.join(":"))].map(([k, f]) => {
+    const [source, ms] = [k.slice(0, k.indexOf(" ")), k.slice(k.indexOf(" ") + 1)];
+    return [witnessId(source as Source, ms), f];
+  });
+  return at.length ? { families: Object.fromEntries(at) } : {};
 }
 
 export interface LeafRow {
@@ -386,7 +411,8 @@ export function assembleStudy(
   /** `<source> <book>` for each other edition's book gathered (witness_leaves). */
   gathered: ReadonlySet<string> = new Set(),
   /** Each verse's manuscripts extant on its Brooke–McLean pages (`bmExtant`). */
-  extant: ReadonlyMap<string, string[]> = new Map()
+  extant: ReadonlyMap<string, string[]> = new Map(),
+  familyRows: readonly FamilyRow[] = []
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
   const variantsOf = groupBy(
@@ -497,6 +523,7 @@ export function assembleStudy(
         ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
         ...Object.fromEntries(others),
         ...(extant.has(item.ref) && { brookeMcLeanExtant: extant.get(item.ref) }),
+        ...familiesOf(familyRows, item.ref),
       };
       return verse;
     });

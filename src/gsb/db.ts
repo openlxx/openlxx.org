@@ -91,6 +91,7 @@ import {
   WITNESS_COLUMNS,
   witnessValues,
 } from "./witnesses.js";
+import { readFamilies } from "./families.js";
 
 type F = false;
 
@@ -1220,6 +1221,12 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     "versification",
     ["book", "hebrew_from", "hebrew_to", "english"],
     SWETE + "/versification.tsv"
+  );
+  // Each witness's family (#217, rule 21; ./families.ts).
+  yield* insert(
+    "witness_families",
+    ["source", "manuscript", "book", "first", "last", "family", "basis"],
+    readFamilies().map((f) => [f.source, f.manuscript, f.book, f.from, f.to, f.family, f.basis])
   );
 
   // reports
