@@ -1,15 +1,16 @@
-// Our Greek text of Kingdoms (#222 rule 4): inside the stretches the owner
-// ruled revised (data/reports/kaige/revised.tsv), the reading of the
-// unrevised Lucianic group where it differs from B and at least two of its
-// manuscripts agree. The group is Holmes–Parsons 19, 108, 82, 93 and 127,
-// which Brooke–McLean cites as b′, 𝑏 (b = both), o, e₂ and c₂ (their list of
-// manuscripts, part II.1 leaves 11-12; II.2 leaf 13 keeps the symbols).
+// Our Greek text of Kingdoms and Judges (#222 rule 4): inside the stretches
+// the owner ruled revised (data/reports/kaige/revised.tsv), the reading of
+// the unrevised Lucianic group where it differs from B and at least two of
+// its manuscripts agree. In Kingdoms the group is Holmes–Parsons 19, 108, 82,
+// 93 and 127, which Brooke–McLean cites as b′, 𝑏 (b = both), o, e₂ and c₂
+// (their list of manuscripts, part II.1 leaves 11-12; II.2 leaf 13 keeps the
+// symbols); in Judges it is Brooke–McLean's glnow with the uncials K and Z
+// (Holmes–Parsons 54, 59, 75, 82; w, K and Z are not in Holmes–Parsons).
 // Outside the stretches B stands. Read from the two editions' rows
 // (data/sources/brooke-mclean/apparatus/, data/sources/holmes-parsons/),
 // Brooke–McLean's leaf files (which manuscripts a page collates, and what a
 // parenthesis beside a siglum says) and our words (data/greek/). The method
 // and every judgment it embodies are in data/README.md, "Our text".
-
 import { foldKey, lcsOps, readLines, splitTab } from "./core.js";
 import { bmManuscript, readBmLeaves, splitSigla, splitTop } from "./brooke-mclean.js";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
@@ -21,20 +22,39 @@ export const RULE_LUCIANIC = "#222 rule 4";
 export const BM_ROWS = "data/sources/brooke-mclean/apparatus";
 export const HP_ROWS = "data/sources/holmes-parsons";
 
-/** The Lucianic manuscripts, by their Holmes–Parsons numbers. */
+/** The Lucianic manuscripts of Kingdoms, by their Holmes–Parsons numbers. */
 export const LUCIANIC = ["19", "108", "82", "93", "127"] as const;
 
-/** Brooke–McLean's sigla for them: b is b′ (19) and 𝑏 (108) agreeing. */
-const BM_SIGLA: Readonly<Record<string, readonly string[]>> = {
-  b: ["19", "108"],
-  "b′": ["19"],
-  "𝑏": ["108"],
-  o: ["82"],
-  "c₂": ["127"],
-  "e₂": ["93"],
+/** A book's Lucianic group: its manuscripts, and Brooke–McLean's sigla for them. */
+export interface Group {
+  readonly mss: readonly string[];
+  readonly sigla: Readonly<Record<string, readonly string[]>>;
+}
+
+/** Kingdoms: b is b′ (19) and 𝑏 (108) agreeing. */
+const KINGDOMS_GROUP: Group = {
+  mss: LUCIANIC,
+  sigla: { b: ["19", "108"], "b′": ["19"], "𝑏": ["108"], o: ["82"], "c₂": ["127"], "e₂": ["93"] },
 };
-const msOf = (base: string): readonly string[] =>
-  BM_SIGLA[base] ?? ((LUCIANIC as readonly string[]).includes(base) ? [base] : []);
+
+/**
+ * Judges: the type "shewn by the cursive manuscripts glnow", which the
+ * uncial fragments K and Z share (Brooke–McLean's preface to part I.4); g
+ * is Holmes–Parsons 54, l 59, n 75 and o 82 (its list of manuscripts, part
+ * I.1). w (Athens 44), K and Z are not in Holmes–Parsons: their siglum is
+ * their name.
+ */
+const JUDGES_GROUP: Group = {
+  mss: ["54", "59", "75", "82", "w", "K", "Z"],
+  sigla: { g: ["54"], l: ["59"], n: ["75"], o: ["82"], w: ["w"], K: ["K"], Z: ["Z"] },
+};
+
+export const groupOf = (book: string): Group => (book === "judg" ? JUDGES_GROUP : KINGDOMS_GROUP);
+
+const msOf = (base: string, book: string): readonly string[] => {
+  const g = groupOf(book);
+  return g.sigla[base] ?? (g.mss.includes(base) && /^[0-9]+$/u.test(base) ? [base] : []);
+};
 
 // ---- Revised stretches --------------------------------------------------------
 
@@ -171,7 +191,7 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
       // a siglum in parentheses on the line is extant on part of the page only
       const partial = new Set([...printed.matchAll(/\(([^)]*)\)/gu)].flatMap((m) => [...m[1]]));
       const full = l.witnesses.filter((w) => !partial.has(w));
-      const extant = new Set(full.flatMap((w) => msOf(w)));
+      const extant = new Set(full.flatMap((w) => msOf(w, book)));
       const notes = new Map(
         l.file.lines.flatMap((x) =>
           splitTop(x.text, " | ").map((t, i) => [`${x.line}:${i + 1}`, t] as const)
@@ -312,7 +332,7 @@ export function cites(
       const k = placeOf(r);
       const set = named.get(k) ?? new Set<string>();
       named.set(k, set);
-      for (const m of msOf(bmManuscript(r.witness))) set.add(m);
+      for (const m of msOf(bmManuscript(r.witness), book)) set.add(m);
     }
   // the verses a manuscript leaves out (`22:41-51 om boc₂e₂`): it is no witness there
   const lacking = new Set<string>();
@@ -325,7 +345,7 @@ export function cites(
     if (!vr || !/^[*?]*$/u.test(r.witness.slice(bmManuscript(r.witness).length))) continue;
     for (const cv of verses.keys())
       if (cmp(vr[0], cv) <= 0 && cmp(cv, vr[1]) <= 0)
-        for (const m of msOf(bmManuscript(r.witness))) lacking.add(`${cv} ${m}`);
+        for (const m of msOf(bmManuscript(r.witness), book)) lacking.add(`${cv} ${m}`);
   }
   for (const r of rows) {
     const cv = r.common || r.ref;
@@ -338,7 +358,7 @@ export function cites(
     let mss: readonly string[];
     let siglum = r.witness;
     if (edition === "holmes-parsons") {
-      mss = msOf(r.witness);
+      mss = msOf(r.witness, book);
       if (mss.length === 0) continue;
       if (/marg|manus|m\. ?rec|emend/iu.test(r.marks)) continue; // not the first hand's text
     } else {
@@ -346,11 +366,11 @@ export function cites(
       const facts = leaves.get(Number(r.leaf));
       if (base === "rell" || base === "omn") {
         const others = named.get(placeOf(r)) ?? new Set<string>();
-        mss = LUCIANIC.filter(
+        mss = groupOf(book).mss.filter(
           (m) => (facts?.extant.has(m) ?? false) && (base === "omn" || !others.has(m))
         );
         siglum = base;
-      } else mss = msOf(base);
+      } else mss = msOf(base, book);
       mss = mss.filter((m) => r.status === "verse" || !lacking.has(`${cv} ${m}`));
       if (mss.length === 0) continue;
       // a corrector's or a margin's reading is not the manuscript's text
@@ -580,7 +600,7 @@ export function decide(
 ): Unit[] {
   const ours = words.map((w) => w.word);
   const read = new Map<string, Witnessed>();
-  for (const ms of LUCIANIC) {
+  for (const ms of groupOf(book).mss) {
     const bm = all.filter((c) => c.ms === ms && c.edition === "brooke-mclean");
     const hp = all.filter((c) => c.ms === ms && c.edition === "holmes-parsons");
     if (bm.length > 0 || extant(ms)) read.set(`${ms} brooke-mclean`, witnessed(ours, bm));
@@ -611,7 +631,7 @@ export function decide(
     const alt = new Map<string, ReadonlyMap<number, string>>();
     const unclear: string[] = [];
     const disagree: string[] = [];
-    for (const ms of LUCIANIC) {
+    for (const ms of groupOf(book).mss) {
       const state = (ed: string): ReadonlyMap<number, string> | string | null => {
         const w = read.get(`${ms} ${ed}`);
         if (!w) return null;
@@ -767,7 +787,8 @@ export function applyUnits(
     const cv = ref.split(".").slice(1).join(":");
     const us = adopted.get(cv) ?? [];
     const unitAt = (k: number) => us.find((u) => u.lo <= k && k <= u.hi);
-    const out: { pre: string; word: string; post: string }[] = [];
+    // passed: its closing point came from a word left out after it
+    const out: { pre: string; word: string; post: string; passed?: boolean }[] = [];
     let pendingPre = "";
     const prov = (u: Unit | undefined) =>
       u ? [RULE_LUCIANIC, u.support, u.apparatus] : ["", "", ""];
@@ -788,8 +809,12 @@ export function applyUnits(
         const capital = items.length === 1 && deleted.length === 1 && /^\p{Lu}/u.test(deleted[0]);
         // a sentence's closing point after the word before goes to the last word put in
         const prev = out.at(-1);
-        const moved = prev && k > 0 && u.adopted?.get(k - 1) !== "-" ? prev.post : "";
-        if (prev && moved) prev.post = "";
+        const moved =
+          prev && k > 0 && (u.adopted?.get(k - 1) !== "-" || prev.passed) ? prev.post : "";
+        if (prev && moved) {
+          prev.post = "";
+          prev.passed = false;
+        }
         const before = k / 2; // the number of our words before this gap
         items.forEach((t, j) => {
           const [f, how] = form(t, deleted, dict, capital);
@@ -809,7 +834,10 @@ export function applyUnits(
       if (u?.adopted?.get(k) === "-") {
         // its punctuation passes to the word before (closing) or after (opening)
         const prev = out.at(-1);
-        if (w.post && prev && !prev.post) prev.post = w.post;
+        if (w.post && prev && !prev.post) {
+          prev.post = w.post;
+          prev.passed = true;
+        }
         pendingPre += w.pre;
         plines.push([ref, w.n, w.word, "omitted", "swete", ...prov(u), ""].join("\t"));
         continue;
@@ -850,7 +878,8 @@ export function lucianicOutputs(
     bm: (stem: string) => readonly ApparatusRow[];
     hp: (stem: string) => readonly ApparatusRow[];
     leaves: (book: string) => ReadonlyMap<number, BmLeafFacts>;
-  }
+  },
+  reportPath: string = LUCIANIC_REPORT
 ): [string, string][] {
   const report: string[] = [REPORT_HEADER.join("\t")];
   const files: [string, string][] = [];
@@ -944,31 +973,52 @@ export function lucianicOutputs(
         );
       }
   }
-  return [...files, [LUCIANIC_REPORT, report.map((l) => l.replaceAll("\n", " ") + "\n").join("")]];
+  return [...files, [reportPath, report.map((l) => l.replaceAll("\n", " ") + "\n").join("")]];
 }
 
-/** The books rule 4 reads: Kingdoms, where both editions' witness data are (Judges waits on its witness data). */
+/** The books rule 4 reads, by report: Kingdoms and Judges, where both editions' witness data are. */
 export const KINGDOMS = ["1kgdms", "2kgdms", "3kgdms", "4kgdms"] as const;
+export const LUCIANIC_JUDGES_REPORT = "data/reports/lucianic-judges.tsv";
+const RULE_4_BOOKS: readonly {
+  books: readonly string[];
+  dict: readonly string[];
+  report: string;
+}[] = [
+  { books: KINGDOMS, dict: KINGDOMS, report: LUCIANIC_REPORT },
+  // Judges' words alone are few: an adopted word's accents come from the historical books, Joshua to 4 Kingdoms
+  {
+    books: ["judg"],
+    dict: ["josh", "judg", "ruth", ...KINGDOMS],
+    report: LUCIANIC_JUDGES_REPORT,
+  },
+];
 
 /** Every [path, text] of rule 4, for ./build.ts, from GREEK: a data/greek table's text by its path. */
 export function lucianicBuildOutputs(greek: (path: string) => string): [string, string][] {
   const stretches = readRevised();
-  const books = readBooks()
-    .map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }))
-    .filter((b) => (KINGDOMS as readonly string[]).includes(b.id))
-    .filter((b) => stretches.some((s) => s.book === b.id));
-  const kingdoms = readBooks()
-    .filter((b) => (KINGDOMS as readonly string[]).includes(bookField(b, "id")))
-    .flatMap((b) =>
-      greek(`data/greek/${bookFileStem(b)}.tsv`)
-        .split("\n")
-        .slice(1)
-        .filter((l) => l !== "")
-        .map((l) => splitTab(l)[3] ?? "")
-    );
-  return lucianicOutputs(greek, books, stretches, dictionary(kingdoms), {
-    bm: (stem) => readApparatusRows(`${BM_ROWS}/${stem}.tsv`),
-    hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
-    leaves: (book) => bmLeafFacts(book),
-  });
+  const all = readBooks().map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }));
+  return RULE_4_BOOKS.flatMap(({ books, dict, report }) =>
+    lucianicOutputs(
+      greek,
+      all.filter((b) => books.includes(b.id) && stretches.some((s) => s.book === b.id)),
+      stretches,
+      dictionary(
+        all
+          .filter((b) => dict.includes(b.id))
+          .flatMap((b) =>
+            greek(`data/greek/${b.stem}.tsv`)
+              .split("\n")
+              .slice(1)
+              .filter((l) => l !== "")
+              .map((l) => splitTab(l)[3] ?? "")
+          )
+      ),
+      {
+        bm: (stem) => readApparatusRows(`${BM_ROWS}/${stem}.tsv`),
+        hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
+        leaves: (book) => bmLeafFacts(book),
+      },
+      report
+    )
+  );
 }

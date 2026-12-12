@@ -318,7 +318,7 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
 
 Our Greek text: Swete's, departing from it only by the rules of #222, from
 Greek evidence alone. Written by `make gsb` for the books it covers so far:
-Daniel (rule 2, `src/gsb/our-text.ts`) and 2-4 Kingdoms (rule 4,
+Daniel (rule 2, `src/gsb/our-text.ts`), Judges and 2-4 Kingdoms (rule 4,
 `src/gsb/lucianic.ts`). Evidence only for now: the literal layer and the
 site still read Swete's text.
 
@@ -342,14 +342,14 @@ Swete's lemma are left out. Obelized words (`÷`, and the dotted forms: see
 `sources/swete/README.md`) are kept. Signs only the Syro-Hexapla gives are
 out under rule 21 and are not in the apparatus rows.
 
-### Rule 4: the Lucianic reading in Kingdoms' revised stretches
+### Rule 4: the Lucianic reading in the revised stretches of Kingdoms and Judges
 
 Inside the stretches the owner ruled revised (`reports/kaige/revised.tsv`:
-2 Kgdms 10:1 to 3 Kgdms 2:11, 3 Kgdms 22:1 to the end of 4 Kgdms), our text
+2 Kgdms 10:1 to 3 Kgdms 2:11, 3 Kgdms 22:1 to the end of 4 Kgdms, and the
+whole of Judges), our text
 takes the reading of the unrevised Lucianic group where it differs from B
 and at least two of its manuscripts agree. Outside them B stands, and 1
-Kingdoms is Swete's throughout (no `text/` file). Judges is ruled revised
-too but waits on its witness data.
+Kingdoms is Swete's throughout (no `text/` file).
 
 - **The group** is five manuscripts, by their Holmes–Parsons numbers: 19,
   108, 82, 93 and 127. Brooke–McLean cites them as b′ (19), 𝑏 (108), o (82),
@@ -360,6 +360,12 @@ too but waits on its witness data.
   counted once, whichever edition or siglum gives it: b is two
   manuscripts, and b in one edition with 19 and 108 in the other is still
   two.
+- **In Judges** the group is the one Brooke–McLean's preface to part I.4
+  names: the minuscules glnow, whose type the uncial fragments K and Z
+  share. Its list of manuscripts (part I.1) gives g as Holmes–Parsons 54, l
+  59, n 75 and o 82; w (Athens, Nat. Libr. 44), K and Z are not in
+  Holmes–Parsons. b (19, 108) is not of the group in Judges, and e₂ begins
+  with Ruth. Holmes–Parsons' 59 ends at 21:7.
 - **What each manuscript reads.** Brooke–McLean collates its manuscripts in
   full, so where it is silent a manuscript extant on the page (its
   `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
@@ -394,7 +400,8 @@ too but waits on its witness data.
   are printed doubtful (`ambiguous:`) are unclear.
 - **Adopted words** are written as printed (no accents) unless our own text
   has the word: a word of ours the reading repeats keeps its form, and
-  another takes our commonest accented spelling of it in 1-4 Kingdoms, never
+  another takes our commonest accented spelling of it in 1-4 Kingdoms
+  (in Judges: Joshua to 4 Kingdoms), never
   a name's (Ἅνναν, Hannah, is no accent for Ανναν, Hanun). A nomen sacrum
   (κ̅ς̅) is written out from our words. A word left out passes its
   closing point to the word before it; words put in after a closing point
@@ -406,7 +413,7 @@ in (`added`, numbered `n.k`, the k-th after our word n, source `lucianic`),
 with `rule` (`#222 rule 4`), `witness` (the manuscripts that read it),
 `apparatus` (each edition's `leaf:line:note` and siglum) and `form`
 (`ours`, `corpus`: our accented spelling, `printed`). And
-`reports/lucianic-kingdoms.tsv`: every variant unit in the revised
+`reports/lucianic-kingdoms.tsv` (Judges: `reports/lucianic-judges.tsv`): every variant unit in the revised
 stretches, and every note that cannot be put on our words: `book, ref,
 ours, reading, result` (`adopted`, `not applied`), `why`, `for` (the
 manuscripts that read it), `with_b`, `others`, `unclear` (manuscripts left
