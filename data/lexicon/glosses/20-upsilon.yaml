@@ -36,7 +36,7 @@
 - lemma: "ὕβρις"
   senses:
     - sense: insolence
-      gloss: ["insolence"]
+      gloss: ["insolence", "insolences"]
       why: "Insolence, outrage (Leviticus 26:19 συντρίψω τὴν ὕβριν τῆς ὑπερηφανίας ὑμῶν; Acts 27:10, 21, of damage; 2 Corinthians 12:10). \"Insolence\" because ὑπερηφανία has \"arrogance\". (LXX form supplied.)"
 
 - lemma: "ὑβριστής"
@@ -422,6 +422,13 @@
       gloss: ["extraordinarily"]
       why: "(LXX, supplied.) Beyond measure, an adverb from ὑπεράγω \"surpass\": Ὑπεραγόντως δὲ ἡ μήτηρ ἀγαθή (2 Maccabees 7:20). \"Extraordinarily\" because \"surpassingly\" is ὑπερβαλλόντως's."
 
+- lemma: "ὑπεράγω"
+  senses:
+    - sense: surpass
+      intransitive: true
+      gloss: ["surpass", "surpassed", "surpasses", "surpassing"]
+      why: "To lead beyond, so to excel (ὑπέρ + ἄγω): ἐν πᾶσι τοῖς ἔργοις σου γίνου ὑπεράγων, in all your works come to be surpassing (Sirach 30:31). \"surpass\", shared with ὑπερβάλλω and ὑπερέχω. (LXX, supplied.)"
+
 - lemma: "ὑπεραινετός"
   senses:
     - sense: supremely-laudable
@@ -434,6 +441,14 @@
       verb: ["lift above", "lifted above", "lifted above"]
       gloss: ["lift above", "lifted above", "lifts above", "lifting above"]
       why: "(LXX, supplied.) To raise over, exalt; passive, to be exalted: of Hezekiah, καὶ ὑπερήρθη κατ’ ὀφθαλμοὺς πάντων τῶν ἐθνῶν (2 Chronicles 32:23); 2 Corinthians 12:7 ἵνα μὴ ὑπεραίρωμαι. \"Lift above\" because ἐπαίρω has \"lift up\" and ἀνυψόω \"exalt\"."
+
+- lemma: "ὑπεράλλομαι"
+  senses:
+    - sense: leap-above
+      intransitive: true
+      verb: ["leap above", "leaped above", "leaped above"]
+      gloss: ["leap above", "leaped above", "leaps above", "leaping above"]
+      why: "(LXX, supplied.) To leap over, so to stand out above others (ὑπέρ + ἅλλομαι \"leap\"): καὶ ἐν ἐκκλησίᾳ οὐχ ὑπεραλοῦνται (Sirach 38:33), of the craftsmen who do not rise in the assembly."
 
 - lemma: "ὑπεράνω"
   senses:
@@ -503,6 +518,9 @@
     - sense: surpass
       gloss: ["surpass", "surpassed", "surpasses", "surpassing"]
       why: "To throw beyond, exceed; the participle, surpassing: ὑπερβάλλοντι καταπεπληγμένοι φόβῳ (3 Maccabees 2:23); 2 Corinthians 9:14; Ephesians 1:19. \"Surpass\" is also ὑπερέχω's; the two lemmas do not meet in one verse, and the alignment shows which."
+    - sense: postpone
+      gloss: ["postpone", "postponed", "postpones", "postponing"]
+      why: "(LXX sense.) In the middle, to throw over to a later time: μὴ ὑπερβάλλου ἡμέραν ἐξ ἡμέρας (Sirach 5:7), of turning back to the lord. \"Postpone\" because ὑπερτίθημι has \"put off\"."
 
 - lemma: "ὑπερβολή"
   senses:
@@ -1057,6 +1075,12 @@
       gloss: ["leave behind", "left behind", "leaves behind", "leaving behind"]
       why: "Passive: to be left behind, remain (Genesis 32:24 ὑπελείφθη δὲ Ἰακὼβ μόνος; Romans 11:3 ὑπελείφθην μόνος, quoting 1 Kings 19:10). \"Was reserved\" would misread the passive; καταλείπω keeps \"leave\" alone."
 
+- lemma: "ὑπόλημψις"
+  senses:
+    - sense: assumption
+      gloss: ["assumption", "assumptions"]
+      why: "(LXX, supplied.) What one takes up in the mind, an opinion or supposition (ὑπολαμβάνω \"take up, suppose\"): πολλοὺς γὰρ ἐπλάνησεν ἡ ὑπόλημψις αὐτῶν (Sirach 3:24). \"Assumption\" keeps it apart from ὑπόνοια \"suspicion\" in the same verse and διάλημψις \"supposition\"."
+
 - lemma: "ὑπολήνιον"
   senses:
     - sense: winevat
@@ -1157,6 +1181,12 @@
       gloss: ["surmise", "surmised", "surmises", "surmising"]
       why: "To suppose, suspect, have in mind (Acts 13:25 Τί ἐμὲ ὑπονοεῖτε εἶναι; 25:18; 27:27). \"Surmise\" because οἴομαι has \"suppose\"."
 
+- lemma: "ὑπονόημα"
+  senses:
+    - sense: surmise
+      gloss: ["surmise", "surmises"]
+      why: "(LXX, supplied.) A thing thought over (ὑπονοέω): Ἐννέα ὑπονοήματα ἐμακάρισα ἐν καρδίᾳ (Sirach 25:7). \"Surmise\" because διάλημψις is \"supposition\"."
+
 - lemma: "ὑπονοθεύω"
   senses:
     - sense: supplant
@@ -1207,6 +1237,13 @@
       verb: ["turn reddish", "turned reddish", "turned reddish"]
       gloss: ["turn reddish", "turned reddish", "turns reddish", "turning reddish"]
       why: "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24)."
+
+- lemma: "ὑπορράπτω"
+  senses:
+    - sense: stitch-up
+      verb: ["stitch up", "stitched up", "stitched up"]
+      gloss: ["stitch up", "stitched up", "stitches up", "stitching up"]
+      why: "(LXX, supplied.) To sew up from beneath, mend, ὑπό with ῥάπτω \"sew\"; Swete prints the aorist with one ρ, ὑπέραψεν οἶκον (Sirach 50:1), of repairing the house. \"Stitch up\" keeps it apart from ῥάπτω \"sew\"."
 
 - lemma: "ὑπορρίπτω"
   senses:
@@ -1278,6 +1315,13 @@
       verb: ["spread under", "spread under", "spread under"]
       gloss: ["spread under", "spreads under", "spreading under"]
       why: "(LXX, supplied.) To spread beneath (ὑπό + στρώννυμι): σάκκον καὶ σποδὸν ὑποστρώσῃ (Isaiah 58:5), as a bed of mourning. Kept apart from ἐκπετάννυμι \"spread out\"; compare ὑποστρωννύω in Luke 19:36."
+
+- lemma: "ὑποσχάζω"
+  senses:
+    - sense: undercut
+      verb: ["undercut", "undercut", "undercut"]
+      gloss: ["undercut", "undercuts", "undercutting"]
+      why: "(LXX, supplied.) To strike from beneath (ὑπο- + σχάζω \"trigger, let drop\"): ὡς βοηθῶν ὑποσχάσει πτέρναν σου (Sirach 12:17), the enemy pretending help cuts your heel from under you. \"Undercut\" because ὑποσκελίζω has \"trip up\"."
 
 - lemma: "ὑπόσχεσις"
   senses:

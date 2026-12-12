@@ -785,6 +785,12 @@
       gloss: ["longevity"]
       why: "(LXX, supplied.) Length of life, living long (μακρός + βιόω \"live\"; the noun beside μακρόβιος): ποῦ ἐστιν μακροβίωσις καὶ ζωή (Baruch 3:14). \"Longevity\" keeps it apart from μακρόβιος \"long-living\" and ζωή \"life\"."
 
+- lemma: "μακροημέρευσις"
+  senses:
+    - sense: length-of-days
+      gloss: ["length of days"]
+      why: "(LXX, supplied.) Long life, the noun of μακροημερεύω \"prolong days\" (μακρός + ἡμέρα): δώσει εὐφροσύνην καὶ χαρὰν καὶ μακροημέρευσιν (Sirach 1:12), οἱ κλάδοι αὐτῆς μακροημέρευσις (1:20). \"Length of days\" keeps both parts of the compound and keeps it apart from μακροβίωσις \"longevity\"."
+
 - lemma: "μακροημερεύω"
   senses:
     - sense: prolong-days
@@ -2306,6 +2312,13 @@
       gloss: ["magnificently"]
       why: "Adverb of μεγαλομερής, on a great scale: ἀνθωμολογεῖτο μεγαλομερῶς (3 Maccabees 6:33). \"magnificently\". (LXX, supplied.)"
 
+- lemma: "μεγαλοποιέω"
+  senses:
+    - sense: make-great
+      verb: ["make great", "made great", "made great"]
+      gloss: ["make great", "made great", "makes great", "making great"]
+      why: "(LXX, supplied.) To do or make great things, from μέγας \"great\" and ποιέω \"make\": τῷ θεῷ ... τῷ μεγαλοποιοῦντι πάντῃ (Sirach 50:22). \"Make great\" keeps both parts, apart from μεγαλύνω \"magnify\"."
+
 - lemma: "μεγαλοπρέπεια"
   senses:
     - sense: grandeur
@@ -2599,12 +2612,25 @@
       gloss: ["Meibdeia"]
       why: "Greek Μειβδειά (1 Chronicles 7:3), transliterated by the #182 scheme: Meibdeia."
 
+- lemma: "μειδιάω"
+  senses:
+    - sense: smile
+      intransitive: true
+      gloss: ["smile", "smiled", "smiles", "smiling"]
+      why: "(LXX, supplied.) To smile: ἀνὴρ δὲ πανοῦργος μόλις ἡσυχῇ μειδιάσει (Sirach 21:20), set against the fool's laughter."
+
 - lemma: "Μειναβειά"
   senses:
     - sense: name
       person: true
       gloss: ["Meinabeia"]
       why: "Greek Μειναβειά (1 Chronicles 11:47), transliterated by the #182 scheme: Meinabeia."
+
+- lemma: "μειόω"
+  senses:
+    - sense: decrease
+      gloss: ["decrease", "decreased", "decreases", "decreasing"]
+      why: "(LXX, supplied.) To lessen, make smaller (μείων \"less\"): the moon, φωστὴρ μειούμενος ἐπὶ συντελείας (Sirach 43:7). \"Decrease\", kept apart from ἐλαττόω \"lessen\" and ἐλαττονόω \"diminish\"."
 
 - lemma: "μειράκιον"
   senses:
@@ -2741,6 +2767,12 @@
     - sense: black-cumin
       gloss: ["black-cumin"]
       why: "(LXX, supplied.) Black cumin (nigella), a seed sown and beaten out with a rod: σπείρει μικρὸν μελάνθιον καὶ κύμινον (Isaiah 28:25, 27). \"Black-cumin\", written as one word, keeps it apart from κύμινον \"cumin\" and μέλας \"black\"."
+
+- lemma: "μελανία"
+  senses:
+    - sense: blackness
+      gloss: ["blackness"]
+      why: "(LXX, supplied.) Blackness (μέλας \"black\"), dark clothing or a dark look: ἔστιν πονηρευόμενος συνκεκυφὼς μελανίᾳ (Sirach 19:26)."
 
 - lemma: "μελανόω"
   senses:
@@ -3248,6 +3280,14 @@
       gloss: ["midnight"]
       why: "(LXX form supplied.) Midnight (μέσος + νύξ): ἐγένετο δὲ ἐν τῷ μεσονυκτίῳ (Ruth 3:8); Mark 13:35; Acts 16:25."
 
+- lemma: "μεσοπορέω"
+  senses:
+    - sense: go-midway
+      intransitive: true
+      verb: ["go midway", "went midway", "gone midway"]
+      gloss: ["go midway", "went midway", "gone midway", "goes midway", "going midway"]
+      why: "(LXX, supplied.) To be halfway through, to go on midway (μέσος \"middle\" + πορεύομαι): of one pressed by food at a banquet, ἀνάστα μεσοπορῶν (Sirach 34:21), rise while midway through."
+
 - lemma: "μεσοπόρφυρος"
   senses:
     - sense: purple-striped
@@ -3417,6 +3457,12 @@
     - sense: alteration
       gloss: ["alteration", "alterations"]
       why: "(LXX, supplied.) A change, alteration, reversal (μεταβάλλω \"transform\"): οὐκ εὐφράνθη ἡ δούλη σου ... ἀπὸ ἡμέρας μεταβολῆς μου, from the day of my alteration, Esther's change of life when taken to the palace (Esther C:29); χρώμενοι ταῖς μεταβολαῖς (E:9). \"Alteration\" because \"change\" is ἀλλάσσω's."
+
+- lemma: "μεταβολία"
+  senses:
+    - sense: trading
+      gloss: ["trading"]
+      why: "(LXX, supplied.) Trade by exchange, dealing (μεταβάλλω \"change over\"): μετὰ ἐμπόρου περὶ μεταβολίας (Sirach 37:11), with a merchant concerning trading. \"Trading\" because μεταβολή has \"alteration\" and ἀντάλλαγμα \"barter\"."
 
 - lemma: "μεταβόλος"
   senses:
@@ -3720,6 +3766,9 @@
     - sense: upheaval
       gloss: ["upheaval", "upheavals"]
       why: "(LXX, supplied.) A lifting up on high (μετέωρος, μετεωρίζω), of the sea, the swell of the breakers: πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπ’ ἐμὲ διῆλθον (Psalm 41:8). \"Upheaval\" keeps the lifting and stays apart from κῦμα \"wave\", κλύδων \"billow\" and μαιμάσσω \"surge\"."
+    - sense: raising
+      gloss: ["raising", "raisings"]
+      why: "(LXX, supplied.) The lifting up itself, of the eyes, a bold look: πορνεία γυναικὸς ἐν μετεωρισμοῖς ὀφθαλμῶν (Sirach 26:9). Not the sea's \"upheaval\"."
 
 - lemma: "μετέωρος"
   senses:
@@ -4035,6 +4084,21 @@
       gloss: ["month old"]
       why: "(LXX, supplied.) A month old (μήν \"month\"): ἀπὸ μηνιαίου καὶ ἐπάνω, \"from month old and upward\", the Levites and the firstborn counted from one month (Numbers 3:15-43). One adjective, rendered by the English phrase, as εἰκοσαετής \"twenty years old\"."
 
+- lemma: "μηνίαμα"
+  senses:
+    - sense: rancor
+      gloss: ["rancor", "rancors"]
+      why: "(LXX, supplied.) Wrath held and nursed (μηνίω \"bear rage\", μῆνις \"rage\"): θυμὸς καὶ ζῆλος ... καὶ μηνίαμα καὶ ἔρις (Sirach 40:5). \"Rancor\" keeps it apart from μῆνις \"rage\", θυμός \"fury\" and ὀργή \"wrath\"."
+
+- lemma: "μηνιάω"
+  senses:
+    - sense: bear-rage
+      intransitive: true
+      dative: "against"
+      verb: ["bear rage", "bore rage", "borne rage"]
+      gloss: ["bear rage", "bore rage", "borne rage", "bears rage", "bearing rage"]
+      why: "(LXX, supplied.) A by-form of μηνίω, to keep up anger against someone: Ἐπὶ παντὶ ἀδικήματι μὴ μηνιάσῃς τῷ πλησίον (Sirach 10:6). It takes μηνίω's English, the verb of μῆνις \"rage\"; the two never meet in one verse."
+
 - lemma: "μῆνις"
   senses:
     - sense: rage
@@ -4246,6 +4310,12 @@
       gloss: ["befoulment", "befoulments"]
       why: "The act of defiling (μιαίνω \"defile\", -μός of the act): ψυχῶν μιασμός (Wisdom 14:26); 2 Peter 2:10. \"Befoulment\" because μίασμα has \"defilement\" and μίανσις \"defiling\"."
 
+- lemma: "μίγμα"
+  senses:
+    - sense: mingling
+      gloss: ["mingling", "minglings"]
+      why: "(LXX, supplied.) A thing mixed, a compound of spices (μίγνυμι \"mix\"): μυρεψὸς ἐν τούτοις ποιήσει μίγμα (Sirach 38:8). \"Mingling\" because κρᾶμα has \"mixture\"."
+
 - lemma: "μίγνυμι"
   senses:
     - sense: mix
@@ -4274,6 +4344,12 @@
       person: true
       gloss: ["Mithridates"]
       why: "Greek Μιθριδάτης (1 Esdras 2:11), transliterated by the #182 scheme: Mithridates. Its own lemma beside Μιθραδάτης (1 Esdras 2:16; 2 Esdras 1:8), since ι for α is no ει/ι variant. Person: τῷ ἑαυτοῦ γαζοφύλακι, a title in apposition."
+
+- lemma: "μικρολόγος"
+  senses:
+    - sense: niggardly
+      gloss: ["niggardly"]
+      why: "(LXX, supplied.) μικρός \"small\" + λόγος \"reckoning\": counting small sums, niggardly: ἀνδρὶ μικρολόγῳ οὐ καλὸς ὁ πλοῦτος (Sirach 14:3), beside ἀνθρώπῳ βασκάνῳ. \"Niggardly\"; φειδωλός has \"stingy\"."
 
 - lemma: "μικρός"
   senses:
@@ -5007,6 +5083,12 @@
       person: true
       gloss: ["musician", "musicians"]
       why: "Skilled in music; as a noun, a musician (Genesis 31:27 μετὰ μουσικῶν, τυμπάνων καὶ κιθάρας; Revelation 18:22)."
+    - sense: music
+      gloss: ["music"]
+      why: "(LXX sense, supplied.) The neuter plural τὰ μουσικά, music, the things of the Muses: μουσικὰ ἐν πένθει ἄκαιρος διήγησις (Sirach 22:6). Chosen by the form row μουσικά."
+    - sense: musical
+      gloss: ["musical"]
+      why: "(LXX, supplied.) The adjective, of music, in the neuter plural for its sounds: ὡς μουσικὰ ἐν συμποσίῳ οἴνου (Sirach 49:1). Not a person, so not \"musicians\"."
 
 - lemma: "Μουχαῖος"
   senses:
@@ -5031,6 +5113,12 @@
       verb: ["endure hardship", "endured hardship", "endured hardship"]
       gloss: ["endure hardship", "endured hardship", "endures hardship", "enduring hardship"]
       why: "(LXX, supplied.) To toil, labor hard, the verb of μόχθος \"hardship\": ἐν παντὶ μόχθῳ αὐτοῦ ᾧ μοχθεῖ (Ecclesiastes 1:3 and throughout). \"Endure hardship\" keeps the noun's English, because κοπιάω and πονέω already have \"toil\" and ἐργάζομαι \"work\"."
+
+- lemma: "μοχθηρός"
+  senses:
+    - sense: wretched
+      gloss: ["wretched"]
+      why: "(LXX, supplied.) Burdened with μόχθος, so bad, grievous: ὑπὲρ θάνατον πάντα μοχθηρά (Sirach 26:5), ἀκοὴ μοχθηρά (27:15). Shares \"wretched\" with ταλαίπωρος."
 
 - lemma: "μόχθος"
   senses:
@@ -5096,6 +5184,12 @@
       person: true
       gloss: ["storyteller", "storytellers"]
       why: "(LXX, supplied.) A teller of tales or fables (μῦθος \"tale\" + λέγω): καὶ οἱ μυθολόγοι καὶ οἱ ἐκζητηταὶ τῆς συνέσεως (Baruch 3:23), beside the merchants and the seekers out of intelligence. \"Storyteller\" for the tale-telling the compound names."
+
+- lemma: "μῦθος"
+  senses:
+    - sense: story
+      gloss: ["story", "stories"]
+      why: "(LXX, supplied.) A word, a story told: μῦθος ἄκαιρος (Sirach 20:19); 1 Timothy 1:4, 2 Peter 1:16. \"Story\" because διήγημα has \"tale\"."
 
 - lemma: "μυῖα"
   senses:
@@ -5175,6 +5269,12 @@
     - sense: ten-thousandfold
       gloss: ["ten-thousandfold"]
       why: "(LXX, supplied.) Ten thousand times as many (μυρίοι + -πλάσιος): τὸ ἅρμα τοῦ θεοῦ μυριοπλάσιον (Psalm 67:18), the chariotry of God."
+
+- lemma: "μυριοπλασίως"
+  senses:
+    - sense: ten-thousandfold
+      gloss: ["ten-thousandfold"]
+      why: "(LXX, supplied.) Ten thousand times over, the adverb of μυριοπλάσιος \"ten-thousandfold\", whose gloss it shares: ὀφθαλμοὶ Κυρίου μυριοπλασίως ἡλίου φωτεινότεροι (Sirach 23:19)."
 
 - lemma: "μυριότης"
   senses:
@@ -5362,6 +5462,19 @@
       gloss: ["make sport of", "made sport of", "makes sport of", "making sport of"]
       why: "(LXX, supplied.) To mock, make a jest of (μῶκος \"mockery\"): μάταιά ἐστιν, ἔργα μεμωκημένα (Jeremiah 51:18), of idols. \"Make sport of\" because ἐμπαίζω has \"mock\", καταμωκάομαι \"scoff\", καταπαίζω \"jeer\", ὀνειδίζω \"taunt\" and ἐκγελάω \"ridicule\"."
 
+- lemma: "μώκημα"
+  senses:
+    - sense: mockery
+      gloss: ["mockery", "mockeries"]
+      why: "A thing mocked or a mocking, the noun of μωκάομαι make sport of: μωκήματα ἀνόμων, mockeries of lawless (Sirach 31:22). \"mockery\", shared with χλεύασμα; the two do not meet in one verse. (LXX, supplied.)"
+
+- lemma: "μῶκος"
+  senses:
+    - sense: scoffer
+      person: true
+      gloss: ["scoffer", "scoffers"]
+      why: "(LXX, supplied.) One who mocks, a scoffer (the noun beside μωκάομαι \"make sport of\"): ἵππος εἰς ὀχείαν ὡς φίλος μῶκος (Sirach 36:6), a scoffing friend like a stallion that neighs under every rider. \"Scoffer\" because ἐμπαίκτης has \"mocker\"."
+
 - lemma: "Μωλά"
   senses:
     - sense: name
@@ -5439,6 +5552,12 @@
     - sense: befool
       gloss: ["befool", "befooled", "befools", "befooling"]
       why: "(LXX, supplied.) To make foolish, turn to folly (μωρός \"foolish\"): καὶ τὴν βουλὴν αὐτῶν μωρεύων (Isaiah 44:25), befooling their counsel. \"Befool\" keeps it apart from μωραίνω \"make foolish\", a different verb from the same root."
+
+- lemma: "μωρία"
+  senses:
+    - sense: foolishness
+      gloss: ["foolishness"]
+      why: "Foolishness, the noun of μωρός \"foolish\": κρείσσων ἄνθρωπος ἀποκρύπτων τὴν μωρίαν αὐτοῦ (Sirach 41:15); 1 Corinthians 1:18. Kept apart from ἀφροσύνη \"folly\" and ἄνοια \"mindlessness\"."
 
 - lemma: "μωρός"
   senses:
