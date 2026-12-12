@@ -25,6 +25,15 @@
       gloss: ["Zabadaias"]
       why: "Greek Ζαβαδαίας (1 Esdras 9:35), transliterated by the #182 scheme: Zabadaias. One person: a man named in the list of 1 Esdras 9:35."
 
+- lemma: "Ζαβαδαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Zabadaioi"
+      gloss: ["Zabadaios", "Zabadaioi"]
+      why: "Greek Ζαβαδαῖος (1 Maccabees 12:31, plural Ζαβαδαῖοι), transliterated by the #182 scheme: Zabadaios, plural Zabadaioi, the Greek plural. A people in the Greek: τοὺς Ἄραβας τοὺς καλουμένους Ζαβαδαίους (1 Maccabees 12:31)."
+
 - lemma: "Ζαβαδιά"
   senses:
     - sense: name
@@ -643,6 +652,13 @@
       person: true
       gloss: ["Zeralias"]
       why: "Greek Ζεραλίας (1 Esdras 9:28), transliterated by the #182 scheme: Zeralias. One person: a man named in the list of 1 Esdras 9:28."
+
+- lemma: "ζευγίζω"
+  senses:
+    - sense: yoke
+      verb: ["yoke", "yoked", "yoked"]
+      gloss: ["yoke", "yoked", "yokes", "yoking"]
+      why: "(LXX, supplied.) To yoke, join as in a yoke (ζεῦγος \"pair\"), a later form of ζεύγνυμι: ἐζευγίσθησαν τοῖς ἔθνεσιν (1 Maccabees 1:15), they were yoked to the nations. Shares \"yoke\" with ζεύγνυμι, the same act (#86, O1)."
 
 - lemma: "ζεύγνυμι"
   senses:

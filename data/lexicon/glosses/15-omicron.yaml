@@ -160,6 +160,13 @@
       gloss: ["Odom"]
       why: "Greek Ὄδομ (2 Chronicles 31:15), transliterated by the #182 scheme: Odom."
 
+- lemma: "Ὀδομηρά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Odomera"]
+      why: "(LXX, supplied.) Greek Ὀδομηρά (1 Maccabees 9:66), transliterated by the #182 scheme: Odomera. One person in the Greek: ἐπάταξεν Ὀδομηρὰ καὶ τοὺς ἀδελφοὺς αὐτοῦ (9:66)."
+
 - lemma: "ὁδοποιέω"
   senses:
     - sense: pave
@@ -1755,6 +1762,12 @@
       gloss: ["armed man", "armed men"]
       why: "(LXX, supplied.) A man in full armor, a soldier (ὅπλον \"weapon\"): Numbers 32:21 παρελεύσεται ὑμῶν πᾶς ὁπλίτης τὸν Ἰορδάνην. \"Armed man\" keeps it apart from στρατιώτης and πολεμιστής."
 
+- lemma: "ὁπλοδοτέω"
+  senses:
+    - sense: arm
+      gloss: ["arm", "armed", "arms", "arming"]
+      why: "(LXX, supplied.) To give weapons, ὅπλον \"weapon\" + δίδωμι \"give\": ὁπλοδότησεν τοὺς ἄνδρας τῆς δυνάμεως τοῦ ἔθνους αὐτοῦ (1 Maccabees 14:32), Simon arming the men of the force at his own cost. \"Arm\" because καθοπλίζω has \"arm fully\"."
+
 - lemma: "ὁπλοθήκη"
   senses:
     - sense: armory
@@ -2065,6 +2078,13 @@
     - sense: rightly
       gloss: ["rightly"]
       why: "Rightly, correctly (Luke 7:43)."
+
+- lemma: "Ὀρθωσία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Orthosia"]
+      why: "Greek Ὀρθωσία (1 Maccabees 15:37), transliterated by the #182 scheme: Orthosia. A place in the Greek: ἔφυγεν εἰς Ὀρθωσίαν (15:37)."
 
 - lemma: "ὁρίζω"
   senses:
@@ -3061,6 +3081,18 @@
     - sense: stronghold
       gloss: ["stronghold", "strongholds"]
       why: "A fortified place, stronghold; in Genesis 39:20-40:14 the prison where the king's prisoners are held (2 Corinthians 10:4, figurative). The literal \"stronghold\" is kept."
+
+- lemma: "ὀχυρωμάτιον"
+  senses:
+    - sense: little-stronghold
+      gloss: ["little stronghold", "little strongholds"]
+      why: "(LXX, supplied.) Diminutive of ὀχύρωμα \"stronghold\": τὸ ὀχυρωμάτιον τὸ καλούμενον Δώκ (1 Maccabees 16:15)."
+
+- lemma: "ὀχύρωσις"
+  senses:
+    - sense: fortification
+      gloss: ["fortification", "fortifications"]
+      why: "(LXX, supplied.) The making fast of a place, the noun of ὀχυρόω \"secure\": ἔταξεν αὐτὰς ἐν σκεύεσιν ὀχυρώσεως (1 Maccabees 14:10), the cities furnished with gear for their defense. \"Fortification\" because ὀχύρωμα has \"stronghold\"; τειχίζω's \"fortify\" is a verb."
 
 - lemma: "Ὁχχοφφά"
   senses:

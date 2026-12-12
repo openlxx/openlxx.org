@@ -151,6 +151,13 @@
       gloss: ["Maatarothorech"]
       why: "Greek Μααταρωθορέχ (Joshua 18:13), transliterated by the #182 scheme: Maatarothorech."
 
+- lemma: "Μααφά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Maapha"]
+      why: "(LXX, supplied.) Greek Μααφά (1 Maccabees 5:35), transliterated by the #182 scheme: Maapha. A town: ἀπέκλινεν εἰς Μααφὰ καὶ ἐπολέμησεν αὐτήν (5:35)."
+
 - lemma: "Μααχά"
   senses:
     - sense: name
@@ -699,6 +706,20 @@
     - sense: happily
       gloss: ["happily"]
       why: "(LXX, supplied.) The adverb of μακάριος \"happy\": ὡς δὲ καὶ οὗτος μακαρίως ἐναπέθανεν (4 Maccabees 12:1)."
+
+- lemma: "Μακέβ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Makeb"]
+      why: "(LXX, supplied.) Greek Μακέβ (1 Maccabees 5:26), transliterated by the #182 scheme: Makeb. A town: one of the list closed by πᾶσαι αἱ πόλεις αὗται (5:26)."
+
+- lemma: "Μακέδ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Maked"]
+      why: "(LXX, supplied.) Greek Μακέδ (1 Maccabees 5:36), spelled otherwise than Μακέβ (5:26): its own lemma. Transliterated by the #182 scheme: Maked. A town: προκατελάβετο τὴν Χασφώθ, Μακέδ, Βοσόρ, καὶ τὰς λοιπὰς πόλεις (5:36)."
 
 - lemma: "Μακεδών"
   senses:
@@ -2605,6 +2626,13 @@
       gloss: ["methoeseim"]
       why: "(LXX, supplied.) οὗτοι ἐζήτησαν γραφὴν αὐτῶν οἱ μεθωεσείμ, καὶ οὐχ εὑρέθησαν (2 Esdras 2:62): an untranslated foreign word, printed lowercase by Swete, set beside γραφὴν αὐτῶν, the record these priests sought and did not find; the parallel, 17:64, has τῆς συνοδίας. Transliterated by the #182 scheme: methoeseim. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
+- lemma: "Μεθωρών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Methoron"]
+      why: "Greek Μεθωρών (1 Maccabees 3:16), transliterated by the #182 scheme: Methoron. (LXX, supplied.) Swete prints this form, not Βαιθωρών (3:24), so it is its own lemma. A place in the Greek: ἕως ἀναβάσεως Μεθωρών, until the ascent of it (3:16)."
+
 - lemma: "Μειβδειά"
   senses:
     - sense: name
@@ -3123,6 +3151,13 @@
       gloss: ["Meribaal"]
       why: "Greek Μεριβάαλ (1 Chronicles 8:34), transliterated by the #182 scheme: Meribaal."
 
+- lemma: "μεριδάρχης"
+  senses:
+    - sense: division-commander
+      person: true
+      gloss: ["division commander", "division commanders"]
+      why: "(LXX, supplied.) The commander of a division (μερίς \"portion\" + ἄρχω \"rule\"), an office a king gives: ἔθετο αὐτὸν στρατηγὸν καὶ μεριδάρχην (1 Maccabees 10:65). \"Division commander\", as μεριδαρχία \"division command\"."
+
 - lemma: "μεριδαρχία"
   senses:
     - sense: division-command
@@ -3371,6 +3406,13 @@
       gloss: ["Messab"]
       why: "(LXX, supplied.) Swete's Μεσσάβ (1 Kingdoms 14:1), spelled otherwise than Μεσσάφ: a different form of the name, so its own lemma (#197). Greek Μεσσάβ, transliterated by the #182 scheme: Messab. A place in the Greek: διαβῶμεν εἰς Μεσσὰβ τῶν ἀλλοφύλων (1 Kingdoms 14:1)."
 
+- lemma: "Μεσσαλώθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Messaloth"]
+      why: "(LXX, supplied.) Greek Μεσσαλώθ (1 Maccabees 9:2), transliterated by the #182 scheme: Messaloth. A place in the Greek: παρενεβάλοσαν ἐπὶ Μεσσαλὼθ τὴν ἐν Ἀρβήλοις, καὶ προκατελάβοντο αὐτήν (9:2)."
+
 - lemma: "Μεσσαρά"
   senses:
     - sense: name
@@ -3582,6 +3624,12 @@
       gloss: ["transmute", "transmuted", "transmutes", "transmuting"]
       why: "To change into another thing (μετά of change + ἀλλάσσω \"change\"): διὰ τοῦτο καὶ τότε εἰς πάντα μεταλλευομένη (Wisdom 16:25), creation changed into all things. \"Transmute\" is used by no other lemma, and keeps it apart from the sense \"mine\"."
 
+- lemma: "μέταλλον"
+  senses:
+    - sense: mine
+      gloss: ["mine", "mines"]
+      why: "(LXX, supplied.) A mine: τοῦ κατακρατῆσαι τῶν μετάλλων τοῦ ἀργυρίου καὶ τοῦ χρυσίου (1 Maccabees 8:3), the mines of silver and gold. The noun behind μεταλλεύω \"mine\", which shares the word."
+
 - lemma: "μεταμέλεια"
   senses:
     - sense: rue
@@ -3746,6 +3794,10 @@
       verb: ["go over", "went over", "gone over"]
       gloss: ["go over", "went over", "gone over", "goes over", "going over"]
       why: "(LXX, supplied.) To go across from one place to another (μετά + ἔρχομαι): Μετελθέτω κιβωτὸς τοῦ θεοῦ πρὸς ἡμᾶς· καὶ μετῆλθεν ... εἰς Γέθθα (1 Kingdoms 5:8-9), of the ark moved on to Gath. Deponent, rendered active."
+    - sense: go-after
+      verb: ["go after", "went after", "gone after"]
+      gloss: ["go after", "went after", "gone after", "goes after", "going after"]
+      why: "(LXX sense, supplied.) With an accusative of persons, to go after them to punish them: ὅπως μετέλθω τοὺς κατεφθαρκότας τὴν χώραν ἡμῶν (1 Maccabees 15:4). Deponent, rendered active. Chosen by form row."
 
 - lemma: "μετέχω"
   senses:
@@ -3945,6 +3997,13 @@
     - sense: question
       gloss: [""]
       why: "Opening a question, μή marks it as expecting the answer \"no\" (Genesis 18:14 μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; \"Is utterance impossible beside God?\"; 4:9; John 4:29). English has no word for it: it is not \"not\", which would turn the question into one expecting \"yes\" or into a statement, so the literal layer writes a plain yes/no question (auxiliary before the subject) and aligns μή with it unrendered."
+
+- lemma: "Μηδαβά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Medaba"]
+      why: "(LXX, supplied.) Greek Μηδαβά (1 Maccabees 9:36), transliterated by the #182 scheme: Medaba. Spelled with η, not the αι of Μαιδαβά: a different form of the name, so its own lemma (#197). A place in the Greek: ἐξῆλθον ... ἐκ Μηδαβά (9:36)."
 
 - lemma: "μηδαμόθεν"
   senses:
@@ -4236,6 +4295,9 @@
     - sense: engine
       gloss: ["engine", "engines"]
       why: "(LXX, supplied.) A contrivance (μηχανή), an engine of siege: πολλοῖς καὶ ποικίλοις μηχανήμασιν (4 Maccabees 7:4). \"Engine\"."
+    - sense: contrivance
+      gloss: ["contrivance", "contrivances"]
+      why: "A built device that is no siege engine: on Simon's monument at Modeeim, ταύταις ἐποίησεν μηχανήματα περιθεὶς στύλους μεγάλους (1 Maccabees 13:29), works of art set round the pyramids with pillars, panoplies and carved ships. \"Engine\" would say a machine of war; \"contrivance\" is the plain sense of μηχανή \"device\". Chosen by word override."
 
 - lemma: "μιαίνω"
   senses:
@@ -4816,6 +4878,12 @@
       gloss: ["Monei"]
       why: "Greek Μονεί (Joshua 18:24), transliterated by the #182 scheme: Monei."
 
+- lemma: "μονή"
+  senses:
+    - sense: stay
+      gloss: ["stay", "stays"]
+      why: "(LXX, supplied.) A staying, a place to remain, the noun of μένω: καὶ μὴ δῷς αὐτοῖς μονήν (1 Maccabees 7:38); John 14:2, 23. \"Stay\" is also μένω's verb; the noun is its cognate, so the shared English is kept."
+
 - lemma: "μονία"
   senses:
     - sense: aloneness
@@ -4938,6 +5006,12 @@
     - sense: name
       gloss: ["Moocha"]
       why: "(LXX, supplied.) Swete's Μοοχά (1 Chronicles 19:6), spelled otherwise than Μωχά: a different form of the name, so its own lemma (#197). Greek Μοοχά, transliterated by the #182 scheme: Moocha."
+
+- lemma: "μόρον"
+  senses:
+    - sense: mulberry
+      gloss: ["mulberry", "mulberries"]
+      why: "(LXX, supplied.) The mulberry, the dark fruit: τοῖς ἐλέφανσιν ἔδειξαν αἷμα σταφυλῆς καὶ μόρων (1 Maccabees 6:34), the juice shown to the elephants beside the grape's."
 
 - lemma: "μόρος"
   senses:
@@ -5233,6 +5307,13 @@
       gloss: ["mill-house", "mill-houses"]
       why: "(LXX, supplied.) A mill-house, the place where grain is ground (μύλος \"mill\"): ἔδωκεν αὐτὸν εἰς οἰκίαν μύλωνος (Jeremiah 52:11), Zedekiah set to grinding."
 
+- lemma: "Μύνδος"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Myndos"]
+      why: "Greek Μύνδος (1 Maccabees 15:23), transliterated by the #182 scheme: Myndos. A place in the Greek: εἰς Μύνδον (15:23)."
+
 - lemma: "μυξωτήρ"
   senses:
     - sense: nozzle
@@ -5434,6 +5515,26 @@
     - sense: name
       gloss: ["Modad"]
       why: "Greek Μωδάδ (Numbers 11:26), transliterated by the #182 scheme: Modad."
+
+- lemma: "Μωδαείμ"
+  senses:
+    - sense: name
+      gloss: ["Modaeim"]
+      why: "Greek Μωδαείμ (1 Maccabees 16:4), transliterated by the #182 scheme: Modaeim. Where the army lodged: ἐκοιμήθησαν ἐν Μωδαείμ (16:4)."
+
+- lemma: "Μωδεείμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Modeeim"]
+      why: "(LXX, supplied.) Greek Μωδεείμ (1 Maccabees 2:23), transliterated by the #182 scheme: Modeeim. Swete prints it beside Μωδεείν and Μωδιείμ, forms that differ in more than ει/ι, so each is its own lemma (#197). A place in the Greek: θυμιᾶσαι ἐπὶ τοῦ βωμοῦ ἐν Μωδεεὶμ (1 Maccabees 2:23)."
+
+- lemma: "Μωδεείν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Modeein"]
+      why: "(LXX, supplied.) Greek Μωδεείν (1 Maccabees 2:1), transliterated by the #182 scheme: Modeein. Swete prints it beside Μωδεείμ and Μωδιείμ, forms that differ in more than ει/ι, so each is its own lemma (#197). A place in the Greek: εἰς Μωδεεὶν τὴν πόλιν (1 Maccabees 2:15)."
 
 - lemma: "Μωδιείμ"
   senses:

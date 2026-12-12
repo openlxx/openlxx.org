@@ -447,6 +447,13 @@
       gloss: ["Lasenndak"]
       why: "Greek Λασεννδάκ (Joshua 19:47), transliterated by the #182 scheme: Lasenndak."
 
+- lemma: "Λασθένης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Lasthenes"]
+      why: "Greek Λασθένης (1 Maccabees 11:31, Λασθένει), transliterated by the #182 scheme: Lasthenes. One person in the Greek: Λασθένει τῷ συγγενεῖ ἡμῶν, a singular kin noun in apposition (11:31). (LXX, supplied.)"
+
 - lemma: "λατομέω"
   senses:
     - sense: quarry
@@ -857,6 +864,13 @@
       gloss: ["poplar", "poplars"]
       why: "(LXX, supplied.) The white poplar, named from λευκός \"white\": κέδρον καὶ πύξον, μυρσίνην καὶ κυπάρισσον καὶ λεύκην (Isaiah 41:19), trees set in the desert. \"Poplar\" names the tree; the color is not said."
 
+- lemma: "Λεύκιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Leukios"]
+      why: "Greek Λεύκιος (1 Maccabees 15:16), transliterated by the #182 scheme: Leukios. One person in the Greek: Λεύκιος ὕπατος Ῥωμαίων (15:16), a title in apposition."
+
 - lemma: "λευκός"
   senses:
     - sense: white
@@ -1041,6 +1055,12 @@
     - sense: stone
       gloss: ["stone", "stoned", "stones", "stoning"]
       why: "To throw stones at, stone (Exodus 8:26, the Egyptians would stone Israel for sacrificing their abominations; Matthew 21:35; 23:37; Acts 7:58). The verb shares the English \"stone\" with the noun λίθος, as the Greek verb is built on it; the alignment shows which."
+
+- lemma: "λιθοβόλος"
+  senses:
+    - sense: stone-caster
+      gloss: ["stone-caster", "stone-casters"]
+      why: "(LXX, supplied.) Stone-throwing (λίθος \"stone\" + βάλλω \"cast\"), as a neuter noun an engine for hurling stones: ἔστησεν ἐκεῖ βελοστάσεις καὶ μηχανὰς καὶ πυροβόλα καὶ λιθοβόλα (1 Maccabees 6:51). \"Stone-caster\" keeps βάλλω's \"cast\" and stays apart from πετροβόλος \"stone-thrower\"."
 
 - lemma: "λίθος"
   senses:
@@ -1457,6 +1477,20 @@
       gloss: ["Loomeim"]
       why: "Greek Λοωμείμ (Genesis 25:3), transliterated by the #182 scheme: Loomeim."
 
+- lemma: "Λύδδα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Lydda"]
+      why: "Greek Λύδδα (1 Maccabees 11:34, Swete Λυδδά), transliterated by the #182 scheme: Lydda; the accent-only variant stays under this lemma. A place in the Greek: one of τοὺς τρεῖς νομούς (11:34)."
+
+- lemma: "Λυδία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Lydia"]
+      why: "Greek Λυδία (1 Maccabees 8:8), transliterated by the #182 scheme: Lydia. A place in the Greek: χώραν τὴν Ἰνδικὴν καὶ Μηδίαν καὶ Λυδίαν, among the lands taken. Kept apart from Λυδός, one of its people."
+
 - lemma: "Λυδός"
   senses:
     - sense: name
@@ -1471,6 +1505,12 @@
     - sense: gory
       gloss: ["gory"]
       why: "(LXX, supplied.) Full of gore (λύθρον \"gore\"): ποταμοῦ αἵματι λυθρώδει ταραχθέντες (Wisdom 11:6). \"Gory\"."
+
+- lemma: "Λυκία"
+  senses:
+    - sense: name
+      gloss: ["Lykia"]
+      why: "Greek Λυκία (1 Maccabees 15:23), transliterated by the #182 scheme: Lykia. In the list of places written to: εἰς τὴν Παμφυλίαν καὶ Λυκίαν (15:23)."
 
 - lemma: "λύκος"
   senses:

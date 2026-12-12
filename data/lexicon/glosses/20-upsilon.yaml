@@ -174,6 +174,10 @@
     - sense: swines
       gloss: ["swine's"]
       why: "(LXX, supplied.) Of swine (ὗς \"swine\"); as a noun in the plural, swine's flesh: ἐχορτάσθησαν ὑείων (Psalm 16:14), \"they were satiated [with] swine's [flesh]\". Unsure: ὑείων is one letter from υἱῶν \"sons\", and the verse goes on to their children (νηπίοις); the analysis follows the printed text. Put to the owner and confirmed (2026-12-07, #86, O57)."
+    - sense: swine
+      plural: "swine"
+      gloss: ["swine"]
+      why: "The neuter plural standing as a noun, the animals themselves, not their flesh: θύειν ὕεια καὶ κτήνη κοινά (1 Maccabees 1:47), swine beside common livestock as things to sacrifice. A new English word for a new sense; \"swine's\" would want a noun the Greek does not give."
 
 - lemma: "ὑετίζω"
   senses:
@@ -626,6 +630,12 @@
       gloss: ["outflank", "outflanked", "outflanks", "outflanking"]
       why: "(LXX, supplied.) To get beyond an army's wing (κέρας, the wing of a line), to outflank (Judith 15:5, ὑπερεκέρασαν αὐτοὺς πληγῇ μεγάλῃ)."
 
+- lemma: "ὑπερμαχέω"
+  senses:
+    - sense: defend
+      gloss: ["defend", "defended", "defends", "defending"]
+      why: "(LXX, supplied.) ὑπέρ + μάχομαι \"fight\": to fight on someone's behalf, as ὑπέρμαχος \"defending\": ἐξελθόντες ὑπερμαχεῖτε ὑπὲρ τοῦ ἔθνους ἡμῶν (1 Maccabees 16:3)."
+
 - lemma: "ὑπέρμαχος"
   senses:
     - sense: defending
@@ -909,6 +919,9 @@
       verb: ["write below", "wrote below", "written below"]
       gloss: ["write below", "wrote below", "written below", "writes below", "writing below"]
       why: "(LXX, supplied.) To write under, subjoin: Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς τὰ ὑπογεγραμμένα (Esther E:1), the letter's copy that follows. \"Below\" renders ὑπό."
+    - sense: dictate
+      gloss: ["dictate", "dictated", "dictates", "dictating"]
+      why: "(LXX, supplied.) To trace out beforehand, so to prescribe what is to be done: ὡς ἂν ὁ καιρὸς ὑπογραφῇ αὐτοῖς, ὡς ἂν αὐτοῖς ὁ καιρὸς ὑπογράφῃ (1 Maccabees 8:25, 27), as the occasion directs the allies. \"Dictate\" is shared with ὑπαγορεύω; they do not meet in one verse."
 
 - lemma: "ὑπόγυος"
   senses:

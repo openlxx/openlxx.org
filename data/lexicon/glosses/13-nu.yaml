@@ -111,6 +111,14 @@
       gloss: ["Nabat"]
       why: "Greek Ναβάτ (3 Kingdoms 11:26), transliterated by the #182 scheme: Nabat."
 
+- lemma: "Ναβαταῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Nabataioi"
+      gloss: ["Nabataios", "Nabataioi"]
+      why: "(LXX, supplied.) Greek Ναβαταίοις (1 Maccabees 5:25), transliterated by the #182 scheme: Nabataios, plural Nabataioi, the Greek plural: συνήντησαν τοῖς Ναβαταίοις (5:25)."
+
 - lemma: "Ναβαύ"
   senses:
     - sense: name
@@ -252,6 +260,13 @@
       person: true
       gloss: ["Nadab"]
       why: "Greek Ναδάβ (Exodus 6:23), transliterated by the #182 scheme: Nadab. One person in the Greek: Ἀαρών πρωτότοκος Ναδὰβ καὶ Ἀβιούδ (Numbers 3:2)."
+
+- lemma: "Ναδαβάθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Nadabath"]
+      why: "(LXX, supplied.) Greek Ναδαβάθ (1 Maccabees 9:37), transliterated by the #182 scheme: Nadabath. A place in the Greek: ἄγουσιν τὴν νύμφην ἀπὸ Ναδαβάθ (9:37)."
 
 - lemma: "Ναδαβαῖος"
   senses:
@@ -580,6 +595,13 @@
       person: true
       gloss: ["Nasson"]
       why: "(LXX, supplied.) Swete's Νασσών (Numbers 1:7), spelled otherwise than Ναασσών: a different form of the name, so its own lemma (#197). Greek Νασσών, transliterated by the #182 scheme: Nasson. One person in the Greek: τῶν Ἰούδα Νασσὼν υἱὸς Ἀμειναδάβ (Numbers 1:7)."
+
+- lemma: "Νασώρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Nasor"]
+      why: "Greek Νασώρ (1 Maccabees 11:67), transliterated by the #182 scheme: Nasor. A place in the Greek: εἰς τὸ πεδίον Νασώρ (11:67). (LXX, supplied.)"
 
 - lemma: "Ναυή"
   senses:
@@ -1642,6 +1664,13 @@
     - sense: name
       gloss: ["Noum"]
       why: "(LXX, supplied.) Swete's Νούμ (1 Chronicles 7:27), spelled otherwise than Ναυή: a different form of the name, so its own lemma (#197). Greek Νούμ, transliterated by the #182 scheme: Noum."
+
+- lemma: "Νουμήνιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Noumenios"]
+      why: "(LXX, supplied.) Greek Νουμήνιος (1 Maccabees 14:22), transliterated by the #182 scheme: Noumenios. One person in the Greek: Νουμήνιος Ἀντιόχου, an envoy named with his father (14:22); ἀπέστειλεν Σίμων τὸν Νουμήνιον ... ἔχοντα ἀσπίδα (14:24)."
 
 - lemma: "νοῦς"
   senses:

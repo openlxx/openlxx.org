@@ -1,0 +1,2868 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for 1 Maccabees (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# 1 Maccabees 7
+- verse: "1macc.7.1"
+  why: "Ἔτους ἑνὸς καὶ πεντηκοστοῦ: the compound ordinal \"one and fiftieth\" is split by its noun; the rules gave \"Of one year and of fiftieth\", two numbers. Rule fault: a compound ordinal with the noun inside it."
+  literal:
+    - ["Of one", 2]
+    - ["and", 3]
+    - ["fiftieth", [4, fiftieth, "πεντηκοστός"]]
+    - ["year", [1, year, "ἔτος"]]
+    - ["Demetrios", 6]
+    - ["the [one] of Seleukos", 7, [8, unrendered], [9, name, "Σέλευκος"]]
+    - ["went forth", 5]
+    - ["out of", 10]
+    - ["Rhome,", 11]
+    - ["and", 12]
+    - ["went up", 13]
+    - ["with", 14]
+    - ["few", 16]
+    - ["men", 15]
+    - ["into", 17]
+    - ["seaside", 19]
+    - ["city,", 18]
+    - ["and", 20]
+    - ["reigned", 21]
+    - ["there.", 22]
+- word: "1macc.7.2#10"
+  sense: seize
+  why: "συνέλαβον of the forces taking Antiochos and Lysias: seize, not conceive."
+- word: "1macc.7.3#7"
+  subject: "he/she/it"
+  why: "καὶ εἶπεν after τὸ πρᾶγμα: the matter does not speak; the open pronoun keeps the speaker apart from the thing."
+- verse: "1macc.7.5"
+  why: "πάντες ἄνδρες ἄνομοι καὶ ἀσεβεῖς ἐξ Ἰσραήλ is one subject after its verb; the rules moved only \"all lawless\" and left \"and ungodly men\" after \"came to him\". Rule fault: a subject whose noun stands between its adjectives joined by καί."
+  literal:
+    - ["And", 1]
+    - ["all", 5]
+    - ["lawless", [7, lawless, "ἄνομος"]]
+    - ["and", 8]
+    - ["ungodly", 9]
+    - ["men", 6]
+    - ["out of", 10]
+    - ["Israel", 11]
+    - ["came", 2]
+    - ["to", [3, to]]
+    - ["him,", 4]
+    - ["and", 12]
+    - ["Alkimos", [13, name, "Ἄλκιμος"]]
+    - ["goes ahead", [14, go-ahead, "ἡγέομαι"]]
+    - ["of them", 15]
+    - ["wishing", 16]
+    - ["to serve as priest.", 17]
+- word: "1macc.7.9#9"
+  sense: establish
+  why: "ἔστησαν αὐτῷ τὴν ἱερωσύνην: transitive ἵστημι with the priesthood for object, establish, not stand."
+- word: "1macc.7.10#21"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς is the means of sending: \"with peaceable words\", not \"to\"."
+- word: "1macc.7.12#2"
+  subject: ""
+  why: "ἐπισυνήχθησαν has its subject after it, συναγωγὴ γραμματέων; no pronoun \"they\" beside it."
+- word: "1macc.7.16#5"
+  sense: seize
+  why: "συνέλαβεν ἐξ αὐτῶν ἑξήκοντα ἄνδρας: seize, not conceive."
+- word: "1macc.7.19#13"
+  sense: seize
+  why: "συνέλαβεν πολλούς ... ἀνδρῶν: seize, not conceive."
+- word: "1macc.7.20#8"
+  sense: let-stay
+  why: "ἀφῆκεν μετ’ αὐτοῦ δύναμιν: he left a force with him, let stay, not forgive."
+- word: "1macc.7.27#6"
+  helper: "with"
+  why: "δυνάμει πολλῇ, accompaniment: \"with much power\", not \"to\"."
+- word: "1macc.7.27#18"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς is the means of sending: \"with peaceable words\", not \"to\"."
+- word: "1macc.7.30#12"
+  english: "him/it"
+  why: "ἐπ’ αὐτόν: the rules took ὁ λόγος, a thing; open form, as Ioudas is also before it."
+- word: "1macc.7.30#16"
+  english: "him/it"
+  why: "ἀπ’ αὐτοῦ: the rules took ὁ λόγος, a thing; open form, as a person is also before it."
+- word: "1macc.7.31#15"
+  sense: by
+  why: "κατὰ Χαρφαρσαραμά, κατά with a place: by, near."
+- word: "1macc.7.32#2"
+  subject: ""
+  why: "ἔπεσαν has its subject after it, ὡς πεντακισχίλιοι ἄνδρες; no pronoun \"they\" beside it."
+- word: "1macc.7.33#13"
+  subject: ""
+  why: "ἐξῆλθαν ἀπὸ τῶν ἱερέων ...: the partitive ἀπό phrase is the subject, some from the priests; no pronoun \"they\"."
+- word: "1macc.7.33#27"
+  english: "him/it"
+  why: "αὐτόν, the one greeted: the rules took a thing for it; open form, as a person is named before it."
+- word: "1macc.7.35#22"
+  tag: "V-AAS-1S"
+  why: "ἐὰν ἐπιστρέψω: the aorist subjunctive after ἐάν, \"if I turn again\"."
+- word: "1macc.7.45#5"
+  tag: "N-GSF"
+  why: "ὁδὸν ἡμέρας μιᾶς: the genitive singular with μιᾶς, \"way of one day\", not a plural accusative."
+- word: "1macc.7.46#24"
+  subject: ""
+  why: "κατελείφθη has its subject after it, οὐδὲ εἷς; no pronoun \"he\"."
+- word: "1macc.7.46#27"
+  english: "even"
+  why: "οὐ ... οὐδὲ εἷς: the Greek doubles the negation; English \"not ... not even one\" would cancel it, so οὐδέ is \"even\" here."
+- word: "1macc.7.48#7"
+  sense: keep-feast
+  why: "ἤγαγον τὴν ἡμέραν ἐκείνην: ἄγω of a day, hold it (keep-feast)."
+- word: "1macc.7.49#2"
+  sense: establish
+  why: "ἔστησαν τοῦ ἀγαγεῖν ...: transitive ἵστημι, they established (it) to hold this day yearly, not stood."
+- word: "1macc.7.49#4"
+  sense: keep-feast
+  why: "ἀγαγεῖν ... τὴν ἡμέραν ταύτην: ἄγω of a day, hold it (keep-feast)."
+- word: "1macc.7.24#22"
+  helper: "from"
+  why: "ἀνεστάλησαν τοῦ πορευθῆναι: the genitive infinitive of hindering, \"held back from going\", not a purpose \"to go\"."
+- verse: "1macc.7.25"
+  why: "δύναται ὑποστῆναι αὐτούς: ὑφίστημι with an accusative of persons, \"to stand up to them\"; the rules make the pronoun after a second aorist infinitive of a compound of ἵστημι its subject (\"is able them to stand fast\"), a wrong actor. Rule fault: ὑφίστημι + accusative object."
+  literal:
+    - ["But", 2]
+    - ["as", 1]
+    - ["Alkimos", [4, name, "Ἄλκιμος"]]
+    - ["saw", [3, see, "ὁράω"]]
+    - ["that", 5]
+    - ["Ioudas", 7]
+    - ["and", 8]
+    - ["the [ones] with", 9, 10]
+    - ["him", 11]
+    - ["strengthened,", 6]
+    - ["and", 12]
+    - ["knew", 13]
+    - ["that", 14]
+    - ["he/she/it is able", 15]
+    - ["to stand up to", [16, stand-up-to, "ὑφίστημι"]]
+    - ["them,", 17]
+    - ["and", 18]
+    - ["turned again", 19]
+    - ["to", [20, to]]
+    - ["the king", 21, 22]
+    - ["and", 23]
+    - ["accused", [24, accuse, "κατηγορέω"]]
+    - ["them", 25]
+    - ["evil.", 26]
+- word: "1macc.7.45#17"
+  english: "them"
+  helper: ""
+  why: "ὀπίσω αὐτῶν \"behind them\": αὐτῶν is ὀπίσω's genitive, not a possessive of the trumpets."
+- word: "1macc.7.45#18"
+  english: "the"
+  why: "ταῖς σάλπιγξιν: with ὀπίσω αὐτῶν no longer a possessive, the article is rendered, \"blew ... the trumpets\"."
+# 1 Maccabees 2
+- word: "1macc.2.2#2"
+  after: "[were]"
+  why: "καὶ αὐτῷ υἱοὶ πέντε: a verbless clause, \"And to him five sons\" does not read."
+- word: "1macc.2.2#7"
+  sense: surname
+  why: "ὁ ἐπικαλούμενος Γαδδίς: passive, the son bearing the added name, as καλούμενος in 2:3-5; \"calling upon Gaddis\" made him invoke it."
+- word: "1macc.2.9#6"
+  subject: ""
+  english: "were led away"
+  why: "τὰ σκεύη ... αἰχμάλωτα ἀπήχθη: the neuter plural τὰ σκεύη is the subject, αἰχμάλωτα its predicate; no second pronoun, and the plural English verb a neuter plural subject takes."
+- word: "1macc.2.10#4"
+  subject: ""
+  why: "ποῖον ἔθνος is the subject of ἐκληρονόμησεν; no second pronoun."
+- word: "1macc.2.11#8"
+  subject: "he/she/it"
+  why: "ἀντὶ ἐλευθέρας ἐγενήθη εἰς δούλην: the city of the verses before became a slave, not an impersonal \"it came to be\"; the open pronoun, as the Greek names no subject."
+- word: "1macc.2.12#4"
+  after: "[things]"
+  why: "τὰ ἅγια ἡμῶν: the neuter plural adjective with no noun, \"our holy\" does not read."
+- word: "1macc.2.13#1"
+  after: "[is it]"
+  why: "ἵνα τί ἡμῖν ἔτι ζῆν; a verbless question with an infinitive, \"why to us further to live?\" does not read."
+- word: "1macc.2.18#12"
+  tag: "A-NPN"
+  why: "ὡς ἐποίησαν πάντα τὰ ἔθνη: the nations are the subject of ἐποίησαν (the plural verb, and the rulers and the [ones] left joined to them), not its object."
+- word: "1macc.2.18#13"
+  tag: "T-NPN"
+  why: "The article of the subject πάντα τὰ ἔθνη, nominative."
+- word: "1macc.2.18#14"
+  tag: "N-NPN"
+  why: "πάντα τὰ ἔθνη, the subject of ἐποίησαν, nominative."
+- word: "1macc.2.18#42"
+  helper: "with"
+  why: "δοξασθήσεσθε ἀργυρίῳ καὶ χρυσίῳ: the dative is the means of the honor, \"with silver\", not \"to silver\"."
+- word: "1macc.2.18#44"
+  helper: "with"
+  why: "χρυσίῳ, a means like ἀργυρίῳ: \"with gold\"."
+- word: "1macc.2.18#46"
+  helper: "with"
+  why: "ἀποστολαῖς πολλαῖς, a means like ἀργυρίῳ: \"with many sendings\"."
+- word: "1macc.2.19#19"
+  subject: ""
+  why: "πάντα τὰ ἔθνη ... is the subject of ἀκούουσιν; no second pronoun."
+- word: "1macc.2.24#5"
+  sense: be-zealous
+  why: "ἐζήλωσεν: Mattathias burning with zeal for the law (2:26-27), not envying."
+- word: "1macc.2.24#20"
+  english: "him/it"
+  why: "ἔσφαξεν αὐτόν: the nearest masculine is θυμόν, a thing, so the rule gave \"it\"; the open form, as the Greek has only αὐτόν."
+- word: "1macc.2.26#2"
+  sense: be-zealous
+  why: "ἐζήλωσεν τῷ νόμῳ: zealous for the law, as ὁ ζηλῶν τῷ νόμῳ in 2:27, not envying it."
+- word: "1macc.2.29#2"
+  subject: ""
+  why: "πολλοί after the verb is the subject of κατέβησαν; no second pronoun."
+- word: "1macc.2.38#8"
+  helper: "on"
+  why: "τοῖς σάββασιν: a dative of time, \"on the sabbata\"."
+- word: "1macc.2.38#11"
+  tag: "V-2AAI-3P"
+  why: "ἀπέθανον αὐτοὶ καὶ αἱ γυναῖκες αὐτῶν: the third plural, its subject the nominatives after it."
+- word: "1macc.2.41#22"
+  english: "him/it"
+  why: "κατέναντι αὐτοῦ: the nearest masculine is πόλεμον, a thing, so the rule gave \"it\"; the open form, as the Greek has only αὐτοῦ."
+- word: "1macc.2.50#4"
+  sense: be-zealous
+  why: "ζηλώσατε τῷ νόμῳ: be zealous for the law, as in 2:26-27, not envy it."
+- word: "1macc.2.56#8"
+  sense: land
+  why: "ἔλαβεν γῆν κληρονομίαν: a land taken as inheritance, not the earth."
+- word: "1macc.2.61#6"
+  sense: that
+  why: "ἐννοήθητε ... ὅτι: what they are to consider, a content clause, not a reason."
+- word: "1macc.2.62#10"
+  after: "[is]"
+  why: "ὅτι ἡ δόξα αὐτοῦ εἰς κόπρια: a verbless clause, \"because his glory into manures\" does not read."
+- word: "1macc.2.65#13"
+  tag: "V-PAM-2P"
+  why: "αὐτοῦ ἀκούετε: a command in Mattathias's charge to his sons, between ἰσχύετε (2:64) and the commands of 2:67-68; the form is imperative and indicative alike."
+- word: "1macc.2.68#1"
+  tag: "V-PAM-2P"
+  why: "ἀνταποδίδοτε: a command beside ἐκδικήσατε (2:67); the form is imperative and indicative alike."
+- word: "1macc.2.68#6"
+  tag: "V-PAM-2P"
+  why: "προσέχετε: a command, joined by καί to ἀνταποδίδοτε."
+- verse: "1macc.2.17"
+  why: "Ἄρχων καὶ ἔνδοξος καὶ μέγας εἶ: three predicate members before εἶ; the rule moved only the last two after it, leaving \"Ruler and you are glorious\", which reads as an address. The pronoun and verb go before all three (rule fault: three predicate members before a second person εἰμί)."
+  literal:
+    - ["And", 1]
+    - ["the [ones] from", 3, [4, from]]
+    - ["the king", 5, 6]
+    - ["answered", 2]
+    - ["and", 7]
+    - ["said", 8]
+    - ["to Mattathias", [9, unrendered], [10, name, "Ματταθίας"]]
+    - ["saying,", 11]
+    - ["You are", 17]
+    - ["ruler", 12]
+    - ["and", 13]
+    - ["glorious", [14, glorious, "ἔνδοξος"]]
+    - ["and", 15]
+    - ["great", 16]
+    - ["in", 18]
+    - ["this", 21]
+    - ["city,", [19, absorbed], 20]
+    - ["and", 22]
+    - ["supported", [23, support, "στηρίζω"]]
+    - ["in", 24]
+    - ["sons", 25]
+    - ["and", 26]
+    - ["brothers.", 27]
+- word: "1macc.2.40#18"
+  english: "do not battle"
+  subject: "we"
+  why: "καὶ μὴ πολεμήσωμεν: still inside the ἐάν condition (ἐὰν ... ποιήσωμεν ..., καὶ μὴ πολεμήσωμεν), not a hortatory \"let us not\"; its apodosis is νῦν τάχιον ἡμᾶς ὀλεθρεύσουσιν (rule fault: μή + first plural subjunctive after καί inside a condition)."
+- verse: "1macc.2.52"
+  why: "Ἀβραὰμ οὐκ ἐν πειρασμῷ εὑρέθη πιστός ...; an οὐ-question with its subject and a phrase before οὐ; the rule kept the statement order, \"Abraam not in trial was found faithful\", which denies what the question affirms. Written as the rule writes οὐ-questions, the auxiliary first; αὐτῷ is Abraam, named in the verse (rule fault: οὐ-question after a fronted subject)."
+  literal:
+    - ["Was", 5]
+    - ["Abraam", 1]
+    - ["not", 2]
+    - ["in", 3]
+    - ["trial", 4]
+    - ["found", {cont: 5}]
+    - ["faithful,", 6]
+    - ["and", 7]
+    - ["righteousness", 10]
+    - ["was reckoned", 8]
+    - ["to him?", 9]
+# 1 Maccabees 12
+- word: "1macc.12.2#10"
+  english: "[the] same [things]"
+  why: "ταὐτά is the crasis τὰ αὐτά, \"the same [things]\", as κατὰ τὰ αὐτά (12:23); the article is inside the word."
+- verse: "1macc.12.3"
+  why: "Speech after εἶπαν opens with the name Ἰωναθάν, which the rules read as the subject of εἶπαν (\"said Ionathan ... they sent\"); the envoys speak, Ionathan and the nation are the subject of ἀπέστειλαν. Rule fault: speech opening with a capital name after a verb of saying and no addressee."
+  literal:
+    - ["And", 1]
+    - ["they went", 2]
+    - ["into", 3]
+    - ["Rhome,", 4]
+    - ["and", 5]
+    - ["went", 6]
+    - ["into", 7]
+    - ["the council chamber,", 8, [9, council-chamber, "βουλευτήριον"]]
+    - ["and", 10]
+    - ["said,", 11]
+    - ["Ionathan", [12, name, "Ἰωναθάν"]]
+    - ["the high priest", 13, 14]
+    - ["and", 15]
+    - ["the nation", 16, 17]
+    - ["of the Ioudaioi", 18, 19]
+    - ["sent", 20]
+    - ["us", 21]
+    - ["to make new", [22, make-new, "ἀνανεόω"]]
+    - ["the friendship", 23, [24, friendship, "φιλία"]]
+    - ["to them", 25]
+    - ["and", 26]
+    - ["the confederacy", 27, [28, confederacy, "συμμαχία"]]
+    - ["according to", 29]
+    - ["the former.", 30, 31]
+- word: "1macc.12.5#2"
+  after: "[is]"
+  why: "καὶ τοῦτο ἀντίγραφον τῶν ἐπιστολῶν: a verbless heading to the letter; \"And this copy of the epistles which Ionathan wrote\" does not read as a sentence."
+- word: "1macc.12.7#16"
+  sense: that
+  why: "ὅτι ἐστὲ ἀδελφοὶ ἡμῶν: what the letters said, a content clause, not a reason."
+- verse: "1macc.12.9"
+  why: "ἡμεῖς ... ἀπροσδεεῖς τούτων ὄντες: the participle ὄντες is the copula and the main verb is ἐπειράθημεν (12:10); the verbless rule supplied \"[are]\" beside \"being\". Rule fault: a nominative pronoun and adjective before a participle of εἰμί is no verbless clause."
+  literal:
+    - ["And", 1]
+    - ["therefore", 3]
+    - ["we", 2]
+    - ["being", 6]
+    - ["unneeding", [4, unneeding, "ἀπροσδεής"]]
+    - ["of these,", 5]
+    - ["consolation", 7]
+    - ["having", 8]
+    - ["the holy", 9, [11, attributive], 12]
+    - ["scrolls", 10]
+    - ["in", [13, attributive], 14]
+    - ["our", 17]
+    - ["hands,", [15, absorbed], 16]
+- word: "1macc.12.10#14"
+  helper: "from"
+  why: "μὴ ἐξαλλοτριωθῆναι ὑμῶν: the genitive of separation, estranged from you."
+- word: "1macc.12.11#16"
+  subject: ""
+  why: "ἡμεῖς opens the clause as the subject of μιμνησκόμεθα; the rules doubled it (\"we ... we remember\")."
+- word: "1macc.12.13#3"
+  subject: ""
+  why: "ἡμᾶς δὲ ἐκύκλωσαν πολλαὶ θλίψεις καὶ πόλεμοι πολλοί: the afflictions and wars are the subject; the fronted object kept the subject from moving, and the verb took a second subject \"they\"."
+- word: "1macc.12.17#4"
+  sense: also
+  why: "καὶ πρὸς ὑμᾶς πορευθῆναι: adverbial καί, to go to you also."
+- word: "1macc.12.17#12"
+  sense: render
+  why: "ἀποδοῦναι ὑμῖν τὰς ... ἐπιστολάς: handing over letters carried, not repaying."
+- word: "1macc.12.19#2"
+  after: "[is]"
+  why: "Καὶ τοῦτο τὸ ἀντίγραφον τῶν ἐπιστολῶν: a verbless heading, as 12:5."
+- word: "1macc.12.21#10"
+  sense: that
+  why: "εὑρέθη ἐν γραφῇ ... ὅτι ἀδελφοὶ εἰσίν: what was found written, a content clause."
+- word: "1macc.12.21#14"
+  sense: that
+  why: "καὶ ὅτι εἰσὶν ἐκ γένους Ἀβραάμ: the second content clause after εὑρέθη."
+- word: "1macc.12.23#14"
+  english: "are"
+  why: "Τὰ κτήνη ὑμῶν καὶ ἡ ὕπαρξις ὑμῶν ... ἐστιν: two members joined by καί, a neuter plural first; \"is\" does not agree in English."
+- word: "1macc.12.23#19"
+  english: "are"
+  why: "τὰ ἡμῶν ὑμῖν ἐστιν: a neuter plural subject, \"the [things] of us are\". Rule fault: article + genitive as a neuter plural subject does not take the plural verb."
+- word: "1macc.12.33#10"
+  sense: near
+  english: "near"
+  why: "τὰ πλησίον ὀχυρώματα: the adverb as attribute, the nearby strongholds, not neighbors."
+- word: "1macc.12.36#21"
+  helper: "from"
+  why: "διαχωρίσαι αὐτὴν τῆς πόλεως: the genitive of separation, to separate it from the city."
+- word: "1macc.12.36#26"
+  sense: by
+  why: "κατὰ μόνας: \"by [itself] alone\", as Gen 32:16."
+- word: "1macc.12.36#27"
+  before: "[itself]"
+  why: "κατὰ μόνας does not read as \"according to alone\"."
+- word: "1macc.12.37#6"
+  subject: "[part]"
+  why: "ἔπεσεν τοῦ τείχους: a partitive genitive is the subject, part of the wall fell; \"he/she/it fell of the wall\" reads as a person falling."
+- word: "1macc.12.37#15"
+  subject: "he/she/it"
+  why: "καὶ ἐπεσκεύασεν: after \"[part] ... fell\" the verb would read as the wall's; the one repairing is not the fallen part."
+- word: "1macc.12.38#11"
+  tag: "N-APF"
+  why: "ὠχύρωσεν θύρας καὶ μοχλούς: θύρας is the accusative plural, joined to μοχλούς, not a genitive singular."
+- word: "1macc.12.40#19"
+  sense: seize
+  why: "τοῦ συλλαβεῖν αὐτόν: to seize a man, not conceive."
+- word: "1macc.12.40#20"
+  english: "him/it"
+  why: "The nearest agreeing noun is πόρον, a thing; the one seized is a person in the verse, so the open form."
+- word: "1macc.12.44#12"
+  helper: ""
+  why: "πολέμου μὴ ἐνεστηκότος ἡμῖν: a genitive absolute with its subject first, after the object; no \"of\". Rule fault: a genitive absolute after an object noun phrase."
+- word: "1macc.12.47#9"
+  sense: let-stay
+  why: "ὡς δισχιλίους ἀφῆκεν ἐν τῇ Γαλιλαίᾳ: he left men behind in Galilaia, not forgave."
+- word: "1macc.12.46#12"
+  tag: "V-2AAI-3P"
+  why: "ἀπῆλθον εἰς γῆν Ἰούδα: the forces sent out went away, third plural."
+- word: "1macc.12.48#13"
+  sense: seize
+  why: "συνέλαβον αὐτόν: the Ptolemaitai seized Ionathan, not conceived."
+# 1 Maccabees 13
+- word: "1macc.13.2#7"
+  tag: "A-NSM"
+  why: "ὅτι ἐστὶν ἔντρομος καὶ ἔκφοβος: the adjective of two endings agrees with τὸν λαόν, masculine, as ἔκφοβος beside it; the feminine reading gave \"she is\"."
+- word: "1macc.13.4#8"
+  lemma: "χάριν"
+  sense: for-sake-of
+  why: "χάριν τοῦ Ἰσραήλ: the preposition before its genitive, \"for sake of Israel\", not the noun \"grace\"."
+- word: "1macc.13.4#9"
+  helper: ""
+  why: "χάριν τοῦ Ἰσραήλ: the genitive is χάριν's object, \"for sake of Israel\"; no second \"of\"."
+- word: "1macc.13.11#3"
+  tag: "N-ASM"
+  why: "ἀπέστειλεν Ἰωναθὰν τὸν τοῦ Ἀψαλώμου: the accusative article τόν shows Ionathan is the one sent, the object; the rules made him the subject, a wrong actor."
+- word: "1macc.13.11#15"
+  subject: "he/she/it"
+  why: "καὶ ἐξέβαλεν after the one sent and his power: the Greek leaves open who cast out, so the open pronoun, not a silent continuation of the sender."
+- word: "1macc.13.14#22"
+  english: "him/it"
+  why: "πρὸς αὐτόν: the pronoun took πόλεμον, the nearest noun; it is one of the men named before, so the open form."
+- word: "1macc.13.15#14"
+  tag: "N-APF"
+  why: "δι’ ἃς εἶχεν χρείας: χρείας agrees with ἅς, accusative plural, \"because of which needs he/she/it was having\", not a genitive singular."
+- word: "1macc.13.16#15"
+  sense: let-go
+  why: "ἀφεθείς: a hostage let go, released, not \"forgiven\"."
+- word: "1macc.13.16#20"
+  sense: let-go
+  why: "ἀφήσομεν αὐτόν: \"we will let him go\", the release of a captive."
+- word: "1macc.13.17#8"
+  english: "him/it"
+  why: "πρὸς αὐτόν: the pronoun took δόλῳ, the nearest masculine noun; it is a person, so the open form."
+- word: "1macc.13.19#13"
+  sense: let-go
+  why: "οὐκ ἀφῆκεν τὸν Ἰωναθάν: he did not release the captive, \"let go\", not \"forgive\"."
+- word: "1macc.13.22#14"
+  subject: "[there]"
+  why: "ἐν τῇ νυκτὶ ἐκείνῃ ἦν χιὼν πολλή: an existential εἰμί, \"[there] was much snow\"; \"was much snow\" has no subject in English."
+- word: "1macc.13.22#20"
+  subject: "he/she/it"
+  why: "καὶ οὐκ ἦλθεν after χιών the subject: with no pronoun the snow \"did not come\"; the one who did not come is the one who prepared to come, so the open pronoun."
+- word: "1macc.13.23#10"
+  subject: "he/she/it"
+  why: "ἀπέκτεινεν τὸν Ἰωναθάν, καὶ ἐτάφη: the one buried is not the killer; with no pronoun the killer reads as buried."
+- word: "1macc.13.26#10"
+  english: "him/it"
+  why: "ἐπένθησαν αὐτόν: the pronoun took κοπετόν, the nearest noun; the one mourned is the one bewailed, so the open form."
+- word: "1macc.13.27#16"
+  english: "him/it"
+  why: "ὕψωσεν αὐτόν: the rules took πατρός, a person, but τάφον stands before it too; the Greek leaves it open, so the open form."
+- word: "1macc.13.27#27"
+  tag: "ADV"
+  sense: ahead
+  why: "ἐκ τῶν ἔμπροσθεν: the adverb with its article, \"the [things] ahead\", as ἐκ τῶν ὄπισθεν beside it; no genitive follows for a preposition."
+- word: "1macc.13.29#4"
+  sense: contrivance
+  why: "μηχανήματα on a tomb with pillars and carved ships: works set up as a monument, not engines of war."
+- word: "1macc.13.29#13"
+  tag: "N-APF"
+  why: "ἐποίησεν ... πανοπλίας: the object, accusative plural, \"full armors\" (as ταῖς πανοπλίαις after it), not \"of full armor\"."
+- word: "1macc.13.37#10"
+  sense: get
+  why: "κεκομίσμεθα: the crown and palm branch the king received as a gift, \"we have gotten\"; \"recovered\" would say they were his before."
+- word: "1macc.13.38#6"
+  subject: ""
+  why: "ὅσα ... ἕστηκεν: the relative clause is the subject of ἕστηκεν; no pronoun."
+- word: "1macc.13.38#12"
+  subject: ""
+  why: "τὰ ὀχυρώματα ... ὑπαρχέτω ὑμῖν: the strongholds are the subject of the imperative; no second pronoun."
+- word: "1macc.13.39#11"
+  tag: "N-GSF"
+  helper: ""
+  why: "ἕως τῆς σήμερον ἡμέρας: genitive singular with its article, σήμερον standing as an adjective between them, \"until the today day\": not a plural, and no \"of\" inside the phrase."
+- word: "1macc.13.39#19"
+  sense: anything
+  why: "εἴ τι ἄλλο: \"if anything other\"; \"one\" reads as a person."
+- word: "1macc.13.40#3"
+  sense: certain
+  after: "[ones]"
+  why: "εἴ τινες: the plural, \"certain [ones]\", not \"one\"."
+- word: "1macc.13.40#4"
+  before: "[are]"
+  why: "εἴ τινες ἐπιτήδειοι ὑμῶν: a verbless condition; \"if certain [ones] suitable of you\" does not read without the linking verb."
+- word: "1macc.13.51#5"
+  helper: "on"
+  why: "τῇ τρίτῃ καὶ εἰκάδι τοῦ δευτέρου μηνός: a date, \"on the third and twentieth of the second month\", as a dative ordinal before τοῦ μηνός."
+- word: "1macc.13.51#8"
+  helper: ""
+  why: "καὶ εἰκάδι: the second part of the one date number, under the \"on\" before τῇ τρίτῃ."
+- word: "1macc.13.43#11"
+  helper: "with"
+  why: "ἐκύκλωσεν αὐτὴν παρεμβολαῖς: the dative of means, \"encircled it with encampments\", not \"to\"."
+- word: "1macc.13.45#24"
+  sense: beseech
+  why: "ἀξιοῦντες Σίμωνα δεξιὰς αὐτοῖς δοῦναι: asking him for right hands, \"beseeching\", as 2 Maccabees 12:11."
+- word: "1macc.13.45#26"
+  english: "right [hands]"
+  why: "δεξιάς alone, the pledge of right hands, as 2 Maccabees 11:30; \"right\" alone does not read as the object."
+- word: "1macc.13.49#25"
+  helper: "by"
+  why: "ἀπώλοντο ... τῇ λιμῷ: the dative of cause, \"perished by the famine\"."
+- word: "1macc.13.50#5"
+  english: "right [hands]"
+  why: "δεξιὰς λαβεῖν: the pledge of right hands, as 13:45."
+- word: "1macc.13.51#39"
+  tag: "N-NSM"
+  why: "συνετρίβη ἐχθρὸς μέγας: ἐχθρός is the noun with its adjective, the subject, \"great enemy was crushed\"; read as an adjective it gave \"he was crushed enemy great\"."
+- word: "1macc.13.52#15"
+  sense: sacred-place
+  why: "τὸ ὄρος τοῦ ἱεροῦ: τὸ ἱερόν, \"the sacred place\", as in the rest of the book."
+- word: "1macc.13.52#27"
+  english: "him/it"
+  why: "οἱ παρ’ αὐτοῦ: those with αὐτός, the one dwelling there; the rules took the nearest noun ὄρος, so the open form."
+# 1 Maccabees 8
+- word: "1macc.8.1#24"
+  subject: ""
+  why: "ὅσοι ἐὰν προστεθῶσιν: ὅσοι is the subject; no second pronoun."
+- word: "1macc.8.1#29"
+  subject: ""
+  why: "ὅσοι ἐὰν προσέλθωσιν: ὅσοι is the subject; no second pronoun."
+- word: "1macc.8.1#31"
+  sense: establish
+  why: "ἱστῶσιν αὐτοῖς φιλίαν: to set friendship on a footing, \"establish\", as στῆσαι φιλίαν (8:17, 20); not \"stand\"."
+- word: "1macc.8.4#6"
+  helper: "by"
+  why: "τῇ βουλῇ αὐτῶν καὶ τῇ μακροθυμίᾳ: datives of means with κατεκράτησαν, \"by their counsel and by the patience\"."
+- word: "1macc.8.4#10"
+  helper: "by"
+  why: "τῇ μακροθυμίᾳ: the second dative of means, as τῇ βουλῇ."
+- word: "1macc.8.4#22"
+  helper: ""
+  why: "καὶ τῶν βασιλέων: a second genitive object of κατεκράτησαν after the parenthesis, \"and the kings\", not \"of the kings\"."
+- word: "1macc.8.5#16"
+  helper: "in"
+  why: "συνέτριψαν αὐτοὺς πολέμῳ: the dative of the circumstance, \"in war\"."
+- word: "1macc.8.7#2"
+  tag: "V-2AAI-3P"
+  why: "ἔλαβον αὐτὸν ζῶντα: narrative, the Rhomaioi took Antiochos; third plural."
+- word: "1macc.8.7#6"
+  sense: establish
+  why: "ἔστησαν αὐτοῖς διδόναι: they set terms for them to give, \"established\", not \"stood\"."
+- word: "1macc.8.10#14"
+  sense: against
+  why: "ἐπολέμησαν πρὸς αὐτούς: πρός with a verb of battling is \"against\"."
+- word: "1macc.8.11#15"
+  tag: "F-3DPM"
+  why: "αὑτοῖς with the rough breathing is the third person reflexive, \"themselves\", with ἐδούλωσαν; not the second person."
+- word: "1macc.8.12#9"
+  helper: "upon"
+  why: "τῶν ἐπαναπαυομένων αὐτοῖς: those coming to rest upon them, the dative of what one rests on."
+- word: "1macc.8.12#20"
+  helper: ""
+  why: "τῶν βασιλειῶν τῶν ἐγγὺς καὶ τῶν μακράν: τῶν μακράν is the second object of κατεκράτησαν, \"and the [ones] far off\", not \"of\"."
+- word: "1macc.8.12#28"
+  subject: ""
+  why: "ὅσοι ἤκουσαν ... ἐφοβοῦντο: the headless ὅσοι clause is the subject; no second pronoun."
+- word: "1macc.8.13#1"
+  english: "to whom"
+  why: "οἷς δ’ ἂν βούλωνται βοηθεῖν: masculine plural of persons the Rhomaioi help to reign, \"to whom\", not \"to which\"."
+- word: "1macc.8.13#9"
+  english: "whom"
+  why: "οὓς δ’ ἂν βούλωνται, μεθιστῶσιν: masculine plural of persons displaced, \"whom\"."
+- verse: "1macc.8.14"
+  why: "οὐκ ἐπέθεντο οὐδεὶς αὐτῶν διάδημα: οὐδείς is the subject of the plural verb and αὐτῶν partitive, \"no one of them laid on diadem\", the doubled οὐ unrendered; the rules made οὐδείς the object, \"they did not lay on anyone their diadem\", which is false (rule fault: οὐδείς after a negated verb as its subject, with a partitive genitive)."
+  literal:
+    - ["And", 1]
+    - ["in", 2]
+    - ["entire", 3]
+    - ["these", 4]
+    - ["no one", [7, no-one]]
+    - ["of them", 8]
+    - ["laid on", [5, unrendered], 6]
+    - ["diadem,", [9, diadem, "διάδημα"]]
+    - ["and", 10]
+    - ["did not throw around", 11, [12, throw-around, "περιβάλλω"]]
+    - ["purple,", 13]
+    - ["so as", 14]
+    - ["to grow up", [15, grow-up, "ἁδρύνω"]]
+    - ["in", 16]
+    - ["it.", 17]
+- verse: "1macc.8.15"
+  why: "ἐβουλεύοντο τριακόσιοι καὶ εἴκοσι: the compound numeral is the subject and moves whole, \"three hundred and twenty were planning\"; the rules split it around the verb. (rule fault: a numeral joined by καί as a subject after its verb)."
+  literal:
+    - ["And", 1]
+    - ["council chamber", [2, council-chamber, "βουλευτήριον"]]
+    - ["they made", 3]
+    - ["to themselves,", 4]
+    - ["and", 5]
+    - ["according to", 6]
+    - ["day", 7]
+    - ["three hundred", [9, three-hundred, "τριακόσιοι"]]
+    - ["and", 10]
+    - ["twenty", 11]
+    - ["were planning,", 8]
+    - ["planning", [12, plan, "βουλεύω"]]
+    - ["through", 13]
+    - ["all", 14]
+    - ["concerning", 15]
+    - ["the multitude,", 16, 17]
+    - ["to keep in good order", [18, infinitive], [19, keep-in-good-order, "εὐκοσμέω"]]
+    - ["themselves.", 20]
+- word: "1macc.8.16#2"
+  sense: entrust
+  why: "πιστεύουσιν ἑνὶ ἀνθρώπῳ ἄρχειν αὐτῶν: with a dative person and an infinitive, they entrust to one human to rule, not \"believe\"."
+- word: "1macc.8.17#19"
+  sense: establish
+  why: "στῆσαι αὐτοῖς φιλίαν καὶ συμμαχίαν: to establish friendship and confederacy, as 8:1, 20."
+- word: "1macc.8.18#8"
+  tag: "V-2AAI-3P"
+  why: "ὅτι ἴδον: Ioudas and his men saw, narrative; third plural."
+- word: "1macc.8.18#16"
+  before: "[in]"
+  why: "καταδουλουμένους τὸν Ἰσραὴλ δουλίαν: the cognate accusative, \"subjugating Israel [in] slavery\"; without the supplied word the two accusatives do not read."
+- word: "1macc.8.19#7"
+  after: "[was]"
+  why: "καὶ ἡ ὁδὸς πολλὴ σφόδρα: a verbless clause between past verbs, \"the way [was] much exceedingly\"."
+- word: "1macc.8.19#11"
+  tag: "V-2AAI-3P"
+  why: "εἰσῆλθον: the envoys went in, narrative after ἐπορεύθησαν; third plural."
+- word: "1macc.8.20#2"
+  after: "[one]"
+  why: "Ἰούδας ὁ καὶ Μακκαβαῖος: the article with no noun names Ioudas by his other name, \"the [one] also [called] Makkabaios\", as 2 Maccabees 5:27."
+- word: "1macc.8.20#3"
+  sense: also
+  after: "[called]"
+  why: "ὁ καὶ Μακκαβαῖος: καί is \"also\"; without \"[called]\" the phrase does not read, as 2 Maccabees 5:27."
+- word: "1macc.8.20#11"
+  tag: "N-NSN"
+  why: "τὸ πλῆθος τῶν Ἰουδαίων is the last member of the subject of ἀπέστειλαν with Ἰούδας and οἱ ἀδελφοί, nominative."
+- word: "1macc.8.20#18"
+  sense: establish
+  why: "στῆσαι μεθ’ ὑμῶν συμμαχίαν καὶ εἰρήνην: to establish, as 8:17."
+- word: "1macc.8.24#6"
+  tag: "ADV"
+  sense: earlier
+  why: "Ῥώμῃ προτέρᾳ: the adjective said of Rhome as the one first attacked, adverbial, \"to Rhome earlier\"; not \"former Rhome\"."
+- word: "1macc.8.24#14"
+  sense: lordship
+  why: "ἐν πάσῃ κυρίᾳ αὐτῶν: the abstract noun, the realm of their lordship, not a mistress."
+- word: "1macc.8.25#3"
+  tag: "N-NSN"
+  why: "συμμαχήσει τὸ ἔθνος τῶν Ἰουδαίων: the nation is the subject, nominative; the rules read the neuter as the object, so the verb wrongly had \"he/she/it\" allying the nation."
+- word: "1macc.8.25#10"
+  sense: dictate
+  why: "ὡς ἂν ὁ καιρὸς ὑπογραφῇ αὐτοῖς: as the occasion may be prescribed, \"dictated\", to them; not writing below a text."
+- word: "1macc.8.25#12"
+  helper: "with"
+  why: "καρδίᾳ πλήρει: the dative of manner, \"with full heart\"."
+- word: "1macc.8.26#13"
+  subject: "it"
+  why: "ὡς ἔδοξεν Ῥώμῃ: impersonal δοκέω, \"as it seemed to Rhome\"; no person is the subject."
+- word: "1macc.8.27#9"
+  tag: "ADV"
+  sense: earlier
+  why: "ἔθνει Ἰουδαίων συμβῇ προτέροις πόλεμος: the adjective said of the nation first attacked, adverbial, \"earlier\", as Ῥώμῃ προτέρᾳ (8:24); πόλεμος is the subject."
+- word: "1macc.8.27#21"
+  sense: dictate
+  why: "ὡς ἂν αὐτοῖς ὁ καιρὸς ὑπογράφῃ: as the occasion dictates to them, as 8:25."
+- word: "1macc.8.28#10"
+  subject: "it"
+  why: "ὡς ἔδοξεν Ῥώμῃ: impersonal δοκέω, as 8:26."
+- verse: "1macc.8.29"
+  why: "ἔστησαν Ῥωμαῖοι τῷ δήμῳ τῶν Ἰουδαίων: the subject goes before the verb and the dative keeps its genitive, \"Rhomaioi established to the clan of the Ioudaioi\"; the rules moved the subject past the dative and split the dative from its genitive (rule fault: an anarthrous plural gentilic subject after its verb with a dative and genitive after it). ἵστημι of terms set is \"establish\", as 8:7."
+  literal:
+    - ["According to", 1]
+    - ["these", 4]
+    - ["words", [2, absorbed], 3]
+    - ["so", 5]
+    - ["Rhomaioi", 7]
+    - ["established", [6, establish]]
+    - ["to the clan", 8, 9]
+    - ["of the Ioudaioi.", 10, 11]
+- word: "1macc.8.30#24"
+  subject: ""
+  why: "ὃ ἐὰν προσθῶσιν ἢ ἀφέλωσιν ἔσται κύρια: the headless relative clause is the subject of ἔσται; no pronoun."
+- word: "1macc.8.31#9"
+  tag: "V-PMI-3S"
+  why: "ὧν ὁ βασιλεὺς Δημήτριος συντελεῖται εἰς αὐτούς: the middle with the king as subject and the bad as object, \"completes\", not a passive."
+- word: "1macc.8.31#27"
+  tag: "N-APM"
+  why: "τοὺς συμμάχους Ἰουδαίους: the plural gentilic in apposition, \"Ioudaioi\", as 2 Maccabees 5:23."
+# 1 Maccabees 4
+- word: "1macc.4.1#14"
+  helper: "by"
+  why: "νυκτός, a genitive of time: \"by night\", not \"the encampment of night\"."
+- word: "1macc.4.5#8"
+  helper: "by"
+  why: "νυκτός, a genitive of time: \"by night\"."
+- word: "1macc.4.7#8"
+  tag: "N-ASF"
+  sense: cavalry
+  why: "ἵππον κυκλοῦσαν: the feminine participle shows ἡ ἵππος, the cavalry, as at 4:1 χιλίαν ἵππον ἐκλεκτήν."
+- word: "1macc.4.7#12"
+  after: "[were]"
+  why: "καὶ οὗτοι διδακτοὶ πολέμου is verbless; \"and these taught of war\" does not read as a clause."
+- word: "1macc.4.10#7"
+  lemma: "θέλω"
+  tag: "V-FAI-3S"
+  why: "εἰ θελήσει ἡμᾶς: the future of θέλω with its object ἡμᾶς, \"if he/she/it will want us\", not the noun θέλησις."
+- word: "1macc.4.11#3"
+  tag: "A-NPN"
+  why: "γνώσονται πάντα τὰ ἔθνη: the nations are the subject of the verb (the ὅτι clause is its object), not its object."
+- word: "1macc.4.11#5"
+  tag: "N-NPN"
+  why: "τὰ ἔθνη is the subject of γνώσονται, as πάντα."
+- word: "1macc.4.15#9"
+  subject: "they"
+  why: "ἐδίωξαν: those who pursued are not οἱ ἔσχατοι who fell; with no pronoun the English made the fallen pursue."
+- word: "1macc.4.15#24"
+  subject: "they"
+  why: "ἔπεσαν ἐξ αὐτῶν: the fallen are of the pursued; with no pronoun it read as the pursuers falling."
+- word: "1macc.4.17#11"
+  after: "[is]"
+  why: "ὅτι πόλεμος ἐξ ἐναντίας ἡμῶν is verbless; \"because war out of opposite of us\" does not read."
+- word: "1macc.4.18#5"
+  after: "[are]"
+  why: "καὶ Γοργίας καὶ ἡ δύναμις ἐν τῷ ὄρει ἐγγὺς ἡμῶν goes on with the verbless ὅτι clause before."
+- word: "1macc.4.19#6"
+  tag: "N-NSN"
+  why: "μέρος τι ἐκκύπτον is the subject of the passive ὤφθη \"appeared\", not an object."
+- word: "1macc.4.19#7"
+  tag: "X-NSN"
+  why: "τι goes with μέρος, the subject of ὤφθη."
+- word: "1macc.4.19#8"
+  tag: "V-PAP-NSN"
+  why: "ἐκκύπτον agrees with μέρος, the subject of ὤφθη."
+- word: "1macc.4.21#9"
+  sense: also
+  why: "συνιδόντες δὲ καὶ τὴν Ἰούδα παρεμβολήν: καί after δέ is \"also\", not a joining \"and\"."
+- word: "1macc.4.24#9"
+  tag: "A-NSN"
+  after: "[is]"
+  why: "Ὅτι καλὸν ... τὸ ἔλεος αὐτοῦ: a verbless clause, καλόν its predicate in the nominative; \"Because good into the age his/its mercy\" does not read without [is]."
+- word: "1macc.4.24#14"
+  tag: "N-NSN"
+  why: "τὸ ἔλεος is the subject of the verbless clause, not an object."
+- word: "1macc.4.24#15"
+  english: "his/its"
+  why: "αὐτοῦ: the rules took οὐρανόν as nearest; the Greek leaves the one praised open, so the open form."
+- word: "1macc.4.33#4"
+  english: "of [ones] loving"
+  why: "ῥομφαίᾳ ἀγαπώντων σε: the anarthrous participle names persons, \"of [ones] loving you\"; \"of loving you\" reads as a gerund."
+- word: "1macc.4.34#2"
+  sense: engage
+  why: "συνέβαλλον ἀλλήλοις: the two armies engaging one another in battle, not assisting."
+- word: "1macc.4.38#2"
+  tag: "V-2AAI-3P"
+  why: "ἴδον: the narrative's third plural (they went up, 4:37; they tore, 4:39); ἡμῶν \"our sanctuary\" is no first person subject."
+- word: "1macc.4.52#5"
+  helper: "on"
+  why: "τῇ πέμπτῃ καὶ εἰκάδι τοῦ μηνός, a date: \"on the fifth and twentieth\"."
+- word: "1macc.4.52#8"
+  helper: ""
+  why: "εἰκάδι is one date with πέμπτῃ, under its \"on\"."
+- word: "1macc.4.54#14"
+  after: "[one]"
+  why: "ἐν ἐκείνῃ, \"in that [one]\" (the day just named); \"in that\" alone reads as a conjunction."
+- word: "1macc.4.55#14"
+  english: "the [one]"
+  why: "τὸν εὐοδώσαντα αὐτούς: the article heads its participle, \"the [one] having prospered them\"; it is not attributive to οὐρανόν."
+- word: "1macc.4.57#8"
+  helper: "with"
+  why: "στεφάνοις χρυσοῖς, the dative of what they adorned it with."
+- word: "1macc.4.57#11"
+  helper: "with"
+  why: "ἀσπιδίσκαις, the dative of what they adorned it with."
+- word: "1macc.4.59#2"
+  sense: establish
+  why: "ἔστησεν ..., ἵνα ἄγωνται ἡμέραι: the transitive aorist, they established that the days be held; not \"stood\"."
+- word: "1macc.4.59#13"
+  sense: keep-feast
+  why: "ἄγωνται ἡμέραι ἐγκαινισμοῦ: days of a feast held (ἄγειν ἡμέραν), not \"brought\"."
+# 1 Maccabees 1
+- verse: "1macc.1.1"
+  why: "μετὰ τὸ πατάξαι Ἀλέξανδρον ..., ὃς ἐξῆλθεν ..., καὶ ἐπάταξεν τὸν Δαρεῖον: the name is the infinitive's subject, the one who went forth and struck, so a possessive gerund, \"after Alexandros's striking\"; the rules took it as the object, \"after striking Alexandros\", which says he was struck (rule fault: a declined name with an apposition after a transitive articular infinitive and no other accusative). τὸν Φιλίππου is \"the [one] of Philippos\"; πρότερον the adverb, \"formerly\"."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["after", [3, after]]
+    - ["Alexandros's", 6]
+    - ["striking,", [4, infinitive], 5]
+    - ["the [one] of Philippos,", 7, 8]
+    - ["the Makedon,", 9, [10, macedonian, "Μακεδών"]]
+    - ["who", 11]
+    - ["went forth", 12]
+    - ["out of", 13]
+    - ["the land", 14, [15, land]]
+    - ["of Chettieim,", [16, name, "Χεττιείμ"]]
+    - ["and", 17]
+    - ["struck", 18]
+    - ["Dareios", [19, unrendered], [20, name, "Δαρεῖος"]]
+    - ["king", 21]
+    - ["of Persai", [22, name, "Πέρσης"]]
+    - ["and", 23]
+    - ["Medoi,", [24, name, "Μῆδος"]]
+    - ["and", 25]
+    - ["reigned", 26]
+    - ["in place of", [27, in-place-of, "ἀντί"]]
+    - ["him", 28]
+    - ["formerly", 29]
+    - ["upon", 30]
+    - ["Hellas.", [31, unrendered], 32]
+- word: "1macc.1.3#17"
+  english: "him/it"
+  why: "ἐνώπιον αὐτοῦ: the nearest masculine noun is not the referent; the open form, as the Greek names no one in the verse."
+- word: "1macc.1.3#19"
+  subject: "he/she/it"
+  why: "καὶ ὑψώθη after ἡσύχασεν ἡ γῆ: with no pronoun the English makes the earth the one raised high; the Greek's open subject kept."
+- word: "1macc.1.3#24"
+  english: "his/its"
+  why: "ἡ καρδία αὐτοῦ: the possessive took the thing nearest; the open form."
+- verse: "1macc.1.11"
+  why: "εὗρεν ἡμᾶς κακὰ πολλά: the neuter plural κακὰ πολλά is the subject of εὗρεν and ἡμᾶς its object, \"many bad found us\"; the rules kept the Greek order with \"he/she/it found us bad many\", a wrong actor, and a nominative tag does not move it (rule fault: a neuter plural adjective subject after the verb and its object pronoun)."
+  literal:
+    - ["In", 1]
+    - ["those", 4]
+    - ["days", [2, absorbed], 3]
+    - ["lawbreaking", [9, lawbreaking, "παράνομος"]]
+    - ["son", 8]
+    - ["went forth", 5]
+    - ["out of", 6]
+    - ["Israel,", 7]
+    - ["and", 10]
+    - ["they seduced", [11, seduce, "ἀναπείθω"]]
+    - ["many", 12]
+    - ["saying,", 13]
+    - ["Let us go", [14, go, "πορεύομαι"]]
+    - ["and", 15]
+    - ["let us arrange", [16, arrange, "διατίθημι"]]
+    - ["covenant", 17]
+    - ["with", 18]
+    - ["the nations", 19, 20]
+    - ["round about", [21, attributive], 22]
+    - ["us;", 23]
+    - ["because", [24, because]]
+    - ["from", 25]
+    - ["which", 26]
+    - ["we were detached", [27, detach, "χωρίζω"]]
+    - ["by", [28, by]]
+    - ["them,", 29]
+    - ["many", 33]
+    - ["bad", 32]
+    - ["found", 30]
+    - ["us.", 31]
+- word: "1macc.1.13#3"
+  sense: certain
+  after: "[ones]"
+  why: "τινες plural, the subject of προεθυμήθησαν: \"one\" would make it singular."
+- word: "1macc.1.14#8"
+  after: "[things]"
+  why: "τὰ νόμιμα with no noun, the lawful [things], customs: \"the lawful of the nations\" does not read."
+- word: "1macc.1.17#5"
+  helper: "with"
+  why: "ὄχλῳ βαρεῖ: the dative of the company he goes with (also ἐν ὄχλῳ βαρεῖ, 1:20, 29), not \"to\"."
+- word: "1macc.1.18#10"
+  sense: be-abashed
+  why: "ἐνετράπη Πτολεμαῖος ἀπὸ προσώπου αὐτοῦ καὶ ἔφυγεν: the passive is abashed, put to shame, and he flees; \"respected\" says the opposite."
+- word: "1macc.1.27#8"
+  subject: "she"
+  why: "καθημένη ἐν παστῷ ἐγένετο: the feminine participle is the verb's subject and gives \"she\"; the impersonal \"it\" lost her."
+- word: "1macc.1.31#15"
+  english: "its"
+  why: "τοὺς οἴκους αὐτῆς: of the city (τῆς πόλεως, a thing), \"its\", as the rules give a thing nearest; they gave \"her\"."
+- word: "1macc.1.31#19"
+  english: "its"
+  why: "τὰ τείχη αὐτῆς: of the city, \"its\", as #15."
+- word: "1macc.1.33#6"
+  helper: "with"
+  why: "τείχει μεγάλῳ καὶ ὀχυρῷ: the dative of what they built with, not \"to\"."
+- word: "1macc.1.33#10"
+  helper: "with"
+  why: "πύργοις ὀχυροῖς: the dative of means, as τείχει."
+- word: "1macc.1.38#11"
+  after: "[ones]"
+  why: "κατοικία ἀλλοτρίων: the masculine plural adjective stands for persons, \"of foreign [ones]\"."
+- word: "1macc.1.38#22"
+  tag: "V-IAI-3P"
+  why: "τὰ τέκνα αὐτῆς ἐγκατέλειπον: third plural, the children its subject."
+- word: "1macc.1.42#5"
+  after: "[things]"
+  why: "τὰ νόμιμα αὐτοῦ with no noun, \"his/its lawful [things]\"."
+- word: "1macc.1.42#9"
+  tag: "A-NPN"
+  why: "ἐπεδέξαντο πάντα τὰ ἔθνη: the nations are the subject, \"all the nations took on\"; the rules made them the object."
+- word: "1macc.1.42#10"
+  tag: "T-NPN"
+  why: "The article of ἔθνη, the subject."
+- word: "1macc.1.42#11"
+  tag: "N-NPN"
+  why: "τὰ ἔθνη, the subject of ἐπεδέξαντο."
+- word: "1macc.1.44#18"
+  after: "[things]"
+  why: "νομίμων ἀλλοτρίων τῆς γῆς: adjectives with no noun, \"lawful foreign [things]\"."
+- word: "1macc.1.46#5"
+  after: "[ones]"
+  why: "ἁγίους, masculine plural with no noun, persons: \"holy [ones]\"."
+- word: "1macc.1.48#2"
+  sense: let-stay
+  why: "ἀφιέναι τοὺς υἱοὺς αὐτῶν ἀπεριτμήτους: to leave the sons as they are, uncircumcised, not to forgive them."
+- word: "1macc.1.48#13"
+  helper: ""
+  after: "[thing]"
+  why: "ἐν παντὶ ἀκαθάρτῳ: the adjective is under ἐν with παντί, \"in every unclean [thing]\", not \"to unclean\"."
+- word: "1macc.1.54#5"
+  helper: "in"
+  why: "τῷ πέμπτῳ καὶ τεσσερακοστῷ ἔτει: the dative of time, \"in the fifth and fortieth year\", as ἐν τῷ ... ἔτει in 1:20."
+- word: "1macc.1.54#8"
+  helper: ""
+  why: "τεσσερακοστῷ is one ordinal with πέμπτῳ under the one article, no helper of its own."
+- word: "1macc.1.55#11"
+  tag: "V-IAI-3P"
+  why: "ἐθυμίων: third plural, with ᾠκοδόμησαν before it."
+- word: "1macc.1.56#7"
+  tag: "V-2AAI-3P"
+  why: "ἃ εὗρον, ἐνεπύρισαν: third plural, as the verb after it."
+- word: "1macc.1.57#14"
+  tag: "T-NSN"
+  why: "The article of σύγκριμα, the subject."
+- word: "1macc.1.57#15"
+  tag: "N-NSN"
+  sense: verdict
+  why: "τὸ σύγκριμα τοῦ βασιλέως ἐθανάτου αὐτόν: the king's decision is the subject that puts to death, a verdict, not the meaning of a dream."
+- word: "1macc.1.57#18"
+  subject: ""
+  why: "ἐθανάτου has its subject, τὸ σύγκριμα, before it: no \"he/she/it\"."
+- word: "1macc.1.59#2"
+  helper: "on"
+  why: "πέμπτῃ καὶ εἰκάδι τοῦ μηνός: a date, \"on fifth and twentieth of the month\"."
+- word: "1macc.1.59#4"
+  helper: ""
+  why: "εἰκάδι is one date with πέμπτῃ: no helper of its own."
+- word: "1macc.1.59#7"
+  before: "[they were]"
+  why: "The verse is a participle clause with no finite verb (θυσιάζοντες, of the men of 1:58): \"on fifth ... making sacrifice\" does not read as a sentence."
+- word: "1macc.1.62#9"
+  tag: "F-3DPM"
+  why: "αὑτοῖς with the rough breathing, the third person reflexive of ὀχυρώθησαν's subject: \"in themselves\", not \"yourselves\"."
+- word: "1macc.1.62#13"
+  after: "[things]"
+  why: "κοινά with no noun, \"common [things]\"."
+- word: "1macc.1.63#15"
+  tag: "V-2AAI-3P"
+  why: "καὶ ἀπέθανον: third plural, as ἐπεδέξαντο before it."
+# 1 Maccabees 5
+- word: "1macc.5.1#6"
+  tag: "N-NPN"
+  why: "ἤκουσαν τὰ ἔθνη κυκλόθεν: the nations are the subject of the plural verb (\"the nations heard\"), not its object; the rules read the neuter as accusative and made \"they heard the nations\", a wrong actor."
+- verse: "1macc.5.2"
+  why: "τοῦ ἆραι τὸ γένος Ἰακὼβ τοὺς ὄντας ...: τοῦ + infinitive after ἐβουλεύσαντο is a purpose, \"to lift the kind of Iakob\", γένος its object and τοὺς ὄντας in apposition; the rules took γένος as the infinitive's subject (\"of the kind of Iakob's lifting\") because another accusative follows, a wrong actor. Rule fault: an accusative in apposition read as the infinitive's object."
+  literal:
+    - ["And", 1]
+    - ["they planned", 2]
+    - ["to lift", [3, infinitive], 4]
+    - ["the kind", 5, 6]
+    - ["of Iakob", 7]
+    - ["the [ones] being", 8, 9]
+    - ["in [the] midst", 10, [11, midst]]
+    - ["of them,", 12]
+    - ["and", 13]
+    - ["began", [14, begin]]
+    - ["to put to death", [15, infinitive], [16, put-to-death, "θανατόω"]]
+    - ["in", 17]
+    - ["the people", 18, 19]
+    - ["and", 20]
+    - ["to uplift.", [21, uplift, "ἐξαίρω"]]
+- word: "1macc.5.11#13"
+  sense: govern
+  why: "ἡγεῖται τῆς παρεμβολῆς αὐτῶν: Timotheos leads the army, as ἡγούμενον αὐτῶν (5:6) \"governing them\", not \"goes ahead of\"."
+- word: "1macc.5.13#13"
+  subject: "they"
+  why: "αἰχμαλωτίκασι: the enemies took the women captive, not \"our brothers\", who have just been put to death; with no pronoun the καί-joined verb read as continuing the brothers, a wrong actor."
+- word: "1macc.5.16#16"
+  subject: "they"
+  english: "may do"
+  why: "τί ποιήσωσιν: a deliberative subjunctive after τί, \"what they may do\"; the rules gave the indicative \"what they do\"."
+- word: "1macc.5.16#27"
+  english: "him/it"
+  why: "ὑπ’ αὐτοῦ: the nearest noun (θλίψει, ἐκκλησία) is not the referent; the open form."
+- word: "1macc.5.25#6"
+  subject: "they"
+  why: "ἀπήντησαν αὐτοῖς: after συνήντησαν τοῖς Ναβαταίοις the meeting may be the Nabataioi's; with no pronoun the English made Ioudas's men meet themselves. The open plural pronoun."
+- word: "1macc.5.25#13"
+  english: "the"
+  after: "[things]"
+  why: "ἅπαντα τὰ συμβεβηκότα: the article with the participle and no noun is \"the [things] having befallen\"; the rules left it unrendered (\"entire having befallen\")."
+- word: "1macc.5.29#4"
+  helper: "by"
+  why: "νυκτός: a genitive of time, \"by night\", as ἡμέρας καὶ νυκτός."
+- word: "1macc.5.30#2"
+  subject: ""
+  why: "ἐγένετο ἑωθινή: ἑωθινή \"daybreak\" is the subject; the rules took the feminine adjective as a gender cue and wrote \"she came to be daybreak\"."
+- word: "1macc.5.31#16"
+  helper: "with"
+  why: "σάλπιγξιν καὶ κραυγῇ μεγάλῃ: datives of means, \"with trumpets and with great outcry\"."
+- word: "1macc.5.31#18"
+  helper: "with"
+  why: "κραυγῇ μεγάλῃ: a dative of means, as σάλπιγξιν before it."
+- word: "1macc.5.33#5"
+  sense: column
+  why: "ἐν τρισὶν ἀρχαῖς: three bodies of troops coming from behind, ἀρχή of a column, not \"beginnings\"."
+- word: "1macc.5.34#18"
+  helper: "with"
+  why: "ἐπάταξεν αὐτοὺς πληγῇ μεγάλῃ: a dative of means, \"struck them with great plague\"."
+- verse: "1macc.5.40"
+  why: "ὑποστῆναι αὐτόν: ὑφίστημι with an accusative of persons, \"to stand up to him\" (as 1 Macc 7:25); the rules make the pronoun after a second aorist infinitive of a compound of ἵστημι its subject (\"it to stand fast\"), a wrong actor. Also πρότερος is predicate of the subject of διαβῇ, \"he/she/it go across earlier\", not the subject (\"If former go across\"). Rule fault: ὑφίστημι + accusative object."
+  literal:
+    - ["And", 1]
+    - ["Timotheos", 3]
+    - ["said", 2]
+    - ["to the rulers", 4, 5]
+    - ["of his", 8]
+    - ["power", [6, absorbed], 7]
+    - ["in", 9]
+    - ["Ioudas's", 12]
+    - ["drawing near", [10, infinitive], 11]
+    - ["and", 13]
+    - ["his", 16]
+    - ["encampment", [14, absorbed], 15]
+    - ["upon", 17]
+    - ["the torrent", 18, [19, torrent, "χείμαρρος"]]
+    - ["of the water,", 20, 21]
+    - ["If", [22, if]]
+    - ["he/she/it go across", [23, go-across, "διαβαίνω"]]
+    - ["to", [24, to]]
+    - ["us", 25]
+    - ["earlier,", [26, earlier, "πρότερος"]]
+    - ["we will not be able", 27, 28]
+    - ["to stand up to", [29, stand-up-to, "ὑφίστημι"]]
+    - ["him/it,", 30]
+    - ["because", [31, because]]
+    - ["being able", 32]
+    - ["he will be able", 33]
+    - ["to", [34, to]]
+    - ["us.", 35]
+- word: "1macc.5.41#11"
+  english: "him/it"
+  why: "πρὸς αὐτόν: the nearest noun, ποταμοῦ, is not the referent; the open form."
+- word: "1macc.5.42#23"
+  sense: allow
+  why: "Μὴ ἀφῆτε ἄνθρωπον παρεμβαλεῖν: ἀφίημι + accusative + infinitive, \"do not allow\", not \"forgive\"."
+- word: "1macc.5.43#5"
+  sense: earlier
+  why: "διεπέρασεν πρὸς αὐτοὺς πρότερον: the adverb of time, he crossed \"earlier\" than they, not \"former\"."
+- word: "1macc.5.46#13"
+  tag: "A-NSF"
+  why: "ἰσχυρὰ σφόδρα: a second predicate of ἡ πόλις, nominative feminine, not a neuter plural."
+- word: "1macc.5.48#6"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς: a dative of manner with ἀπέστειλεν, \"with peaceable words\", not \"to\"."
+- word: "1macc.5.48#25"
+  helper: "with"
+  why: "τοῖς ποσίν: a dative of means, \"with the feet we will pass by\"."
+- word: "1macc.5.56#5"
+  tag: "N-GSM"
+  why: "ὁ τοῦ Ζαχαρία: the genitive after τοῦ (\"the [one] of Zacharias\"); read as a vocative it opened speech (\"Ioseph heard, The [one]\"), a wrong structure."
+- word: "1macc.5.57#4"
+  sense: also
+  why: "Ποιήσομεν καὶ αὐτοί: adverbial καί, \"also ourselves\"."
+- word: "1macc.5.57#5"
+  sense: intensive
+  english: "ourselves"
+  why: "αὐτοί with a first plural verb is the intensive \"ourselves\", not \"they\"."
+- word: "1macc.5.66#11"
+  lemma: "Σαμάρεια"
+  tag: "N-ASF"
+  why: "τὴν Σαμαρίαν: the land Ioudas passed through, Σαμάρεια in its ι spelling, not the man's name Σαμαρίας."
+- word: "1macc.5.67#7"
+  helper: "in"
+  why: "ἔπεσαν ἱερεῖς πολέμῳ: a dative of circumstance, \"fell in war\"."
+- word: "1macc.5.67#9"
+  english: "he/it"
+  why: "βουλομένου αὐτοῦ: the genitive absolute's subject; the nearest noun πολέμῳ is not the referent, so the open form."
+- word: "1macc.5.67#13"
+  english: "his/its"
+  why: "ἐν τῷ αὐτὸν ἐξελθεῖν: the same referent as βουλομένου αὐτοῦ; the open form, not \"its\" from πολέμῳ."
+# 1 Maccabees 3
+- word: "1macc.3.4#7"
+  english: "his/its"
+  why: "ἐν τοῖς ἔργοις αὐτοῦ: the works are of the one likened to a lion, not the lion's; the rules took λέοντι, nearest, and gave \"its\". The open form."
+- word: "1macc.3.7#3"
+  tag: "N-APM"
+  why: "ἐπίκρανεν βασιλεῖς πολλούς: βασιλεῖς is the accusative object, agreeing with πολλούς; read as nominative, the adjective did not join it (\"kings many\")."
+- word: "1macc.3.7#18"
+  after: "[is]"
+  why: "καὶ ἕως τοῦ αἰῶνος τὸ μνημόσυνον αὐτοῦ εἰς εὐλογίαν: a verbless clause, \"his/its memorial [is] into blessing\"; it does not read without the linking verb."
+- word: "1macc.3.7#19"
+  english: "his/its"
+  why: "τὸ μνημόσυνον αὐτοῦ: the memorial of the one praised in the verse, not of the age (αἰῶνος); the open form."
+- word: "1macc.3.13#19"
+  helper: "of"
+  why: "ἐκπορευομένων is genitive, agreeing with πιστῶν: \"assembly of faithful ... and of [ones] going out\", not a second verb of Ioudas."
+- word: "1macc.3.20#5"
+  helper: "with"
+  why: "πλήθει ὕβρεως: a dative of manner, \"with multitude of insolence\"; \"come to us to multitude\" reads as a goal."
+- word: "1macc.3.27#21"
+  english: "his/its"
+  why: "τὰς δυνάμεις πάσας τῆς βασιλείας αὐτοῦ: the kingdom of Antiochos, named in the verse; the rules took the nearest thing (θυμῷ) and gave \"its\". The open form."
+- word: "1macc.3.29#14"
+  after: "[were]"
+  why: "καὶ οἱ φόροι τῆς χώρας ὀλίγοι: a verbless clause with a predicate adjective, \"the tributes of the country [were] few\"; the rules missed it past the genitive."
+- word: "1macc.3.29#16"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν τῆς διχοστασίας: the preposition χάριν, \"for sake of the disunion\", not the noun \"grace\"."
+- word: "1macc.3.30#3"
+  sense: lest
+  why: "εὐλαβήθη μὴ οὐκ ἔχει: μή after a verb of being wary is \"lest\"; the οὐκ is the verb's own negation (\"lest he/she/it does not have\")."
+- word: "1macc.3.30#18"
+  tag: "ADV"
+  sense: formerly
+  why: "ἃ ἐδίδου ἔμπροσθεν δαψιλῇ χειρί: ἔμπροσθεν is the adverb, \"was giving formerly\", not the preposition with the dative after it."
+- word: "1macc.3.30#19"
+  helper: "with"
+  why: "δαψιλῇ χειρί: the dative of means, \"with plentiful hand\"."
+- word: "1macc.3.31#3"
+  helper: "in"
+  why: "ἠπορεῖτο τῇ ψυχῇ αὐτοῦ: the dative of the seat of the perplexity, \"in his soul\"; \"perplexed to his soul\" does not read."
+- word: "1macc.3.35#20"
+  english: "his/its"
+  why: "τὸ μνημόσυνον αὐτοῦ: of Israel, named in the verse, or of the remnant; the rules gave \"its\" from κατάλιμμα. The open form."
+- word: "1macc.3.37#34"
+  tag: "N-APF"
+  why: "τὰς ἐπάνω χώρας: χώρας is accusative plural with τάς, \"the upper countries\", not a genitive after \"the [ones] over\"."
+- word: "1macc.3.40#12"
+  tag: "ADV"
+  sense: near
+  why: "παρέβαλον πλησίον Ἀμμαούν: πλησίον the adverb, \"near Ammaoun\", not the noun \"neighbor\"."
+- word: "1macc.3.40#16"
+  sense: land
+  why: "ἐν τῇ γῇ τῇ πεδινῇ: a region of the country, \"the lowland land\", not the earth."
+- word: "1macc.3.42#28"
+  sense: do
+  why: "οὓς ἐνετείλατο ποιῆσαι τῷ λαῷ: the words commanded are deeds to do to the people, \"do\", not a thing made."
+- word: "1macc.3.45#19"
+  tag: "N-NSN"
+  after: "[was]"
+  why: "καὶ τὸ ἁγίασμα καταπατούμενον: a verbless clause, its subject and participle nominative; \"the sanctuary [was] being trampled\" (the verse's verbs are past)."
+- word: "1macc.3.45#20"
+  tag: "V-PPP-NSN"
+  why: "καταπατούμενον agrees with τὸ ἁγίασμα, nominative neuter, not a masculine accusative."
+- word: "1macc.3.45#23"
+  after: "[were]"
+  why: "καὶ υἱοὶ ἀλλογενῶν ἐν τῇ ἄκρᾳ: a verbless clause, \"sons of aliens [were] in the citadel\"."
+- word: "1macc.3.46#11"
+  after: "[was]"
+  why: "ὅτι τόπος προσευχῆς εἰς Μασσηφά τὸ πρότερον τῷ Ἰσραήλ: a verbless clause, \"place of prayer [was] into Massepha\"; it does not read without the linking verb."
+- word: "1macc.3.48#11"
+  tag: "N-NPN"
+  why: "περὶ ὧν ἐξηρεύνων τὰ ἔθνη τὰ ὁμοιώματα: the nations are the subject of ἐξηρεύνων and the likenesses its object; the rules had it the other way, the nations searched out (a wrong actor)."
+- word: "1macc.3.48#13"
+  tag: "N-APN"
+  why: "τὰ ὁμοιώματα is the object of ἐξηρεύνων; see #11."
+- word: "1macc.3.51#3"
+  tag: "A-NPN"
+  after: "[things]"
+  why: "τὰ ἅγιά σου, the subject of the perfect passives: \"your holy [things] have been trampled\"; \"your holy has been\" does not read."
+- word: "1macc.3.51#7"
+  english: "have been profaned"
+  why: "καὶ βεβήλωται shares the neuter plural subject τὰ ἅγιά σου with καταπεπάτηται: plural English, as the first verb has (\"have been trampled and have been profaned\")."
+- word: "1macc.3.51#10"
+  after: "[are]"
+  why: "καὶ οἱ ἱερεῖς σου ἐν πένθει: a verbless clause in a prayer of the present, \"your priests [are] in mourning\"."
+- word: "1macc.3.53#4"
+  sense: against
+  why: "ὑποστῆναι κατὰ πρόσωπον αὐτῶν: to withstand them face to face, \"against their face\"; \"according to their face\" reads as a manner."
+- word: "1macc.3.56#10"
+  tag: "V-PAP-DPM"
+  why: "τοῖς οἰκοδομοῦσιν ... καὶ μνηστευομένοις ... καὶ φυτεύουσιν ἀμπελῶνας καὶ δειλοῖς: a list of datives, φυτεύουσιν the participle, \"to [ones] planting\", not \"they plant\"."
+- word: "1macc.3.57#7"
+  sense: toward
+  why: "παρενεβάλοσαν κατὰ νότου Ἀμμαούμ: of a camp's place, \"toward south of Ammaoum\"; \"against\" reads as an attack."
+- word: "1macc.3.58#22"
+  helper: ""
+  why: "τοῖς ἔθνεσιν τούτοις τοῖς ἐπισυνηγμένοις: the article and participle are attributive to the nations after ἐν, \"these nations the [ones] gathered together\", with no \"to\" of their own."
+- word: "1macc.3.59#2"
+  after: "[is]"
+  why: "ὅτι κρεῖσσον ἡμᾶς ἀποθανεῖν ...: a verbless comparison, \"better [is] us to die\"."
+# 1 Maccabees 11
+- word: "1macc.11.1#32"
+  english: "his/its"
+  why: "τῇ βασιλείᾳ αὐτοῦ: the nearest masculine is the thing δόλῳ; the open form, not \"its\"."
+- word: "1macc.11.2#5"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς: a dative of manner after ἐξῆλθεν, \"with peaceable words\", not \"to\"."
+- word: "1macc.11.4#8"
+  sense: sacred-place
+  why: "τὸ ἱερὸν Δαγών: the neuter ἱερόν as a noun, the settled sense \"the sacred place\"."
+- word: "1macc.11.4#37"
+  english: "his/its"
+  why: "ἐν τῇ ὁδῷ αὐτοῦ: the nearest masculine is the thing πολέμῳ; the open form, not \"its\"."
+- word: "1macc.11.6#3"
+  tag: "N-NSM"
+  why: "συνήντησεν Ἰωναθὰν τῷ βασιλεῖ: Ἰωναθάν is the subject, the king the dative; the rules kept the Greek order (\"met with Ionathan the king\"), which reads as Ionathan met."
+- word: "1macc.11.7#12"
+  helper: ""
+  why: "τοῦ ποταμοῦ τοῦ καλουμένου Ἐλευθέρου: the name given after a participle of calling, in the river's case; no \"of\"."
+- word: "1macc.11.8#9"
+  after: "[region]"
+  why: "τῶν πόλεων τῆς παραλίας: the feminine adjective as a noun, \"of the coastal\" does not read."
+- word: "1macc.11.11#4"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν τοῦ ἐπιθυμῆσαι: the preposition χάριν, \"for sake of\", not the noun \"grace\"."
+- word: "1macc.11.19#4"
+  helper: "in"
+  why: "ἐβασίλευσεν Δημήτριος ἔτους ...: a genitive of time, \"in ... year\", not the object βασιλεύω takes (\"reigned over ... year\")."
+- word: "1macc.11.21#3"
+  sense: certain
+  after: "[ones]"
+  why: "τινες μισοῦντες: the plural, \"certain [ones] hating\", not \"one\"."
+- word: "1macc.11.22#14"
+  tag: "N-DSM"
+  why: "ἔγραψεν Ἰωναθάν: the king wrote to Ionathan; the rules made Ionathan the subject (\"Ionathan wrote\"), a wrong actor."
+- word: "1macc.11.25#5"
+  sense: certain
+  why: "τινες ἄνομοι: the plural, \"certain lawless\", not \"one\"."
+- word: "1macc.11.27#2"
+  sense: establish
+  why: "ἔστησεν αὐτῷ τὴν ἀρχιερωσύνην: the transitive aorist with an object, \"established\", not \"stood\"."
+- word: "1macc.11.27#8"
+  english: "others"
+  why: "ὅσα ἄλλα: the plural, \"others\", not \"another\"."
+- word: "1macc.11.28#3"
+  tag: "N-NSM"
+  why: "ἠξίωσεν Ἰωναθὰν τὸν βασιλέα: Ἰωναθάν is the subject, τὸν βασιλέα the object; the rules kept the Greek order."
+- word: "1macc.11.31#14"
+  sense: also
+  why: "γεγράφαμεν καὶ πρὸς ὑμᾶς: adverbial καί, \"also to you\"; it joins nothing."
+- word: "1macc.11.34#12"
+  lemma: "Ἀφαίρεμα"
+  tag: "N-PRI"
+  why: "Ἀφαίρεμα: one of τοὺς τρεῖς νομούς, a name beside Λυδδά and Ῥαθαμείν; after the comma its capital decides nothing, so the rules took the common noun \"removed portion\"."
+- word: "1macc.11.34#35"
+  after: "[things]"
+  why: "ἀντὶ τῶν βασιλικῶν: the adjective as a noun, \"the kingly [things]\", the dues; \"in place of the kingly\" does not read."
+- word: "1macc.11.34#36"
+  english: "which"
+  why: "ὧν: the relative of the kingly [things], not a person's \"whom\"."
+- word: "1macc.11.35#3"
+  english: "others"
+  why: "τὰ ἄλλα: the plural, \"the others\", not \"the another\"."
+- word: "1macc.11.35#14"
+  sense: levy
+  why: "τῶν δεκατῶν καὶ τῶν τελῶν: dues beside the tenths, \"levies\", not \"ends\"."
+- word: "1macc.11.37#10"
+  tag: "N-DSM"
+  why: "δοθήτω Ἰωναθάν: the copy is given to Ionathan; the rules made Ionathan the subject of the passive (\"let Ionathan be given\"), a wrong actor."
+- word: "1macc.11.37#20"
+  helper: ""
+  why: "ἐν τόπῳ ἐπιτηδείῳ ἐπισήμῳ: two adjectives of τόπῳ, \"suitable, marked\"; no \"to\" before the second."
+- word: "1macc.11.38#13"
+  tag: "A-NSN"
+  why: "οὐθὲν αὐτῷ ἀνθεστήκει: οὐθέν is the subject, \"nothing had withstood him\"; read as the object, the rules gave \"nothing him he/she/it had withstood\"."
+- word: "1macc.11.38#17"
+  subject: "he/she/it"
+  why: "καὶ ἀπέλυσεν: the king released his forces, not the subject of the clause before (\"nothing\"); the open pronoun back."
+- word: "1macc.11.38#32"
+  sense: recruit
+  why: "ὧν ἐξενολόγησεν: the verb with its object, the relative of τῶν ξένων δυνάμεων, \"recruited\"; \"recruited foreigners\" doubles the object."
+- word: "1macc.11.42#18"
+  helper: "with"
+  why: "δόξῃ δοξάσω σε: a dative of means, \"with glory I will glorify\"."
+- word: "1macc.11.42#26"
+  helper: ""
+  why: "εὐκαιρίας τύχω: the genitive object of τυγχάνω before it, \"opportunity I happen upon\"; no \"of\"."
+- word: "1macc.11.44#22"
+  sense: approach
+  why: "ηὐφράνθη ὁ βασιλεὺς ἐπὶ τῇ ἐφόδῳ αὐτῶν: the coming of the allies the king had asked for, \"approach\", not an attack."
+- word: "1macc.11.45#8"
+  sense: midst
+  why: "εἰς μέσον τῆς πόλεως: \"into midst of the city\", not \"between\" (no ἀνά)."
+- word: "1macc.11.46#20"
+  sense: war-for
+  why: "ἤρξαντο ἐκπολεμεῖν: no object, \"began to make war\", not \"make war against\" with nothing after."
+- word: "1macc.11.50#3"
+  after: "[hands]"
+  why: "Δὸς ἡμῖν δεξιάς: the feminine plural adjective as a noun, right [hands] given as a pledge; \"Give to us right\" does not read."
+- word: "1macc.11.53#14"
+  tag: "N-APF"
+  why: "τὰς εὐνοίας ἃς: the accusative plural after τάς, the object, \"the benevolences\", not a genitive."
+- word: "1macc.11.55#13"
+  sense: against
+  why: "ἐπολέμησαν πρὸς αὐτόν: πρός with a verb of fighting, \"battled against him\"."
+- word: "1macc.11.57#8"
+  sense: establish
+  why: "Ἵστημί σοι τὴν ἀρχιερωσύνην: transitive with an object, \"I establish\", not \"I stand\"."
+- word: "1macc.11.60#16"
+  english: "him/it"
+  why: "ἠθροίσθησαν πρὸς αὐτόν: the nearest masculine is the thing ποταμοῦ; the open form, not \"it\"."
+- word: "1macc.11.62#10"
+  after: "[hands]"
+  why: "ἔδωκεν αὐτοῖς δεξιάς: right [hands] given as a pledge, as 11:50."
+- word: "1macc.11.63#19"
+  sense: displace
+  why: "μεταστῆσαι αὐτόν: the first aorist, transitive, \"to displace him\"; \"him to stand aside\" made him its subject."
+- word: "1macc.11.63#21"
+  helper: "from"
+  why: "μεταστῆσαι αὐτὸν τῆς χρείας: a genitive of separation, \"displace him from the need\"."
+- word: "1macc.11.67#7"
+  tag: "V-2AAI-3P"
+  why: "Ἰωναθὰν καὶ ἡ παρεμβολὴ αὐτοῦ παρενέβαλον: two subjects, third plural."
+- word: "1macc.11.69#3"
+  tag: "N-NPN"
+  why: "τὰ δὲ ἔνεδρα ἐξανέστησαν: the ambushes are the subject of the plural verb; read as the object, the rules gave \"the ambushes they raised up\", a wrong actor."
+- word: "1macc.11.69#4"
+  sense: get-up
+  why: "ἐξανέστησαν with no object, the intransitive second aorist, \"got up\"."
+- word: "1macc.11.74#2"
+  tag: "V-2AAI-3P"
+  why: "ἔπεσον ἐκ τῶν ἀλλοφύλων ... εἰς ἄνδρας τρισχιλίους: men of the enemy fell, third plural."
+- verse: "1macc.4.19"
+  why: "μέρος τι ἐκκύπτον ἐκ τοῦ ὄρους is the subject of the passive ὤφθη, and τι goes with μέρος; the rules left the subject after the verb and split τι from its noun (\"part appeared one stooping out\")."
+  literal:
+    - ["Ioudas", [3, name, "Ἰούδας"]]
+    - ["further", 1]
+    - ["filling", [2, fill, "πληρόω"]]
+    - ["these,", 4]
+    - ["one", 7]
+    - ["part", 6]
+    - ["stooping out", [8, stoop-out, "ἐκκύπτω"]]
+    - ["out of", 9]
+    - ["the mountain", 10, 11]
+    - ["appeared.", [5, appear]]
+- verse: "1macc.4.21"
+  why: "οἱ δὲ ταῦτα συνειδότες: the article heads its participle with the participle's object between them; the rules gave \"the these having been aware\". A rule fault (an anarthrous object between article and participle)."
+  literal:
+    - ["But", 2]
+    - ["the [ones]", 1]
+    - ["having been aware", [4, be-aware, "σύνοιδα"]]
+    - ["[of]"]
+    - ["these", 3]
+    - ["were daunted", [5, daunt, "δειλόω"]]
+    - ["exceedingly;", 6]
+    - ["but", 8]
+    - ["having discerned", [7, discern, "συνοράω"]]
+    - ["also", [9, also]]
+    - ["the encampment", 10, 12]
+    - ["of Ioudas", 11]
+    - ["in", 13]
+    - ["the plain", 14, [15, plain, "πεδίον"]]
+    - ["ready", 16]
+    - ["into", 17]
+    - ["array,", [18, array, "παράταξις"]]
+- verse: "1macc.4.27"
+  why: "οὐχ οἷα ἤθελεν τοιαῦτα γέγονεν: τοιαῦτα is the subject of γέγονεν and ἤθελεν has its own subject (the one who heard); the rules made τοιαῦτα the subject of ἤθελεν (\"such were wanting\") and gave γέγονεν \"it\". The οἷα clause is the subject of ἐξέβη \"turned out\", not \"he/she/it stepped out\"."
+  literal:
+    - ["But", 2]
+    - ["the [one] having heard", 1, 3]
+    - ["all", 4]
+    - ["was confused", 5]
+    - ["and", 6]
+    - ["was losing heart,", [7, lose-heart, "ἀθυμέω"]]
+    - ["because", [8, because]]
+    - ["not", 9]
+    - ["such as", 10]
+    - ["he/she/it was wanting", 11]
+    - ["such [things]", 12]
+    - ["have come to be", 13]
+    - ["to Israel,", [14, unrendered], 15]
+    - ["and", 16]
+    - ["not", 17]
+    - ["such as", 18]
+    - ["the king", 21, 22]
+    - ["commanded", 19]
+    - ["him", 20]
+    - ["turned out.", [23, turn-out, "ἐκβαίνω"]]
+- verse: "1macc.4.35"
+  why: "τῆς δὲ Ἰούδα τὸ γεγενημένον θάρσος: τῆς stands for σύνταξις (\"that of Ioudas\") and the rules doubled its \"of\" (\"of of Ioudas\"); the articular participles before their nouns are put after them. σύνταξις is the ordered army, \"ordering\", not a \"quota\"."
+  literal:
+    - ["But", 2]
+    - ["Lysias", 3]
+    - ["having seen", 1]
+    - ["the", 4]
+    - ["rout", [6, rout, "τροπή"]]
+    - ["having come to be", 5]
+    - ["of his", [7, absorbed], 8]
+    - ["ordering,", [9, ordering, "σύνταξις"]]
+    - ["but", 11]
+    - ["the", 13]
+    - ["courage", 15]
+    - ["come to be", 14]
+    - ["of the [one]", 10]
+    - ["of Ioudas,", 12]
+    - ["and", 16]
+    - ["as", 17]
+    - ["they are", 19]
+    - ["ready", 18]
+    - ["or", 20]
+    - ["to live", 21]
+    - ["or", 22]
+    - ["to have died", 23]
+    - ["gallantly,", [24, gallantly, "γενναίως"]]
+    - ["he/she/it departed", [25, depart, "ἀπαίρω"]]
+    - ["into", 26]
+    - ["Antiocheia;", [27, name, "Ἀντιόχεια"]]
+    - ["and", 28]
+    - ["he/she/it was recruiting foreigners,", [29, recruit-foreigners, "ξενολογέω"]]
+    - ["and", 30]
+    - ["abundant", [31, abundant, "πλεοναστός"]]
+    - ["again", 32]
+    - ["having come to be", [33, come-to-be, "γίνομαι"]]
+    - ["to arrive", [34, arrive, "παραγίνομαι"]]
+    - ["into", 35]
+    - ["Ioudaia.", [36, unrendered], 37]
+- verse: "1macc.3.26"
+  why: "καὶ ἤγγισεν ἕως τοῦ βασιλέως τὸ ὄνομα αὐτοῦ: the name is the subject of ἤγγισεν, \"his name drew near until the king\"; and πᾶν ἔθνος is the subject of the deponent ἐξηγεῖτο, \"every nation was expounding\". The rules kept the neuter after the verb and gave \"he/she/it drew near ... his name\", a wrong actor, also with a nominative tag. Rule fault: a neuter subject after an intransitive verb and its prepositional phrase."
+  literal:
+    - ["And", 1]
+    - ["his", 8]
+    - ["name", [6, absorbed], 7]
+    - ["drew near", 2]
+    - ["until", 3]
+    - ["the king,", 4, 5]
+    - ["and", 9]
+    - ["on behalf of", [10, on-behalf-of]]
+    - ["the arrays", 11, [12, array, "παράταξις"]]
+    - ["of Ioudas", 13]
+    - ["every", [15, every]]
+    - ["nation", 16]
+    - ["was expounding.", 14]
+- verse: "1macc.3.41"
+  why: "ἤκουσαν οἱ ἔμποροι τῆς χώρας τὸ ὄνομα αὐτῶν: τῆς χώρας is the merchants' genitive, \"the merchants of the country heard their name\"; the rules left it after the verb, which takes a genitive object, and gave \"heard the country\", also with τὸ ὄνομα tagged accusative. Rule fault: a subject's genitive after a verb with a genitive field when an accusative object follows past it."
+  literal:
+    - ["And", 1]
+    - ["the merchants", 3, 4]
+    - ["of the country", 5, 6]
+    - ["heard", 2]
+    - ["their", 9]
+    - ["name,", [7, absorbed], 8]
+    - ["and", 10]
+    - ["took", 11]
+    - ["silver", 12]
+    - ["and", 13]
+    - ["much", 15]
+    - ["gold", 14]
+    - ["exceedingly", 16]
+    - ["and", 17]
+    - ["servants;", 18]
+    - ["and", 19]
+    - ["they came", 20]
+    - ["into", 21]
+    - ["the encampment", 22, 23]
+    - ["to take", [24, infinitive], 25]
+    - ["the sons", 26, 27]
+    - ["of Israel", 28]
+    - ["into", 29]
+    - ["servants;", 30]
+    - ["and", 31]
+    - ["powers", 35]
+    - ["of Syria", 36]
+    - ["and", 37]
+    - ["of land", [38, land]]
+    - ["of Phylistieim", [39, name, "ἀλλόφυλος"]]
+    - ["came to be besides", [32, come-to-be-besides, "προσγίνομαι"]]
+    - ["to", [33, to]]
+    - ["them.", 34]
+- verse: "1macc.3.60"
+  why: "ὡς δ’ ἂν ᾖ θέλημα ἐν οὐρανῷ: θέλημα is the subject of ᾖ, \"as ever will in heaven be\"; the rules kept the anarthrous noun after εἰμί as its predicate and gave \"as ever be will in heaven\", which does not read. Rule fault: an anarthrous subject after a subjunctive εἰμί with ἄν."
+  literal:
+    - ["But", 2]
+    - ["as", 1]
+    - ["ever", 3]
+    - ["will", 5]
+    - ["in", 6]
+    - ["heaven", 7]
+    - ["be,", 4]
+    - ["so", 8]
+    - ["he/she/it will do.", [9, do]]
+# 1 Maccabees 10
+- word: "1macc.10.1#12"
+  english: "the"
+  why: "ὁ Ἐπιφανής: the nominative epithet with its article stands in apposition to Ἀλέξανδρος, not to the genitive Ἀντιόχου; with the article unrendered before the name it read \"Antiochos Epiphanes\", the epithet given to the father."
+- word: "1macc.10.3#7"
+  helper: "with"
+  why: "λόγοις εἰρηνικοῖς: the dative of manner, the letters written with peaceable words; \"epistles to peaceable words\" makes the words the addressee."
+- word: "1macc.10.9#7"
+  tag: "N-DSM"
+  why: "Ἰωναθάν: the one the hostages are handed over to, the dative after παρέδωκαν; the rules read the name as the genitive of ἄκρας (\"the citadel of Ionathan\")."
+- word: "1macc.10.9#11"
+  sense: give-back
+  why: "ἀπέδωκαν αὐτοὺς τοῖς γονεῦσιν αὐτῶν: the hostages are given back to their parents, not a debt repaid."
+- word: "1macc.10.15#22"
+  sense: do
+  why: "τὰς ἀνδραγαθίας ἃς ἐποίησεν: deeds of valor done, not things made."
+- word: "1macc.10.18#5"
+  tag: "N-DSM"
+  helper: ""
+  why: "τῷ ἀδελφῷ Ἰωναθάν: the name is in apposition to the dative ἀδελφῷ, the letter's addressee; the rules read it as the genitive (\"to the brother of Ionathan\"), naming another man."
+- word: "1macc.10.21#2"
+  sense: put-on
+  why: "ἐνεδύσατο ... τὴν ἁγίαν στολήν: the middle, he puts the robe on himself; \"clothed the holy robe\" makes the robe the one clothed."
+- word: "1macc.10.24#1"
+  tag: "V-FAI-1S"
+  why: "γράψω κἀγώ: Demetrios resolves to write, the future; the subjunctive reading gave a bare present \"I write\"."
+- word: "1macc.10.28#2"
+  sense: let-go
+  why: "ἀφήσομεν ὑμῖν ἀφέματα: dues let go, a remission of taxes, not sins forgiven; so through the letter (10:29-42)."
+- word: "1macc.10.29#6"
+  sense: let-go
+  why: "ἀφίημι ... ἀπὸ τῶν φόρων: the king lets the Ioudaioi go from the tributes; not \"forgive\"."
+- word: "1macc.10.29#15"
+  sense: price
+  why: "τῆς τιμῆς τοῦ ἁλός: the price paid on salt, a due beside the tributes; not \"honor\"."
+- word: "1macc.10.31#6"
+  sense: let-go
+  why: "ἀφιεμένη: Ierousalem let go from dues, as ἀφίημι through the letter (10:29); not \"forgiven\"."
+- word: "1macc.10.31#15"
+  sense: levy
+  why: "τὰ τέλη beside αἱ δεκάται: the levies, not \"ends\"."
+- word: "1macc.10.32#1"
+  sense: let-go
+  why: "ἀφίημι ... τὴν ἐξουσίαν τῆς ἄκρας: the king lets go his authority over the citadel; not \"forgive\"."
+- word: "1macc.10.32#2"
+  sense: also
+  why: "ἀφίημι καὶ τὴν ἐξουσίαν: adverbial καί, \"also\", with one verb and one object; \"I let go and the authority\" does not read."
+- word: "1macc.10.32#16"
+  sense: install
+  why: "καταστῇ ... ἄνδρας: the high priest is to station men, ἄνδρας its object, so the active \"install\"; the form row's intransitive \"be installed\" left the men with no verb."
+- word: "1macc.10.33#14"
+  sense: let-go
+  why: "ἀφίημι ἐλευθέραν: every captive soul let go free; not \"forgive\"."
+- word: "1macc.10.33#19"
+  sense: let-go
+  why: "ἀφιέτωσαν τοὺς φόρους: let all let go the tributes, a remission; not \"forgive\"."
+- word: "1macc.10.35#6"
+  sense: exact
+  why: "πράσσειν ... τινα αὐτῶν: to exact dues from one of them, beside the remission of tributes; \"act\" takes no person for object."
+- word: "1macc.10.42#26"
+  sense: let-go
+  why: "ταῦτα ἀφίεται: these sums are let go, a remission; not \"forgiven\"."
+- word: "1macc.10.43#7"
+  sense: sacred-place
+  why: "τὸ ἱερὸν τὸ ἐν Ἰεροσολύμοις: the sacred place, the temple, as τὸ ἱερόν is settled; not the adjective."
+- word: "1macc.10.52#16"
+  sense: rule
+  why: "ἐκράτησα τῆς ἀρχῆς: the king took hold of the rule, the dominion; not \"beginning\"."
+- word: "1macc.10.53#5"
+  sense: combat
+  why: "συνῆψα πρὸς αὐτὸν μάχην: battle joined against an army, not a quarrel."
+- word: "1macc.10.62#7"
+  subject: "he/she/it"
+  why: "ἐξέδυσεν Ἰωναθάν: Ionathan is the one stripped, the object; the verb has no subject stated, so the open pronoun."
+- word: "1macc.10.62#8"
+  tag: "N-ASM"
+  why: "Ἰωναθάν: the object of ἐξέδυσεν, the one stripped of his garments and clothed in purple (ἐνέδυσεν αὐτόν); the rules made him the subject."
+- word: "1macc.10.70#3"
+  tag: "V-PPI-2S"
+  why: "Σὺ ... ἐπαίρῃ: second person with Σύ, the present passive \"you are lifted up\"; not the third person subjunctive."
+- word: "1macc.10.70#18"
+  tag: "V-PMI-2S"
+  why: "διὰ τί ἐξουσιάζῃ: still addressed to Ionathan (Σὺ ... ἐπαίρῃ), the second person middle \"do you exercise authority\"; not the third person subjunctive."
+- word: "1macc.10.71#16"
+  sense: compare
+  why: "συνκριθῶμεν ἑαυτοῖς: to be measured one against another in battle, \"compared\"; not \"interpreted\"."
+- word: "1macc.10.75#14"
+  after: "[was]"
+  why: "ὅτι φρουρὰ Ἀπολλωνίου ἐν Ἰόππῃ: a verbless clause; \"because garrison of Apollonios in Ioppe\" does not read."
+- word: "1macc.10.79#2"
+  sense: leave-over
+  why: "ἀπέλειπεν ... χιλίαν ἵππον κρυπτῶς: Apollonios leaves a thousand horse behind in hiding, an ambush (10:80); not \"fall short\"."
+- word: "1macc.10.80#5"
+  subject: "[there]"
+  why: "ὅτι ἔστιν ἔνεδρον: existential, \"that [there] is ambush\"; \"that is ambush\" does not read."
+- word: "1macc.10.80#8"
+  english: "him/it"
+  why: "κατόπισθεν αὐτοῦ: behind Ionathan, named in this clause; the rules took the thing ἔνεδρον, so the open form."
+- word: "1macc.10.80#11"
+  english: "his/its"
+  why: "αὐτοῦ τὴν παρεμβολήν: Ionathan's encampment; the rules took the thing ἔνεδρον, so the open form."
+- word: "1macc.10.84#19"
+  sense: sacred-place
+  why: "τὸ ἱερὸν Δαγών: the sacred place of Dagon, a temple; not the adjective."
+- word: "1macc.10.84#23"
+  sense: sacred-place
+  why: "τὸ ἱερὸν αὐτῆς: Azotos's sacred place, a temple; not the adjective."
+- word: "1macc.10.85#5"
+  helper: "by"
+  why: "οἱ πεπτωκότες μαχαίρᾳ: fallen by the knife, the dative of means; \"fallen to knife\" makes it a place."
+- verse: "1macc.5.26"
+  why: "πολλοὶ ἐξ αὐτῶν συνειλημμένοι εἰσίν: πολλοί is the subject and συνειλημμένοι the predicate participle; the rules gave the verb a second subject \"they\", and without it put the participle before the verb (\"many out of them seized are\"). Rule fault: a substantive adjective subject before a predicate participle and εἰμί."
+  literal:
+    - ["and", 1]
+    - ["that", 2]
+    - ["many", 3]
+    - ["out of", 4]
+    - ["them", 5]
+    - ["are", 7]
+    - ["seized", [6, seize, "συλλαμβάνω"]]
+    - ["into", 8]
+    - ["Bossora", [9, name, "Βοσσορά"]]
+    - ["and", 10]
+    - ["Bossor,", [11, name, "Βοσσόρ"]]
+    - ["in", 12]
+    - ["Alama,", [13, name, "Ἄλαμα"]]
+    - ["Kasphor,", [14, name, "Κασφώρ"]]
+    - ["Makeb,", [15, name, "Μακέβ"]]
+    - ["and", 16]
+    - ["Karnein;", [17, name, "Καρνέιν"]]
+    - ["all", 18]
+    - ["these", 21]
+    - ["cities", [19, absorbed], 20]
+    - ["[are]"]
+    - ["fortified", [22, fortified, "ὀχυρός"]]
+    - ["and", 23]
+    - ["great.", 24]
+- verse: "1macc.5.38"
+  why: "Ἐπισυνηγμένοι εἰσὶν πρὸς αὐτοὺς πάντα τὰ ἔθνη: the nations are the subject of εἰσίν; the rules read the neuter as accusative and gave the verb a second subject \"They\", and with the nominative tag kept the predicate first (\"Gathered together are to them all the nations\"). Rule fault: a neuter plural subject after a predicate participle and εἰμί."
+  literal:
+    - ["And", 1]
+    - ["Ioudas", 3]
+    - ["sent", 2]
+    - ["to scout", 4]
+    - ["the encampment;", 5, 6]
+    - ["and", 7]
+    - ["they reported", 8]
+    - ["to him", 9]
+    - ["saying,", 10]
+    - ["All", 15]
+    - ["the nations", 16, 17]
+    - ["round about", [18, attributive], 19]
+    - ["you", 20]
+    - ["are", 12]
+    - ["gathered together", [11, gather-together, "ἐπισυνάγω"]]
+    - ["to", [13, to]]
+    - ["them,", 14]
+    - ["much", 22]
+    - ["power", 21]
+    - ["exceedingly.", 23]
+- verse: "1macc.5.46"
+  why: "καὶ αὕτη ἡ πόλις μεγάλη ἡ τῆς εἰσόδου, ἰσχυρὰ σφόδρα· οὐκ ἦν ἐκκλῖναι ...: a verbless clause (\"this city [was] great\"), whose supplied verb made the rules drop the \"[one]\" of ἡ τῆς εἰσόδου (\"the of the entrance\"); impersonal ἦν + infinitive (\"it was not to turn aside\"); and διὰ μέσου αὐτῆς \"through [the] midst of it\", not \"between\". Rule fault: a supplied linking verb before an article + genitive."
+  literal:
+    - ["And", 1]
+    - ["they came", 2]
+    - ["until", 3]
+    - ["Ephron,", [4, name, "Ἐφρών"]]
+    - ["and", 5]
+    - ["this", 6]
+    - ["city", [7, absorbed], 8]
+    - ["[was]"]
+    - ["great", 9]
+    - ["the [one]", 10]
+    - ["of the entrance,", 11, 12]
+    - ["strong", 13]
+    - ["exceedingly;", 14]
+    - ["it was not", 15, 16]
+    - ["to turn aside", [17, turn-aside, "ἐκκλίνω"]]
+    - ["from", 18]
+    - ["it", 19]
+    - ["right", 20]
+    - ["or", 21]
+    - ["left,", [22, left, "ἀριστερός"]]
+    - ["rather", 23, [24, alla-phrase]]
+    - ["through", 25]
+    - ["[the] midst", [26, midst]]
+    - ["of it", 27]
+    - ["to go.", 28]
+- verse: "1macc.5.56"
+  why: "ἤκουσεν Ἰωσὴφ ὁ τοῦ Ζαχαρία καὶ Ζαχαρίας ἄρχοντες τῶν δυνάμεων τῶν ἀνδραγαθέσεων ...: the two men are the subject and the genitives τῶν ἀνδραγαθέσεων καὶ τοῦ πολέμου the object of ἤκουσεν; the rules kept the Greek order (subject-unsure), which hangs the valiant deeds on \"the powers\". οἷα ἐποίησαν of deeds: \"did\"."
+  literal:
+    - ["Ioseph", 2]
+    - ["the [one] of Zacharias", 3, [4, unrendered], 5]
+    - ["and", 6]
+    - ["Zacharias", 7]
+    - ["rulers", 8]
+    - ["of the powers", 9, 10]
+    - ["heard", 1]
+    - ["the valiant deeds", 11, [12, valiant-deed, "ἀνδραγάθησις"]]
+    - ["and", 13]
+    - ["the war", 14, [15, war, "πόλεμος"]]
+    - ["such as", 16]
+    - ["they did;", [17, do]]
+- word: "1macc.9.4#12"
+  helper: ""
+  why: "ἐν εἴκοσι χιλιάσιν ἀνδρῶν καὶ δισχιλιάσιν ἵππων: δισχιλιάσιν is the second object of the one ἐν, \"in twenty thousands ... and two thousands\", not a dative of its own \"to\"."
+- word: "1macc.9.6#20"
+  subject: "[there]"
+  why: "οὐ κατελείφθησαν ἐξ αὐτῶν ἀλλ’ ἢ ὀκτακόσιοι ἄνδρες: the eight hundred are the subject, after ἀλλ’ ἤ; \"they were not left\" read the deserters as those left. \"[there] were not left ... rather than eight hundred men\"."
+- word: "1macc.9.6#23"
+  english: "rather than"
+  why: "ἀλλ’ ἢ ὀκτακόσιοι: nothing but eight hundred, \"rather than\" (as gen.28.17#13); the phrase's bare \"rather\" would set the eight hundred against those not left."
+- word: "1macc.9.9#23"
+  sense: against
+  why: "πολεμήσωμεν πρὸς αὐτούς: πρός with a verb of fighting is the side fought, \"battle against them\"."
+- word: "1macc.9.10#21"
+  helper: "with"
+  why: "ἀποθάνωμεν ἀνδρίᾳ: a dative of manner, \"die with manliness\", not \"to manliness\"."
+- word: "1macc.9.10#22"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν τῶν ἀδελφῶν ἡμῶν: the preposition χάριν, \"for sake of our brothers\", not the noun \"grace\"."
+- word: "1macc.9.10#31"
+  tag: "N-DSF"
+  why: "τῇ δόξῃ ἡμῶν: the noun δόξα after its article, \"to our glory\", not the verb δοκέω."
+- word: "1macc.9.12#18"
+  helper: "with"
+  why: "ἐφώνουν ταῖς σάλπιγξιν: the dative of the instrument, \"with the trumpets\"."
+- word: "1macc.9.12#28"
+  helper: "with"
+  why: "ἐσάλπισαν ... ταῖς σάλπιγξιν: the dative of the instrument, \"with the trumpets\"."
+- word: "1macc.9.14#11"
+  before: "[were]"
+  why: "ὅτι Βακχίδης καὶ τὸ στερέωμα τῆς παρεμβολῆς ἐν τοῖς δεξιοῖς: a verbless ὅτι clause whose subject is joined by καί; \"saw that Bakchides and the firmament ... in the right\" does not read."
+- word: "1macc.9.15#9"
+  subject: "he/she/it"
+  why: "ἐδίωκεν ὀπίσω αὐτῶν: the pursuer is not τὸ δεξιὸν κέρας, crushed in the clause before; without a pronoun the horn would pursue."
+- word: "1macc.9.15#14"
+  helper: ""
+  why: "ἕως Ἀζώτου ὄρους: ὄρους is in apposition to the name, \"until Azotos mountain\", not \"Azotos of mountain\"."
+- word: "1macc.9.20#9"
+  tag: "N-NSM"
+  why: "ἐκόψαντο αὐτὸν πᾶς Ἰσραήλ: πᾶς Ἰσραήλ is the subject (πᾶς nominative), \"all Israel bewailed him\"; the rules left the caseless name after the object pronoun."
+- word: "1macc.9.22#20"
+  subject: ""
+  why: "τὰ περισσὰ ... οὐ κατεγράφη: the subject is τὰ περισσά, stated before the genitives; no pronoun, \"the surplus ... was not written down\"."
+- word: "1macc.9.22#23"
+  subject: "they"
+  why: "πολλὰ γὰρ ἦν σφόδρα: a neuter plural subject with a singular verb, of the deeds, \"they were\", not \"he/she/it was\"; the predicate πολλά stays first (rule fault: a neuter plural predicate adjective before a singular εἰμί with no stated subject)."
+- word: "1macc.9.22#21"
+  tag: "A-NPN"
+  why: "πολλὰ γὰρ ἦν σφόδρα: πολλά is the neuter plural predicate of the deeds, nominative, \"for they were many\"; read accusative it left \"he/she/it was many\"."
+- word: "1macc.9.27#8"
+  sense: which
+  why: "θλίψις μεγάλη ..., ἥτις οὐκ ἐγένετο: ἥτις is the affliction, a thing, \"which\"; the name Israel nearer gave \"who\"."
+- word: "1macc.9.35#10"
+  sense: exhort
+  why: "παρεκάλεσεν τοὺς Ναβαταίους ... παραθέσθαι: παρακαλέω with an infinitive, to urge someone to do something, \"exhorted\", not \"comforted\"."
+- word: "1macc.9.35#14"
+  english: "his/its"
+  why: "φίλους αὐτοῦ: the friends of the one who sent, a person; the nearest noun ὄχλου gave \"its\". Open form."
+- word: "1macc.9.36#9"
+  sense: seize
+  why: "συνέλαβον Ἰωάννην: to seize a man, \"seized\", not \"conceived\"."
+- word: "1macc.9.37#7"
+  helper: "to"
+  why: "ἀπήγγειλαν Ἰωναθὰν καὶ Σίμωνι: the caseless name is joined by καί to the dative Σίμωνι, those told, \"reported to Ionathan and to Simon\"."
+- word: "1macc.9.40#2"
+  sense: get-up
+  why: "ἐξανέστησαν ἐπ’ αὐτοὺς ἀπὸ τοῦ ἐνέδρου: intransitive, they rose from the ambush, \"got up\"; \"raised up upon them\" wants an object the Greek does not have."
+- word: "1macc.9.45#15"
+  after: "[is]"
+  why: "τὸ δὲ ὕδωρ τοῦ Ἰορδάνου ἔνθεν καὶ ἔνθεν: verbless, \"but the water of Iordanes [is] from this side and from this side\"."
+- word: "1macc.9.47#15"
+  subject: "he/she/it"
+  why: "ἐξέκλινεν ἀπ’ αὐτοῦ: the one who turned aside from Ionathan's blow is not Ionathan, who stretched out his hand; the pronoun keeps the clause from continuing his subject."
+- word: "1macc.9.52#16"
+  tag: "N-APF"
+  why: "ἔθεντο ἐν αὐταῖς δυνάμεις καὶ παραθέσεις: δυνάμεις is the object beside παραθέσεις, \"put powers ... in them\"; read nominative, it made the powers the ones putting."
+- word: "1macc.9.55#18"
+  subject: "he/she/it"
+  why: "ἀπεφράγη τὸ στόμα αὐτοῦ, καὶ παρελύθη: the one undone is Alkimos, not his mouth; without a pronoun the mouth would be undone."
+- word: "1macc.9.59#3"
+  sense: consult
+  why: "συνεβουλεύσαντο αὐτῷ: the middle, to take counsel with someone, \"consulted with him\"."
+- word: "1macc.9.60#21"
+  sense: seize
+  why: "ὅπως συλλάβωσιν τὸν Ἰωναθάν: to seize a man, \"seize\", not \"conceive\"."
+- word: "1macc.9.61#2"
+  sense: seize
+  why: "συνέλαβον ... εἰς πεντήκοντα ἄνδρας: to seize men, \"seized\", not \"conceived\"."
+- word: "1macc.9.65#2"
+  sense: leave-over
+  why: "ἀπέλειπεν Ἰωναθὰν Σίμωνα ... ἐν τῇ πόλει: to leave someone behind, \"was leaving over\", not \"falling short\"."
+- word: "1macc.9.65#18"
+  helper: "with"
+  why: "ἦλθεν ἀριθμῷ: a dative of accompaniment, came with a number [of men], \"with number\"."
+- word: "1macc.9.66#3"
+  tag: "N-ASM"
+  why: "ἐπάταξεν Ὀδομηρὰ καὶ τοὺς ἀδελφοὺς αὐτοῦ: Odomera is the object, joined by καί to the accusative τοὺς ἀδελφούς; read as subject, Odomera struck his own brothers."
+- word: "1macc.9.68#3"
+  sense: against
+  why: "ἐπολέμησαν πρὸς τὸν Βακχίδην: πρός with a verb of fighting is the side fought, \"battled against Bakchides\"."
+- word: "1macc.9.69#27"
+  english: "his/its"
+  why: "εἰς τὴν γῆν αὐτοῦ: the land of the one who planned, a person; the nearest noun χώραν gave \"its\". Open form."
+- word: "1macc.9.70#10"
+  sense: put-together
+  why: "συνθέσθαι πρὸς αὐτὸν εἰρήνην: to arrange peace with him, \"put together\", not \"plot\" (as 3kgdms συνέθετο)."
+- word: "1macc.9.72#8"
+  sense: unrendered
+  english: ""
+  why: "τὸ πρότερον, the adverbial accusative \"formerly\" (as 2esd.23.5#9)."
+- word: "1macc.9.72#9"
+  tag: "ADV"
+  english: "formerly"
+  why: "τὸ πρότερον as an adverb, \"formerly\" (as 2esd.23.5#10); read as an adjective it became the subject, \"the former captured\"."
+# 1 Maccabees 6
+- word: "1macc.6.1#8"
+  tag: "N-APF"
+  why: "τὰς ἐπάνω χώρας: χώρας is the accusative plural with τάς, the object of διεπορεύετο, not a genitive singular."
+- word: "1macc.6.1#20"
+  helper: "in"
+  why: "ἔνδοξος πλούτῳ: a dative of respect, glorious in wealth, not \"to wealth\"."
+- word: "1macc.6.1#21"
+  helper: "in"
+  why: "ἀργυρίῳ, a dative of respect after ἔνδοξος like πλούτῳ: in silver."
+- word: "1macc.6.1#23"
+  helper: "in"
+  why: "χρυσίῳ, a dative of respect after ἔνδοξος like πλούτῳ: in gold."
+- word: "1macc.6.2#3"
+  sense: sacred-place
+  why: "τὸ ἱερόν: the noun, the sacred place (the temple of the city), as elsewhere in 1-4 Maccabees."
+- word: "1macc.6.2#6"
+  after: "[is]"
+  why: "καὶ τὸ ἱερὸν τὸ ἐν αὐτῇ πλούσιον σφόδρα: a verbless clause inside the ὅτι clause of 6:1; it does not read without the linking verb."
+- word: "1macc.6.2#10"
+  after: "[are]"
+  why: "καὶ ἐκεῖ καλύμματα χρυσᾶ ...: a verbless clause, \"there [are] golden covers\"; it does not read without the linking verb."
+- word: "1macc.6.2#27"
+  sense: macedonian
+  why: "ὁ Μακεδών after ὁ βασιλεύς: the gentilic, Alexandros the Makedon, not the place."
+- word: "1macc.6.6#4"
+  helper: "with"
+  why: "δυνάμει ἰσχυρᾷ after ἐπορεύθη: the dative of accompaniment, went with strong power."
+- word: "1macc.6.7#20"
+  helper: "with"
+  why: "ἐκύκλωσαν τείχεσιν ὑψηλοῖς: the dative of means, encircled with high walls."
+- word: "1macc.6.9#13"
+  subject: "he/she/it"
+  why: "καὶ ἐλογίσατο after ἀνεκαινίσθη ... λύπη μεγάλη: without a pronoun the sorrow would be the one reckoning; the subject is not stated, so the open pronoun."
+- word: "1macc.6.11#8"
+  tag: "V-2AAI-1S"
+  why: "ἦλθον in the king's speech to his heart (εἶπα, νῦν εἰμι, ἤμην): first singular, \"did I come\"."
+- word: "1macc.6.12#11"
+  tag: "V-2AAI-1S"
+  why: "ἔλαβον between ἐποίησα and ἐξαπέστειλα in the king's speech: first singular, \"I took\"."
+- word: "1macc.6.13#3"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν τούτων: the preposition, \"for sake of these\", not the noun \"grace\"."
+- word: "1macc.6.13#13"
+  helper: "with"
+  why: "ἀπόλλυμαι λύπῃ μεγάλῃ: the dative of means or cause, \"perish with great sorrow\"."
+- word: "1macc.6.21#11"
+  sense: certain
+  after: "[ones]"
+  why: "τινὲς τῶν ἀσεβῶν: the plural, \"certain [ones] of\", with the plural ἐκολλήθησαν; the singular \"one\" was a wrong number."
+- word: "1macc.6.22#14"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-2S"
+  why: "καὶ ἐκδικήσεις τοὺς ἀδελφοὺς ἡμῶν: the future verb joined to ποιήσεις, \"will you avenge\", not the noun."
+- word: "1macc.6.24#6"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν τούτου: the preposition, \"for sake of this\", not the noun \"grace\"."
+- word: "1macc.6.24#16"
+  subject: ""
+  why: "ὅσοι εὑρίσκοντο ... ἐθανατοῦντο: ὅσοι is the subject of ἐθανατοῦντο; no second pronoun."
+- word: "1macc.6.25#9"
+  sense: also
+  why: "ἀλλὰ καί after οὐκ ... μόνον: \"but also\"."
+- word: "1macc.6.27#4"
+  tag: "V-2AMS-2S"
+  why: "ἐὰν μὴ προκαταλάβῃ αὐτούς ..., καὶ οὐ δυνήσει: the second singular middle, addressed to the king like δυνήσει, \"you do not overtake\"."
+- word: "1macc.6.28#11"
+  tag: "N-APM"
+  why: "πάντας τοὺς φίλους αὐτοῦ: the noun, his friends, as in 6:10; read as an adjective it gave \"the friend of him\"."
+- word: "1macc.6.34#10"
+  sense: present
+  why: "τοῦ παραστῆσαι αὐτούς: the first aorist, transitive, to present the elephants for the war."
+- word: "1macc.6.35#9"
+  sense: present
+  why: "παρέστησαν ἐφ’ ἑκάστῳ ἐλέφαντι χιλίους ἄνδρας: the first aorist, transitive, with χιλίους ἄνδρας its object."
+- verse: "1macc.6.36"
+  why: "οὗτοι πρὸ καιροῦ, οὗ ἂν ᾖ τὸ θηρίον, ἦσαν: οὗτοι is the subject of ἦσαν across the clause between; the rules supplied \"[are]\" after οὗτοι and gave ἦσαν its own \"they\". The first οὗ is the adverb \"where\", as the second. Rule fault: a verb at the end of its sentence, past a relative or adverbial clause, is not seen as the subject's verb."
+  literal:
+    - ["These", 1]
+    - ["before", 2]
+    - ["season,", 3]
+    - ["where", [4, where, "οὗ"]]
+    - ["ever", 5]
+    - ["the beast", 7, 8]
+    - ["be,", 6]
+    - ["were;", 9]
+    - ["and", 10]
+    - ["where", [11, where, "οὗ"]]
+    - ["ever", 12]
+    - ["he/she/it was going,", 13]
+    - ["they were going", 14]
+    - ["together,", 15]
+    - ["they were not withdrawing", 16, [17, withdraw, "ἀφίστημι"]]
+    - ["upon", 18]
+    - ["it.", 19]
+- word: "1macc.6.37#2"
+  after: "[were]"
+  why: "καὶ πύργοι ξύλινοι ἐπ’ αὐτούς: a verbless clause; it does not read without the linking verb."
+- word: "1macc.6.37#14"
+  helper: "with"
+  why: "ἐζωσμένοι ἐπ’ αὐτοὺς μηχαναῖς: the dative of means, girded with engines."
+- word: "1macc.6.38#4"
+  tag: "N-ASF"
+  why: "τὴν ἐπίλοιπον ἵππον: the feminine, the cavalry, with τήν; read as masculine the article disagreed."
+- word: "1macc.6.40#14"
+  sense: certain
+  after: "[ones]"
+  why: "καί τινες ἐπὶ τὰ ταπεινά: the plural, \"certain [ones]\"."
+- word: "1macc.6.43#9"
+  sense: armor
+  why: "τεθωρακισμένον θώραξιν βασιλικοῖς: θώραξ \"breastplate\" stands beside it, so θωρακίζω's sense \"armor\"."
+- word: "1macc.6.43#10"
+  helper: "with"
+  why: "θώραξιν βασιλικοῖς: the dative of means, armored with kingly breastplates."
+- word: "1macc.6.43#13"
+  subject: "he/she/it"
+  why: "καὶ ἦν ὑπεράγον: the subject is the beast (ἕν, ὑπεράγον neuter), not Eleazar; without a pronoun Eleazar would be surpassing."
+- word: "1macc.6.43#19"
+  subject: "he/she/it"
+  why: "καὶ ὤφθη ὅτι: Eleazar is not the one who appeared; the subject is not stated, so the open pronoun."
+- word: "1macc.6.43#22"
+  english: "him/it"
+  why: "ἐν αὐτῷ: the beast (neuter ἕν) in which the king is; αὐτῷ may be masculine or neuter, so the open form."
+- word: "1macc.6.45#4"
+  helper: "with"
+  why: "ἐπέδραμεν αὐτῷ θράσει: the dative of manner, with audacity."
+- word: "1macc.6.45#6"
+  sense: midst
+  why: "εἰς μέσον τῆς φάλαγγος: into the midst of the phalanx, not \"between\"."
+- word: "1macc.6.45#17"
+  english: "him/it"
+  why: "ἐσχίζοντο ἀπ’ αὐτοῦ: Eleazar, who is running in; αὐτοῦ may be masculine or neuter, so the open form, not \"it\"."
+- word: "1macc.6.51#17"
+  english: "stone-casters"
+  why: "λιθοβόλα: the neuter plural, engines, like πυροβόλα before it."
+- word: "1macc.6.54#19"
+  english: "his/its"
+  why: "ἕκαστος εἰς τὸν τόπον αὐτοῦ: each man to his place; the rules gave \"its\" from τόπον."
+- word: "1macc.6.56#1"
+  subject: ""
+  why: "ὅτι Φίλιππος, ὃν ..., ἀπέστρεψεν: Φίλιππος in 6:55 is the subject of ἀπέστρεψεν; no second pronoun."
+- word: "1macc.6.57#26"
+  after: "[is]"
+  why: "καὶ ἡ τροφὴ ἡμῖν ὀλίγη: a verbless clause, \"the nourishment to us [is] little\"."
+- word: "1macc.6.57#33"
+  subject: ""
+  why: "ὁ τόπος, οὗ παρεμβάλλομεν, ἐστὶν ὀχυρός: ὁ τόπος is the subject; no second pronoun (the rules gave \"he is fortified\")."
+- word: "1macc.6.59#12"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν γὰρ τῶν νομίμων αὐτῶν: the preposition, \"for sake of\", not the noun \"grace\"."
+- word: "1macc.6.60#12"
+  subject: "he/she/it"
+  why: "καὶ ἀπέστειλεν after ἤρεσεν ὁ λόγος: the word did not send; the subject is not stated, so the open pronoun."
+- verse: "1macc.6.23"
+  why: "πορεύεσθαι τοῖς ὑπ’ αὐτοῦ λεγομένοις: the article goes with the participle λεγομένοις, the phrase ὑπ’ αὐτοῦ between them is its agent: \"to the [things] being said by him\". The rules gave \"to the [ones] by him to being said\". Rule fault: article + prepositional phrase + a participle with no noun."
+  literal:
+    - ["We", 1]
+    - ["are pleased", 2]
+    - ["to slave", 3]
+    - ["for your", 6]
+    - ["father,", [4, absorbed], 5]
+    - ["and", 7]
+    - ["to go", 8]
+    - ["to the [things]", 9]
+    - ["being said", 12]
+    - ["by", [10, by]]
+    - ["him,", 11]
+    - ["and", 13]
+    - ["to follow closely", [14, follow-closely, "κατακολουθέω"]]
+    - ["to his", 17]
+    - ["ordinances;", [15, absorbed], [16, ordinance, "πρόσταγμα"]]
+- verse: "1macc.6.41"
+  why: "πάντες οἱ ἀκούοντες φωνῆς ... καὶ ὁδοιπορίας ... καὶ συνκρουσμοὺς τῶν ὅπλων: the third object of ἀκούοντες, in the accusative, belongs to the subject phrase; the rules moved the subject before ἐσαλεύοντο without it, leaving \"were being shaken and clangors of the weapons\". Rule fault: a participle subject's objects joined by καί in another case."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the [ones] hearing", 4, 5]
+    - ["voice", 6]
+    - ["of their", 8]
+    - ["multitude", 7]
+    - ["and", 9]
+    - ["wayfaring", 10]
+    - ["of the multitude", 11, 12]
+    - ["and", 13]
+    - ["clangors", [14, clangor, "συγκρουσμός"]]
+    - ["of the weapons", 15, 16]
+    - ["were being shaken;", [2, shake, "σαλεύω"]]
+    - ["for", 18]
+    - ["the encampment", 19, [20, encampment, "παρεμβολή"]]
+    - ["was", 17]
+    - ["great", 21]
+    - ["exceedingly", 22]
+    - ["and", 23]
+    - ["strong.", 24]
+- verse: "1macc.6.55"
+  why: "ὃν κατέστησεν ὁ βασιλεὺς Ἀντίοχος ἔτι ζῶντος αὐτοῦ: the genitive absolute \"he further living\" comes after the verb; the rules put its pronoun before κατέστησεν as if its subject (\"the king Antiochos he installed further living\"). Rule fault: a genitive absolute with its pronoun after the participle, following a stated subject."
+  literal:
+    - ["And", 1]
+    - ["Lysias", 3]
+    - ["heard", 2]
+    - ["that", 4]
+    - ["Philippos,", 5]
+    - ["whom", 6]
+    - ["the king", 8, 9]
+    - ["Antiochos", [10, name, "Ἀντίοχος"]]
+    - ["installed,", 7]
+    - ["he", 13]
+    - ["further", 11]
+    - ["living,", 12]
+    - ["to rear", [14, rear, "ἐκτρέφω"]]
+    - ["Antiochos", [15, name, "Ἀντίοχος"]]
+    - ["his", 18]
+    - ["son", [16, absorbed], 17]
+    - ["into", 19]
+    - ["his", 22]
+    - ["reigning,", [20, infinitive], 21]
+- word: "1macc.9.29#24"
+  helper: "to"
+  why: "ἐν τοῖς ἐχθραίνουσιν τοῦ ἔθνους ἡμῶν: the genitive of those the hostility is against, \"hostile to our nation\", not \"of\"."
+- verse: "1macc.11.2"
+  why: "διὰ τὸ πενθερὸν αὐτοῦ εἶναι: the infinitive has no subject of its own, πενθερὸν αὐτοῦ is its predicate, \"because of being his father-in-law\"; the rules took αὐτοῦ as the subject's possessive and gave \"his's father-in-law being\". Rule fault: an articular εἶναι with only a predicate and its possessive."
+  literal:
+    - ["And", 1]
+    - ["he/she/it went forth", 2]
+    - ["into", 3]
+    - ["Syria", 4]
+    - ["with peaceable", [6, peaceable, "εἰρηνικός"]]
+    - ["words,", 5]
+    - ["and", 7]
+    - ["the [ones] from", 10, 11]
+    - ["the cities", 12, 13]
+    - ["were opening", [8, open, "ἀνοίγω"]]
+    - ["to him/it,", 9]
+    - ["and", 14]
+    - ["were meeting with", [15, meet-with, "συναντάω"]]
+    - ["him/it,", 16]
+    - ["because", [17, because]]
+    - ["commandment", 18]
+    - ["was", 19]
+    - ["of Alexandros", 20]
+    - ["the king", 21, 22]
+    - ["to meet with", [23, meet-with, "συναντάω"]]
+    - ["him", 24]
+    - ["because of", [25, because-of]]
+    - ["being", [26, infinitive], 29]
+    - ["his", 28]
+    - ["father-in-law.", [27, father-in-law, "πενθερός"]]
+- verse: "1macc.11.11"
+  why: "χάριν τοῦ ἐπιθυμῆσαι αὐτὸν τῆς βασιλείας αὐτοῦ: after the preposition χάριν the articular infinitive is a gerund, αὐτόν its subject and τῆς βασιλείας its genitive object, \"for sake of his desiring his/its kingdom\"; the rules took αὐτόν as the object (\"desiring him of his/its kingdom\"). Rule fault: χάριν is not among the prepositions that make a gerund."
+  literal:
+    - ["And", 1]
+    - ["he/she/it blamed", [2, blame, "ψογίζω"]]
+    - ["him", 3]
+    - ["for sake of", [4, for-sake-of, "χάριν"]]
+    - ["his", 7]
+    - ["desiring", [5, infinitive], 6]
+    - ["his/its", 10]
+    - ["kingdom.", [8, absorbed], 9]
+- verse: "1macc.11.22"
+  why: "τοῦ ἀπαντῆσαι αὐτὸν αὐτῷ συνμίσγειν: αὐτόν (Ionathan) is the infinitive's subject and αὐτῷ its object, \"him to meet him\"; τὴν ταχίστην is the adverbial accusative \"the quickest [way]\", which the rules made an adjective of Πτολεμαίδα (\"into most quick Ptolemais\")."
+  literal:
+    - ["And", 1]
+    - ["having heard", 2]
+    - ["he became angry;", 3]
+    - ["but", 5]
+    - ["as", 4]
+    - ["he/she/it heard,", 6]
+    - ["straightway", 7]
+    - ["having broken camp", [8, break-camp, "ἀναζεύγνυμι"]]
+    - ["he came", 9]
+    - ["into", 10]
+    - ["Ptolemais,", 11]
+    - ["and", 12]
+    - ["wrote", 13]
+    - ["to Ionathan", [14, name, "Ἰωναθάν"]]
+    - ["not", [15, infinitive], 16]
+    - ["to sit about", [17, sit-about, "περικάθημαι"]]
+    - ["and", 18]
+    - ["him", 21]
+    - ["to meet", [19, infinitive], 20]
+    - ["him", 22]
+    - ["to join", [23, join, "συμμίσγω"]]
+    - ["into", 24]
+    - ["Ptolemais", 25]
+    - ["the quickest", 26, [27, quick, "ταχύς"]]
+    - ["[way]."]
+- verse: "1macc.11.33"
+  why: "φίλοις ἡμῶν καὶ συντηροῦσι τὰ πρὸς ἡμᾶς δίκαια: συντηροῦσι is a dative participle beside φίλοις, \"keeping safe\" (the rules: \"they keep safe\", a wrong person), and τὰ ... δίκαια an article and its adjective around a phrase, \"the righteous [things] to us\"; χάριν before its genitive is the preposition \"for sake of\"."
+  literal:
+    - ["To the nation", 1, 2]
+    - ["of the Ioudaioi,", 3, 4]
+    - ["our", 6]
+    - ["friends", 5]
+    - ["and", 7]
+    - ["keeping safe", [8, keep-safe, "συντηρέω"]]
+    - ["the righteous [things]", 9, 12]
+    - ["to", [10, to]]
+    - ["us,", 11]
+    - ["we judged", [13, judge, "κρίνω"]]
+    - ["to do good to,", 14]
+    - ["for sake of", [15, for-sake-of, "χάριν"]]
+    - ["the benevolence", 16, 18]
+    - ["of themselves", 17]
+    - ["to", [19, to]]
+    - ["us.", 20]
+- verse: "1macc.11.35"
+  why: "τῶν ἀνηκόντων ἡμῖν after τῶν τελῶν and τοὺς ἀνήκοντας ἡμῖν στεφάνους: attributive participles of their nouns, \"the levies pertaining to us\", \"the crowns pertaining to us\"; the rules gave \"the [ones] pertaining to us crowns\", the article cut off from its noun (a known fault)."
+  literal:
+    - ["And", 1]
+    - ["the others", 2, 3]
+    - ["pertaining", [4, attributive], 5]
+    - ["to us", 6]
+    - ["from", 7]
+    - ["the now,", 8, 9]
+    - ["of the tenths", 10, [11, tenth, "δέκατος"]]
+    - ["and", 12]
+    - ["of the levies", 13, [14, levy, "τέλος"]]
+    - ["pertaining", [15, attributive], [16, pertain, "ἀνήκω"]]
+    - ["to us,", 17]
+    - ["and", 18]
+    - ["the lakes", 19, [22, lake, "λίμνη"]]
+    - ["of the salt,", 20, [21, salt, "ἅλς"]]
+    - ["and", 23]
+    - ["the crowns", 24, 27]
+    - ["pertaining", [25, pertain, "ἀνήκω"]]
+    - ["to us,", 26]
+    - ["all", 28]
+    - ["we will furnish", [29, furnish, "ἐπαρκέω"]]
+    - ["to them.", 30]
+- verse: "1macc.11.54"
+  why: "ἀπέστρεψεν Τρύφων καὶ Ἀντίοχος μετ’ αὐτοῦ: Tryphon is the verb's subject and Ἀντίοχος μετ’ αὐτοῦ a phrase of its own, Antiochos with Tryphon; the rules moved both names before the verb (\"Tryphon and Antiochos turned back with him\"), which sends both back with someone else."
+  literal:
+    - ["But", 2]
+    - ["after", [1, after]]
+    - ["these", 3]
+    - ["Tryphon", [5, name, "Τρύφων"]]
+    - ["turned back,", 4]
+    - ["and", 6]
+    - ["Antiochos", [7, name, "Ἀντίοχος"]]
+    - ["with", 8]
+    - ["him,", 9]
+    - ["younger", [11, young, "νέος"]]
+    - ["lad;", 10]
+    - ["and", 12]
+    - ["he/she/it reigned,", 13]
+    - ["and", 14]
+    - ["laid on", [15, lay-on, "ἐπιτίθημι"]]
+    - ["diadem.", [16, diadem, "διάδημα"]]
+- verse: "1macc.11.66"
+  why: "ἠξίωσαν αὐτὸν τοῦ δεξιὰς λαβεῖν: the article τοῦ governs λαβεῖν past its object δεξιάς, \"to take right [hands]\" (an article-disagrees error; rule fault: τοῦ + object + infinitive after a verb)."
+  literal:
+    - ["And", 1]
+    - ["they deemed", [2, deem-worthy, "ἀξιόω"]]
+    - ["him", 3]
+    - ["worthy", {cont: 2}]
+    - ["to take", [4, infinitive], 6]
+    - ["right", 5]
+    - ["[hands],"]
+    - ["and", 7]
+    - ["he/she/it gave", 8]
+    - ["to them;", 9]
+    - ["and", 10]
+    - ["he/she/it cast", 11]
+    - ["them", 12]
+    - ["out", {cont: 11}]
+    - ["from there", 13]
+    - ["and", 14]
+    - ["overtook", [15, overtake, "καταλαμβάνω"]]
+    - ["the city,", 16, 17]
+    - ["and", 18]
+    - ["put", 19]
+    - ["upon", 20]
+    - ["it", 21]
+    - ["garrison.", [22, garrison, "φρουρά"]]
+- word: "1macc.11.38#29"
+  sense: strange
+  why: "τῶν ξένων δυνάμεων: the adjective with its noun, foreign forces, \"strange\", not the person noun \"guest\"."
+- word: "1macc.11.69#16"
+  lemma: "Ἰωνάθας"
+  tag: "N-GSM"
+  why: "οἱ παρὰ Ἰωνάθου: the genitive of the declined Ἰωνάθας, as Ἰωνάθᾳ in 11:57 (Ionathas), not 1 Esdras' Ἰώναθος."
+# 1 Maccabees 14
+- verse: "1macc.14.2"
+  why: "Ἀρσάκης ὁ βασιλεὺς Περσίδος καὶ Μηδίας is one subject after ἤκουσεν; the rules moved \"Arsakes the king of Persis and\" and left \"of Media\" after the verb. Rule fault: a subject whose genitives are joined by καί. συλλαβεῖν αὐτὸν ζῶντα: seize, not conceive."
+  literal:
+    - ["And", 1]
+    - ["Arsakes", [3, name, "Ἀρσάκης"]]
+    - ["the king", 4, 5]
+    - ["of Persis", [6, name, "Περσίς"]]
+    - ["and", 7]
+    - ["of Media", [8, name, "Μηδία"]]
+    - ["heard", 2]
+    - ["that", 9]
+    - ["Demetrios", 11]
+    - ["came", 10]
+    - ["into", 12]
+    - ["his", 15]
+    - ["borders,", [13, absorbed], 14]
+    - ["and", 16]
+    - ["sent", 17]
+    - ["one", 18]
+    - ["of his", 21]
+    - ["rulers", [19, absorbed], 20]
+    - ["to seize", [22, seize]]
+    - ["him", 23]
+    - ["living.", 24]
+- word: "1macc.14.3#9"
+  sense: seize
+  why: "συνέλαβεν αὐτόν of the ruler taking Demetrios captive: seize, not conceive."
+- word: "1macc.14.4#10"
+  subject: "he/she/it"
+  why: "καὶ ἐζήτησεν ἀγαθά after ἡσύχασεν ἡ γῆ: the land does not seek good for its nation; the open pronoun keeps the seeker apart from the thing."
+- verse: "1macc.14.13"
+  why: "ἐξέλειπεν πολεμῶν αὐτούς: the anarthrous participle is the subject, \"[one] battling them failed\"; the rules took it as a gender cue, \"he failed battling them\", which says someone stopped fighting. Rule fault: an anarthrous participle subject after an active verb."
+  literal:
+    - ["and", 1]
+    - ["[one] battling", [3, battle, "πολεμέω"]]
+    - ["them", 4]
+    - ["upon", 5]
+    - ["the earth", 6, 7]
+    - ["failed,", [2, fail, "ἐκλείπω"]]
+    - ["and", 8]
+    - ["their", 11]
+    - ["kings", [9, absorbed], 10]
+    - ["were crushed", [12, crush, "συντρίβω"]]
+    - ["in", 13]
+    - ["those", 16]
+    - ["days.", [14, absorbed], 15]
+- word: "1macc.14.15#2"
+  after: "[things]"
+  why: "τὰ ἅγια: the neuter plural adjective with no noun, \"the holy\" does not read."
+- word: "1macc.14.15#9"
+  after: "[things]"
+  why: "τῶν ἁγίων: the neuter plural adjective with no noun, \"of the holy\" does not read."
+- word: "1macc.14.18#5"
+  helper: "on"
+  why: "ἔγραψαν ... δέλτοις χαλκαῖς: the dative of what the letter was written on, not a recipient."
+- verse: "1macc.14.20"
+  why: "οἱ Σπαρτιᾶται Σπαρτιατῶν ἄρχοντες: the rulers are in apposition to the article's noun, with their genitive before them; the rules kept \"the Spartiatai of Spartiatai rulers\", which makes the Spartiatai belong to the rulers. Rule fault: a genitive before its noun in a nominative apposition."
+  literal:
+    - ["And", 1]
+    - ["this", 2]
+    - ["copy", [3, absorbed], [4, copy, "ἀντίγραφον"]]
+    - ["of the epistles", 5, 6]
+    - ["which", 7]
+    - ["the Spartiatai", 9, [10, name, "Σπαρτιάτης"]]
+    - ["rulers", 12]
+    - ["of Spartiatai", [11, name, "Σπαρτιάτης"]]
+    - ["and", 13]
+    - ["the city", 14, 15]
+    - ["sent", 8]
+    - ["to Simon", 16]
+    - ["great", 18]
+    - ["priest", 17]
+    - ["and", 19]
+    - ["to the elders", 20, [21, elder]]
+    - ["and", 22]
+    - ["to the priests", 23, [24, priest, "ἱερεύς"]]
+    - ["and", 25]
+    - ["to the remaining", 26, [27, remaining, "λοιπός"]]
+    - ["clan", 28]
+    - ["of the Ioudaioi", 29, 30]
+    - ["to brothers", 31]
+    - ["to rejoice.", 32]
+- word: "1macc.14.21#21"
+  sense: approach
+  why: "ηὐφράνθημεν ἐπὶ τῇ ἐφόδῳ αὐτῶν: the coming of friendly envoys, no attack."
+- verse: "1macc.14.23"
+  why: "ἤρεσεν is impersonal, \"it pleased\", its subject the infinitives. ἐν τοῖς ἀποδεδιγμένοις τῷ δήμῳ βιβλίοις: the article's noun stands after its participle and dative, \"the scrolls designated to the clan\"; the rules gave \"the [ones] designated to the clan to scrolls\". τοῦ μνημόσυνον ἔχειν τὸν δῆμον: the article governs ἔχειν past its object, a purpose, with τὸν δῆμον its subject; the rules gave \"of the memorial to have\" and an article out of agreement. Rule faults: article + participle + dative + noun; τοῦ + object + infinitive with no preposition."
+  literal:
+    - ["and", 1]
+    - ["it pleased", 2]
+    - ["the clan", 3, 4]
+    - ["to take on", [5, take-on, "ἐπιδέχομαι"]]
+    - ["the men", 6, 7]
+    - ["gloriously,", [8, gloriously, "ἐνδόξως"]]
+    - ["and", 9]
+    - ["to put", [10, infinitive], [11, put, "τίθημι"]]
+    - ["the copy", 12, [13, copy, "ἀντίγραφον"]]
+    - ["of their", 16]
+    - ["words", [14, absorbed], 15]
+    - ["in", 17]
+    - ["the", 18]
+    - ["scrolls", 22]
+    - ["designated", [19, designate, "ἀποδείκνυμι"]]
+    - ["to the clan,", 20, 21]
+    - ["the clan", 26, 27]
+    - ["of the Spartiatai", 28, [29, name, "Σπαρτιάτης"]]
+    - ["to have", [23, infinitive], 25]
+    - ["memorial;", 24]
+    - ["but", 31]
+    - ["the copy", 30, [32, copy, "ἀντίγραφον"]]
+    - ["of these", 33]
+    - ["they wrote", 34]
+    - ["to Simon", 35]
+    - ["the high priest.", 36, 37]
+- word: "1macc.14.24#10"
+  sense: shield
+  why: "ἀσπίδα χρυσῆν μεγάλην, weighed in mnai, sent to Rhome as a gift: a shield, not an asp."
+- word: "1macc.14.27#7"
+  helper: "on"
+  why: "Ὀκτωκαιδεκάτῃ Ἐλούλ: a date, the dative of time with a month's name, \"on\"."
+- word: "1macc.14.29#36"
+  after: "[things]"
+  why: "τὰ ἅγια αὐτῶν: the neuter plural adjective with no noun, \"their holy\" does not read."
+- word: "1macc.14.29#42"
+  helper: "with"
+  why: "δόξῃ μεγάλῃ ἐδόξασαν: the dative of manner, \"glorified with great glory\"."
+- word: "1macc.14.31#22"
+  after: "[things]"
+  why: "τὰ ἅγια αὐτῶν: the neuter plural adjective with no noun, \"their holy\" does not read."
+- word: "1macc.14.32#14"
+  after: "[things]"
+  why: "χρήματα πολλὰ τῶν ἑαυτοῦ: the article with a reflexive genitive and no noun, \"of the of himself\" does not read."
+- word: "1macc.14.33#16"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ἦν τὰ ὅπλα τῶν πολεμίων: the adverb \"where\" after a place, not a relative of ὅριον."
+- word: "1macc.14.33#22"
+  sense: unrendered
+  english: ""
+  why: "τὸ πρότερον, the adverbial accusative \"formerly\": the article is part of the adverb and has no English of its own."
+- word: "1macc.14.33#23"
+  tag: "ADV-C"
+  english: "formerly"
+  why: "τὸ πρότερον: adverbial, \"formerly\"; \"the former\" read as the predicate of ἦν."
+- word: "1macc.14.34#21"
+  sense: unrendered
+  english: ""
+  why: "τὸ πρότερον, the adverbial accusative \"formerly\": the article is part of the adverb and has no English of its own."
+- word: "1macc.14.34#22"
+  tag: "ADV-C"
+  english: "formerly"
+  why: "τὸ πρότερον: adverbial, \"formerly\", of the time the enemies dwelt there."
+- word: "1macc.14.35#44"
+  helper: "in"
+  why: "παντὶ τρόπῳ: the dative of manner, \"in every manner\", not a recipient."
+- word: "1macc.14.35#49"
+  english: "his/its"
+  why: "τὸν λαὸν αὐτοῦ: the nearest noun, τῷ ἔθνει, is not the people's owner; the open form."
+- word: "1macc.14.36#12"
+  sense: remove
+  why: "τοῦ ἐξαρθῆναι τὰ ἔθνη ἐκ τῆς χώρας αὐτῶν: the nations taken away out of the country, remove, not uplift."
+- word: "1macc.14.36#28"
+  english: "who"
+  why: "οἳ after τοὺς ἐν τῇ πόλει ... τοὺς ἐν Ἰερουσαλήμ: the masculine article stands for persons, who made the citadel; \"who\", not \"which\"."
+- word: "1macc.14.36#39"
+  after: "[things]"
+  why: "κύκλῳ τῶν ἁγίων: the neuter plural adjective with no noun, \"round about the holy\" does not read."
+- word: "1macc.14.37#20"
+  tag: "N-APN"
+  why: "ὕψωσεν τὰ τείχη Ἰερουσαλήμ: the walls are the object raised high, not the subject; the rules made the neuter plural the subject."
+- word: "1macc.14.39#10"
+  helper: "with"
+  why: "ἐδόξασεν αὐτὸν δόξῃ μεγάλῃ: the dative of manner, \"glorified him with great glory\"."
+- verse: "1macc.14.40"
+  why: "ἠκούσθη ὅτι ...: an impersonal passive whose subject is the ὅτι clause, \"it was heard\". προσαγορεύονται Ἰουδαῖοι ...: Ἰουδαῖοι is the subject and goes before its verb, φίλοι καὶ σύμμαχοι the predicate after it; the rules left Ἰουδαῖοι after the verb as a predicate and read φίλοι as the singular adjective \"friend\". Rule fault: a passive of naming with a gentilic subject and plural predicates."
+  literal:
+    - ["for", 2]
+    - ["it was heard", 1]
+    - ["that", 3]
+    - ["Ioudaioi", 5]
+    - ["are addressed", [4, address, "προσαγορεύω"]]
+    - ["by", [6, by]]
+    - ["Rhomaioi", 7]
+    - ["friends", [8, friend]]
+    - ["and", 9]
+    - ["allies", [10, ally, "σύμμαχος"]]
+    - ["and", 11]
+    - ["the brothers,", 12, 13]
+    - ["and", 14]
+    - ["that", 15]
+    - ["they met", 16]
+    - ["the ambassadors", 17, [18, ambassador, "πρεσβευτής"]]
+    - ["of Simon", 19]
+    - ["gloriously;", [20, gloriously, "ἐνδόξως"]]
+- verse: "1macc.14.41"
+  why: "τοῦ εἶναι αὐτῶν Σίμωνα ἡγούμενον: Σίμωνα is the infinitive's subject and αὐτῶν the genitive ἡγέομαι governs, \"Simon to be governing them\" (as 14:35 ἡγούμενον αὐτῶν); the rules made αὐτῶν Simon's possessive, \"their Simon\". Rule fault: a genitive pronoun before an infinitive's subject, governed by a participle after it."
+  literal:
+    - ["and", 1]
+    - ["that", 2]
+    - ["the Ioudaioi", 3, 4]
+    - ["and", 5]
+    - ["the priests", 6, 7]
+    - ["were pleased", 8]
+    - ["Simon", 12]
+    - ["to be", [9, infinitive], 10]
+    - ["governing", 13]
+    - ["them", 11]
+    - ["and", 14]
+    - ["high priest", 15]
+    - ["into", 16]
+    - ["the age,", 17, 18]
+    - ["until", 19]
+    - ["standing up", [20, infinitive], 21]
+    - ["faithful", 23]
+    - ["prophet;", 22]
+- word: "1macc.14.42#13"
+  after: "[things]"
+  why: "περὶ τῶν ἁγίων: the neuter plural adjective with no noun, \"concerning the holy\" does not read."
+- word: "1macc.14.43#7"
+  after: "[things]"
+  why: "περὶ τῶν ἁγίων: the neuter plural adjective with no noun, \"concerning the holy\" does not read."
+- verse: "1macc.14.44"
+  why: "τοῖς ὑπ’ αὐτοῦ ῥηθησομένοις: the article's participle stands after its prepositional phrase, \"the [things] about to be said by him\", the dative the object of ἀντειπεῖν; the rules gave \"to the [ones] by it to about to be said\", a second helper on the participle. αὐτοῦ here and in ἄνευ αὐτοῦ is Simon of the verses before, with only things nearest: the open form \"him/it\". Rule fault: article + prepositional phrase + participle."
+  literal:
+    - ["And", 1]
+    - ["it is not lawful", 2, 3]
+    - ["for anyone", [4, anyone]]
+    - ["of the people", 5, 6]
+    - ["and", 7]
+    - ["of the priests", 8, 9]
+    - ["to reject", 10]
+    - ["one", 11]
+    - ["of these", 12]
+    - ["and", 13]
+    - ["to speak against", 14]
+    - ["the [things]", 15]
+    - ["about to be said", [18, say, "λέγω"]]
+    - ["by", [16, by]]
+    - ["him/it,", 17]
+    - ["and", 19]
+    - ["to band together", [20, band-together, "ἐπισυστρέφω"]]
+    - ["conspiracy", 21]
+    - ["in", 22]
+    - ["the country", 23, 24]
+    - ["without", 25]
+    - ["him/it,", 26]
+    - ["and", 27]
+    - ["to throw around", [28, throw-around, "περιβάλλω"]]
+    - ["purple", 29]
+    - ["and", 30]
+    - ["to buckle on", [31, buckle-on, "ἐμπορπόω"]]
+    - ["golden", 33]
+    - ["buckle;", [32, buckle, "πόρπη"]]
+- word: "1macc.14.47#13"
+  tag: "N-GPM"
+  why: "τῶν Ἰουδαίων ... ἐθνάρχης: the people's name as a noun, \"of the Ioudaioi\", not the singular adjective."
+- word: "1macc.14.48#16"
+  after: "[things]"
+  why: "ἐν περιβόλῳ τῶν ἁγίων: the neuter plural adjective with no noun, \"of the holy\" does not read."
+- verse: "1macc.10.4"
+  why: "τοῦ εἰρήνην θεῖναι: the article goes with the infinitive, its object εἰρήνην between (\"to put peace\"); the rules joined τοῦ to εἰρήνην (\"of the peace\", an article-disagrees error). Rule fault: a bare τοῦ + infinitive after a verb with its object between article and infinitive. αὐτόν after the second θεῖναι is its subject, \"his putting\", as the rules had it."
+  literal:
+    - ["For", 2]
+    - ["he/she/it said,", 1]
+    - ["Let us anticipate", [3, anticipate, "προφθάνω"]]
+    - ["to put", [4, infinitive], 6]
+    - ["peace", 5]
+    - ["with", 7]
+    - ["them,", 8]
+    - ["before", 9, [10, prin-phrase]]
+    - ["his", 12]
+    - ["putting", 11]
+    - ["with", 13]
+    - ["Alexandros", 14]
+    - ["against", [15, against]]
+    - ["us.", 16]
+- verse: "1macc.10.12"
+  why: "οἱ ἀλλογενεῖς οἱ ὄντες ἐν τοῖς ὀχυρώμασιν οἷς ...: the subject of ἔφυγον is the whole phrase with its participle and relative clause; the rules moved only the participle and left \"the aliens being fled in the strongholds\". οἷς is attracted to ὀχυρώμασιν, strongholds, so \"which\", not \"whom\". Rule fault: a subject's articular participle with a prepositional phrase and a relative clause."
+  literal:
+    - ["And", 1]
+    - ["the aliens", 3, [4, alien, "ἀλλογενής"]]
+    - ["being", [5, attributive], 6]
+    - ["in", 7]
+    - ["the strongholds", 8, [9, stronghold, "ὀχύρωμα"]]
+    - ["which", 10]
+    - ["Bakchides", [12, unrendered], [13, name, "Βακχίδης"]]
+    - ["built", 11]
+    - ["fled.", 2]
+- verse: "1macc.10.14"
+  why: "τινες τῶν καταλειπόντων τὸν νόμον καὶ τὰ προστάγματα: the subject of ὑπελείφθησαν, plural \"certain [ones]\" (not \"one\"), with the participle's objects; the rules moved the subject before the verb but left the law and the ordinances after it (\"were left behind the law\"). Rule fault: an articular participle's objects left behind when its phrase moves as the subject."
+  literal:
+    - ["Except", 1]
+    - ["in", 2]
+    - ["Bethsoura", [3, name, "Βεθσουρά"]]
+    - ["certain [ones]", [5, certain]]
+    - ["of the [ones] leaving", 6, [7, leave, "καταλείπω"]]
+    - ["the law", 8, 9]
+    - ["and", 10]
+    - ["the ordinances", 11, [12, ordinance, "πρόσταγμα"]]
+    - ["were left behind;", [4, leave-behind, "ὑπολείπω"]]
+    - ["for", 14]
+    - ["asylum", [16, asylum, "φυγαδευτήριον"]]
+    - ["was", 13]
+    - ["to them.", 15]
+- verse: "1macc.10.23"
+  why: "τοῦ φιλίαν καταλαβέσθαι: the article goes with the infinitive, its object φιλίαν between (\"to overtake friendship\"); the rules joined τοῦ to φιλίαν and gave \"Alexandros of the has anticipated\" (an article-disagrees error). Rule fault as at 10:4."
+  literal:
+    - ["What", 1]
+    - ["[is]"]
+    - ["this", 2]
+    - ["we did,", [3, do]]
+    - ["that", 4]
+    - ["Alexandros", [7, unrendered], 8]
+    - ["has anticipated", [5, anticipate, "προφθάνω"]]
+    - ["us", 6]
+    - ["to overtake", [9, infinitive], 11]
+    - ["friendship", [10, friendship, "φιλία"]]
+    - ["to the Ioudaioi", 12, 13]
+    - ["into", 14]
+    - ["prop?", [15, prop, "στήριγμα"]]
+- verse: "1macc.10.26"
+  why: "τὰς πρὸς ἡμᾶς συνθήκας: article + prepositional phrase + the article's noun, \"the agreements to us\"; the rules gave \"the [ones] to us agreements\" (the rule for this order passes over a pronoun object). ἐνεμείνατε τῇ φιλίᾳ: the dative of what one stays in, \"persisted in our friendship\", not \"to\"."
+  literal:
+    - ["When", 1]
+    - ["you kept safe", [2, keep-safe, "συντηρέω"]]
+    - ["the agreements", 3, [6, agreement, "συνθήκη"]]
+    - ["to", [4, to]]
+    - ["us", 5]
+    - ["and", 7]
+    - ["you persisted", [8, persist, "ἐμμένω"]]
+    - ["in our", 11]
+    - ["friendship", [9, absorbed], 10]
+    - ["and", 12]
+    - ["you did not go across", 13, [14, go-across, "προσχωρέω"]]
+    - ["to our", 17]
+    - ["enemies,", [15, absorbed], [16, enemy, "ἐχθρός"]]
+    - ["we heard", 18]
+    - ["and", 19]
+    - ["we rejoiced.", 20]
+- verse: "1macc.10.30"
+  why: "τοῦ καρποῦ τοῦ ξυλίνου τοῦ ἐπιβάλλοντός μοι λαβεῖν: \"the wooden fruit\", the fruit of trees, its attributive adjective before it, and ἐπιβάλλοντος the intransitive \"falling to\" me by right, not \"casting\"; the rules gave \"of the fruit of the wooden of the [one] casting\". ἀφίημι is \"let go\", the remission (10:28). τοῦ λαβεῖν after ἀφίημι is what is let go, \"[from] taking\"; bare \"taking\" read as the king's own taking. ἀπὸ τῆς σήμερον ἡμέρας: ἡμέρας is the genitive singular with τῆς, \"day\", not \"days\"."
+  literal:
+    - ["and", 1]
+    - ["in place of", 2]
+    - ["the third", 3, 4]
+    - ["of the sowing,", 5, 6]
+    - ["and", 7]
+    - ["in place of", 8]
+    - ["the half", 9, 10]
+    - ["of the wooden", 11, [13, attributive], [14, wooden, "ξύλινος"]]
+    - ["fruit", 12]
+    - ["falling to me", [15, attributive], [16, fall-to, "ἐπιβάλλω"], 17]
+    - ["to take,", 18]
+    - ["I let go", [19, let-go]]
+    - ["from", 20]
+    - ["the today", 21, 22]
+    - ["and", 23]
+    - ["beyond,", 24]
+    - ["[from] taking", [25, infinitive], 26]
+    - ["from", 27]
+    - ["the land", 28, [29, land]]
+    - ["of Ioudas,", 30]
+    - ["and", 31]
+    - ["from", 32]
+    - ["the three", 33, 34]
+    - ["districts", [35, district, "νομός"]]
+    - ["being added", [36, attributive], [37, add, "προστίθημι"]]
+    - ["to her/it", 38]
+    - ["from", 39]
+    - ["Samaritis", [40, unrendered], [41, name, "Σαμαρῖτις"]]
+    - ["and", 42]
+    - ["Galilaia,", 43]
+    - ["from", 44]
+    - ["the today", 45, 46]
+    - ["day", 47]
+    - ["and", 48]
+    - ["into", 49]
+    - ["the entire", 50, 51]
+    - ["time.", 52]
+- verse: "1macc.10.37"
+  why: "τοῖς ὀχυρώμασιν τοῦ βασιλέως τοῖς μεγάλοις: the attributive adjective after the genitive is the strongholds', \"the great strongholds of the king\", not \"to the great\". καὶ οἱ ἐπ’ αὐτῶν καὶ οἱ ἄρχοντες ἐξ αὐτῶν ἔστωσαν: both members are the subject of ἔστωσαν, \"let the [ones] upon them and the rulers be out of them\"; the rules put \"let\" inside the second member. καθὰ καὶ: adverbial \"also\". Rule faults: an attributive after a genitive; \"let\" before a subject of two articular members."
+  literal:
+    - ["And", 1]
+    - ["he/she/it will be installed", [2, install, "καθίστημι"]]
+    - ["out of", 3]
+    - ["them", 4]
+    - ["in", 5]
+    - ["the great", 6, [10, attributive], 11]
+    - ["strongholds", [7, stronghold, "ὀχύρωμα"]]
+    - ["of the king,", 8, 9]
+    - ["and", 12]
+    - ["out of", 13]
+    - ["these", 14]
+    - ["he/she/it will be installed", [15, install, "καθίστημι"]]
+    - ["upon", 16]
+    - ["needs", [17, need, "χρεία"]]
+    - ["of the kingdom", 18, 19]
+    - ["of the [ones] being", 20, 21]
+    - ["into", 22]
+    - ["faith;", 23]
+    - ["and", 24]
+    - ["let", 33]
+    - ["the [ones] upon", 25, 26]
+    - ["them", 27]
+    - ["and", 28]
+    - ["the rulers", 29, 30]
+    - ["be", {cont: 33}]
+    - ["out of", 31]
+    - ["them,", 32]
+    - ["and", 34]
+    - ["let them go", [35, go, "πορεύομαι"]]
+    - ["to their", 38]
+    - ["laws,", [36, absorbed], [37, law, "νόμος"]]
+    - ["according as", 39]
+    - ["also", [40, also]]
+    - ["the king", 42, 43]
+    - ["ordered", 41]
+    - ["in", 44]
+    - ["land", [45, land]]
+    - ["of Ioudas.", 46]
+- verse: "1macc.10.63"
+  why: "τοῦ μηδένα ἐντυγχάνειν: the article goes with the infinitive, μηδένα its subject between (\"no one to appeal\"); the rules joined τοῦ to μηδένα (\"of the no one\", an article-disagrees error). εἰς μέσον τῆς πόλεως: \"into [the] midst of the city\", not \"between\". μηδενὸς πράγματος: μηδείς with its noun, \"no matter\"; περὶ παντὸς λόγου after the negation, \"any word\". μηδεὶς αὐτῷ ἐνοχλείτω: \"let no one pester him\", the dative the one pestered. Rule fault as at 10:4."
+  literal:
+    - ["And", 1]
+    - ["the king", 4, 5]
+    - ["sat", 2]
+    - ["him", 3]
+    - ["with", 6]
+    - ["him,", 7]
+    - ["and", 8]
+    - ["said", 9]
+    - ["to his", 12]
+    - ["rulers,", [10, absorbed], 11]
+    - ["Go forth", 13]
+    - ["with", 14]
+    - ["him", 15]
+    - ["into", 16]
+    - ["[the] midst", [17, midst]]
+    - ["of the city,", 18, 19]
+    - ["and", 20]
+    - ["proclaim", 21]
+    - ["no one", [23, no-one]]
+    - ["to appeal", [22, infinitive], 24]
+    - ["against", [25, against]]
+    - ["this", 26]
+    - ["concerning", 27]
+    - ["no", [28, no]]
+    - ["matter,", 29]
+    - ["and", 30]
+    - ["let", [33, pester, "ἐνοχλέω"]]
+    - ["no one", [31, no-one]]
+    - ["pester", {cont: 33}]
+    - ["him", 32]
+    - ["concerning", 34]
+    - ["any", [35, any]]
+    - ["word.", 36]
+- word: "1macc.14.9#13"
+  sense: put-on
+  why: "οἱ νεανίσκοι ἐνεδύσαντο δόξας καὶ στολάς: the middle, the youths putting on robes themselves, not clothing others."
+# 1 Maccabees 15
+- word: "1macc.15.3#2"
+  sense: certain
+  why: "τινες λοιμοί: the plural τις, \"certain pestilent\"; \"one\" made it a single person."
+- word: "1macc.15.7#21"
+  subject: ""
+  why: "μενέτω: its subject is stated before it, πάντα τὰ ὅπλα ... καὶ τὰ ὀχυρώματα, neuter plurals with a singular verb; \"let him/her/it stay\" read a new subject, and \"let they\" is not English."
+- word: "1macc.15.8#17"
+  subject: ""
+  why: "ἀφιέσθω: its subject is stated before it, πᾶν ὀφείλημα ... καὶ τὰ ἐσόμενα βασιλικά, members joined by καί; \"let him/her/it\" read a new subject."
+- word: "1macc.15.9#8"
+  english: "may glorify"
+  subject: "we"
+  why: "δοξάσωμεν in the main clause after ὡς δ’ ἂν καταστήσωμεν: the king's promise in a letter, a subjunctive of what will follow, not \"let us\", an exhortation to his own side."
+- word: "1macc.15.9#16"
+  sense: sacred-place
+  why: "τὸ ἱερόν: the sacred place, the temple, as settled for τὸ ἱερόν; not the adjective."
+- word: "1macc.15.9#17"
+  helper: "with"
+  why: "δόξῃ μεγάλῃ: the means of δοξάσωμεν, \"with great glory\"."
+- word: "1macc.15.11#8"
+  subject: "he/she/it"
+  why: "καὶ ἦλθεν εἰς Δωρὰ φεύγων: the one fleeing is the one pursued (αὐτόν), not Antiochos; with no pronoun the verb read as the king's."
+- word: "1macc.15.12#9"
+  sense: let-go
+  why: "ἀφῆκαν αὐτὸν αἱ δυνάμεις: the forces let him go, deserted him; \"forgave\" is wrong here."
+- word: "1macc.15.14#10"
+  subject: ""
+  why: "τὰ πλοῖα ... συνῆψαν: the ships are the subject, stated before the verb; \"they\" doubled it."
+- word: "1macc.15.18#3"
+  sense: shield
+  why: "ἀσπίδα χρυσῆν ἀπὸ μνῶν πεντακισχιλίων: a golden shield, a gift of weight; not the snake."
+- word: "1macc.15.20#6"
+  sense: shield
+  why: "τὴν ἀσπίδα: the golden shield of 15:18."
+- word: "1macc.15.21#2"
+  sense: certain
+  why: "τινες λοιμοί: the plural τις, \"certain pestilent\", as 15:3."
+- word: "1macc.15.21#19"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "ὅπως ἐκδικήσει αὐτούς: the verb after ὅπως, with its object αὐτούς; not the noun ἐκδίκησις."
+- word: "1macc.15.25#14"
+  english: "to her/it"
+  why: "προσάγων ... αὐτῇ: the city Δωρά, named by an indeclinable place; \"her\" read a woman. The open form."
+- word: "1macc.15.28#11"
+  helper: "with"
+  why: "κοινολογησόμενον αὐτῷ: to talk together with him, the dative of the one talked with."
+- word: "1macc.15.31#11"
+  helper: "of"
+  why: "καὶ τῆς καταφθορᾶς: a genitive of price joined to τάλαντα ἀργυρίου, \"[talanta] of the ruination\"; with no helper it read as a thing given."
+- word: "1macc.15.33#25"
+  sense: certain
+  why: "ἔν τινι καιρῷ: \"in certain season\"."
+- word: "1macc.15.33#26"
+  helper: ""
+  why: "ἔν τινι καιρῷ: the preposition ἐν already gives \"in\"; \"in certain in season\" doubled it."
+- word: "1macc.15.33#27"
+  sense: overcome
+  why: "ὑπὸ δὲ ἐχθρῶν ἡμῶν ... κατεκρατήθη: a true passive with its agent, \"was overcome by our enemies\"; not \"became strong\"."
+- verse: "1macc.15.27"
+  why: "οὐκ ἠβούλετο αὐτὰ δέξασθαι: αὐτά is the object of δέξασθαι; in Greek order \"was not wishing them to receive\" made them receivers. Rule fault: an object pronoun before an infinitive after βούλομαι is kept before it in English."
+  literal:
+    - ["And", 1]
+    - ["he/she/it was not wishing", 2, [3, wish, "βούλομαι"]]
+    - ["to receive", 5]
+    - ["them,", 4]
+    - ["rather", 6]
+    - ["he/she/it rejected", [7, reject, "ἀθετέω"]]
+    - ["all", 8]
+    - ["as many as", 9]
+    - ["he/she/it agreed", [10, agree, "συντίθημι"]]
+    - ["with him/it", 11]
+    - ["the former,", 12, 13]
+    - ["and", 14]
+    - ["was estranging", [15, estrange, "ἀλλοτριόω"]]
+    - ["to him/it.", 16]
+- verse: "1macc.15.34"
+  why: "ἡμεῖς δὲ καιρὸν ἔχοντες ἀντεχόμεθα τῆς κληρονομίας ἡμῶν καὶ τῶν πατέρων ἡμῶν: the participle's object stays after it, \"having season\", and τῶν πατέρων is the inheritance's second owner, \"of our fathers\"; the rules gave \"we season having cling ... and to our fathers\". Rule fault: a participle with its object before it, between a subject and its verb."
+  literal:
+    - ["But", 2]
+    - ["we", 1]
+    - ["having", 4]
+    - ["season", 3]
+    - ["cling", [5, cling, "ἀντέχω"]]
+    - ["to our", 8]
+    - ["inheritance", [6, absorbed], 7]
+    - ["and", 9]
+    - ["of our", 12]
+    - ["fathers.", [10, absorbed], 11]
+- word: "1macc.15.41#8"
+  tag: "N-APM"
+  why: "ἔταξεν ἐκεῖ ἱππεῖς καὶ δυνάμεις: the objects of ἔταξεν; read as nominative they became the subject."
+- word: "1macc.15.41#10"
+  tag: "N-APF"
+  why: "δυνάμεις, joined to ἱππεῖς, an object of ἔταξεν."
+# 1 Maccabees 16
+- word: "1macc.16.2#9"
+  sense: older
+  english: "older"
+  why: "τοὺς δύο υἱοὺς αὐτοῦ τοὺς πρεσβυτέρους: of age, his two older sons; not the office of elder."
+- word: "1macc.16.2#36"
+  tag: "N-GSF"
+  helper: ""
+  why: "ἕως τῆς σήμερον ἡμέρας: a genitive singular after ἕως, with τῆς; \"the today days\" read a plural; no \"of\", σήμερον is its attribute: \"the today day\"."
+- verse: "1macc.16.3"
+  why: "ἡ δὲ ἐκ τοῦ οὐρανοῦ βοήθεια ἤτω: the article ἡ belongs to βοήθεια, cut off by the phrase ἐκ τοῦ οὐρανοῦ; the rules made it a pronoun, \"she\". Rule fault: an article cut off from its noun by a prepositional phrase."
+  literal:
+    - ["But", 2]
+    - ["now", 1]
+    - ["I have grown old,", [3, grow-old, "γηράσκω"]]
+    - ["and", 4]
+    - ["but", 6]
+    - ["you", 5]
+    - ["in", 7]
+    - ["the mercy", 8, 9]
+    - ["are", 11]
+    - ["sufficient", 10]
+    - ["in", 12]
+    - ["the years;", 13, 14]
+    - ["come to be", 15]
+    - ["in place of", [16, in-place-of, "ἀντί"]]
+    - ["me", 17]
+    - ["and", 18]
+    - ["my", 21]
+    - ["brother,", [19, absorbed], 20]
+    - ["and", 22]
+    - ["having gone forth", 23]
+    - ["defend", [24, defend, "ὑπερμαχέω"]]
+    - ["on behalf of", [25, on-behalf-of]]
+    - ["our", 28]
+    - ["nation,", [26, absorbed], 27]
+    - ["but", 30]
+    - ["let", 35]
+    - ["the", 29]
+    - ["aid", [34, aid, "βοήθεια"]]
+    - ["out of", 31]
+    - ["the heaven", 32, 33]
+    - ["be", {cont: 35}]
+    - ["with", 36]
+    - ["you.", 37]
+- word: "1macc.16.6#24"
+  english: "him/it"
+  why: "εἶδον αὐτόν: the one who crossed first; the nearest noun is χειμάρρουν, a thing, but the men saw a person cross. The open form."
+- word: "1macc.16.6#30"
+  english: "him/it"
+  why: "κατόπισθεν αὐτοῦ: behind the one who crossed first, as αὐτόν before. The open form."
+- word: "1macc.16.12#1"
+  subject: "he/she/it"
+  why: "ἦν γὰρ γαμβρὸς τοῦ ἀρχιερέως: the subject is the one just named, the predicate γαμβρός; \"[there] was\" read an existential."
+- word: "1macc.16.13#7"
+  subject: "he/she/it"
+  why: "καὶ ἠβουλήθη: after ὑψώθη ἡ καρδία αὐτοῦ, a person wishes, not the heart; the open pronoun back."
+- verse: "1macc.16.15"
+  why: "ὑπεδέξατο αὐτοὺς ὁ τοῦ Ἀβούβου: the subject, an article with a genitive, stands after the verb and its object pronoun; the rules left it there and gave the verb its own pronoun too. Rule fault: an articular genitive (ὁ τοῦ X) as a subject after its verb."
+  literal:
+    - ["And", 1]
+    - ["the [one] of Aboubos", 4, [5, unrendered], [6, name, "Ἄβουβος"]]
+    - ["welcomed", 2]
+    - ["them", 3]
+    - ["into", 7]
+    - ["the little stronghold", 8, [9, little-stronghold, "ὀχυρωμάτιον"]]
+    - ["being called", [10, attributive], 11]
+    - ["Dok", [12, name, "Δώκ"]]
+    - ["with", 13]
+    - ["deceit,", 14]
+    - ["which", 15]
+    - ["he/she/it built,", 16]
+    - ["and", 17]
+    - ["made", 18]
+    - ["to them", 19]
+    - ["great", 21]
+    - ["drinking party;", [20, drinking-party, "πότος"]]
+    - ["and", 22]
+    - ["he/she/it hid in", 23]
+    - ["there", 24]
+    - ["men.", 25]
+- word: "1macc.16.16#35"
+  sense: certain
+  why: "καί τινας τῶν παιδαρίων αὐτοῦ: the plural τις, \"certain of his lads\"; \"one\" was wrong in number."
+- verse: "1macc.16.18"
+  why: "ἔγραψεν ταῦτα Πτολεμαῖος: the subject after a neuter object; the rules kept the Greek order with a pronoun, \"he/she/it wrote these Ptolemaios\". Rule fault: a declined name subject after a neuter object."
+  literal:
+    - ["And", 1]
+    - ["Ptolemaios", [4, name, "Πτολεμαῖος"]]
+    - ["wrote", 2]
+    - ["these,", 3]
+    - ["and", 5]
+    - ["sent", 6]
+    - ["to the king", 7, 8]
+    - ["in order that", 9]
+    - ["he/she/it may send", 10]
+    - ["to him", 11]
+    - ["powers", 12]
+    - ["into", 13]
+    - ["aid,", 14]
+    - ["and", 15]
+    - ["may hand over", 16]
+    - ["their", 19]
+    - ["country", [17, absorbed], 18]
+    - ["and", 20]
+    - ["the cities.", 21, 22]
+- word: "1macc.16.20#11"
+  sense: sacred-place
+  why: "τὸ ὄρος τοῦ ἱεροῦ: the mountain of the sacred place, the temple, as settled for τὸ ἱερόν."
+- verse: "1macc.16.21"
+  why: "Ἀπέσταλκε καὶ σὲ ἀποκτεῖναι: σέ is the object of ἀποκτεῖναι and καί before it \"also\", you too after the father and brothers; in Greek order \"has sent also you to kill\" made him the killer. Rule fault: an object pronoun before its infinitive is kept before it in English (as 15:27)."
+  literal:
+    - ["And", 1]
+    - ["having run ahead", 2]
+    - ["he reported", 3]
+    - ["to Ioannes", 4]
+    - ["into", 5]
+    - ["Gazara,", [6, name, "Γαζαρά"]]
+    - ["that", 7]
+    - ["his", 11]
+    - ["father", [9, absorbed], 10]
+    - ["and", 12]
+    - ["his", 15]
+    - ["brothers", [13, absorbed], 14]
+    - ["perished,", [8, perish]]
+    - ["and", 16]
+    - ["that,", 17]
+    - ["He/she/it has sent", [18, send, "ἀποστέλλω"]]
+    - ["to kill", 21]
+    - ["also", [19, also]]
+    - ["you.", 20]
+- word: "1macc.16.22#6"
+  sense: seize
+  why: "συνέλαβεν τοὺς ἄνδρας: he seized the men sent to destroy him, then killed them; not \"conceived\"."

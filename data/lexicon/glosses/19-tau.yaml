@@ -473,7 +473,7 @@
       gloss: ["quickly"]
       why: "The neuter ταχύ as an adverb, quickly (Genesis 27:20 Τί τοῦτο ὃ ταχὺ εὗρες; Matthew 28:7-8; Revelation 22:7). The adjective \"quick\" (James 1:19) will be its own sense. (LXX form supplied.)"
     - sense: quick
-      gloss: ["quick"]
+      gloss: ["quick", "quickest"]
       why: "The adjective, quick, swift, ready (James 1:19 ταχὺς εἰς τὸ ἀκοῦσαι): Ezra γραμματεὺς ταχὺς ἐν νόμῳ Μωυσῆ, \"quick scribe in law of Moses\" (2 Esdras 7:6), quick, ready in it. Chosen by word override."
     - sense: more-quickly
       gloss: ["more quickly"]
@@ -723,6 +723,12 @@
       gloss: ["levy", "levies"]
       why: "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override."
 
+- lemma: "τελωνέω"
+  senses:
+    - sense: toll
+      gloss: ["toll", "tolled", "tolls", "tolling"]
+      why: "(LXX, supplied.) To levy toll or tax on (τελώνης, the toll collector; τέλος \"levy\"): εἴ τι ἄλλο ἐτελωνεῖτο ἐν Ἰερουσαλήμ, μηκέτι τελωνείσθω (1 Maccabees 13:39). \"Toll\", the verb, because τέλος has \"levy\"."
+
 - lemma: "Τεμά"
   senses:
     - sense: name
@@ -842,6 +848,12 @@
       gloss: ["fortieth"]
       why: "(LXX, supplied.) The ordinal of τεσσεράκοντα \"forty\", spelled with ε as Swete prints the cardinal: Deuteronomy 1:3 ἐν τῷ τεσσερακοστῷ ἔτει. Fortieth."
 
+- lemma: "τεταγμένως"
+  senses:
+    - sense: in-array
+      gloss: ["in array"]
+      why: "(LXX, supplied.) In ordered ranks, the adverb of τάσσω's perfect participle τεταγμένος \"arranged\": ἤρχοντο ἀσφαλῶς καὶ τεταγμένως (1 Maccabees 6:40), the army marching. \"In array\" keeps it apart from κόσμιος \"orderly\"."
+
 - lemma: "τέταρτος"
   senses:
     - sense: fourth
@@ -935,6 +947,13 @@
     - sense: ash
       gloss: ["ash", "ashes"]
       why: "(LXX, supplied.) Ash, what fire leaves: οὗ σβεσθέντος τέφρα ἀποβήσεται τὸ σῶμα (Wisdom 2:3). \"Ash\"."
+
+- lemma: "Τεφών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Tephon"]
+      why: "(LXX, supplied.) Greek Τεφών (1 Maccabees 9:50), transliterated by the #182 scheme: Tephon. A place in the Greek: one of the πόλεις ὀχυράς built, καὶ τὴν Τεφών (9:50)."
 
 - lemma: "τεχνάζω"
   senses:
@@ -1432,6 +1451,12 @@
       gloss: ["local ruler", "local rulers"]
       why: "(LXX, supplied.) The governor of a district (τόπος + ἄρχω), a local ruler (Genesis 41:34 καταστησάτω τοπάρχας ἐπὶ τῆς γῆς). \"Local ruler\" keeps it apart from ἄρχων \"ruler\"."
 
+- lemma: "τοπαρχία"
+  senses:
+    - sense: prefecture
+      gloss: ["prefecture", "prefectures"]
+      why: "(LXX, supplied.) A district under a local ruler (τόπος \"place\" + ἀρχή \"rule\"): τὰς τρεῖς τοπαρχίας (1 Maccabees 11:28), the three that 11:34 calls τοὺς τρεῖς νομούς \"districts\". \"Prefecture\" keeps it apart from νομός \"district\"."
+
 - lemma: "τόπος"
   senses:
     - sense: place
@@ -1469,6 +1494,12 @@
       plural: "Toubeinoi"
       gloss: ["Toubeinos", "Toubeinoi"]
       why: "Greek Τουβεινούς (2 Maccabees 12:17), transliterated by the #182 scheme: Toubeinos, plural Toubeinoi, the Greek plural: τοὺς λεγομένους Τουβεινοὺς Ἰουδαίους."
+
+- lemma: "Τουβίας"
+  senses:
+    - sense: name
+      gloss: ["Toubias"]
+      why: "(LXX, supplied.) Only the genitive Τουβίου occurs (1 Maccabees 5:13, ἐν τοῖς Τουβίου); nominative Τουβίας inferred, spelled otherwise than Τωβίας: its own lemma. Transliterated by the #182 scheme: Toubias."
 
 - lemma: "Τουδείας"
   senses:
@@ -1854,6 +1885,13 @@
       gloss: ["three-storied"]
       why: "(LXX, supplied.) Having three stories or decks (Genesis 6:16; Acts 20:9 has τρίστεγον)."
 
+- lemma: "τρομέω"
+  senses:
+    - sense: shiver
+      intransitive: true
+      gloss: ["shiver", "shivered", "shivers", "shivering"]
+      why: "(LXX, supplied.) To quiver, shake with emotion, the verb of τρόμος \"trembling\": ἐτρόμησαν οἱ νεφροὶ αὐτοῦ (1 Maccabees 2:24), Mattathias's kidneys shaking as he burns with zeal. \"Shiver\" keeps it apart from τρέμω \"tremble\", σείω \"quake\" and the \"shudder\" already in use."
+
 - lemma: "τρόμος"
   senses:
     - sense: trembling
@@ -2051,6 +2089,13 @@
       gloss: ["dainty", "dainties"]
       why: "(LXX, supplied.) A luxury, a dainty thing (τρυφάω \"live in luxury\"): of the rich man at rest, ἐμπίμπλαται τῶν τρυφημάτων αὐτοῦ (Sirach 34:3). \"Dainty\" keeps it apart from τρυφή \"delight\" and ἔδεσμα \"delicacy\"."
 
+- lemma: "Τρύφων"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tryphon"]
+      why: "Greek Τρύφων (1 Maccabees 11:39; 13:1), transliterated by the #182 scheme: Tryphon. One person in the Greek: ἐβασίλευσεν ἀντ’ αὐτοῦ (13:32), a man who reigns."
+
 - lemma: "τρύχω"
   senses:
     - sense: wear-down
@@ -2136,6 +2181,12 @@
     - sense: tyrannize
       gloss: ["tyrannize", "tyrannized", "tyrannizes", "tyrannizing"]
       why: "(LXX, supplied.) To rule as a tyrant (τύραννος): ὃς τυραννεῖ πτωχὸς ὢν ἔθνους πενιχροῦ (Proverbs 28:15)."
+
+- lemma: "τυραννία"
+  senses:
+    - sense: tyranny
+      gloss: ["tyranny", "tyrannies"]
+      why: "(LXX, supplied.) Absolute rule, a tyrant's (τύραννος) dominion, here the domains of such rulers: ἦρξεν χωρῶν καὶ ἐθνῶν καὶ τυραννιῶν (1 Maccabees 1:4), beside lands and nations. Swete's τυραννιῶν is the genitive plural of τυραννία, not of τυραννίς (τυραννίδων), so its own lemma; it shares \"tyranny\" with τυραννίς, as lemmas may (#86, O1)."
 
 - lemma: "τυραννικός"
   senses:
