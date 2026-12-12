@@ -107,8 +107,12 @@ const through = (a: string, b: string): string[] => {
  * `a-km-y` leaves l out).
  */
 export function expandWitnesses(s: string): string[] {
-  return [...s.matchAll(/([A-Z][₀-₉]*|Δ[₀-₉]+)|([a-z]₂?)-([a-z]₂?)|([a-z]₂?)/gu)].flatMap((m) =>
-    m[2] ? through(m[2], m[3]) : [m[1] ?? m[4]]
+  // (b′ and the italic 𝑏 are b's place in the order: `𝑏-e` is 𝑏, c, d, e)
+  return [...s.matchAll(/([A-Z][₀-₉]*|Δ[₀-₉]+)|([a-z𝑏]₂?′?)-([a-z]₂?)|([a-z𝑏]₂?′?)/gu)].flatMap(
+    (m) =>
+      m[2]
+        ? [m[2], ...through(bmManuscript(m[2]).replace("𝑏", "b").replace("′", ""), m[3]).slice(1)]
+        : [m[1] ?? m[4]]
   );
 }
 
@@ -158,14 +162,18 @@ const unparen = (t: string): string => {
   return u === t ? t : unparen(u);
 };
 
-/** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }. */
+/** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }, and a fragment's restored letters `[ηλ]`. */
 export function splitTop(s: string, sep: string): string[] {
   const out: string[] = [];
   let depth = 0;
+  let square = 0;
   let from = 0;
   for (let i = 0; i < s.length; i++) {
     const c = s[i];
-    if ("(⟨⟦{".includes(c)) depth++;
+    if (c === "[") square++;
+    else if (c === "]" && square > 0) square--;
+    else if (square > 0) continue;
+    else if ("(⟨⟦{".includes(c)) depth++;
     else if (")⟩⟧}".includes(c)) depth = Math.max(0, depth - 1);
     else if (depth === 0 && s.startsWith(sep, i)) {
       out.push(s.slice(from, i));
@@ -281,7 +289,10 @@ function note(given: string, witnesses: readonly string[], problems: string[]): 
   const one = withHp(reading(s, witnesses, problems));
   const toks = splitTop(s, " ");
   const from = toks[0] === "om" ? 1 : 0;
-  const end = toks.findIndex((t, i) => i >= from && !GREEK.test(t) && !/^[0-9]+°$/u.test(t));
+  // (a numbered fragment, `Δ₉`, is a siglum, not a Greek word)
+  const end = toks.findIndex(
+    (t, i) => i >= from && !GREEK.test(t.replace(/Δ[₀-₉]+/gu, "")) && !/^[0-9]+°$/u.test(t)
+  );
   const lemma = lemmaTokens(toks.slice(from, end < 0 ? toks.length : end).join(" "));
   return [{ lemma, ours: false, lemmaWitnesses: [], readings: [one] }];
 }

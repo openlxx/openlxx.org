@@ -8,11 +8,12 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Ruth (leaves 241-251 of part I.4) and 1-4 Kingdoms (leaves 17-216
-of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
+Status: Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
+Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
-proofreading pass on every page; the Octateuch later.
+proofreading pass on every page; the Octateuch later. Judges followed
+for #222 (rule 4 in Judges, whose B text is revised throughout).
 
 ## Scans and why they are public domain
 
@@ -132,6 +133,41 @@ often stand together, `MNhikmqrub₂`, `bcx`, `dejs` and `efjs`). The sigla
 stay as printed so a later comparison can group them; mapping each siglum to
 its Rahlfs number and family is part of the comparison (#217), not of this
 pilot.
+
+### Judges (part I.4)
+
+The leaves: I.4 138-240 (printed pages 784-886; leaf L is page L+646).
+What differs from Kingdoms:
+
+- **One text.** The edition prints Judges as one text, B's, with A's
+  readings set in Clarendon type in the apparatus (Part IV preface, leaf
+  11). The type is not recorded: A is a siglum like the others. Swete's
+  Judges (our text) is B's too.
+- **Sigla.** Z (Zuqninensis), K (the Leipzig palimpsest), G
+  (Colberto-Sarravianus), Δ₈ and Δ₉ (Δ₉ is the Munich fragment of 5:8-12)
+  and d₂ are cited besides those of Kingdoms; e₂ begins only with Ruth.
+  Restored letters of a fragment are kept in square brackets inside the
+  word (`ι̅[ηλ] Z`), and the parser reads them as part of it. The line of
+  authorities prints b′ and the italic 𝑏 (`AMNa(b′)𝑏-e(f)g-b₂`); where a page
+  cites the upright b but leaves it out of that line, the leaf file adds it
+  (I.4 leaves 196-202), as it adds a missing siglum in Kingdoms.
+- **The Lucianic manuscripts** (#222 rule 4): in Judges the edition's
+  preface (Part IV, leaf 11) groups the text of K and Z with "the cursive
+  manuscripts glnow"; the list of manuscripts (Part I.1, leaf 14) gives g
+  = Holmes–Parsons 54 (Paris, Reg. Gr. 5), l = 59 (Glasgow), n = 75
+  (Oxford, Univ. Coll. 52), o = 82 (Coislin 3) and w (Athens, Nat. Libr.
+  44, no Holmes–Parsons number).
+- **Left out besides those of Kingdoms:** G's signs in parentheses
+  (`G(sub ※)` is G), readings labeled for the Three inside the main
+  apparatus, the Fathers `Ver`, `Cyp`, `Theoph`, `Clem`, `Tract`, `Spec`,
+  `Cyr`, `Or-lat`, `Or-gr`, `Phil-arm`, `Ath`, `Luc`, `Anon`, and readings
+  in Coptic script. A note printed across both columns at the foot of a
+  page belongs to the hexaplaric apparatus and is left out with it, labeled
+  or not (20:6 `αφροσυνην] μυσος k`, 20:31 `πυρσον] πυρκαιαν ητοι φανον k`).
+- **Printed slips kept as printed:** the lemma `εκκυθαρω` at 7:4 (for
+  εκκαθαρω), `αν 2°` at 13:23 (our text's third ἄν), `σισαρα 1°` at 4:22;
+  the run `diglnptvw` at 5:5 is printed out of order and split `di
+  glnptvw`; a missing `⟩` at 11:17 is closed.
 
 ## Files
 
@@ -262,6 +298,23 @@ Manuscripts panel under Brooke–McLean.
   was wrong on 94 (1.2%); both on 17 (0.2%), nearly all the same bars. The
   log is `apparatus/4kgdms/proofread.txt`.
 - **Time:** about 2-12 minutes of agent time a page for each reading.
+
+## Judges: measurements
+
+- **Pages:** 103 (I.4 leaves 138-240), 8,518 notes, 66,274 rows: 65,949
+  matched to our words (99.5%), 234 unmatched (spans printed across a
+  verse, the edition's numbering at 18:31 (our 19:1), and words our text
+  spells otherwise), 5 ambiguous, 54 titles.
+- **Proofreading:** the first reading was wrong on 69 of 8,518 notes
+  (0.8%); 9 of those were only a nomen sacrum's bar, and 5 notes were
+  missed whole (one leaf lost four at the top of its right column). 5 more
+  notes were right but on the neighboring leaf. The second reading was
+  wrong on 65 (0.8%); both on 10 (0.1%), 4 of them a θ-contraction's bar
+  that a book-wide check of all 168 doubly barred nomina sacra found on
+  the image; 157 differences were only form. The log is
+  `apparatus/judg/proofread.txt`.
+- **Time:** about 10-20 minutes of agent time a page for each reading,
+  with the differences settled.
 
 ## 1-4 Kingdoms together
 

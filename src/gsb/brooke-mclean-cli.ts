@@ -28,7 +28,7 @@ const usage =
 PART is ${Object.entries(BM_SCANS)
     .map(([p, s]) => `${p} (${s})`)
     .join(", ")}.
-LEAF is the scan leaf (archive.org leafNum, 1-based): Ruth is part 1.4, leaves 241-251;
+LEAF is the scan leaf (archive.org leafNum, 1-based): Judges is part 1.4, leaves 138-240; Ruth 1.4, 241-251;
 1 Kingdoms part 2.1, 17-121; 2 Kingdoms 2.1, 122-216; 3 Kingdoms 2.2, 15-112; 4 Kingdoms 2.2, 113-203.
 The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").
 `;
@@ -99,7 +99,7 @@ export async function bmCli(args: readonly string[]): Promise<BmResult> {
     if (stem === undefined)
       return {
         ...r,
-        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth, 1kgdms, 3kgdms)\n`,
+        stderr: `unknown book '${book}': use its id in data/books.tsv (judg, ruth, 1kgdms, 3kgdms)\n`,
         code: 2,
       };
     const leaves = readBmLeaves(book);
