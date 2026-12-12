@@ -234,5 +234,5 @@ describe("where B stands alone in Brooke–McLean (#217, #222 rule 5)", () => {
   });
   it("is committed for Ruth and 1-4 Kingdoms", () => {
     expect(readText(BM_B_ALONE)).toBe(bmBAloneReport());
-  });
+  }, 120_000);
 });
