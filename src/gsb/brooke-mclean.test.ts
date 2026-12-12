@@ -31,6 +31,10 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       "c₂",
       "e₂",
     ]);
+    // Judges prints b′ and italic 𝑏 on the line, and ranges from 𝑏 (`a𝑏-e`)
+    expect(expandWitnesses("AKMNa(b′)𝑏-e(f)g-i")).toEqual(
+      "A K M N a b′ 𝑏 c d e f g h i".split(" ")
+    );
     expect(splitSigla("MNdefh-kmpr-vyb₂", W)).toEqual(
       "M N d e f h i j k m p r s t u v y b₂".split(" ")
     );
@@ -119,6 +123,34 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ).toEqual(["line 1: minuscules not in # witnesses: d"]);
   });
 
+  it("keeps a fragment's restored letters inside a word (`ι̅[ηλ] Z`)", () => {
+    const leaf = parseBmLeaf(
+      "# s leaf 231 (printed page 877)\n# witnesses AGMNZa-b₂\n20:14 βενιαμειν] βενιαμην 𝑏 : ι̅[ηλ] Z | ανηρ ισραηλ] [ο] ανηρ Z"
+    );
+    expect(leaf.file.problems).toEqual([]);
+    const [a, b] = leaf.file.lines[0].notes;
+    expect([a.lemma, a.readings.map((r) => r.words)]).toEqual([
+      ["βενιαμειν"],
+      [["βενιαμην"], ["ι̅[ηλ]"]],
+    ]);
+    expect([b.lemma, b.readings[0].words]).toEqual([
+      ["ανηρ", "ισραηλ"],
+      ["[ο]", "ανηρ"],
+    ]);
+  });
+
+  it("ends an omitted lemma before a run that starts with a numbered fragment (Δ₉)", () => {
+    const leaf = parseBmLeaf(
+      "# s leaf 157 (printed page 803)\n# witnesses AMN(Δ₉)a-b₂\n5:10 om καθημενοι επι κριτηριου Δ₉m"
+    );
+    expect(leaf.file.problems).toEqual([]);
+    const [om] = leaf.file.lines[0].notes;
+    expect([om.lemma, om.readings[0].witnesses]).toEqual([
+      ["καθημενοι", "επι", "κριτηριου"],
+      ["Δ₉", "m"],
+    ]);
+  });
+
   it("keeps Ruth's leaves as they are", () => {
     expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
       241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
@@ -144,7 +176,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,
-      "unknown book 'nosuch': use its id in data/books.tsv (ruth, 1kgdms, 3kgdms)\n",
+      "unknown book 'nosuch': use its id in data/books.tsv (judg, ruth, 1kgdms, 3kgdms)\n",
     ]);
   });
 });
