@@ -284,6 +284,21 @@
       gloss: ["Iaminei"]
       why: "Greek Ἰαμινεί (Numbers 26:12), transliterated by the #182 scheme: Iaminei."
 
+- lemma: "Ἰαμνία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Iamnia"]
+      why: "Greek Ἰαμνία (2 Maccabees 12:8), transliterated by the #182 scheme: Iamnia. A place in the Greek: τοὺς ἐν Ἰαμνίᾳ, τῶν ἀπὸ Ἰαμνίας εἰδώλων (12:40)."
+
+- lemma: "Ἰαμνίτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Iamnitai"
+      gloss: ["Iamnites", "Iamnitai"]
+      why: "Greek Ἰαμνίτης (2 Maccabees 12:9), the people of Ἰαμνία, transliterated by the #182 scheme: Iamnites, plural Iamnitai, the Greek plural."
+
 - lemma: "Ἰαμούν"
   senses:
     - sense: name
@@ -1833,6 +1848,33 @@
       gloss: ["temple warden", "temple wardens"]
       why: "(LXX, supplied.) One set over the sacred place (ἱερός \"sacred\" + ἵστημι \"set\"), an officer of the temple: συνεργοῦντες τοῖς πρεσβυτέροις τῶν Ἰουδαίων καὶ ἱεροστάταις (1 Esdras 7:2), beside the elders. \"Temple warden\" is free."
 
+- lemma: "ἱεροσυλέω"
+  senses:
+    - sense: rob-temples
+      intransitive: true
+      verb: ["rob temples", "robbed temples", "robbed temples"]
+      gloss: ["rob temples", "robbed temples", "robs temples", "robbing temples"]
+      why: "(LXX, supplied.) To rob a temple (ἱερόν + συλάω \"strip\"): ἐπεχείρησεν ἱεροσυλεῖν (2 Maccabees 9:2)."
+
+- lemma: "ἱεροσύλημα"
+  senses:
+    - sense: sacrilege
+      gloss: ["sacrilege", "sacrileges"]
+      why: "(LXX, supplied.) A robbery of what is sacred (ἱερόν + συλάω \"rob\"): γενομένων δὲ πολλῶν ἱεροσυλημάτων κατὰ τὴν πόλιν (2 Maccabees 4:39)."
+
+- lemma: "ἱεροσυλία"
+  senses:
+    - sense: temple-robbing
+      gloss: ["temple-robbing"]
+      why: "(LXX, supplied.) ἱερόν + συλάω \"strip\", robbery of a sacred place: τὸν ἱεροσυλίας ἔνοχον (2 Maccabees 13:6)."
+
+- lemma: "ἱερόσυλος"
+  senses:
+    - sense: temple-robber
+      person: true
+      gloss: ["temple robber", "temple robbers"]
+      why: "One who robs what is sacred (ἱερόν + συλάω \"rob\"): αὐτὸν δὲ τὸν ἱερόσυλον παρὰ τὸ γαζοφυλάκιον ἐχειρώσαντο (2 Maccabees 4:42); Acts 19:37."
+
 - lemma: "ἱερουργία"
   senses:
     - sense: sacred-service
@@ -1866,6 +1908,19 @@
     - sense: sacred-souled
       gloss: ["sacred-souled"]
       why: "(LXX, supplied.) Of sacred soul (ἱερός \"sacred\" + ψυχή \"soul\"), in address: ὦ μήτηρ ἱερόψυχε (4 Maccabees 17:4)."
+
+- lemma: "ἱέρωμα"
+  senses:
+    - sense: sacred-token
+      gloss: ["sacred token", "sacred tokens"]
+      why: "(LXX, supplied.) A thing consecrated (ἱερόω \"consecrate\"): ὑπὸ τοὺς χιτῶνας ἱερώματα τῶν ἀπὸ Ἰαμνίας εἰδώλων (2 Maccabees 12:40), tokens of the idols worn under the tunics."
+
+- lemma: "Ἱερώνυμος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hieronymos"]
+      why: "Greek Ἱερώνυμος (2 Maccabees 12:2), transliterated by the #182 scheme: Hieronymos. One person: one of τῶν κατὰ τόπον στρατηγῶν, the local generals."
 
 - lemma: "ἱερωσύνη"
   senses:
@@ -2210,6 +2265,12 @@
       gloss: ["Ikemias"]
       why: "Greek Ἰκεμίας (1 Chronicles 23:19), transliterated by the #182 scheme: Ikemias."
 
+- lemma: "ἱκεσία"
+  senses:
+    - sense: entreaty
+      gloss: ["entreaty", "entreaties"]
+      why: "(LXX, supplied.) The plea of a ἱκέτης, a suppliant: εἰς ἱκεσίαν ἐτράπησαν (2 Maccabees 12:42)."
+
 - lemma: "ἱκετεία"
   senses:
     - sense: pleading
@@ -2321,6 +2382,12 @@
     - sense: gracious
       gloss: ["gracious"]
       why: "Propitious, gracious, merciful (Genesis 43:23 Ἵλεως ὑμῖν, \"Gracious [be God] to you\", the steward's greeting; Matthew 16:22 Ἵλεώς σοι; Hebrews 8:12). Akin to ἱλάσκομαι."
+
+- lemma: "ἴλη"
+  senses:
+    - sense: squadron
+      gloss: ["squadron", "squadrons"]
+      why: "(LXX, supplied.) A troop of horse: εἴλας ἵππων διατεταγμένας (2 Maccabees 5:3), as Swete prints it, an ει/ι spelling."
 
 - lemma: "Ἰλουθώθ"
   senses:
@@ -2505,6 +2572,14 @@
       gloss: ["Iokom"]
       why: "Greek Ἰοκόμ (1 Chronicles 24:23), transliterated by the #182 scheme: Iokom."
 
+- lemma: "Ἰοππείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Ioppeitai"
+      gloss: ["Ioppeites", "Ioppeitai"]
+      why: "Greek Ἰοππεῖται (2 Maccabees 12:3), the people of Ἰόππη, transliterated by the #182 scheme: Ioppeites, plural Ioppeitai, the Greek plural. Ἰοππιτῶν (12:7) is the ει/ι spelling of the same word."
+
 - lemma: "Ἰόππη"
   senses:
     - sense: name
@@ -2589,6 +2664,12 @@
     - sense: judaize
       gloss: ["Judaize", "Judaized", "Judaizes", "Judaizing"]
       why: "(LXX, supplied.) To live as a Jew, take up Jewish ways: πολλοὶ τῶν ἐθνῶν περιετέμοντο καὶ ἰουδάιζον (Esther 8:17); Galatians 2:14 ἰουδαΐζειν."
+
+- lemma: "Ἰουδαϊκός"
+  senses:
+    - sense: name
+      gloss: ["Ioudaikos"]
+      why: "Greek Ἰουδαϊκός (2 Maccabees 13:21 Ἰουδαικῆς), transliterated by the #182 scheme: Ioudaikos, as Ἑλληνικός Hellenikos: ἐκ τῆς Ἰουδαικῆς τάξεως."
 
 - lemma: "Ἰουδαῖος"
   senses:
@@ -2923,6 +3004,12 @@
       dative: "to"
       gloss: ["equivalent"]
       why: "(LXX, supplied.) Of equal force or worth (ἴσος + δύναμις): ἰσοδύναμον τὸ ποτὸν αἵματι (4 Maccabees 3:15), the drink equal to blood."
+
+- lemma: "ἰσόμοιρος"
+  senses:
+    - sense: equal-sharing
+      gloss: ["equal-sharing"]
+      why: "(LXX, supplied.) Having an equal share (ἴσος + μοῖρα \"portion\"): ἰσομοίρους αὑτοὺς καὶ τοῖς ᾐκισμένοις ... ποιήσαντες (2 Maccabees 8:30)."
 
 - lemma: "ἰσονομέω"
   senses:
@@ -3640,6 +3727,13 @@
       gloss: ["Ionathas"]
       why: "Greek Ἰωνάθας (1 Esdras 9:14), transliterated by the #182 scheme: Ionathas. One person: the subject of a verb with others named (1 Esdras 9:14)."
 
+- lemma: "Ἰωνάθης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ionathes"]
+      why: "Greek Ἰωνάθης (2 Maccabees 8:22, Ἰωνάθην), transliterated by the #182 scheme: Ionathes; its own lemma beside Ἰωνάθας, since the Greek declines it in -ης. One person in the Greek: one of ἀδελφοὺς αὐτοῦ, Σίμωνα καὶ Ἰώσηπον καὶ Ἰωνάθην (8:22). (LXX, supplied.)"
+
 - lemma: "Ἰώναθος"
   senses:
     - sense: name
@@ -3789,6 +3883,13 @@
       person: true
       gloss: ["Iosepheia"]
       why: "Greek Ἰωσεφειά (2 Esdras 8:10), transliterated by the #182 scheme: Iosepheia."
+
+- lemma: "Ἰώσηπος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Iosepos"]
+      why: "Greek Ἰώσηπος (2 Maccabees 8:22, Ἰώσηπον), transliterated by the #182 scheme: Iosepos. One person in the Greek: one of ἀδελφοὺς αὐτοῦ, Σίμωνα καὶ Ἰώσηπον καὶ Ἰωνάθην (8:22). (LXX, supplied.)"
 
 - lemma: "Ἰωσήφ"
   senses:

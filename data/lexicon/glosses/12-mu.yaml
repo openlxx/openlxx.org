@@ -760,6 +760,13 @@
       gloss: ["Makeloth"]
       why: "Greek Μακηλώθ (Numbers 33:25), transliterated by the #182 scheme: Makeloth. A place in the Greek: παρενέβαλον εἰς Μακηλώθ (Numbers 33:25)."
 
+- lemma: "Μακκαβαῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Makkabaios"]
+      why: "Greek Μακκαβαῖος (2 Maccabees 15:7), transliterated by the #182 scheme: Makkabaios. One person in the Greek: ὁ δὲ Μακκαβαῖος ἦν ἀδιαλείπτως πεποιθώς, a man trusting."
+
 - lemma: "μακράν"
   senses:
     - sense: far-off
@@ -833,6 +840,12 @@
       gloss: ["longness"]
       why: "(LXX, supplied.) Length, of time: ἡ μακρότης τῶν ἡμερῶν σου, \"the longness of your days\" (Deuteronomy 30:20). The noun of μακρός \"long\"; \"longness\" keeps it apart from μῆκος \"length\"."
 
+- lemma: "μακροτονέω"
+  senses:
+    - sense: prolong
+      gloss: ["prolong", "prolonged", "prolongs", "prolonging"]
+      why: "(LXX, supplied.) To hold out long (μακρός + τόνος \"tension\"), with a participle of what is kept up: οὐκ ἐμακροτόνησαν κατατρέχοντες αὐτούς (2 Maccabees 8:26)."
+
 - lemma: "μακροχρονίζω"
   senses:
     - sense: be-long-lived
@@ -868,6 +881,13 @@
       verb: ["put far", "put far", "put far"]
       gloss: ["put far", "puts far", "putting far"]
       why: "(LXX sense.) Transitive, to remove to a distance: ἐμάκρυνεν ἀφ’ ἡμῶν τὰς ἀνομίας ἡμῶν (Psalm 102:12), he/she/it put far from us our lawlessnesses; the object is moved away, not made longer. Chosen by word override."
+
+- lemma: "Μάκρων"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Makron"]
+      why: "(LXX, supplied.) Greek Μάκρων (2 Maccabees 10:12), transliterated by the #182 scheme: Makron. One person in the Greek: Πτολεμαῖος γὰρ ὁ καλούμενος Μάκρων (10:12)."
 
 - lemma: "Μακχί"
   senses:
@@ -1009,6 +1029,14 @@
     - sense: more
       gloss: ["more"]
       why: "More, rather; μᾶλλον ἤ, \"more than\" (Genesis 19:9 σὲ κακώσομεν μᾶλλον ἢ ἐκείνους; John 3:19; Acts 5:29). \"More\" because ἀλλά has \"rather\"."
+
+- lemma: "Μαλλώτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Mallotai"
+      gloss: ["Mallotes", "Mallotai"]
+      why: "Greek Μαλλώτης, one of the people of Μαλλός (2 Maccabees 4:30, Ταρσεῖς καὶ Μαλλώτας στασιάζειν), transliterated by the #182 scheme with its Greek plural: Mallotes, Mallotai."
 
 - lemma: "Μαλούλ"
   senses:
@@ -1268,6 +1296,13 @@
       gloss: ["neck chain", "neck chains"]
       why: "(LXX, supplied.) A torque, a chain of gold worn around the neck as a mark of honor: στολιῶ σε πορφύραν καὶ μανιάκην χρυσοῦν περιθήσω σοι (Daniel 5:16; also 5:7, 29). \"Neck chain\" because κλοιός has \"collar\" and ὁρμίσκος \"necklace\"."
 
+- lemma: "Μάνιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Manios"]
+      why: "(LXX, supplied.) Greek Μάνιος (2 Maccabees 11:34), transliterated by the #182 scheme: Manios. One person in the Greek, an envoy of the Rhomaioi: Τίτος Μάνιος, πρεσβῦται Ῥωμαίων (11:34)."
+
 - lemma: "μανιώδης"
   senses:
     - sense: frenzied
@@ -1393,6 +1428,12 @@
       person: true
       gloss: ["Marganasar"]
       why: "Greek Μαργανασάρ (Jeremiah 39:3), transliterated by the #182 scheme: Marganasar."
+
+- lemma: "Μαρδοχαικός"
+  senses:
+    - sense: mardochaic
+      gloss: ["Mardochaikos"]
+      why: "Greek Μαρδοχαικός (2 Maccabees 15:36), an adjective from the name Μαρδοχαῖος, transliterated by the #182 scheme: Mardochaikos. As Συριακός Syriakos. (LXX, supplied.)"
 
 - lemma: "Μαρδοχαῖος"
   senses:
@@ -2940,6 +2981,13 @@
       gloss: ["Membra"]
       why: "Greek Μεμβρά (Joshua 15:35), transliterated by the #182 scheme: Membra."
 
+- lemma: "Μέμμιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Memmios"]
+      why: "(LXX, supplied.) Greek Μέμμιος (2 Maccabees 11:34), transliterated by the #182 scheme: Memmios. One person in the Greek, an envoy of the Rhomaioi: Κόιντος Μέμμιος (11:34)."
+
 - lemma: "Μεμφιβόσθε"
   senses:
     - sense: name
@@ -2954,6 +3002,14 @@
       gloss: ["Memphis"]
       why: "Greek Μέμφις (Hosea 9:6), transliterated by the #182 scheme: Memphis. A place in the Greek: παραγγείλατε εἰς Μέμφιν εἴπατε Ἐπίστηθι (Jeremiah 46:14)."
 
+- lemma: "μέμφομαι"
+  senses:
+    - sense: find-fault
+      verb: ["find fault", "found fault", "found fault"]
+      dative: "with"
+      gloss: ["find fault", "found fault", "finds fault", "finding fault"]
+      why: "(LXX, supplied.) To blame, with the dative of the one blamed: μεμψάμενος αὐτοῖς εἶπεν (2 Maccabees 2:7); Romans 9:19, Hebrews 8:8. \"Find fault\", the dative \"with\"; μωμάομαι has \"find fault with\" (the two do not meet in a verse)."
+
 - lemma: "μέμψις"
   senses:
     - sense: complaint
@@ -2965,6 +3021,20 @@
     - sense: on-one-hand
       gloss: ["on one hand"]
       why: "The particle that sets up a contrast, usually answered by δέ \"but\" (Genesis 18:12 Οὔπω μέν μοι γέγονεν ... ὁ δὲ κύριός μου; Matthew 3:11). \"On one hand\" so the particle is always rendered (rule 9); a μέν with no answering δέ may need its own sense (\"indeed\" is δή's)."
+
+- lemma: "Μενέλαος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Menelaos"]
+      why: "Greek Μενέλαος (2 Maccabees 13:3), transliterated by the #182 scheme: Menelaos. One person: τὸν παράνομον ... Μενέλαον (13:7)."
+
+- lemma: "Μενεσθεύς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Menestheus"]
+      why: "Greek Μενεσθεύς (2 Maccabees 4:4, Ἀπολλώνιον Μενεσθέως; 4:21), transliterated by the #182 scheme: Menestheus. One person: the father named after Apollonios, in the genitive."
 
 - lemma: "μέντοι"
   senses:
@@ -3152,6 +3222,12 @@
       person: true
       gloss: ["mediator", "mediators"]
       why: "One who stands between: εἴθε ἦν ὁ μεσίτης ἡμῶν (Job 9:33); Galatians 3:19-20, 1 Timothy 2:5 εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων, Hebrews 8:6. Mediator, its usual English."
+
+- lemma: "μεσόγειος"
+  senses:
+    - sense: inland
+      gloss: ["inland"]
+      why: "(LXX, supplied.) In the middle of the land (μέσος + γῆ), with no noun, the inland country: διὰ τῆς μεσογείου (2 Maccabees 8:35)."
 
 - lemma: "Μεσολαβών"
   senses:
@@ -3356,6 +3432,13 @@
       gloss: ["later"]
       why: "(LXX, supplied.) The comparative of μεταγενής \"born after\", used as an adjective of its own: later, coming after, with a genitive of what it comes after: Καὶ μεταγενέστερος τούτων ἐστίν (1 Esdras 8:1), \"later than these\". \"Later\", shared with ὕστερος (lemmas may share a gloss)."
 
+- lemma: "μεταγίνομαι"
+  senses:
+    - sense: come-to-be-after
+      verb: ["come to be after", "came to be after", "come to be after"]
+      gloss: ["come to be after", "came to be after", "comes to be after", "coming to be after"]
+      why: "(LXX, supplied.) To come to be after, or come over to another state (μετά + γίνομαι), of the ones taken away: ἐκέλευσεν τοῦ πυρὸς λαβεῖν τοὺς μεταγενομένους (2 Maccabees 2:1), ἐνετείλατο τοῖς μεταγενομένοις (2:2). Rendered by its parts, as γίνομαι is \"come to be\"; μεταλλάσσω has \"change over\"."
+
 - lemma: "μετάγω"
   senses:
     - sense: deport
@@ -3380,6 +3463,18 @@
     - sense: impart
       gloss: ["impart", "imparted", "imparts", "imparting"]
       why: "To give a share of: καὶ οὐχὶ ὀρφανῷ μετέδωκα (Job 31:17); Luke 3:11; Romans 1:11 ἵνα τι μεταδῶ χάρισμα; 12:8. \"Impart\" keeps it apart from δίδωμι \"give\". (LXX form supplied.)"
+
+- lemma: "μεταδιώκω"
+  senses:
+    - sense: pursue-after
+      gloss: ["pursue after", "pursued after", "pursues after", "pursuing after"]
+      why: "(LXX, supplied.) To follow after, strive for (μετά + διώκω \"pursue\"): τὸ δὲ σύντομον τῆς λέξεως μεταδιώκειν (2 Maccabees 2:31)."
+
+- lemma: "μετάθεσις"
+  senses:
+    - sense: transfer
+      gloss: ["transfer", "transfers"]
+      why: "A putting in another place, change over, the noun of μετατίθημι \"transfer\": τῇ τοῦ πατρὸς εἰς τὰ Ἑλληνικὰ μεταθέσει (2 Maccabees 11:24). \"Transfer\", as its verb."
 
 - lemma: "μεταίρω"
   senses:
@@ -3568,6 +3663,12 @@
       gloss: ["bring over", "brought over", "brings over", "bringing over"]
       why: "(LXX, supplied.) To carry from one place to another: καὶ μετενέγκωμεν τὴν κιβωτὸν τοῦ θεοῦ ἡμῶν πρὸς ἡμᾶς, \"and let us bring over the ark of our God to us\" (1 Chronicles 13:3). \"Bring over\" because διακομίζω has \"carry over\" and μετατίθημι \"transfer\"."
 
+- lemma: "μετάφρασις"
+  senses:
+    - sense: rewording
+      gloss: ["rewording", "rewordings"]
+      why: "(LXX, supplied.) A putting into other words (μετά + φράσις \"speaking\"): τῷ τὴν μετάφρασιν ποιουμένῳ (2 Maccabees 2:31), of the one abridging the history."
+
 - lemma: "μετάφρενον"
   senses:
     - sense: upper-back
@@ -3722,6 +3823,12 @@
       gloss: ["moderate"]
       why: "(LXX, supplied.) Within measure, moderate (μέτρον \"measure\"): ἱκανὸν τὸ μέτριον ἐν δικαιοσύνῃ (Psalms of Solomon 5:20), the moderate [portion] with righteousness, against excess. \"Moderate\" is the English of μετριάζω \"be moderate\" too: one word family."
 
+- lemma: "μετρίως"
+  senses:
+    - sense: moderately
+      gloss: ["moderately"]
+      why: "(LXX, supplied.) The adverb of μέτριος \"in measure\": εἰ δὲ εὐτελῶς καὶ μετρίως (2 Maccabees 15:38). \"Moderately\"."
+
 - lemma: "μέτρον"
   senses:
     - sense: measure
@@ -3823,6 +3930,9 @@
       person: true
       gloss: ["anyone"]
       why: "The masculine after another negative in its clause (Numbers 16:40 ὅπως ἂν μὴ προσέλθῃ μηθεὶς ἀλλογενής, Swete's θ spelling, \"in order that anyone foreign may not approach\"): the Greek doubles the negation, English takes one, as οὐδείς sense anyone, whose English it shares."
+    - sense: no
+      gloss: ["no"]
+      why: "With its noun, an adjective: no (ὡς μηδεμιᾶς ἐνεστώσης πρὸς αὐτοὺς δυσμενείας, 2 Maccabees 12:3, \"as no ill will having set in toward them\")."
 
 - lemma: "μηδέποτε"
   senses:
@@ -4075,6 +4185,14 @@
       gloss: ["murderousness"]
       why: "(LXX, supplied.) Blood-guilty murder (μιαίνω \"defile\" + φόνος \"murder\"): διὰ τὴν ἀσέβειαν καὶ μιαιφονίαν (4 Maccabees 10:11)."
 
+- lemma: "μιαιφόνος"
+  senses:
+    - sense: murderer
+      person: true
+      plural: "murderers"
+      gloss: ["murderer", "murderers"]
+      why: "(LXX, supplied.) Blood-stained, μιαίνω + φόνος, used as a noun: ἐπὶ τοὺς μιαιφόνους τῶν ἀδελφῶν (2 Maccabees 12:6), the murderers of the brothers."
+
 - lemma: "Μιαμείμ"
   senses:
     - sense: name
@@ -4172,6 +4290,12 @@
     - sense: smallness
       gloss: ["smallness"]
       why: "(LXX, supplied.) Smallness, littleness (μικρός \"small\"): Ἡ μικρότης μου παχυτέρα τῆς ὀσφύος τοῦ πατρός μου (3 Kingdoms 12:10; 12:24r), Rehoboam's boast, my smallness thicker than my father's loin."
+
+- lemma: "μικρῶς"
+  senses:
+    - sense: slightly
+      gloss: ["slightly"]
+      why: "(LXX, supplied.) Adverb of μικρός \"small\": in a small way. οὐ μικρῶς ἀκληρεῖ (2 Maccabees 14:8)."
 
 - lemma: "Μίληλος"
   senses:
@@ -4302,6 +4426,28 @@
     - sense: stranger-hatred
       gloss: ["stranger-hatred"]
       why: "(LXX, supplied.) Hatred of strangers (μισέω + ξένος): καὶ γὰρ χαλεπωτέραν μισοξενίαν ἐπετήδευσαν (Wisdom 19:13)."
+
+- lemma: "μισοπονηρεύω"
+  senses:
+    - sense: hate-evil
+      intransitive: true
+      verb: ["hate evil", "hated evil", "hated evil"]
+      gloss: ["hate evil", "hated evil", "hates evil", "hating evil"]
+      why: "(LXX, supplied.) To hate wickedness (μισοπόνηρος \"evil-hating\"): καὶ Τύριοι μισοπονηρεύσαντες (2 Maccabees 4:49)."
+
+- lemma: "μισοπονηρέω"
+  senses:
+    - sense: hate-evil
+      intransitive: true
+      verb: ["hate evil", "hated evil", "hated evil"]
+      gloss: ["hate evil", "hated evil", "hates evil", "hating evil"]
+      why: "(LXX, supplied.) To hate wickedness (μισέω \"hate\" + πονηρός \"evil\"), of God: καὶ μισοπονηρῆσαι (2 Maccabees 8:4)."
+
+- lemma: "μισοπονηρία"
+  senses:
+    - sense: hatred-of-evil
+      gloss: ["hatred of evil"]
+      why: "(LXX, supplied.) μισέω \"hate\" and πονηρός \"evil\": the hating of wickedness: hatred of evil (2 Maccabees 3:1 εὐσέβειάν τε καὶ μισοπονηρίαν)."
 
 - lemma: "μισοπόνηρος"
   senses:
@@ -5093,11 +5239,24 @@
       plural: "mice"
       why: "(LXX, supplied.) The mouse, among the unclean creeping things on the ground (Leviticus 11:29)."
 
+- lemma: "μυσάρχης"
+  senses:
+    - sense: mysarch
+      person: true
+      gloss: ["mysarch", "mysarchs"]
+      why: "(LXX, supplied.) The commander of Mysian troops (Μυσοί + ἄρχω \"rule\"), a rank: τὸν μυσάρχην Ἀπολλώνιον (2 Maccabees 5:24). The Greek title kept in its letters, lowercase, as a rank and not a name."
+
 - lemma: "μυσερός"
   senses:
     - sense: foul
       gloss: ["foul"]
       why: "(LXX, supplied.) Defiling, foul, abominable (μύσος \"defilement\"): Leviticus 18:23, a woman with a beast, μυσερὸν γάρ ἐστιν, \"for it is foul\". \"Foul\" keeps it apart from βδέλυγμα \"abomination\" and βδελύσσω \"make loathsome\"."
+
+- lemma: "μύσος"
+  senses:
+    - sense: foulness
+      gloss: ["foulness"]
+      why: "(LXX, supplied.) A defiling thing, pollution: τὸν μετὰ μύσους βίον (2 Maccabees 6:19), καὶ μύσος καὶ κηλῖδα τοῦ γήρως (6:25). \"Foulness\" because \"defilement\" is μίασμα's."
 
 - lemma: "μύσταξ"
   senses:
@@ -5175,6 +5334,13 @@
     - sense: name
       gloss: ["Modad"]
       why: "Greek Μωδάδ (Numbers 11:26), transliterated by the #182 scheme: Modad."
+
+- lemma: "Μωδιείμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Modieim"]
+      why: "Greek Μωδιείμ (2 Maccabees 13:14), transliterated by the #182 scheme: Modieim. A place in the Greek: περὶ δὲ Μωδιεὶμ ἐποιήσατο τὴν στρατιάν."
 
 - lemma: "Μωέθ"
   senses:

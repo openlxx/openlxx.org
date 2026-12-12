@@ -79,6 +79,12 @@
       gloss: ["Dadeia"]
       why: "Greek Δαδειά (2 Esdras 21:10), transliterated by the #182 scheme: Dadeia."
 
+- lemma: "δᾳδουχία"
+  senses:
+    - sense: torchlight
+      gloss: ["torchlight", "torchlights"]
+      why: "(LXX, supplied.) A carrying of torches (δᾳδοῦχος \"torch-bearer\"), a torchlight welcome: μετὰ δᾳδουχίας καὶ βοῶν εἰσεδέχθη (2 Maccabees 4:22), he was received in with torchlight and shouts."
+
 - lemma: "Δαήλ"
   senses:
     - sense: name
@@ -454,6 +460,13 @@
       gloss: ["Dauid"]
       why: "Greek Δαυίδ (Ruth 4:17), transliterated by the #182 scheme: Dauid."
 
+- lemma: "Δάφνη"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Daphne"]
+      why: "Greek Δάφνη (2 Maccabees 4:33, ἐπὶ Δάφνης τῆς πρὸς Ἀντιοχείας κειμένης), transliterated by the #182 scheme: Daphne. A place: lying near Antiocheia, with an inviolate place in it."
+
 - lemma: "δαψιλεύομαι"
   senses:
     - sense: lavish
@@ -584,6 +597,14 @@
       gloss: ["timidity"]
       why: "Cowardice, timidity, the noun of δειλός \"timid\" and δειλιάω \"be timid\": δειλία κατέχει ἀνδρογύναιον (Proverbs 19:15); 2 Timothy 1:7 πνεῦμα δειλίας. \"Timidity\" keeps the family's one English word."
 
+- lemma: "δειλιάζω"
+  senses:
+    - sense: be-timid
+      intransitive: true
+      verb: ["be timid", "was timid", "been timid"]
+      gloss: ["be timid", "was timid", "were timid", "is timid", "are timid", "been timid", "being timid"]
+      why: "(LXX, supplied.) A by-form of δειλιάω \"be timid\", with its gloss: ἐδειλίαζον γὰρ ὑπεράγαν (2 Maccabees 13:25)."
+
 - lemma: "δειλιαίνω"
   senses:
     - sense: make-timid
@@ -636,6 +657,14 @@
       female: true
       gloss: ["Deina"]
       why: "Greek Δείνα (Genesis 30:21), transliterated by the #182 scheme: Deina. One person in the Greek: Ἐξῆλθεν δὲ Δείνα ἡ θυγάτηρ (Genesis 34:1). A woman in the Greek: Ἐξῆλθεν δὲ Δείνα ἡ θυγάτηρ (Genesis 34:1)."
+
+- lemma: "δεινάζω"
+  senses:
+    - sense: be-indignant
+      intransitive: true
+      verb: ["be indignant", "was indignant", "been indignant"]
+      gloss: ["be indignant", "was indignant", "were indignant", "been indignant", "is indignant", "being indignant"]
+      why: "(LXX, supplied.) To take a thing as terrible (δεινός \"terrible\"), be indignant: ἐδείναζον καὶ ἐδυσφόρουν ἐπὶ τῷ τοῦ ἀνδρὸς ἀδίκῳ φόνῳ (2 Maccabees 4:35), at the unjust murder."
 
 - lemma: "Δειναῖος"
   senses:
@@ -815,6 +844,12 @@
       gloss: ["cistern", "cisterns"]
       why: "(LXX, supplied.) A receptacle for water, cistern, tank (Exodus 2:16, the daughters drew water until they filled the cisterns to water the sheep). From δέχομαι \"receive\"; kept apart from ποτιστήριον \"trough\"."
 
+- lemma: "δεξιάζομαι"
+  senses:
+    - sense: assure
+      gloss: ["assure", "assured", "assures", "assuring"]
+      why: "(LXX, supplied.) To give the right hand (δεξιά) as a pledge, so to assure; passive, to be given the right hand: δεξιασθεὶς μεθ’ ὅρκων, δοὺς δεξιάν (2 Maccabees 4:34), assured with oaths, having given right hand. \"Assure\" keeps it apart from ὑπισχνέομαι \"pledge\"."
+
 - lemma: "δεξιός"
   senses:
     - sense: right
@@ -827,6 +862,12 @@
       genitive: ""
       gloss: ["beg", "begged", "begs", "begging"]
       why: "To ask urgently, beg, entreat (Genesis 19:18 Δέομαι, κύριε; Luke 5:12; 8:38). \"Beg\" keeps it apart from αἰτέω \"ask\" and παρακαλέω."
+
+- lemma: "δέος"
+  senses:
+    - sense: dread
+      gloss: ["dread", "dreads"]
+      why: "(LXX, supplied.) Fear, alarm: ἀπόστειλον ἄγγελον ἀγαθὸν ἔμπροσθεν ἡμῶν εἰς δέος καὶ τρόμον (2 Maccabees 15:23), beside τρόμος \"trembling\". \"Dread\" because φόβος has \"fear\"; διευλαβέομαι's \"dread\" is a verb."
 
 - lemma: "δέρμα"
   senses:
@@ -962,6 +1003,14 @@
       gloss: ["second"]
       why: "(LXX, supplied.) Second, a by-form of δεύτερος \"second\", given the same English: ἀνέβη ἐπὶ τὸ ἅρμα τὸ δευτέριον αὐτοῦ (1 Esdras 1:31)."
 
+- lemma: "δευτερολογέω"
+  senses:
+    - sense: speak-again
+      intransitive: true
+      verb: ["speak again", "spoke again", "spoken again"]
+      gloss: ["speak again", "spoke again", "spoken again", "speaks again", "speaking again"]
+      why: "(LXX, supplied.) δεύτερος + λέγω, to speak a second time, to parley again: ἐδευτερολόγησεν ὁ βασιλεὺς τοῖς ἐν Βαιθσούροις (2 Maccabees 13:22)."
+
 - lemma: "δευτερονόμιον"
   senses:
     - sense: second-law
@@ -1087,11 +1136,32 @@
       gloss: ["orate", "orated", "orates", "orating"]
       why: "(LXX, supplied.) To speak to the people (δῆμος + ἀγορεύω), make a public speech: βασιλεὺς δημηγορῶν ἐν ἔθνει (Proverbs 30:31); compare δημηγορία, Acts 12:21. \"Orate\" is the plain one-word verb for public speaking."
 
+- lemma: "Δημήτριος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Demetrios", "Demetrios's"]
+      why: "(LXX, supplied.) Greek Δημήτριος (2 Maccabees 1:7), transliterated by the #182 scheme: Demetrios. One person in the Greek, reigning: βασιλεύοντος Δημητρίου (2 Maccabees 1:7)."
+
+- lemma: "δήμιος"
+  senses:
+    - sense: executioner
+      person: true
+      gloss: ["executioner", "executioners"]
+      why: "(LXX, supplied.) The public one (δῆμος \"people\"), the public executioner: βδελυσσόμενος ὡς πατρίδος καὶ πολιτῶν δήμιος (2 Maccabees 5:8), abhorred as executioner of fatherland and citizens."
+
 - lemma: "δημιουργέω"
   senses:
     - sense: fabricate
       gloss: ["fabricate", "fabricated", "fabricates", "fabricating"]
       why: "(LXX, supplied.) To work as a craftsman (δημιουργός, one who works for the people), to make a made thing: ὕλης γεώδους εὔθραυστα σκεύη καὶ γλυπτὰ δημιουργῶν (Wisdom 15:13), of the potter. \"Fabricate\" because ποιέω has \"make\", πλάσσω \"form\" and τεκταίνω \"craft\"."
+
+- lemma: "δημιουργός"
+  senses:
+    - sense: fabricator
+      person: true
+      gloss: ["fabricator", "fabricators"]
+      why: "One who makes, a craftsman (δημιουργέω \"fabricate\"): τῶν κακῶν δημιουργὸς καθεστηκώς (2 Maccabees 4:1), the fabricator of the bad; Hebrews 11:10. \"Fabricator\" follows δημιουργέω \"fabricate\"."
 
 - lemma: "δῆμος"
   senses:
@@ -1117,6 +1187,13 @@
       person: true
       gloss: ["plebeian", "plebeians"]
       why: "(LXX, supplied.) One of the people (δῆμος), a common man as against a ruler: καὶ δημότης βασιλεῖ τὰ αὐτὰ πάσχων, the plebeian suffering the same as the king (Wisdom 18:11). \"Plebeian\" (Latin plebs \"the common people\") because ἰδιώτης has \"commoner\"."
+
+- lemma: "Δημοφών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Demophon"]
+      why: "Greek Δημοφών (2 Maccabees 12:2), transliterated by the #182 scheme: Demophon. One person: one of τῶν κατὰ τόπον στρατηγῶν, the local generals."
 
 - lemma: "Δησών"
   senses:
@@ -1247,6 +1324,12 @@
       gloss: ["proclamation", "proclamations"]
       why: "(LXX, supplied.) A message sent round, an order or notice (διαγγέλλω \"publish\"): καὶ πάντα διαγγέλματα ἐπὶ τὴν τράπεζαν τοῦ βασιλέως (3 Kingdoms 4:27), what was ordered for the king's table. \"Proclamation\" keeps it apart from παράγγελμα \"instruction\"."
 
+- lemma: "διαγίνομαι"
+  senses:
+    - sense: continue
+      gloss: ["continue", "continued", "continues", "continuing"]
+      why: "To go through, pass one's time, live on: ἡδέως διαγίνωνται (2 Maccabees 11:26); διαγενομένου τοῦ σαββάτου (Mark 16:1). \"Continue\"."
+
 - lemma: "διαγινώσκω"
   senses:
     - sense: know-thoroughly
@@ -1337,6 +1420,12 @@
       gloss: ["diadem", "diadems"]
       why: "(LXX, supplied.) A royal headband, a diadem (διαδέω \"bind around\"): περιθεῖναι αὐτῇ τὸ διάδημα (Esther 1:11; 2:17); Revelation 12:3; 13:1. It shares \"diadem\" with βασίλειος in its noun sense; διάδημα is the word itself, so it keeps it."
 
+- lemma: "διαδιδράσκω"
+  senses:
+    - sense: abscond
+      gloss: ["abscond", "absconded", "absconds", "absconding"]
+      why: "(LXX, supplied.) διά + διδράσκω \"run off\": to run away and scatter, here with ἑαυτούς: οἱ δειλανδροῦντες ... διεδίδρασκον ἑαυτοὺς καὶ ἐξετόπιζον (2 Maccabees 8:13). \"abscond\", since \"run away\" is ἀποδιδράσκω's and \"run off\" ἀποτρέχω's."
+
 - lemma: "διαδίδωμι"
   senses:
     - sense: deal-out
@@ -1357,6 +1446,15 @@
       intransitive: true
       gloss: ["penetrate", "penetrated", "penetrates", "penetrating"]
       why: "(LXX, supplied.) To slip through, sink right through (διά + δύω \"sink, enter\"): καὶ διέδυ ὁ λίθος διὰ τῆς περικεφαλαίας εἰς τὸ μέτωπον αὐτοῦ (1 Kingdoms 17:49), the stone going through the helmet into Goliath's forehead. \"Penetrate\" keeps it apart from δύνω \"go down\" and διέρχομαι."
+
+- lemma: "διαζάω"
+  senses:
+    - sense: live-on
+      intransitive: true
+      actor: person
+      verb: ["live on", "lived on", "lived on"]
+      gloss: ["live on", "lived on", "lives on", "living on"]
+      why: "(LXX, supplied.) To live through, keep alive (διά + ζάω \"live\"): ἐν τοῖς ὄρεσιν θηρίων τρόπον διέζη (2 Maccabees 5:27), in the mountains he was living on in the manner of beasts."
 
 - lemma: "διαθερμαίνω"
   senses:
@@ -1471,6 +1569,13 @@
       gloss: ["insubstantial"]
       why: "(LXX, supplied.) Empty through and through, without substance: ἡ δὲ ψυχὴ ἡμῶν προσώχθισεν ἐν τῷ ἄρτῳ τῷ διακένῳ (Numbers 21:5), the people's complaint of the manna. \"Insubstantial\" keeps it apart from κενός \"empty\"."
 
+- lemma: "διακινδυνεύω"
+  senses:
+    - sense: brave-danger
+      verb: ["brave danger", "braved danger", "braved danger"]
+      gloss: ["brave danger", "braved danger", "braves danger", "braving danger"]
+      why: "(LXX, supplied.) To run every risk, face danger through (διά + κινδυνεύω \"be in danger\"): τοὺς ἄλλους, ἅμα αὐτῷ διακινδυνεύοντας (2 Maccabees 11:7). \"Brave danger\"."
+
 - lemma: "διακινέω"
   senses:
     - sense: stir-up
@@ -1526,6 +1631,18 @@
       gloss: ["two hundred"]
       why: "The numeral two hundred (Genesis 5; John 6:7)."
 
+- lemma: "διακοσμέω"
+  senses:
+    - sense: array
+      gloss: ["array", "arrayed", "arrays", "arraying"]
+      why: "(LXX, supplied.) διά \"through\" and κοσμέω \"deck\": to set out and furnish throughout: array (2 Maccabees 3:25 ἵππος ... καλλίστῃ σαγῇ διακεκοσμημένος \"arrayed with fairest trapping\"). The verb; the noun \"array\" of another lemma is a different word class."
+
+- lemma: "διακόσμησις"
+  senses:
+    - sense: adornment
+      gloss: ["adornment", "adornments"]
+      why: "(LXX, supplied.) An arranging, decorating throughout (διακοσμέω): τὰ ἐπιτήδεια πρὸς διακόσμησιν ἐξεταστέον (2 Maccabees 2:29), of painting a new house. \"Adornment\" keeps it apart from κόσμος."
+
 - lemma: "διακούω"
   senses:
     - sense: hear-out
@@ -1539,6 +1656,12 @@
       verb: ["hold firm", "held firm", "held firm"]
       gloss: ["hold firm", "held firm", "holds firm", "holding firm"]
       why: "(LXX, supplied.) To hold (κρατέω) through (διά), keep a firm hold of: πᾶς ἀνὴρ σφενδονήτης διεκράτησαν τὴν ἀνάβασιν αὐτῶν (Judith 6:12), the slingers holding the way up against those climbing it. \"Hold firm\" because κρατέω has \"hold\" and κατέχω \"hold fast\"."
+
+- lemma: "διακριβόω"
+  senses:
+    - sense: examine-closely
+      gloss: ["examine closely", "examined closely", "examines closely", "examining closely"]
+      why: "(LXX, supplied.) To make exact, go into each thing precisely (διά + ἀκριβόω): τὸ μὲν διακριβοῦν περὶ ἑκάστων (2 Maccabees 2:28). \"Examine closely\" keeps it apart from ἐτάζω \"examine\" and ἐξετάζω \"scrutinize\"."
 
 - lemma: "διακρίνω"
   senses:
@@ -1618,6 +1741,12 @@
     - sense: white-flecked
       gloss: ["white-flecked"]
       why: "(LXX, supplied.) Marked through with white, flecked with white (Genesis 30:33-35, 39-40; 31:10-12, Jacob's wage among Laban's flocks). A compound of λευκός \"white\"; \"white-flecked\" keeps it apart from ῥαντός \"speckled\" and ποικίλος \"many-colored\"."
+
+- lemma: "διάλημψις"
+  senses:
+    - sense: supposition
+      gloss: ["supposition", "suppositions"]
+      why: "(LXX, supplied.) The noun of διαλαμβάνω \"take apart, distinguish, suppose\": a view one takes of a matter, a supposition (2 Maccabees 3:32 μή ποτε διάλημψιν ὁ βασιλεὺς σχῇ)."
 
 - lemma: "διαλιμπάνω"
   senses:
@@ -1842,6 +1971,14 @@
       gloss: ["stay all night", "stayed all night", "stays all night", "staying all night"]
       why: "To pass the whole night: διανυκτερεύων αἴθριος (Job 2:9a); Luke 6:12 ἦν διανυκτερεύων ἐν τῇ προσευχῇ. Stay all night, kept apart from αὐλίζομαι \"overnight\"; no unbracketed article in the gloss."
 
+- lemma: "διανύω"
+  senses:
+    - sense: get-through
+      intransitive: true
+      verb: ["get through", "got through", "gotten through"]
+      gloss: ["get through", "got through", "gotten through", "gets through", "getting through"]
+      why: "(LXX, supplied.) To bring to an end, to finish a journey: διήνυσαν εἰς τὸν Χάρακα (2 Maccabees 12:17)."
+
 - lemma: "διαπαρατηρέω"
   senses:
     - sense: watch-closely
@@ -1957,6 +2094,18 @@
       gloss: ["disposal", "disposals"]
       why: "(LXX, supplied.) A selling off, disposal by sale: ἐξελεύσεται ἡ διάπρασις αὐτῶν (Leviticus 25:33), the Levites' houses sold off go out in the release. \"Disposal\" because πρᾶσις has \"sale\" and πιπράσκω \"sell\"."
 
+- lemma: "διαπράσσω"
+  senses:
+    - sense: effect
+      gloss: ["effect", "effected", "effects", "effecting"]
+      why: "(LXX, supplied.) διά + πράσσω \"do\": to carry through to the end, middle: ταῦτα δὲ διαπραξάμενοι (2 Maccabees 8:29). \"effect\", since \"accomplish\" is ἐπιτελέω's and \"carry out\" ἐκπληρόω's."
+
+- lemma: "διαπρεπής"
+  senses:
+    - sense: distinguished
+      gloss: ["distinguished"]
+      why: "(LXX, supplied.) διά \"through\" and πρέπω \"be conspicuous\": standing out among others: distinguished (2 Maccabees 3:26 διαπρεπεῖς δὲ τὴν περιβολήν)."
+
 - lemma: "διαπρέπω"
   senses:
     - sense: stand-out
@@ -2029,6 +2178,15 @@
       gloss: ["besprinkle", "besprinkled", "besprinkles", "besprinkling"]
       why: "(LXX, supplied.) To sprinkle over and through (διά + ῥαίνω \"sprinkle\"): διέρραγκα τὴν κοίτην μου κρόκῳ (Proverbs 7:17), I have besprinkled my bed with saffron. Swete's διέρραγκα is the perfect, ν before κ written γ (as πέφαγκα from φαίνω). Unsure: lemma read from form and sense. \"Besprinkle\" keeps it apart from ῥαίνω \"sprinkle\"."
 
+- lemma: "διαρρέω"
+  senses:
+    - sense: slip-through
+      intransitive: true
+      voice: active
+      verb: ["slip through", "slipped through", "slipped through"]
+      gloss: ["slip through", "slipped through", "slips through", "slipping through"]
+      why: "(LXX, supplied.) To flow through, and so to slip away through a gap (διά + ῥέω \"flow\"): εἴασάν τινας διαρρυῆναι, the besieged let out for silver (2 Maccabees 10:20). \"Slip through\"."
+
 - lemma: "διαρρήγνυμι"
   senses:
     - sense: tear-apart
@@ -2056,12 +2214,25 @@
       gloss: ["knit", "knitted", "knits", "knitting"]
       why: "(LXX, supplied.) To fit together joint by joint, fashion: ἐκ πηλοῦ διήρτισαι σὺ ὡς καὶ ἐγώ· ἐκ τοῦ αὐτοῦ διηρτίσμεθα (Job 33:6). \"Knit\" because πλάσσω has \"form\", καταρτίζω \"frame\" and χωνεύω \"mold\"."
 
+- lemma: "διαρυθμίζω"
+  senses:
+    - sense: regulate
+      gloss: ["regulate", "regulated", "regulates", "regulating"]
+      why: "(LXX, supplied.) To order throughout, bring into proportion (διά + ῥυθμίζω): τὴν ἑκάστου στοιχείωσιν οὐκ ἐγὼ διερύθμισα (2 Maccabees 7:22)."
+
 - lemma: "διασαφέω"
   senses:
     - sense: make-clear
       verb: ["make clear", "made clear", "made clear"]
       gloss: ["make clear", "made clear", "makes clear", "making clear"]
       why: "To make thoroughly clear, explain (σαφής \"clear\"): Deuteronomy 1:5 ἤρξατο Μωυσῆς διασαφῆσαι τὸν νόμον τοῦτον; Matthew 13:36 Διασάφησον ἡμῖν τὴν παραβολήν; 18:31 of reporting plainly. Kept apart from διασάφησις \"explanation\" by the verb."
+
+- lemma: "διασαφηνίζω"
+  senses:
+    - sense: make-plain
+      verb: ["make plain", "made plain", "made plain"]
+      gloss: ["make plain", "made plain", "makes plain", "making plain"]
+      why: "(LXX, supplied.) διά \"through\" and σαφηνίζω \"make clear\" (σαφής \"clear\"): to set out fully: make plain (2 Maccabees 3:9 τίνος ἕνεκεν πάρεστιν διεσαφήνισεν). A word apart from διασαφέω \"make clear\"."
 
 - lemma: "διασάφησις"
   senses:
@@ -2157,6 +2328,12 @@
     - sense: dispersion
       gloss: ["dispersion", "dispersions"]
       why: "A scattering abroad, the noun of διασπείρω \"scatter\": καὶ ἔσῃ διασπορὰ ἐν πάσαις βασιλείαις τῆς γῆς (Deuteronomy 28:25); John 7:35; James 1:1; 1 Peter 1:1. \"Dispersion\", the New Testament's traditional English, since \"scattering\" is διασπείρω's participle; it shares its root with διασκορπίζω \"disperse\", which is unavoidable. (LXX form supplied.)"
+
+- lemma: "διάσταλσις"
+  senses:
+    - sense: stipulation
+      gloss: ["stipulation", "stipulations"]
+      why: "(LXX, supplied.) A setting apart, a defined term, from διαστέλλω \"define, charge\": ἀθετεῖν τὰς διαστάλσεις (2 Maccabees 13:25)."
 
 - lemma: "διάστασις"
   senses:
@@ -2462,6 +2639,9 @@
     - sense: different
       gloss: ["different"]
       why: "Differing, of another kind: τὸν ἀμπελῶνά σου οὐ κατασπερεῖς διάφορον, sowing the vineyard with seed of a different kind (Leviticus 19:19); Romans 12:6; Hebrews 1:4."
+    - sense: funds
+      gloss: ["fund", "funds"]
+      why: "The neuter plural as a noun, τὰ διάφορα: the sums that make the difference in a reckoning, money held: funds (2 Maccabees 3:6 τὸ πλῆθος τῶν διαφόρων ἀναρίθμητον εἶναι, of the χρήματα in the treasury). Set by word override where the context is money."
 
 - lemma: "διαφόρως"
   senses:
@@ -2664,6 +2844,13 @@
       gloss: ["throw through", "threw through", "thrown through", "throws through", "throwing through"]
       why: "(LXX, supplied.) To throw in through, insert (Exodus 40:18, διενέβαλεν τοὺς μοχλούς, the bars run through the rings of the boards). \"Throw through\" follows ἐμβάλλω \"throw in\"."
 
+- lemma: "διεμπίπλημι"
+  senses:
+    - sense: fill-through
+      verb: ["fill through", "filled through", "filled through"]
+      gloss: ["fill through", "filled through", "fills through", "filling through"]
+      why: "(LXX, supplied.) To fill right through (διά + ἐμπίπλημι \"fill\"): τῶν ὄχλων καὶ ταῖς ὀργαῖς διεμπιπλαμένων (2 Maccabees 4:40), the crowds being filled through with fury."
+
 - lemma: "διεξάγω"
   senses:
     - sense: carry-on
@@ -2720,6 +2907,12 @@
       gloss: ["search through", "searched through", "searches through", "searching through"]
       why: "(LXX, supplied.) To search thoroughly (διά + ἐρευνάω \"search\"), spelled διεραυν- by Swete: τὰς βουλὰς διεραυνήσει (Wisdom 6:3)."
 
+- lemma: "διερμηνεύω"
+  senses:
+    - sense: translate
+      gloss: ["translate", "translated", "translates", "translating"]
+      why: "(LXX, supplied.) To interpret, give the meaning of a word in other words (διά + ἑρμηνεύω): Νεφθάρ, ὃ διερμηνεύεται Καθαρισμός (2 Maccabees 1:36); Luke 24:27, Acts 9:36. \"Translate\" because συγκρίνω has \"interpret\"."
+
 - lemma: "διέρχομαι"
   senses:
     - sense: go-through
@@ -2732,6 +2925,12 @@
     - sense: two-year-span
       gloss: ["two-year span", "two-year spans"]
       why: "(LXX, supplied.) A space of two years (δι- + ἔτος): 2 Kingdoms 13:23 εἰς διετηρίδα ἡμερῶν, \"at two-year span of days\". Kept apart from ἔτος \"year\"."
+
+- lemma: "διετής"
+  senses:
+    - sense: two-year
+      gloss: ["two-year"]
+      why: "Of two years (δι- + ἔτος \"year\"): μετὰ διετῆ χρόνον (2 Maccabees 10:3); ἀπὸ διετοῦς καὶ κατωτέρω (Matthew 2:16). \"Two-year\"."
 
 - lemma: "διευλαβέομαι"
   senses:
@@ -2782,6 +2981,14 @@
     - sense: perpetually
       gloss: ["perpetually"]
       why: "(LXX, supplied.) Continuously, without break: setting aside διηνεκῶς the kings' ordinances (Esther B.4). The adverb of διηνεκής, whose neuter εἰς τὸ διηνεκές is Hebrews 7:3; 10:1, 12, 14. \"Perpetually\" keeps it apart from ἐνδελεχῶς \"continually\"."
+
+- lemma: "διηχέω"
+  senses:
+    - sense: echo-through
+      intransitive: true
+      verb: ["echo through", "echoed through", "echoed through"]
+      gloss: ["echo through", "echoed through", "echoes through", "echoing through"]
+      why: "(LXX, supplied.) διά + ἠχέω \"sound\": to sound through, spread abroad, of a report: λαλιὰ τῆς εὐανδρείας αὐτοῦ διηχεῖτο πανταχῇ (2 Maccabees 8:7). \"echo through\", since \"resound\" is ἠχέω's."
 
 - lemma: "δίθυμος"
   senses:
@@ -2841,6 +3048,19 @@
       actor: person
       gloss: ["plead", "pleaded", "pleads", "pleading"]
       why: "(LXX, supplied.) The middle, to go to law, plead a case, contend for someone: Μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βάαλ; ... εἰ θεός ἐστιν, δικαζέσθω αὐτῷ (Judges 6:31), Joash's answer to the men of the city; Δικασάσθω ἐν αὐτῷ ὁ Βάαλ (6:32). The judge sense's (middle plead) field gives it to every middle form."
+
+- lemma: "δικαιοκρίτης"
+  senses:
+    - sense: righteous-judge
+      person: true
+      gloss: ["righteous judge", "righteous judges"]
+      why: "(LXX, supplied.) δίκαιος + κριτής, a judge who judges rightly: τὰ τοῦ δικαιοκρίτου κυρίου (2 Maccabees 12:41)."
+
+- lemma: "δικαιολογία"
+  senses:
+    - sense: plea
+      gloss: ["plea", "pleas"]
+      why: "(LXX, supplied.) A pleading of one's case (δίκαιος + λόγος): ἐπ’ αὐτοῦ τὴν δικαιολογίαν ἐποιήσαντο (2 Maccabees 4:44), they made the plea before him."
 
 - lemma: "δίκαιος"
   senses:
@@ -2995,6 +3215,13 @@
       gloss: ["perish utterly", "perished utterly", "perishes utterly", "perishing utterly"]
       why: "The middle, to perish utterly, as ἀπόλλυμι's middle is \"perish\": διώλλυντο ἔντρομοι (Wisdom 17:10), the Egyptians in the darkness. \"Perish utterly\" keeps the διά, as the active sense keeps it in \"destroy thoroughly\"."
 
+- lemma: "Διονύσια"
+  senses:
+    - sense: name
+      plural: "Dionysia"
+      gloss: ["Dionysia"]
+      why: "(LXX, supplied.) Greek Διονύσια, the feast of Dionysos, a neuter plural: γενομένης δὲ Διονυσίων ἑορτῆς (2 Maccabees 6:7). Transliterated by the #182 scheme: Dionysia."
+
 - lemma: "Διόνυσος"
   senses:
     - sense: name
@@ -3110,6 +3337,18 @@
       gloss: ["twice"]
       why: "Twice (Genesis 43:10 ἤδη ἂν ὑπεστρέψαμεν δίς, \"already we would have returned twice\"; Mark 14:30; Luke 18:12)."
 
+- lemma: "δίσκος"
+  senses:
+    - sense: discus
+      gloss: ["discus", "discuses"]
+      why: "(LXX, supplied.) The quoit thrown in the games (δικεῖν \"throw\"): μετὰ τὴν τοῦ δίσκου πρόσκλησιν (2 Maccabees 4:14), after the summons of the discus."
+
+- lemma: "δισμύριοι"
+  senses:
+    - sense: twenty-thousand
+      gloss: ["twenty thousand"]
+      why: "(LXX, supplied.) Twice ten thousand (δίς + μύριοι): ἔθνη οὐκ ἐλάττους τῶν δισμυρίων (2 Maccabees 8:9), ὑπὲρ τοὺς δισμυρίους (8:30)."
+
 - lemma: "δισσός"
   senses:
     - sense: twofold
@@ -3161,6 +3400,12 @@
     - sense: double-bearing
       gloss: ["double-bearing"]
       why: "(LXX, supplied.) Bearing twice, bearing two crops or two kinds: οὐ κατασπερεῖς τὸν ἀμπελῶνά σου δίφορον, the vineyard sown so as to bear a second crop beside the vine (Deuteronomy 22:9). \"Double-bearing\" from δι- \"twice\" and φέρω \"bear\"; kept apart from διπλοῦς \"double\"."
+
+- lemma: "δίφραξ"
+  senses:
+    - sense: stool
+      gloss: ["stool", "stools"]
+      why: "(LXX, supplied.) A seat, akin to δίφρος \"chair\": προῆλθεν παρ’ ἑκάστου δίφραξ, ἔθεσαν δίφρους (2 Maccabees 14:21). \"Stool\" keeps it apart from δίφρος \"chair\", beside it, and ἕδρα \"seat\"."
 
 - lemma: "διφρεύω"
   senses:
@@ -3400,6 +3645,12 @@
       gloss: ["glorified"]
       why: "(LXX, supplied.) The verbal adjective of δοξάζω \"glorify\": glorified, held in glory (Deuteronomy 26:19, ἐποίησέν σε ὀνομαστὸν καὶ καύχημα καὶ δοξαστόν). It shares \"glorified\" with δοξάζω's participle, as the Greek shares the stem; the alignment shows which."
 
+- lemma: "δοξικός"
+  senses:
+    - sense: splendid
+      gloss: ["splendid"]
+      why: "(LXX, supplied.) Of glory, showy (from δόξα), of a commander's robe: τὴν δοξικὴν ἀποθέμενος ἐσθῆτα (2 Maccabees 8:35). \"splendid\" keeps the show of the garment."
+
 - lemma: "δοξολογέω"
   senses:
     - sense: doxologize
@@ -3457,6 +3708,19 @@
       dative: "with"
       gloss: ["spear", "spears"]
       why: "(LXX, supplied.) A spear, the long thrusting weapon (1 Kingdoms 17:7 ὁ κοντὸς τοῦ δόρατος αὐτοῦ, Goliath's spear; 17:45, 47 ἐν δόρατι). Genitive δόρατος. \"Spear\" keeps it apart from λόγχη \"spearhead\", its iron head, and σειρομάστης \"lance\"."
+
+- lemma: "Δορυμένης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Dorymenes"]
+      why: "Greek Δορυμένης (2 Maccabees 4:45, Πτολεμαίῳ Δορυμένους), transliterated by the #182 scheme: Dorymenes. One person: the father named after Ptolemaios, in the genitive."
+
+- lemma: "δορυφορία"
+  senses:
+    - sense: spear-escort
+      gloss: ["spear-escort", "spear-escorts"]
+      why: "(LXX, supplied.) The noun of δορυφορέω, from δορυφόρος \"spearman\": a guard of spearmen attending someone: spear-escort (2 Maccabees 3:28 μετὰ πολλῆς παραδρομῆς καὶ πάσης δορυφορίας)."
 
 - lemma: "δορυφόρος"
   senses:
@@ -3573,6 +3837,13 @@
       gloss: ["handful", "handfuls"]
       why: "(LXX, supplied.) The closed hand, and what it holds, a handful (Leviticus 2:2 δραξάμενος ... πλήρη τὴν δράκα, the priest taking a full handful of the fine flour). The noun of δράσσομαι \"grasp\"."
 
+- lemma: "δραπέτης"
+  senses:
+    - sense: runaway
+      person: true
+      gloss: ["runaway", "runaways"]
+      why: "(LXX, supplied.) One who runs away (from διδράσκω), a fugitive slave: δραπέτου τρόπον (2 Maccabees 8:35), \"in [the] manner of runaway\"."
+
 - lemma: "δράσσομαι"
   senses:
     - sense: grasp
@@ -3590,6 +3861,12 @@
     - sense: perform
       gloss: ["perform", "performed", "performs", "performing"]
       why: "(LXX, supplied.) To do, perform a deed: τὸ πραχθὲν σὺν τῷ δράσαντι κολασθήσεται (Wisdom 14:10), the thing done with its doer; οἱ δρῶντες (15:6). \"Perform\" because πράσσω, in the same verse, has \"act\", and ποιέω \"do\"."
+
+- lemma: "δρεπανηφόρος"
+  senses:
+    - sense: sickle-bearing
+      gloss: ["sickle-bearing"]
+      why: "(LXX, supplied.) δρέπανον + φέρω, fitted with scythes: ἅρματα δὲ δρεπανηφόρα (2 Maccabees 13:2)."
 
 - lemma: "δρέπανον"
   senses:
@@ -3761,6 +4038,12 @@
       gloss: ["hard to recount"]
       why: "(LXX, supplied.) Hard to tell through (δυσ- \"hard\" + διηγέομαι \"recount\"): Μεγάλαι γάρ σου αἱ κρίσεις καὶ δυσδιήγητοι (Wisdom 17:1). \"Hard to recount\" renders both halves."
 
+- lemma: "δυσημερία"
+  senses:
+    - sense: adversity
+      gloss: ["adversity", "adversities"]
+      why: "(LXX, supplied.) A bad day, ill fortune (δυσ- + ἡμέρα), the opposite of εὐημερία \"prosperity\": τὴν εἰς τοὺς συγγενεῖς εὐημερίαν δυσημερίαν εἶναι τὴν μεγίστην (2 Maccabees 5:6), prosperity over kin to be the greatest adversity."
+
 - lemma: "δύσις"
   senses:
     - sense: going-down
@@ -3810,6 +4093,12 @@
       gloss: ["malevolent"]
       why: "(LXX, supplied.) Ill-minded, hostile (δυσ- \"ill\" + μένος \"spirit\"): δυσμενῆ λαόν τινα, a certain malevolent people (Esther B.4); οἱ πάλαι καὶ νῦν δυσμενεῖς (B.7). \"Malevolent\" keeps it apart from πολέμιος \"hostile\" and from δυσνοέω \"be ill-disposed\"."
 
+- lemma: "δυσμενῶς"
+  senses:
+    - sense: malevolently
+      gloss: ["malevolently"]
+      why: "(LXX, supplied.) Adverb of δυσμενής \"malevolent\": with ill will. δυσμενῶς ἔχοντες τὰ πρὸς τὸν Ἰούδαν (2 Maccabees 14:11)."
+
 - lemma: "δυσμή"
   senses:
     - sense: setting
@@ -3825,11 +4114,37 @@
       gloss: ["be ill-disposed", "was ill-disposed", "were ill-disposed", "is ill-disposed", "are ill-disposed", "being ill-disposed", "been ill-disposed"]
       why: "(LXX, supplied.) To be ill-minded toward (δύσνοος): δυσνοοῦν τοῖς ἡμετέροις πράγμασιν, being ill-disposed to our affairs (Esther B.5). Dative of the object."
 
+- lemma: "δυσπέτημα"
+  senses:
+    - sense: mishap
+      gloss: ["mishap", "mishaps"]
+      why: "(LXX, supplied.) A bad fall (δυσ- + πίπτω \"fall\"), a mishap: συνμετασχὼν τοῦ ἔθνους δυσπετημάτων γενομένων (2 Maccabees 5:20), having shared in the nation's mishaps."
+
+- lemma: "δυσπολιόρκητος"
+  senses:
+    - sense: hard-to-besiege
+      gloss: ["hard to besiege"]
+      why: "(LXX, supplied.) δυς- + πολιορκέω \"besiege\": ἦν γὰρ δυσπολιόρκητον ... τὸ χωρίον (2 Maccabees 12:21)."
+
+- lemma: "δυσπρόσιτος"
+  senses:
+    - sense: hard-to-approach
+      gloss: ["hard to approach"]
+      why: "(LXX, supplied.) δυς- + πρόσειμι \"go toward\": δυσπρόσιτον τὸ χωρίον (2 Maccabees 12:21)."
+
 - lemma: "δυσσέβεια"
   senses:
     - sense: impiousness
       gloss: ["impiousness", "impiousnesses"]
       why: "(LXX, supplied.) Impiety, irreverence (δυσ- \"ill\" + σέβομαι \"revere\"): τῆς αὐτοῦ ἀκαθαρσίας καὶ δυσσεβείας (1 Esdras 1:42). \"Impiousness\" because ἀσέβημα has \"impiety\" and ἀσέβεια \"ungodliness\"."
+
+- lemma: "δυσσεβέω"
+  senses:
+    - sense: act-impiously
+      intransitive: true
+      verb: ["act impiously", "acted impiously", "acted impiously"]
+      gloss: ["act impiously", "acted impiously", "acts impiously", "acting impiously"]
+      why: "(LXX, supplied.) To be impious, the verb of δυσσεβής \"impious\": τὸ μὴ πολὺν χρόνον ἐᾶσθαι τοὺς δυσσεβοῦντας (2 Maccabees 6:13)."
 
 - lemma: "δυσσέβημα"
   senses:
@@ -3862,11 +4177,37 @@
       gloss: ["defamation", "defamations"]
       why: "(LXX, supplied.) Ill speech, slander (δυσ- + φήμη): ὥστε δυσφημίας ἐν τοῖς τόποις συνίστασθαι (3 Maccabees 2:26). \"Defamation\" is used by no other lemma."
 
+- lemma: "δύσφημος"
+  senses:
+    - sense: ill-speaking
+      gloss: ["ill-speaking"]
+      why: "(LXX, supplied.) Speaking ill, from δυσ- \"ill\" + φήμη \"speech\": τὴν χεῖρα τοῦ δυσφήμου (2 Maccabees 15:32), of the one who stretched out the hand and talked big against the house. \"Ill-speaking\" renders the two parts."
+
+- lemma: "δυσφορέω"
+  senses:
+    - sense: take-ill
+      intransitive: true
+      verb: ["take ill", "took ill", "taken ill"]
+      gloss: ["take ill", "took ill", "taken ill", "takes ill", "taking ill"]
+      why: "(LXX, supplied.) δυς- + φέρω, to bear badly, be vexed: ἐδυσφόρουν περὶ τῶν συνθηκῶν οἱ Πτολεμαεῖς (2 Maccabees 13:25)."
+
 - lemma: "δυσφόρως"
   senses:
     - sense: grievously
       gloss: ["grievously"]
       why: "(LXX, supplied.) Hard to bear, with vexation (δυσ- + φέρω \"bear\"): δυσφόρως εἶχον (3 Maccabees 3:8), they took it hard. \"Grievously\" for the burden hard to bear."
+
+- lemma: "δυσχέρεια"
+  senses:
+    - sense: difficulty
+      gloss: ["difficulty", "difficulties"]
+      why: "(LXX, supplied.) Hardness to handle (δυσχερής): τὴν οὖσαν δυσχέρειαν τοῖς θέλουσιν εἰσκυκλεῖσθαι (2 Maccabees 2:24). Shares \"difficulty\" with δυσκολία (the two do not meet in a verse)."
+
+- lemma: "δυσχερής"
+  senses:
+    - sense: distressing
+      gloss: ["distressing"]
+      why: "(LXX, supplied.) Hard to handle, grievous (δυσ- + χείρ \"hand\"): δυσχερεῖ πτώματι (2 Maccabees 9:7), προσαπέλθῃ τι δυσχερές (9:24). \"distressing\"; \"grievous\" is λυπηρός's and \"troublesome\" δύσχρηστος's."
 
 - lemma: "δύσχρηστος"
   senses:

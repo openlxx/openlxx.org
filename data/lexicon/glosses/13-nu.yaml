@@ -477,6 +477,20 @@
       gloss: ["Namram"]
       why: "Greek Ναμράμ (Numbers 32:36), transliterated by the #182 scheme: Namram."
 
+- lemma: "Ναναία"
+  senses:
+    - sense: name
+      female: true
+      gloss: ["Nanaia", "Nanaia's"]
+      why: "(LXX, supplied.) Greek Ναναία (2 Maccabees 1:13), transliterated by the #182 scheme: Nanaia. Feminine in the Greek, with a sacred place and priests: ἐν τῷ τῆς Ναναίας ἱερῷ, τῶν περὶ τὴν Ναναίαν ἱερέων (2 Maccabees 1:13)."
+
+- lemma: "Ναναῖον"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Nanaion"]
+      why: "(LXX, supplied.) Greek Ναναῖον (2 Maccabees 1:15), the place named for Ναναία, a neuter in -ον, transliterated by the #182 scheme: Nanaion. A place in the Greek, with its precinct: τῶν ἱερέων τοῦ Ναναίου (2 Maccabees 1:15)."
+
 - lemma: "ναός"
   senses:
     - sense: temple
@@ -1018,6 +1032,13 @@
       gloss: ["Nephthalieim"]
       why: "Greek Νεφθαλιείμ (Genesis 10:13), transliterated by the #182 scheme: Nephthalieim, the same in the plural."
 
+- lemma: "Νεφθάρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Nephthar"]
+      why: "(LXX, supplied.) Greek Νεφθάρ (2 Maccabees 1:36), transliterated by the #182 scheme: Nephthar. The name given to the place of the hidden fire: προσηγόρευσαν ... τοῦτο Νεφθάρ, ὃ διερμηνεύεται Καθαρισμός (2 Maccabees 1:36)."
+
 - lemma: "νέφος"
   senses:
     - sense: cloudbank
@@ -1071,6 +1092,12 @@
     - sense: fresh-field
       gloss: ["fresh field", "fresh fields"]
       why: "(LXX, supplied.) Newly plowed land, the object of νεόω \"break fallow\": Νεώσατε ἑαυτοῖς νεώματα (Jeremiah 4:3). \"Fresh field\" keeps it apart from the verb."
+
+- lemma: "νεώς"
+  senses:
+    - sense: temple
+      gloss: ["temple", "temples"]
+      why: "(LXX, supplied.) The Attic form of ναός \"temple\", a different form so its own lemma, with ναός's gloss: προτείνας τὴν δεξιὰν ἐπὶ τὸν νεώ (2 Maccabees 14:33). The two do not meet in one verse."
 
 - lemma: "νεωστί"
   senses:
@@ -1359,6 +1386,11 @@
     - sense: grazing
       gloss: ["grazing"]
       why: "(LXX, supplied.) Roaming at pasture, grazing (νέμω \"graze\", νομή \"pasture\"): δάμαλις νομάς (1 Kingdoms 28:24), the woman's grazing heifer. Shares \"grazing\" with the participle of νέμω, the verb it is formed from; the alignment shows which Greek word stands behind it."
+    - sense: nomad
+      person: true
+      plural: "nomads"
+      gloss: ["nomad", "nomads"]
+      why: "As a noun, one who roams with flocks: ἐλαττονωθέντες οἱ νομάδες ἠξίουν (2 Maccabees 12:11), the Arabes of 12:10."
 
 - lemma: "Νόμβα"
   senses:
@@ -1378,6 +1410,11 @@
     - sense: presume
       gloss: ["presume", "presumed", "presumes", "presuming"]
       why: "To hold as custom or belief, consider (νόμος): φωστῆρας οὐρανοῦ πρυτάνεις κόσμου θεοὺς ἐνόμισαν (Wisdom 13:2), taking the lights of heaven for gods; Matthew 5:17, Acts 16:13. \"Presume\" keeps it apart from οἴομαι \"suppose\", δοκέω \"deem\" and ὑπολαμβάνω \"think\"."
+    - sense: be-customary
+      voice: active
+      verb: ["be customary", "was customary", "been customary"]
+      gloss: ["be customary", "is customary", "was customary", "being customary"]
+      why: "Passive, to be held by custom, to be customary: τοῖς νομιζομένοις θαλλῶν τοῦ ἱεροῦ (2 Maccabees 14:4), the customary fronds. Chosen by the form row."
 
 - lemma: "νομικός"
   senses:

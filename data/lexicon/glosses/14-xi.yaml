@@ -11,6 +11,12 @@
       gloss: ["turn yellow", "turned yellow", "turns yellow", "turning yellow"]
       why: "(LXX, supplied.) To be yellowish, show yellow (ξανθός \"yellow\"): θρὶξ ξανθίζουσα λεπτή (Leviticus 13:30-32)."
 
+- lemma: "Ξανθικός"
+  senses:
+    - sense: name
+      gloss: ["Xanthikos"]
+      why: "(LXX, supplied.) Greek Ξανθικός (2 Maccabees 11:30), transliterated by the #182 scheme: Xanthikos. A month's name: μέχρι τριακάδος Ξανθικοῦ (11:30), Ξανθικοῦ πεντεκαιδεκάτῃ (11:33)."
+
 - lemma: "ξανθός"
   senses:
     - sense: yellow
@@ -38,6 +44,12 @@
       plural: "guest gifts"
       why: "(LXX, supplied.) A gift given to a guest or host (ξένος \"stranger, guest\"), and so a present brought by a subject: Moab and the Syrian became David's εἰς δούλους φέροντας ξένια (2 Kingdoms 8:2, 6). \"Guest gift\" keeps the root ξένος and keeps it apart from δῶρον \"gift\"."
 
+- lemma: "ξένιος"
+  senses:
+    - sense: hospitable
+      gloss: ["hospitable"]
+      why: "(LXX, supplied.) Of guests and strangers (ξένος \"stranger\"), the title of Zeus as their protector: Διὸς ξενίου (2 Maccabees 6:2), printed lowercase. Not the noun ξένιον \"guest gift\"."
+
 - lemma: "ξενισμός"
   senses:
     - sense: hospitality
@@ -63,6 +75,13 @@
     - sense: strange
       gloss: ["strange"]
       why: "The adjective with a thing or a person, foreign, unfamiliar, never seen before: ἐκεῖνοι δὲ ξένον εὕρωσι θάνατον (Wisdom 19:5); οὗτοι δὲ εὐεργέτας ξένους ἐδουλοῦντο (19:14). \"Strange\" for the adjective, beside the nouns \"guest\" and \"outsider\"; chosen by override."
+
+- lemma: "ξενοτροφέω"
+  senses:
+    - sense: nourish-outsiders
+      verb: ["nourish outsiders", "nourished outsiders", "nourished outsiders"]
+      gloss: ["nourish outsiders", "nourished outsiders", "nourishes outsiders", "nourishing outsiders"]
+      why: "(LXX, supplied.) To feed and keep foreigners (ξένος \"outsider\" + τρέφω \"nourish\"), hired soldiers: Γοργίας ... ἐξενοτρόφει (2 Maccabees 10:14). \"Nourish outsiders\", from the glosses of its parts."
 
 - lemma: "Ξέρξης"
   senses:

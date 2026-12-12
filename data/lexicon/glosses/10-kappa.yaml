@@ -232,6 +232,12 @@
       gloss: ["purification", "purifications"]
       why: "(LXX, supplied.) Cleansing, purification, the noun of καθαίρω: αἱ ἡμέραι καθάρσεως αὐτῆς, the days of a mother's purification after childbirth (Leviticus 12:4, 6). \"Purification\" keeps it apart from καθαρισμός \"cleansing\"; ἁγνίζω has the verb \"purify\"."
 
+- lemma: "καθαρῶς"
+  senses:
+    - sense: purely
+      gloss: ["purely"]
+      why: "(LXX, supplied.) The adverb of καθαρός \"clean, pure\": καὶ οὗτος οὖν καθαρῶς μετήλλαξεν (2 Maccabees 7:40)."
+
 - lemma: "καθέδρα"
   senses:
     - sense: bench
@@ -266,6 +272,12 @@
       verb: ["be asleep"]
       gloss: ["be asleep", "was asleep", "were asleep", "is asleep", "are asleep", "am asleep", "been asleep", "being asleep"]
       why: "To sleep, lie asleep (Genesis 28:13 ἐφ’ ἧς σὺ καθεύδεις, \"on which you are asleep\"; Matthew 8:24; 1 Thessalonians 5:6). \"Be asleep\" keeps it apart from ὑπνόω \"sleep\" and κοιμάομαι \"lie down\"."
+
+- lemma: "καθηγεμών"
+  senses:
+    - sense: leader
+      gloss: ["leader", "leaders"]
+      why: "(LXX, supplied.) One who leads the way (κατά + ἡγεμών \"chief\"): καθηγεμόνα τῶν ἀγώνων ταττόμενοι τὸν θυμόν (2 Maccabees 10:28). \"Leader\", apart from ἡγεμών \"chief\"."
 
 - lemma: "καθήκω"
   senses:
@@ -846,6 +858,13 @@
       gloss: ["fair-childed"]
       why: "(LXX, supplied.) With fair children (καλός \"fair\" + παῖς \"child\"): ἡ πολύπαις καὶ καλλίπαις (4 Maccabees 16:10). Rendered part for part."
 
+- lemma: "Καλλισθένης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Kallisthenes"]
+      why: "Greek Καλλισθένης (2 Maccabees 8:33, Καλλισθένην), transliterated by the #182 scheme: Kallisthenes. One person in the Greek: Καλλισθένην ... εἰς ἐνοίκιον πεφευγότα, a masculine participle (8:33). (LXX, supplied.)"
+
 - lemma: "καλλονή"
   senses:
     - sense: splendor
@@ -941,6 +960,12 @@
       plural: "arches"
       gloss: ["arch", "arches"]
       why: "(LXX, supplied.) A vaulted covering, an arched roof: ὁ στήσας ὡς καμάραν τὸν οὐρανόν (Isaiah 40:22), who set up the heaven as an arch. \"Vault\" would be the closest English, but the owner rejected \"vault\" (as a replacement for \"firmament\", AGENTS.md rule 9), so \"arch\" is used. Put to the owner and confirmed (2026-12-07, #86, O55)."
+
+- lemma: "κάματος"
+  senses:
+    - sense: toil
+      gloss: ["toil", "toils"]
+      why: "(LXX, supplied.) Toil, weariness (κάμνω \"be weary\"): καμάτων πλήθη (2 Maccabees 5:3), as Swete prints it, multitudes of toils."
 
 - lemma: "Καμέιν"
   senses:
@@ -1304,6 +1329,13 @@
       gloss: ["Karnain"]
       why: "Greek Καρνάιν (Genesis 14:5), transliterated by the #182 scheme: Karnain."
 
+- lemma: "Κάρνιον"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Karnion"]
+      why: "Greek Κάρνιον (2 Maccabees 12:21), transliterated by the #182 scheme: Karnion. A place in the Greek: εἰς τὸ λεγόμενον Κάρνιον· ἦν γὰρ δυσπολιόρκητον ... τὸ χωρίον."
+
 - lemma: "καρόω"
   senses:
     - sense: stupefy
@@ -1499,6 +1531,13 @@
       gloss: ["kasia"]
       why: "(LXX, supplied.) A fragrant bark, a spice: σμύρνα καὶ στακτὴ καὶ κασία ἀπὸ τῶν ἱματίων σου (Psalm 44:9). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: kasia. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
+- lemma: "Κασπείν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kaspein"]
+      why: "Greek Κασπείν (2 Maccabees 12:13), transliterated by the #182 scheme: Kaspein. A place in the Greek: τινα πόλιν ..., ὄνομα δὲ Κασπείν."
+
 - lemma: "κασσιτέρινος"
   senses:
     - sense: tin
@@ -1554,6 +1593,10 @@
       verb: ["cast down", "cast down", "cast down"]
       gloss: ["cast down", "casts down", "casting down"]
       why: "To throw down, overthrow (κατά + βάλλω \"cast\"): the people with Joab ἐνοοῦσαν καταβαλεῖν τὸ τεῖχος (2 Kingdoms 20:15), the wall of Abel; 2 Corinthians 4:9 καταβαλλόμενοι. \"Cast down\" keeps βάλλω \"cast\" visible and apart from ῥίπτω \"throw\"."
+    - sense: lay-down
+      verb: ["lay down", "laid down", "laid down"]
+      gloss: ["lay down", "laid down", "lays down", "laying down"]
+      why: "The middle, to lay down a foundation, found: ὡς καταβαλλόμενος βιβλιοθήκην ἐπισυνήγαγεν (2 Maccabees 2:13); καταβολή \"foundation\". Shares \"lay down\" with κατακλίνω (the two do not meet in a verse)."
 
 - lemma: "καταβαρύνω"
   senses:
@@ -1621,6 +1664,12 @@
       gloss: ["clamor", "clamored", "clamors", "clamoring"]
       why: "(LXX, supplied.) To cry out loudly, against or to someone, clamor (Exodus 5:15 κατεβόησαν πρὸς Φαραώ, the scribes complaining to Pharaoh). \"Clamor\" keeps it apart from βοάω \"cry out\" and κράζω \"shout\"."
 
+- lemma: "καταβολή"
+  senses:
+    - sense: foundation
+      gloss: ["foundation", "foundations"]
+      why: "(LXX, supplied.) A laying down, the foundation of a building (καταβάλλω): ἀρχιτέκτονι τῆς ὅλης καταβολῆς φροντιστέον (2 Maccabees 2:29); Matthew 13:35, Hebrews 4:3. Shares \"foundation\" with θεμέλιος (the two do not meet in a verse)."
+
 - lemma: "καταβόσκω"
   senses:
     - sense: graze-down
@@ -1646,6 +1695,12 @@
     - sense: underground
       gloss: ["underground"]
       why: "(LXX, supplied.) Under the earth, on the ground level, lowest (Genesis 6:16, the ark's κατάγαια, its lowest deck). \"Underground\" renders κατά + γῆ word for word."
+
+- lemma: "καταγγέλλω"
+  senses:
+    - sense: herald
+      gloss: ["herald", "heralded", "heralds", "heralding"]
+      why: "To announce abroad (κατά + ἀγγέλλω \"report\"): κατήγγελλεν ὑπέρμαχον ἔχειν τοὺς Ἰουδαίους (2 Maccabees 8:36), πάντα τόπον ... ἐπελεύσεσθαι καταγγέλλοντα τὸ τοῦ θεοῦ κράτος (9:17). \"herald\" as a verb, since \"proclaim\" is κηρύσσω's, \"announce\" ἐξαγγέλλω's and \"declare\" ἀναγγέλλω's; κῆρυξ has \"herald\" as a noun."
 
 - lemma: "καταγέλαστος"
   senses:
@@ -1793,6 +1848,12 @@
     - sense: subjugate
       gloss: ["subjugate", "subjugated", "subjugates", "subjugating"]
       why: "To reduce to slavery, subjugate (Genesis 47:21 τὸν λαὸν κατεδουλώσατο αὐτῷ εἰς παῖδας, Joseph made the people servants of Pharaoh; 2 Corinthians 11:20; Galatians 2:4). \"Subjugate\" keeps it apart from δουλόω \"enslave\". (LXX form supplied.)"
+
+- lemma: "καταδρομή"
+  senses:
+    - sense: charge
+      gloss: ["onrush", "onrushes"]
+      why: "(LXX, supplied.) A running down upon (κατά + δρόμος \"run\"), a charge: προσβολὰς γινομένας καὶ καταδρομὰς ἑκατέρων (2 Maccabees 5:3). \"Onrush\" keeps it apart from αἰτία \"charge\"."
 
 - lemma: "καταδυναστεία"
   senses:
@@ -2233,6 +2294,9 @@
       verb: ["change about", "changed about", "changed about"]
       gloss: ["change about", "changed about", "changes about", "changing about"]
       why: "To change thoroughly, exchange; in the New Testament to reconcile (Romans 5:10; 2 Corinthians 5:18-20), which will be its own sense. Here intransitive: πῶς κατήλλαξεν; πῶς ἔστρεψεν νῶτον Μωάβ; (Jeremiah 48:39). \"Change about\" because ἀλλάσσω has \"change\", ἀλλοιόω \"alter\" and μεταλλάσσω \"change over\". (LXX form supplied.)"
+    - sense: reconcile
+      gloss: ["reconcile", "reconciled", "reconciles", "reconciling"]
+      why: "To bring from enmity to friendship; passive with the dative, be reconciled to: καταλλαγείη ὑμῖν (2 Maccabees 1:5), of God; Romans 5:10, 2 Corinthians 5:18-20. Shares \"reconcile\" with διαλλάσσω (the two do not meet in a verse)."
 
 - lemma: "καταλογίζομαι"
   senses:
@@ -2538,6 +2602,13 @@
       gloss: ["rely fully", "relied fully", "relies fully", "relying fully"]
       why: "(LXX, supplied.) The intransitive second perfect καταπέποιθα, as πέποιθα of πείθω \"rely\": to rely fully, be confident: Κατεπεποίθεις ἐν τῷ κάλλει σου (Ezekiel 16:15), \"you had relied fully on your beauty\". \"Rely fully\" keeps πείθω's \"rely\" with the κατα-; \"be confident\" is another lemma's. Chosen by the form row."
 
+- lemma: "καταπειράζω"
+  senses:
+    - sense: try-out
+      verb: ["try out", "tried out", "tried out"]
+      gloss: ["try out", "tried out", "tries out", "trying out"]
+      why: "(LXX, supplied.) κατά + πειράζω \"try\", to make trial of: κατεπείρασεν διὰ μεθόδων τοὺς τόπους (2 Maccabees 13:18)."
+
 - lemma: "καταπείρω"
   senses:
     - sense: pierce-down
@@ -2821,6 +2892,10 @@
       genitive: "over"
       gloss: ["domineer", "domineered", "domineers", "domineering"]
       why: "(LXX, supplied.) To rule over, lord it over, with the genitive (Numbers 16:13 ὅτι κατάρχεις ἡμῶν ἄρχων, \"that you domineer over us [as] ruler\"). \"Domineer\" keeps it apart from ἄρχω \"rule\" and κατακυριεύω."
+    - sense: lead-off
+      verb: ["lead off", "led off", "led off"]
+      gloss: ["lead off", "led off", "leads off", "leading off"]
+      why: "The middle, to begin a rite or a prayer for others to follow: καταρχομένου Ἰωνάθου τῶν τε λοιπῶν ἐπιφωνούντων (2 Maccabees 1:23)."
 
 - lemma: "κατασβέννυμι"
   senses:
@@ -3147,6 +3222,13 @@
       gloss: ["lacerate", "lacerated", "lacerates", "lacerating"]
       why: "(LXX, supplied.) To wound all over (τιτρώσκω \"wound\" with κατά): τὰ πλευρὰ κατετιτρώσκετο (4 Maccabees 6:6). \"Lacerate\" because κατατέμνω has \"gash\"."
 
+- lemma: "κατατολμάω"
+  senses:
+    - sense: venture
+      actor: person
+      gloss: ["venture", "ventured", "ventures", "venturing"]
+      why: "(LXX, supplied.) κατά, strengthening, and τολμάω \"dare\": to dare boldly, take it upon oneself: venture (2 Maccabees 3:24 πάντας τοὺς κατατολμήσαντας συνελθεῖν); \"venture\" to keep it apart from τολμάω \"dare\"."
+
 - lemma: "κατατοξεύω"
   senses:
     - sense: shoot-down
@@ -3278,6 +3360,12 @@
       genitive: ""
       gloss: ["despise", "despised", "despises", "despising"]
       why: "To think down on, despise (Genesis 27:12 ἔσομαι ἐναντίον αὐτοῦ ὡς καταφρονῶν, \"as despising\", Jacob fearing to seem to make light of his father; Matthew 6:24; Hebrews 12:2). (LXX form supplied.)"
+
+- lemma: "καταφρόνησις"
+  senses:
+    - sense: contempt
+      gloss: ["contempt"]
+      why: "(LXX, supplied.) The noun of καταφρονέω \"despise\": contempt (2 Maccabees 3:18 διὰ τὸ μὴ μέλλειν εἰς καταφρόνησιν ἔρχεσθαι τὸν τόπον). Other lemmas share the English \"contempt\"; this one is the noun of καταφρονέω."
 
 - lemma: "καταφρονητής"
   senses:
@@ -3512,6 +3600,13 @@
     - sense: devour
       gloss: ["devour", "devoured", "devours", "devouring"]
       why: "To eat up, devour (Genesis 40:17, the birds devouring the baker's bread; Matthew 13:4, the birds devoured the seed). Kept apart from ἐσθίω \"eat\"."
+
+- lemma: "κατευθικτέω"
+  senses:
+    - sense: strike-home
+      verb: ["strike home", "struck home", "struck home"]
+      gloss: ["strike home", "struck home", "strikes home", "striking home"]
+      why: "(LXX, supplied.) κατά + εὐθικτέω \"hit the mark\": to hit home. τῇ δὲ πληγῇ μὴ κατευθικτήσας (2 Maccabees 14:43), the blow not going true."
 
 - lemma: "κατευθύνω"
   senses:
@@ -4365,11 +4460,24 @@
       gloss: ["Kedar"]
       why: "Greek Κηδάρ (Genesis 25:13), transliterated by the #182 scheme: Kedar."
 
+- lemma: "κηδεία"
+  senses:
+    - sense: funeral
+      gloss: ["funeral", "funerals"]
+      why: "(LXX, supplied.) Care for the dead (κήδω \"care for\"), funeral rites: τὰ πρὸς τὴν κηδίαν αὐτῶν (2 Maccabees 4:49), κηδίας οὐδ’ ἥστινος (5:10); Swete prints κηδία, an ει/ι spelling."
+
 - lemma: "κηδεμονία"
   senses:
     - sense: solicitude
       gloss: ["solicitude"]
       why: "(LXX, supplied.) Care, guardianship (κήδομαι \"care for\"): τῆς εἰς τὸν βασιλέα κηδεμονίας (4 Maccabees 4:4), τὴν τοῦ ἱεροῦ κηδεμονίαν (4:20)."
+
+- lemma: "κηδεμών"
+  senses:
+    - sense: guardian
+      person: true
+      gloss: ["guardian", "guardians"]
+      why: "(LXX, supplied.) One who cares for (κήδομαι \"care\"; κηδεμονία \"solicitude\"): τὸν κηδεμόνα τῶν ὁμοεθνῶν (2 Maccabees 4:2), the guardian of the compatriots."
 
 - lemma: "κηλιδόω"
   senses:
@@ -4572,6 +4680,12 @@
     - sense: crave
       gloss: ["crave", "craved", "craves", "craving"]
       why: "(LXX, supplied.) To have the cravings of pregnancy, and so to conceive (κίσσα, the craving of a pregnant woman): καὶ ἐν ἁμαρτίαις ἐκίσσησέν με ἡ μήτηρ μου (Psalm 50:7), beside συνελήμφθην (συλλαμβάνω \"conceive\") in the same verse. \"Crave\" is the gloss of its compound ἐγκισσάω, the same root; shared because English has no other word for it. Put to the owner and confirmed (2026-12-07, #86, O57)."
+
+- lemma: "κισσός"
+  senses:
+    - sense: ivy
+      gloss: ["ivy", "ivies"]
+      why: "(LXX, supplied.) Ivy, worn in Dionysos's procession: κισσοὺς ἔχοντες πομπεύειν τῷ Διονύσῳ (2 Maccabees 6:7). Compare κισσόφυλλον."
 
 - lemma: "κισσόφυλλον"
   senses:
@@ -5071,11 +5185,24 @@
       gloss: ["lay to rest", "laid to rest", "lays to rest", "laying to rest"]
       why: "(LXX sense, supplied.) Of the dead, to lay to rest: ἐκοίμισαν αὐτὸν ἐπὶ τῆς κλίνης (2 Chronicles 16:14), Asa laid on his bier, as κοιμάομαι \"lie down\" is said of dying. \"Lulled him\" would be wrong of a corpse. Chosen by form row."
 
+- lemma: "κοινολογία"
+  senses:
+    - sense: conference
+      gloss: ["conference", "conferences"]
+      why: "(LXX, supplied.) κοινός \"common\" + λόγος: a talking together, a parley. τὴν ἁρμόζουσαν ἐποιήσαντο κοινολογίαν (2 Maccabees 14:22)."
+
 - lemma: "κοινός"
   senses:
     - sense: common
       gloss: ["common"]
       why: "Shared, common; in the NT also ritually common, unclean (Mark 7:2; Acts 10:14): κοινὸν τὸ πρόσταγμα ἡμῶν ἐστίν, our ordinance is common (Esther D.10), the king to Esther; Acts 2:44; 4:32 ἅπαντα κοινά; Titus 1:4. \"Common\" carries both senses as in older English."
+
+- lemma: "Κόιντος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Kointos"]
+      why: "(LXX, supplied.) Greek Κόιντος (2 Maccabees 11:34), transliterated by the #182 scheme: Kointos. One person in the Greek, an envoy of the Rhomaioi: Κόιντος Μέμμιος, Τίτος Μάνιος, πρεσβῦται Ῥωμαίων (11:34)."
 
 - lemma: "κοινωνέω"
   senses:
@@ -5512,6 +5639,14 @@
       gloss: ["pupil", "pupils"]
       why: "(LXX, supplied.) A girl, and so the pupil of the eye, the little figure seen in it: διεφύλαξεν αὐτὸν ὡς κόραν ὀφθαλμοῦ (Deuteronomy 32:10). \"Girl\" will be its own sense where it occurs."
 
+- lemma: "Κορίνθιος"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Korinthioi"
+      gloss: ["Korinthios", "Korinthioi"]
+      why: "Greek Κορίνθιος (2 Maccabees 11:21), of Korinthos, here naming a month in a date: Διὸς Κορινθίου (11:21); Κορινθίων ἀκούοντες (Acts 18:8). Transliterated by the #182 scheme as a gentilic: Korinthios, plural Korinthioi, the Greek plural."
+
 - lemma: "κόριον"
   senses:
     - sense: coriander
@@ -5584,7 +5719,7 @@
 - lemma: "κόσμος"
   senses:
     - sense: adornment
-      gloss: ["adornment"]
+      gloss: ["adornment", "adornments"]
       why: "The root sense of κόσμος is order, arrangement, adornment (1 Peter 3:3). Genesis 2:1 συνετελέσθησαν ὁ οὐρανὸς καὶ ἡ γῆ καὶ πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\", the array of heaven and earth now finished. The New Testament's usual sense, \"world\", becomes its own sense when first translated; the owner may prefer \"world\" or \"array\" here."
     - sense: world
       gloss: ["world", "worlds"]
@@ -5771,6 +5906,13 @@
       gloss: ["mixing bowl", "mixing bowls"]
       why: "(LXX, supplied.) A mixing bowl, the bowl for mixing wine with water (from κεράννυμι \"mix\"): the bowls into which Moses poured half the blood (Exodus 24:6), and the cup-shaped bowls on the lampstand's reeds (25:31-34). \"Mixing bowl\" keeps it apart from φιάλη \"bowl\" (27:3) and ποτήριον \"cup\". Tabernacle term."
 
+- lemma: "Κράτης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Krates"]
+      why: "Greek Κράτης (2 Maccabees 4:29, Κράτητα τὸν ἐπὶ τῶν Κυπρίων), transliterated by the #182 scheme: Krates. One person: left as successor, the one over the Kyprioi."
+
 - lemma: "κράτησις"
   senses:
     - sense: mastery
@@ -5845,6 +5987,13 @@
     - sense: hanging
       gloss: ["hanging"]
       why: "(LXX, supplied.) Hung up, hanging (κρεμάννυμι \"hang\"); τὰ κρεμαστά, places hung high on the cliffs: καὶ τὰ σπήλαια καὶ τὰ κρεμαστά (Judges 6:2), the refuges Israel made from Midian."
+
+- lemma: "κρημνίζω"
+  senses:
+    - sense: throw-headlong
+      verb: ["throw headlong", "threw headlong", "thrown headlong"]
+      gloss: ["throw headlong", "threw headlong", "thrown headlong", "throws headlong", "throwing headlong"]
+      why: "(LXX, supplied.) To throw down a cliff (κρημνός \"cliff\"): κατὰ τοῦ τείχους ἐκρήμνισαν (2 Maccabees 6:10). \"Throw headlong\" because \"hurl down\" is κατακρημνίζω's."
 
 - lemma: "κρημνός"
   senses:
@@ -6000,6 +6149,12 @@
     - sense: name
       gloss: ["Krouma"]
       why: "Greek Κρουμά (4 Kingdoms 23:36), transliterated by the #182 scheme: Krouma."
+
+- lemma: "κρουνηδόν"
+  senses:
+    - sense: gushingly
+      gloss: ["gushingly"]
+      why: "(LXX, supplied.) Adverb from κρουνός \"spring, gush\": in streams. φερομένων κρουνηδὸν τῶν αἱμάτων (2 Maccabees 14:45)."
 
 - lemma: "κρούω"
   senses:
@@ -6369,12 +6524,26 @@
       gloss: ["cypress", "cypresses"]
       why: "(LXX, supplied.) The cypress tree: τὰ ἐκλεκτὰ κυπαρίσσων αὐτοῦ (4 Kingdoms 19:23), of Lebanon."
 
+- lemma: "Κυπριάρχης"
+  senses:
+    - sense: name
+      gloss: ["Kypriarches"]
+      why: "Greek Κυπριάρχης (2 Maccabees 12:2), a title printed with Swete's capital (Κύπρος + ἄρχω, the governor of Cyprus), kept as a name and transliterated by the #182 scheme: Kypriarches. Νικάνωρ ὁ Κυπριάρχης."
+
 - lemma: "κυπρίζω"
   senses:
     - sense: bud
       intransitive: true
       gloss: ["bud", "budded", "buds", "budding"]
       why: "(LXX, supplied.) Of vines, to be in flower (κύπρος \"henna blossom\"): αἱ ἄμπελοι κυπρίζουσιν (Song 2:13, 15). \"Bud\" keeps it apart from ἀνθέω \"bloom\", ἐξανθέω \"blossom\" and its noun κυπρισμός \"flowering\"."
+
+- lemma: "Κύπριος"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Kyprioi"
+      gloss: ["Kyprios", "Kyprioi"]
+      why: "Greek Κύπριος, one of the people of Κύπρος (2 Maccabees 4:29, τὸν ἐπὶ τῶν Κυπρίων), transliterated by the #182 scheme with its Greek plural: Kyprios, Kyprioi."
 
 - lemma: "κυπρισμός"
   senses:
@@ -6388,11 +6557,27 @@
       gloss: ["henna", "hennas"]
       why: "(LXX, supplied.) The henna plant and its fragrant blossom: βότρυς τῆς κύπρου (Song 1:14); κύπροι μετὰ νάρδων (4:13). Feminine; not the island Cyprus."
 
+- lemma: "Κύπρος"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kypros"]
+      why: "Greek Κύπρος (2 Maccabees 10:13), transliterated by the #182 scheme: Kypros. A place in the Greek, the island a governor was entrusted with and left: διὰ τὸ τὴν Κύπρον ἐμπιστευθέντα ... ἐκλιπεῖν (10:13); ἀπέπλευσαν εἰς Κύπρον (Acts 13:4). The lowercase κύπρος \"henna\" is its own lemma."
+
 - lemma: "κύπτω"
   senses:
     - sense: stoop
       gloss: ["stoop", "stooped", "stoops", "stooping"]
       why: "To bend down, stoop (Genesis 24:26, 48; 43:28 κύψαντες προσεκύνησαν, \"having stooped they bowed\"; Mark 1:7; John 8:6). (LXX form supplied.)"
+
+- lemma: "Κυρηναῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Kyrenaioi"
+      gloss: ["Kyrenaios", "Kyrenaioi"]
+      why: "(LXX, supplied.) Greek Κυρηναῖος (2 Maccabees 2:23), one of Κυρήνη, transliterated by the #182 scheme: Kyrenaios, plural Kyrenaioi, the Greek plural. One person in the Greek: Ἰάσωνος τοῦ Κυρηναίου (2 Maccabees 2:23)."
 
 - lemma: "κυρία"
   senses:
@@ -6403,6 +6588,12 @@
     - sense: lordship
       gloss: ["lordship"]
       why: "(LXX, supplied.) The abstract noun, lordship, dominion (as κυριεία): ὁ βραχίων μετὰ κυρίας (Isaiah 40:10), the arm [comes] with lordship. \"Lordship\" because δυναστεία has \"dominion\"; for the owner, and confirmed (2026-12-07, #86, O57)."
+
+- lemma: "κυριακός"
+  senses:
+    - sense: lordly
+      gloss: ["lordly"]
+      why: "(LXX, supplied.) Belonging to a lord, from κύριος: Ἀδὰρ λέγεται τῇ κυριακῇ φωνῇ (2 Maccabees 15:36), as Swete prints it (his apparatus gives Συριακη to other copies). \"Lordly\" keeps the root of \"lord\"."
 
 - lemma: "κυριεύω"
   senses:

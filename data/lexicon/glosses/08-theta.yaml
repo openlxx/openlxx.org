@@ -182,6 +182,12 @@
       gloss: ["Thalei"]
       why: "Greek Θαλεί (2 Esdras 10:28), transliterated by the #182 scheme: Thalei."
 
+- lemma: "θαλλός"
+  senses:
+    - sense: frond
+      gloss: ["frond", "fronds"]
+      why: "(LXX, supplied.) A young branch, a green shoot (θάλλω \"bloom\"), brought as a gift: τοῖς νομιζομένοις θαλλῶν τοῦ ἱεροῦ (2 Maccabees 14:4). \"Frond\" because \"branch\", \"shoot\" and \"sprig\" are other lemmas'."
+
 - lemma: "θάλλω"
   senses:
     - sense: flourish
@@ -616,6 +622,12 @@
       gloss: ["marvelous"]
       why: "(LXX, supplied.) Marvelous, to be marveled at (θαυμάζω \"marvel at\"); plural τὰ θαυμάσια, marvelous deeds (Exodus 3:20, ἐν πᾶσι τοῖς θαυμασίοις μου; Matthew 21:15)."
 
+- lemma: "θαυμασμός"
+  senses:
+    - sense: wonderment
+      gloss: ["wonderment"]
+      why: "(LXX, supplied.) A marveling (θαυμάζω \"marvel\"): ἄξια θαυμασμοῦ γέγονεν (2 Maccabees 7:18)."
+
 - lemma: "θαυμαστός"
   senses:
     - sense: wonderful
@@ -924,6 +936,12 @@
       gloss: ["foundation-laying", "foundation-layings"]
       why: "(LXX, supplied.) The act of laying a foundation, the noun of θεμελιόω: αἰνεῖν τῷ κυρίῳ ἐπὶ θεμελιώσει οἴκου Κυρίου, the shout at the laying of the temple's foundation (2 Esdras 3:11-12, Ezra 3:11-12). \"Foundation-laying\" because \"foundation\" is θεμέλιος and \"founding\" is a form of θεμελιόω."
 
+- lemma: "θέμις"
+  senses:
+    - sense: lawful
+      gloss: ["lawful"]
+      why: "(LXX, supplied.) What is established as right by custom; in ἃ μὴ θέμις (2 Maccabees 12:14) the noun stands as the predicate, \"which [is] not lawful\", so the English is the predicate word. Not δίκαιος \"righteous\" or ἔξεστι."
+
 - lemma: "θεμιτός"
   senses:
     - sense: permissible
@@ -942,6 +960,20 @@
       person: true
       gloss: ["Theodotos"]
       why: "Greek Θεόδοτος (3 Maccabees 1:2), transliterated by the #182 scheme: Theodotos. One person: Θεόδοτος δέ τις ... διανοηθείς, the subject of a singular participle and verb."
+
+- lemma: "θεόκτιστος"
+  senses:
+    - sense: god-created
+      gloss: ["God-created"]
+      why: "(LXX, supplied.) Created by God (θεός + κτίζω \"create\"): τῆς ἁγίας καὶ θεοκτίστου νομοθεσίας (2 Maccabees 6:23)."
+
+- lemma: "θεομαχέω"
+  senses:
+    - sense: fight-against-deity
+      intransitive: true
+      verb: ["fight against deity", "fought against deity", "fought against deity"]
+      gloss: ["fight against deity", "fought against deity", "fights against deity", "fighting against deity"]
+      why: "(LXX, supplied.) To fight against God (θεός + μάχομαι \"fight\"): μὴ νομίσῃς ἀθῷος ἔσεσθαι θεομαχεῖν ἐπιχειρήσας (2 Maccabees 7:19); Acts 5:39 has θεομάχοι. \"Deity\", not \"God\": the word has no θεός of its own for the lint to align a name to."
 
 - lemma: "θεός"
   senses:
@@ -1190,6 +1222,13 @@
       gloss: ["observation", "observations"]
       why: "(LXX, supplied.) A looking at, a viewing (θεωρέω \"view\"): εἰσεπορεύοντο ἐπὶ θεωρίαν ἰδεῖν τὴν γραφήν (Daniel 5:7 Old Greek); Luke 23:48 ἐπὶ τὴν θεωρίαν ταύτην, the crowds come to the sight. \"Observation\" because θέα has \"spectacle\" and ἐπίσκεψις \"inspection\"."
 
+- lemma: "θεωρός"
+  senses:
+    - sense: festival-envoy
+      person: true
+      gloss: ["festival envoy", "festival envoys"]
+      why: "(LXX, supplied.) One sent to view (θεωρέω \"view\") a festival or its games on a city's behalf: ἀπέστειλεν Ἰάσων ... θεωροὺς ὡς ἀπὸ Ἱεροσολύμων Ἀντιοχέας (2 Maccabees 4:19), to the five-yearly contest at Tyros (4:18)."
+
 - lemma: "Θηβής"
   senses:
     - sense: name
@@ -1297,11 +1336,23 @@
       gloss: ["beast", "beasts"]
       why: "A wild animal, beast (Genesis 1:24-25; 2:19-20; 3:1, 14; Mark 1:13). \"Beast\" so the same word stays recognizable in Revelation 13 (the beast). κτῆνος takes \"livestock\" and ζῷον \"animal\"."
 
+- lemma: "θηριόω"
+  senses:
+    - sense: brutalize
+      gloss: ["brutalize", "brutalized", "brutalizes", "brutalizing"]
+      why: "(LXX, supplied.) To make into a beast (θηρίον \"beast\"); passive, to be made savage: τεθηριωμένος τῇ ψυχῇ (2 Maccabees 5:11), brutalized in the soul."
+
 - lemma: "θηριώδης"
   senses:
     - sense: beastly
       gloss: ["beastly"]
       why: "(LXX, supplied.) Like a wild beast, savage (θηρίον \"beast\"): θηριωδέστατε (4 Maccabees 12:13), of the tyrant."
+
+- lemma: "θηριωδῶς"
+  senses:
+    - sense: beastlike
+      gloss: ["beastlike"]
+      why: "(LXX, supplied.) In the manner of a wild beast, from θηριώδης (θηρίον \"beast\"): ἐνέσεισαν θηριωδῶς τῷ τείχει (2 Maccabees 12:15)."
 
 - lemma: "θησαυρίζω"
   senses:
@@ -1592,6 +1643,20 @@
     - sense: thrael
       gloss: ["thrael"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, printed lowercase by Swete, indeclinable: καὶ τὸ θραὲλ τοῦ οἴκου ὕψος κύκλῳ (Ezekiel 41:8), in the measuring of the temple's side rooms. The Greek does not translate it, so the English transliterates it. For the owner."
+
+- lemma: "Θρᾷξ"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Thrakes"
+      gloss: ["Thrax", "Thrakes"]
+      why: "Greek Θρᾷξ (2 Maccabees 12:35 Θρᾳκῶν), transliterated by the #182 scheme: Thrax, plural Thrakes, the Greek plural: τῶν ἱππέων τινὸς Θρᾳκῶν."
+
+- lemma: "Θρασαῖος"
+  senses:
+    - sense: name
+      gloss: ["Thrasaios"]
+      why: "Greek Θρασαῖος (2 Maccabees 3:5, the genitive after Ἀπολλώνιον), transliterated by the #182 scheme: Thrasaios."
 
 - lemma: "θράσος"
   senses:
@@ -1929,6 +1994,12 @@
     - sense: tholatha
       gloss: ["tholatha"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, beside \"songs\": ποιῆσαι ἐνκαίνια καὶ εὐφροσύνην ἐν θωλαθὰ καὶ ἐν ᾠδαῖς (2 Esdras 22:27). The Greek does not translate it, so the literal layer transliterates it. Indeclinable."
+
+- lemma: "θωρακισμός"
+  senses:
+    - sense: breastplating
+      gloss: ["breastplating", "breastplatings"]
+      why: "(LXX, supplied.) An arming with the breastplate (θώραξ \"breastplate\", θωρακίζω \"arm with breastplate\"): παντοίους θωρακισμούς (2 Maccabees 5:3), all sorts of breastplatings seen in the air."
 
 - lemma: "θώραξ"
   senses:

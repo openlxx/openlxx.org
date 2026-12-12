@@ -601,6 +601,15 @@
       gloss: ["Galamaan"]
       why: "Greek Γαλαμαάν (2 Kingdoms 5:16), transliterated by the #182 scheme: Galamaan."
 
+- lemma: "Γαλάτης"
+  senses:
+    - sense: galatian
+      gentilic: true
+      person: true
+      plural: "Galatai"
+      gloss: ["Galates", "Galatai"]
+      why: "Greek Γαλάτης (2 Maccabees 8:20, Γαλάτας), one of a people, transliterated by the #182 scheme: Galates, plural Galatai, the Greek plural. Persons in the Greek: τὴν πρὸς τοὺς Γαλάτας παράταξιν, a battle against them. (LXX, supplied.)"
+
 - lemma: "Γαλγαά"
   senses:
     - sense: name
@@ -1364,6 +1373,12 @@
       gloss: ["reckon by genealogy", "reckoned by genealogy", "reckons by genealogy", "reckoning by genealogy"]
       why: "(LXX, supplied.) To trace descent, enter in a genealogy; passive, to be so entered: καὶ οὐκ ἐγενεαλογήθη εἰς πρωτοτοκεῖα (1 Chronicles 5:1); Hebrews 7:6 ὁ δὲ μὴ γενεαλογούμενος. \"Reckon by genealogy\" says what the verb does without a word another lemma has."
 
+- lemma: "γενέθλιος"
+  senses:
+    - sense: natal
+      gloss: ["natal"]
+      why: "(LXX, supplied.) Of birth (γένεθλον \"birth\"): τὴν κατὰ μῆνα τοῦ βασιλέως γενέθλιον ἡμέραν (2 Maccabees 6:7), the king's monthly birthday."
+
 - lemma: "γένειον"
   senses:
     - sense: chin
@@ -1416,6 +1431,13 @@
       gloss: ["gallant"]
       why: "(LXX, supplied.) Well-born, and so noble in spirit, brave: ἔσχεν τε αὐτοὺς γενναίους καὶ ἀνδρείους (4 Maccabees 17:24). \"Gallant\" for the courage of the well-born; μεγιστάν has \"noble\", ἀνδρεῖος \"manly\"."
 
+- lemma: "Γενναῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gennaios"]
+      why: "Greek Γενναῖος (2 Maccabees 12:2), transliterated by the #182 scheme: Gennaios. Swete's capital makes it a name, not the adjective γενναῖος \"gallant\". One person: Ἀπολλώνιος ὁ τοῦ Γενναίου, the father of Apollonios."
+
 - lemma: "γενναιότης"
   senses:
     - sense: gallantry
@@ -1439,6 +1461,14 @@
     - sense: brood
       gloss: ["brood", "broods"]
       why: "What is begotten (γεννάω \"beget\"), offspring, brood: γεννήματα τοῦ Ἐνάκ, \"broods of Anak\" (Judges 1:10); Matthew 3:7 γεννήματα ἐχιδνῶν \"broods of vipers\". \"Brood\" keeps it apart from γένημα \"product\" (produce of the ground) and ἔκγονος \"offspring\"."
+
+- lemma: "Γέννηρα"
+  senses:
+    - sense: name
+      place: true
+      plural: "Gennera"
+      gloss: ["Gennera"]
+      why: "Greek τῶν Γεννήρων (2 Maccabees 13:24), read as a place in the plural, τὰ Γέννηρα, transliterated by the #182 scheme: Gennera. ἀπὸ Πτολεμαίδος ἕως τῶν Γεννήρων, a range of land; the nominative is not attested in our text."
 
 - lemma: "γέννησις"
   senses:
@@ -1607,6 +1637,13 @@
       gloss: ["bridge", "bridges"]
       why: "(LXX, supplied.) A bridge or causeway (a dam over water): καὶ ἔθηκα γέφυραν, καὶ ἠρήμωσα ὕδατα (Isaiah 37:25), the boast of the king of Assyria."
 
+- lemma: "γεφυρόω"
+  senses:
+    - sense: bridge
+      verb: ["bridge", "bridged", "bridged"]
+      gloss: ["bridge", "bridged", "bridges", "bridging"]
+      why: "(LXX, supplied.) To span with a bridge, from γέφυρα: Ἐπέβαλεν δὲ καὶ ἐπί τινα πόλιν γεφυροῦν (2 Maccabees 12:13), as Swete prints it."
+
 - lemma: "γεώδης"
   senses:
     - sense: earthy
@@ -1630,6 +1667,12 @@
     - sense: till
       gloss: ["till", "tilled", "tills", "tilling"]
       why: "To work the ground, farm, till (γῆ + ἔργον): ἐπὶ δὲ τῶν γεωργούντων τὴν γῆν (1 Chronicles 27:26), those tilling the land; Hebrews 6:7. The verb of γεωργός \"farmer\"."
+
+- lemma: "γεωργία"
+  senses:
+    - sense: farming
+      gloss: ["farming"]
+      why: "(LXX, supplied.) Tillage of the land, from γεωργός \"farmer\" (γῆ + ἔργον): οἱ δὲ Ἰουδαῖοι περὶ τὴν γεωργίαν ἐγίνοντο (2 Maccabees 12:1), the Ioudaioi turned to their fields after the treaty."
 
 - lemma: "γεώργιον"
   senses:
@@ -2088,6 +2131,12 @@
       gloss: ["mournful"]
       why: "(LXX, supplied.) From γόος \"wail\": ἐν μέλεσιν γοεροῖς (3 Maccabees 5:25), \"in mournful strains\"."
 
+- lemma: "γοητεία"
+  senses:
+    - sense: trickery
+      gloss: ["trickery"]
+      why: "(LXX, supplied.) The craft of a γόης, a sorcerer or cheat: ἠξίου μετὰ πολλῆς γοητίας (2 Maccabees 12:24), Swete's spelling -ία."
+
 - lemma: "Γοθά"
   senses:
     - sense: name
@@ -2230,6 +2279,13 @@
     - sense: wail
       gloss: ["wail", "wails"]
       why: "(LXX, supplied.) A cry of grief: εἰς οἶκτον καὶ γόους (3 Maccabees 5:49)."
+
+- lemma: "Γοργίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gorgias"]
+      why: "Greek Γοργίας (2 Maccabees 8:9, Γοργίαν), transliterated by the #182 scheme: Gorgias. One person in the Greek: Γοργίαν ἄνδρα στρατηγόν (8:9). (LXX, supplied.)"
 
 - lemma: "Γόσομ"
   senses:
@@ -2384,6 +2440,12 @@
     - sense: griffin
       gloss: ["griffin", "griffins"]
       why: "(LXX, supplied.) The griffin, the hook-beaked creature of Greek story; in the list of unclean birds (Deuteronomy 14:12; Leviticus 11:13) a large hook-beaked bird of prey, perhaps a kind of vulture or eagle. \"Griffin\" is the Greek word's own meaning; which bird the translators meant is uncertain. Kept apart from γύψ \"vulture\"."
+
+- lemma: "γυμνάζω"
+  senses:
+    - sense: exercise
+      gloss: ["exercise", "exercised", "exercises", "exercising"]
+      why: "To train, exercise (γυμνός, the athlete stripped for training), and so to keep someone hard at it: ἐγύμναζον τοὺς Ἰουδαίους (2 Maccabees 10:15); γύμναζε δὲ σεαυτὸν πρὸς εὐσέβειαν (1 Timothy 4:7). \"Exercise\"."
 
 - lemma: "γυμνασία"
   senses:

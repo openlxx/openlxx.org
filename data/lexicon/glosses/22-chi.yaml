@@ -104,6 +104,13 @@
       gloss: ["Chailon"]
       why: "Greek Χαιλών (Numbers 1:9), transliterated by the #182 scheme: Chailon. One person in the Greek: Ἐλιὰβ υἱὸς Χαιλών (Numbers 1:9)."
 
+- lemma: "Χαιρέας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chaireas"]
+      why: "(LXX, supplied.) Greek Χαιρέας (2 Maccabees 10:32), transliterated by the #182 scheme: Chaireas. One person in the Greek: στρατηγοῦντος ἐκεῖ Χαιρέου (10:32), τὸν τούτου ἀδελφὸν Χαιρέαν (10:37)."
+
 - lemma: "χαιρετίζω"
   senses:
     - sense: greet
@@ -512,6 +519,13 @@
       gloss: ["palisading"]
       why: "(LXX, supplied.) A fencing with stakes, siege works (the noun of χαρακόω, from χάραξ \"palisade\"): οἰκοδομήσεις χαράκωσιν ἐπὶ τὴν πόλιν (Deuteronomy 20:20)."
 
+- lemma: "Χάραξ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Charax"]
+      why: "Greek Χάραξ (2 Maccabees 12:17 τὸν Χάρακα, with Swete's capital), a place's name, transliterated by the #182 scheme: Charax; the common noun χάραξ is \"palisade\". A place in the Greek: διήνυσαν εἰς τὸν Χάρακα."
+
 - lemma: "χάραξ"
   senses:
     - sense: palisade
@@ -886,6 +900,12 @@
     - sense: worst
       gloss: ["worst"]
       why: "The superlative beside χείρων \"worse\": τοὺς χειρίστους ... κινδύνους (3 Maccabees 6:26). \"worst\", already superlative. (LXX, supplied.)"
+
+- lemma: "χειρίστως"
+  senses:
+    - sense: worst
+      gloss: ["worst"]
+      why: "(LXX, supplied.) The superlative adverb of κακός, \"most badly\" (χείριστος \"worst\"): τούτῳ παρὰ τοὺς ἄλλους χειρίστως ἀπήντησεν (2 Maccabees 7:39)."
 
 - lemma: "χειρόγραφον"
   senses:
@@ -1347,6 +1367,12 @@
       gloss: ["cape", "capes"]
       why: "(LXX, supplied.) A thick woolen outer garment: δισσὰς χλαίνας ἐποίησεν τῷ ἀνδρὶ αὐτῆς (Proverbs 31:22). \"Cape\" because μανδύας has \"cloak\" and περίβλημα \"mantle\"."
 
+- lemma: "χλαμύς"
+  senses:
+    - sense: cloak
+      gloss: ["cloak", "cloaks"]
+      why: "A short mantle worn by horsemen and soldiers (Matthew 27:28 χλαμύδα κοκκίνην): λαβόμενος τῆς χλαμύδος (2 Maccabees 12:35). μανδύας shares \"cloak\"; the two do not meet in a verse."
+
 - lemma: "χλευάζω"
   senses:
     - sense: sneer
@@ -1582,6 +1608,13 @@
       gloss: ["outfitting", "outfittings"]
       why: "(LXX, supplied.) A supplying at one's own cost, and what is so supplied, the furnishing (χορηγέω \"provide\"): τὴν χορηγίαν ταύτην καταρτίσασθαι (2 Esdras 5:3, 9), the structure being built. \"Outfitting\" because κατασκευή has \"furnishing\", ἐφόδιον \"provision\" and ἐφοδιάζω \"supply\". Put to the owner and confirmed (2026-12-07, #86, O57)."
 
+- lemma: "χορηγός"
+  senses:
+    - sense: provider
+      person: true
+      gloss: ["provider", "providers"]
+      why: "(LXX, supplied.) One who leads and pays for a chorus, and so a supplier of what is needed (χορός + ἄγω): ὁ μόνος χορηγός (2 Maccabees 1:25), of God."
+
 - lemma: "χόριον"
   senses:
     - sense: afterbirth
@@ -1653,6 +1686,12 @@
     - sense: grass
       gloss: ["grass"]
       why: "Grass, green plants (Genesis 1:11-12, 29-30; Matthew 6:30)."
+
+- lemma: "χορτώδης"
+  senses:
+    - sense: grassy
+      gloss: ["grassy"]
+      why: "(LXX, supplied.) Of grass, like grass (χόρτος \"grass\"): τὴν χορτώδη τροφὴν σιτούμενοι (2 Maccabees 5:27), feeding on the grassy food."
 
 - lemma: "Χορχόρ"
   senses:
@@ -1799,6 +1838,9 @@
     - sense: divine-answer
       gloss: ["divine answer", "divine answers"]
       why: "A divine response, an oracle (χρηματίζω \"warn by revelation\"): βασιλέως χρηματισμός (Proverbs 31:1); Romans 11:4 ὁ χρηματισμός. \"Divine answer\" because λόγιον has \"oracle\" and ἀπόφθεγμα \"pronouncement\". (LXX form supplied.)"
+    - sense: document
+      gloss: ["document", "documents"]
+      why: "An official writing, a dispatch of business: ἐπιδόντες τὸν ὑπογεγραμμένον χρηματισμόν (2 Maccabees 11:17). \"Document\"."
 
 - lemma: "χρηματιστήριον"
   senses:
@@ -1900,6 +1942,12 @@
     - sense: delay
       gloss: ["delay", "delayed", "delays", "delaying"]
       why: "To spend time, delay, linger (Genesis 34:19, the young man did not delay to do the thing; Matthew 24:48; 25:5; Hebrews 10:37). The verb of χρόνος \"time\"."
+
+- lemma: "χρονίσκος"
+  senses:
+    - sense: short-while
+      gloss: ["short while", "short whiles"]
+      why: "(LXX, supplied.) A little time, the diminutive of χρόνος \"time\": μετ’ ὀλίγον δὲ παντελῶς χρονίσκον (2 Maccabees 11:1). \"Short while\"."
 
 - lemma: "χρόνος"
   senses:
@@ -2224,6 +2272,9 @@
     - sense: estate
       gloss: ["estate", "estates"]
       why: "A piece of land, a plot or estate (John 4:5; Acts 1:18; 4:34): καὶ ἐπὶ τῶν χωρίων (1 Chronicles 27:27), ἐν τοῖς χωρίοις τοῦ οἴνου, the vineyard estates. \"Estate\" keeps it apart from ἀγρός and τόπος."
+    - sense: site
+      gloss: ["site", "sites"]
+      why: "A spot of ground, a position held in war: Βεθσουρών, ὄντι μὲν ἐρυμνῷ χωρίῳ (2 Maccabees 11:5), a stronghold, not a farm. \"Site\"."
 
 - lemma: "χωρίς"
   senses:
