@@ -1686,6 +1686,13 @@
       gloss: ["satan"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, indeclinable, lowercase in Swete: Καὶ ἤγειρεν Κύριος σατὰν τῷ Σαλωμὼν τὸν Ἁδέρ (3 Kingdoms 11:14; 11:25a ἦσαν σατὰν τῷ Ἰσραήλ), a man the Lord raised up against Solomon, an enemy to Israel. The Greek does not translate it (it has ὑπεναντίος \"adversary\" elsewhere), so the English keeps it too, lower case, as a common noun. The New Testament's σατανᾶς is its own lemma. For the owner: \"satan\" or a translation."
 
+- lemma: "σατανᾶς"
+  senses:
+    - sense: satanas
+      transliterated: true
+      gloss: ["satanas"]
+      why: "(LXX form supplied.) The adversary, a foreign word the Greek takes into its own letters and declines (τὸν σατανᾶν, Sirach 21:27, lowercase in Swete); a declined form beside the indeclinable σατάν \"satan\" (3 Kingdoms 11:14), so its own lemma, transliterated (rule 8)."
+
 - lemma: "Σατεί"
   senses:
     - sense: name
@@ -2207,6 +2214,13 @@
       gloss: ["lock", "locks"]
       why: "(LXX, supplied.) A cord, a plait; here a plaited lock of hair, τὰς ἑπτὰ σειρὰς τῆς κεφαλῆς μου, Samson's seven locks (Judges 16:13-19). \"Lock\" names what the Greek word names there."
 
+- lemma: "Σειράχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Seirach"]
+      why: "(LXX, supplied.) Greek Σειράχ (Sirach 50:27; 51:1), transliterated by the #182 scheme: Seirach. One person in the Greek: Ἰησοῦς υἱὸς Σειράχ (Sirach 50:27), Προσευχὴ Ἰησοῦ υἱοῦ Σειράχ (51:1)."
+
 - lemma: "σειρήν"
   senses:
     - sense: siren
@@ -2231,6 +2245,12 @@
       person: true
       gloss: ["Seisara"]
       why: "Greek Σεισαρά (Judges 4:2), transliterated by the #182 scheme: Seisara. One person in the Greek: ἐπὶ τὸν Σεισαρὰ ἄρχοντα τῆς (Judges 4:7)."
+
+- lemma: "σεῖσμα"
+  senses:
+    - sense: shaking
+      gloss: ["shaking", "shakings"]
+      why: "(LXX, supplied.) A shaking (σείω): ἐν σείσματι κοσκίνου διαμένει κοπρία (Sirach 27:4)."
 
 - lemma: "σεισμός"
   senses:
@@ -3089,6 +3109,12 @@
       gloss: ["Sen"]
       why: "Greek Σήν (Joshua 15:26), transliterated by the #182 scheme: Sen."
 
+- lemma: "σήπη"
+  senses:
+    - sense: rot
+      gloss: ["rot"]
+      why: "(LXX, supplied.) Rot, decay (σήπω \"rot\"): σήπη καὶ σκώληκες κληρονομήσουσιν αὐτόν (Sirach 19:3). \"Rot\", the noun of σήπω's \"rot\"; σῆψις has \"decay\"."
+
 - lemma: "σήπω"
   senses:
     - sense: rot
@@ -3713,6 +3739,12 @@
       gloss: ["regard", "regarded", "regards", "regarding"]
       why: "To look at, watch, consider: σκοπεῖν δὲ ἔξεστιν (Esther E:7); Romans 16:17; 2 Corinthians 4:18; Galatians 6:1. \"Regard\" because \"consider\" and \"observe\" are other lemmas'."
 
+- lemma: "σκοπή"
+  senses:
+    - sense: watch-post
+      gloss: ["watch-post", "watch-posts"]
+      why: "(LXX, supplied.) A place to look out from, a watch-post (σκοπέω \"look out\"): ἑπτὰ σκοποὶ ἐπὶ μετεώρου καθήμενοι ἐπὶ σκοπῆς (Sirach 37:14). \"Watch-post\" because σκοπιά has \"lookout\"."
+
 - lemma: "σκοπιά"
   senses:
     - sense: lookout
@@ -3732,6 +3764,12 @@
     - sense: target
       gloss: ["target", "targets"]
       why: "(LXX, supplied.) The mark a missile is aimed at: ὡς βέλους βληθέντος ἐπὶ σκοπόν (Wisdom 5:12), lightnings leaping ἐπὶ σκοπόν (5:21). \"Target\" where something is shot at it, apart from the set-up stone \"landmark\"; chosen by word override."
+
+- lemma: "σκορακισμός"
+  senses:
+    - sense: rebuff
+      gloss: ["rebuff", "rebuffs"]
+      why: "(LXX, supplied.) A sending to the crows (ἐς κόρακας), a scornful turning away: ἀπὸ σκορακισμοῦ λήμψεως καὶ δόσεως (Sirach 41:19). \"Rebuff\" keeps it apart from its compound ἀποσκορακισμός \"driving off\" and from the verbs of scorn."
 
 - lemma: "σκόρδον"
   senses:
@@ -3802,6 +3840,20 @@
       verb: ["darken", "darkened", "darkened"]
       gloss: ["darken", "darkened", "darkens", "darkening"]
       why: "To darken (σκότος \"darkness\"); passive, to be darkened: the sun and the air ἐσκοτώθη (Revelation 9:2; 16:10); of Sisera with the peg in his temple, ἐξεστὼς ἐσκοτώθη, darkened as he loses consciousness (Judges 4:21)."
+
+- lemma: "σκυβαλίζω"
+  senses:
+    - sense: treat-as-rubbish
+      verb: ["treat as rubbish", "treated as rubbish", "treated as rubbish"]
+      gloss: ["treat as rubbish", "treated as rubbish", "treats as rubbish", "treating as rubbish"]
+      why: "(LXX, supplied.) The verb of σκύβαλον \"rubbish\", to cast aside as worthless: ἄνδρες συνετοὶ ἐὰν σκυβαλισθῶσιν (Sirach 26:28)."
+
+- lemma: "σκύβαλον"
+  senses:
+    - sense: rubbish
+      plural: "rubbish"
+      gloss: ["rubbish"]
+      why: "What is thrown away as worthless, sifted refuse: οὕτως σκύβαλα ἀνθρώπου ἐν λογισμῷ αὐτοῦ (Sirach 27:4), after the κοπρία left in a sieve. \"Rubbish\" because κοπρία is \"dunghill\"."
 
 - lemma: "Σκύθης"
   senses:
@@ -3881,6 +3933,13 @@
     - sense: stake
       gloss: ["stake", "stakes"]
       why: "(LXX, supplied.) A pointed stake, a thorn to trip on, an obstacle (Exodus 10:7 Ἕως τίνος ἔσται τοῦτο ἡμῖν σκῶλον; Pharaoh's servants speaking of Moses). \"Stake\" keeps its picture and keeps it apart from ἄκανθα \"thorn\" and σκάνδαλον."
+
+- lemma: "σκώπτω"
+  senses:
+    - sense: joke
+      intransitive: true
+      gloss: ["joke", "joked", "jokes", "joking"]
+      why: "(LXX, supplied.) To jest, make light of: μακρὸν ἀρρώστημα, σκώπτει ἰατρός (Sirach 10:10), the physician makes light of a long sickness. \"Joke\" because γελοιάζω has \"jest\" and κατασκώπτω's root is the scoffer's."
 
 - lemma: "σμαραγδίτης"
   senses:
@@ -4432,6 +4491,10 @@
       verb: ["grow wise", "grew wise", "grown wise"]
       gloss: ["grow wise", "grew wise", "grown wise", "grows wise", "growing wise"]
       why: "Middle with no object, of becoming wise: καὶ ἐσοφίσατο ὑπὲρ πάντας τοὺς ἀνθρώπους, \"and he/she/it grew wise beyond all the humans\" (3 Kingdoms 4:31, of Solomon). \"Realize\" needs an object or a ὅτι clause; \"grow wise\" keeps σοφός \"wise\" in view. Chosen by word override."
+    - sense: act-wise
+      verb: ["act wise", "acted wise", "acted wise"]
+      gloss: ["act wise", "acted wise", "acts wise", "acting wise"]
+      why: "Middle with no object, of showing oneself wise or skilled: ἔστιν σοφιζόμενος ἐν λόγοις μισητός (Sirach 37:20); ἕκαστος ἐν τῷ ἔργῳ αὐτοῦ σοφίζεται (38:31), each in his craft. Chosen by word override; \"act wise\" because \"realize\" needs an object and \"grow wise\" is of becoming wise."
 
 - lemma: "σοφιστής"
   senses:
@@ -4547,6 +4610,12 @@
       verb: ["live wantonly", "lived wantonly", "lived wantonly"]
       gloss: ["live wantonly", "lived wantonly", "lives wantonly", "living wantonly"]
       why: "(LXX, supplied.) To live in self-indulgence, without restraint: of Sodom, ἐν πλησμονῇ ἄρτων καὶ ἐν εὐθηνίᾳ ἐσπατάλων αὐτὴ καὶ αἱ θυγατέρες αὐτῆς (Ezekiel 16:49); 1 Timothy 5:6; James 5:5. \"Live wantonly\" because τρυφάω has \"luxuriate\" and κατασπαταλάω \"pamper\"."
+
+- lemma: "σπατάλη"
+  senses:
+    - sense: wantonness
+      gloss: ["wantonness"]
+      why: "(LXX, supplied.) The noun of σπαταλάω \"live wantonly\": ὁ γέλως αὐτῶν ἐν σπατάλῃ ἁμαρτίας (Sirach 27:13). Shares \"wantonness\" with στρῆνος."
 
 - lemma: "σπάω"
   senses:
@@ -4838,6 +4907,12 @@
       gloss: ["revolt", "revolted", "revolts", "revolting"]
       why: "(LXX, supplied.) To form a faction, rise against (from στάσις): ἀνθ’ ὧν ἐστασίασαν καὶ οὐκ ἀπήντησαν τῷ προσώπῳ σου ἐν εἰρήνῃ (Judith 7:15), a people that would not come out in peace. The same English as its compound καταστασιάζω, which says the same thing; the two do not meet in one verse."
 
+- lemma: "στάσιμος"
+  senses:
+    - sense: steady
+      gloss: ["steady"]
+      why: "(LXX, supplied.) Standing fast (ἵστημι), settled: κάλλος προσώπου ἐπὶ ἡλικίᾳ στασίμῃ (Sirach 26:17). \"Steady\" because εὐσταθής is \"stable\"."
+
 - lemma: "στάσις"
   senses:
     - sense: standing
@@ -4909,11 +4984,26 @@
       gloss: ["roof", "roofs"]
       why: "(LXX, supplied.) A roof, a covered house (στέγω \"cover\"): ταῖς ἐπὶ τοῦ στέγους πόρναις, the harlots on the roof (Epistle of Jeremiah 1:10). Shares \"roof\" with στέγη, the same word in another declension."
 
+- lemma: "στέγω"
+  senses:
+    - sense: keep-in
+      verb: ["keep in", "kept in", "kept in"]
+      gloss: ["keep in", "kept in", "keeps in", "keeping in"]
+      why: "To cover close (στέγη \"roof\"), so nothing gets out: μετὰ μωροῦ μὴ συμβουλεύου, οὐ γὰρ δυνήσεται λόγον στέξαι (Sirach 8:17), a word not kept in; 1 Corinthians 13:7; 1 Thessalonians 3:1. \"Keep in\" because ἐνέχω has \"hold in\" and καλύπτω \"cover\"."
+
 - lemma: "στεῖρα"
   senses:
     - sense: barren
       gloss: ["barren"]
       why: "Barren, unable to bear (Genesis 11:30, Sarai; Luke 1:7, 36; Galatians 4:27)."
+
+- lemma: "στειρόω"
+  senses:
+    - sense: become-barren
+      intransitive: true
+      verb: ["become barren", "became barren", "become barren"]
+      gloss: ["become barren", "became barren", "becomes barren", "becoming barren"]
+      why: "(LXX, supplied.) From στεῖρα \"barren\": of a wife, συνῳκηκυῖα μή ποτε στειρώσῃ (Sirach 42:10), the active used of the woman herself. \"Become barren\"."
 
 - lemma: "στέλεχος"
   senses:
@@ -4997,6 +5087,12 @@
       gloss: ["narrowly"]
       why: "(LXX, supplied.) Narrowly, in a strait (the adverb of στενός \"narrow\"): εἶδεν ὅτι στενῶς αὐτῷ (1 Kingdoms 13:6), that it was tight for him, Israel hard pressed by the Philistines."
 
+- lemma: "στέργω"
+  senses:
+    - sense: cherish
+      gloss: ["cherish", "cherished", "cherishes", "cherishing"]
+      why: "(LXX, supplied.) To hold dear, the love of kin and friends: στέρξον φίλον καὶ πιστώθητι μετ’ αὐτοῦ (Sirach 27:17). \"Cherish\" because ἀγαπάω is \"love\" and φιλέω \"like\"."
+
 - lemma: "στερεός"
   senses:
     - sense: solid
@@ -5025,6 +5121,18 @@
     - sense: firm-footing
       gloss: ["firm footing"]
       why: "What is made firm (the -μα result noun of στερεόω), where it is not the sky: Κύριος στερέωμά μου καὶ καταφυγή μου (Psalm 17:3, 70:3), καὶ στερέωμα ἐν τῇ μάστιγι αὐτῶν (72:4), οὐκ ἔστησαν ἐν στερεώματι (Ezekiel 13:5), τὸ στερέωμα τῆς ἐπιστολῆς (Esther 9:29). Chosen by word override (owner, 2026-12-07, #86, O25)."
+
+- lemma: "στερέωσις"
+  senses:
+    - sense: firmness
+      gloss: ["firmness"]
+      why: "(LXX, supplied.) The noun of στερεόω \"make firm\", how solid a thing is: κατὰ τὴν στερέωσιν τῆς μάχης ἐκκαυθήσεται (Sirach 28:10). Shares \"firmness\" with κραταίωσις."
+
+- lemma: "στέρνον"
+  senses:
+    - sense: chest
+      gloss: ["chest", "chests"]
+      why: "(LXX, supplied.) The breastbone, the chest: πόδες ὡραῖοι ἐπὶ στέρνοις εὐσταθοῦς (Sirach 26:18). \"Chest\" because στῆθος is \"breast\"; it shares the word with γλωσσόκομον, a box."
 
 - lemma: "στεφάνη"
   senses:
@@ -5298,6 +5406,12 @@
       gloss: ["mouth", "mouths"]
       why: "Mouth."
 
+- lemma: "στόμωμα"
+  senses:
+    - sense: steel
+      gloss: ["steel"]
+      why: "(LXX, supplied.) Hardened iron, steel given its edge by dipping (στομόω \"harden, give an edge\"): κάμινος δοκιμάζει στόμωμα ἐν βαφῇ (Sirach 34:26)."
+
 - lemma: "στοργή"
   senses:
     - sense: affection
@@ -5568,6 +5682,12 @@
       gloss: ["hinge", "hinges"]
       why: "(LXX, supplied.) The pivot on which a door turns (στρέφω \"turn\"): ὥσπερ θύρα στρέφεται ἐπὶ τοῦ στρόφιγγος (Proverbs 26:14). \"Hinge\" because στροφεύς has \"pivot\"."
 
+- lemma: "στρόφος"
+  senses:
+    - sense: colic
+      gloss: ["colic"]
+      why: "(LXX, supplied.) A twisting of the bowels, colic (στρέφω \"turn, twist\"): πόνος ἀγρυπνίας καὶ χολέρας καὶ στρόφος μετὰ ἀνδρὸς ἀπλήστου (Sirach 34:20)."
+
 - lemma: "στροφωτός"
   senses:
     - sense: pivoted
@@ -5641,6 +5761,14 @@
     - sense: name
       gloss: ["Sybaei"]
       why: "(LXX, supplied.) Greek Συβαεί (1 Esdras 5:30), transliterated by the #182 scheme: Sybaei."
+
+- lemma: "συγγελάω"
+  senses:
+    - sense: laugh-with
+      dative: ""
+      verb: ["laugh with", "laughed with", "laughed with"]
+      gloss: ["laugh with", "laughed with", "laughs with", "laughing with"]
+      why: "To laugh together with (σύν + γελάω), the dative the one laughed with: μὴ συνγελάσῃς αὐτῷ, do not laugh with him (Sirach 30:10, Swete's spelling συνγ-). (LXX, supplied.)"
 
 - lemma: "συγγένεια"
   senses:
@@ -5837,6 +5965,10 @@
       intransitive: true
       gloss: ["conspire", "conspired", "conspires", "conspiring"]
       why: "(LXX, supplied.) Deponent: to lie together, be set together, be agreed, and so to be in league: ὅτι σύγκεισθε πάντες ὑμεῖς ἐπ’ ἐμέ, Saul to his servants, \"that you all conspire upon me\" (1 Kingdoms 22:8). \"Conspire\" for the agreement against someone; the bare \"lie together\" would mislead. Kept apart from συντίθημι \"plot\"."
+    - sense: consist
+      intransitive: true
+      gloss: ["consist", "consisted", "consists", "consisting"]
+      why: "To lie together, be composed (σύν + κεῖμαι \"lie\"): ἐν λόγῳ αὐτοῦ σύνκειται πάντα (Sirach 43:26), all things hold together in his word. \"Consist\"."
 
 - lemma: "συγκεντέω"
   senses:
@@ -5907,6 +6039,13 @@
       gloss: ["shut up", "shut up", "shuts up", "shutting up"]
       why: "To shut in, shut up, confine (Genesis 16:2, the Lord has shut Sarai up from bearing; Romans 11:32; Galatians 3:22)."
 
+- lemma: "συγκληρονομέω"
+  senses:
+    - sense: inherit-together
+      verb: ["inherit together", "inherited together", "inherited together"]
+      gloss: ["inherit together", "inherited together", "inherits together", "inheriting together"]
+      why: "(LXX, supplied.) To inherit together with another (σύν + κληρονομέω \"inherit\"): ἵνα ἐν τῇ κληρονομίᾳ αὐτοῦ συνκληρονομήσῃς (Sirach 22:23), Swete's unassimilated spelling συνκ-."
+
 - lemma: "σύγκλητος"
   senses:
     - sense: convened
@@ -5925,6 +6064,13 @@
       person: true
       gloss: ["bedfellow", "bedfellows"]
       why: "(LXX, supplied.) One who shares the bed, wife (σύν + κοίτη \"bed\"): ἀπὸ τῆς συγκοίτου σου (Micah 7:5)."
+
+- lemma: "συγκολλάω"
+  senses:
+    - sense: glue-together
+      verb: ["glue together", "glued together", "glued together"]
+      gloss: ["glue together", "glued together", "glues together", "gluing together"]
+      why: "(LXX, supplied.) To glue together (σύν + κολλάω \"glue\"): συνκολλῶν ὄστρακον ὁ διδάσκων μωρόν (Sirach 22:7), Swete's unassimilated spelling συνκ-."
 
 - lemma: "συγκομίζω"
   senses:
@@ -5950,6 +6096,9 @@
     - sense: meaning
       gloss: ["meaning", "meanings"]
       why: "(LXX, supplied.) The result of judging together (συγκρίνω \"interpret\"): the reading of a dream or a writing, τὸ σύγκριμα τῆς γραφῆς (Daniel 5:7-9, 12, 16, 26, 30). \"Meaning\" because σύγκρισις, used beside it for the same thing, has \"interpretation\" and διασάφησις \"explanation\"."
+    - sense: blend
+      gloss: ["blend", "blends"]
+      why: "A thing put together, a blend (συγκρίνω \"combine\"): of music at a banquet, σύγκριμα μουσικῶν ἐν συμποσίῳ οἴνου (Sirach 35:5), the musicians' sounds put together, not a meaning or interpretation."
 
 - lemma: "συγκρίνω"
   senses:
@@ -5989,6 +6138,14 @@
       verb: ["hide from", "hid from", "hidden from"]
       gloss: ["hide from", "hid from", "hidden from", "hides from", "hiding from"]
       why: "(LXX, supplied.) σύν + κρύπτω \"hide\": middle, to keep oneself hidden from, with an accusative: συνεκρύπτετο τὸν Νικάνορα (2 Maccabees 14:30)."
+
+- lemma: "συγκτίζω"
+  senses:
+    - sense: create-together
+      dative: "with"
+      verb: ["create together", "created together", "created together"]
+      gloss: ["create together", "created together", "creates together", "creating together"]
+      why: "(LXX, supplied.) To create along with (σύν + κτίζω \"create\"), the dative the ones with whom: μετὰ πιστῶν ἐν μήτρᾳ συνεκτίσθη αὐτοῖς (Sirach 1:14). \"Create together\" keeps κτίζω's gloss and marks the σύν."
 
 - lemma: "συγκύπτω"
   senses:
@@ -6255,6 +6412,10 @@
     - sense: contribute
       gloss: ["contribute", "contributed", "contributes", "contributing"]
       why: "(LXX sense.) The middle, to throw in together, contribute: οἱ συμβαλλόμενοι χρυσίον ἐκ μαρσιππίου (Isaiah 46:6), those contributing gold out of a satchel for an idol. \"Assist\" does not take the gold as its object. Chosen by the form row."
+    - sense: compare
+      verb: ["compare", "compared", "compared"]
+      gloss: ["compare", "compared", "compares", "comparing"]
+      why: "(LXX sense, supplied.) To throw together for comparison, compare, the dative what it is compared to: Λίθῳ ἠρδαλωμένῳ συνεβλήθη ὀκνηρός (Sirach 22:1, 22:2). Chosen by the form row συνεβλήθη."
 
 - lemma: "συμβαστάζω"
   senses:
@@ -6267,6 +6428,14 @@
     - sense: instruct
       gloss: ["instruct", "instructed", "instructs", "instructing"]
       why: "To bring together; and so to teach, instruct (Exodus 18:16, συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ, with two accusatives, the persons and the thing taught; 1 Corinthians 2:16; Acts 9:22 \"proving\", which may become its own sense)."
+
+- lemma: "συμβιόω"
+  senses:
+    - sense: live-with
+      verb: ["live with", "lived with", "lived with"]
+      dative: ""
+      gloss: ["live with", "lived with", "lives with", "living with"]
+      why: "(LXX, supplied.) σύν + βιόω \"live\": to live together with, with a dative: ἐὰν ἔχῃς, συμβιώσεταί σοι (Sirach 13:5), the rich man will live with you while you have means. \"Live with\"; ζάω alone is \"live\"."
 
 - lemma: "συμβίωσις"
   senses:
@@ -6493,6 +6662,14 @@
       gloss: ["sympathetic"]
       why: "(LXX, supplied.) Feeling with another (σύν + πάθος): τὰς μητέρας καθεστάναι συνπαθεστέρας (4 Maccabees 15:4), Swete printing συν-; 1 Peter 3:8."
 
+- lemma: "συμπαίζω"
+  senses:
+    - sense: play-with
+      dative: ""
+      verb: ["play with", "played with", "played with"]
+      gloss: ["play with", "played with", "plays with", "playing with"]
+      why: "To play together with (σύν + παίζω), the dative the playmate: σύνπαιξον αὐτῷ, play with him (Sirach 30:9, Swete's spelling συνπ-). (LXX, supplied.)"
+
 - lemma: "συμπαραγίνομαι"
   senses:
     - sense: arrive-together
@@ -6638,6 +6815,14 @@
       verb: ["wage war with", "waged war with", "waged war with"]
       gloss: ["wage war with", "waged war with", "wages war with", "waging war with"]
       why: "(LXX, supplied.) To fight alongside, join in war; Swete's text has it with an object, τὰ βέλη μου συνπολεμήσω εἰς αὐτούς (Deuteronomy 32:23), \"my shafts I will wage war with into them\". Swete spells συν- unassimilated."
+
+- lemma: "συμπονέω"
+  senses:
+    - sense: toil-together
+      dative: "with"
+      verb: ["toil together", "toiled together", "toiled together"]
+      gloss: ["toil together", "toiled together", "toils together", "toiling together"]
+      why: "(LXX, supplied.) To toil together with (σύν + πονέω \"toil\"), with the dative: ἑταῖρος φίλῳ συνπονεῖ χάριν γαστρός (Sirach 37:5, Swete's συν-)."
 
 - lemma: "συμπορεύομαι"
   senses:
@@ -6892,6 +7077,14 @@
       gloss: ["follow along", "followed along", "follows along", "following along"]
       why: "(LXX, supplied.) To follow with, accompany (σύν + ἀκολουθέω \"follow\"): ἐκέλευσεν ... συνακολουθεῖν (2 Maccabees 2:4), τινὲς τῶν συνακολουθούντων (2:6); Mark 5:37, Luke 23:49."
 
+- lemma: "συναλγέω"
+  senses:
+    - sense: ache-together
+      dative: "with"
+      verb: ["ache together", "ached together", "ached together"]
+      gloss: ["ache together", "ached together", "aches together", "aching together"]
+      why: "(LXX, supplied.) To feel pain with another (σύν + ἀλγέω \"ache\"), with the dative: ἐὰν πταίσῃς συναλγήσει σοι (Sirach 37:12). \"Ache together\", the partner in the dative \"with\", follows ἀλγέω and keeps it apart from συλλυπέω \"grieve with\"."
+
 - lemma: "συνάλλαγμα"
   senses:
     - sense: bargain
@@ -6991,6 +7184,14 @@
       gloss: ["lead away together", "led away together", "leads away together", "leading away together"]
       why: "To lead away together, carry along with (Exodus 14:6, πάντα τὸν λαὸν αὐτοῦ συναπήγαγεν μεθ’ ἑαυτοῦ; Galatians 2:13; Romans 12:16). ἀπάγω is \"lead away\"."
 
+- lemma: "συναποθνῄσκω"
+  senses:
+    - sense: die-with
+      dative: ""
+      verb: ["die with", "died with", "died with"]
+      gloss: ["die with", "died with", "dies with", "dying with"]
+      why: "To die together with (σύν + ἀποθνῄσκω), with the dative of the companion: ἀκήκοας λόγον; συναποθανέτω σοι (Sirach 19:10), a word heard is to die with the hearer; Mark 14:31."
+
 - lemma: "συναποκρύπτω"
   senses:
     - sense: hide-away-together
@@ -7089,6 +7290,13 @@
       verb: ["dine together", "dined together", "dined together"]
       gloss: ["dine together", "dined together", "dines together", "dining together"]
       why: "(LXX, supplied.) To dine together with (Genesis 43:32 τοῖς Αἰγυπτίοις τοῖς συνδειπνοῦσιν μετ’ αὐτοῦ). The compound of δειπνέω \"dine\"."
+
+- lemma: "σύνδειπνος"
+  senses:
+    - sense: fellow-diner
+      person: true
+      gloss: ["fellow diner", "fellow diners"]
+      why: "(LXX, supplied.) One who shares a δεῖπνον \"dinner\": ἄνδρες δίκαιοι ἔστωσαν σύνδειπνοί σου (Sirach 9:16). The noun of συνδειπνέω \"dine together\"."
 
 - lemma: "σύνδεσμος"
   senses:
@@ -7192,6 +7400,12 @@
       person: true
       gloss: ["councilor", "councilors"]
       why: "(LXX, supplied.) One who sits with others in council, assessor, councilor (σύν + ἕδρα \"seat\"; συνέδριον \"council\"): πορευόμενοι ἐπὶ ὁδοὺς συνέδρων (Judges 5:10)."
+
+- lemma: "συνεθίζω"
+  senses:
+    - sense: habituate
+      gloss: ["habituate", "habituated", "habituates", "habituating"]
+      why: "(LXX, supplied.) To accustom, make used to (σύν + ἐθίζω \"accustom\"): ὅρκῳ μὴ ἐθίσῃς τὸ στόμα σου, καὶ ὀνομασίᾳ τοῦ ἁγίου μὴ συνεθισθῇς (Sirach 23:9). \"Habituate\" because ἐθίζω \"accustom\" stands in the same verse."
 
 - lemma: "συνείδησις"
   senses:
@@ -7527,6 +7741,13 @@
       gloss: ["smash", "smashed", "smashes", "smashing"]
       why: "(LXX, supplied.) To crush together, break to pieces (σύν + θλάω \"bruise\"): ὁ θεὸς συνθλάσει κεφαλὰς ἐχθρῶν αὐτοῦ (Psalm 67:22); Matthew 21:44 συνθλασθήσεται. \"Smash\" because θλάω has \"bruise\", συντρίβω \"crush\", θραύω \"shatter\", καταθλάω \"batter\" and συγκλάω \"snap\"."
 
+- lemma: "συνθλίβω"
+  senses:
+    - sense: jostle
+      dative: "with"
+      gloss: ["jostle", "jostled", "jostles", "jostling"]
+      why: "(LXX, supplied.) To press together (σύν + θλίβω \"press\"); middle with the dative, to crowd against another: μὴ συνθλίβου αὐτῷ ἐν τρυβλίῳ (Sirach 34:14), of reaching into the same dish. \"Jostle\" keeps it apart from θλίβω \"afflict\"."
+
 - lemma: "συνίημι"
   senses:
     - sense: comprehend
@@ -7622,6 +7843,13 @@
     - sense: convocation
       gloss: ["convocation", "convocations"]
       why: "A gathering called together: Asa removed his mother καθὼς ἐποίησεν σύνοδον ἐν τῷ ἄλσει αὐτῆς (3 Kingdoms 15:13), the cult gathering in her grove. Not \"assembly\" (ἐκκλησία) or \"gathering\" (συναγωγή). Chosen by the form row."
+
+- lemma: "συνοδυνάομαι"
+  senses:
+    - sense: ache-together
+      verb: ["ache together", "ached together", "ached together"]
+      gloss: ["ache together", "ached together", "aches together", "aching together"]
+      why: "To feel pain together (σύν + ὀδυνάομαι), passive in form: ἵνα μὴ συνοδυνηθῇς, so that you may not ache together (Sirach 30:10). (LXX, supplied.)"
 
 - lemma: "σύνοιδα"
   senses:
@@ -8087,6 +8315,9 @@
     - sense: conspiracy
       gloss: ["conspiracy", "conspiracies"]
       why: "(LXX, supplied.) A banding together against someone, the noun of συστρέφω \"conspire\": ἡ συστροφὴ αὐτοῦ ᾗ συνεστράφη (4 Kingdoms 15:15), \"his conspiracy which he conspired\". Acts 23:12 has the word."
+    - sense: swirl
+      gloss: ["swirl", "swirls"]
+      why: "A twisting together of wind, a whirl: καταιγὶς βορέου καὶ συστροφὴ πνεύματος (Sirach 43:17), beside the squall. \"Swirl\"; \"whirlwind\" is λαῖλαψ's."
 
 - lemma: "συστροφία"
   senses:
@@ -8226,6 +8457,12 @@
     - sense: wasp
       gloss: ["wasp", "wasps"]
       why: "(LXX, supplied.) A wasp or hornet: ἀπέστειλάς τε προδρόμους τοῦ στρατοπέδου σου σφῆκας (Wisdom 12:8). \"Wasp\"."
+
+- lemma: "σφιγγία"
+  senses:
+    - sense: tightness
+      gloss: ["tightness"]
+      why: "(LXX, supplied.) Holding tight, of money (σφίγγω \"bind tight\"): ἔστιν πλουτῶν ἀπὸ προσοχῆς καὶ σφιγγίας αὐτοῦ (Sirach 11:18), one grows rich by care and pinching. \"Tightness\" keeps the binding of σφίγγω; φειδωλός has \"stingy\". The lemma's spelling is read from the genitive σφιγγίας."
 
 - lemma: "σφίγγω"
   senses:

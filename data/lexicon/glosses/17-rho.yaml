@@ -855,6 +855,12 @@
       gloss: ["Rhespha"]
       why: "Greek Ῥεσφά (2 Kingdoms 3:7), transliterated by the #182 scheme: Rhespha. A woman in the Greek: δύο υἱοὺς Ῥεσφὰ θυγατρὸς Αἰὰ (2 Kingdoms 21:8)."
 
+- lemma: "ῥεῦμα"
+  senses:
+    - sense: current
+      gloss: ["current", "currents"]
+      why: "(LXX, supplied.) What flows (ῥέω \"flow\"), a stream: ὡς ῥόδον φυόμενον ἐπὶ ῥεύματος ἀγροῦ (Sirach 39:13). \"Current\" because \"stream\" is another lemma's."
+
 - lemma: "Ῥεφάς"
   senses:
     - sense: name
@@ -1236,6 +1242,12 @@
       gloss: ["Rhouth"]
       why: "Greek Ῥούθ (Ruth 1:4), transliterated by the #182 scheme: Rhouth. One person in the Greek: Νωεμεὶν πρὸς Ῥοὺθ τὴν νύμφην (Ruth 2:22). A woman in the Greek: Νωεμεὶν πρὸς Ῥοὺθ τὴν νύμφην (Ruth 2:22)."
 
+- lemma: "ῥοῦς"
+  senses:
+    - sense: current
+      gloss: ["current", "currents"]
+      why: "(LXX, supplied.) A flowing, the stream of a river (from ῥέω, flow): μὴ βιάζου ῥοῦν ποταμοῦ (Sirach 4:26). \"Current\", the flow of a river, apart from ποταμός \"river\" itself."
+
 - lemma: "Ῥουφαῖος"
   senses:
     - sense: name
@@ -1330,6 +1342,9 @@
     - sense: flux
       gloss: ["flux", "fluxes"]
       why: "A flowing, a discharge from the body, the noun of ῥέω \"flow\": the man's ῥύσις that makes him unclean (Leviticus 15:2-15), the woman's ῥύσις αἵματος (Leviticus 15:19, 25; Mark 5:25; Luke 8:43-44). \"Flux\" keeps the noun apart from the verb's \"flow\". (LXX form supplied.)"
+    - sense: deliverance
+      gloss: ["deliverance", "deliverances"]
+      why: "(LXX, supplied.) The same spelling as the noun of ῥύομαι \"rescue\", a being drawn out of danger: καὶ ὑπὲρ θανάτου ῥύσεως ἐδεήθην (Sirach 51:9), for deliverance from death; not a flowing. Chosen by override."
 
 - lemma: "ῥύστης"
   senses:

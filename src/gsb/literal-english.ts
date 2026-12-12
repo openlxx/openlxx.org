@@ -194,7 +194,7 @@ const STRESS_INITIAL = (
   "level " +
   // the deuterocanon (#66)
   "liken neighbor pilot redden imprison recover clatter pester embolden bluster administer prohibit discover " +
-  "accustom outgeneral encounter brighten glimmer poison"
+  "accustom outgeneral encounter brighten glimmer poison shower labor ripen foretoken"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>

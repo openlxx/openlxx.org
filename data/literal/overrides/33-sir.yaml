@@ -1,0 +1,3987 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Sirach (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# Sirach 17
+- word: "sir.17.25#5"
+  sense: desert
+  why: "ἀπόλειπε ἁμαρτίας: leave sins behind, a command to forsake, not to fall short."
+- word: "sir.17.26#1"
+  sense: go-back
+  why: "ἐπάναγε ἐπὶ Ὕψιστον: intransitive, no object is led; turn back to the Most High."
+
+# Sirach 18
+
+# Sirach 16
+- word: "sir.16.4#4"
+  after: "[one]"
+  why: "ἀπὸ ἑνὸς συνετοῦ: the adjective stands for a person; without \"[one]\" it reads as \"one intelligent city\"."
+- word: "sir.16.5#12"
+  tag: "N-NSN"
+  why: "ἀκήκοεν τὸ οὖς μου: the ear is the one hearing, nominative; read as the object the verse said \"he/she/it has heard my ear\"."
+- word: "sir.16.6#9"
+  lemma: "ἀπειθής"
+  tag: "A-DSN"
+  why: "ἐν ἔθνει ἀπειθεῖ: the dative adjective agreeing with ἔθνει, not the verb ἀπειθέω."
+- word: "sir.16.11#1"
+  after: "[there]"
+  why: "κἂν ᾖ εἷς σκληροτράχηλος: existential εἰμί; \"And if be one\" does not read."
+- word: "sir.16.11#5"
+  after: "[is]"
+  why: "θαυμαστὸν τοῦτο: a verbless clause, predicate first."
+- word: "sir.16.11#14"
+  english: "him/it"
+  why: "παρ’ αὐτοῦ: masculine, not the neuter ἔλεος the rule took; the open form (rule 16a)."
+- word: "sir.16.12#7"
+  sense: also
+  why: "οὕτως καὶ πολύς: καί \"also\" after οὕτως."
+- word: "sir.16.12#8"
+  after: "[is]"
+  why: "πολὺς ὁ ἔλεγχος αὐτοῦ: a verbless clause, predicate first."
+- word: "sir.16.14#9"
+  english: "his/its"
+  why: "ἕκαστος κατὰ τὰ ἔργα αὐτοῦ: the possessive is the person of ἕκαστος, not a thing; the open form."
+- verse: "sir.16.17"
+  why: "μὴ ἐξ ὕψους τίς μου μνησθήσεται; τίς is the subject, μή only marks the question: the rules made the verb's ending the subject (\"will he/she/it remember ... who of me?\"). οὐ μὴ μνησθῶ is the passive form, \"I will not be remembered\", the speaker fearing to be forgotten among many; the sense's voice active made it \"I will not remember\", which reverses it. τίς ... ἡ ψυχή μου is verbless: \"[is]\"."
+  literal:
+    - ["Do not say", 1, 2]
+    - ["that,", 3]
+    - ["From", 4]
+    - ["[the]"]
+    - ["lord", 5]
+    - ["I will hide;", [6, hide, "κρύπτω"]]
+    - ["out of", 8]
+    - ["height", 9]
+    - ["who", 10]
+    - ["will remember", [7, question], [12, remember, "μιμνῄσκω"]]
+    - ["me?", 11]
+    - ["In", 13]
+    - ["more", [15, more, "πολύς"]]
+    - ["people", 14]
+    - ["I will not be remembered at all,", 16, 17, [18, remember, "μιμνῄσκω"]]
+    - ["for", 20]
+    - ["what", 19]
+    - ["[is]"]
+    - ["my", 23]
+    - ["soul", [21, absorbed], 22]
+    - ["in", 24]
+    - ["measureless", [25, measureless, "ἀμέτρητος"]]
+    - ["creation?", 26]
+- word: "sir.16.19#14"
+  helper: "with"
+  why: "τρόμῳ: dative of manner, shaken with trembling."
+- word: "sir.16.21#10"
+  helper: "of"
+  why: "τὰ πλείονα τῶν ἔργων αὐτοῦ: a partitive genitive, the greater part of his works, not a comparison."
+- word: "sir.16.21#13"
+  before: "[are]"
+  why: "τὰ δὲ πλείονα ... ἐν ἀποκρύφοις: a verbless clause."
+- word: "sir.16.21#14"
+  after: "[things]"
+  why: "ἐν ἀποκρύφοις: the adjective as a noun; \"in concealed\" does not read."
+- word: "sir.16.22#8"
+  after: "[is]"
+  why: "μακρὰν γὰρ ἡ διαθήκη: a verbless clause."
+- word: "sir.16.23#10"
+  subject: ""
+  why: "ἀνὴρ ἄφρων καὶ πλανώμενος διανοεῖται: ἀνήρ is the stated subject; the rule added \"he\" from the participle."
+- word: "sir.16.23#11"
+  after: "[things]"
+  why: "διανοεῖται μωρά: the neuter plural adjective as a noun."
+- word: "sir.16.24#13"
+  helper: "with"
+  why: "πρόσεχε τῇ καρδίᾳ σου: the heart is what one heeds with, an instrumental dative; \"to your heart\" turns it into the thing heeded."
+- word: "sir.16.26#7"
+  before: "[are]"
+  why: "τὰ ἔργα αὐτοῦ ἀπ’ ἀρχῆς: a verbless clause."
+- word: "sir.16.28#12"
+  helper: ""
+  why: "ἀπειθήσουσιν τοῦ ῥήματος αὐτοῦ: the genitive is the verb's object; \"disobey of\" does not read."
+
+# Sirach 25
+- word: "sir.25.2#22"
+  helper: "in"
+  why: "συνέσει, a dative of respect after ἐλαττούμενον: lessened in intelligence; \"to intelligence\" does not read."
+- word: "sir.25.4#3"
+  after: "[is]"
+  why: "A verbless proverb, ὡς ὡραῖον ... κρίσις: the clause does not read without the linking verb."
+- word: "sir.25.5#3"
+  after: "[is]"
+  why: "A verbless proverb, ὡς ὡραία γερόντων σοφία: the clause does not read without the linking verb."
+- word: "sir.25.6#2"
+  after: "[is]"
+  why: "A verbless proverb, στέφανος γερόντων πολυπειρία: the clause does not read without the linking verb."
+- word: "sir.25.6#6"
+  after: "[is]"
+  why: "The second verbless clause, τὸ καύχημα αὐτῶν φόβος Κυρίου."
+- word: "sir.25.9#1"
+  after: "[is]"
+  why: "μακάριος ὅς ...: a verbless blessing with a headless relative; the rule supplies [is] only before an articular subject."
+- word: "sir.25.9#2"
+  english: "who"
+  why: "ὅς has no antecedent: the person blessed, \"who\", not \"which\"."
+- word: "sir.25.10#2"
+  after: "[is]"
+  why: "ὡς μέγας ὁ εὑρών: a verbless exclamation, its subject the articular participle."
+- word: "sir.25.10#3"
+  english: "the [one]"
+  why: "ὁ is the article of the participle εὑρών, the subject, not an attributive of μέγας (a rule fault: article read as attributive after a predicate adjective)."
+- word: "sir.25.11#8"
+  english: "him/it"
+  why: "αὐτοῦ is φόβος or Κυρίου; the rules chose the person, the Greek leaves it open."
+- word: "sir.25.16#6"
+  sense: than
+  why: "εὐδοκήσω ... ἤ: a preference, \"pleased ... than\"; \"or\" would say he is pleased with both."
+- word: "sir.25.19#1"
+  after: "[is]"
+  why: "A verbless clause, μικρὰ πᾶσα κακία: it does not read without the linking verb."
+- word: "sir.25.22#5"
+  after: "[is]"
+  why: "A verbless clause, ὀργὴ ... αἰσχύνη μεγάλη γυνή: it does not read without the linking verb."
+- word: "sir.25.23#10"
+  before: "[is]"
+  why: "A verbless clause, καρδία ταπεινὴ ... γυνὴ πονηρά, with the predicate first; it does not read without the linking verb."
+- word: "sir.25.24#2"
+  after: "[is]"
+  why: "A verbless clause, ἀπὸ γυναικὸς ἀρχὴ ἁμαρτίας."
+- word: "sir.25.24#7"
+  english: "her/it"
+  why: "δι’ αὐτήν is γυνή or ἁμαρτία; the rules chose the thing, the Greek leaves it open."
+- word: "sir.25.25#3"
+  helper: "to"
+  why: "ὕδατι is the one given to: \"give to water outlet\", not \"with water\"."
+- word: "sir.25.26#12"
+  english: "her/it"
+  why: "αὐτήν is the woman of the verses before or χείρ; the rules chose the hand, the Greek leaves it open."
+
+# Sirach 22
+- word: "sir.22.1#1"
+  helper: "to"
+  why: "συνεβλήθη takes the dative of what one is compared to; λίθος's own \"with\" (stoning) does not fit."
+- word: "sir.22.1#6"
+  after: "[one]"
+  why: "πᾶς stands alone as the subject; \"every will hiss out\" does not read."
+- word: "sir.22.1#11"
+  english: "his/its"
+  why: "αὐτοῦ is the lazy one's dishonor; the nearest noun is the stone, so the open form."
+- word: "sir.22.2#3"
+  subject: ""
+  why: "ὀκνηρός is the subject, as in 22:1; no pronoun beside it."
+- word: "sir.22.2#7"
+  sense: take-up
+  why: "The middle ἀναιρούμενος of picking up the dung."
+- word: "sir.22.3#4"
+  lemma: "γέννησις"
+  tag: "N-DSF"
+  why: "After ἐν, the noun γέννησις \"begetting\", not the future of γεννάω."
+- word: "sir.22.3#9"
+  lemma: "ἐλάττωσις"
+  tag: "N-DSF"
+  why: "After ἐπί, the noun ἐλάττωσις \"lessening\", not the future of ἐλαττόω."
+- word: "sir.22.4#8"
+  after: "[is]"
+  why: "The clause has no verb; \"the [one] putting to shame into sorrow\" does not read."
+- word: "sir.22.6#1"
+  sense: music
+  why: "The neuter plural μουσικά, music, not musicians."
+- word: "sir.22.6#4"
+  before: "[is]"
+  why: "A verbless clause: \"Music in mourning untimely narrative\" does not read."
+- word: "sir.22.7#3"
+  before: "[is]"
+  why: "A verbless comparison: the participle phrase is the predicate of ὁ διδάσκων."
+- word: "sir.22.7#7"
+  before: "[one]"
+  why: "καθεύδοντα is a participle used as a noun, the object of ἐξεγείρων."
+- word: "sir.22.8#3"
+  before: "[is]"
+  why: "A verbless comparison: the participle phrase is the predicate of ὁ διηγούμενος."
+- word: "sir.22.11#11"
+  sense: give-up
+  why: "ἐξέλιπεν with the accusative σύνεσιν: the fool gave up understanding, not understanding failed."
+- word: "sir.22.11#14"
+  english: "more pleasantly"
+  why: "ἥδιον, the comparative adverb of ἡδύς."
+- word: "sir.22.11#26"
+  after: "[is]"
+  why: "A verbless clause: \"the life evil\" does not read."
+- word: "sir.22.12#3"
+  before: "[is]"
+  why: "A verbless clause: \"Mourning of dead seven days\" does not read."
+- word: "sir.22.12#14"
+  english: "his/its"
+  why: "αὐτοῦ is the fool's life; the open form, the nearest noun being a thing."
+- word: "sir.22.13#13"
+  english: "him/it"
+  why: "αὐτοῦ is the senseless one of the clause before; the open form, not \"it\" for λόγον."
+- word: "sir.22.13#25"
+  english: "his/its"
+  why: "αὐτοῦ is the senseless one; the open form."
+- word: "sir.22.13#28"
+  english: "him/it"
+  why: "αὐτοῦ is the senseless one; the open form."
+- word: "sir.22.13#39"
+  english: "his/its"
+  why: "αὐτοῦ is the senseless one; the open form."
+- word: "sir.22.14#6"
+  after: "[is]"
+  why: "A verbless τί question: \"what to him/it name\" does not read."
+- word: "sir.22.15#7"
+  before: "[is]"
+  why: "A verbless clause: the things listed are easy to bear."
+- word: "sir.22.15#9"
+  sense: than
+  why: "ἤ after εὔκοπον compares: easier to bear than a senseless man."
+- word: "sir.22.17#6"
+  before: "[is]"
+  why: "A verbless comparison: \"Heart set firm ... as adornment\" does not read."
+- word: "sir.22.18#9"
+  sense: brave
+  why: "Stakes that do not hold out against the wind: ὑπομένω of withstanding, not waiting."
+- word: "sir.22.18#21"
+  sense: brave
+  why: "As at 22:18#9, the heart does not hold out against fear."
+- word: "sir.22.20#11"
+  lemma: "διαλύω"
+  tag: "V-FAI-3S"
+  why: "The future of διαλύω \"will dissolve\" with the object φιλίαν, not the noun διάλυσις."
+- word: "sir.22.21#8"
+  before: "[there]"
+  why: "An existential ἔστιν with no subject before it: \"for is return\" does not read."
+- word: "sir.22.22#8"
+  before: "[there]"
+  why: "An existential ἔστιν with no subject before it: \"for is reconcilement\" does not read."
+- word: "sir.22.26#3"
+  after: "[things]"
+  why: "κακά, the neuter plural used as a noun."
+- word: "sir.22.26#4"
+  helper: "to"
+  why: "μοι is the one it befalls; \"bad me will befall\" does not read."
+# Sirach 23
+- word: "sir.23.1#14"
+  sense: allow
+  why: "μὴ ἀφῇς με πεσεῖν: do not let me fall, ἀφίημι with an infinitive."
+- word: "sir.23.2#25"
+  lemma: "παρίημι"
+  tag: "V-2AAS-3S"
+  subject: "he/she/it"
+  why: "παρῇ after οὐ μή is the aorist subjunctive of παρίημι \"leave alone\" with the object τὰ ἁμαρτήματα, not πάρειμι."
+- word: "sir.23.10#11"
+  sense: also
+  why: "οὕτως καί, so also."
+- word: "sir.23.11#15"
+  after: "[is]"
+  why: "A verbless clause: \"his sin upon him\" does not read."
+- word: "sir.23.13#8"
+  before: "[there]"
+  why: "An existential ἔστιν with no subject before it: \"for is in it word\" does not read."
+- word: "sir.23.14#32"
+  sense: lest
+  why: "The last member of the μή ποτε clause, subjunctive under it: lest you curse, not a command."
+- word: "sir.23.15#9"
+  english: "his/its"
+  why: "αὐτοῦ is the man's days; the open form, the nearest noun ὀνειδισμοῦ being a thing."
+- word: "sir.23.16#3"
+  subject: ""
+  why: "Δύο εἴδη is the subject, stated before the verb."
+- word: "sir.23.16#4"
+  tag: "N-APF"
+  why: "ἁμαρτίας is the object of πληθύνουσιν, accusative plural: two kinds multiply sins."
+- word: "sir.23.16#7"
+  tag: "A-NSN"
+  why: "τὸ τρίτον is the subject of ἐπάξει."
+- word: "sir.23.16#8"
+  subject: ""
+  why: "τὸ τρίτον is the subject, stated before the verb."
+- word: "sir.23.18#27"
+  sense: why
+  why: "τί asks why: why am I wary?"
+- word: "sir.23.19#13"
+  before: "[are]"
+  why: "A verbless clause after ὅτι: the eyes of the lord are brighter than the sun."
+- word: "sir.23.20#9"
+  sense: also
+  why: "οὕτως καί, so also."
+- word: "sir.23.21#7"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ the adverb with no antecedent: where he/she/it did not suspect."
+- word: "sir.23.22#2"
+  sense: also
+  why: "οὕτως καί, so also."
+- word: "sir.23.22#8"
+  sense: present
+  why: "παριστῶσα κληρονόμον, presenting an heir."
+- word: "sir.23.23#24"
+  sense: present
+  why: "τέκνα παρέστησεν, presented children, as παριστῶσα κληρονόμον in 23:22."
+- word: "sir.23.24#9"
+  english: "her/its"
+  why: "αὐτῆς is the woman's (αὕτη); the open form, the nearest noun ἐκκλησίαν being a thing."
+- word: "sir.23.25#2"
+  sense: spread
+  why: "Intransitive: her children will not spread into root."
+- word: "sir.23.25#4"
+  tag: "N-NPN"
+  why: "τὰ τέκνα αὐτῆς is the subject of διαδώσουσιν."
+- word: "sir.23.25#11"
+  english: "her/its"
+  why: "αὐτῆς is the woman's; the open form."
+- word: "sir.23.26#6"
+  english: "her/its"
+  why: "αὐτῆς is the woman's; the open form."
+- word: "sir.23.26#10"
+  english: "her/its"
+  why: "αὐτῆς is the woman's; the open form."
+- word: "sir.23.27#6"
+  after: "[is]"
+  why: "A verbless clause after ὅτι: \"nothing better than fear\" does not read."
+- word: "sir.23.27#11"
+  after: "[is]"
+  why: "A verbless clause: \"nothing sweeter than giving heed\" does not read."
+- word: "sir.23.2#27"
+  tag: "N-APN"
+  why: "τὰ ἁμαρτήματα is the object of παρῇ, not its subject."
+- word: "sir.23.19#6"
+  before: "[is]"
+  why: "A verbless clause: \"eyes of humans his/its fear\" does not read; the supplied word goes before the moved possessive."
+- word: "sir.23.23#12"
+  english: "of herself"
+  why: "ἑαυτῆς is feminine and reflexive to the subject, the woman of 23:22, so the gender is in the Greek."
+- verse: "sir.23.17"
+  why: "πᾶς ἄρτος ἡδύς is a verbless clause with ἡδύς the predicate; the rules make it attributive (\"every pleasant bread\"), which leaves no clause. Written by the same rules with [is] supplied."
+  literal:
+    - ["to human", 1]
+    - ["fornicator", [2, fornicator, "πόρνος"]]
+    - ["every", [3, every]]
+    - ["bread", 4]
+    - ["[is]"]
+    - ["pleasant,", [5, pleasant, "ἡδύς"]]
+    - ["he/she/it will not abate at all", 6, 7, [8, abate, "κοπάζω"]]
+    - ["until", 9]
+    - ["ever", 10]
+    - ["he/she/it expire;", [11, expire, "τελευτάω"]]
+- verse: "sir.23.20"
+  why: "πρὶν ἢ κτισθῆναι τὰ πάντα: the possessive-gerund rule put the 's on the article (\"all the's [things]\"); written by the same rules with the subject's possessive on its noun."
+  literal:
+    - ["Before", 1, [2, prin-phrase]]
+    - ["all", 5]
+    - ["the [things]'", 4]
+    - ["being created", [3, create, "κτίζω"]]
+    - ["he/she/it has been known", 6]
+    - ["to him/it,", 7]
+    - ["so", 8]
+    - ["also", [9, also]]
+    - ["after", [10, after]]
+    - ["being completed.", [11, infinitive], [12, complete, "συντελέω"]]
+# Sirach 24
+- word: "sir.24.1#5"
+  lemma: "αἰνέω"
+  tag: "V-FAI-3S"
+  why: "αἰνέσει is the future of αἰνέω with ἡ σοφία as subject and ψυχὴν αὐτῆς as object, parallel to καυχήσεται; not the noun αἴνεσις of the title."
+- word: "sir.24.3#5"
+  tag: "V-2AAI-1S"
+  why: "Ἐγώ opens the clause: first singular."
+- word: "sir.24.4#4"
+  sense: tabernacle
+  why: "Intransitive, wisdom dwelling in the heights, as κατασκηνόω \"tabernacle\" elsewhere in Sirach."
+- word: "sir.24.4#9"
+  before: "[was]"
+  why: "A verbless clause in past narration: \"and my throne in column of cloud\" does not read."
+- word: "sir.24.8#6"
+  after: "[things]"
+  why: "ἁπάντων used as a noun: the creator of all things."
+- word: "sir.24.8#19"
+  sense: tabernacle
+  why: "Intransitive imperative, dwell in Iakob, as κατασκηνόω in 24:4."
+- word: "sir.24.11#6"
+  sense: give-rest
+  why: "καταπαύω with the object με: caused me to rest."
+- word: "sir.24.16#4"
+  subject: ""
+  why: "ἐγώ is stated before ὡς τερέμινθος; a second \"I\" doubles it."
+- word: "sir.24.16#11"
+  before: "[are]"
+  why: "A verbless clause: \"my branches branches of glory\" does not read."
+- word: "sir.24.17#1"
+  after: "[am]"
+  why: "A verbless clause: \"I as vine having sprouted grace\" does not read."
+- word: "sir.24.17#10"
+  before: "[are]"
+  why: "A verbless clause: \"my flowers fruit of glory\" does not read."
+- word: "sir.24.20#12"
+  sense: beyond
+  why: "ὑπὲρ μέλιτος compares, as ὑπὲρ μέλι in the clause before: beyond honey, not on behalf of it."
+- word: "sir.24.23#2"
+  after: "[are]"
+  why: "A verbless clause: \"These all book of covenant\" does not read."
+- word: "sir.24.29#6"
+  english: "her/its"
+  why: "αὐτῆς is wisdom's (24:28 αὐτήν); the open form, the nearest noun θαλάσσης being a thing."
+- word: "sir.24.29#10"
+  english: "her/its"
+  why: "αὐτῆς is wisdom's; the open form."
+- word: "sir.24.34#8"
+  after: "[ones]"
+  why: "ἅπασιν used as a noun with the participle after it: to all [ones] seeking her."
+# (end of Sirach 22-24)
+# Sirach 1
+- word: "sir.1.1#2"
+  after: "[is]"
+  why: "A verbless clause, Πᾶσα σοφία παρὰ Κυρίου: it does not read without the linking verb."
+- word: "sir.1.4#2"
+  helper: "than"
+  why: "πάντων after the comparative προτέρα is \"than all\"; \"of all wisdom\" would join it to σοφία."
+- word: "sir.1.6#3"
+  tag: "I-DSM"
+  why: "τίνι asks of a person, \"to whom\" was the root of wisdom uncovered; the neuter reading gave \"to what\"."
+- word: "sir.1.11#2"
+  after: "[is]"
+  why: "A verbless clause, φόβος Κυρίου δόξα ...: it does not read without the linking verb."
+- word: "sir.1.12#3"
+  lemma: "τέρπω"
+  tag: "V-FAI-3S"
+  why: "τέρψει is the future of τέρπω with καρδίαν its object, parallel to δώσει; not the dative of τέρψις."
+- word: "sir.1.14#2"
+  after: "[is]"
+  why: "A verbless clause, ἀρχὴ σοφίας φοβεῖσθαι τὸν θεόν: it does not read without the linking verb."
+- word: "sir.1.16#2"
+  after: "[is]"
+  why: "A verbless clause, πλησμονὴ σοφίας φοβεῖσθαι τὸν κύριον."
+- word: "sir.1.18#2"
+  after: "[is]"
+  why: "A verbless clause, στέφανος σοφίας φόβος Κυρίου."
+- word: "sir.1.20#2"
+  after: "[is]"
+  why: "A verbless clause, ῥίζα σοφίας φοβεῖσθαι τὸν κύριον."
+- word: "sir.1.20#8"
+  after: "[are]"
+  why: "A verbless clause, οἱ κλάδοι αὐτῆς μακροημέρευσις."
+- word: "sir.1.22#10"
+  after: "[is]"
+  why: "A verbless clause, ἡ ῥοπὴ τοῦ θυμοῦ αὐτοῦ πτῶσις αὐτῷ."
+- word: "sir.1.25#3"
+  after: "[is]"
+  why: "A verbless clause, ἐν θησαυροῖς σοφίας παραβολὴ ἐπιστήμης."
+- word: "sir.1.25#8"
+  after: "[is]"
+  why: "A verbless clause, βδέλυγμα δὲ ἁμαρτωλῷ θεοσέβεια, the predicate first."
+- word: "sir.1.27#4"
+  after: "[is]"
+  why: "A verbless clause, σοφία καὶ παιδεία φόβος Κυρίου."
+- word: "sir.1.27#9"
+  after: "[is]"
+  why: "A verbless clause, ἡ εὐδοκία αὐτοῦ πίστις καὶ πρᾳότης."
+- word: "sir.1.30#17"
+  after: "[things]"
+  why: "τὰ κρυπτά σου, the adjective standing as a noun: \"your hidden\" does not read."
+- word: "sir.1.30#32"
+  after: "[is]"
+  why: "A verbless clause, ἡ καρδία σου πλήρης δόλου."
+# Sirach 2
+- word: "sir.2.4#4"
+  subject: ""
+  why: "The neuter relative ὃ is the subject of the passive ἐπαχθῇ: \"which ever be brought on to you\"."
+- word: "sir.2.10#25"
+  subject: "he/she/it"
+  why: "ὑπερεῖδεν has another subject than ἐπεκαλέσατο (the one called upon overlooks the caller); with no pronoun the caller would overlook."
+- word: "sir.2.11#4"
+  after: "[is]"
+  why: "A verbless clause, the predicate first: οἰκτείρμων καὶ ἐλεήμων ὁ κύριος."
+- word: "sir.2.11#9"
+  tag: "N-APF"
+  why: "ἁμαρτίας is the accusative plural object of ἀφίησιν, \"forgives sins\", not a genitive."
+- word: "sir.2.15#6"
+  helper: ""
+  why: "ῥημάτων is the object of ἀπειθήσουσιν: \"disobey his utterances\", not \"of\"."
+- word: "sir.2.17#5"
+  tag: "N-APF"
+  why: "καρδίας is the accusative plural object of ἑτοιμάσουσιν, \"their hearts\", parallel to τὰς ψυχὰς αὐτῶν."
+- word: "sir.2.18#16"
+  sense: also
+  why: "οὕτως καὶ after ὡς: \"so also\", not \"and\"."
+# Sirach 3
+- verse: "sir.3.1"
+  why: "Ἐμοῦ τοῦ πατρὸς ἀκούσατε: the genitive object of ἀκούω is the speaker, \"me, the father\"; the rules made Ἐμοῦ a possessive of πατρός, \"my father\", a false referent. οὕτως ποιήσατε is \"so do\" (no object)."
+  literal:
+    - ["Hear", 4]
+    - ["me,", 1]
+    - ["the", 2]
+    - ["father,", 3]
+    - ["children,", 5]
+    - ["and", 6]
+    - ["so", 7]
+    - ["do,", [8, do]]
+    - ["so that", 9]
+    - ["you may be saved.", 10]
+- word: "sir.3.3#5"
+  tag: "N-APF"
+  before: "[for]"
+  why: "ἁμαρτίας is the accusative plural object of ἐξιλάσεται, \"[for] sins\", not a genitive; \"make atonement sins\" does not read."
+- word: "sir.3.4#4"
+  after: "[is]"
+  why: "A verbless comparison: ὡς ὁ ἀποθησαυρίζων [is] ὁ δοξάζων μητέρα αὐτοῦ."
+- word: "sir.3.4#5"
+  english: "the [one]"
+  why: "ὁ is the article of δοξάζων, the subject of the comparison, not an attributive of ἀποθησαυρίζων."
+- word: "sir.3.5#10"
+  after: "[is]"
+  why: "A verbless comparison: ὡς ὁ ἀποθησαυρίζων [is] ὁ δοξάζων μητέρα αὐτοῦ."
+- word: "sir.3.5#11"
+  english: "the [one]"
+  why: "ὁ is the article of δοξάζων, the subject of the comparison, not an attributive of ἀποθησαυρίζων."
+- word: "sir.3.11#11"
+  after: "[is]"
+  why: "A verbless clause, ὄνειδος τέκνοις μήτηρ ἐν ἀδοξίᾳ, the predicate first."
+- word: "sir.3.16#2"
+  after: "[is]"
+  why: "A verbless clause, ὡς βλάσφημος ὁ ἐγκαταλιπὼν πατέρα, the predicate first."
+- word: "sir.3.16#3"
+  english: "the [one]"
+  why: "ὁ is the article of ἐγκαταλιπών, the subject, not an attributive of βλάσφημος."
+- word: "sir.3.16#9"
+  after: "[is]"
+  why: "A verbless clause, κεκατηραμένος ὑπὸ Κυρίου ὁ παροργίζων μητέρα αὐτοῦ, the predicate first."
+- word: "sir.3.18#5"
+  lemma: "ταπεινόω"
+  tag: "V-PAM-2S"
+  why: "ταπεινοῦ σεαυτόν is the imperative of ταπεινόω with its reflexive object, \"humble yourself\", not the genitive of ταπεινός."
+- word: "sir.3.20#2"
+  after: "[is]"
+  why: "A verbless clause, the predicate first: μεγάλη ἡ δυναστεία τοῦ κυρίου."
+- word: "sir.3.23#13"
+  subject: ""
+  why: "πλείονα (neuter plural) is the subject of ὑπεδείχθη: \"more than intelligence of humans was indicated to you\"."
+- word: "sir.3.24#11"
+  tag: "N-APF"
+  why: "διανοίας is the accusative plural object of ὠλίσθησεν, made to slide: \"slid their minds\", parallel to πολλοὺς ἐπλάνησεν."
+- word: "sir.3.27#4"
+  helper: "with"
+  why: "πόνοις is the dative of means, \"made heavy with pains\"."
+- word: "sir.3.28#6"
+  tag: "N-NSN"
+  why: "φυτὸν πονηρίας is the subject of ἐρρίζωκεν: \"plant of malice has rooted\"; read as object it gave the verb a pronoun subject."
+- word: "sir.3.28#11"
+  english: "him/it"
+  why: "ἐν αὐτῷ is the arrogant one (ὑπερηφάνου) or the onset; the rules chose the thing, the Greek leaves it open."
+- word: "sir.3.29#7"
+  after: "[is]"
+  why: "A verbless clause, οὖς ἀκροατοῦ ἐπιθυμία σοφοῦ."
+- verse: "sir.3.30"
+  why: "πῦρ φλογιζόμενον ἀποσβέσει ὕδωρ: both neuters read alike; ὕδωρ is the subject (water quenches fire), parallel to ἐλεημοσύνη ἐξιλάσεται, and the rules kept the object first (\"Fire blazing water will quench out\"), which reads as fire acting. ἁμαρτίας is the accusative plural, \"[for] sins\"."
+  literal:
+    - ["Water", 4]
+    - ["will quench out", [3, quench-out, "ἀποσβέννυμι"]]
+    - ["blazing", [2, blaze, "φλογίζω"]]
+    - ["fire,", 1]
+    - ["and", 5]
+    - ["kindness", 6]
+    - ["will make atonement", [7, make-atonement, "ἐξιλάσκομαι"]]
+    - ["[for]"]
+    - ["sins.", 8]
+
+# Sirach 17 (16-18 agent)
+- word: "sir.17.12#9"
+  english: "his/its"
+  why: "τὰ κρίματα αὐτοῦ: the decisions are those of the one who gave the covenant, no thing named; the open form."
+- word: "sir.17.13#13"
+  tag: "N-NSN"
+  why: "ἤκουσεν τὸ οὖς αὐτῶν: the ear is the one hearing, nominative; read as the object the verse said \"he/she/it heard their ear\"."
+- word: "sir.17.15#4"
+  before: "[are]"
+  why: "αἱ ὁδοὶ αὐτῶν ἐναντίον αὐτοῦ: a verbless clause."
+- verse: "sir.17.17"
+  why: "καὶ μερὶς Κυρίου Ἰσραήλ ἐστιν: Ἰσραήλ is the subject and μερίς the predicate; the rules read Ἰσραήλ as a genitive after Κυρίου and gave the verb an open pronoun (\"he/she/it is portion of [the] lord of Israel\"), a wrong subject. ἡγούμενον is the participle as a noun: \"[one]\"."
+  literal:
+    - ["To each", 1]
+    - ["nation", 2]
+    - ["he/she/it installed", 3]
+    - ["governing", 4]
+    - ["[one],"]
+    - ["and", 5]
+    - ["Israel", 8]
+    - ["is", 9]
+    - ["portion", 6]
+    - ["of [the] lord.", 7]
+- word: "sir.17.19#5"
+  before: "[are]"
+  why: "ἅπαντα τὰ ἔργα αὐτῶν ὡς ὁ ἥλιος: a verbless clause."
+- word: "sir.17.19#9"
+  english: "him/it"
+  why: "ἐναντίον αὐτοῦ: the one who sees, not ἥλιος the rule took; the open form."
+- word: "sir.17.19#14"
+  before: "[are]"
+  why: "οἱ ὀφθαλμοὶ αὐτοῦ ἐνδελεχεῖς: a verbless clause."
+- word: "sir.17.20#13"
+  before: "[are]"
+  why: "πᾶσαι αἱ ἁμαρτίαι αὐτῶν ἔναντι Κυρίου: a verbless clause."
+- word: "sir.17.22#3"
+  before: "[is]"
+  why: "ἐλεημοσύνη ἀνδρὸς ὡς σφραγίς: a verbless clause."
+- word: "sir.17.24#2"
+  english: "to [ones] repenting"
+  why: "μετανοοῦσιν: the dative participle as a noun, the ones given the way back; bare \"repenting\" hides the dative."
+- word: "sir.17.24#7"
+  sense: give-up
+  english: "[ones] giving up"
+  why: "ἐκλείποντας ὑπομονήν: the participle as a noun, those giving up endurance, ὑπομονήν its object."
+- word: "sir.17.25#6"
+  tag: "N-APF"
+  why: "ἀπόλειπε ἁμαρτίας: the accusative plural object, not a genitive singular."
+- word: "sir.17.27#3"
+  lemma: "αἰνέω"
+  tag: "V-FAI-3S"
+  why: "τίς αἰνέσει: the future of αἰνέω with τίς its subject, not the noun αἴνεσις."
+- word: "sir.17.28#11"
+  lemma: "αἰνέω"
+  tag: "V-FAI-3S"
+  why: "ζῶν καὶ ὑγιὴς αἰνέσει τὸν κύριον: the future of αἰνέω, τὸν κύριον its object, not the noun αἴνεσις."
+- word: "sir.17.29#1"
+  sense: how
+  why: "ὡς μεγάλη: exclamatory ὡς, \"how great\"."
+- word: "sir.17.29#2"
+  after: "[is]"
+  why: "ὡς μεγάλη ἡ ἐλεημοσύνη: a verbless clause."
+- word: "sir.17.30#10"
+  after: "[is]"
+  why: "ὅτι οὐκ ἀθάνατος υἱὸς ἀνθρώπου: a verbless clause."
+- word: "sir.17.32#10"
+  before: "[are]"
+  why: "οἱ ἄνθρωποι πάντες γῆ καὶ σποδός: a verbless clause."
+
+# Sirach 7
+- word: "sir.7.1#9"
+  tag: "A-NSN"
+  why: "οὐ μή σε καταλάβῃ κακόν: the neuter κακόν is the subject, \"bad will not overtake you\"; the rules gave the verb \"he/she/it\" and made κακόν a second object (wrong actor)."
+- word: "sir.7.13#8"
+  after: "[is]"
+  why: "ὁ ἐνδελεχισμὸς αὐτοῦ οὐκ εἰς ἀγαθόν is verbless; \"its continuance not into good\" does not read."
+- word: "sir.7.17b#3"
+  after: "[is]"
+  why: "ἐκδίκησις ἀσεβοῦς πῦρ καὶ σκώληξ is verbless; \"vengeance of ungodly fire and worm\" does not read."
+- word: "sir.7.19#9"
+  after: "[is]"
+  why: "χάρις αὐτῆς ὑπὲρ τὸ χρυσίον is verbless; \"her grace beyond the gold\" does not read."
+- word: "sir.7.22#8"
+  subject: "they"
+  why: "εἰ ἔστιν σοι χρήσιμα: the subject is the κτήνη of the verse, neuter plural, and the predicate χρήσιμα is plural: \"they are\", not \"he/she/it\"."
+- word: "sir.7.23#3"
+  english: "are"
+  why: "τέκνα σοί ἐστιν: a neuter plural subject takes the plural English verb (\"Children are to you\"); the rule missed it in the question."
+- word: "sir.7.26#8"
+  english: "her/it"
+  why: "μὴ ἐκβάλῃς αὐτήν: the rules took the nearest feminine, ψυχήν, and gave \"it\"; γυνή is in the verse too, so the open form."
+- word: "sir.7.29#5"
+  english: "be wary of"
+  why: "εὐλαβοῦ τὸν κύριον: with an accusative object, \"be wary of\", as elsewhere in the literal layer."
+- word: "sir.7.33#2"
+  after: "[is]"
+  why: "χάρις δόματος ἔναντι παντὸς ζῶντος is verbless; \"Grace of present in front of every living\" does not read."
+
+# Sirach 8
+- word: "sir.8.1#5"
+  helper: ""
+  why: "ἀνθρώπου δυνάστου: δυνάστης is in apposition to ἀνθρώπου, \"human potentate\", not his genitive (\"human of potentate\" says a potentate's man)."
+- word: "sir.8.2#16"
+  tag: "N-NSN"
+  why: "πολλοὺς γὰρ ἀπώλεσεν τὸ χρυσίον: τὸ χρυσίον is the subject, \"the gold destroyed many\"; the rules gave the verb \"he/she/it\" (wrong actor)."
+- word: "sir.8.2#18"
+  tag: "N-APF"
+  why: "καρδίας βασιλέων ἐξέκλινεν: the accusative plural object, \"turned aside hearts of kings\", not a genitive singular."
+- word: "sir.8.3#5"
+  tag: "A-GSM"
+  why: "ἀνθρώπου γλωσσώδους: the adjective agrees with ἀνθρώπου, masculine; the form's first row is feminine, which gave \"human of talkative\"."
+- word: "sir.8.3#13"
+  sense: timber
+  why: "ξύλα heaped on a fire: wood for burning, not trees."
+- word: "sir.8.4#3"
+  helper: "with"
+  why: "πρόσπαιζε ἀπαιδεύτῳ: the dative is the one jested with, \"frolic with\", not \"to\"."
+- word: "sir.8.8#10"
+  sense: move-about
+  why: "ἐν ταῖς παροιμίαις αὐτῶν ἀναστρέφου: the middle, to go about in, live among, not \"come back\"."
+- word: "sir.8.9#8"
+  tag: "V-2AAI-3P"
+  why: "αὐτοὶ ἔμαθον: the nominative plural αὐτοί makes it third plural, \"they learned\"; the rules gave \"I\"."
+- word: "sir.8.10#3"
+  sense: coal
+  why: "ἄνθρακας ἁμαρτωλοῦ, kindled and set on fire (ἐμπυρισθῇς ἐν πυρὶ φλογός): live coals, not the stone."
+- word: "sir.8.11#11"
+  helper: "to"
+  why: "ὡς ἔνεδρον τῷ στόματί σου: the dative is what the ambush lies for; \"with your mouth\" would make the mouth the means."
+- word: "sir.8.12#10"
+  sense: lose
+  why: "ὡς ἀπολωλεκώς after a loan: the perfect active of what is gone from one's hand, \"having lost\"."
+- word: "sir.8.15#20"
+  helper: "with"
+  why: "τῇ ἀφροσύνῃ αὐτοῦ συναπολῇ: the dative of the συν- compound, \"perish together with his folly\" (the sense's dative \"with\"; the rules gave \"to\" before the verb)."
+- word: "sir.8.16#17"
+  after: "[is]"
+  why: "ὡς οὐδὲν ἐν ὀφθαλμοῖς αὐτοῦ αἷμα is verbless; \"as nothing in his eyes blood\" does not read."
+- word: "sir.8.16#25"
+  subject: "he/she/it"
+  why: "καταβαλεῖ σε after ὅπου οὐκ ἔστιν βοήθεια: the verb's subject is not stated; \"where [there] is not aid will cast you down\" reads as if the place cast you down."
+- word: "sir.8.18#10"
+  subject: "he/she/it"
+  why: "τί τέξεται: the third singular verb needs its open pronoun; \"what will bear\" has none."
+
+# Sirach 9
+- word: "sir.9.1#2"
+  lemma: "ζηλόω"
+  tag: "V-PAM-2S"
+  sense: be-jealous
+  why: "Μὴ ζήλου γυναῖκα: the present imperative of ζηλόω (ζήλοε), with its accusative object, \"do not be jealous of\"; not the genitive of ζῆλος."
+- word: "sir.9.3#8"
+  sense: into
+  why: "ἐμπέσῃς εἰς τὰς παγίδας: falling into traps, \"into\", not \"for\"."
+- word: "sir.9.4#2"
+  sense: pluck
+  before: "[one]"
+  why: "μετὰ ψαλλούσης: a woman playing strings, the participle standing alone; \"With singing praise\" read as an act, so \"[one] plucking\"."
+- word: "sir.9.6#9"
+  sense: lose
+  why: "ἀπολέσῃς τὴν κληρονομίαν σου: an inheritance lost, \"lose\", not \"destroy\"."
+- word: "sir.9.14#7"
+  tag: "ADV"
+  sense: near
+  why: "τοὺς πλησίον: the article with the adverb, \"the [ones] near\"; the rules read πλησίον as an indeclinable noun and gave \"the [ones] of neighbor\"."
+- word: "sir.9.17#9"
+  after: "[is]"
+  why: "ὁ ἡγούμενος λαοῦ σοφὸς ἐν λόγῳ αὐτοῦ is verbless; \"the [one] governing people wise in his word\" does not read."
+- word: "sir.9.18#1"
+  after: "[is]"
+  why: "φοβερὸς ἐν πόλει αὐτοῦ ἀνὴρ γλωσσώδης is verbless with its predicate first; \"Fearful in his/its city talkative man\" does not read."
+# Sirach 36
+- word: "sir.36.1#6"
+  tag: "A-NSN"
+  why: "οὐκ ἀπαντήσει κακόν: κακόν is the subject, \"bad will not meet\" the one fearing; read as the object it made the fearer the one meeting."
+- word: "sir.36.2#11"
+  before: "[is]"
+  why: "ὁ δὲ ὑποκρινόμενος ἐν αὐτῷ ὡς ἐν καταιγίδι πλοῖον: a verbless clause."
+- word: "sir.36.3#8"
+  after: "[is]"
+  why: "ὁ νόμος αὐτῷ πιστός: a verbless clause."
+- word: "sir.36.5#2"
+  after: "[are]"
+  why: "τροχὸς ἁμάξης σπλάγχνα μωροῦ: a verbless clause, the plural σπλάγχνα its subject."
+- word: "sir.36.5#7"
+  lemma: "ἄξων"
+  tag: "N-NSM"
+  after: "[is]"
+  why: "ὡς ἄξων στρεφόμενος: the noun \"axle\" beside τροχὸς ἁμάξης, not the future participle of ἄγω; ὡς ἄξων στρεφόμενος ὁ διαλογισμὸς αὐτοῦ is a verbless clause."
+- word: "sir.36.5#11"
+  english: "his/its"
+  why: "αὐτοῦ is the fool's (μωροῦ), not the wagon's: the open form."
+- word: "sir.36.6#2"
+  sense: for
+  why: "εἰς ὀχείαν: a purpose, a horse for mating."
+- word: "sir.36.6#3"
+  after: "[is]"
+  why: "ἵππος εἰς ὀχείαν ὡς φίλος μῶκος: a verbless clause."
+- word: "sir.36.6#8"
+  tag: "A-GSM"
+  after: "[one]"
+  why: "παντὸς ἐπικαθημένου: πᾶς with a participle and no noun, every [one] sitting upon (the horse)."
+- word: "sir.36.6#9"
+  helper: ""
+  why: "ἐπικαθημένου agrees with παντός after ὑποκάτω: no second \"of\"."
+- word: "sir.36.7#4"
+  tag: "N-GSF"
+  why: "ἡμέρα ἡμέρας ὑπερέχει: the genitive singular, the day surpassed (ὑπερέχω takes the genitive), not an accusative plural."
+- word: "sir.36.7#9"
+  tag: "N-GSF"
+  why: "πᾶν φῶς ἡμέρας ἐνιαυτοῦ: light of a day, a genitive singular."
+- verse: "sir.36.7"
+  why: "ἡμέρα ἡμέρας ὑπερέχει: ὑπερέχω's genitive object came out \"does day of day surpass\" in the question's inverted order; written by the rules with the object after the verb, \"does day surpass day\". καὶ πᾶν φῶς ἡμέρας ἐνιαυτοῦ ἀφ’ ἡλίου is verbless: \"[is]\"."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["what", 2]
+    - ["does", [5, surpass, "ὑπερέχω"]]
+    - ["day", 3]
+    - ["surpass", {cont: 5}]
+    - ["day,", 4]
+    - ["and", 6]
+    - ["every", [7, every]]
+    - ["light", 8]
+    - ["of day", 9]
+    - ["of year", 10]
+    - ["[is]"]
+    - ["from", 11]
+    - ["sun?", 12]
+- word: "sir.36.10#3"
+  after: "[are]"
+  why: "καὶ ἄνθρωποι πάντες ἀπὸ ἐδάφους: a verbless clause."
+- word: "sir.36.12#20"
+  sense: turn-over
+  why: "ἀνέστρεψεν αὐτοὺς ἀπὸ στάσεως αὐτῶν: transitive, he overturned them from their standing, not \"came back\"."
+- word: "sir.36.13#11"
+  before: "[are]"
+  why: "πᾶσαι αἱ ὁδοὶ αὐτοῦ κατὰ τὴν εὐδοκίαν αὐτοῦ: a verbless clause."
+- word: "sir.36.13#17"
+  before: "[are]"
+  why: "οὕτως ἄνθρωποι ἐν χειρὶ τοῦ ποιήσαντος αὐτούς: a verbless clause."
+- word: "sir.36.14#4"
+  before: "[is]"
+  why: "ἀπέναντι τοῦ κακοῦ τὸ ἀγαθόν: a verbless clause."
+- word: "sir.36.14#10"
+  before: "[is]"
+  why: "ἀπέναντι τοῦ θανάτου ἡ ζωή: a verbless clause."
+- word: "sir.36.14#15"
+  before: "[is]"
+  why: "οὕτως ἀπέναντι εὐσεβοῦς ἁμαρτωλός: a verbless clause."
+- word: "sir.36.17#11"
+  sense: first-begotten
+  why: "Ἰσραὴλ ὃν πρωτογόνῳ ὡμοίωσας: of a person, first-begotten, not \"first-ripe\" fruit."
+- word: "sir.36.20#10"
+  tag: "N-APF"
+  why: "ἔγειρον προφητείας τὰς ἐπ’ ὀνόματί σου: the accusative plural object, with its article τάς."
+- word: "sir.36.23#5"
+  subject: "[there]"
+  why: "ἔστιν δὲ βρῶμα βρώματος κάλλιον: an existential ἔστιν, \"[there] is\"."
+- word: "sir.36.23#8"
+  helper: "than"
+  why: "βρώματος κάλλιον: the genitive of comparison before its comparative, \"than food\"."
+- word: "sir.36.23#9"
+  tag: "A-NSN-C"
+  why: "κάλλιον the comparative adjective agreeing with βρῶμα, its genitive βρώματος \"than food\"."
+- word: "sir.36.26#5"
+  subject: "[there]"
+  why: "ἔστιν δὲ θυγάτηρ θυγατρὸς κρεῖσσον: an existential ἔστιν, \"[there] is\"."
+- word: "sir.36.26#8"
+  helper: "than"
+  why: "θυγατρὸς κρεῖσσον: the genitive of comparison before its comparative, \"than daughter\"."
+- word: "sir.36.26#9"
+  tag: "A-NSN-C"
+  why: "κρεῖσσον the predicate comparative, its genitive θυγατρός \"than daughter\"."
+- word: "sir.36.20#6"
+  helper: ""
+  why: "τοῖς ἐν ἀρχῇ κτίσμασίν σου: κτίσμασιν is the noun of the article τοῖς, which has the helper \"to\" already: no second \"to\"."
+- word: "sir.36.27#1"
+  tag: "N-NSN"
+  why: "κάλλος γυναικὸς ἱλαρύνει πρόσωπον: κάλλος is the subject, πρόσωπον the object."
+- word: "sir.36.28#2"
+  subject: "[there]"
+  why: "εἰ ἔστιν ἐπὶ γλώσσης αὐτῆς ἔλεος: an existential ἔστιν, \"if [there] is\"."
+- word: "sir.36.28#6"
+  tag: "N-NSN"
+  why: "ἔλεος καὶ πρᾳύτης: the nominative subject of ἔστιν, joined to πρᾳύτης."
+- word: "sir.36.29#5"
+  helper: ""
+  why: "ἐνάρχεται κτήσεως: ἐνάρχομαι takes the genitive of what is begun, \"commences property\"."
+- word: "sir.36.30#1"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ οὐκ ἔστιν φραγμός: the adverb \"where\", with no antecedent."
+- word: "sir.36.30#8"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "καὶ οὗ οὐκ ἔστιν γυνή: the adverb \"where\", with no antecedent."
+
+# Sirach 26
+- word: "sir.26.1#3"
+  after: "[is]"
+  why: "μακάριος ὁ ἀνήρ: a verbless blessing with the predicate first."
+- word: "sir.26.1#9"
+  after: "[is]"
+  why: "ἀριθμὸς τῶν ἡμερῶν αὐτοῦ διπλάσιος: a verbless clause, its predicate last; the linking verb goes after the subject phrase, put by the moved possessive."
+- word: "sir.26.3#1"
+  after: "[is]"
+  why: "γυνὴ ἀγαθὴ μερὶς ἀγαθή: a verbless clause of two noun phrases; it does not read without the linking verb."
+- word: "sir.26.5#13"
+  sense: slander
+  why: "διαβολὴν πόλεως, beside καταψευσμόν: the slander of a city, not an obstruction."
+- word: "sir.26.5#22"
+  sense: all
+  after: "[are]"
+  why: "πάντα μοχθηρά: all (the three) [are] wretched; πάντα is plural, and the clause is verbless."
+- word: "sir.26.6#6"
+  before: "[is]"
+  why: "ἄλγος καρδίας καὶ πένθος γυνὴ ἀντίζηλος: a verbless clause with the predicate first; the linking verb before the subject phrase \"rival woman\"."
+- word: "sir.26.7#4"
+  before: "[is]"
+  why: "βοοζύγιον σαλευόμενον γυνὴ πονηρά: a verbless clause with the predicate first; the linking verb before \"evil woman\"."
+- word: "sir.26.7#11"
+  helper: ""
+  why: "δράσσομαι takes its object in the genitive: grasping scorpion."
+- word: "sir.26.8#3"
+  before: "[is]"
+  why: "ὀργὴ μεγάλη γυνὴ μέθυσος: a verbless clause with the predicate first."
+- word: "sir.26.9#2"
+  after: "[is]"
+  why: "πορνεία γυναικὸς ἐν μετεωρισμοῖς ὀφθαλμῶν: a verbless clause; it does not read without the linking verb."
+- verse: "sir.26.12"
+  why: "ὡς διψῶν ὁδοιπόρος τὸ στόμα ἀνοίγει: the traveler is the subject and τὸ στόμα the object; the rules kept the Greek order, \"as traveler being thirsty the mouth opens\", which reads as the mouth opening (rule fault: an object before its verb in a ὡς clause whose subject stands first is not moved after the verb)."
+  literal:
+    - ["as", 1]
+    - ["traveler", [3, traveler, "ὁδοιπόρος"]]
+    - ["being thirsty", 2]
+    - ["opens", 6]
+    - ["the mouth,", 4, 5]
+    - ["and", 7]
+    - ["from", 8]
+    - ["every", [9, every]]
+    - ["water", 10]
+    - ["close by", [11, attributive], [12, close-by, "σύνεγγυς"]]
+    - ["he/she/it will drink,", 13]
+    - ["opposite", 14]
+    - ["every", [15, every]]
+    - ["peg", [16, peg, "πάσσαλος"]]
+    - ["he/she/it will be seated,", [17, be-seated, "κάθημαι"]]
+    - ["and", 18]
+    - ["in front of", 19]
+    - ["shaft", [20, shaft, "βέλος"]]
+    - ["he/she/it will open", [21, open, "ἀνοίγω"]]
+    - ["quiver.", [22, quiver, "φαρέτρα"]]
+- word: "sir.26.13#3"
+  lemma: "τέρπω"
+  tag: "V-FAI-3S"
+  why: "τέρψει τὸν ἄνδρα αὐτῆς: the future of τέρπω with its object, \"will gratify her man\"; the form row of an earlier book reads the noun τέρψις."
+- word: "sir.26.14#4"
+  before: "[is]"
+  why: "δόσις Κυρίου γυνὴ σιγηρά: a verbless clause with the predicate first."
+- word: "sir.26.14#10"
+  helper: "of"
+  why: "ἀντάλλαγμα πεπαιδευμένης ψυχῆς: the genitive of what is bartered for, \"barter of disciplined soul\"."
+- word: "sir.26.15#5"
+  before: "[is]"
+  why: "χάρις ἐπὶ χάριτι γυνὴ αἰσχυντηρά: a verbless clause with the predicate first."
+- word: "sir.26.17#4"
+  tag: "N-GSF"
+  why: "ἐπὶ λυχνίας ἁγίας: one lampstand, the genitive after ἐπί, not the accusative plural."
+- word: "sir.26.17#5"
+  tag: "A-GSF"
+  why: "ἁγίας agrees with λυχνίας, genitive singular."
+- word: "sir.26.28#13"
+  subject: ""
+  why: "θυμός μοι ἐπῆλθεν: θυμός is the stated subject before the verb; no second pronoun."
+
+# Sirach 18 (16-18 agent)
+- word: "sir.18.1#9"
+  helper: "in"
+  why: "κοινῇ: the dative used as an adverb, all things together, \"in common\"; \"to common\" does not read."
+- word: "sir.18.6#2"
+  subject: "it"
+  why: "οὐκ ἔστιν + infinitive: impersonal, \"it is not [possible] to\"; no person is the subject."
+- word: "sir.18.6#4"
+  sense: nor
+  why: "οὐδὲ προσθεῖναι: the second of two negated infinitives, \"nor\"."
+- word: "sir.18.6#8"
+  subject: "it"
+  why: "οὐκ ἔστιν ἐξιχνιάσαι: impersonal, as before in the verse."
+- word: "sir.18.8#4"
+  after: "[is]"
+  why: "τί ἡ χρῆσις αὐτοῦ: a verbless question."
+- word: "sir.18.8#8"
+  after: "[is]"
+  why: "τί τὸ ἀγαθὸν αὐτοῦ: a verbless question."
+- word: "sir.18.8#13"
+  after: "[is]"
+  why: "τί τὸ κακὸν αὐτοῦ: a verbless question."
+- word: "sir.18.9#4"
+  before: "[is]"
+  why: "ἀριθμὸς ἡμερῶν ἀνθρώπου πολλὰ ἔτη ἑκατόν: a verbless clause."
+- word: "sir.18.10#12"
+  before: "[are]"
+  why: "οὕτως ὀλίγα ἔτη ἐν ἡμέρᾳ αἰῶνος: a verbless clause."
+- word: "sir.18.12#8"
+  before: "[it is]"
+  why: "ὅτι πονηρά: a verbless clause after ὅτι; \"that evil\" does not read."
+- word: "sir.18.13#3"
+  before: "[is]"
+  why: "ἔλεος ἀνθρώπου ἐπὶ τὸν πλησίον αὐτοῦ: a verbless clause."
+- verse: "sir.18.16"
+  why: "οὐχὶ καύσωνα ἀναπαύσει δρόσος; δρόσος is the subject and καύσωνα the object; the rules kept the Greek order, which reads as \"burning heat\" the subject. οὕτως κρείσσων λόγος ἢ δόσις is verbless: \"[is]\"."
+  literal:
+    - ["Will", [3, repose, "ἀναπαύω"]]
+    - ["dew", [4, dew, "δρόσος"]]
+    - ["not repose", [1, not], {cont: 3}]
+    - ["burning heat?", 2]
+    - ["So", 5]
+    - ["better", [6, better, "κρείττων"]]
+    - ["[is]"]
+    - ["word", 7]
+    - ["than", [8, than]]
+    - ["allowance,", 9]
+- word: "sir.18.17#9"
+  before: "[are]"
+  why: "καὶ ἀμφότερα παρὰ ἀνδρὶ κεχαριτωμένῳ: a verbless clause."
+- word: "sir.18.14#7"
+  sense: make-haste
+  why: "τοὺς κατασπεύδοντας ἐπὶ τὰ κρίματα αὐτοῦ: intransitive, hastening to his judgments; no object pressed."
+- word: "sir.18.26#8"
+  after: "[things]"
+  why: "πάντα: the neuter plural as a noun, the subject."
+- word: "sir.18.26#9"
+  english: "are"
+  why: "πάντα ἐστὶν ταχινά: a neuter plural subject takes the plural English verb (rule for neuter plurals), which the rule missed here."
+- word: "sir.18.27#4"
+  after: "[thing]"
+  why: "ἐν παντί: the neuter as a noun; \"in every\" does not read."
+- word: "sir.18.29#4"
+  sense: also
+  why: "καὶ αὐτοὶ ἐσοφίσαντο: καί \"also\" with αὐτοί, they too grew wise."
+- word: "sir.18.29#6"
+  sense: grow-wise
+  why: "συνετοὶ ... καὶ αὐτοὶ ἐσοφίσαντο: the middle of becoming wise oneself, then pouring out proverbs."
+- word: "sir.18.29#9"
+  tag: "N-APF"
+  why: "ἀνώμβρησαν παροιμίας ἀκριβεῖς: the accusative plural object with its adjective, not a genitive singular."
+- word: "sir.18.31#7"
+  tag: "N-GSF"
+  why: "εὐδοκίαν ἐπιθυμίας: the genitive singular after εὐδοκίαν, \"goodwill of desire\", not a second accusative."
+- word: "sir.18.32#8"
+  sense: contribution
+  helper: ""
+  why: "προσδεθῇς συμβολῇ αὐτῆς: the shared meal of a life of delight; the verb's gloss already says \"bound to\"."
+
+# Sirach 7-9, pins and fixes
+- verse: "sir.7.6"
+  why: "μὴ οὐκ ἐξισχύσεις ἐξᾶραι ἀδικίας; is a μή question with οὐκ before its verb: the rules put \"not\" on the infinitive (\"will you be strong enough not to uplift\"), the reverse sense (rule fault: a μή question with οὐκ before its verb, as 1 Kgdms 6:3, Isa 50:2)."
+  literal:
+    - ["Do not seek", 1, 2]
+    - ["to come to be", 3]
+    - ["judge,", 4]
+    - ["will you not be strong enough", [5, question], 6, [7, be-strong-enough, "ἐξισχύω"]]
+    - ["to uplift", [8, uplift, "ἐξαίρω"]]
+    - ["unrighteousnesses?", 9]
+    - ["Lest", [10, lest]]
+    - ["ever", 11]
+    - ["you be wary", [12, be-wary, "εὐλαβέομαι"]]
+    - ["from", 13]
+    - ["face", 14]
+    - ["of potentate,", [15, potentate, "δυνάστης"]]
+    - ["and", 16]
+    - ["you will put", 17]
+    - ["snare", 18]
+    - ["in", 19]
+    - ["your", 21]
+    - ["uprightness.", [20, uprightness, "εὐθύτης"]]
+- verse: "sir.7.11"
+  why: "ἔστιν γὰρ ὁ ταπεινῶν καὶ ἀνυψῶν: an existential εἰμί before an articular participle, \"[there] is the [one] humbling and exalting\"; the rules moved half the subject before the verb (\"the [one] humbling is and exalting\"), which does not read (rule fault: the existential rule wants a negation)."
+  literal:
+    - ["Do not laugh at", 1, [2, laugh-at, "καταγελάω"]]
+    - ["human", 3]
+    - ["being", 4]
+    - ["in", 5]
+    - ["bitterness", 6]
+    - ["of his", 8]
+    - ["soul;", 7]
+    - ["for", 10]
+    - ["[there]"]
+    - ["is", 9]
+    - ["the [one] humbling", 11, 12]
+    - ["and", 13]
+    - ["exalting.", [14, exalt, "ἀνυψόω"]]
+- word: "sir.7.22#11"
+  english: "let them persist"
+  subject: ""
+  why: "ἐμμενέτω σοι: the singular verb of the neuter plural κτήνη, as the plural χρήσιμα before it shows: \"let them persist\"."
+- verse: "sir.9.2"
+  why: "ἐπιβῆναι αὐτὴν ἐπὶ τὴν ἰσχύν σου: αὐτήν is the subject of the intransitive infinitive (ἐπί gives where it mounts), so it goes before it; the rules made it the object, \"to mount it\". Open form \"her/it\": γυνή and ψυχή are both feminine in the verse."
+  literal:
+    - ["do not give", 1, 2]
+    - ["to woman", 3]
+    - ["your", 6]
+    - ["soul,", [4, absorbed], 5]
+    - ["her/it", 8]
+    - ["to mount", [7, mount, "ἐπιβαίνω"]]
+    - ["upon", 9]
+    - ["your", 12]
+    - ["strength.", [10, absorbed], 11]
+- verse: "sir.9.10"
+  why: "οἶνος νέος φίλος νέος: two verbless phrases set side by side, \"young wine [is] young friend\"; the rules moved the second νέος's noun before the first (\"young friend wine young\"), which garbles it."
+  literal:
+    - ["Do not forsake", 1, [2, forsake, "ἐγκαταλείπω"]]
+    - ["ancient", 4]
+    - ["friend,", 3]
+    - ["for", 6]
+    - ["the fresh", 5, [7, fresh, "πρόσφατος"]]
+    - ["is not", 8, 9]
+    - ["equal", [10, equal, "ἔφισος"]]
+    - ["to him;", 11]
+    - ["young", 13]
+    - ["wine", 12]
+    - ["[is]"]
+    - ["young", 15]
+    - ["friend;", 14]
+    - ["if", [16, if]]
+    - ["he/she/it be made old,", [17, make-old, "παλαιόω"]]
+    - ["with", 18]
+    - ["gladness", 19]
+    - ["you will drink", 20]
+    - ["it.", 21]
+
+# Sirach 19
+- word: "sir.19.4#4"
+  before: "[is]"
+  why: "ὁ ταχὺ ἐνπιστεύων κοῦφος καρδίᾳ: a verbless clause, the articular participle its subject and κοῦφος its predicate; without the linking verb κοῦφος reads as an adjective of καρδίᾳ (\"nimble heart\")."
+- word: "sir.19.4#5"
+  helper: "in"
+  why: "κοῦφος καρδίᾳ: the dative of respect, light in heart."
+- word: "sir.19.6#6"
+  helper: "in"
+  why: "ἐλαττονοῦται κακίᾳ: diminishes in wickedness, the dative of respect; \"to wickedness\" would say he declines into it, the opposite."
+- word: "sir.19.7#2"
+  subject: ""
+  why: "μηδέποτε δευτερώσῃς: μηδέποτε + second person aorist subjunctive is a prohibition, \"never repeat\", with no subject pronoun as after μή."
+- word: "sir.19.7#9"
+  subject: ""
+  why: "οὐθέν σοι οὐ μὴ ἐλαττονωθῇ: οὐθέν, the neuter nominative before it, is the verb's subject; no pronoun."
+- word: "sir.19.15#6"
+  sense: slander
+  why: "πολλάκις γὰρ γίνεται διαβολή: slander arising among friends, the reason to reprove a friend and not believe every word."
+- word: "sir.19.16#1"
+  subject: "[there]"
+  why: "ἔστιν ὀλισθάνων: the existential \"there is [one] slipping\" that opens Sirach's sayings (20:5, 20:6, 20:12); not a periphrastic \"he is slipping\", which makes one man of the saying's case. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.19.16#2"
+  before: "[one]"
+  why: "ἔστιν ὀλισθάνων: the participle stands alone as the existential's subject; \"[one]\" as after a participle subject before οὐκ ἔστιν."
+- word: "sir.19.20#2"
+  after: "[is]"
+  why: "Πᾶσα σοφία φόβος Κυρίου: a verbless clause, subject and predicate nominatives; it does not read without the linking verb."
+- word: "sir.19.20#8"
+  after: "[is]"
+  why: "ἐν πάσῃ σοφίᾳ ποίησις νόμου: verbless, a prepositional phrase and its nominative; it does not read without the linking verb."
+- word: "sir.19.23#1"
+  subject: "[there]"
+  why: "ἔστιν πονηρία: existential, \"there is malice\"; with no subject the verb does not read."
+- word: "sir.19.23#4"
+  after: "[is]"
+  why: "καὶ αὕτη βδέλυγμα: a verbless clause, the demonstrative its subject; it does not read without the linking verb."
+- word: "sir.19.23#7"
+  subject: "[there]"
+  why: "καὶ ἔστιν ἄφρων ἐλαττούμενος σοφίᾳ: existential again, \"there is [one] witless\"."
+- word: "sir.19.23#10"
+  helper: "in"
+  why: "ἐλαττούμενος σοφίᾳ: lessened in wisdom, the dative of respect, not the agent."
+- word: "sir.19.25#1"
+  subject: "[there]"
+  why: "ἔστιν πανουργία ἀκριβής: existential, \"there is exact shrewdness\"; with no subject the verb does not read."
+- word: "sir.19.25#5"
+  after: "[is]"
+  why: "καὶ αὕτη ἄδικος: a verbless clause, the demonstrative its subject; it does not read without the linking verb."
+- word: "sir.19.25#8"
+  subject: "[there]"
+  why: "καὶ ἔστιν διαστρέφων: existential, \"there is [one] diverting\", as 19:16."
+- word: "sir.19.25#9"
+  before: "[one]"
+  why: "ἔστιν διαστρέφων: the participle stands alone as the existential's subject."
+- word: "sir.19.26#1"
+  subject: "[there]"
+  why: "ἔστιν πονηρευόμενος: existential, \"there is [one] doing evil\", as 19:16."
+- word: "sir.19.26#2"
+  before: "[one]"
+  why: "ἔστιν πονηρευόμενος: the participle stands alone as the existential's subject."
+- word: "sir.19.26#4"
+  helper: "in"
+  why: "συνκεκυφὼς μελανίᾳ: hunched in blackness, the dative of manner."
+- word: "sir.19.26#9"
+  before: "[are]"
+  why: "τὰ ἐντὸς αὐτοῦ πλήρης δόλου: verbless, the articular adverb its subject and πλήρης its predicate; it does not read without the linking verb."
+
+# Sirach 45
+- word: "sir.45.1#7"
+  english: "of whom"
+  why: "οὗ after Μωυσῆν, a person: the masculine relative is \"of whom\", not \"of which\"."
+- word: "sir.45.1#9"
+  after: "[is]"
+  why: "οὗ τὸ μνημόσυνον ἐν εὐλογίαις: a verbless relative clause that does not read without the linking verb."
+- word: "sir.45.3#15"
+  english: "his/its"
+  why: "λαὸν αὐτοῦ: the nearest noun, πρόσωπον, is a thing, but the people are a person's; the open form."
+- word: "sir.45.3#21"
+  english: "his/its"
+  why: "τῆς δόξης αὐτοῦ: a person's glory, not the face's (πρόσωπον nearest); the open form."
+- word: "sir.45.6#1"
+  tag: "N-ASM"
+  why: "Ἀαρὼν ὕψωσεν ... ἀδελφὸν αὐτοῦ: Ἀαρών is the object, in apposition with the accusatives ἅγιον, ἀδελφόν; read as the subject it made Aaron the one raising high (a fronted indeclinable object)."
+- word: "sir.45.6#2"
+  subject: "he/she/it"
+  why: "The subject is not stated (Aaron is the object, ἀδελφὸν αὐτοῦ); the open pronoun."
+- word: "sir.45.7#11"
+  english: "him/it"
+  why: "ἐμακάρισεν αὐτόν: the one made priest, a person; the nearest noun λαοῦ gave \"it\". The open form."
+- word: "sir.45.7#16"
+  english: "him/it"
+  why: "περιέζωσεν αὐτόν: the one girded is a person; the nearest noun gave \"it\". The open form."
+- word: "sir.45.8#8"
+  helper: "with"
+  why: "σκεύεσιν ἰσχύος: a dative of means, made firm with articles of strength."
+- word: "sir.45.9#4"
+  helper: "with"
+  why: "ἐκύκλωσεν αὐτὸν ῥοίσκοις: a dative of means, encircled with little pomegranates."
+- word: "sir.45.9#23"
+  english: "his/its"
+  why: "λαοῦ αὐτοῦ: a person's people, not the temple's (ναῷ nearest); the open form."
+- word: "sir.45.10#1"
+  helper: "with"
+  why: "στολῇ ἁγίᾳ: the vesture of 45:8-9 goes on in datives of means, \"with\", as ῥοίσκοις."
+- word: "sir.45.10#10"
+  helper: "with"
+  why: "λογίῳ κρίσεως: the same datives of means as στολῇ."
+- word: "sir.45.10#12"
+  helper: "with"
+  why: "δήλοις ἀληθείας: the same datives of means as στολῇ."
+- word: "sir.45.11#1"
+  helper: "with"
+  why: "κεκλωσμένῃ κόκκῳ: the same datives of means as στολῇ (45:10)."
+- word: "sir.45.11#2"
+  helper: ""
+  why: "κόκκῳ goes with its participle κεκλωσμένῃ, one phrase: no second helper."
+- word: "sir.45.10#3"
+  helper: "with"
+  why: "χρυσῷ καὶ ὑακίνθῳ καὶ πορφύρᾳ: the same datives of means as στολῇ."
+- word: "sir.45.10#5"
+  helper: "with"
+  why: "ὑακίνθῳ: the same datives of means as στολῇ."
+- word: "sir.45.10#7"
+  helper: "with"
+  why: "πορφύρᾳ: the same datives of means as στολῇ."
+- word: "sir.45.11#3"
+  helper: "with"
+  why: "ἔργῳ τεχνίτου: the same datives of means as στολῇ (45:10)."
+- word: "sir.45.15#20"
+  english: "his/its"
+  why: "ἐν τῷ σπέρματι αὐτοῦ: a person's seed, not the oil's (ἐλαίῳ nearest); the open form."
+- word: "sir.45.15#33"
+  english: "his/its"
+  why: "τὸν λαὸν αὐτοῦ: a person's people, not the seed's; the open form."
+- word: "sir.45.18#2"
+  helper: "against"
+  why: "ἐπισυνέστησαν αὐτῷ: the ἐπι- of the compound makes the dative the one stood against; \"rallied to him\" would say the opposite."
+- word: "sir.45.18#12"
+  sense: around
+  why: "οἱ περὶ Δαθάν: περί with the accusative, the men around Dathan."
+- word: "sir.45.19#18"
+  english: "his/its"
+  why: "φλογὸς αὐτοῦ: the lord's flame, not the fire's (πυρί nearest); the open form."
+- word: "sir.45.20#2"
+  subject: "he/she/it"
+  why: "προσέθηκεν Ἀαρὼν δόξαν: Aaron is the one given glory (ἔδωκεν αὐτῷ follows), not the subject; the open pronoun."
+- word: "sir.45.20#3"
+  tag: "N-DSM"
+  why: "Ἀαρών, indeclinable, is the dative of προσέθηκεν (\"added to Aaron glory\"), as αὐτῷ after ἔδωκεν shows; read as the subject it made Aaron the giver."
+- word: "sir.45.22#14"
+  after: "[is]"
+  why: "αὐτὸς γὰρ μερίς σου: a verbless clause that does not read without the linking verb."
+- word: "sir.45.23#4"
+  after: "[is]"
+  why: "Φινεὲς υἱὸς Ἐλεαζὰρ τρίτος εἰς δόξαν: a verbless clause that does not read without the linking verb."
+- word: "sir.45.23#19"
+  sense: turning
+  why: "ἐν τροπῇ λαοῦ: the people's turning away, not a rout in battle."
+
+# Sirach 46
+- word: "sir.46.1#3"
+  after: "[was]"
+  why: "κραταιὸς ἐν πολέμοις Ἰησοῦς Ναυή: a verbless clause that does not read without the linking verb; past, as the praise of the fathers."
+- word: "sir.46.2#9"
+  helper: "in"
+  why: "καὶ τῷ ἐκκλῖναι: the second articular infinitive shares the ἐν of ἐν τῷ ἐπᾶραι."
+- word: "sir.46.5#12"
+  subject: ""
+  why: "ἐπήκουσεν αὐτῶν μέγας Κύριος: the subject is μέγας Κύριος after it; \"he\" from μέγας made it read as another's hearing."
+- word: "sir.46.10#8"
+  after: "[is]"
+  why: "ὅτι καλὸν τὸ πορεύεσθαι: a verbless ὅτι clause that does not read without the linking verb."
+- word: "sir.46.12#16"
+  english: "being glorified"
+  why: "δεδοξασμένων αὐτῶν: a perfect passive; \"they glorified\" read as active, the opposite voice."
+- word: "sir.46.17#14"
+  english: "his/its"
+  why: "τὴν φωνὴν αὐτοῦ: the lord's voice, not the sound's (ἤχῳ nearest); the open form."
+
+# Sirach 47
+- word: "sir.47.5#20"
+  english: "his/its"
+  why: "λαοῦ αὐτοῦ: a person's people, not the war's (πολέμῳ nearest); the open form."
+- word: "sir.47.7#6"
+  subject: "he/she/it"
+  why: "ἐξουδένωσεν Φυλιστιεὶμ τοὺς ὑπεναντίους: the Phylistieim are the object, with their accusative apposition; read as the subject they set the adversaries at naught."
+- word: "sir.47.7#7"
+  tag: "N-APM"
+  why: "Φυλιστιείμ, indeclinable, is the object, in apposition with τοὺς ὑπεναντίους."
+- word: "sir.47.8#8"
+  helper: ""
+  why: "ἁγίῳ Ὑψίστῳ: one phrase, \"to holy Most high\"; no second helper."
+- word: "sir.47.8#9"
+  helper: "with"
+  why: "ῥήματι δόξης: a dative of means, with utterance of glory."
+- word: "sir.47.9#12"
+  sense: melody
+  why: "γλυκαίνειν μέλη after ἐξ ἠχοῦς: the psalm-singers' melodies, not limbs."
+- word: "sir.47.13#6"
+  english: "to whom"
+  why: "ᾧ after Σαλωμών, a person: \"to whom\", not \"to which\"."
+- word: "sir.47.13#9"
+  sense: give-rest
+  why: "ᾧ ὁ θεὸς κατέπαυσεν κυκλόθεν: transitive, God gave rest to him round about."
+- word: "sir.47.13#16"
+  english: "his/its"
+  why: "ἐπ’ ὀνόματι αὐτοῦ: a person's name, not the house's (οἶκον nearest); the open form."
+- word: "sir.47.16#6"
+  tag: "N-NSN"
+  why: "ἀφίκετο τὸ ὄνομά σου: the name is the subject that reached the islands; read as the object it made someone reach the name."
+- word: "sir.47.17#10"
+  english: "were astounded at"
+  why: "ἀπεθαύμασάν σε χῶραι: here with an object, the countries astounded at you."
+- word: "sir.47.18#7"
+  before: "[one]"
+  english: "having been called upon"
+  why: "τοῦ ἐπικεκλημένου θεοῦ Ἰσραήλ: the perfect passive, the one called upon as God of Israel; the middle rule gave the active."
+- word: "sir.47.21#3"
+  sense: tyranny
+  why: "γενέσθαι δίχα τυραννίδα: the sovereignty split in two, not a princess."
+- word: "sir.47.21#7"
+  tag: "V-AAN"
+  why: "ἄρξαι, an infinitive beside γενέσθαι, not an imperative."
+
+# Sirach 27
+- word: "sir.27.1#1"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν ἀδιαφόρου: the preposition χάριν before its genitive, \"for sake of\", not the noun \"grace\"."
+- word: "sir.27.2#5"
+  sense: pitch
+  why: "παγήσεται πάσσαλος: a peg is fixed in, pitched, between the stones, not congealed."
+- verse: "sir.27.6"
+  why: "γεώργιον ξύλου ἐκφαίνει ὁ καρπὸς αὐτοῦ: γεώργιον is the object and ὁ καρπὸς αὐτοῦ the subject after its verb; the rules kept the object first, \"Farmland of tree its fruit brings to light\", which reads as the farmland acting (rule fault: a fronted neuter object before the verb and an articular masculine subject after it)."
+  literal:
+    - ["Its", 6]
+    - ["fruit", [4, absorbed], 5]
+    - ["brings to light", [3, bring-to-light, "ἐκφαίνω"]]
+    - ["farmland", 1]
+    - ["of tree,", 2]
+    - ["so", 7]
+    - ["word", 8]
+    - ["of intent", [9, intent, "ἐνθύμημα"]]
+    - ["of heart", 10]
+    - ["of human.", 11]
+- word: "sir.27.1#4"
+  subject: ""
+  why: "πολλοὶ ἥμαρτον: πολλοί is the stated subject; no second pronoun."
+- word: "sir.27.7#6"
+  after: "[is]"
+  why: "οὗτος γὰρ πειρασμὸς ἀνθρώπων: a verbless clause; it does not read without the linking verb."
+- word: "sir.27.9#6"
+  subject: ""
+  why: "πετεινά, a neuter plural before the verb, is the subject of καταλύσει; no second pronoun."
+- word: "sir.27.11#5"
+  before: "[is]"
+  why: "διήγησις εὐσεβοῦς διὰ παντὸς σοφία: a verbless clause with the predicate last."
+- word: "sir.27.12#2"
+  sense: midst
+  why: "εἰς μέσον ἀσυνέτων: into the midst of, not ἀνὰ μέσον \"between\"."
+- word: "sir.27.12#7"
+  sense: midst
+  why: "εἰς μέσον δὲ διανοουμένου: into the midst of, as in the clause before."
+- word: "sir.27.13#3"
+  before: "[is]"
+  why: "διήγησις μωρῶν προσόχθισμα: a verbless clause with the predicate last."
+- word: "sir.27.14#9"
+  before: "[is]"
+  why: "ἡ μάχη αὐτῶν ἐνφραγμὸς ὠτίων: a verbless clause with the predicate last."
+- word: "sir.27.15#2"
+  after: "[is]"
+  why: "ἔκχυσις αἵματος μάχη ὑπερηφάνων: a verbless clause with the predicate first."
+- word: "sir.27.19#9"
+  sense: let-go
+  why: "ἀφῆκας τὸν πλησίον after ἀπέλυσας a bird: let go, not forgive."
+- word: "sir.27.22#10"
+  english: "him/it"
+  why: "ἀπ’ αὐτοῦ is the one beckoning or the eye; the rules chose the thing, the Greek leaves it open."
+- word: "sir.27.23#19"
+  english: "his/its"
+  why: "τὸ στόμα αὐτοῦ is the mouth of the one beckoning (27:22); the rules chose the thing, the Greek leaves it open."
+- word: "sir.27.28#11"
+  english: "him/it"
+  why: "αὐτόν is the arrogant one or the mocking; the rules chose a thing, the Greek leaves it open."
+- word: "sir.27.29#1"
+  helper: "in"
+  why: "παγίδι ἁλώσονται: caught in a trap, the dative of means; \"to trap\" does not read."
+- word: "sir.27.29#5"
+  helper: "at"
+  why: "εὐφραινόμενοι πτώσει: gladdened at the falling; \"to falling\" does not read."
+- verse: "sir.27.30"
+  why: "ἀνὴρ ἁμαρτωλὸς ἐγκρατὴς ἔσται αὐτῶν: ἐγκρατής is the predicate of ἔσται with its genitive αὐτῶν; the rules moved it before ἀνήρ as an attribute, \"sinner in control man will be of them\" (rule fault: an anarthrous predicate adjective with a genitive complement after the copula taken as attributive)."
+  literal:
+    - ["Rage", [1, rage, "μῆνις"]]
+    - ["and", 2]
+    - ["wrath,", 3]
+    - ["and", 4]
+    - ["these", 5]
+    - ["are", 6]
+    - ["abominations,", [7, abomination, "βδέλυγμα"]]
+    - ["and", 8]
+    - ["sinner", [10, sinner]]
+    - ["man", 9]
+    - ["will be", 12]
+    - ["in control", [11, in-control, "ἐγκρατής"]]
+    - ["of them.", 13]
+
+# Sirach 13
+- word: "sir.13.1#8"
+  helper: "with"
+  why: "ὁ κοινωνῶν ὑπερηφάνῳ: the dative of the partner, \"associating with arrogant\", as at Wisdom 6:23; \"to\" read as a recipient."
+- word: "sir.13.2#7"
+  helper: "with"
+  why: "ἰσχυροτέρῳ σου ... μὴ κοινώνει: the dative of the partner, \"do not associate with stronger than you\"."
+- word: "sir.13.2#10"
+  helper: "with"
+  why: "πλουσιωτέρῳ μὴ κοινώνει: the dative of the partner; πλούσιος's own dative field \"in\" (rich in) is no helper for the adjective itself."
+- word: "sir.13.6#5"
+  lemma: "ἀποπλανάω"
+  tag: "V-FAI-3S"
+  why: "καὶ ἀποπλανήσει σε: the future of ἀποπλανάω with its object σε, between ἔσχηκεν and προσγελάσεται, not the dative noun ἀποπλάνησις that Deuteronomy's row gives first."
+- word: "sir.13.12#1"
+  after: "[is]"
+  why: "ἀνελεήμων ὁ μὴ συντηρῶν λόγους: verbless, the predicate first, \"unmerciful [is] the [one] not keeping safe words\"."
+- word: "sir.13.12#13"
+  sense: bond
+  why: "περὶ κακώσεως καὶ δεσμῶν: bonds, chains, beside mistreatment; not bundles."
+- word: "sir.13.16#7"
+  helper: "to"
+  why: "τῷ ὁμοίῳ αὐτοῦ προσκολληθήσεται ἀνήρ: the dative of what the man is joined to, \"will be joined to the like of him/it\"."
+- word: "sir.13.16#9"
+  english: "him/it"
+  why: "τῷ ὁμοίῳ αὐτοῦ: the pronoun points ahead to ἀνήρ or back to σάρξ; the nearest noun σάρξ gave \"it\", so the open form."
+- word: "sir.13.17#4"
+  helper: "with"
+  why: "τί κοινωνήσει λύκος ἀμνῷ: the dative of the partner, \"associate with lamb\"."
+- word: "sir.13.18#9"
+  helper: "to"
+  why: "τίς εἰρήνη πλουσίῳ πρὸς πένητα: the dative of the one who has peace, as ὑαίνῃ before it; πλούσιος's own dative field \"in\" (rich in) is no helper for the adjective itself."
+- word: "sir.13.19#2"
+  after: "[are]"
+  why: "κυνήγια λεόντων ὄναγροι: verbless, \"Preys of lions [are] wild asses\"; the clause does not read without it."
+- word: "sir.13.19#8"
+  after: "[are]"
+  why: "νομαὶ πλουσίων πτωχοί: verbless, \"pastures of rich [are] poor\"."
+- word: "sir.13.20#2"
+  after: "[is]"
+  why: "βδέλυγμα ὑπερηφάνῳ ταπεινότης: verbless, \"Abomination to arrogant [is] lowliness\"."
+- word: "sir.13.20#6"
+  helper: "to"
+  after: "[is]"
+  why: "βδέλυγμα πλουσίῳ πτωχός: verbless, as the clause before, \"abomination to rich [is] poor\"; πλούσιος's own dative field \"in\" (rich in) is no helper for the adjective itself."
+- word: "sir.13.21#3"
+  subject: ""
+  why: "πλούσιος σαλευόμενος στηρίζεται: πλούσιος is the subject, so no pronoun (\"Rich being shaken he is supported\" doubled it)."
+- word: "sir.13.21#9"
+  subject: ""
+  why: "ταπεινὸς δὲ πεσὼν προσαπωθεῖται: ταπεινός is the subject, so no pronoun."
+- word: "sir.13.22#3"
+  before: "[there are]"
+  why: "πλουσίου σφαλέντος πολλοὶ ἀντιλήμπτορες: verbless after the genitive absolute; \"many upholders\" does not read as a clause without it."
+- word: "sir.13.22#14"
+  english: "him"
+  why: "προσεπετίμησαν αὐτῷ: the verse names who, ταπεινός, a masculine person, the subject of ἔσφαλεν; \"him/it\" came only from the thing nearest."
+- word: "sir.13.22#20"
+  english: "him"
+  why: "οὐκ ἐδόθη αὐτῷ τόπος: the same ταπεινός, a masculine person named in the verse."
+- word: "sir.13.23#2"
+  subject: ""
+  why: "πλούσιος ἐλάλησεν: πλούσιος is the subject, so no pronoun (\"Rich he spoke\")."
+- verse: "sir.13.9"
+  why: "προσκαλεσαμένου σε δυνάστου: a genitive absolute with the object pronoun between the participle and its subject, which the rules read as two genitives (\"Of having summoned you of potentate\"); and ὑποχωρῶν γίνου, the imperative with its participle, \"come to be giving ground\". τόσῳ μᾶλλον, the dative of degree, \"by so much more\"."
+  literal:
+    - ["Potentate", [3, potentate, "δυνάστης"]]
+    - ["having summoned", [1, summon, "προσκαλέω"]]
+    - ["you,", 2]
+    - ["come to be", 5]
+    - ["giving ground,", 4]
+    - ["and", 6]
+    - ["by so much", [7, so-much, "τόσος"]]
+    - ["more", 8]
+    - ["he/she/it will summon", [9, summon, "προσκαλέω"]]
+    - ["you;", 10]
+- verse: "sir.13.25"
+  why: "ἐὰν εἰς ἀγαθὰ ἐάν τε εἰς κακά: τε follows the second ἐάν and joins its clause, \"if into good and if into bad\"; the rules moved it before the first one's phrase (rule fault: τε after a repeated subordinator)."
+  literal:
+    - ["Heart", 1]
+    - ["of human", 2]
+    - ["alters", [3, alter, "ἀλλοιόω"]]
+    - ["his", 6]
+    - ["face,", [4, absorbed], 5]
+    - ["if", [7, if]]
+    - ["into", 8]
+    - ["good", 9]
+    - ["and", [11, and]]
+    - ["if", [10, if]]
+    - ["into", 12]
+    - ["bad.", 13]
+- word: "sir.13.26#4"
+  after: "[is]"
+  why: "ἴχνος καρδίας ἐν ἀγαθοῖς πρόσωπον ἱλαρόν: verbless, \"Track of heart in good [is] cheerful face\"."
+- word: "sir.13.26#9"
+  after: "[is]"
+  why: "εὕρεσις παραβολῶν διαλογισμοὶ μετὰ κόπου: verbless, \"discovery of parables [is] cogitations with toil\"."
+
+# Sirach 14
+- word: "sir.14.2#1"
+  after: "[is]"
+  why: "μακάριος οὗ ...: verbless, as Μακάριος ἀνήρ in 14:1, \"happy [is]\"."
+- word: "sir.14.2#2"
+  english: "whom"
+  helper: ""
+  why: "οὗ οὐ κατέγνω ἡ ψυχὴ αὐτοῦ: the headless relative of a person, the genitive object of καταγινώσκω, \"whom his soul did not condemn\"; not \"of which\"."
+- word: "sir.14.2#9"
+  english: "who"
+  why: "καὶ ὃς οὐκ ἔπεσεν: the headless relative of the same person, \"who\"."
+- word: "sir.14.3#3"
+  before: "[is]"
+  why: "ἀνδρὶ μικρολόγῳ οὐ καλὸς ὁ πλοῦτος: verbless, \"To niggardly man [is] not good the wealth\"."
+- word: "sir.14.4#8"
+  english: "to others"
+  why: "συνάγει ἄλλοις: the dative plural, \"to others\" (ἄλλος's plural gloss), not \"another\"."
+- verse: "sir.14.5"
+  why: "ὁ πονηρὸς ἑαυτῷ τίνι ἀγαθὸς ἔσται: τίνι is the dative \"to whom\", ἀγαθός the nominative predicate of ἔσται, whose subject is ὁ πονηρός; the rules made ἀγαθός τίνι's noun (\"to what good\"), a wrong case."
+  literal:
+    - ["The evil", 1, 2]
+    - ["to himself,", 3]
+    - ["to whom", 4]
+    - ["will be", 6]
+    - ["good?", 5]
+    - ["And", 7]
+    - ["he/she/it will not be gladdened at all", 8, 9, [10, gladden, "εὐφραίνω"]]
+    - ["in", 11]
+    - ["his", 14]
+    - ["goods.", [12, absorbed], 13]
+- verse: "sir.14.6"
+  why: "τοῦ βασκαίνοντος ἑαυτὸν οὐκ ἔστιν πονηρότερος: the genitive of comparison before οὐκ ἔστιν and its comparative, \"[There] is not more evil than the [one] begrudging himself\"; the rules gave \"Of the [one] ... he is not more evil\" (rule fault: a genitive before its comparative across the verb). καὶ τοῦτο ἀνταπόδομα: verbless, \"this [is] repayment\"."
+  literal:
+    - ["[There] is not", 4, 5]
+    - ["more evil", [6, evil, "πονηρός"]]
+    - ["than the [one] begrudging", 1, [2, begrudge, "βασκαίνω"]]
+    - ["himself,", 3]
+    - ["and", 7]
+    - ["this", 8]
+    - ["[is]"]
+    - ["repayment", 9]
+    - ["of his/its", 12]
+    - ["wickedness;", [10, absorbed], 11]
+- verse: "sir.14.8"
+  why: "πονηρὸς ὁ βασκαίνων ὀφθαλμῷ: the article makes the participle a person, \"the [one] begrudging\"; the rules read it as attributive with no English (rule fault: article + participle after a predicate adjective). ὀφθαλμῷ the dative of means, \"with eye\"."
+  literal:
+    - ["Evil", 1]
+    - ["[is]"]
+    - ["the [one] begrudging", 2, [3, begrudge, "βασκαίνω"]]
+    - ["with eye,", 4]
+    - ["turning back", [5, turn-back, "ἀποστρέφω"]]
+    - ["face", 6]
+    - ["and", 7]
+    - ["overlooking", [8, overlook, "ὑπεροράω"]]
+    - ["souls.", 9]
+- word: "sir.14.9#5"
+  helper: "with"
+  why: "οὐκ ἐμπίπλαται μερίδι: the dative of what fills, \"is not filled full with portion\"."
+- verse: "sir.14.10"
+  why: "ὀφθαλμὸς πονηρὸς φθονερὸς ἐπ’ ἄρτῳ: πονηρός is the eye's attribute, φθονερός the predicate of the verbless clause, \"Evil eye [is] envious\"; the rules moved both before the noun. αὐτοῦ is the open \"his/its\"."
+  literal:
+    - ["Evil", 2]
+    - ["eye", 1]
+    - ["[is]"]
+    - ["envious", [3, envious, "φθονερός"]]
+    - ["upon", 4]
+    - ["bread,", 5]
+    - ["and", 6]
+    - ["deficient", [7, deficient, "ἐλλιπής"]]
+    - ["upon", 8]
+    - ["his/its", 11]
+    - ["table.", [9, absorbed], 10]
+- word: "sir.14.11#3"
+  sense: ever
+  why: "καθὼς ἐὰν ἔχῃς: ἐάν after καθώς stands for ἄν, \"just as ever you have\", not \"if\"."
+- word: "sir.14.13#15"
+  english: "him"
+  why: "δὸς αὐτῷ: the verse names who, φίλῳ, a person; \"him/it\" came only from ἰσχύν nearest."
+- word: "sir.14.14#8"
+  tag: "N-GSF"
+  why: "μερὶς ἐπιθυμίας ἀγαθῆς: the genitive singular with its adjective ἀγαθῆς, \"portion of good desire\", not the accusative plural."
+- word: "sir.14.16#11"
+  subject: "[there]"
+  why: "οὐκ ἔστιν ἐν ᾅδου ζητῆσαι τρυφήν: the infinitive is the subject, an existential \"[there] is not in hades to seek delight\"; \"he/she/it\" made a person the subject."
+- verse: "sir.14.18"
+  why: "τὰ μὲν ... ἄλλα δέ, ἡ μὲν ... ἑτέρα δέ: the article as a pronoun, \"the [ones]\" the object of καταβάλλει and \"the [one]\" the subject of τελευτᾷ; the rules gave \"they he/she/it casts down\" and \"she expires\". ἄλλα is plural, \"others\"."
+  literal:
+    - ["As", 1]
+    - ["leaf", [2, leaf, "φύλλον"]]
+    - ["flourishing", [3, flourish, "θάλλω"]]
+    - ["upon", 4]
+    - ["thick", [6, thick, "δασύς"]]
+    - ["tree,", [5, tree, "δένδρον"]]
+    - ["on one hand", 8]
+    - ["the [ones]", 7]
+    - ["he/she/it casts down,", [9, cast-down, "καταβάλλω"]]
+    - ["but", 11]
+    - ["others", 10]
+    - ["he/she/it grows up;", [12, grow-up, "φύω"]]
+    - ["so", 13]
+    - ["generation", 14]
+    - ["of flesh", 15]
+    - ["and", 16]
+    - ["of blood,", 17]
+    - ["on one hand", 19]
+    - ["the [one]", 18]
+    - ["expires,", 20]
+    - ["but", 22]
+    - ["other", 21]
+    - ["is begotten.", 23]
+- word: "sir.14.19#4"
+  subject: ""
+  why: "πᾶν ἔργον σηπόμενον ἐκλείπει: πᾶν ἔργον is the subject, so no pronoun."
+
+# Sirach 15
+- word: "sir.15.1#4"
+  sense: do
+  why: "ὁ φοβούμενος Κύριον ποιήσει αὐτό: αὐτό, with no noun before it, is what is to be done (the law of the clause after), \"will do it\"."
+- word: "sir.15.1#7"
+  after: "[one]"
+  why: "ὁ ἐγκρατὴς τοῦ νόμου: the article with the adjective as a person, \"the [one] in control of the law\"; \"the in control\" does not read."
+- word: "sir.15.3#8"
+  sense: give-drink
+  why: "ὕδωρ σοφίας ποτίσει αὐτόν: giving a person water to drink, beside ψωμιεῖ αὐτὸν ἄρτον, not watering ground."
+- word: "sir.15.3#9"
+  english: "him/it"
+  why: "ποτίσει αὐτόν: the same person as αὐτόν earlier in the verse; the rules took ἄρτον nearest and gave \"it\", so the open form."
+- verse: "sir.15.5"
+  why: "παρὰ τοὺς πλησίον αὐτοῦ: the article with the adverb πλησίον as a plural noun, its own article absorbed by the possessive, \"beside his neighbors\"; the rules gave \"beside the [ones] of his neighbors\" (rule fault: article + πλησίον + possessive)."
+  literal:
+    - ["and", 1]
+    - ["he/she/it will raise", 2]
+    - ["him", 3]
+    - ["high", {cont: 2}]
+    - ["beside", 4]
+    - ["his", 7]
+    - ["neighbors,", [5, absorbed], 6]
+    - ["and", 8]
+    - ["in [the] midst", 9, [10, midst]]
+    - ["of assembly", 11]
+    - ["he/she/it will open", [12, open, "ἀνοίγω"]]
+    - ["his/its", 14]
+    - ["mouth;", 13]
+- word: "sir.15.6#8"
+  sense: possess
+  why: "εὐφροσύνην ... κατακληρονομήσει: he will come to possess gladness and a name, not allot them to others."
+- word: "sir.15.8#3"
+  helper: "from"
+  why: "μακράν ἐστιν ὑπερηφανίας: the genitive of separation after μακράν, \"far off from arrogance\"."
+- word: "sir.15.8#10"
+  english: "her/it"
+  why: "μνησθήσονται αὐτῆς: wisdom of the verses before (αὐτήν 15:7), not ὑπερηφανία, which the rules took as nearest; the open form."
+- word: "sir.15.9#2"
+  after: "[is]"
+  why: "Οὐχ ὡραῖος αἶνος: verbless, \"Not beautiful [is] laud\"."
+- word: "sir.15.13#7"
+  subject: "he/she/it"
+  why: "καὶ οὐκ ἔστιν ἀγαπητόν: the subject is not Κύριος of the clause before but what he hated; with no pronoun the lord was the one \"not beloved\"."
+- word: "sir.15.14#7"
+  sense: let-go
+  why: "ἀφῆκεν αὐτὸν ἐν χειρὶ διαβουλίου αὐτοῦ: he let the human go into the power of his own deliberation; not forgiving."
+- word: "sir.15.17#2"
+  after: "[are]"
+  why: "ἔναντι ἀνθρώπων ἡ ζωὴ καὶ ὁ θάνατος: verbless, \"in front of humans [are] the life and the death\"."
+- word: "sir.15.18#2"
+  after: "[is]"
+  why: "ὅτι πολλὴ σοφία τοῦ κυρίου: verbless, \"Because much [is] wisdom of the lord\"."
+- word: "sir.15.19#3"
+  after: "[are]"
+  why: "οἱ ὀφθαλμοὶ αὐτοῦ ἐπὶ τοὺς φοβουμένους αὐτόν: verbless, \"his eyes [are] upon\"."
+- verse: "sir.19.22"
+  why: "Two nominatives with a negated ἔστιν: σοφία πονηρίας ἐπιστήμη is a copula with σοφία its predicate, not an existential (\"[there] is not wisdom ... expertise\" denies wisdom exists); ὅπου βουλὴ ἁμαρτωλῶν is a verbless relative clause inside the existential, φρόνησις its subject. The rules read both as one existential each and keep the Greek order; written by the same rules."
+  literal:
+    - ["And", 1]
+    - ["expertise", [6, expertise, "ἐπιστήμη"]]
+    - ["of malice", 5]
+    - ["is not", 2, 3]
+    - ["wisdom,", 4]
+    - ["and", 7]
+    - ["[there]"]
+    - ["is not", 8, 9]
+    - ["prudence", [13, prudence, "φρόνησις"]]
+    - ["where", 10]
+    - ["counsel", 11]
+    - ["of sinners", [12, sinner]]
+    - ["[is]."]
+
+# Sirach 20
+- word: "sir.20.1#8"
+  subject: "[there]"
+  why: "καὶ ἔστιν σιωπῶν: existential, \"there is [one] being silent\", as the clause before (ἔστιν ἔλεγχος); a periphrastic \"is being silent\" with no subject does not read. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.1#9"
+  before: "[one]"
+  why: "ἔστιν σιωπῶν: the participle stands alone as the existential's subject."
+- word: "sir.20.1#11"
+  after: "[is]"
+  why: "καὶ αὐτὸς φρόνιμος: a verbless clause, αὐτός its subject and φρόνιμος its predicate; it does not read without the linking verb."
+- word: "sir.20.2#1"
+  sense: how
+  why: "Ὡς καλὸν ἐλέγξαι: ὡς exclaiming before an adjective, how good; not a comparison, which has nothing to compare here."
+- word: "sir.20.2#4"
+  sense: than
+  why: "ἐλέγξαι ἢ θυμοῦσθαι: ἤ after καλόν weighing one deed against another, \"good to reprove than to be angered\"; \"or\" would make both good."
+- word: "sir.20.5#1"
+  subject: "[there]"
+  why: "ἔστιν σιωπῶν: existential, \"there is [one] being silent\", the first of two cases (καὶ ἔστιν μισητός); not \"he is\", which makes one man of both. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.5#2"
+  before: "[one]"
+  why: "ἔστιν σιωπῶν: the participle stands alone as the existential's subject."
+- word: "sir.20.5#6"
+  subject: "[there]"
+  why: "καὶ ἔστιν μισητός: existential, the second case, \"there is [one] hateful\"."
+- word: "sir.20.5#7"
+  after: "[one]"
+  why: "ἔστιν μισητός: the adjective stands alone as the existential's subject."
+- word: "sir.20.6#1"
+  subject: "[there]"
+  why: "ἔστιν σιωπῶν: existential, \"there is [one] being silent\", the first of two cases; not \"he is\", which makes one man of both. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.6#2"
+  before: "[one]"
+  why: "ἔστιν σιωπῶν: the participle stands alone as the existential's subject."
+- word: "sir.20.6#8"
+  subject: "[there]"
+  why: "καὶ ἔστιν σιωπῶν: existential, the second case."
+- word: "sir.20.6#9"
+  before: "[one]"
+  why: "ἔστιν σιωπῶν: the participle stands alone as the existential's subject."
+- word: "sir.20.8#3"
+  helper: "in"
+  why: "ὁ πλεονάζων λόγῳ: abounding in word, the dative of respect."
+- word: "sir.20.9#1"
+  subject: "[there]"
+  why: "Ἔστιν εὐοδία ἐν κακοῖς ἀνδρί: existential, \"there is success\", one of Sirach's \"there is\" sayings (καὶ ἔστιν εὕρεμα after it)."
+- word: "sir.20.9#7"
+  subject: "[there]"
+  why: "καὶ ἔστιν εὕρεμα: existential, the second case; with no subject it reads as \"success is windfall\"."
+- word: "sir.20.10#8"
+  subject: "[there]"
+  why: "καὶ ἔστιν δόσις: existential, the second case, as ἔστιν δόσις before it."
+- word: "sir.20.10#12"
+  after: "[is]"
+  why: "ἧς τὸ ἀνταπόδομα διπλοῦν: a verbless relative clause, τὸ ἀνταπόδομα its subject and διπλοῦν its predicate; it does not read without the linking verb."
+- word: "sir.20.11#6"
+  subject: "[there]"
+  why: "καὶ ἔστιν ὃς ...: existential with a headless relative, \"there is [one] who\", as ἔστιν ἐλάττωσις before it."
+- word: "sir.20.11#7"
+  before: "[one]"
+  why: "ἔστιν ὃς ἀπὸ ταπεινώσεως ἦρεν κεφαλήν: the headless relative is the existential's subject; \"is who\" does not read."
+- word: "sir.20.12#1"
+  subject: "[there]"
+  why: "ἔστιν ἀγοράζων: existential, \"there is [one] buying\", as 20:5-6. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.12#2"
+  before: "[one]"
+  why: "ἔστιν ἀγοράζων: the participle stands alone as the existential's subject."
+- word: "sir.20.14#12"
+  before: "[are]"
+  why: "οἱ γὰρ ὀφθαλμοὶ αὐτοῦ ἀνθ’ ἑνὸς πολλοί: verbless, the eyes its subject and πολλοί its predicate; it does not read without the linking verb."
+- word: "sir.20.15#17"
+  lemma: "ἀπαιτέω"
+  tag: "V-FAI-3S"
+  why: "αὔριον ἀπαιτήσει: the future of ἀπαιτέω, \"tomorrow he will demand back\", beside σήμερον δανιεῖ; not the dative of a noun."
+- word: "sir.20.15#19"
+  after: "[is]"
+  why: "μισητὸς ἄνθρωπος ὁ τοιοῦτος: verbless, ὁ τοιοῦτος its subject and μισητὸς ἄνθρωπος its predicate; it does not read without the linking verb."
+- verse: "sir.20.16"
+  why: "Οὐχ ὑπάρχει μοι φίλος: φίλος, the nominative after the verb, is its subject (\"Friend does not exist to me\"); the rules gave the verb \"He\" from the person noun and left φίλος after it as a predicate. The verbless οἱ ἔσθοντες ... φαῦλοι takes \"[are]\". Written by the same rules."
+  literal:
+    - ["Foolish", 1]
+    - ["will say,", [2, say, "λέγω"]]
+    - ["Friend", 6]
+    - ["does not exist", 3, [4, exist]]
+    - ["to me,", 5]
+    - ["and", 7]
+    - ["[there]"]
+    - ["is not", 8, 9]
+    - ["grace", 10]
+    - ["to my", 13]
+    - ["good;", [11, absorbed], 12]
+    - ["the [ones] eating", 14, 15]
+    - ["my", 18]
+    - ["bread", [16, absorbed], 17]
+    - ["[are]"]
+    - ["worthless", [19, worthless, "φαῦλος"]]
+    - ["with tongue.", 20]
+- word: "sir.20.21#1"
+  subject: "[there]"
+  why: "ἔστιν κωλυόμενος: existential, \"there is [one] being kept back\", as 20:5-6. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.21#2"
+  before: "[one]"
+  why: "ἔστιν κωλυόμενος: the participle stands alone as the existential's subject."
+- word: "sir.20.22#1"
+  subject: "[there]"
+  why: "ἔστιν ἀπολλύων: existential, \"there is [one] destroying\", as 20:5-6. Works around the rule fault that reads un-negated ἔστιν + anarthrous participle as periphrastic."
+- word: "sir.20.22#2"
+  before: "[one]"
+  why: "ἔστιν ἀπολλύων: the participle stands alone as the existential's subject."
+- word: "sir.20.23#1"
+  subject: "[there]"
+  why: "ἔστιν ... ἐπαγγελλόμενος: existential, \"there is [one] promising\", as 20:5-6."
+- word: "sir.20.23#2"
+  lemma: "χάριν"
+  tag: "PREP"
+  before: "[one]"
+  why: "χάριν αἰσχύνης: χάριν as the preposition, for the sake of ignominy, the reason for the promise; \"[one]\" is the existential's subject, the participle ἐπαγγελλόμενος standing alone."
+- word: "sir.20.24#4"
+  after: "[is]"
+  why: "μῶμος πονηρὸς ἐν ἀνθρώπῳ ψεῦδος: verbless, ψεῦδος its subject and μῶμος its predicate; it does not read without the linking verb."
+- word: "sir.20.25#1"
+  after: "[is]"
+  why: "αἱρετὸν κλέπτης: verbless, κλέπτης its subject and αἱρετόν its predicate; it does not read without the linking verb."
+- word: "sir.20.25#3"
+  sense: than
+  why: "αἱρετὸν κλέπτης ἢ ἐνδελεχίζων ψεύδει: ἤ after αἱρετόν, preferable than, the thief set against the habitual liar."
+- word: "sir.20.25#5"
+  helper: "in"
+  why: "ἐνδελεχίζων ψεύδει: keeping on in falsehood, the dative of the thing kept at."
+- word: "sir.20.26#2"
+  after: "[is]"
+  why: "ἦθος ἀνθρώπου ψευδοῦς ἀτιμία: verbless, ἦθος its subject and ἀτιμία its predicate; it does not read without the linking verb."
+- word: "sir.20.28#12"
+  before: "[for]"
+  why: "ἐξιλάσεται ἀδικίαν: the accusative is what the atonement is made for; \"make atonement unrighteousness\" does not read."
+- word: "sir.20.29#4"
+  subject: ""
+  english: "blind"
+  why: "ξένια καὶ δῶρα ἀποτυφλοῖ: the neuter plurals joined by καί before it are the verb's subject, a neuter plural with a singular verb, so the English verb is plural and has no pronoun; the rules gave it \"he/she/it\"."
+- word: "sir.20.29#12"
+  sense: deflect
+  why: "ἀποτρέπει ἐλεγμούς: turns the reproofs aside, a thing for object."
+- word: "sir.20.30#2"
+  english: "hidden"
+  why: "σοφία κεκρυμμένη: the perfect passive participle, wisdom hidden; κρύπτω's active rendering made it \"having hidden\", which says the wisdom hid something."
+# Sirach 29
+- word: "sir.29.4#4"
+  subject: ""
+  why: "πολλοὶ ... ἐνόμισαν: πολλοί is the subject; no second \"they\"."
+- word: "sir.29.5#13"
+  lemma: "ταπεινόω"
+  tag: "V-FAI-3S"
+  why: "ταπεινώσει φωνήν: the future of ταπεινόω with its object, \"will humble voice\", not the noun ταπείνωσις."
+- word: "sir.29.5#19"
+  sense: drag-out
+  why: "παρελκύσει χρόνον: of time, \"drag out\"; keep-waiting is for a person."
+- word: "sir.29.6#19"
+  english: "his/its"
+  why: "τῶν χρημάτων αὐτοῦ: the nearest noun τὸ ἥμισυ gave \"its\"; open form."
+- word: "sir.29.6#26"
+  tag: "N-APF"
+  why: "κατάρας καὶ λοιδορίας ἀποδώσει: accusative plural objects of ἀποδώσει, not genitives."
+- word: "sir.29.6#28"
+  tag: "N-APF"
+  why: "κατάρας καὶ λοιδορίας ἀποδώσει: accusative plural objects of ἀποδώσει, not genitives."
+- word: "sir.29.7#2"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν πονηρίας: the preposition χάριν with its genitive, \"for sake of malice\", not the noun \"grace\"."
+- word: "sir.29.9#1"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν ἐντολῆς: the preposition χάριν with its genitive, \"for sake of commandment\", not the noun \"grace\"."
+- word: "sir.29.13#2"
+  sense: shield
+  why: "ὑπὲρ ἀσπίδα κράτους καὶ ὑπὲρ δόρυ: beside the spear, a shield, not the snake."
+- word: "sir.29.14#8"
+  sense: lose
+  why: "ὁ ἀπολωλεκὼς αἰσχύνην: the perfect active with a thing for object, \"having lost ignominy\"."
+- word: "sir.29.19#8"
+  subject: ""
+  why: "ἁμαρτωλὸς ... ἐμπεσεῖται: ἁμαρτωλός is the subject; no second \"he\"."
+- word: "sir.29.21#2"
+  after: "[is]"
+  why: "Ἀρχὴ ζωῆς ὕδωρ ...: a verbless clause that does not read without its linking verb."
+- word: "sir.29.22#1"
+  after: "[is]"
+  why: "κρείσσων βίος πτωχοῦ ... ἤ ...: a verbless comparison that does not read without its linking verb."
+- word: "sir.29.24#1"
+  after: "[is]"
+  why: "ζωὴ πονηρὰ ἐξ οἰκίας εἰς οἰκίαν: a verbless clause that does not read without its linking verb."
+- word: "sir.29.25#11"
+  tag: "V-FDI-2S"
+  why: "ξενιεῖς καὶ ποτιεῖς ..., καὶ ... ἀκούσῃ: the future middle second singular, as the verbs before, \"you will hear\", not the aorist subjunctive."
+- word: "sir.29.26#7"
+  sense: anything
+  why: "εἴ τι ἐν τῇ χειρί σου: neuter τι, \"if anything\"."
+- word: "sir.29.28#1"
+  after: "[are]"
+  why: "βαρέα ταῦτα ἀνθρώπῳ: a verbless clause that does not read without its linking verb."
+# Sirach 30
+- word: "sir.30.10#10"
+  sense: set-on-edge
+  why: "γομφιάσεις τοὺς ὀδόντας σου: active with the teeth for object, \"you will set your teeth on edge\"."
+- word: "sir.30.14#1"
+  after: "[is]"
+  why: "κρείσσων πτωχὸς ... ἢ πλούσιος: a verbless comparison that does not read without its linking verb."
+- word: "sir.30.14#7"
+  lemma: "ἕξις"
+  tag: "N-DSF"
+  why: "τῇ ἕξει: the dative of the noun ἕξις with its article, not a future of ἔχω."
+- word: "sir.30.14#8"
+  sense: than
+  why: "κρείσσων ... ἢ πλούσιος: ἤ after the comparative is \"than\"."
+- word: "sir.30.15#3"
+  after: "[are]"
+  why: "ὑγεία καὶ εὐεξία βελτίων παντὸς χρυσίου: a verbless comparison that does not read without its linking verb."
+- word: "sir.30.17#1"
+  after: "[is]"
+  why: "κρείσσων θάνατος ... ἤ ...: a verbless comparison that does not read without its linking verb."
+- word: "sir.30.22#2"
+  after: "[is]"
+  why: "εὐφροσύνη καρδίας ζωὴ ἀνθρώπου: a verbless clause that does not read without its linking verb."
+- word: "sir.30.22#7"
+  after: "[is]"
+  why: "ἀγαλλίαμα ἀνδρὸς μακροημέρευσις: a verbless clause that does not read without its linking verb."
+- word: "sir.30.28#25"
+  lemma: "δέομαι"
+  tag: "V-PNS-2S"
+  why: "ἵνα μὴ μεταμεληθεὶς δέῃ: the second singular subjunctive of δέομαι, \"you may beg\", agreeing with the participle, not impersonal δεῖ."
+- word: "sir.30.29#5"
+  after: "[is]"
+  why: "καὶ πνοὴ ἐν σοί: a verbless clause that does not read without its linking verb."
+- word: "sir.30.30#5"
+  tag: "N-APN"
+  why: "κρεῖσσον ... ἐστιν τὰ τέκνα δεηθῆναί σου: τὰ τέκνα is the accusative subject of the infinitive, not the subject of ἐστιν."
+- word: "sir.30.31#13"
+  lemma: "δόξα"
+  tag: "N-DSF"
+  why: "ἐν τῇ δόξῃ σου: the noun δόξα after its article, not a subjunctive of δοκέω."
+- word: "sir.30.33#5"
+  after: "[are]"
+  why: "χορτάσματα καὶ ῥάβδος καὶ φορτία ὄνῳ: a verbless clause that does not read without its linking verb."
+- word: "sir.30.34#7"
+  sense: slacken
+  why: "ἄνες χεῖρας αὐτῷ: to relax the hands, \"slacken\"."
+- word: "sir.30.35#7"
+  after: "[are]"
+  why: "οἰκέτῃ κακούργῳ στρέβλαι καὶ βάσανοι: a verbless clause that does not read without its linking verb."
+- word: "sir.30.38#8"
+  sense: not
+  why: "κἂν μὴ πειθαρχῇ: μή after κἄν (καὶ ἐάν) is \"not\", not \"lest\"."
+- word: "sir.30.39#5"
+  subject: "he/she/it"
+  why: "ἔστω ὡς σύ: a third singular imperative with no subject in its clause; the open pronoun."
+- word: "sir.30.39#24"
+  after: "[is]"
+  why: "ὡς ἡ ψυχή σου ἐπιδέησις αὐτῷ: a verbless clause that does not read without its linking verb."
+# Sirach 31
+- word: "sir.31.1#4"
+  after: "[are]"
+  why: "Κεναὶ ἐλπίδες καὶ ψευδεῖς ἀσυνέτῳ ἀνδρί: a verbless clause that does not read without its linking verb."
+- word: "sir.31.1#9"
+  subject: ""
+  why: "ἐνύπνια ἀναπτεροῦσιν: ἐνύπνια is the subject; no second \"they\"."
+- word: "sir.31.3#3"
+  after: "[is]"
+  why: "τοῦτο κατὰ τούτου ὅρασις ἐνυπνίων: a verbless clause that does not read without its linking verb."
+- word: "sir.31.4#4"
+  subject: ""
+  why: "ἀπὸ ἀκαθάρτου τί καθαρισθήσεται: τί is the subject, \"what will be cleansed\"."
+- word: "sir.31.4#9"
+  subject: ""
+  why: "ἀπὸ ψευδοῦς τί ἀληθεύσει: τί is the subject, \"what will speak truth\"."
+- word: "sir.31.8#7"
+  after: "[is]"
+  why: "σοφία στόματι πιστῷ τελείωσις: a verbless clause that does not read without its linking verb."
+- word: "sir.31.12#10"
+  after: "[is]"
+  why: "πλείονα τῶν λόγων μου σύνεσίς μου: a verbless clause that does not read without its linking verb."
+- word: "sir.31.14#1"
+  tag: "N-NSN"
+  why: "πνεῦμα ... ζήσεται: πνεῦμα is the subject of ζήσεται; no \"he/she/it\"."
+- word: "sir.31.17#4"
+  after: "[is]"
+  why: "μακαρία ἡ ψυχή: a verbless clause that does not read without its linking verb."
+- word: "sir.31.18#4"
+  after: "[is]"
+  why: "τίς ἀντιστήριγμα αὐτοῦ: a verbless question that does not read without its linking verb."
+- word: "sir.31.23#12"
+  english: "makes atonement for"
+  subject: "he/she/it"
+  why: "ἐξιλάσκεται ἁμαρτίας: the accusative is what atonement is made for; \"makes atonement sins\" does not read."
+- word: "sir.31.23#13"
+  tag: "N-APF"
+  why: "ἐξιλάσκεται ἁμαρτίας: the accusative plural object, not a genitive."
+- word: "sir.31.26#3"
+  after: "[is]"
+  why: "φονεύων τὸν πλησίον ὁ ἀφαιρούμενος συμβίωσιν: a verbless clause that does not read without its linking verb."
+- word: "sir.31.27#3"
+  after: "[is]"
+  why: "ἐκχέων αἷμα ὁ ἀποστερῶν μισθόν: a verbless clause that does not read without its linking verb."
+- word: "sir.31.29#2"
+  sense: petition
+  why: "εἷς εὐχόμενος καὶ εἷς καταρώμενος: one praying against one cursing, \"petition\", not a vow."
+- word: "sir.31.31#14"
+  sense: do
+  why: "τὰ αὐτὰ ποιῶν: doing the same deeds again, \"do\"."
+- verse: "sir.45.24"
+  why: "ἵνα αὐτῷ ᾖ ... ἱερωσύνης μεγαλεῖον: the neuter μεγαλεῖον is the subject of ᾖ (the magnificence of priesthood may be to him); the rules read it as a predicate after a pronoun subject (\"he/she/it may be ... magnificent\"), a wrong role. Written by the same rules, \"[thing]\" after the adjective standing as a noun."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["covenant", 5]
+    - ["of peace", 6]
+    - ["was stood", 3]
+    - ["to him,", 4]
+    - ["superintendent", [7, superintendent, "προστάτης"]]
+    - ["of holy", 8]
+    - ["and", 9]
+    - ["to his", 11]
+    - ["people,", 10]
+    - ["so that", 12]
+    - ["magnificent", [20, magnificent, "μεγαλεῖος"]]
+    - ["[thing]"]
+    - ["of priesthood", 19]
+    - ["may be", 14]
+    - ["to him", 13]
+    - ["and", 15]
+    - ["to his", 18]
+    - ["seed", [16, absorbed], 17]
+    - ["into", 21]
+    - ["the ages.", 22, 23]
+- verse: "sir.46.6"
+  why: "ὀπίσω Δυνάστου: Swete's capital title for God, kept as a name's like Ὕψιστος; the rules opened speech at it (\"behind, Potentate.\"). ἵνα γνῶσιν ἔθνη: the nations are the subject, not the object of \"they may know\". ἀπώλεσεν ἀνθεστηκότας: the participle stands as the object, \"[ones]\"; ὅτι ἐναντίον Κυρίου ὁ πόλεμος αὐτοῦ is verbless, \"[is]\". Written by the same rules."
+  literal:
+    - ["he/she/it dashed down", [1, dash-down, "καταράσσω"]]
+    - ["upon", 2]
+    - ["nation", 3]
+    - ["war,", 4]
+    - ["and", 5]
+    - ["in", 6]
+    - ["descent", 7]
+    - ["he/she/it destroyed", 8]
+    - ["having withstood", [9, withstand, "ἀνθίστημι"]]
+    - ["[ones],"]
+    - ["so that", 10]
+    - ["nations", 12]
+    - ["may know", [11, know, "γινώσκω"]]
+    - ["their", 14]
+    - ["full armor,", 13]
+    - ["that", 15]
+    - ["in front of", 16]
+    - ["[the]"]
+    - ["lord", 17]
+    - ["his", 20]
+    - ["war", [18, absorbed], 19]
+    - ["[is];"]
+    - ["for", 22]
+    - ["also", [21, also]]
+    - ["he/she/it followed after", 23]
+    - ["behind", 24]
+    - ["Potentate.", [25, potentate, "δυνάστης"]]
+- verse: "sir.46.9"
+  why: "ἐπιβῆναι αὐτόν: αὐτόν is the infinitive's subject (ἐπιβαίνω here without object, Chaleb going up on the height), \"him to mount\", not its object (\"to mount him\"). καὶ τὸ σπέρμα αὐτοῦ κατέσχεν κληρονομίαν: the neuter is the subject, the rules read it as the object and gave the verb \"he/she/it\", a wrong actor; αὐτοῦ is a person's (γῆς nearest), the open form. Written by the same rules."
+  literal:
+    - ["And", 1]
+    - ["the lord", 3, 4]
+    - ["gave", 2]
+    - ["to Chaleb", [5, unrendered], [6, name, "Χαλέβ"]]
+    - ["strength,", 7]
+    - ["and", 8]
+    - ["until", 9]
+    - ["old age", [10, old-age, "γῆρας"]]
+    - ["he/she/it remained throughout", [11, remain-throughout, "διαμένω"]]
+    - ["to him/it,", 12]
+    - ["him", 14]
+    - ["to mount", [13, mount, "ἐπιβαίνω"]]
+    - ["upon", 15]
+    - ["height", 16]
+    - ["of the earth,", 17, 18]
+    - ["and", 19]
+    - ["his/its", 22]
+    - ["seed", [20, absorbed], 21]
+    - ["held fast", [23, hold-fast, "κατέχω"]]
+    - ["inheritance;", 24]
+- verse: "sir.47.23"
+  why: "κατέλιπεν ... λαοῦ ἀφροσύνην καὶ ἐλασσούμενον συνέσει Ῥοβοάμ: Rhoboam is the one left, the accusative object with λαοῦ ἀφροσύνην and ἐλασσούμενον in apposition; the rules made the indeclinable name a genitive (\"of Rhoboam\") and the relative after it \"which\". συνέσει is a dative of respect, \"in intelligence\"; βουλῆς αὐτοῦ is a person's counsel, the open form. Written by the same rules."
+  literal:
+    - ["And", 1]
+    - ["Salomon", [3, name, "Σαλωμών"]]
+    - ["reposed", [2, repose, "ἀναπαύω"]]
+    - ["with", 4]
+    - ["the fathers,", 5, 6]
+    - ["and", 7]
+    - ["left", 8]
+    - ["after", [9, after]]
+    - ["him", 10]
+    - ["out of", 11]
+    - ["his", 14]
+    - ["seed", [12, absorbed], 13]
+    - ["folly", [16, folly, "ἀφροσύνη"]]
+    - ["of people", 15]
+    - ["and", 17]
+    - ["being lessened", [18, lessen, "ἐλαττόω"]]
+    - ["in intelligence", 19]
+    - ["Rhoboam,", [20, name, "Ῥοβοάμ"]]
+    - ["who", 21]
+    - ["withdrew", 22]
+    - ["people", 23]
+    - ["out of", 24]
+    - ["his/its", 26]
+    - ["counsel,", 25]
+    - ["and", 27]
+    - ["Ieroboam", [28, name, "Ἰεροβοάμ"]]
+    - ["son", 29]
+    - ["of Nabat,", [30, name, "Ναβάτ"]]
+    - ["who", 31]
+    - ["caused to sin", [32, cause-to-sin, "ἐξαμαρτάνω"]]
+    - ["Israel", [33, unrendered], 34]
+    - ["and", 35]
+    - ["gave", 36]
+    - ["to Ephraim", [37, unrendered], 38]
+    - ["way", 39]
+    - ["of sin.", 40]
+- word: "sir.47.5#7"
+  subject: "he/she/it"
+  why: "ἐπεκαλέσατο γὰρ Κύριον τὸν ὕψιστον, καὶ ἔδωκεν: with no pronoun the giving read as the caller's; the Greek leaves the giver unstated, so the open pronoun."
+
+# Sirach 4
+- word: "sir.4.6#1"
+  helper: ""
+  why: "καταρωμένου γάρ σε is a genitive absolute whose subject is not stated: \"for cursing you\", not \"of cursing\"."
+- word: "sir.4.6#8"
+  helper: ""
+  why: "τῆς δεήσεως αὐτοῦ is the genitive object of ἐπακούσεται standing before it: \"his supplication ... will listen to\", no \"of\"."
+- word: "sir.4.17#14"
+  english: "him/it"
+  why: "ἐπ’ αὐτόν is the one wisdom walks with (μετ’ αὐτοῦ), not φόβον, the nearest masculine: the open form."
+- word: "sir.4.17#17"
+  english: "him/it"
+  why: "βασανίσει αὐτόν: the one wisdom tests, not φόβον: the open form."
+- word: "sir.4.17#20"
+  english: "her/its"
+  why: "παιδίᾳ αὐτῆς: wisdom's discipline (the feminine subject of the verses before), not δειλίαν: the open form."
+- word: "sir.4.17#33"
+  english: "her/its"
+  why: "τοῖς δικαιώμασιν αὐτῆς: wisdom's statutes, not ψυχῇ: the open form."
+- word: "sir.4.21#7"
+  subject: "[there]"
+  why: "The second ἔστιν is existential like the first (ἔστιν γὰρ αἰσχύνη ..., καὶ ἔστιν αἰσχύνη): \"and [there] is ignominy\"."
+- word: "sir.4.25#3"
+  helper: ""
+  why: "The dative τῇ ἀληθείᾳ is the object of ἀντίλεγε, \"speak against the truth\"; \"against to\" doubles the preposition."
+
+# Sirach 5
+- word: "sir.5.3#11"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "ἐκδικήσει after the participle ἐκδικῶν is the future verb, \"will avenge\", with σε its object, not the noun ἐκδίκησις."
+- word: "sir.5.6#7"
+  before: "[is]"
+  why: "Ὁ οἰκτειρμὸς αὐτοῦ πολύς is a verbless clause: \"His/its compassion [is] much\"."
+- word: "sir.5.6#13"
+  subject: "he/she/it"
+  english: "will make atonement for"
+  why: "τὸ πλῆθος (accusative) is the object of ἐξιλάσεται, not its subject; the English kept it first and read it as the one atoning."
+- word: "sir.5.6#18"
+  before: "[are]"
+  why: "ἔλεος γὰρ καὶ ὀργὴ παρ’ αὐτοῦ is verbless: \"for mercy and wrath [are] from him/it\"."
+- word: "sir.5.6#19"
+  english: "him/it"
+  why: "παρ’ αὐτοῦ: the one whose compassion is spoken of, not ἔλεος: the open form."
+- word: "sir.5.6#26"
+  english: "his/its"
+  why: "ὁ θυμὸς αὐτοῦ: the same one as παρ’ αὐτοῦ, not ἔλεος: the open form."
+- word: "sir.5.9#12"
+  after: "[is]"
+  why: "οὕτως ὁ ἁμαρτωλὸς ὁ δίγλωσσος is verbless: \"so [is] the two-tongued sinner\"."
+- word: "sir.5.13#4"
+  before: "[are]"
+  why: "δόξα καὶ ἀτιμία ἐν λαλιᾷ is verbless: \"Glory and dishonor [are] in talk\"."
+- word: "sir.5.13#9"
+  before: "[is]"
+  why: "γλῶσσα ἀνθρώπου πτῶσις αὐτῷ is verbless: \"tongue of human [is] falling to him\"."
+
+# Sirach 6
+- word: "sir.6.1#10"
+  before: "[is]"
+  why: "ὄνομα γὰρ πονηρὸν αἰσχύνη is verbless, αἰσχύνη nominative: \"for evil name [is] ignominy\"."
+- word: "sir.6.1#14"
+  after: "[is]"
+  why: "οὕτως ὁ ἁμαρτωλὸς ὁ δίγλωσσος is verbless, as at 5:9."
+- word: "sir.6.2#10"
+  lemma: "διαρπάζω"
+  tag: "V-2APS-3S"
+  why: "After ἵνα μή, διαρπαγῇ is the aorist passive subjunctive of διαρπάζω with ἡ ψυχή σου its subject, not the noun διαρπαγή."
+- word: "sir.6.3#11"
+  sense: let-go
+  why: "ἀφήσεις σεαυτὸν ὡς ξύλον ξηρόν: you will let yourself go (leave yourself) as dry wood, not forgive."
+- word: "sir.6.5#10"
+  after: "[things]"
+  why: "εὐπροσήγορα is a neuter plural adjective with no noun, the object of πληθυνεῖ: \"affable [things]\"."
+- word: "sir.6.7#7"
+  english: "him/it"
+  why: "κτῆσαι αὐτόν: the friend (φίλον), not πειρασμῷ, the nearest masculine: the open form."
+- word: "sir.6.11#6"
+  subject: "he/she/it"
+  why: "ἔσται has no subject in its clause; the friend of the verses before is meant, so no impersonal \"it\"."
+- word: "sir.6.14#4"
+  before: "[is]"
+  why: "φίλος πιστὸς σκέπη κραταιά is verbless (κραταιά moves before σκέπη, so the supply goes on it): \"Friend faithful [is] powerful shelter\"."
+- word: "sir.6.15#12"
+  english: "his/its"
+  why: "τῆς καλλονῆς αὐτοῦ: the faithful friend's splendor: the open form, not \"its\"."
+- word: "sir.6.16#3"
+  before: "[is]"
+  why: "φίλος πιστὸς φάρμακον ζωῆς is verbless, as 6:14."
+- word: "sir.6.17#11"
+  sense: also
+  why: "οὕτως καὶ ὁ πλησίον αὐτοῦ: \"so also his neighbor\", καί adverbial."
+- word: "sir.6.19#20"
+  sense: little
+  why: "ὀλίγον κοπιάσεις: the adverbial accusative, \"little you will toil\", not \"few\"."
+- word: "sir.6.21#5"
+  subject: "he/she/it"
+  why: "ὡς λίθος δοκιμασίας is a comparison; the subject of ἔσται is not the stone but the one the verses speak of (wisdom): no subject in the Greek, so the open pronoun."
+- word: "sir.6.21#10"
+  subject: "he/she/it"
+  why: "χρονιεῖ: the one who will not delay to throw her away is not the subject of ἔσται before (the καί-joined rule fault)."
+- word: "sir.6.21#12"
+  english: "her/it"
+  why: "ἀπορῖψαι αὐτήν: wisdom, not δοκιμασίας, the nearest feminine: the open form."
+- word: "sir.6.25#12"
+  sense: bond
+  why: "τοῖς δεσμοῖς αὐτῆς: wisdom's bonds, as in 6:30 οἱ δεσμοὶ αὐτῆς, beside her shackles and collar; not bundles."
+- word: "sir.6.26#15"
+  english: "her/its"
+  why: "τὰς ὁδοὺς αὐτῆς: wisdom's ways, not δυνάμει: the open form."
+- word: "sir.6.27#11"
+  sense: let-go
+  why: "μὴ ἀφῇς αὐτήν: having got hold of her, do not let her go; not forgive."
+- word: "sir.6.29#12"
+  english: "her/its"
+  why: "οἱ κλάδοι αὐτῆς: wisdom's branches, not σκέπην: the open form."
+- word: "sir.6.31#3"
+  sense: put-on
+  why: "ἐνδύσῃ is middle with the robe image: you will put her on as robe of glory, not clothe her."
+- word: "sir.6.31#4"
+  english: "her/it"
+  why: "ἐνδύσῃ αὐτήν: wisdom, the feminine of the verses before, not στολήν: the open form."
+- word: "sir.6.34#6"
+  after: "[is]"
+  why: "καὶ τίς σοφός; is a verbless question: \"who [is] wise?\"."
+- word: "sir.30.14#6"
+  helper: "in"
+  why: "τῇ ἕξει: the dative of respect, \"in the state\"."
+- word: "sir.30.30#3"
+  subject: "it"
+  why: "κρεῖσσον γάρ ἐστιν τὰ τέκνα δεηθῆναί σου ἢ ...: the infinitives are the subject; the impersonal \"it\", not a person."
+- word: "sir.31.24#5"
+  after: "[is]"
+  why: "θύων υἱὸν ... ὁ προσάγων θυσίαν: a verbless comparison that does not read without its linking verb."
+- verse: "sir.31.5"
+  why: "μάταιά ἐστιν is the predicate of the three subjects; the rules took μάταια as an attributive of ἐνύπνια (\"vain dreams are\"), which states something else."
+  literal:
+    - ["Divinations", [1, divination, "μαντεία"]]
+    - ["and", 2]
+    - ["auguries", [3, augury, "οἰωνισμός"]]
+    - ["and", 4]
+    - ["dreams", 5]
+    - ["are", 7]
+    - ["vain,", 6]
+    - ["and", 8]
+    - ["as", 9]
+    - ["of travailing", [10, travail, "ὠδίνω"]]
+    - ["heart", 12]
+    - ["appears.", [11, appear, "φαντάζω"]]
+- verse: "sir.31.13"
+  why: "τούτων χάριν: the postposed preposition χάριν, \"for sake of these\", not the noun \"grace\" (postposed χάριν, a known rule fault)."
+  literal:
+    - ["many times", [1, many-times, "πλεονάκις"]]
+    - ["until", 2]
+    - ["death", 3]
+    - ["I was in danger,", [4, be-in-danger, "κινδυνεύω"]]
+    - ["and", 5]
+    - ["I was rescued", [6, rescue, "διασῴζω"]]
+    - ["for sake of", [8, for-sake-of, "χάριν"]]
+    - ["these.", 7]
+- verse: "sir.31.25"
+  why: "Two verbless clauses: ἄρτος ἐπιδεομένων ζωὴ πτωχῶν \"bread of lacking [ones] [is] life of poor\", and ὁ ἀποστερῶν αὐτὴν ἄνθρωπος αἱμάτων, whose αἱμάτων is ἄνθρωπος's genitive; the rules made πτωχῶν an adjective of ζωή and αἱμάτων the object of ἀποστερῶν (\"defrauding it of bloods\")."
+  literal:
+    - ["Bread", 1]
+    - ["of lacking", [2, lack, "ἐπιδέομαι"]]
+    - ["[ones]"]
+    - ["[is]"]
+    - ["life", 3]
+    - ["of poor,", 4]
+    - ["the", 5]
+    - ["[one]"]
+    - ["defrauding", [6, defraud, "ἀποστερέω"]]
+    - ["it", 7]
+    - ["[is]"]
+    - ["human", 8]
+    - ["of bloods;", 9]
+- verse: "sir.31.29"
+  why: "τίνος φωνῆς εἰσακούσεται: τίνος goes with φωνῆς, the genitive object of εἰσακούω; the rules split the phrase with the auxiliary (\"of what will of voice\")."
+  literal:
+    - ["One", 1]
+    - ["petitioning", [2, petition, "εὔχομαι"]]
+    - ["and", 3]
+    - ["one", 4]
+    - ["cursing,", [5, curse, "καταράομαι"]]
+    - ["to what", 6]
+    - ["voice", 7]
+    - ["will", [8, hearken, "εἰσακούω"]]
+    - ["the master", 9, 10]
+    - ["hearken?", {cont: 8}]
+
+# Sirach 28
+- word: "sir.28.6#12"
+  helper: "in"
+  why: "ἔμμενε ἐντολαῖς: persist in the commandments; \"persist to\" does not read."
+- word: "sir.28.8#6"
+  tag: "N-APF"
+  why: "ἐλαττώσεις ἁμαρτίας: the accusative plural object, \"you will lessen sins\", not a genitive."
+- word: "sir.28.9#11"
+  sense: slander
+  why: "ἐκβάλλει διαβολήν among those making peace: casting out slander, not an obstruction."
+- word: "sir.28.10#22"
+  english: "his/its"
+  why: "ὀργὴν αὐτοῦ is the wrath of the human of the verse or of the fire; the rules chose the thing, the Greek leaves it open."
+- word: "sir.28.12#17"
+  subject: ""
+  english: "go out"
+  why: "ἀμφότερα, a neuter plural before the verb, is the subject of ἐκπορεύεται: no second pronoun, and the plural English verb a neuter plural subject takes."
+- word: "sir.28.14#17"
+  tag: "N-APF"
+  why: "οἰκίας μεγιστάνων κατέστρεψεν: the accusative plural object, \"houses of nobles\", not a genitive singular."
+- word: "sir.28.15#4"
+  lemma: "ἀνδρεῖος"
+  tag: "A-APF"
+  why: "γυναῖκας ἀνδρείας: the adjective agreeing with γυναῖκας, \"manly women\" (as γυνὴ ἀνδρεία, Sirach 26:2), not the noun ἀνδρεία."
+- word: "sir.28.19#1"
+  after: "[is]"
+  why: "μακάριος ὁ σκεπασθείς: a verbless blessing with the predicate first."
+- word: "sir.28.19#13"
+  english: "who"
+  why: "The second ὅς has the same antecedent as the first, ὁ σκεπασθείς, a person: \"who\"."
+- word: "sir.28.19#22"
+  sense: bond
+  why: "ἐν τοῖς δεσμοῖς αὐτῆς ... ἐδέθη: bonds one is tied in, as οἱ δεσμοὶ αὐτῆς in the next verse."
+- word: "sir.28.20#3"
+  after: "[is]"
+  why: "ὁ γὰρ ζυγὸς αὐτῆς ζυγὸς σιδηροῦς: a verbless clause; it does not read without the linking verb."
+- word: "sir.28.21#1"
+  after: "[is]"
+  why: "θάνατος πονηρὸς ὁ θάνατος αὐτῆς: a verbless clause with the predicate first."
+- word: "sir.28.21#8"
+  after: "[is]"
+  why: "λυσιτελὴς μᾶλλον ὁ ᾅδης αὐτῆς: a verbless clause with the predicate first."
+- word: "sir.28.24#6"
+  helper: "with"
+  why: "περίφραξον ... ἀκάνθαις: fence around with thorns, the dative of means."
+- word: "sir.28.25#8"
+  sense: balance
+  why: "ζυγὸν καὶ σταθμόν for words: a balance and weight, not a doorpost."
+- word: "sir.28.25#10"
+  helper: "to"
+  why: "τῷ στόματί σου ποίησον θύραν: for the mouth, as τοῖς λόγοις σου in the clause before; \"with your mouth make\" would be the means."
+- word: "sir.28.26#2"
+  sense: lest
+  why: "πρόσεχε μή πως ὀλισθήσῃς: a fear after a command to heed, \"lest somehow you slide\", not a prohibition (rule fault: πως between μή and the subjunctive hides the rule)."
+
+# Sirach 21
+- word: "sir.21.1#5"
+  sense: any-longer
+  why: "μὴ προσθῇς μηκέτι: μηκέτι after the prohibition's μή doubles the negation; \"do not add no longer\" would cancel it."
+- word: "sir.21.2#14"
+  after: "[are]"
+  why: "ὀδόντες λέοντος οἱ ὀδόντες αὐτῆς: verbless, οἱ ὀδόντες αὐτῆς its subject and ὀδόντες λέοντος its predicate; it does not read without the linking verb."
+- word: "sir.21.2#18"
+  sense: slay
+  why: "ἀναιροῦντες ψυχὰς ἀνθρώπων: the teeth of sin killing souls, ἀναιρέω's sense of making away with life."
+- word: "sir.21.3#2"
+  after: "[is]"
+  why: "ὡς ῥομφαία δίστομος πᾶσα ἀνομία: verbless, πᾶσα ἀνομία its subject and the comparison its predicate; it does not read without the linking verb."
+- word: "sir.21.5#2"
+  after: "[is]"
+  why: "δέησις πτωχοῦ ἐκ στόματος ἕως ὠτίων αὐτοῦ: verbless, δέησις its subject and the prepositional phrases its predicate; it does not read without the linking verb."
+- word: "sir.21.5#7"
+  english: "his/its"
+  why: "ἕως ὠτίων αὐτοῦ: the nearest noun, στόματος, is a thing, but a person (πτωχοῦ) is named before it; the open form, not \"its\"."
+- word: "sir.21.5#11"
+  english: "his/its"
+  why: "τὸ κρίμα αὐτοῦ: as αὐτοῦ in the clause before, the open form; the rules chose the thing στόματος."
+- word: "sir.21.5#14"
+  subject: ""
+  why: "τὸ κρίμα αὐτοῦ ... ἔρχεται: τὸ κρίμα, before it, is the verb's subject; no second pronoun."
+- word: "sir.21.6#1"
+  before: "[one]"
+  why: "μισῶν ἐλεγμὸν ἐν ἴχνει ἁμαρτωλοῦ: the anarthrous participle stands alone as the subject of a verbless clause (set against ὁ φοβούμενος Κύριον)."
+- word: "sir.21.6#2"
+  after: "[is]"
+  why: "μισῶν ἐλεγμὸν ἐν ἴχνει ἁμαρτωλοῦ: verbless, the participle its subject and the prepositional phrase its predicate; it does not read without the linking verb."
+- word: "sir.21.7#2"
+  after: "[is]"
+  why: "γνωστὸς μακρόθεν ὁ δυνατὸς ἐν γλώσσῃ: verbless, ὁ δυνατός its subject and γνωστός its predicate; it does not read without the linking verb."
+- word: "sir.21.8#7"
+  after: "[is]"
+  why: "ὁ οἰκοδομῶν ... ὡς συνάγων: verbless, the articular participle its subject and the comparison its predicate; it does not read without the linking verb."
+- word: "sir.21.9#2"
+  after: "[is]"
+  why: "στιππύον συνηγμένον συναγωγὴ ἀνόμων: verbless, συναγωγή its subject and στιππύον its predicate; it does not read without the linking verb."
+- word: "sir.21.9#9"
+  before: "[is]"
+  why: "ἡ συντέλεια αὐτῶν φλὸξ πυρός: verbless, ἡ συντέλεια its subject and φλόξ its predicate; it does not read without the linking verb."
+- word: "sir.21.11#7"
+  english: "his/its"
+  why: "τοῦ ἐννοήματος αὐτοῦ: the nearest noun, νόμον, is a thing, but the subject is the person guarding it; the open form, not \"its\"."
+- word: "sir.21.11#13"
+  before: "[is]"
+  why: "συντέλεια τοῦ φόβου Κυρίου σοφία: verbless, subject and predicate nominatives; it does not read without the linking verb."
+- word: "sir.21.12#3"
+  english: "who"
+  why: "ὃς οὐκ ἔστιν πανοῦργος: a masculine relative with no antecedent, \"who\" (a person: the one to be disciplined), not \"which\"."
+- word: "sir.21.12#7"
+  subject: "[there]"
+  why: "ἔστιν πανουργία πληθύνουσα πικρίαν: existential, \"there is shrewdness\"; with no subject the verb does not read."
+- word: "sir.21.13#9"
+  english: "his/its"
+  why: "ἡ βουλὴ αὐτοῦ: the nearest noun, κατακλυσμός, is a thing, but a person (σοφοῦ) is named before it; the open form, not \"its\"."
+- word: "sir.21.14#2"
+  after: "[are]"
+  why: "ἔγκατα μωροῦ ὡς ἄγγιον συντετριμμένον: verbless, ἔγκατα its subject and the comparison its predicate; it does not read without the linking verb."
+- word: "sir.21.15#6"
+  lemma: "αἰνέω"
+  tag: "V-FAI-3S"
+  why: "αἰνέσει αὐτόν: the future of αἰνέω, \"he will laud it\", with αὐτόν its object and προσθήσει after it; not the dative of the noun αἴνεσις."
+- word: "sir.21.15#16"
+  subject: "he/she/it"
+  why: "ἤκουσεν ὁ σπαταλῶν καὶ ἀπήρεσεν αὐτῷ: the word heard is what displeases him; with no pronoun the English makes the wanton one displease him."
+- word: "sir.21.15#19"
+  subject: "he/she/it"
+  why: "καὶ ἀπέστρεψεν αὐτόν: the subject goes back to the wanton one, who throws the word behind him; the open pronoun, after ἀπήρεσεν's."
+- word: "sir.21.15#20"
+  english: "him/it"
+  why: "ἀπέστρεψεν αὐτόν: αὐτόν is the word (λόγον) or a person; the open form, not \"him\"."
+- word: "sir.21.16#2"
+  after: "[is]"
+  why: "ἐξήγησις μωροῦ ὡς ἐν ὁδῷ φορτίον: verbless, ἐξήγησις its subject and the comparison its predicate; it does not read without the linking verb."
+- word: "sir.21.18#4"
+  after: "[is]"
+  why: "οὕτως μωρῷ σοφία: verbless, σοφία its subject; it does not read without the linking verb."
+- word: "sir.21.18#9"
+  after: "[is]"
+  why: "γνῶσις ἀσυνέτου ἀδιεξέταστοι λόγοι: verbless, γνῶσις its subject and λόγοι its predicate; it does not read without the linking verb."
+- word: "sir.21.19#5"
+  before: "[is]"
+  why: "πέδαι ἐν ποσὶν ἀνοήτοις παιδεία: verbless, παιδεία its subject and πέδαι its predicate; it does not read without the linking verb."
+- word: "sir.21.20#6"
+  english: "his/its"
+  why: "φωνὴν αὐτοῦ: the nearest noun, γέλωτι, is a thing, but the subject μωρός is a person; the open form, not \"its\"."
+- word: "sir.21.21#5"
+  before: "[is]"
+  why: "ὡς κόσμος χρυσοῦς φρονίμῳ παιδεία: verbless, παιδεία its subject and the comparison its predicate; it does not read without the linking verb."
+- word: "sir.21.22#2"
+  after: "[is]"
+  why: "ποὺς μωροῦ ταχὺς εἰς οἰκίαν: verbless, πούς its subject and ταχύς its predicate; it does not read without the linking verb."
+- word: "sir.21.24#2"
+  after: "[is]"
+  why: "ἀπαιδευσία ἀνθρώπου ἀκροᾶσθαι παρὰ θύραν: verbless, the infinitive its subject and ἀπαιδευσία its predicate; it does not read without the linking verb."
+- word: "sir.21.24#10"
+  helper: "with"
+  why: "βαρυνθήσεται ἀτιμίᾳ: weighed down with dishonor, the dative of cause; \"to dishonor\" does not say it."
+- word: "sir.21.25#5"
+  subject: ""
+  why: "χείλη ἀλλοτρίων ... βαρυνθήσεται: χείλη, the neuter plural before it, is the verb's subject; no pronoun."
+- word: "sir.21.25#11"
+  sense: weigh
+  why: "λόγοι ... ἐν ζυγῷ σταθήσονται: set in the balance, weighed, ζυγός the beam of scales."
+- word: "sir.21.26#3"
+  after: "[is]"
+  why: "ἐν στόματι μωρῶν ἡ καρδία αὐτῶν: verbless, ἡ καρδία its subject; it does not read without the linking verb."
+- word: "sir.21.26#9"
+  after: "[is]"
+  why: "καρδία δὲ σοφῶν στόμα αὐτῶν: verbless, στόμα its subject; it does not read without the linking verb."
+
+# Sirach 4
+- word: "sir.4.16#3"
+  sense: possess
+  why: "ἐὰν ἐμπιστεύσῃς, κατακληρονομήσεις αὐτήν: the one who trusts will take wisdom as his own, not allot her to others."
+
+# Sirach 10
+- word: "sir.10.4#9"
+  tag: "A-ASM"
+  why: "τὸν χρήσιμον: the masculine accusative with its article, the useful man, object of ἐγερεῖ."
+- word: "sir.10.9#1"
+  sense: why
+  why: "τί with a verb and no object of its own asks the reason: why is earth and ashes haughty."
+- word: "sir.10.13#3"
+  after: "[is]"
+  why: "ἀρχὴ ὑπερηφανίας ἁμαρτία: a verbless clause; \"beginning of arrogance sin\" does not read."
+- word: "sir.10.16#1"
+  tag: "N-APF"
+  why: "χώρας ἐθνῶν is the fronted object of κατέστρεψεν, accusative plural (as ῥίζας ἐθνῶν in 10:15), not a genitive singular."
+- word: "sir.10.19#1"
+  after: "[is]"
+  why: "σπέρμα ἔντιμον ποῖον; a verbless question; it does not read without the linking verb."
+- word: "sir.10.19#6"
+  after: "[is]"
+  why: "σπέρμα ἔντιμον ποῖον; a verbless question; it does not read without the linking verb."
+- word: "sir.10.19#13"
+  after: "[is]"
+  why: "σπέρμα ἄτιμον ποῖον; a verbless question; it does not read without the linking verb."
+- word: "sir.10.19#18"
+  after: "[is]"
+  why: "σπέρμα ἄτιμον ποῖον; a verbless question; it does not read without the linking verb."
+- word: "sir.10.27#10"
+  sense: be-in-want
+  why: "ἀπορῶν ἄρτων: lacking bread, with the genitive of what is wanting, not perplexed."
+- word: "sir.10.28#14"
+  lemma: "ἀξία"
+  tag: "N-ASF"
+  why: "κατὰ τὴν ἀξίαν αὐτῆς: the noun ἀξία, worth, with its possessive, not the adjective ἄξιος."
+
+# Sirach 11
+- word: "sir.11.11#1"
+  subject: "[there]"
+  after: "[one]"
+  why: "ἔστιν + participles: \"there is one who\", the existential with the participle as its subject; \"He is toiling\" would name a person the Greek does not."
+- word: "sir.11.11#4"
+  sense: labor
+  why: "πονῶν beside κοπιῶν, which has \"toil\": the two lemmas that share \"toil\" meet here."
+- word: "sir.11.11#8"
+  helper: "by"
+  why: "τόσῳ μᾶλλον: the dative of degree, \"by so much more\"."
+- word: "sir.11.12#1"
+  subject: "[there]"
+  after: "[one]"
+  why: "ἔστιν + adjective and participle: \"there is one\", existential, as in 11:11; \"He is sluggish\" would name a person the Greek does not."
+- word: "sir.11.18#1"
+  subject: "[there]"
+  after: "[one]"
+  why: "ἔστιν πλουτῶν: \"there is one growing rich\", existential, as in 11:11."
+- word: "sir.11.22#12"
+  english: "his/its"
+  why: "εὐλογίαν αὐτοῦ: the nearest noun is ὥρα, a thing, but the pronoun may be the godly man's or the lord's: the open form."
+- word: "sir.11.23#3"
+  english: "What"
+  why: "Τίς ... χρεία: τίς asks about a thing, need, \"What is my need\", not \"Who\"."
+- word: "sir.11.23#8"
+  english: "what"
+  why: "τίνα ... τὰ ἀγαθά: the neuter plural asks what things, not whom."
+- word: "sir.11.24#5"
+  subject: "they"
+  why: "Αὐτάρκη μοί ἐστιν: the neuter plural adjective is the subject of ἐστιν, \"sufficient they are to me\"; \"he/she/it\" would add a subject the Greek lacks."
+- word: "sir.11.33#4"
+  tag: "A-APN"
+  why: "πονηρὰ γὰρ τεκταίνει: the neuter plural is the object of τεκταίνει, the malefactor hatches evil things; read as subject it made \"evil\" the actor."
+
+# Sirach 12
+- word: "sir.12.1#5"
+  english: "to whom"
+  why: "γνῶθι τίνι ποιεῖς: the one to whom you do good, a person (12:2 εὐσεβεῖ), not \"to what\"."
+- word: "sir.12.1#8"
+  before: "[there]"
+  why: "καὶ ἔσται χάρις: existential, \"[there] will be grace\"; \"and will be grace\" does not read."
+- word: "sir.12.2#11"
+  english: "him/it"
+  why: "παρὰ αὐτοῦ: the godly man of the verse; the open form, not \"it\"."
+- word: "sir.12.6#2"
+  sense: also
+  why: "ὅτι καὶ ὁ ὕψιστος: adverbial καί, \"also the most high\"."
+- word: "sir.12.9#14"
+  sense: also
+  why: "καὶ ὁ φίλος: adverbial καί after the καί that joins the clause, \"also the friend\"."
+- word: "sir.12.10#17"
+  english: "his/its"
+  why: "ἡ πονηρία αὐτοῦ: the enemy's wickedness; the nearest noun χαλκός is a thing, so the open form, not \"its\"."
+- word: "sir.12.12#6"
+  sense: lest
+  why: "μὴ ἀνατρέψας σε στῇ: μή + participle + subjunctive is a fear, \"lest having upset you he stand\"."
+- word: "sir.12.12#16"
+  english: "him/it"
+  why: "καθίσῃς αὐτόν: the enemy, as αὐτόν in the clause before; the nearest noun τόπος made it \"it\": the open form."
+- word: "sir.12.17#1"
+  tag: "A-NPN"
+  why: "κακὰ ἂν ὑπαντήσῃ σοι: the neuter plural is the subject, bad things that meet you, not an object."
+- word: "sir.12.17#7"
+  tag: "ADV-C"
+  sense: earlier
+  why: "πρότερον ἐκεῖ σου: the adverb, before you there, not the adjective \"former\"."
+- word: "sir.12.18#14"
+  lemma: "ἀλλοιόω"
+  tag: "V-FAI-3S"
+  why: "καὶ ἀλλοιώσει τὸ πρόσωπον αὐτοῦ: the future verb, joined by καί to διαψιθυρίσει, with τὸ πρόσωπον its object, not the noun ἀλλοίωσις."
+
+# Sirach 32-35 (32-35 agent)
+- word: "sir.32.5#2"
+  after: "[is]"
+  why: "εὐδοκία Κυρίου ἀποστῆναι ἀπὸ πονηρίας: a verbless clause, the infinitive its predicate; \"Goodwill of the lord to withdraw\" does not read."
+- word: "sir.32.5#7"
+  after: "[is]"
+  why: "καὶ ἐξιλασμὸς ἀποστῆναι ἀπὸ ἀδικίας: the second verbless clause, as the first."
+- word: "sir.32.7#4"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν ἐντολῆς: the preposition χάριν with its genitive, \"for sake of commandment\", not the noun \"grace\"."
+- word: "sir.32.7#3"
+  after: "[are]"
+  why: "πάντα γὰρ ταῦτα χάριν ἐντολῆς: verbless, \"for all these for sake of commandment\" does not read."
+- word: "sir.32.8#7"
+  after: "[is]"
+  why: "καὶ ἡ εὐωδία αὐτῆς ἔναντι Ὑψίστου: a verbless clause, subject and a prepositional phrase."
+- word: "sir.32.9#2"
+  after: "[is]"
+  why: "θυσία ἀνδρὸς δικαίου δεκτή: a verbless clause, the adjective its predicate."
+- verse: "sir.32.18"
+  why: "οὐχὶ δάκρυα χήρας ... καταβαίνει, καὶ ἡ καταβόησις ...; (32:18-19): a question expecting yes, whose question mark stands in the next verse, so the οὐ-question rule does not see it and οὐχί came out \"No\", a statement that no tears go down. χήρας is the genitive singular and δάκρυα the subject. Written as the rule writes an οὐ-question."
+  literal:
+    - ["Do not", [1, not]]
+    - ["tears", [2, tear, "δάκρυον"]]
+    - ["of widow", [3, widow, "χῆρος"]]
+    - ["upon", 4]
+    - ["jawbone", 5]
+    - ["go down,", 6]
+- word: "sir.32.21#2"
+  after: "[one]"
+  why: "προσευχὴ ταπεινοῦ νεφέλας διῆλθεν: ταπεινοῦ is the genitive of a person, the prayer of the lowly one; without \"[one]\" the English reads \"of low clouds\", the adjective taken with νεφέλας, which is the accusative object."
+- word: "sir.32.23#7"
+  sense: remove
+  why: "ἕως ἐξάρῃ πλῆθος ὑβριστῶν: taking away the multitude of the insolent, beside συντρίψει, not lifting it up."
+- word: "sir.32.26#1"
+  after: "[is]"
+  why: "ὡραῖον ἔλεος ἐν καιρῷ θλίψεως: a verbless clause with its predicate adjective first."
+- word: "sir.32.26#6"
+  english: "his/its"
+  why: "θλίψεως αὐτοῦ: the nearest noun ἔλεος gave \"its\", mercy's affliction; the pronoun's referent is left open."
+# Sirach 33 (Swete's order)
+- word: "sir.33.5#5"
+  sense: also
+  why: "καθάπερ καὶ ἡμεῖς ἐπέγνωμεν: adverbial καί, \"even as we also recognized\"; \"even as and we\" joined nothing."
+- word: "sir.33.6#5"
+  after: "[things]"
+  why: "ἀλλοίωσον θαυμάσια: the neuter plural adjective as a noun, the object; \"alter marvelous\" does not read."
+- word: "sir.33.9#1"
+  sense: remove
+  why: "ἔξαρον ἀντίδικον καὶ ἔκτριψον ἐχθρόν: take away the adversary, beside ἔκτριψον, not lift him up."
+- word: "sir.33.10#9"
+  tag: "A-APN"
+  after: "[things]"
+  why: "ἐκδιηγησάσθωσαν τὰ μεγαλεῖά σου: the object of the third plural imperative, \"let them tell in full your magnificent [things]\"; the rule made the neuter its subject."
+- word: "sir.33.12#7"
+  subject: "[there]"
+  why: "Οὐκ ἔστιν πλὴν ἡμῶν: existential, \"[there] is not except us\", not a person \"he/she/it\"."
+# Sirach 34
+- word: "sir.34.2#3"
+  lemma: "ἀπαιτέω"
+  tag: "V-FAI-3S"
+  why: "μέριμνα ἀγρυπνίας ἀπαιτήσει νυσταγμόν: the clause's verb, the future of ἀπαιτέω, \"will demand back drowsiness\", not the noun ἀπαίτησις (as in 34:31 ἐν ἀπαιτήσει)."
+- word: "sir.34.2#6"
+  tag: "N-NSN"
+  why: "καὶ ἀρρώστημα βαρὺ ἐκνήψει ὕπνον: the subject of ἐκνήψει, with βαρύ agreeing."
+- word: "sir.34.4#11"
+  subject: "he/she/it"
+  why: "ἐπιδεὴς γίνεται: the poor man becomes needy; the impersonal \"it\" of γίνομαι is wrong with a nominative predicate, and the adjective of two endings gives no gender."
+- word: "sir.34.6#5"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν χρυσίου: the preposition, \"for sake of gold\", not the noun \"grace\"."
+- word: "sir.34.8#1"
+  after: "[is]"
+  why: "μακάριος πλούσιος ὃς ...: a verbless blessing; the rule supplies \"[is]\" only before an articular subject."
+- word: "sir.34.8#3"
+  english: "who"
+  why: "πλούσιος ὃς εὑρέθη ἄμωμος: the rich one is a person, but the adjective is no person noun, so the rule gave \"which\"."
+- word: "sir.34.8#7"
+  english: "who"
+  why: "καὶ ὃς ὀπίσω χρυσίου οὐκ ἐπορεύθη: the same rich person, as the first ὅς."
+- word: "sir.34.9#8"
+  after: "[things]"
+  why: "ἐποίησεν γὰρ θαυμάσια: the neuter plural adjective as the object; \"did marvelous\" does not read."
+- word: "sir.34.12#16"
+  after: "[are]"
+  why: "Πολλά γε τὰ ἐπ’ αὐτῆς: the verbless speech, \"Many even [are] the [things] upon it\"."
+- word: "sir.34.13#3"
+  after: "[is]"
+  why: "ὅτι κακὸν ὀφθαλμὸς πονηρός: a verbless clause, its predicate first; \"that bad evil eye\" does not read."
+- word: "sir.34.16#10"
+  sense: lest
+  why: "μὴ διαμασῶ, μὴ μισηθῇς: the second μή gives what to fear, \"lest you be hated\"; the passive is no second command."
+- word: "sir.34.17#3"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν παιδείας: the preposition, \"for sake of discipline\", not the noun \"grace\"."
+- word: "sir.34.19#2"
+  after: "[is]"
+  why: "ὡς ἱκανὸν ἀνθρώπῳ πεπαιδευμένῳ τὸ ὀλίγον: an exclamation with no verb."
+- word: "sir.34.20#2"
+  after: "[is]"
+  why: "ὕπνος ὑγείας ἐπὶ ἐντέρῳ μετρίῳ: a verbless clause, subject and a prepositional phrase."
+- word: "sir.34.20#10"
+  after: "[is]"
+  why: "καὶ ἡ ψυχὴ αὐτοῦ μετ’ αὐτοῦ: a verbless clause, subject and a prepositional phrase."
+- word: "sir.34.20#7"
+  tag: "ADV"
+  why: "ἀνέστη πρωί: the adverb \"in the morning\" with the verb; the noun reading made \"morning\" the subject that stood up."
+- word: "sir.34.22#23"
+  tag: "A-NSN"
+  why: "πᾶν ἀρρώστημα: the subject of ἀπαντήσῃ, \"every ailment will not meet you at all\"; read as the object it left the verb a pronoun of its own."
+- word: "sir.34.22#24"
+  tag: "N-NSN"
+  why: "ἀρρώστημα: nominative, the subject of ἀπαντήσῃ, with πᾶν."
+- word: "sir.34.23#5"
+  tag: "N-NPN"
+  why: "εὐλογήσει χείλη: the lips bless, the subject of the verb (a neuter plural with a singular verb); λαμπρὸν ἐπ’ ἄρτοις is the object."
+- word: "sir.34.23#9"
+  after: "[is]"
+  why: "καὶ μαρτυρία τῆς καλλονῆς αὐτοῦ πιστή: a verbless clause, the adjective its predicate."
+- word: "sir.34.24#11"
+  english: "his/its"
+  why: "τῆς πονηρίας αὐτοῦ: the masculine pronoun took the bread nearest; its referent is left open."
+- word: "sir.34.24#10"
+  after: "[is]"
+  why: "ἡ μαρτυρία τῆς πονηρίας αὐτοῦ ἀκριβής: a verbless clause, the adjective its predicate."
+- word: "sir.34.26#8"
+  tag: "N-APF"
+  why: "οὕτως οἶνος καρδίας: the accusative plural, the hearts wine tests, as the furnace tests the steel; not \"wine of heart\"."
+- word: "sir.34.26#7"
+  after: "[proves]"
+  why: "οὕτως οἶνος καρδίας: the verb δοκιμάζει is understood from the clause before; \"so wine hearts\" does not read."
+- word: "sir.34.27#2"
+  after: "[is]"
+  why: "ἔφισον ζωῆς οἶνος ἀνθρώπῳ: a verbless clause."
+- word: "sir.34.27#7"
+  english: "him/it"
+  why: "πίνῃς αὐτόν: the person ἀνθρώπῳ nearest gave \"him\"; the referent is left open."
+- word: "sir.34.27#9"
+  english: "his/its"
+  why: "μέτρῳ αὐτοῦ: as αὐτόν before it, the referent left open."
+- word: "sir.34.27#15"
+  english: "he/it"
+  why: "καὶ αὐτὸς ἔκτισται: the nominative pronoun's referent is left open, as the oblique ones before it."
+- word: "sir.34.28#5"
+  after: "[is]"
+  why: "ἀγαλλίαμα καρδίας καὶ εὐφροσύνη ψυχῆς οἶνος πινόμενος: a verbless clause, the predicate first."
+- word: "sir.34.29#2"
+  after: "[is]"
+  why: "πικρία ψυχῆς οἶνος πινόμενος πολύς: a verbless clause, the predicate first."
+- word: "sir.34.31#19"
+  english: "him"
+  why: "μὴ εἴπῃς αὐτῷ: the neighbor named in the verse (τὸν πλησίον ... αὐτόν); the thing λόγον nearest left it open."
+- word: "sir.34.31#22"
+  english: "him"
+  why: "μὴ αὐτὸν θλίψῃς: the neighbor of the verse, as αὐτόν before; the thing λόγον nearest gave \"it\"."
+# Sirach 35
+- verse: "sir.35.2"
+  why: "εὐκοσμίας χάριν: the preposition χάριν after its genitive (a postposed χάριν, which the rules leave after it), \"for sake of comeliness\", not \"of comeliness for sake of you\"."
+  literal:
+    - ["and", 1]
+    - ["all", 2]
+    - ["your", 5]
+    - ["need", [3, absorbed], 4]
+    - ["having made", 6]
+    - ["recline,", 7]
+    - ["so that", 8]
+    - ["you may be gladdened", [9, gladden, "εὐφραίνω"]]
+    - ["because of", [10, because-of]]
+    - ["them,", 11]
+    - ["and", 12]
+    - ["for sake of", [14, for-sake-of, "χάριν"]]
+    - ["comeliness", [13, comeliness, "εὐκοσμία"]]
+    - ["you may take", [15, take, "λαμβάνω"]]
+    - ["crown.", 16]
+- word: "sir.35.3#3"
+  subject: "it"
+  why: "πρέπει γάρ σοι: impersonal, \"it befits you\"."
+- word: "sir.35.3#12"
+  tag: "A-APN"
+  sense: music
+  why: "μὴ ἐμποδίσῃς μουσικά: the neuter plural as a noun, music, the object."
+- word: "sir.35.4#2"
+  after: "[is]"
+  why: "ὅπου ἀκρόαμα: a verbless clause; \"Where recital\" does not read."
+- word: "sir.35.5#5"
+  lemma: "χρυσοῦς"
+  tag: "A-DSM"
+  why: "ἐπὶ κόσμῳ χρυσῷ: the adjective χρυσοῦς agreeing with κόσμῳ, \"golden adornment\", not the noun χρυσός."
+- word: "sir.35.5#6"
+  sense: blend
+  why: "σύγκριμα μουσικῶν: the musicians' sounds put together, not a meaning."
+- word: "sir.35.6#3"
+  lemma: "χρυσοῦς"
+  tag: "A-DSN"
+  why: "ἐν κατασκευάσματι χρυσῷ: the adjective χρυσοῦς agreeing with κατασκευάσματι, not the noun χρυσός."
+- word: "sir.35.6#6"
+  sense: melody
+  why: "μέλος μουσικῶν: a melody of musicians, not a limb."
+- word: "sir.35.7#4"
+  after: "[is]"
+  why: "εἰ χρεία σου: a verbless condition; \"if your need\" does not read."
+- word: "sir.35.9#11"
+  sense: chatter
+  why: "ἑτέρου λέγοντος μὴ πολλὰ ἀδολέσχει: talking much while another speaks, chatter, not musing."
+- word: "sir.35.10#3"
+  sense: make-haste
+  why: "πρὸ βροντῆς κατασπεύδει ἀστραπή: intransitive, the lightning hastens before the thunder; it presses nothing."
+- word: "sir.35.12#11"
+  helper: "with"
+  why: "μὴ ἁμάρτῃς λόγῳ ὑπερηφάνῳ: the dative of means, \"with arrogant word\", not \"to\"."
+- word: "sir.35.19#4"
+  subject: ""
+  english: "do"
+  why: "μηθὲν ποιήσῃς: a prohibition, \"nothing do\"; the rule read the aorist subjunctive after μηθέν as a statement \"nothing you do\"."
+- word: "sir.35.20#10"
+  after: "[places]"
+  why: "ἐν λιθώδεσιν: the neuter plural adjective as a noun, stone-strewn places."
+- verse: "sir.21.10"
+  why: "ἐπ’ ἐσχάτῳ αὐτῆς: αὐτῆς is the possessive of ἐσχάτῳ (the way's end), not of βόθρος after it, which the rules made \"its trench\"; both clauses are verbless and take \"[is]\" (ὡμαλισμένη the predicate of ὁδός, βόθρος the subject after the phrase). Written by the same rules."
+  literal:
+    - ["Way", 1]
+    - ["of sinners", [2, sinner]]
+    - ["[is]"]
+    - ["leveled", [3, level, "ὁμαλίζω"]]
+    - ["out of", 4]
+    - ["stones,", 5]
+    - ["and", 6]
+    - ["upon", 7]
+    - ["its", 9]
+    - ["last", 8]
+    - ["[is]"]
+    - ["trench", [10, trench, "βόθρος"]]
+    - ["of hades.", 11]
+- verse: "sir.21.28"
+  why: "μολύνει τὴν ἑαυτοῦ ψυχὴν ὁ ψιθυρίζων: ὁ ψιθυρίζων is the subject, after the verb and its object; the rules kept the Greek order and gave the verb \"He\" as well, so the whisperer read as an object. Written by the same rules, the subject before its verb."
+  literal:
+    - ["The [one] whispering", 5, [6, whisper, "ψιθυρίζω"]]
+    - ["stains", [1, stain, "μολύνω"]]
+    - ["the soul", 2, 4]
+    - ["of himself,", 3]
+    - ["and", 7]
+    - ["in", 8]
+    - ["sojourning", [9, sojourning, "παροίκησις"]]
+    - ["he/she/it will be hated.", [10, hate, "μισέω"]]
+- verse: "sir.12.3"
+  why: "τῷ ἐλεημοσύνην μὴ χαριζομένῳ: the article belongs to the participle, with its object between (a rule fault: an article cut off from its participle reads as the noun's, \"to the kindness\"). οὐκ ἔστιν ἀγαθά is existential with the neuter plural as subject, \"[there] are not good [things]\", not \"he/she/it is not\". Written by the same rules."
+  literal:
+    - ["[There]"]
+    - ["are not", 1, 2]
+    - ["good", 3]
+    - ["[things]"]
+    - ["to the [one] keeping on", 4, [5, keep-on, "ἐνδελεχίζω"]]
+    - ["into", 6]
+    - ["bad", 7]
+    - ["and", 8]
+    - ["to the [one]", 9]
+    - ["not", 11]
+    - ["giving freely", [12, give-freely, "χαρίζομαι"]]
+    - ["kindness.", 10]
+- word: "sir.11.19#5"
+  tag: "V-2AAI-1S"
+  why: "Εὖρον opens the rich man's own speech after ἐν τῷ εἰπεῖν αὐτόν, and φάγομαι ... τῶν ἀγαθῶν μου follows: \"I found\"."
+# Sirach 37
+- word: "sir.37.1#8"
+  subject: "[there]"
+  why: "ἀλλ’ ἔστιν φίλος ὀνόματι μόνον φίλος: an existential ἔστιν, \"[there] is friend\", not \"he is\"."
+- word: "sir.37.5#4"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν γαστρός: the preposition χάριν before its genitive, \"for sake of\", not the noun \"grace\"."
+- word: "sir.37.5#9"
+  sense: shield
+  why: "ἔναντι πολέμου λήμψεται ἀσπίδα: the shield taken up before war, not the snake."
+- word: "sir.37.7#6"
+  subject: "[there]"
+  why: "ἀλλ’ ἔστιν συμβουλεύων εἰς αὑτόν: an existential ἔστιν with a participle as noun, \"[there] is [one] advising\"."
+- word: "sir.37.7#7"
+  after: "[one]"
+  why: "συμβουλεύων has no noun: \"[one] advising\"."
+- word: "sir.37.7#8"
+  sense: for
+  why: "συμβουλεύων εἰς αὑτόν: advising for himself, a purpose."
+- word: "sir.37.8#9"
+  sense: earlier
+  why: "γνῶθι πρότερον: the adverb, know earlier (beforehand), not \"former\"."
+- word: "sir.37.8#10"
+  after: "[is]"
+  why: "τίς αὐτοῦ χρεία: a verbless clause, \"what [is] his need\"."
+- word: "sir.37.9#4"
+  after: "[is]"
+  why: "Καλὴ ἡ ὁδός σου: a verbless clause inside speech, \"Good [is] your way\"."
+- word: "sir.37.11#42"
+  sense: idle
+  why: "οἰκέτῃ ἀργῷ περὶ πολλῆς ἐργασίας: a household servant who does not work, \"idle\", not unwrought metal."
+- word: "sir.37.12#12"
+  after: "[is]"
+  why: "ὃς ἐν τῇ ψυχῇ αὐτοῦ κατὰ τὴν ψυχήν σου: a verbless relative clause."
+- word: "sir.37.13#7"
+  subject: "[there]"
+  why: "οὐ γάρ ἐστίν σοι πιστότερος αὐτῆς: an existential ἐστίν, \"[there] is not\", not \"he is not\"."
+- word: "sir.37.13#9"
+  after: "[one]"
+  why: "πιστότερος has no noun: \"more faithful [one]\"."
+- word: "sir.37.14#6"
+  english: "is wont"
+  why: "εἴωθα is a perfect with present sense, \"is wont\", as οἶδα (as 4 Maccabees 1:12)."
+- word: "sir.37.16#4"
+  before: "[is]"
+  why: "ἀρχὴ παντὸς ἔργου λόγος: a verbless clause."
+- word: "sir.37.16#9"
+  before: "[is]"
+  why: "καὶ πρὸ πάσης πράξεως βουλή: a verbless clause."
+- verse: "sir.37.18"
+  why: "καὶ κυριεύουσα ἐνδελεχῶς αὐτῶν γλῶσσά ἐστιν: αὐτῶν is the genitive object of κυριεύουσα (κυριεύω takes the genitive), but the rules made it the possessive of γλῶσσα, \"their tongue\", and kept the predicate before its subject. Written by the rules with the subject first: \"tongue is being lord continually of them\"."
+  literal:
+    - ["four", 1]
+    - ["parts", 2]
+    - ["rise,", 3]
+    - ["good", 4]
+    - ["and", 5]
+    - ["bad,", 6]
+    - ["life", 7]
+    - ["and", 8]
+    - ["death,", 9]
+    - ["and", 10]
+    - ["tongue", 14]
+    - ["is", 15]
+    - ["being lord", [11, be-lord, "κυριεύω"]]
+    - ["continually", [12, continually, "ἐνδελεχῶς"]]
+    - ["of them.", 13]
+- word: "sir.37.20#1"
+  subject: "[there]"
+  why: "ἔστιν σοφιζόμενος ἐν λόγοις μισητός: an existential ἔστιν, \"[there] is [one] acting wise\"."
+- word: "sir.37.20#2"
+  sense: act-wise
+  after: "[one]"
+  why: "σοφιζόμενος with no object, showing himself wise in words; it has no noun: \"[one] acting wise\"."
+- word: "sir.37.20#7"
+  helper: ""
+  why: "πάσης τροφῆς is the genitive object of καθυστερήσει, whose gloss \"be tardy with\" has its own preposition."
+- verse: "sir.37.21"
+  why: "ὅτι πάσης σοφίας ἐστερήθη: the genitive before its verb came out \"because of every wisdom he/she/it was deprived\", which reads as the preposition \"because of\". Written by the rules with the genitive after στερέω, whose field gives it \"of\"."
+  literal:
+    - ["for", 2]
+    - ["grace", 7]
+    - ["was not given", 1, 3]
+    - ["to him/it", 4]
+    - ["from", [5, from]]
+    - ["[the]"]
+    - ["lord,", 6]
+    - ["because", [8, because]]
+    - ["he/she/it was deprived", [11, deprive, "στερέω"]]
+    - ["of every", [9, every]]
+    - ["wisdom.", 10]
+- word: "sir.37.22#1"
+  subject: "[there]"
+  why: "ἔστιν σοφὸς τῇ ἰδίᾳ ψυχῇ: an existential ἔστιν, \"[there] is wise [one]\", not \"he is wise\"."
+- word: "sir.37.22#2"
+  after: "[one]"
+  why: "σοφός has no noun: \"wise [one]\"."
+- word: "sir.37.22#14"
+  before: "[are]"
+  why: "οἱ καρποὶ τῆς συνέσεως αὐτοῦ ἐπὶ στόματος πιστοί: a verbless clause."
+- word: "sir.37.23#12"
+  english: "his/its"
+  why: "αὐτοῦ is the wise man's, not the people's: the open form."
+- word: "sir.37.23#13"
+  before: "[are]"
+  why: "οἱ καρποὶ τῆς συνέσεως αὐτοῦ πιστοί: a verbless clause."
+- word: "sir.37.25#3"
+  before: "[is]"
+  why: "ζωὴ ἀνδρὸς ἐν ἀριθμῷ ἡμερῶν: a verbless clause."
+- word: "sir.37.27#13"
+  before: "[is]"
+  why: "τί πονηρὸν αὐτῇ: a verbless question, \"what [is] evil to her/it\"."
+- word: "sir.37.28#3"
+  tag: "A-NPN"
+  why: "οὐ πάντα πᾶσιν συμφέρει: πάντα is the neuter plural subject, all [things] do not profit all."
+- word: "sir.37.28#11"
+  sense: every
+  after: "[thing]"
+  why: "οὐ πᾶσα ψυχὴ ἐν παντὶ εὐδοκεῖ: οὐ negates πᾶσα, not the verb: not every soul is pleased in every [thing]; \"any\" would deny pleasure in anything."
+- word: "sir.10.7#6"
+  before: "[is]"
+  why: "μισητὴ ... ὑπερηφανία: a verbless clause with the predicate first; \"Hateful ... humans arrogance\" does not read."
+- word: "sir.10.20#6"
+  after: "[is]"
+  why: "ὁ ἡγούμενος αὐτῶν ἔντιμος: a verbless clause; \"the [one] governing them esteemed\" does not read."
+- word: "sir.10.22#7"
+  after: "[is]"
+  why: "τὸ καύχημα αὐτῶν φόβος Κυρίου: a verbless clause, two nominatives; \"their boast fear of [the] lord\" does not read."
+- word: "sir.37.5#2"
+  helper: "with"
+  why: "ἑταῖρος φίλῳ συνπονεῖ: the partner of συμπονέω, \"with friend\", standing before the verb."
+
+# Sirach 42
+- word: "sir.42.2#3"
+  tag: "N-GSM"
+  why: "νόμου Ὑψίστου: the title as a noun, the genitive of νόμου, \"law of Most high\" as at 44:20; read as an adjective it moved before the noun."
+- word: "sir.42.6#4"
+  after: "[is]"
+  why: "ἐπὶ γυναικὶ πονηρᾷ καλὸν σφραγίς: a verbless saying; \"good seal\" does not read as a clause."
+- word: "sir.42.6#8"
+  after: "[are],"
+  why: "ὅπου χεῖρες πολλαί, then the command κλεῖσον: without the linking verb \"many hands shut\" reads as a statement of the hands, not a command."
+- word: "sir.42.8#8"
+  tag: "V-PMP-GSM"
+  sense: dispute
+  why: "κρινομένου πρὸς νέους: the middle, contending with the young, not \"being judged\"."
+- word: "sir.42.8#9"
+  sense: with
+  why: "πρὸς νέους after κρινομένου \"disputing\": the one disputed with."
+- word: "sir.42.9#1"
+  after: "[is]"
+  why: "θυγάτηρ πατρὶ ἀπόκρυφος ἀγρυπνία: a verbless saying that does not read without the linking verb."
+- word: "sir.42.9#8"
+  english: "her/its"
+  why: "ἡ μέριμνα αὐτῆς: the feminine has θυγάτηρ and ἀγρυπνία before it; the open form, not \"its\" by the nearest noun."
+- word: "sir.42.9#13"
+  english: "her/its"
+  why: "ἐν νεότητι αὐτῆς: θυγάτηρ or ἀγρυπνία; the open form."
+- word: "sir.42.10#9"
+  after: "[things]"
+  why: "ἐν τοῖς πατρικοῖς αὐτῆς: the adjective as a noun; \"in her/its paternal\" does not read."
+- word: "sir.42.10#10"
+  english: "her/its"
+  why: "αὐτῆς with no noun of its own in the verse; the open form, not \"its\"."
+- word: "sir.42.10#12"
+  subject: "he/she/it"
+  why: "ἔγκυος γένηται: the predicate ἔγκυος is said of the one in παρθενείᾳ, so the verb is no impersonal \"it\"."
+- word: "sir.42.15#12"
+  after: "[are]"
+  why: "ἐν λόγοις Κυρίου τὰ ἔργα αὐτοῦ: a verbless clause, phrase first; it does not read without the linking verb."
+- word: "sir.42.16#9"
+  english: "his/its"
+  why: "τῆς δόξης αὐτοῦ: ἥλιος or Κύριος of 42:15; the open form, not \"its\" by the nearest noun."
+- word: "sir.42.16#10"
+  after: "[is]"
+  why: "πλῆρες τὸ ἔργον αὐτοῦ: a verbless clause, predicate first."
+- word: "sir.42.16#13"
+  english: "his/its"
+  why: "τὸ ἔργον αὐτοῦ: as the αὐτοῦ before it, open."
+- word: "sir.42.19#9"
+  after: "[things]"
+  why: "ἴχνη ἀποκρύφων: the adjective as a noun; \"tracks of concealed\" does not read."
+- verse: "sir.42.5"
+  why: "περὶ παιδείας τέκνων πολλῆς: πολλῆς agrees with παιδείας, not τέκνων; the rules left it after the genitive as \"of children of much\". Written by the rules with the adjective before its noun."
+  literal:
+    - ["concerning", 1]
+    - ["indifferent", [2, indifferent, "ἀδιάφορος"]]
+    - ["sale", [3, sale, "πρᾶσις"]]
+    - ["and", 4]
+    - ["merchants,", [5, merchant, "ἔμπορος"]]
+    - ["and", 6]
+    - ["concerning", 7]
+    - ["much", 10]
+    - ["discipline", 8]
+    - ["of children,", 9]
+    - ["and", 11]
+    - ["to evil", 13]
+    - ["house servant", [12, house-servant, "οἰκέτης"]]
+    - ["side", 14]
+    - ["to make bleed;", [15, make-bleed, "αἱμάσσω"]]
+- verse: "sir.42.17"
+  why: "οὐκ ἐνεποίησεν τοῖς ἁγίοις Κύριος ἐκδιηγήσασθαι: Κύριος is the subject, past the dative object, and ἐμποιέω with a dative and an infinitive is \"enable\"; the rules left the verb its own pronoun before the dative (\"He/she/it did not ... the holy [ones] [the] lord\"). Written by the rules with the subject moved."
+  literal:
+    - ["[The]"]
+    - ["lord", 5]
+    - ["did not enable", 1, [2, enable, "ἐμποιέω"]]
+    - ["the holy", 3, 4]
+    - ["[ones]"]
+    - ["to tell in full", [6, tell-in-full, "ἐκδιηγέομαι"]]
+    - ["all", 7]
+    - ["his", 10]
+    - ["marvelous", [8, absorbed], 9]
+    - ["[things],"]
+    - ["which", 11]
+    - ["[the] lord the Almighty", 13, 14, 15]
+    - ["made firm,", 12]
+    - ["to be supported", 16]
+    - ["in", 17]
+    - ["his/its", 19]
+    - ["glory", 18]
+    - ["all", 21]
+    - ["the [thing].", 20]
+- verse: "sir.42.20"
+  why: "οὐκ ἐκρύβη ἀπ’ αὐτοῦ οὐδὲ εἷς λόγος: the subject is οὐδὲ εἷς λόγος after the verb, and αὐτοῦ is the αὐτόν before it; the rules gave the verb \"he\" and kept οὐκ beside \"not even\", which in English would say every word hid. The doubled negation rendered once, as the rules do after an earlier negative."
+  literal:
+    - ["any", [4, any]]
+    - ["intention", [5, intention, "διανόημα"]]
+    - ["did not pass by", 1, 2]
+    - ["him,", 3]
+    - ["not even", [6, unrendered], 10]
+    - ["one", 11]
+    - ["word", 12]
+    - ["hid", 7]
+    - ["from", 8]
+    - ["him.", 9]
+- word: "sir.42.21#2"
+  after: "[things]"
+  why: "τὰ μεγαλεῖα: the adjective as a noun; \"The magnificent of his wisdom\" does not read."
+- word: "sir.42.21#24"
+  sense: any
+  why: "οὐδενὸς συμβούλου: οὐδείς agrees with its noun, \"any counselor\", not \"anyone\"."
+- word: "sir.42.23#5"
+  english: "stay"
+  why: "μένει with πάντα ταῦτα, a neuter plural subject: the English plural, as ζῇ \"live\" before it."
+- word: "sir.42.23#14"
+  subject: ""
+  english: "obey"
+  why: "πάντα ὑπακούει: πάντα, a neuter plural, is the subject; \"all he/she/it obeys\" gave the verb a second subject."
+- word: "sir.42.24#9"
+  sense: make
+  why: "οὐκ ἐποίησεν οὐδὲν ἐκλιπόν: the things he made, with ἐκλιπόν said of them; not a deed done."
+
+# Sirach 43
+- word: "sir.43.15#2"
+  after: "[thing]"
+  why: "ἐν μεγαλείῳ αὐτοῦ: the adjective as a noun; \"in magnificent\" does not read."
+- word: "sir.43.5#1"
+  after: "[is]"
+  why: "μέγας Κύριος ὁ ποιήσας αὐτόν: a verbless clause, predicate first."
+- word: "sir.43.5#5"
+  english: "him/it"
+  why: "αὐτόν is ἥλιος of 43:2-4, a thing named by a masculine; the open form, not \"him\"."
+- word: "sir.43.8#1"
+  lemma: "μήν"
+  tag: "N-NSM"
+  sense: month
+  why: "μὴν κατὰ τὸ ὄνομα αὐτῆς ἐστιν: the noun \"month\", named after the σελήνη of 43:6-7, not the particle \"surely\"."
+- word: "sir.43.9#8"
+  after: "[places]"
+  why: "ἐν ὑψίστοις: the plural adjective as a noun, as τὰ ὑψηλά is \"the high [places]\"."
+- word: "sir.43.12#4"
+  lemma: "κύκλωσις"
+  tag: "N-DSF"
+  why: "ἐν κυκλώσει δόξης: the noun after ἐν, not the future of κυκλόω."
+- word: "sir.43.13#1"
+  helper: "by"
+  why: "προστάγματι αὐτοῦ: the dative of the means, \"by his ordinance\"; \"to\" makes it the one stopped."
+- word: "sir.43.17#10"
+  sense: swirl
+  why: "συστροφὴ πνεύματος beside καταιγίς: a twisting of wind, not a conspiracy."
+- word: "sir.43.19#10"
+  subject: "she"
+  why: "παγεῖσα γίνεται: the feminine participle gives the subject's gender; γίνεται is not the impersonal \"it\" here."
+- word: "sir.43.20#20"
+  tag: "N-NSN"
+  why: "ἐνδύσεται τὸ ὕδωρ: the water puts on the ice as a breastplate; τὸ ὕδωρ is the middle verb's subject, not its object."
+- word: "sir.43.23#1"
+  helper: "by"
+  why: "λογισμῷ αὐτοῦ: the dative of the means, \"by his reasoning\"."
+- word: "sir.43.24#13"
+  sense: marvel
+  why: "θαυμάζομεν with no object, at the end of its clause: \"we marvel\", not \"marvel at\"."
+- word: "sir.43.25#2"
+  after: "[are]"
+  why: "καὶ ἐκεῖ τὰ παράδοξα καὶ θαυμάσια ἔργα: a verbless clause that does not read without the linking verb."
+- word: "sir.43.25#8"
+  sense: variety
+  why: "ποικιλία παντὸς ζῴου: the variety of living things, not embroidery."
+- word: "sir.43.26#10"
+  sense: consist
+  why: "ἐν λόγῳ αὐτοῦ σύνκειται πάντα: all things are put together, hold together, not conspire."
+- word: "sir.43.32#2"
+  after: "[things]"
+  why: "πολλὰ ἀπόκρυφα: the adjective as a noun, the subject of ἐστιν."
+- word: "sir.43.32#3"
+  subject: ""
+  english: "are"
+  why: "πολλὰ ἀπόκρυφά ἐστιν: the neuter plural is the subject; \"he/she/it is\" gave the verb a second subject."
+- word: "sir.43.33#3"
+  sense: make
+  why: "πάντα γὰρ ἐποίησεν ὁ κύριος: the lord's making of all things, not a deed done."
+
+# Sirach 44
+- word: "sir.44.5#2"
+  sense: melody
+  why: "μέλη μουσικῶν: songs of musicians, not limbs."
+- word: "sir.44.8#3"
+  english: "who"
+  why: "οἵ after εἰσὶν αὐτῶν: the fathers of 44:1, persons."
+- word: "sir.44.9#3"
+  english: "of whom"
+  why: "ὧν: persons, as οἵ in 44:8."
+- word: "sir.44.10#3"
+  after: "[are]"
+  why: "ἀλλ’ ἢ οὗτοι ἄνδρες ἐλέους: a verbless clause, \"these [are] men of mercy\"."
+- word: "sir.44.10#6"
+  english: "of whom"
+  why: "ὧν after ἄνδρες: persons, \"of whom the righteousnesses\"."
+- word: "sir.44.11#5"
+  subject: ""
+  why: "διαμενεῖ ἀγαθὴ κληρονομία: the noun after the verb is its subject; the attributive ἀγαθή gave the verb a \"she\" of its own."
+- word: "sir.44.12#2"
+  tag: "N-NSN"
+  why: "ἔστη σπέρμα αὐτῶν: the intransitive ἔστη, its subject the seed."
+- word: "sir.44.13#4"
+  tag: "N-NSN"
+  why: "μενεῖ σπέρμα αὐτῶν: the seed is the subject of the intransitive μενεῖ."
+- word: "sir.44.14#2"
+  tag: "N-NSN"
+  why: "τὸ σῶμα αὐτῶν ... ἐτάφη: the body is the passive verb's subject."
+- word: "sir.44.18#5"
+  english: "him/it"
+  why: "πρὸς αὐτόν: Νῶε of 44:17, with κατακλυσμός and κατάλιμμα between; the open form, not \"it\"."
+- word: "sir.44.18#9"
+  helper: "by"
+  why: "κατακλυσμῷ: the dative of the means, \"blotted out by flood\"."
+- word: "sir.44.19#1"
+  after: "[was]"
+  why: "Ἀβραὰμ μέγας πατήρ: a verbless clause headed by a name; it does not read without the linking verb, past as εὑρέθη after it."
+- word: "sir.44.20#1"
+  english: "who"
+  why: "ὅς is Ἀβραάμ of 44:19, a person."
+- word: "sir.44.20#6"
+  subject: "he/she/it"
+  why: "ἐγένετο ἐν διαθήκῃ: the verb of the one who kept the law, not the impersonal \"it\"."
+- word: "sir.44.21#12"
+  english: "his/its"
+  why: "ἐν τῷ σπέρματι αὐτοῦ: Ἀβραάμ, with ὅρκῳ nearest; the open form, not \"its\"."
+- word: "sir.44.21#14"
+  english: "him/it"
+  why: "πληθῦναι αὐτόν: as αὐτοῦ before it; the open form, not \"it\"."
+- word: "sir.44.21#25"
+  english: "his/its"
+  why: "τὸ σπέρμα αὐτοῦ: as before in the verse; the open form."
+
+# Sirach 48
+- word: "sir.48.2#9"
+  english: "his/its"
+  why: "τῷ ζήλῳ αὐτοῦ: the nearest noun is λιμόν, a thing, so the rule said \"its\"; the open form, as the Greek leaves it."
+- word: "sir.48.4#6"
+  after: "[things]"
+  why: "ἐν τοῖς θαυμασίοις σου: an article and adjective with no noun; \"in your marvelous\" does not read."
+- word: "sir.48.4#9"
+  after: "[is]"
+  why: "τίς ὅμοιός σοι καυχᾶσθαι: a verbless question; \"who like you to boast\" does not read."
+- word: "sir.48.5#2"
+  sense: raise
+  why: "ὁ ἐγείρας νεκρὸν ἐκ θανάτου: raising a dead one out of death, not waking a sleeper."
+- word: "sir.48.11#8"
+  lemma: "ἀγάπησις"
+  tag: "N-DSF"
+  why: "ἐν ἀγαπήσει: the dative noun after ἐν, not the future of ἀγαπάω."
+- word: "sir.48.14#10"
+  after: "[were]"
+  why: "ἐν τελευτῇ θαυμάσια τὰ ἔργα αὐτοῦ: a verbless clause, predicate first; \"marvelous his/its works\" does not read."
+- word: "sir.48.15#30"
+  tag: "A-NSM"
+  why: "ὀλιγοστός is the lemma's own form, glossed \"very few\"; the superlative tag doubled it to \"most few\"."
+- word: "sir.48.16#1"
+  sense: certain
+  why: "τινὲς μέν ... τινὲς δέ: plural, \"certain\" ones of them; \"one\" would make it one person."
+- word: "sir.48.16#7"
+  sense: certain
+  why: "τινὲς δέ: plural, as at the start of the verse."
+- word: "sir.48.16#10"
+  tag: "N-APF"
+  why: "ἐπλήθυναν ἁμαρτίας: the accusative plural object, sins multiplied, not \"of sin\"."
+- word: "sir.48.17#9"
+  sense: midst
+  why: "εἰς μέσον αὐτῶν: into their midst; \"between\" belongs to ἀνὰ μέσον."
+- word: "sir.48.17#14"
+  helper: "with"
+  why: "ὤρυξεν σιδήρῳ: the dative of the tool, dug with iron."
+- word: "sir.48.18#19"
+  subject: "he/she/it"
+  why: "ἐμεγαλαύχησεν after ἡ χεὶρ αὐτοῦ: a person talked big, not the hand; the open pronoun."
+- word: "sir.48.18#20"
+  helper: "in"
+  why: "ἐμεγαλαύχησεν ὑπερηφανίᾳ αὐτοῦ: the dative of manner, in his arrogance, not to it."
+- word: "sir.48.23#9"
+  subject: "he/she/it"
+  why: "προσέθηκεν ζωὴν βασιλεῖ after ὁ ἥλιος: adding life is a person's act; the open pronoun."
+- word: "sir.48.24#1"
+  helper: "by"
+  why: "πνεύματι μεγάλῳ ἴδεν: the dative of means, by great spirit he saw."
+- word: "sir.48.24#5"
+  after: "[things]"
+  why: "τὰ ἔσχατα: the article and adjective with no noun; \"saw the last\" does not read."
+- verse: "sir.48.22"
+  why: "Ἠσαίας ὁ προφήτης ὁ μέγας καὶ πιστός: the subject moved without its apposition, which then read as the object (\"Esaias commanded the great and faithful prophet\"), a false verse; the apposition moves with the name (rule fault)."
+  literal:
+    - ["For", 2]
+    - ["Hezekias", 3]
+    - ["did", [1, do]]
+    - ["the pleasing", 4, 5]
+    - ["to [the] lord,", 6]
+    - ["and", 7]
+    - ["strengthened", 8]
+    - ["in", 9]
+    - ["ways", 10]
+    - ["of Dauid", 11]
+    - ["his", 14]
+    - ["father,", [12, absorbed], 13]
+    - ["which", 15]
+    - ["Esaias", 17]
+    - ["the great", 18, [20, attributive], 21]
+    - ["and", 22]
+    - ["faithful", 23]
+    - ["prophet", 19]
+    - ["commanded", 16]
+    - ["in", 24]
+    - ["his", 26]
+    - ["sight.", 25]
+
+# Sirach 49
+- word: "sir.49.1#7"
+  helper: "by"
+  why: "ἐσκευασμένον ἔργῳ μυρεψοῦ: the dative of means, dressed by work of perfumer."
+- word: "sir.49.1#17"
+  sense: musical
+  after: "[things]"
+  why: "ὡς μουσικὰ ἐν συμποσίῳ: the neuter plural adjective, music, not musicians; \"as musical in banquet\" does not read without \"[things]\"."
+- word: "sir.49.3#1"
+  sense: steer
+  why: "κατεύθυνεν ... τὴν καρδίαν αὐτοῦ: transitive, with the heart as object."
+- word: "sir.49.3#10"
+  sense: make-strong
+  why: "κατίσχυσεν τὴν εὐσέβειαν: transitive, with godliness as object."
+- word: "sir.49.4#4"
+  helper: ""
+  why: "παρὲξ Δαυεὶδ καὶ Ἑζεκίου καὶ Ἰωσείου: the genitives are all governed by παρέξ, as the indeclinable Δαυείδ; no \"of\"."
+- word: "sir.49.4#6"
+  helper: ""
+  why: "As Ἑζεκίου before it: governed by παρέξ."
+- word: "sir.49.8#11"
+  tag: "N-GPN"
+  sense: cheroubeim
+  why: "ἐπὶ ἅρματος χερουβείμ: the genitive of the chariot, not the subject of ὑπέδειξεν; the rules made the indeclinable name the subject, a false verse."
+- word: "sir.49.12#5"
+  english: "who"
+  why: "οἵ after Ἰησοῦς υἱὸς Ἰωσεδέκ: the plural relative of persons who built, \"who\"; the rules said \"which\"."
+- word: "sir.49.13#2"
+  sense: allot
+  why: "νέμουσιν ... τὸ μνημόσυνον: dealing out a memorial, not grazing a flock."
+- word: "sir.49.13#8"
+  sense: raise
+  why: "τοῦ ἐγείραντος ἡμῖν τείχη: raising fallen walls, not waking."
+- word: "sir.49.13#10"
+  tag: "N-APN"
+  why: "τείχη πεπτωκότα: the object of ἐγείραντος; read as nominative it became the subject of νέμουσιν, a false verse."
+- word: "sir.49.13#11"
+  tag: "V-RAP-APN"
+  why: "πεπτωκότα agrees with τείχη, neuter accusative plural."
+- word: "sir.49.13#13"
+  sense: set-up
+  why: "στήσαντος πύλας καὶ μοχλούς: setting up gates and bars."
+- word: "sir.49.15#13"
+  english: "his/its"
+  why: "τὰ ὀστᾶ αὐτοῦ: the nearest noun is λαοῦ, so the rule said \"its\"; the open form, as the Greek leaves it."
+- word: "sir.49.16#14"
+  tag: "N-NSM"
+  before: "[was]"
+  why: "καὶ ὑπὲρ πᾶν ζῷον ἐν τῇ κτίσει Ἀδάμ: Ἀδάμ is the subject of the verbless clause, not the genitive of κτίσει (\"the creation of Adam\" is false); \"[was]\" because the clause does not read without it."
+
+# Sirach 50
+- word: "sir.50.1#16"
+  english: "his/its"
+  why: "ἐν ἡμέραις αὐτοῦ: the nearest noun is οἶκον, so the rule said \"its\"; the open form."
+- word: "sir.50.2#10"
+  sense: sacred-place
+  why: "περιβόλου ἱεροῦ: the neuter noun τὸ ἱερόν, the sacred place, not the adjective with περιβόλου (masculine)."
+- verse: "sir.50.4"
+  why: "ὁ φροντίζων τοῦ λαοῦ αὐτοῦ ἀπὸ πτώσεως: the rules supplied \"[is]\" before the prepositional phrase, making a clause the Greek does not have; the phrase is the participle's (rule fault: a supplied copula after an articular participle with its genitive)."
+  literal:
+    - ["the [one] taking thought", 1, [2, worry, "φροντίζω"]]
+    - ["of his/its", 5]
+    - ["people", [3, absorbed], 4]
+    - ["from", 6]
+    - ["falling,", [7, falling, "πτῶσις"]]
+    - ["and", 8]
+    - ["having strengthened", [9, strengthen, "ἐνισχύω"]]
+    - ["city", 10]
+    - ["to besiege in.", [11, besiege-in, "ἐμπολιορκέω"]]
+- word: "sir.50.10#3"
+  sense: make-flourish-again
+  why: "ἀναθάλλουσα καρπούς: transitive, with fruits as object."
+- word: "sir.50.12#27"
+  english: "him/it"
+  why: "ἐκύκλωσαν αὐτόν: the nearest noun is Λιβάνῳ, so the rule said \"it\"; the open form."
+- word: "sir.50.13#5"
+  after: "[were]"
+  why: "A verbless clause in narrative after ἐκύκλωσαν; the rule supplied the present \"[are]\"."
+- word: "sir.50.17#5"
+  helper: "in"
+  why: "κοινῇ, the adverbial dative, in common; not \"to common\"."
+- word: "sir.50.18#12"
+  sense: melody
+  why: "ἐγλυκάνθη μέλος: a melody sweetened, of the singing; not a limb."
+- word: "sir.50.21#4"
+  lemma: "προσκύνησις"
+  tag: "N-DSF"
+  why: "ἐν προσκυνήσει: the dative noun after ἐν, not the future of προσκυνέω."
+- word: "sir.50.22#17"
+  sense: do
+  why: "ποιοῦντα μεθ’ ἡμῶν κατὰ τὸ ἔλεος αὐτοῦ: dealing with us, a deed with no thing made."
+- word: "sir.50.28#2"
+  english: "who"
+  why: "μακάριος ὃς: a relative with no antecedent, of a person, \"who\"."
+- word: "sir.50.28#5"
+  sense: behave
+  why: "ἐν τούτοις ἀναστραφήσεται: conducting oneself in these things, not coming back."
+- word: "sir.50.29#4"
+  sense: do
+  why: "ἐὰν αὐτὰ ποιήσῃ: doing these things, deeds."
+- word: "sir.50.29#10"
+  after: "[is]"
+  why: "ὅτι φῶς Κυρίου τὸ ἴχνος αὐτοῦ: a verbless clause, predicate first; it does not read without \"[is]\"."
+
+# Sirach 51
+- word: "sir.51.2#17"
+  sense: slander
+  why: "ἐκ παγίδος διαβολῆς γλώσσης: the slander of a tongue."
+- word: "sir.51.3#26"
+  tag: "V-2AAI-1S"
+  why: "ὧν ἔσχον: the speaker's afflictions, in his prayer (\"redeemed me\"); first singular."
+- word: "sir.51.4#8"
+  helper: "of"
+  why: "ἐκ μέσου πυρός: out of [the] midst of fire."
+- word: "sir.51.5#8"
+  tag: "A-GSF"
+  why: "γλώσσης ἀκαθάρτου: the adjective agrees with γλώσσης, unclean tongue, not \"tongue of unclean\"."
+- word: "sir.51.6#2"
+  sense: slander
+  why: "διαβολὴ γλώσσης ἀδίκου: slander of an unrighteous tongue."
+- word: "sir.51.6#4"
+  tag: "A-GSF"
+  why: "γλώσσης ἀδίκου: the adjective agrees with γλώσσης."
+- verse: "sir.51.6"
+  why: "ᾔνεσεν ἕως θανάτου ἡ ψυχή μου: the subject after a phrase did not move, and \"he/she/it lauded until death my soul\" made the soul the object, a false verse (rule fault: the subject past a ἕως phrase)."
+  literal:
+    - ["To king", 1]
+    - ["slander", [2, slander, "διαβολή"]]
+    - ["of unrighteous", [4, unrighteous, "ἄδικος"]]
+    - ["tongue;", 3]
+    - ["my", 10]
+    - ["soul", [8, absorbed], 9]
+    - ["lauded", [5, laud, "αἰνέω"]]
+    - ["until", 6]
+    - ["death,", 7]
+    - ["and", 11]
+    - ["my", 14]
+    - ["life", [12, absorbed], 13]
+    - ["was", 15]
+    - ["close by", [16, close-by, "σύνεγγυς"]]
+    - ["hades", 17]
+    - ["below;", 18]
+- word: "sir.51.7#15"
+  before: "[there]"
+  why: "καὶ οὐκ ἦν: existential, as οὐκ ἦν ὁ βοηθῶν before it; \"and was not\" does not read."
+- word: "sir.51.9#10"
+  sense: deliverance
+  why: "ὑπὲρ θανάτου ῥύσεως: deliverance from death, the noun of ῥύομαι, not a flowing."
+- word: "sir.51.14#3"
+  tag: "V-IAI-1S"
+  why: "ἠξίουν περὶ αὐτῆς: the speaker's own seeking, between ἐζήτησα and ἐκζητήσω; first singular."
+- word: "sir.51.15#11"
+  english: "her/it"
+  why: "ἐν αὐτῇ: the nearest noun is σταφυλῆς, so the rule said \"it\"; the open form, as in the verses around it."
+- word: "sir.51.15#22"
+  english: "her/it"
+  why: "ἴχνευον αὐτήν: the open form, as ἐκζητήσω αὐτήν in the verse before."
+- word: "sir.51.16#2"
+  sense: little
+  why: "ἔκλινα ὀλίγον: the adverb, a little; not \"few\"."
+- word: "sir.51.16#10"
+  tag: "V-2AAI-1S"
+  why: "εὗρον ἐμαυτῷ: \"to myself\", the speaker; first singular."
+- word: "sir.51.19#9"
+  lemma: "ποίησις"
+  tag: "N-DSF"
+  why: "ἐν ποιήσει: the dative noun after ἐν, not the future of ποιέω."
+- word: "sir.51.19#21"
+  english: "her/its"
+  why: "τὰ ἀγνοήματα αὐτῆς: the open form, as the other pronouns of wisdom in these verses; the rule said \"its\"."
+- word: "sir.51.20#4"
+  sense: steer
+  why: "τὴν ψυχήν μου κατεύθυνα: transitive, with the soul as object."
+- word: "sir.51.20#6"
+  english: "her/it"
+  why: "εἰς αὐτήν: the open form, as the other pronouns of wisdom here."
+- word: "sir.51.20#16"
+  tag: "V-2AAI-1S"
+  why: "εὗρον αὐτήν between the speaker's ἐκτησάμην and ἐγκαταλειφθῶ; first singular."
+- word: "sir.51.20#17"
+  english: "her/it"
+  why: "εὗρον αὐτήν: the open form, as the other pronouns of wisdom here."
+- word: "sir.51.22#11"
+  english: "him/it"
+  why: "αἰνέσω αὐτόν: the nearest noun is μισθόν, so the rule said \"it\"; the open form."
+- word: "sir.51.27#6"
+  sense: little
+  why: "ὀλίγον ἐκοπίασα: the adverb, a little; not \"few\"."
+- word: "sir.51.27#9"
+  tag: "V-2AAI-1S"
+  why: "εὗρον ἐμαυτῷ: \"to myself\", the speaker; first singular."
+
+# Sirach 39-41 (39-41 agent)
+- word: "sir.39.3#1"
+  after: "[things]"
+  why: "ἀπόκρυφα with no noun is substantive, the hidden things of proverbs; \"concealed of proverbs\" does not read."
+- word: "sir.39.3#8"
+  sense: move-about
+  why: "ἀναστραφήσεται ἐν αἰνίγμασι: the passive of ἀναστρέφω with ἐν is to go about in, be engaged in, not to come back."
+- word: "sir.39.4#7"
+  after: "[one]"
+  why: "ἔναντι ἡγουμένου: the participle with no article or noun is a person, \"the one governing\"; \"in front of governing\" does not read."
+- word: "sir.39.4#10"
+  sense: land
+  why: "ἐν γῇ ἀλλοτρίων ἐθνῶν: a land of foreign nations, the genitive narrows γῆ to lands."
+- word: "sir.39.7#2"
+  sense: steer
+  why: "κατευθυνεῖ βουλὴν αὐτοῦ: transitive with an object, to direct counsel, not the intransitive \"go straight\"."
+- word: "sir.39.8#4"
+  tag: "N-GSF"
+  why: "παιδείαν διδασκαλίας αὐτοῦ: the genitive singular, discipline of his teaching, not an accusative plural beside παιδείαν."
+- word: "sir.39.9#14"
+  tag: "N-NSN"
+  why: "οὐκ ἀποστήσεται τὸ μνημόσυνον αὐτοῦ: the memorial is the subject of the middle ἀποστήσεται, which takes no object."
+- word: "sir.39.9#15"
+  english: "his/its"
+  why: "The nearest noun is αἰῶνος, a thing, but the memorial is of the one praised in 39:9a; open form."
+- word: "sir.39.9#18"
+  english: "his/its"
+  why: "ὄνομα αὐτοῦ: the nearest noun is a thing; open form, as for μνημόσυνον αὐτοῦ."
+- word: "sir.39.10#5"
+  tag: "N-NPN"
+  why: "διηγήσονται ἔθνη: the nations are the subject of the plural verb; the object is τὴν σοφίαν αὐτοῦ before it."
+- word: "sir.39.11#5"
+  sense: than
+  why: "ὄνομα καταλείψει ἢ χίλιοι: ἤ compares, a name more than a thousand leave."
+- word: "sir.39.11#10"
+  sense: enable
+  why: "ἐμποιεῖ αὐτῷ with a dative and no object: it makes for him, provides, not \"lay claim to\"."
+- word: "sir.39.16#5"
+  after: "[are]"
+  why: "πάντα ὅτι καλὰ σφόδρα: the ὅτι clause is verbless; \"all that good exceedingly\" does not read."
+- word: "sir.39.17#9"
+  tag: "A-NPN"
+  why: "πάντα γὰρ ... ζητηθήσεται: πάντα is the subject of the passive, a neuter plural with a singular verb."
+- word: "sir.39.17#21"
+  tag: "N-NSN"
+  why: "ἔστη ὡς θιμωνιὰ ὕδωρ: the water stood as a heap; ὕδωρ is the subject of the intransitive ἔστη, past the comparison."
+- word: "sir.39.18#2"
+  after: "[is]"
+  why: "ἐν προστάγματι αὐτοῦ πᾶσα ἡ εὐδοκία: verbless; \"In his ordinance all the goodwill\" does not read as a clause."
+- word: "sir.39.19#3"
+  after: "[are]"
+  why: "ἔργα πάσης σαρκὸς ἐνώπιον αὐτοῦ: verbless; the works are before him."
+- word: "sir.39.21#9"
+  tag: "A-NPN"
+  why: "πάντα γὰρ ... ἔκτισται: πάντα is the subject of the passive, a neuter plural with a singular verb."
+- word: "sir.39.23#4"
+  tag: "N-NPN"
+  why: "ὀργὴν αὐτοῦ ἔθνη κληρονομήσει: the nations inherit his wrath; ἔθνη is the subject, a neuter plural with a singular verb."
+- word: "sir.39.24#6"
+  before: "[are]"
+  why: "αἱ ὁδοὶ αὐτοῦ τοῖς ὁσίοις εὐθεῖαι: verbless with the dative between subject and predicate."
+- word: "sir.39.26#15"
+  lemma: "πυρός"
+  tag: "N-NSM"
+  why: "πυρὸς with its oxytone accent in a list of nominatives (σεμίδαλις, πυρὸς καὶ μέλι) is the noun wheat, not the genitive of πῦρ."
+- word: "sir.39.27#10"
+  sense: veer
+  subject: "they"
+  why: "ταῦτα πάντα ... τραπήσεται εἰς κακά: the neuter plural ταῦτα πάντα is the subject, turned to bad; the passive of τρέπω with εἰς is to turn, not to be routed."
+- word: "sir.39.28#3"
+  tag: "R-NPN"
+  why: "πνεύματα ἃ εἰς ἐκδίκησιν ἔκτισται: the relative is the subject of the passive, spirits which have been created."
+- word: "sir.39.29#8"
+  tag: "A-NPN"
+  why: "πάντα ταῦτα εἰς ἐκδίκησιν ἔκτισται: πάντα ταῦτα is the subject of the passive."
+- word: "sir.39.30#6"
+  lemma: "ἔχις"
+  tag: "N-NPM"
+  why: "ἔχεις in a list of creatures (ὀδόντες καὶ σκορπίοι καὶ ἔχεις) is the plural of ἔχις \"viper\", not ἔχω."
+- word: "sir.39.32#11"
+  sense: let-stay
+  why: "ἐν γραφῇ ἀφῆκα: I left it in writing, not forgave."
+- word: "sir.39.33#5"
+  before: "[are]"
+  why: "τὰ ἔργα Κυρίου πάντα ἀγαθά: verbless; the predicate ἀγαθά after the subject."
+- word: "sir.39.34#8"
+  tag: "A-NPN"
+  why: "πάντα γὰρ ... εὐδοκιμηθήσεται: πάντα is the subject of the passive."
+- word: "sir.40.3#2"
+  before: "[one]"
+  why: "ἀπὸ καθημένου: the anarthrous participle is a person, from one sitting; \"from being seated\" reads as a gerund."
+- word: "sir.40.3#9"
+  before: "[one]"
+  why: "ἕως τεταπεινωμένου: a person, as καθημένου before it."
+- word: "sir.40.4#2"
+  before: "[one]"
+  why: "ἀπὸ φοροῦντος: a person, as in 40:3."
+- word: "sir.40.4#8"
+  before: "[one]"
+  why: "ἕως περιβαλλομένου: a person, as in 40:3."
+- word: "sir.40.5#25"
+  english: "his/its"
+  why: "γνῶσιν αὐτοῦ: the nearest noun is ὕπνος, a thing, but knowing is a person's; open form."
+- word: "sir.40.7#9"
+  sense: "no"
+  why: "εἰς οὐδένα φόβον: οὐδένα agrees with φόβον, no fear, not \"no one\"."
+- word: "sir.40.11#7"
+  subject: ""
+  why: "πάντα ὅσα ... ἀναστρέφει: ὅσα is the subject of its verb, a neuter plural with a singular verb."
+- word: "sir.40.15#1"
+  tag: "A-NPN"
+  why: "ἔκγονα ἀσεβῶν οὐ πληθυνεῖ κλάδους: the offspring are the subject, a neuter plural with a singular verb; κλάδους is the object."
+- word: "sir.40.11#13"
+  subject: ""
+  why: "ἀνακάμπτει shares the subject ὅσα with ἀναστρέφει."
+- word: "sir.40.16#11"
+  subject: ""
+  why: "ἄχει, now nominative, is the subject of the passive; no pronoun."
+- word: "sir.40.16#1"
+  tag: "N-NSN"
+  why: "ἄχει ... ἐκτιλήσεται: the reed-grass is the subject of the passive, not a dative."
+- word: "sir.40.19#12"
+  tag: "V-PPI-3S"
+  subject: ""
+  why: "γυνὴ ἄμωμος λογίζεται: the passive, is reckoned, with the woman as subject."
+- word: "sir.40.20#3"
+  sense: music
+  why: "οἶνος καὶ μουσικά: the neuter plural is music, things of the Muses, not musicians."
+- word: "sir.40.20#4"
+  subject: ""
+  why: "οἶνος καὶ μουσικὰ εὐφραίνουσιν: the two nominatives before the verb are its subject; no second \"they\"."
+- word: "sir.40.21#3"
+  tag: "N-NSN"
+  why: "αὐλὸς καὶ ψαλτήριον ἡδύνουσιν μέλη: both are the subject; μέλη is the object."
+- word: "sir.40.21#4"
+  subject: ""
+  why: "αὐλὸς καὶ ψαλτήριον: the subject stands before the verb; no second \"they\"."
+- word: "sir.40.24#1"
+  tag: "N-NPM"
+  why: "ἀδελφοὶ καὶ βοήθεια: a nominative in a verbless list, not a vocative."
+- word: "sir.40.24#11"
+  subject: ""
+  why: "ἐλεημοσύνη ῥύσεται: the subject stands before the verb."
+- word: "sir.40.25#1"
+  tag: "N-NSN"
+  why: "χρυσίον καὶ ἀργύριον ἐπιστήσουσιν πόδα: gold and silver are the subject of the plural verb; πόδα the object."
+- word: "sir.40.25#4"
+  subject: ""
+  why: "χρυσίον καὶ ἀργύριον: the subject stands before the verb."
+- word: "sir.40.25#10"
+  subject: ""
+  why: "γυνὴ εὐδοκιμεῖται: the subject stands before the verb."
+- word: "sir.40.29#26"
+  subject: ""
+  why: "ἀνὴρ δὲ ἐπιστήμων καὶ πεπαιδευμένος φυλάξεται: the subject stands before the verb; no second \"he\"."
+- word: "sir.41.1#3"
+  sense: how
+  why: "Ὦ θάνατε, ὡς πικρόν: exclamatory ὡς, how bitter."
+- word: "sir.41.1#4"
+  tag: "A-NSN"
+  why: "πικρόν ... τὸ μνημόσυνόν ἐστιν: the predicate of the neuter subject, nominative."
+- word: "sir.41.2#3"
+  tag: "A-NSN"
+  why: "καλόν σου τὸ κρίμα ἐστίν: the predicate of the neuter subject, nominative."
+- word: "sir.41.2#12"
+  helper: "in"
+  why: "ἐλασσουμένῳ ἰσχύι: a dative of respect, lessened in strength, not by it."
+- word: "sir.41.7#4"
+  tag: "N-NPN"
+  why: "πατρὶ ἀσεβεῖ μέμψεται τέκνα: the children blame the father; τέκνα is the subject, πατρί the dative object."
+- word: "sir.41.10#7"
+  subject: ""
+  why: "πάντα ὅσα ... ἀπελεύσεται: ὅσα is the subject of its verb."
+- word: "sir.41.11#6"
+  tag: "N-NSN"
+  why: "ὄνομα δὲ ἁμαρτωλῶν οὐκ ἀγαθὸν ἐξαλειφθήσεται: the name is the subject of the passive."
+- word: "sir.41.11#11"
+  subject: ""
+  why: "The subject ὄνομα stands before the verb; no pronoun."
+- word: "sir.41.12#7"
+  subject: ""
+  why: "αὐτὸ γάρ σοι διαμενεῖ: αὐτό is the subject; no second pronoun."
+- word: "sir.41.12#8"
+  sense: than
+  why: "διαμενεῖ ἢ χίλιοι ... θησαυροί: ἤ compares, it remains more than a thousand treasures."
+- word: "sir.41.13#7"
+  tag: "N-NSN"
+  why: "ἀγαθὸν ὄνομα ... διαμενεῖ: the name is the subject."
+- word: "sir.41.13#10"
+  subject: ""
+  why: "The subject ἀγαθὸν ὄνομα stands before the verb."
+- word: "sir.41.14#8"
+  english: "hidden"
+  why: "σοφία δὲ κεκρυμμένη: the perfect passive participle, wisdom hidden; the sense's active voice gave \"having hidden\" (a feminine perfect passive participle of κρύπτω is rendered active by rule)."
+- word: "sir.41.17#10"
+  after: "[one]"
+  why: "ἀπὸ ἡγουμένου καὶ δυνάστου: the participle is a person beside δυνάστου, the one governing."
+- word: "sir.41.19#4"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "ἀπὸ τόπου οὗ παροικεῖς: after τόπου, οὗ is the adverb, the place where you sojourn."
+- word: "sir.41.20#3"
+  after: "[ones]"
+  why: "ἀπὸ ἀσπαζομένων: the plural participle is persons, those greeting."
+- word: "sir.41.20#9"
+  helper: ""
+  why: "γυναικὸς ἑταίρας: ἑταίρας is in apposition to γυναικός, a courtesan woman, not her genitive."
+- word: "sir.41.22#4"
+  english: "his/its"
+  why: "παιδίσκης αὐτοῦ: the maidservant is a person's; the nearest noun is a thing; open form."
+- word: "sir.41.22#7"
+  sense: stand-over
+  why: "μὴ ἐπιστῇς ἐπὶ τὴν κοίτην αὐτῆς: the second aorist is intransitive, to stand over, not to set over."
+- word: "sir.41.22#13"
+  tag: "N-GPM"
+  why: "ἀπὸ φίλων: the plural noun, friends."
+- verse: "sir.48.17"
+  why: "εἰς μέσον αὐτῶν τὸν Γώγ: the genitive pronoun of μέσον was moved before the next noun as its possessive (\"into midst their Gog\"), making Gog theirs; it is the midst's (rule fault: a genitive pronoun after μέσον)."
+  literal:
+    - ["Hezekias", 1]
+    - ["secured", [2, secure, "ὀχυρόω"]]
+    - ["his", 5]
+    - ["city,", [3, absorbed], 4]
+    - ["and", 6]
+    - ["brought in", 7]
+    - ["into", 8]
+    - ["their", 10]
+    - ["midst", [9, midst]]
+    - ["Gog;", [11, absorbed], 12]
+    - ["he/she/it dug", 13]
+    - ["with iron", [14, iron, "σίδηρος"]]
+    - ["flinty,", [15, flinty, "ἀκρότομος"]]
+    - ["and", 16]
+    - ["built", 17]
+    - ["fountains", [18, fountain, "κρήνη"]]
+    - ["into", 19]
+    - ["waters.", 20]
+- verse: "sir.51.9"
+  why: "ὑπὲρ θανάτου ῥύσεως: the genitive θανάτου stands before the noun it depends on, ῥύσεως, which ὑπέρ governs; in Greek order it read \"on behalf of death of deliverance\", the deliverance's death. The genitive follows its noun (rule fault: a genitive before its noun after a preposition other than ἐν, εἰς, πρός, σύν)."
+  literal:
+    - ["And", 1]
+    - ["I exalted", [2, exalt, "ἀνυψόω"]]
+    - ["upon", 3]
+    - ["earth", 4]
+    - ["my", 6]
+    - ["pleading,", [5, pleading, "ἱκετεία"]]
+    - ["and", 7]
+    - ["on behalf of", [8, on-behalf-of]]
+    - ["deliverance", [10, deliverance, "ῥύσις"]]
+    - ["of death", 9]
+    - ["I begged;", 11]
+- verse: "sir.51.13"
+  why: "πρὶν ἢ πλανηθῆναί με: πρίν ἤ with the infinitive is a gerund, \"before my wandering\", as the rules do elsewhere; the comparative νεώτερος before it made ἤ \"than\" and the gerund rule did not fire (rule fault)."
+  literal:
+    - ["Further", 1]
+    - ["being", 2]
+    - ["younger", 3]
+    - ["before", 4, [5, prin-phrase]]
+    - ["my", 7]
+    - ["wandering,", [6, wander, "πλανάω"]]
+    - ["I sought", [8, seek, "ζητέω"]]
+    - ["wisdom", 9]
+    - ["visibly", [10, visibly, "προφανῶς"]]
+    - ["in", 11]
+    - ["my", 13]
+    - ["prayer;", 12]
+# Sirach 38
+- word: "sir.38.1#6"
+  helper: "with"
+  why: "τιμαῖς αὐτοῦ: the dative of means, honor him with his honors."
+- word: "sir.38.5#11"
+  english: "his/its"
+  why: "τὴν ἰσχὺν αὐτοῦ: the strength is the lord's or the tree's, not the water's: the open form."
+- word: "sir.38.6#9"
+  after: "[things]"
+  why: "ἐν τοῖς θαυμασίοις αὐτοῦ: the article and adjective with no noun, \"marvelous [things]\"."
+- word: "sir.38.8#11"
+  english: "his/its"
+  why: "ἔργα αὐτοῦ: the perfumer's or the lord's works, not the mixture's: the open form."
+- word: "sir.38.8#15"
+  english: "him/it"
+  why: "εἰρήνη παρ’ αὐτοῦ: from the one named before, not the mixture: the open form."
+- word: "sir.38.9#6"
+  sense: look-aside
+  why: "μὴ παράβλεπε with no object: do not look aside in sickness."
+- word: "sir.38.12#7"
+  english: "him/it"
+  why: "καὶ γὰρ αὐτὸν ἔκτισεν Κύριος: αὐτόν is the physician (ἰατρῷ), not τόπον: the open form."
+- word: "sir.38.12#13"
+  helper: "from"
+  why: "μὴ ἀποστήτω σου: ἀφίστημι with the genitive of separation, \"withdraw from you\"."
+- word: "sir.38.13#4"
+  sense: also
+  why: "ὅτε καὶ ἐν χερσὶν αὐτῶν εὐοδία: καί is adverbial, \"also\"."
+- word: "sir.38.13#8"
+  before: "[is]"
+  why: "ἐν χερσὶν αὐτῶν εὐοδία: a verbless clause."
+- word: "sir.38.14#4"
+  helper: ""
+  why: "Κυρίου δεηθήσονται: δέομαι takes the genitive of the one begged, \"beg [the] lord\"."
+- word: "sir.38.14#12"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν ἐμβιώσεως: the preposition χάριν before its genitive, \"for sake of\", not the noun \"grace\"."
+- word: "sir.38.16#11"
+  helper: ""
+  why: "ἔναρξαι θρήνου: ἐνάρχομαι takes the genitive of what is begun, \"commence dirge\"."
+- word: "sir.38.16#16"
+  english: "his/its"
+  why: "κατὰ τὴν κρίσιν αὐτοῦ: the dead one's, not the dirge's: the open form."
+- word: "sir.38.16#26"
+  english: "his/its"
+  why: "τὴν ταφὴν αὐτοῦ: the dead one's burial: the open form."
+- word: "sir.38.17#12"
+  lemma: "ἀξία"
+  tag: "N-ASF"
+  why: "κατὰ τὴν ἀξίαν αὐτοῦ: the noun ἀξία \"merit\", not the adjective ἄξιος."
+- word: "sir.38.17#13"
+  english: "his/its"
+  why: "τὴν ἀξίαν αὐτοῦ: the dead one's merit, not the mourning's: the open form."
+- word: "sir.38.17#18"
+  lemma: "χάριν"
+  tag: "PREP"
+  why: "χάριν διαβολῆς: the preposition χάριν before its genitive, \"for sake of\", not the noun \"grace\"."
+- word: "sir.38.17#19"
+  sense: slander
+  why: "χάριν διαβολῆς: the mourning kept for the sake of what people say, \"slander\", not \"obstruction\"."
+- word: "sir.38.19#3"
+  sense: go-alongside
+  why: "ἐν ἀπαγωγῇ παραβαίνει καὶ λύπη: sorrow goes alongside, not \"transgresses\"."
+- word: "sir.38.19#9"
+  before: "[is]"
+  why: "καὶ βίος πτωχοῦ κατὰ καρδίας: a verbless clause."
+- word: "sir.38.22#6"
+  before: "[is]"
+  why: "τὸ κρίμα αὐτοῦ οὕτω: a verbless ὅτι clause, \"his/its decision [is] so\"."
+- word: "sir.38.22#8"
+  sense: also
+  why: "ὡς καὶ τὸ σόν: καί is adverbial, \"as also yours\"."
+- word: "sir.38.24#3"
+  before: "[is]"
+  why: "Σοφία γραμματέως ἐν εὐκαιρίᾳ σχολῆς: a verbless clause."
+- word: "sir.38.24#9"
+  helper: "in"
+  why: "ὁ ἐλασσούμενος πράξει αὐτοῦ: the dative of respect, lessened in his business."
+- word: "sir.38.25#22"
+  before: "[is]"
+  why: "καὶ ἡ διήγησις αὐτῶν ἐν υἱοῖς ταύρων: a verbless clause."
+- word: "sir.38.26#10"
+  before: "[is]"
+  why: "καὶ ἡ ἀγρυπνία αὐτοῦ εἰς χορτάσματα δαμάλεων: a verbless clause."
+- word: "sir.38.27#10"
+  sense: carry-on
+  subject: ""
+  why: "ὅστις νύκτωρ ὡς ἡμέρᾳ διάγει: the relative is the subject, and διάγει is intransitive, \"carries on\", not \"leads across\"."
+- word: "sir.38.27#19"
+  before: "[is]"
+  why: "καὶ ἡ ὑπομονὴ αὐτοῦ ἀλλοιῶσαι ποικιλίαν: a verbless clause."
+- word: "sir.38.27#24"
+  sense: for
+  why: "εἰς ὁμοιῶσαι ζωγραφίαν: εἰς before the infinitive gives a purpose, \"for\"."
+- word: "sir.38.27#31"
+  before: "[is]"
+  why: "καὶ ἡ ἀγρυπνία αὐτοῦ τελέσαι ἔργον: a verbless clause."
+- word: "sir.38.28#8"
+  helper: ""
+  why: "καταμανθάνων ἀργῷ σιδήρῳ: the dative is the thing observed, no \"to\"."
+- word: "sir.38.28#12"
+  sense: congeal
+  why: "ἀτμὶς πυρὸς πήξει σάρκας αὐτοῦ: the heat stiffens the flesh, \"congeal\", not \"pitch\" (a tent)."
+- word: "sir.38.28#25"
+  english: "his/its"
+  why: "τὸ οὖς αὐτοῦ: the smith's ear, not the hammer's: the open form."
+- word: "sir.38.28#29"
+  after: "[are]"
+  why: "καὶ κατέναντι ὁμοιώματος σκεύους οἱ ὀφθαλμοὶ αὐτοῦ: a verbless clause."
+- word: "sir.38.28#42"
+  english: "his/its"
+  why: "ἡ ἀγρυπνία αὐτοῦ: the smith's, as αὐτοῦ before it: the open form."
+- word: "sir.38.28#43"
+  before: "[is]"
+  why: "καὶ ἡ ἀγρυπνία αὐτοῦ κοσμῆσαι ἐπὶ συντελείας: a verbless clause."
+- word: "sir.38.29#22"
+  english: "his/its"
+  why: "ἐπὶ τὸ ἔργον αὐτοῦ: the potter's work: the open form."
+- word: "sir.38.29#24"
+  after: "[is]"
+  why: "καὶ ἐναρίθμιος πᾶσα ἡ ἐργασία αὐτοῦ: a verbless clause, the predicate first."
+- word: "sir.38.29#28"
+  english: "his/its"
+  why: "ἡ ἐργασία αὐτοῦ: the potter's labor: the open form."
+- word: "sir.38.30#11"
+  english: "his/its"
+  why: "κάμψει ἰσχὺν αὐτοῦ: the potter's strength: the open form."
+- word: "sir.38.30#20"
+  english: "his/its"
+  why: "ἡ ἀγρυπνία αὐτοῦ: the potter's: the open form."
+- word: "sir.38.30#21"
+  before: "[is]"
+  why: "καὶ ἡ ἀγρυπνία αὐτοῦ καθαρίσαι κάμινον: a verbless clause."
+- word: "sir.38.31#13"
+  sense: act-wise
+  why: "ἕκαστος ἐν τῷ ἔργῳ αὐτοῦ σοφίζεται: the middle with no object, each shows himself skilled in his craft."
+- word: "sir.38.34#9"
+  before: "[is]"
+  why: "καὶ ἡ δέησις αὐτῶν ἐν ἐργασίᾳ τέχνης: a verbless clause."
+- word: "sir.38.34#19"
+  helper: ""
+  why: "τοῦ ἐπιδόντος ... καὶ διανοουμένου: a second participle under the one article after πλήν, \"and thinking through\", no \"of\"."
+- verse: "sir.39.6"
+  why: "Κύριος ὁ μέγας: the article of the attributive μέγας is the phrase's, so no \"[the]\" is supplied; the rules gave \"the great [the] lord\" (rule fault: anarthrous κύριος with an articular adjective after it). ἀνομβρήσει ... αὐτός: the nominative αὐτός after its verb is emphatic, \"himself\" (rule fault: it was rendered \"he\" twice); πνεύματι after a passive of filling is \"with\"."
+  literal:
+    - ["If", [1, if]]
+    - ["the great", [3, attributive], 4]
+    - ["lord", 2]
+    - ["want,", 5]
+    - ["with spirit", 6]
+    - ["of intelligence", 7]
+    - ["he/she/it will be filled full;", [8, fill-full, "ἐμπίπλημι"]]
+    - ["he will rain forth", [9, rain-forth, "ἀνομβρέω"]]
+    - ["utterances", 10]
+    - ["of wisdom", 11]
+    - ["himself,", [12, intensive]]
+    - ["and", 13]
+    - ["in", 14]
+    - ["prayer", 15]
+    - ["he/she/it will acknowledge", 16]
+    - ["[the]"]
+    - ["lord;", 17]
+- verse: "sir.41.3"
+  why: "μὴ εὐλαβοῦ κρίμα θανάτου: \"be wary decision\" does not read without \"[of]\"; μνήσθητι προτέρων σου καὶ ἐσχάτων: σου goes with both substantive adjectives, \"your former [ones] and last\", not \"former of you and of last\" (rule fault: a genitive pronoun after a substantive adjective with no article)."
+  literal:
+    - ["Do not be wary", 1, [2, be-wary, "εὐλαβέομαι"]]
+    - ["[of]"]
+    - ["decision", 3]
+    - ["of death,", 4]
+    - ["remember", 5]
+    - ["your", 7]
+    - ["former", [6, former, "πρότερος"]]
+    - ["[ones]"]
+    - ["and", 8]
+    - ["last;", 9]
+- verse: "sir.41.5"
+  why: "τέκνα βδελυκτὰ γίνεται τέκνα ἁμαρτωλῶν: the children of sinners are the subject and τέκνα βδελυκτά the predicate; the rules made the predicate the subject, a false statement (rule fault: a predicate noun phrase before γίνεται with the subject after it)."
+  literal:
+    - ["Children", 4]
+    - ["of sinners", [5, sinner]]
+    - ["come to be", 3]
+    - ["abominable", [2, abominable, "βδελυκτός"]]
+    - ["children,", 1]
+    - ["and", 6]
+    - ["turning about with", [7, turn-about-with, "συναναστρέφω"]]
+    - ["alien residences", [8, alien-residence, "παροικία"]]
+    - ["of ungodly;", 9]
+- verse: "sir.41.16"
+  why: "οὐ γάρ ἐστιν πᾶσαν αἰσχύνην διαφυλάξαι καλόν: the infinitive phrase is the subject and καλόν the predicate, \"to preserve every ignominy is not good\"; the rules gave \"he/she/it is not any ignominy to preserve good\". In καὶ οὐ πάντα πᾶσιν ... εὐδοκιμεῖται the neuter plural πάντα is the subject (rule fault: an infinitive subject of ἐστιν with a predicate adjective after it)."
+  literal:
+    - ["Consequently", 1]
+    - ["be abashed", [2, be-abashed, "ἐντρέπω"]]
+    - ["upon", 3]
+    - ["my", 6]
+    - ["utterance;", [4, absorbed], 5]
+    - ["for", 8]
+    - ["to preserve", 12]
+    - ["every", [10, every]]
+    - ["ignominy", [11, ignominy, "αἰσχύνη"]]
+    - ["is not", 7, 9]
+    - ["good,", 13]
+    - ["and", 14]
+    - ["not", 15]
+    - ["all", 16]
+    - ["to all", 17]
+    - ["in", 18]
+    - ["faith", 19]
+    - ["is approved.", [20, be-approved, "εὐδοκιμέω"]]

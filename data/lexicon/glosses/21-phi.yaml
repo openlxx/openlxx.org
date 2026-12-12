@@ -448,6 +448,13 @@
       gloss: ["showing", "showings"]
       why: "(LXX sense.) Of the sky before rain, visible showings, appearances in the heavens: Κύριος ἐποίησεν φαντασίας, καὶ ὑετὸν χειμερινὸν δώσει αὐτοῖς (Zechariah 10:1). \"Pomps\" would put a human display into a weather verse; \"showing\" renders the root φαίνω \"show\" and is free in the concordance. Chosen by word override. Put to the owner and confirmed (2026-12-07, #86, O56)."
 
+- lemma: "φαντασιοκοπέω"
+  senses:
+    - sense: show-off
+      verb: ["show off", "showed off", "shown off"]
+      gloss: ["show off", "showed off", "shown off", "shows off", "showing off"]
+      why: "(LXX, supplied.) From φαντασία \"pomp\", display put on: to make a display of oneself, play a part for effect: μὴ ἴσθι ὡς λέων ἐν τῷ οἴκῳ σου, καὶ φαντασιοκοπῶν ἐν τοῖς οἰκέταις σου (Sirach 4:30), beside the lion in the house. \"Show off\" keeps the display in it, apart from φαντασία's own \"pomp\" and \"showing\"."
+
 - lemma: "φάντασμα"
   senses:
     - sense: specter
@@ -1059,6 +1066,12 @@
     - sense: tone
       gloss: ["tone", "tones"]
       why: "A sound, a musical tone, a voice (φθέγγομαι): εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν (Psalm 18:5, quoted in Romans 10:18); 1 Corinthians 14:7 διαστολὴν τοῖς φθόγγοις. \"Tone\" because ἦχος has \"sound\", φωνή \"voice\" and ῥῆμα \"utterance\"."
+
+- lemma: "φθονερός"
+  senses:
+    - sense: envious
+      gloss: ["envious"]
+      why: "(LXX, supplied.) Full of φθόνος \"envy\": ὀφθαλμὸς πονηρὸς φθονερὸς ἐπ’ ἄρτῳ (Sirach 14:10), an evil eye envious over bread. \"Envious\", as in φθονέω \"be envious\"."
 
 - lemma: "φθονέω"
   senses:
@@ -2271,6 +2284,13 @@
       verb: ["guide by light", "guided by light", "guided by light"]
       gloss: ["guide by light", "guided by light", "guides by light", "guiding by light"]
       why: "(LXX, supplied.) To lead by light, light the way (φῶς + ἄγω): τοὺς ἰσαστέρους ἑπτὰ παῖδας φωταγωγήσασα πρὸς τὴν εὐσέβειαν (4 Maccabees 17:5)."
+
+- lemma: "φωτεινός"
+  senses:
+    - sense: luminous
+      comparative: "more luminous"
+      gloss: ["luminous", "more luminous"]
+      why: "Full of light, bright (from φῶς \"light\"): τί φωτεινότερον ἡλίου; (Sirach 17:31), what is brighter than the sun; Matthew 6:22 τὸ σῶμα φωτεινόν. \"Luminous\" for the adjective of light; no other lemma uses it. (LXX form supplied.)"
 
 - lemma: "φωτίζω"
   senses:

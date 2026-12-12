@@ -117,6 +117,12 @@
       gloss: ["obtain by lot", "obtained by lot", "obtains by lot", "obtaining by lot"]
       why: "To obtain by lot, have as one's portion; with the genitive or an infinitive, to be chosen to do: Σαοὺλ ἔλαχεν τοῦ βασιλεύειν (1 Kingdoms 14:47); Luke 1:9 ἔλαχε τοῦ θυμιᾶσαι; John 19:24; Acts 1:17. \"Obtain by lot\" keeps it apart from κληρόω \"choose by lot\" and κατακληρόω \"take by lot\"."
 
+- lemma: "λαγών"
+  senses:
+    - sense: flank
+      gloss: ["flank", "flanks"]
+      why: "(LXX, supplied.) The flank, the soft side below the ribs: παρανέκλινας τὰς λαγόνας σου γυναιξίν (Sirach 47:19). Shares \"flank\" with κενεών and πλάγιος (lemmas may share a gloss); they do not meet in one verse."
+
 - lemma: "Λαδαβάρ"
   senses:
     - sense: name
@@ -407,6 +413,13 @@
     - sense: people
       gloss: ["people", "peoples"]
       why: "A people."
+
+- lemma: "λαπιστής"
+  senses:
+    - sense: braggart
+      person: true
+      gloss: ["braggart", "braggarts"]
+      why: "(LXX, supplied.) A boaster, a swaggerer: ὁ δὲ λαπιστὴς καὶ ἄφρων ὑπερβήσεται καιρόν (Sirach 20:7), set against the wise who keeps silent until the season."
 
 - lemma: "λάπτω"
   senses:
@@ -850,6 +863,12 @@
       gloss: ["white"]
       why: "White (Genesis 30:35, 37; 31:8; 49:12; Matthew 5:36; 17:2; Revelation 1:14)."
 
+- lemma: "λευκότης"
+  senses:
+    - sense: whiteness
+      gloss: ["whiteness"]
+      why: "(LXX, supplied.) Whiteness (λευκός \"white\"): κάλλος λευκότητος αὐτῆς, of the snow (Sirach 43:18). \"Whiteness\"."
+
 - lemma: "λεύκωμα"
   senses:
     - sense: white-film
@@ -1047,6 +1066,19 @@
     - sense: stoneworking
       gloss: ["stoneworking"]
       why: "(LXX, supplied.) Of the stone-worker's craft (λίθος + ἔργον): ἔργον λιθουργικῆς τέχνης \"work of stoneworking craft\" (Exodus 28:11; 31:5; 35:33). Use this English in every tabernacle chapter."
+
+- lemma: "λιθουργός"
+  senses:
+    - sense: stoneworker
+      person: true
+      gloss: ["stoneworker", "stoneworkers"]
+      why: "(LXX, supplied.) One who works stone (λίθος + ἔργον; λιθουργέω \"dress\" stone, λιθουργικός \"stoneworking\"): ἔργων λιθουργοῦ (Sirach 45:11), the setting of the high priest's stones."
+
+- lemma: "λιθώδης"
+  senses:
+    - sense: stone-strewn
+      gloss: ["stone-strewn"]
+      why: "(LXX, supplied.) Full of stones, stony ground (λίθος + -ώδης \"full of\"): μὴ προσκόψῃς ἐν λιθώδεσιν (Sirach 35:20), the neuter plural as places. \"Stone-strewn\" keeps it apart from λίθινος \"stony\" and πέτρινος \"rocky\"."
 
 - lemma: "λικμάω"
   senses:
@@ -1512,6 +1544,12 @@
       verb: ["be advantageous", "was advantageous", "been advantageous"]
       gloss: ["be advantageous", "is advantageous", "was advantageous", "been advantageous", "being advantageous"]
       why: "To pay for the outlay (λύω + τέλος), to be worth it, advantageous; impersonal, with the dative of the person and an infinitive: διὸ λυσιτελεῖ μοι ἀποθανεῖν μᾶλλον ἢ ζῆν (Tobit ℵ 3:6), \"therefore it is advantageous to me to die rather than to live\"; Luke 17:2 λυσιτελεῖ αὐτῷ. \"Be advantageous\" because συμφέρω has \"profit\" and ὠφελέω \"avail\". (LXX form supplied.)"
+
+- lemma: "λυσιτελής"
+  senses:
+    - sense: profitable
+      gloss: ["profitable"]
+      why: "(LXX, supplied.) Paying for itself, worth it: λυσιτελὴς μᾶλλον ὁ ᾅδης αὐτῆς (Sirach 28:21). Shares \"profitable\" with ἐπικερδής."
 
 - lemma: "λύτρον"
   senses:

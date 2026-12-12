@@ -2333,6 +2333,13 @@
       gloss: ["cheerfulness"]
       why: "(LXX, supplied.) Cheerfulness, gladness (ἱλαρός \"cheerful\", 2 Corinthians 9:7; ἱλαρότητι, Romans 12:8): ἔλαβεν δὲ παρὰ θεοῦ ἱλαρότητα (Proverbs 18:22)."
 
+- lemma: "ἱλαρόω"
+  senses:
+    - sense: make-cheerful
+      verb: ["make cheerful", "made cheerful", "made cheerful"]
+      gloss: ["make cheerful", "made cheerful", "makes cheerful", "making cheerful"]
+      why: "(LXX, supplied.) To make cheerful (ἱλαρός \"cheerful\"): δρόσος ἀπαντῶσα ἀπὸ καύσωνος ἱλαρώσει (Sirach 43:22). The same meaning as ἱλαρύνω, so the same \"make cheerful\"."
+
 - lemma: "ἱλαρύνω"
   senses:
     - sense: make-cheerful
@@ -2421,6 +2428,12 @@
       person: true
       gloss: ["Imana"]
       why: "Greek Ἰμανά (1 Chronicles 7:35), transliterated by the #182 scheme: Imana."
+
+- lemma: "ἱμάντωσις"
+  senses:
+    - sense: bonding
+      gloss: ["bonding"]
+      why: "(LXX, supplied.) A binding with straps (from ἱμάς \"strap\"), here of timber bound into a building: ἱμάντωσις ξυλίνη ἐνδεδεμένη εἰς οἰκοδομήν (Sirach 22:16). \"Bonding\" for the tie that holds the walls."
 
 - lemma: "Ἰμαρή"
   senses:
@@ -2733,6 +2746,14 @@
       gloss: ["Iourei"]
       why: "Greek Ἰουρεί (1 Chronicles 5:14), transliterated by the #182 scheme: Iourei."
 
+- lemma: "ἰόω"
+  senses:
+    - sense: rust
+      voice: active
+      intransitive: true
+      gloss: ["rust", "rusted", "rusts", "rusting"]
+      why: "(LXX, supplied.) To be covered with rust, the verb of ἰός in its sense rust: ὡς γὰρ ὁ χαλκὸς ἰοῦται (Sirach 12:10), the enemy's wickedness likened to bronze that corrodes. The passive is rendered active, \"rusts\"."
+
 - lemma: "ἱππάζομαι"
   senses:
     - sense: ride-horseback
@@ -2945,6 +2966,13 @@
       person: true
       gloss: ["Iseriel"]
       why: "Greek Ἰσεριήλ (1 Chronicles 25:14), transliterated by the #182 scheme: Iseriel."
+
+- lemma: "ἰσηγορέομαι"
+  senses:
+    - sense: speak-as-equal
+      verb: ["speak as equal", "spoke as equal", "spoken as equal"]
+      gloss: ["speak as equal", "spoke as equal", "speaks as equal", "speaking as equal"]
+      why: "(LXX, supplied.) ἴσος \"equal\" + ἀγορεύω \"speak\": to speak on equal footing: μὴ ἔπεχε ἰσηγορεῖσθαι μετ’ αὐτοῦ (Sirach 13:11), do not presume to speak as an equal with the powerful man. \"Speak as equal\"."
 
 - lemma: "Ἰσμαήλ"
   senses:
@@ -3302,6 +3330,13 @@
     - sense: fish
       gloss: ["fish"]
       why: "Fish (Genesis 1:26, 28; Matthew 7:10)."
+
+- lemma: "ἰχνευτής"
+  senses:
+    - sense: tracker
+      person: true
+      gloss: ["tracker", "trackers"]
+      why: "(LXX, supplied.) One who follows a track (ἴχνος \"track\", ἰχνεύω \"hunt out\"): ἔξελθε ὀπίσω αὐτῆς ὡς ἰχνευτής (Sirach 14:22), go out after wisdom as a tracker. \"Tracker\"."
 
 - lemma: "ἰχνεύω"
   senses:

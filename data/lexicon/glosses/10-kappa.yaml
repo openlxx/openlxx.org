@@ -358,6 +358,14 @@
       gloss: ["apply", "applied", "applies", "applying"]
       why: "(LXX, supplied.) To come down upon, reach to, touch, with the genitive (Exodus 12:22 καθίξετε τῆς φλιᾶς, the blood applied with the hyssop to the lintel; Swete prints the active ending καθίξετε). \"Apply\" for putting the blood on; kept apart from ἅπτω \"touch\" and ἀφικνέομαι \"reach\". The lemma of καθίξετε is our own reading, not certain."
 
+- lemma: "καθίπταμαι"
+  senses:
+    - sense: fly-down
+      intransitive: true
+      verb: ["fly down", "flew down", "flown down"]
+      gloss: ["fly down", "flew down", "flown down", "flies down", "flying down"]
+      why: "(LXX, supplied.) To fly down (κατά + ἵπταμαι \"fly\"): ὡς πετεινὰ καθιπτάμενα πάσσει χιόνα (Sirach 43:17). \"Fly down\", as καταπέτομαι, a form of the same verb."
+
 - lemma: "κάθισις"
   senses:
     - sense: sitting-down
@@ -1664,6 +1672,12 @@
       gloss: ["clamor", "clamored", "clamors", "clamoring"]
       why: "(LXX, supplied.) To cry out loudly, against or to someone, clamor (Exodus 5:15 κατεβόησαν πρὸς Φαραώ, the scribes complaining to Pharaoh). \"Clamor\" keeps it apart from βοάω \"cry out\" and κράζω \"shout\"."
 
+- lemma: "καταβόησις"
+  senses:
+    - sense: clamor
+      gloss: ["clamor", "clamors"]
+      why: "(LXX, supplied.) A crying out against someone, an outcry for redress (καταβοάω \"clamor\"): of the widow's tears, καὶ ἡ καταβόησις ἐπὶ τῷ καταγαγόντι αὐτά; (Sirach 32:19). The noun takes its verb's \"clamor\"; κραυγή keeps \"outcry\"."
+
 - lemma: "καταβολή"
   senses:
     - sense: foundation
@@ -1757,6 +1771,12 @@
       gloss: ["break", "broke", "broken", "breaks", "breaking"]
       why: "To break, shatter (Matthew 12:20 κάλαμον συντετριμμένον οὐ κατεάξει; John 19:31-33, the legs broken); Deuteronomy 33:11 κάταξον ὀσφὺν ἐχθρῶν, \"break loin of enemies\". Kept apart from συντρίβω \"crush\". (LXX form supplied.)"
 
+- lemma: "κατάγνωσις"
+  senses:
+    - sense: condemnation
+      gloss: ["condemnation", "condemnations"]
+      why: "(LXX, supplied.) A finding against, the noun of καταγινώσκω \"condemn\": κατάγνωσις πονηρὰ ἐπὶ διγλώσσου (Sirach 5:14). \"Condemnation\" follows καταγινώσκω; καταδίκη has it too, and the two lemmas do not meet in one verse."
+
 - lemma: "καταγράφω"
   senses:
     - sense: write-down
@@ -1790,6 +1810,13 @@
       genitive: ""
       gloss: ["entreat", "entreated", "entreats", "entreating"]
       why: "(LXX, supplied.) To beg earnestly, entreat, with the genitive of the person (Genesis 42:21 ὅτε κατεδέετο ἡμῶν, Joseph pleading with his brothers). Kept apart from δέομαι."
+
+- lemma: "καταδεσμεύω"
+  senses:
+    - sense: bind-up
+      verb: ["bind up", "bound up", "bound up"]
+      gloss: ["bind up", "bound up", "binds up", "binding up"]
+      why: "To bind down, bind up (κατά + δεσμεύω): καταδεσμεύσει τραύματα αὐτοῦ, will bind up his wounds (Sirach 30:7). \"bind up\", shared with ἀποδέω. (LXX, supplied.)"
 
 - lemma: "κατάδεσμος"
   senses:
@@ -2456,6 +2483,12 @@
       gloss: ["consider", "considered", "considers", "considering"]
       why: "To look closely at, consider (Matthew 7:3; Hebrews 3:1). Genesis 3:6 ὡραῖόν ἐστιν τοῦ κατανοῆσαι, \"it is beautiful to consider\", beside ἀρεστὸν τοῖς ὀφθαλμοῖς ἰδεῖν: the tree pleasing to the eyes and fine to look at closely."
 
+- lemma: "κατανόησις"
+  senses:
+    - sense: consideration
+      gloss: ["consideration", "considerations"]
+      why: "(LXX, supplied.) A looking closely at, the noun of κατανοέω \"consider\": ἀπὸ κατανοήσεως γυναικὸς ὑπάνδρου (Sirach 41:21). The English follows its verb."
+
 - lemma: "καταντάω"
   senses:
     - sense: attain
@@ -2572,6 +2605,13 @@
     - sense: trampling
       gloss: ["trampling"]
       why: "(LXX, supplied.) A treading down, the noun of καταπατέω \"trample\": ἔθεντο αὐτοὺς ὡς χοῦν εἰς καταπάτησιν (4 Kingdoms 13:7), \"set them as dust for trampling\". The English is the verbal noun of the verb's own gloss, so the two stay visibly related."
+
+- lemma: "κατάπαυμα"
+  senses:
+    - sense: place-of-rest
+      gloss: ["place of rest", "places of rest"]
+      plural: "places of rest"
+      why: "(LXX, supplied.) A resting, a place where rest is given (from καταπαύω \"rest\"): πόλιν καταπαύματός σου, Ἰερουσαλήμ (Sirach 36:18). \"Place of rest\" because ἀνάπαυμα has \"resting place\"."
 
 - lemma: "κατάπαυσις"
   senses:
@@ -2693,6 +2733,12 @@
     - sense: coat
       gloss: ["coat", "coated", "coats", "coating"]
       why: "(LXX, supplied.) To plaster over, cover over: καὶ ἐκλεκτὸν καταπλάσσει νεφέλη (Job 37:11). \"Coat\" because ἐξαλείφω has \"plaster\" and καταχρίω \"daub\"."
+
+- lemma: "καταπληγμός"
+  senses:
+    - sense: consternation
+      gloss: ["consternation"]
+      why: "(LXX, supplied.) Striking down with terror, dismay (καταπλήσσω, to strike with amazement): καταπληγμὸς καὶ ὕβρις ἐρημώσουσιν πλοῦτον (Sirach 21:4)."
 
 - lemma: "καταπλήσσω"
   senses:
@@ -2948,6 +2994,12 @@
     - sense: furnish
       gloss: ["furnish", "furnished", "furnishes", "furnishing"]
       why: "To build and fit out, furnish, make ready (Numbers 21:27 ἵνα οἰκοδομηθῇ καὶ κατασκευασθῇ πόλις Σηών; Matthew 11:10; Hebrews 3:3-4). \"Furnish\", as κατασκευή is \"furnishing\"; ἑτοιμάζω has \"prepare\" and οἰκοδομέω \"build\". (LXX form supplied.)"
+
+- lemma: "κατασκεύασμα"
+  senses:
+    - sense: fabrication
+      gloss: ["fabrication", "fabrications"]
+      why: "(LXX, supplied.) A thing constructed or wrought (κατασκευάζω \"prepare, construct\"): ἐν κατασκευάσματι χρυσῷ σφραγὶς σμαράγδου (Sirach 35:6), a gold piece of work holding a seal stone. \"Fabrication\", a thing made, keeps it apart from κατασκευή \"furnishing\"."
 
 - lemma: "κατασκευή"
   senses:
@@ -3482,6 +3534,12 @@
       gloss: ["lie against", "lied against", "lies against", "lying against"]
       why: "(LXX, supplied.) To tell lies against (κατά + ψεύδομαι \"lie\"): στόμα δὲ καταψευδόμενον ἀναιρεῖ ψυχήν (Wisdom 1:11). \"Lie against\", the parts of the compound."
 
+- lemma: "καταψευσμός"
+  senses:
+    - sense: calumny
+      gloss: ["calumny", "calumnies"]
+      why: "(LXX, supplied.) A lie told against someone (καταψεύδομαι): διαβολὴν πόλεως, καὶ ἐκκλησίαν ὄχλου, καὶ καταψευσμόν (Sirach 26:5). \"Calumny\" because διαβολή is \"slander\"."
+
 - lemma: "καταψύχω"
   senses:
     - sense: cool-off
@@ -3670,6 +3728,14 @@
     - sense: downcast
       gloss: ["downcast"]
       why: "(LXX, supplied.) With eyes cast down, gloomy: φάσματα ἀμειδήτοις κατηφῆ προσώποις ἐνεφανίζετο (Wisdom 17:4). \"Downcast\" is used by no other lemma."
+
+- lemma: "κατιόω"
+  senses:
+    - sense: rust-away
+      intransitive: true
+      verb: ["rust away", "rusted away", "rusted away"]
+      gloss: ["rust away", "rusted away", "rusts away", "rusting away"]
+      why: "(LXX, supplied.) To rust through (κατα- + ἰόω \"rust\"): γνώσῃ ὅτι οὐκ εἰς τέλος κατίωσεν (Sirach 12:11), of a mirror wiped clean. \"Rust away\" for the completeness of κατα-."
 
 - lemma: "κατισχύω"
   senses:
@@ -4419,6 +4485,13 @@
     - sense: sum
       gloss: ["sum", "sums"]
       why: "The total of a count: Λάβε τὸ κεφάλαιον τῶν υἱῶν Καάθ, \"Take the sum of the sons of Kohath\" (Numbers 4:2), the census of a clan, not money owed; Acts 22:28 πολλοῦ κεφαλαίου \"for much sum\". Chosen by word override."
+
+- lemma: "κεφαλαιόω"
+  senses:
+    - sense: sum-up
+      verb: ["sum up", "summed up", "summed up"]
+      gloss: ["sum up", "summed up", "sums up", "summing up"]
+      why: "(LXX, supplied.) To bring under heads, sum up (κεφάλαιον \"main point\"): κεφαλαίωσον λόγον, ἐν ὀλίγοις πολλά (Sirach 35:8)."
 
 - lemma: "κεφαλή"
   senses:
@@ -5175,6 +5248,12 @@
       gloss: ["lodge", "lodged", "lodges", "lodging"]
       why: "Of things left overnight: to remain through the night, lodge (Deuteronomy 16:4 οὐ κοιμηθήσεται ἀπὸ τῶν κρεῶν ... εἰς τὸ πρωί, of the Passover meat not kept till morning). Shares \"lodge\" with καταλύω, which is a person's halting for the night. Chosen by word override."
 
+- lemma: "κοίμησις"
+  senses:
+    - sense: falling-asleep
+      gloss: ["falling asleep"]
+      why: "(LXX, supplied.) The noun of κοιμάομαι \"fall asleep\", sleep and the sleep of death: πρὸ καιροῦ κοιμήσεως αἰῶνος (Sirach 46:19), of Samouel before he died; John 11:13. \"Falling asleep\" keeps it with its verb; ὕπνος has \"sleep\"."
+
 - lemma: "κοιμίζω"
   senses:
     - sense: lull
@@ -5687,6 +5766,12 @@
     - sense: crow
       gloss: ["crow", "crows"]
       why: "(LXX, supplied.) A crow: ἐκάθισας αὐτοῖς ὡσεὶ κορώνη ἐρημουμένη (Jeremiah 3:2), Israel waiting by the roads for lovers."
+
+- lemma: "κόσκινον"
+  senses:
+    - sense: sieve
+      gloss: ["sieve", "sieves"]
+      why: "(LXX, supplied.) A sieve: ἐν σείσματι κοσκίνου διαμένει κοπρία (Sirach 27:4)."
 
 - lemma: "κοσμέω"
   senses:
@@ -6412,6 +6497,12 @@
       gloss: ["girth", "girths"]
       why: "(LXX, supplied.) What goes round, the round measure of a thing: of the bronze sea, τὸ κύκλωμα πήχεων τριάκοντα (2 Chronicles 4:2). \"Girth\" because κύκλος has \"circle\" and other words \"circuit\" and \"circumference\"."
 
+- lemma: "κύκλωσις"
+  senses:
+    - sense: encirclement
+      gloss: ["encirclement", "encirclements"]
+      why: "(LXX, supplied.) A going round, encircling (κυκλόω \"encircle\"): the bow ἐγύρωσεν οὐρανὸν ἐν κυκλώσει δόξης (Sirach 43:12). \"Encirclement\", which it shares with the pi lemma that has it: both name a ring drawn round."
+
 - lemma: "κύκνειος"
   senses:
     - sense: swanlike
@@ -6479,6 +6570,12 @@
     - sense: hunt
       gloss: ["hunt", "hunted", "hunts", "hunting"]
       why: "(LXX, supplied.) To hunt (Genesis 25:27, Esau εἰδὼς κυνηγεῖν, \"knowing to hunt\"), the verb of κυνηγός \"hunter\". It shares \"hunt\" with θηρεύω (Genesis 27:3), as English has no second plain verb; the alignment shows which Greek word stands behind it."
+
+- lemma: "κυνήγιον"
+  senses:
+    - sense: prey
+      gloss: ["prey", "preys"]
+      why: "(LXX, supplied.) From κυνηγέω \"hunt\": the hunt, and what is hunted: κυνήγια λεόντων ὄναγροι ἐν ἐρήμῳ (Sirach 13:19), wild asses in the wilderness are the prey of lions. \"Prey\", which διαρπαγή also has (lemmas may share a gloss, owner 2026-12-05, #86, O1); θήρα is \"game\"."
 
 - lemma: "κυνηγός"
   senses:

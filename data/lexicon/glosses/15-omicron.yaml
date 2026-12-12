@@ -827,6 +827,12 @@
       gloss: ["eighteenth"]
       why: "(LXX, supplied.) The ordinal eighteenth (ὀκτώ + καί + δέκα): ἐν τῷ ὀκτωκαιδεκάτῳ ἔτει βασιλεύοντος Ἰεροβοάμ (3 Kingdoms 15:1)."
 
+- lemma: "ὄλβος"
+  senses:
+    - sense: affluence
+      gloss: ["affluence"]
+      why: "Prosperity, wealth and the happiness it brings: ὄλβος ἀμέτρητος, immeasurable affluence (Sirach 30:15). \"affluence\", not \"wealth\" (πλοῦτος). (LXX, supplied.)"
+
 - lemma: "Ὅλδα"
   senses:
     - sense: name
@@ -891,6 +897,13 @@
     - sense: short-lived
       gloss: ["short-lived"]
       why: "(LXX, supplied.) Of few days: γεννητὸς γυναικὸς ὀλιγόβιος (Job 11:3; 14:1)."
+
+- lemma: "ὀλιγοποιέω"
+  senses:
+    - sense: make-few
+      verb: ["make few", "made few", "made few"]
+      gloss: ["make few", "made few", "makes few", "making few"]
+      why: "(LXX, supplied.) To make few, from ὀλίγος \"few\" and ποιέω \"make\": καὶ τῷ ζήλῳ αὐτοῦ ὠλιγοποίησεν αὐτούς (Sirach 48:2). The English is shared with ὀλιγόω, another lemma (#86 O1)."
 
 - lemma: "ὀλίγος"
   senses:
@@ -962,6 +975,13 @@
       verb: ["slide", "slid", "slid"]
       gloss: ["slide", "slid", "slides", "sliding"]
       why: "(LXX, supplied.) To slip, fall: ὀλισθήσουσιν κακοὶ ἔναντι ἀγαθῶν (Proverbs 14:19). \"Slide\" because σφάλλω has \"slip\"."
+
+- lemma: "ὀλισθάνω"
+  senses:
+    - sense: slip
+      intransitive: true
+      gloss: ["slip", "slipped", "slips", "slipping"]
+      why: "(LXX, supplied.) To slip, lose one's footing; of speech, to slip with the tongue: ἔστιν ὀλισθάνων καὶ οὐκ ἀπὸ ψυχῆς (Sirach 19:16), ἐν τῷ ὀλισθάνειν αὐτόν (21:7). \"Slip\" is shared with σφάλλω, which means the same; the two do not meet in one verse."
 
 - lemma: "ὀλίσθημα"
   senses:
@@ -1082,6 +1102,12 @@
     - sense: whole
       gloss: ["whole"]
       why: "Whole, entire, all of (Genesis 25:25, Esau came out ὅλος ὡσεὶ δορὰ δασύς, \"whole as if [a] hairy pelt\"; Matthew 4:23; John 4:53). \"Whole\" keeps it apart from πᾶς \"all\"."
+
+- lemma: "ὁλοσφύρητος"
+  senses:
+    - sense: wholly-hammered
+      gloss: ["wholly hammered"]
+      why: "(LXX, supplied.) Beaten out wholly with the hammer (ὅλος \"whole\", σφῦρα \"hammer\"): ὡς σκεῦος χρυσίου ὁλοσφύρητον (Sirach 50:9), a vessel of solid beaten gold."
 
 - lemma: "ὁλοσχερής"
   senses:
@@ -1519,6 +1545,12 @@
     - sense: call-by-name
       gloss: ["call by name", "called by name", "calls by name", "calling by name"]
       why: "To give a name to, call by name (Genesis 26:18, the names ἃ ὠνόμασεν Ἀβραάμ; Luke 6:13-14; Ephesians 1:21). \"Call by name\" keeps it apart from ἐπονομάζω \"name\" and καλέω \"call\" in the same verse."
+
+- lemma: "ὀνομασία"
+  senses:
+    - sense: naming
+      gloss: ["naming"]
+      why: "(LXX, supplied.) A naming, the uttering of a name (ὀνομάζω \"name\"): ὀνομασίᾳ τοῦ ἁγίου μὴ συνεθισθῇς (Sirach 23:9), beside ὁ ὀμνύων καὶ ὀνομάζων in the next verse."
 
 - lemma: "ὀνομαστός"
   senses:
@@ -2906,6 +2938,12 @@
       gloss: ["Ophimin"]
       why: "Greek Ὀφιμίν (Genesis 46:21), transliterated by the #182 scheme: Ophimin."
 
+- lemma: "ὀφιόδηκτος"
+  senses:
+    - sense: snake-bitten
+      gloss: ["snake-bitten"]
+      why: "(LXX, supplied.) Bitten by a snake (ὄφις + δάκνω \"bite\"): τίς ἐλεήσει ἐπαοιδὸν ὀφιόδηκτον (Sirach 12:13), the charmer struck by the snake he handles."
+
 - lemma: "ὀφιομάχης"
   senses:
     - sense: snake-fighter
@@ -2944,6 +2982,12 @@
     - sense: eyebrow
       gloss: ["eyebrow", "eyebrows"]
       why: "(LXX, supplied.) The eyebrow (Leviticus 14:9, shaved with the head and beard); in Luke 4:29 the brow of a hill, which may become its own sense."
+
+- lemma: "ὀχεία"
+  senses:
+    - sense: mating
+      gloss: ["mating", "matings"]
+      why: "(LXX, supplied.) The covering of a mare by a stallion, mating (from ὀχεύω \"mount\"): ἵππος εἰς ὀχείαν (Sirach 36:6), a stallion for mating."
 
 - lemma: "Ὀχίηλος"
   senses:
@@ -3043,6 +3087,14 @@
       person: true
       gloss: ["Hopseiba"]
       why: "Greek Ὁψειβά (4 Kingdoms 21:1), transliterated by the #182 scheme: Hopseiba."
+
+- lemma: "ὀψίζω"
+  senses:
+    - sense: be-late
+      intransitive: true
+      verb: ["be late", "was late", "been late"]
+      gloss: ["be late", "was late", "were late", "been late", "is late", "being late"]
+      why: "(LXX, supplied.) To be late, to be overtaken by evening (ὀψέ \"late\"): καταλύοντι οὗ ἐὰν ὀψίσῃ (Sirach 36:31), lodging wherever evening finds him."
 
 - lemma: "ὄψιμος"
   senses:

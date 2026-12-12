@@ -343,6 +343,12 @@
       gloss: ["loan", "loans"]
       why: "A loan, the money lent (Deuteronomy 15:8, 10 δάνιον δανιεῖς αὐτῷ, \"loan you will loan to him\"; Matthew 18:27 τὸ δάνειον). Swete spells it δάνιον. Shares \"loan\" with its verb δανείζω, as the Greek pairs them."
 
+- lemma: "δανεισμός"
+  senses:
+    - sense: lending
+      gloss: ["lending", "lendings"]
+      why: "(LXX, supplied.) The act of lending, a loan taken or given (the -σμός noun of δανείζω \"loan\"): the poor man συμβολοκοπῶν ἐκ δανισμοῦ (Sirach 18:33), feasting out of what is lent; Swete spells it δανισμός. \"Lending\" for the act, beside δάνειον \"loan\" for the money."
+
 - lemma: "δανειστής"
   senses:
     - sense: creditor
@@ -365,6 +371,12 @@
       plural: "Danitai"
       gloss: ["Danites", "Danitai"]
       why: "Greek Δανίτης (1 Chronicles 12:35), transliterated by the #182 scheme: Danites, plural Danitai, the Greek plural."
+
+- lemma: "δάνος"
+  senses:
+    - sense: loan
+      gloss: ["loan", "loans"]
+      why: "A loan, what is lent (δανείζω, δάνειον): ἐνόμισαν δάνος, they reckoned loan as a find (Sirach 29:4). \"loan\", shared with δάνειον; the two do not meet in one verse. (LXX, supplied.)"
 
 - lemma: "Δανώ"
   senses:
@@ -1387,6 +1399,11 @@
       verb: ["lead across", "led across", "led across"]
       gloss: ["lead across", "led across", "leads across", "leading across"]
       why: "(LXX, supplied as to this sense.) To lead through, lead across: of the Ammonites, διήγαγεν αὐτοὺς διὰ τοῦ πλινθείου (2 Kingdoms 12:31), \"led them across through the brick kiln\". \"Lead across\", not \"lead through\", so that the διά after it is not doubled; 1 Timothy 2:2 and Titus 3:3, of passing one's life, will be their own sense."
+    - sense: carry-on
+      intransitive: true
+      verb: ["carry on", "carried on", "carried on"]
+      gloss: ["carry on", "carried on", "carries on", "carrying on"]
+      why: "Intransitive, to carry on, pass one's time (διά + ἄγω, carry through): ὅστις νύκτωρ ὡς ἡμέρᾳ διάγει (Sirach 38:27), of the craftsman who works by night as by day. Chosen by word override; \"carry on\" because διατρίβω has \"pass time\". Shared with διεξάγω (lemmas may share a gloss)."
 
 - lemma: "διαγωγή"
   senses:
@@ -1432,6 +1449,11 @@
       verb: ["deal out", "dealt out", "dealt out"]
       gloss: ["deal out", "dealt out", "deals out", "dealing out"]
       why: "To give out in shares, deal out, distribute (διά + δίδωμι \"give\"): ἀλλὰ διάδος αὐτὴν ἐν κλήρῳ τῷ Ἰσραήλ (Joshua 13:6); Luke 18:22 διάδος πτωχοῖς; John 6:11; Acts 4:35. \"Deal out\" keeps it apart from δίδωμι \"give\", διανέμω \"distribute\" and μερίζω \"apportion\"."
+    - sense: spread
+      intransitive: true
+      verb: ["spread", "spread", "spread"]
+      gloss: ["spread", "spreads", "spreading"]
+      why: "(LXX sense, supplied.) Intransitive, to spread through, pass on: οὐ διαδώσουσιν τὰ τέκνα αὐτῆς εἰς ῥίζαν (Sirach 23:25), her children not spreading into root, beside οὐ δώσουσιν καρπόν."
 
 - lemma: "διάδοχος"
   senses:
@@ -1657,6 +1679,13 @@
       gloss: ["hold firm", "held firm", "holds firm", "holding firm"]
       why: "(LXX, supplied.) To hold (κρατέω) through (διά), keep a firm hold of: πᾶς ἀνὴρ σφενδονήτης διεκράτησαν τὴν ἀνάβασιν αὐτῶν (Judith 6:12), the slingers holding the way up against those climbing it. \"Hold firm\" because κρατέω has \"hold\" and κατέχω \"hold fast\"."
 
+- lemma: "διακριβάζομαι"
+  senses:
+    - sense: examine-closely
+      verb: ["examine closely", "examined closely", "examined closely"]
+      gloss: ["examine closely", "examined closely", "examines closely", "examining closely"]
+      why: "(LXX, supplied.) To go into exactly, a middle verb in -άζομαι beside διακριβόω, whose English it shares (#86 O1): καὶ ἐν ποιήσει λιμοῦ διηκριβασάμην (Sirach 51:19)."
+
 - lemma: "διακριβόω"
   senses:
     - sense: examine-closely
@@ -1755,6 +1784,12 @@
       gloss: ["leave off", "left off", "leaves off", "leaving off"]
       why: "(LXX, supplied.) δια + λιμπάνω, a present of λείπω \"leave\": to leave off for a while, to cease, with a participle of what is not left off: τὰς δὲ νύκτας οὐ διελίμπανεν θρηνοῦσα (Tobit 10:7)."
 
+- lemma: "διαλλαγή"
+  senses:
+    - sense: reconcilement
+      gloss: ["reconcilement", "reconcilements"]
+      why: "(LXX, supplied.) The noun of διαλλάσσω \"reconcile\": λοιδορίας ἐστὶν διαλλαγή (Sirach 27:21), a reviling can be made up. \"Reconcilement\" to keep it apart from καταλλαγή \"reconciliation\"."
+
 - lemma: "διαλλάσσω"
   senses:
     - sense: reconcile
@@ -1796,6 +1831,12 @@
       gloss: ["cogitation", "cogitations"]
       why: "(LXX form supplied.) A reasoning through, thought, design (διαλογίζομαι \"reason\"): τοῖς διαλογισμοῖς σου οὐκ ἔστιν τίς ὁμοιωθήσεται (Psalm 39:6), God's designs; Luke 2:35; Romans 1:21; Matthew 15:19 (evil reasonings). \"Cogitation\" because \"reasoning\" is a form of διαλογίζομαι's gloss, \"thought\" of ὑπολαμβάνω's and φρονέω's, \"deliberation\" διαβούλιον's and \"design\" διανόησις's. Put to the owner and confirmed (2026-12-07, #86, O57): a stiff word."
 
+- lemma: "διαλοιδόρησις"
+  senses:
+    - sense: railing
+      gloss: ["railing", "railings"]
+      why: "(LXX, supplied.) Abuse traded back and forth (δια- + λοιδορέω): ἡ διαλοιδόρησις αὐτῶν ἀκοὴ μοχθηρά (Sirach 27:15). \"Railing\" because λοιδορία is \"abuse\"."
+
 - lemma: "διάλυσις"
   senses:
     - sense: dissolution
@@ -1832,6 +1873,13 @@
       verb: ["call to witness", "called to witness", "called to witness"]
       gloss: ["call to witness", "called to witness", "calls to witness", "calling to witness"]
       why: "(LXX.) With an accusative of the witnesses: to call them to witness, the dative being the ones they witness to (Deuteronomy 30:19 διαμαρτύρομαι ὑμῖν σήμερον τόν τε οὐρανὸν καὶ τὴν γῆν, \"I call to witness to you today both the heaven and the earth\"; also 4:26). \"Warn\" there would make heaven and earth the ones warned. Chosen by word override where the accusative names the witnesses."
+
+- lemma: "διαμασάομαι"
+  senses:
+    - sense: chew-through
+      verb: ["chew through", "chewed through", "chewed through"]
+      gloss: ["chew through", "chewed through", "chews through", "chewing through"]
+      why: "(LXX, supplied.) To chew thoroughly, munch greedily (δια- + μασάομαι \"chew\"): at table, φάγε ὡς ἄνθρωπος ... καὶ μὴ διαμασῶ (Sirach 34:16). \"Chew through\" gives the δια- and keeps it apart from μαρυκάομαι \"chew\"."
 
 - lemma: "διαμάχομαι"
   senses:
@@ -2359,6 +2407,13 @@
       gloss: ["interval", "intervals"]
       why: "A space between, an interval (Genesis 32:16 διάστημα ποιεῖτε ἀνὰ μέσον ποίμνης καὶ ποίμνης; Acts 5:7, of time)."
 
+- lemma: "διαστηρίζω"
+  senses:
+    - sense: fix-fast
+      verb: ["fix fast", "fixed fast", "fixed fast"]
+      gloss: ["fix fast", "fixed fast", "fixes fast", "fixing fast"]
+      why: "(LXX, supplied.) To fix firmly through and through (δια- + στηρίζω): τὰς ἁμαρτίας αὐτοῦ διαστηριῶν διαστηρίσει (Sirach 28:1), the participle doubling the verb. \"Fix fast\" stays apart from στηρίζω \"support\", \"set steadfastly\"."
+
 - lemma: "διαστολή"
   senses:
     - sense: distinction
@@ -2725,6 +2780,13 @@
       gloss: ["disappoint", "disappointed", "disappoints", "disappointing"]
       why: "(LXX, supplied.) ψεύδω \"deceive\" with διά; in the passive, deceived in a hope: τοῦ δὲ ἀμεταθέτου λογισμοῦ μεγάλως διεψευσμένος (3 Maccabees 5:12), \"greatly disappointed of his unchangeable reckoning\"."
 
+- lemma: "διαψιθυρίζω"
+  senses:
+    - sense: whisper-about
+      verb: ["whisper about", "whispered about", "whispered about"]
+      gloss: ["whisper about", "whispered about", "whispers about", "whispering about"]
+      why: "(LXX, supplied.) To whisper here and there (δια- + ψιθυρίζω \"whisper\"): the enemy πολλὰ διαψιθυρίσει (Sirach 12:18), with nodding head and clapping hands. \"Whisper about\" keeps ψιθυρίζω's English with the spreading of δια-."
+
 - lemma: "δίγλωσσος"
   senses:
     - sense: two-tongued
@@ -2919,6 +2981,12 @@
       verb: ["go through", "went through", "gone through"]
       gloss: ["go through", "went through", "gone through", "goes through", "going through"]
       why: "To go through, pass through. Genesis 4:8 Διέλθωμεν, \"Let us go through\" into the plain."
+
+- lemma: "διεστραμμένως"
+  senses:
+    - sense: perversely
+      gloss: ["perversely"]
+      why: "(LXX, supplied.) The adverb of διεστραμμένος, perfect passive participle of διαστρέφω (sense pervert), in a twisted way: διεστραμμένως πορεύεται μετ’ αὐτοῦ ἐν πρώτοις (Sirach 4:17), of wisdom walking with her son by crooked ways at first."
 
 - lemma: "διετηρίς"
   senses:
@@ -3318,6 +3386,12 @@
       gloss: ["doubling", "doublings"]
       why: "(LXX, supplied.) A doubling: ἔδωκεν δὲ ὁ κύριος διπλᾶ ... εἰς διπλασιασμόν (Job 42:10). Kept apart from διπλοῦς \"double\"."
 
+- lemma: "διπλάσιος"
+  senses:
+    - sense: twice-as-many
+      gloss: ["twice as many", "twice as much"]
+      why: "(LXX, supplied.) Twice as great, double in amount (δι- + -πλάσιος, as πολλαπλάσιος): διπλάσια γὰρ κακὰ εὑρήσεις (Sirach 12:5), bad things twice over for the good done to the ungodly. \"Twice as many\" because διπλοῦς has \"double\" and δισσός \"twofold\"."
+
 - lemma: "διπλοΐς"
   senses:
     - sense: doublet
@@ -3354,6 +3428,12 @@
     - sense: twofold
       gloss: ["twofold"]
       why: "(LXX, supplied.) Double, twofold (Genesis 43:12 τὸ ἀργύριον δισσὸν λάβετε, \"take the silver twofold\", where 43:15 has διπλοῦν). \"Twofold\" keeps it apart from διπλοῦς \"double\"."
+
+- lemma: "δισσῶς"
+  senses:
+    - sense: doubly
+      gloss: ["doubly"]
+      why: "(LXX, supplied.) Doubly, twice over, the adverb of δισσός \"twofold\": κἂν ὑπερίδῃ, ἥμαρτεν δισσῶς (Sirach 23:11)."
 
 - lemma: "δίστομος"
   senses:
@@ -3420,11 +3500,23 @@
       gloss: ["chair", "chairs"]
       why: "(LXX, supplied.) A seat, stool, chair: Eli sitting ἐπὶ τοῦ δίφρου by the gate and falling from it (1 Kingdoms 4:13, 18). \"Chair\" keeps it apart from ἕδρα \"seat\" and θρόνος \"throne\"."
 
+- lemma: "δίχα"
+  senses:
+    - sense: in-two
+      gloss: ["in two"]
+      why: "(LXX, supplied.) Adverb of δίς \"twice\": in two, asunder (Sirach 47:21 γενέσθαι δίχα τυραννίδα, the sovereignty split after Salomon). \"In two\" as διχοτομέω \"cut in two\"."
+
 - lemma: "διχηλέω"
   senses:
     - sense: cleave
       gloss: ["cleave", "cleaved", "cleaves", "cleaving"]
       why: "(LXX, supplied.) To have the hoof cleft in two (δίχα \"in two\" + χηλή \"claw\"), with ὁπλήν as object: πᾶν κτῆνος διχηλοῦν ὁπλήν, every beast \"cleaving hoof\" (Leviticus 11:3-7, 26; Deuteronomy 14:6-8). \"Cleave\" keeps it apart from σχίζω \"split\" and ὀνυχίζω \"fork\"."
+
+- lemma: "διχομηνία"
+  senses:
+    - sense: full-moon
+      gloss: ["full moon", "full moons"]
+      why: "(LXX, supplied.) The middle of the month (δίχα + μήν), when the moon is full: ὡς διχομηνία ἐπληρώθην (Sirach 39:12). \"Full moon\" names the day by what it shows, and fits the verb of filling."
 
 - lemma: "διχοτομέω"
   senses:

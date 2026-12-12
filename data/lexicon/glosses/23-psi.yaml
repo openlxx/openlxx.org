@@ -29,6 +29,13 @@
       gloss: ["psalm", "psalms"]
       why: "A song sung to plucked strings, a psalm (ψάλλω \"pluck\"): αὐτὸν εἰδότα ψαλμόν, David knowing psalm (1 Kingdoms 16:18); Luke 20:42 ἐν βίβλῳ ψαλμῶν; Ephesians 5:19. The traditional English word. (LXX form supplied.)"
 
+- lemma: "ψαλμῳδός"
+  senses:
+    - sense: psalmodist
+      person: true
+      gloss: ["psalmodist", "psalmodists"]
+      why: "(LXX, supplied.) A singer of psalms, from ψαλμός \"psalm\" and ᾠδός \"singer\": καὶ ᾔνεσαν οἱ ψαλμῳδοὶ ἐν φωναῖς αὐτῶν (Sirach 50:18). \"Psalmodist\" keeps it apart from ψαλτῳδός \"psalm-singer\", a different compound."
+
 - lemma: "ψαλτήριον"
   senses:
     - sense: psaltery
@@ -68,6 +75,12 @@
     - sense: sand
       gloss: ["sand"]
       why: "(LXX, supplied.) Sand, the form with ψ beside ἄμμος: ὑπὲρ ἀριθμὸν ψάμμου θαλάσσης (Odes 8:9), past counting. It shares \"sand\" with ἄμμος, as lemmas may (owner, #86, O1): they are one word in two spellings and do not meet in one verse."
+
+- lemma: "ψαμμωτός"
+  senses:
+    - sense: sanded
+      gloss: ["sanded"]
+      why: "(LXX, supplied.) Made with sand, sanded (from ψάμμος \"sand\"), of a wall's finish: ὡς κόσμος ψαμμωτὸς τοίχου ξυστοῦ (Sirach 22:17)."
 
 - lemma: "ψαρός"
   senses:

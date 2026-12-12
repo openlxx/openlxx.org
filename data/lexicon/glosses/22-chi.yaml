@@ -573,6 +573,18 @@
       gloss: ["grace", "graces"]
       why: "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable."
 
+- lemma: "χάρισμα"
+  senses:
+    - sense: grace-gift
+      gloss: ["grace-gift", "grace-gifts"]
+      why: "A gift of favor (from χαρίζομαι \"show favor\", χάρις): Romans 12:6 χαρίσματα κατὰ τὴν χάριν; καρδίαν ἐπιδώσει συντελέσαι τὸ χάρισμα (Sirach 38:30), of the potter. \"Grace-gift\" keeps it apart from δόμα and δῶρον \"gift\"."
+
+- lemma: "χαριτόω"
+  senses:
+    - sense: grace
+      gloss: ["grace", "graced", "graces", "gracing"]
+      why: "To show favor to, endow with grace, the verb of χάρις \"grace\": παρὰ ἀνδρὶ κεχαριτωμένῳ (Sirach 18:17), a man graced, whose words and gifts both come with grace; Luke 1:28 κεχαριτωμένη; Ephesians 1:6. \"Grace\" as a verb keeps the link with χάρις. (LXX form supplied.)"
+
 - lemma: "Χαρκαμύς"
   senses:
     - sense: name
@@ -1885,6 +1897,12 @@
       verb: ["be kind", "was kind", "been kind"]
       gloss: ["be kind", "is kind", "was kind", "were kind", "been kind", "being kind", "are kind"]
       why: "(LXX, supplied.) To be kind, show kindness, the verb of χρηστός \"kindhearted\" (1 Corinthians 13:4 ἡ ἀγάπη χρηστεύεται): τίνι χρηστεύσῃ, ὁ θεός, εἰ μὴ τοῖς ἐπικαλουμένοις τὸν κύριον; (Psalms of Solomon 9:11). \"Be kind\" because ἐπιεικῶς has \"kindly\"."
+
+- lemma: "χρηστοήθεια"
+  senses:
+    - sense: kind-heartedness
+      gloss: ["kind-heartedness"]
+      why: "(LXX, supplied.) Goodness of character (χρηστός \"kind\" + ἦθος \"character\"): μετὰ ἀνελεήμονος περὶ χρηστοηθείας (Sirach 37:11). \"Kind-heartedness\" because χρηστότης has \"kindliness\"."
 
 - lemma: "χρηστός"
   senses:
