@@ -79,6 +79,13 @@
       gloss: ["here"]
       why: "The deictic ὅδε with a first person pronoun, ὅδε ἐγώ \"here I\" (Exodus 8:29, 17:6): it points at the speaker standing there and is not an object; \"This I will go forth\" does not construe. Shares \"here\" with the adverb ὧδε, a different word."
 
+- lemma: "ὁδεύω"
+  senses:
+    - sense: travel
+      intransitive: true
+      gloss: ["travel", "traveled", "travels", "traveling"]
+      why: "To be on the road (ὁδός \"way\"), travel: καὶ ὥδευον ἀμφότεροι ἕως ἤγγισαν ἐν Ἐκβατάνοις (Tobit 6:6); Luke 10:33. \"Travel\", the plain word beside διοδεύω \"travel through\" and περιοδεύω \"travel around\"."
+
 - lemma: "ὁδηγέω"
   senses:
     - sense: guide
@@ -471,6 +478,12 @@
       gloss: ["house", "houses"]
       why: "House, household. Shares \"house\" with οἶκος; the alignment shows which."
 
+- lemma: "οἰκίδιον"
+  senses:
+    - sense: little-house
+      gloss: ["little house", "little houses"]
+      why: "(LXX, supplied.) The diminutive of οἰκία \"house\": εἰς ἓν τῶν οἰκιδίων ἔθηκα (Tobit ℵ 2:4)."
+
 - lemma: "οἰκίζω"
   senses:
     - sense: make-dwell
@@ -674,6 +687,13 @@
       gloss: ["omen bird", "omen birds"]
       why: "(LXX, supplied.) A bird of prey watched for omens, and so an omen (Numbers 24:1 εἰς συνάντησιν τοῖς οἰωνοῖς, Balaam not going \"to meeting with the omen birds\"). The root of οἰωνίζομαι \"take omens\" and οἰωνισμός \"augury\"; \"omen bird\" keeps the bird and stays apart from both."
 
+- lemma: "Ὀκεινά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Okeina"]
+      why: "Greek Ὀκεινά (Judith 2:28), transliterated by the #182 scheme: Okeina. A place in the Greek: τοὺς κατοικοῦντας Ἀσσοὺρ καὶ Ὀκεινά (Judith 2:28)."
+
 - lemma: "ὀκλάζω"
   senses:
     - sense: crouch
@@ -873,6 +893,12 @@
       gloss: ["weight", "weights"]
       why: "(LXX, supplied.) A drawing down of the scale, weight (Genesis 24:22, a ring of a drachma's weight and bracelets of ten gold [pieces] their weight)."
 
+- lemma: "ὅλκιον"
+  senses:
+    - sense: drinking-bowl
+      gloss: ["drinking bowl", "drinking bowls"]
+      why: "(LXX, supplied.) A large bowl or cup, from ἕλκω \"draw\" (a draught drawn from it; compare ὁλκή): Judith 15:11, τὰ ὅλκια among the silver vessels and gear of the tent. \"Drinking bowl\" because φιάλη has \"bowl\"."
+
 - lemma: "ὄλλυμι"
   senses:
     - sense: wreck
@@ -973,6 +999,13 @@
     - sense: completely
       gloss: ["completely"]
       why: "(LXX, supplied.) Wholly, entirely (adverb of ὁλοσχερής \"whole, complete\"): ἄνδρα ... ἑστῶτα πρὸ προσώπου μου ὁλοσχερῶς (Ezekiel 22:30). \"Completely\" keeps it apart from ὅλος \"whole\", ὁλόκαυτος \"wholly burned\" and παράπαν \"altogether\"."
+
+- lemma: "Ὀλοφέρνης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Olophernes"]
+      why: "Greek Ὀλοφέρνης (Judith 7:1), transliterated by the #182 scheme: Olophernes. One person in the Greek: ἐξήγαγεν Ὀλοφέρνης πᾶσαν τὴν ἵππον αὐτοῦ (Judith 7:6), a commander with his own army."
 
 - lemma: "ὄλυνθος"
   senses:
@@ -1295,6 +1328,15 @@
       gloss: ["boon", "boons"]
       why: "(LXX, supplied.) Profit, benefit, enjoyment (ὀνίνημι \"benefit\"): ὁ μισθὸς τῶν ἀνθρώπων οὐκ ἔσται εἰς ὄνησιν (Zechariah 8:10). \"Boon\" because ὠφέλεια has \"benefit\", ὠφέλημα \"gain\" and συμφέρω \"profit\"."
 
+- lemma: "ὀνίνημι"
+  senses:
+    - sense: benefit
+      voice: active
+      genitive: "from"
+      verb: ["benefit", "benefited", "benefited"]
+      gloss: ["benefit", "benefited", "benefits", "benefiting"]
+      why: "(LXX, supplied.) To profit, help; middle and aorist passive, to have profit of, with a genitive: ἑνὸς αὐτῶν οὐκ ὠνάσθης (Tobit 3:8), \"you did not benefit from one of them\". \"Benefit\" keeps it apart from ὠφελέω \"avail\"; a noun shares the gloss \"benefit\"."
+
 - lemma: "ὀνοκένταυρος"
   senses:
     - sense: donkey-centaur
@@ -1447,6 +1489,12 @@
     - sense: hole
       gloss: ["hole", "holes"]
       why: "(LXX form supplied.) An opening, hole, cleft (Exodus 33:22, θήσω σε εἰς ὀπὴν τῆς πέτρας; James 3:11, the spring's opening; Hebrews 11:38, holes of the earth)."
+
+- lemma: "ὁπηνίκα"
+  senses:
+    - sense: when
+      gloss: ["when"]
+      why: "(LXX, supplied.) At what time, when (the relative ὁ- of ἡνίκα \"when\"): ὁπηνίκα ἂν ποιήσωσιν ἀτοπίαν (Judith 11:11), \"when ever they make impropriety\". \"When\", shared with ἡνίκα, the same word without the relative prefix."
 
 - lemma: "ὀπήτιον"
   senses:
@@ -1749,6 +1797,13 @@
       verb: ["set upright", "set upright", "set upright"]
       gloss: ["set upright", "sets upright", "setting upright"]
       why: "(LXX, supplied.) To set upright, make straight; passive, to be set upright, stand straight (Genesis 37:7, Joseph's sheaf ἀνέστη ... καὶ ὠρθώθη, \"stood up and was set upright\"). The compound ἀνορθόω is Luke 13:13."
+
+- lemma: "ὀρθρεύω"
+  senses:
+    - sense: rise-early
+      verb: ["rise early", "rose early", "risen early"]
+      gloss: ["rise early", "rose early", "risen early", "rises early", "rising early"]
+      why: "(LXX, supplied.) From ὄρθρος \"dawn\", to be up at dawn: ὤρθρευσαν κοινῶς (Tobit 9:6). The same English as ὀρθρίζω, of the same stem."
 
 - lemma: "ὀρθρίζω"
   senses:
@@ -2115,6 +2170,7 @@
 - lemma: "ὀσφραίνομαι"
   senses:
     - sense: smell
+      genitive: ""
       gloss: ["smell", "smelled", "smells", "smelling"]
       why: "(LXX, supplied.) To smell, catch the scent of (Genesis 8:21, the Lord God smelled an odor of fragrance). The aorist is passive in form, deponent in sense. The noun ὄσφρησις (1 Corinthians 12:17) will need its own English."
 
@@ -2480,6 +2536,12 @@
       gloss: ["Ousa"]
       why: "Greek Οὐσά (2 Esdras 2:49), transliterated by the #182 scheme: Ousa."
 
+- lemma: "οὐσία"
+  senses:
+    - sense: substance
+      gloss: ["substance", "substances"]
+      why: "(LXX, supplied.) What one has, one's property; from οὖσα, the participle of εἰμί, \"what is one's own\": ἐκληρονόμησεν τὴν οὐσίαν αὐτῶν (Tobit 14:13); Luke 15:12-13. \"Substance\" in its old sense of goods; it shares the English with ὑπόστασις, since κτῆσις has \"property\" and the two never meet in a verse."
+
 - lemma: "οὔτε"
   senses:
     - sense: nor
@@ -2629,6 +2691,12 @@
       gloss: ["rouse crowds", "roused crowds", "rouses crowds", "rousing crowds"]
       why: "(LXX, supplied.) To lead a crowd (ὄχλος + ἄγω), stir up the mob: οὐ μὴ ὀχλαγωγήσεις ἐπὶ τὸν οἶκον Ἰακώβ (Amos 7:16), Amaziah forbidding Amos to rouse the people against the house of Jacob, beside μὴ προφήτευε in the same verse."
 
+- lemma: "ὀχλέω"
+  senses:
+    - sense: harass
+      gloss: ["harass", "harassed", "harasses", "harassing"]
+      why: "To crowd upon (ὄχλος \"crowd\"), trouble, harass: ἐάν τινα ὀχλῇ δαιμόνιον ἢ πνεῦμα πονηρόν ... καὶ οὐ μηκέτι ὀχληθῇ (Tobit 6:8); Acts 5:16 ὀχλουμένους ὑπὸ πνευμάτων ἀκαθάρτων. \"Harass\" keeps it apart from ταράσσω \"trouble\"."
+
 - lemma: "ὀχληρία"
   senses:
     - sense: annoyance
@@ -2686,6 +2754,12 @@
       gloss: ["Hochchophpha"]
       why: "Greek Ὁχχοφφά (1 Chronicles 24:13), transliterated by the #182 scheme: Hochchophpha."
 
+- lemma: "ὀψάριον"
+  senses:
+    - sense: dish
+      gloss: ["dish", "dishes"]
+      why: "The diminutive of ὄψον, cooked food eaten with bread: παρετέθη μοι ὀψάρια πλείονα, set before a man at table (Tobit ℵ 2:2); John 6:9, 21:9. \"Dish\" names food served, not one kind of food."
+
 - lemma: "ὀψέ"
   senses:
     - sense: late
@@ -2705,12 +2779,31 @@
       gloss: ["late"]
       why: "Late, late in the season (Exodus 9:32 ὄψιμα γὰρ ἦν, the wheat and spelt not yet up when the hail fell; James 5:7, the late rain). It shares \"late\" with the adverb ὀψέ: English has one plain word, and the part of speech keeps them apart."
 
+- lemma: "ὄψιος"
+  senses:
+    - sense: evening
+      gloss: ["evening"]
+      why: "(LXX, supplied.) Late; the feminine as a noun, the late hour of the day: Ὡς δὲ ὀψία ἐγένετο (Judith 13:1); Matthew 8:16 ὀψίας δὲ γενομένης. \"Evening\" as ἑσπέρα; the two do not meet in one verse."
+
 - lemma: "ὄψις"
   senses:
     - sense: aspect
       dative: "in"
       gloss: ["aspect", "aspects"]
       why: "The look of a thing, appearance, aspect (Genesis 24:16, καλὴ τῇ ὄψει, \"beautiful in aspect\"; John 7:24; 11:44, the face). \"Aspect\" keeps it apart from εἰδέα \"appearance\" and ὅρασις \"sight\"."
+
+- lemma: "ὄψον"
+  senses:
+    - sense: relish
+      gloss: ["relish", "relishes"]
+      why: "(LXX, supplied.) Cooked food eaten with bread: παρέθηκαν ὄψα πλείονα (Tobit 7:9). \"Relish\", as ὄψος, the neuter in -ος Swete prints at Numbers 11:22."
+
+- lemma: "ὀψοποίημα"
+  senses:
+    - sense: dainty
+      plural: "dainties"
+      gloss: ["dainty", "dainties"]
+      why: "(LXX, supplied.) A dish of cookery, a delicacy (ὄψον \"relish\" + ποιέω): ἀπὸ τῶν ὀψοποιημάτων αὐτοῦ (Judith 12:1), from the general's table. \"Dainty\" because ἔδεσμα has \"delicacy\"."
 
 - lemma: "ὄψος"
   senses:

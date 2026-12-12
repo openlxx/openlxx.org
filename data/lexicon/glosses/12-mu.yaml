@@ -1448,6 +1448,13 @@
       gloss: ["witness", "witnesses"]
       why: "A witness, a testimony given or kept (Genesis 21:30 εἰς μαρτύριον; 31:44; Matthew 8:4 εἰς μαρτύριον αὐτοῖς; Acts 7:44 ἡ σκηνὴ τοῦ μαρτυρίου, \"the tent of witness\"). \"Witness\" keeps it apart from μαρτυρία \"testimony\"; μάρτυς, the person, should share \"witness\" only if the owner accepts it."
 
+- lemma: "μαρτύρομαι"
+  senses:
+    - sense: call-to-witness
+      verb: ["call to witness", "called to witness", "called to witness"]
+      gloss: ["call to witness", "called to witness", "calls to witness", "calling to witness"]
+      why: "(LXX, supplied.) Deponent: to call on someone as witness, with the witnesses in the accusative: μαρτυρόμεθα ὑμῖν τὸν οὐρανὸν καὶ τὴν γῆν (Judith 7:28). The same English as διαμαρτύρομαι's sense call-to-witness, its compound, which says the same thing; the two do not meet in one verse."
+
 - lemma: "μάρτυς"
   senses:
     - sense: testifier
@@ -2576,6 +2583,13 @@
       gloss: ["Melcheias"]
       why: "Greek Μελχείας (2 Esdras 13:11), transliterated by the #182 scheme: Melcheias."
 
+- lemma: "Μελχειήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Melcheiel"]
+      why: "Greek Μελχειήλ (Judith 6:15), transliterated by the #182 scheme: Melcheiel. One person in the Greek: Χαρμεὶς υἱὸς Μελχειήλ (Judith 6:15)."
+
 - lemma: "Μελχειράμ"
   senses:
     - sense: name
@@ -3282,6 +3296,10 @@
     - sense: resettle
       gloss: ["resettle", "resettled", "resettles", "resettling"]
       why: "To move people to another home, resettle (μετά + οἰκίζω \"settle\"): μετῴκισαν αὐτοὺς εἰς Μαχαναθεί (1 Chronicles 8:6); Acts 7:4 μετῴκισεν αὐτόν, of Abraham moved into this land; Acts 7:43 μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος. \"Resettle\" keeps it apart from μετάγω \"deport\", ἀποικίζω \"exile\" and the noun μετοικεσία \"deportation\"."
+    - sense: carry-across
+      verb: ["carry across", "carried across", "carried across"]
+      gloss: ["carry across", "carried across", "carries across", "carrying across"]
+      why: "(LXX, supplied.) Of a thing, not people, to move it across to another place: τοὺς μετοικίσαντας αὐτοῖς τὴν ἄφεσιν παρὰ τῆς γερουσίας (Judith 11:14), men to bring the release from the senate over to them. \"Carry across\", shared with ἐκπεράω, which does not meet it in a verse."
 
 - lemma: "μέτοικος"
   senses:
@@ -3439,6 +3457,13 @@
       gloss: ["anyone"]
       why: "The masculine after another negative in its clause (Numbers 16:40 ὅπως ἂν μὴ προσέλθῃ μηθεὶς ἀλλογενής, Swete's θ spelling, \"in order that anyone foreign may not approach\"): the Greek doubles the negation, English takes one, as οὐδείς sense anyone, whose English it shares."
 
+- lemma: "Μηδία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Media"]
+      why: "Greek Μηδία (Tobit; Swete prints both Μηδίαν and Μηδείαν, an ει/ι spelling variant under one lemma), transliterated by the #182 scheme: Media. A place in the Greek: ἄπελθε εἰς τὴν Μηδείαν (Tobit 14:4), ἐν Ἐκβατάνοις τῆς Μηδείας (14:14)."
+
 - lemma: "Μηδικός"
   senses:
     - sense: median
@@ -3471,6 +3496,9 @@
     - sense: no-longer
       gloss: ["no longer"]
       why: "No more, no longer (μή + ἔτι): Exodus 36:6 Ἀνὴρ καὶ γυνὴ μηκέτι ἐργαζέσθωσαν; Mark 9:25; John 5:14; Romans 6:6. It shares \"no longer\" with οὐκέτι, the same word with the other negative, as μηδέ shares \"nor\" with οὐδέ."
+    - sense: any-longer
+      gloss: ["any longer"]
+      why: "After another negative in its clause (Tobit ℵ 3:13 καὶ μὴ ἀκούειν με μηκέτι ὀνειδισμούς), the Greek doubles the negation for strength; English takes one, so the verb keeps \"not\" and μηκέτι is \"any longer\", as οὐκέτι's sense any-longer. \"Not to hear no longer\" would cancel the negation. Chosen by override."
 
 - lemma: "μῆκος"
   senses:
@@ -3550,6 +3578,15 @@
       verb: ["bear rage", "bore rage", "borne rage"]
       gloss: ["bear rage", "bore rage", "borne rage", "bears rage", "bearing rage"]
       why: "(LXX, supplied.) To keep up anger, bear a grudge: οὐ μηνιεῖς τοῖς υἱοῖς τοῦ λαοῦ σου (Leviticus 19:18). The verb of μῆνις \"rage\", whose English it keeps."
+
+- lemma: "μήποτε"
+  senses:
+    - sense: lest
+      gloss: ["lest"]
+      why: "μή + ποτέ written as one word, as Swete prints it in Tobit: \"lest\", as μή ποτε. Matthew 4:6."
+    - sense: perhaps
+      gloss: ["perhaps"]
+      why: "In a question, μήποτε asks whether something may be so: μήποτε κλεψιμαῖόν ἐστιν; (Tobit ℵ 2:13) \"perhaps it is stolen?\"; \"lest\" would not read there. Luke 3:15."
 
 - lemma: "μηρίον"
   senses:
@@ -4354,6 +4391,13 @@
       gloss: ["bar", "bars"]
       why: "(LXX, supplied.) A bar, bolt: the wooden bars run through gold rings along the columns of the tabernacle (Exodus 26:26-29; 35-39); also the bars of gates (Judges 16:3). Tabernacle term: always \"bar\", kept apart from ἀναφορεύς and φορεύς, the poles for carrying."
 
+- lemma: "Μοχμούρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Mochmour"]
+      why: "Greek Μοχμούρ (Judith 7:18), transliterated by the #182 scheme: Mochmour. A place in the Greek: ἐπὶ τοῦ χειμάρρου Μοχμούρ (Judith 7:18), the name of a torrent."
+
 - lemma: "Μοχόρ"
   senses:
     - sense: name
@@ -4478,6 +4522,12 @@
     - sense: myriad-fold
       gloss: ["myriad-fold"]
       why: "(LXX, supplied.) Ten-thousandfold measure (μυρίος \"ten thousand\"): τοὺς ἐχθροὺς ἡμῶν ἐν μυριότητι μαστιγοῖς (Wisdom 12:22). \"Myriad-fold\" keeps the link with μυριάς \"myriad\"."
+
+- lemma: "μυρισμός"
+  senses:
+    - sense: perfuming
+      gloss: ["perfuming", "perfumings"]
+      why: "(LXX, supplied.) An anointing with perfume, from μυρίζω and μύρον \"ointment\" (Judith 16:7, ἠλείψατο τὸ πρόσωπον αὐτῆς ἐν μυρισμῷ)."
 
 - lemma: "μυρμηκιάω"
   senses:

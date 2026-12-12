@@ -272,6 +272,12 @@
       gloss: ["be seated", "am seated", "is seated", "are seated", "was seated", "were seated", "been seated", "being seated"]
       why: "To be seated, sit (Genesis 18:1 καθημένου αὐτοῦ ἐπὶ τῆς θύρας, as he was seated at the door; Matthew 9:9; Revelation 4:2). \"Be seated\" keeps the state apart from καθίζω \"sit\" (sit down)."
 
+- lemma: "καθημερινός"
+  senses:
+    - sense: daily
+      gloss: ["daily"]
+      why: "(LXX, supplied.) Of each day (καθ’ ἡμέραν): εἰς τὴν καθημερινὴν δίαιταν αὐτῆς (Judith 12:15); Acts 6:1. \"Daily\"."
+
 - lemma: "Καθιαιρείν"
   senses:
     - sense: name
@@ -945,6 +951,12 @@
       gloss: ["beetle", "beetles"]
       why: "(LXX, supplied.) A beetle; in καὶ κάνθαρος ἐκ ξύλου φθέγξεται αὐτά (Habakkuk 2:11) the beetle in the woodwork answers the stone crying out of the wall (some take it of a beam-knot or rafter; the Greek word is the insect). \"Beetle\"."
 
+- lemma: "κανθός"
+  senses:
+    - sense: corner
+      gloss: ["corner", "corners"]
+      why: "(LXX, supplied.) The corner of the eye: ἀπὸ τῶν κανθῶν τῶν ὀφθαλμῶν αὐτοῦ (Tobit 11:13), where the genitive says whose corners."
+
 - lemma: "κανοῦν"
   senses:
     - sense: basket
@@ -1335,6 +1347,13 @@
       gloss: ["Karchedon"]
       why: "Greek Καρχηδών (Isaiah 23:1), transliterated by the #182 scheme: Karchedon. A place in the Greek: ἀπέλθατε εἰς Καρχηδόνα ὀλολύξατε οἱ (Isaiah 23:6)."
 
+- lemma: "Κασερείν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kaserein"]
+      why: "Greek Κασερείν (Tobit ℵ 11:1), transliterated by the #182 scheme: Kaserein. A place in the Greek: ὡς ἤγγισαν εἰς Κασερείν, ἥ ἐστιν κατέναντι Νινευή (Tobit ℵ 11:1)."
+
 - lemma: "Κασία"
   senses:
     - sense: name
@@ -1509,6 +1528,12 @@
     - sense: laughingstock
       gloss: ["laughingstock", "laughingstocks"]
       why: "(LXX, supplied.) An object of laughter, a mockery (καταγελάω \"laugh at\"): μυκτηρισμὸν καὶ καταγέλωτα τοῖς κύκλῳ ἡμῶν (Psalm 43:14). \"Laughingstock\" keeps it apart from γέλως \"laughter\", μυκτηρισμός \"derision\" and ὀνειδισμός \"disgrace\" in the same verse."
+
+- lemma: "κατάγελως"
+  senses:
+    - sense: laughingstock
+      gloss: ["laughingstock", "laughingstocks"]
+      why: "(LXX, supplied.) κατά + γέλως \"laughter\", one laughed at: γενώμεθα κατάγελως καὶ ὀνειδισμός (Tobit ℵ 8:10)."
 
 - lemma: "καταγηράω"
   senses:
@@ -1812,6 +1837,9 @@
       verb: ["lay down", "laid down", "laid down"]
       gloss: ["lay down", "laid down", "lays down", "laying down"]
       why: "To lay down, make recline; in the passive to be laid down, take to bed (Exodus 21:18, κατακλιθῇ δὲ ἐπὶ τὴν κοίτην, of the injured man; Luke 9:14-15; 14:8, reclining at table). The past \"lay down\" of κοιμάομαι \"lie down\" is a different verb; \"lay down\" here is always transitive or passive. (LXX form supplied.)"
+    - sense: recline
+      gloss: ["recline", "reclined", "reclines", "reclining"]
+      why: "The middle, to lay oneself down, recline at a meal: εἰς τὸ ἐσθίειν κατακλινομένην ἐπ’ αὐτῶν (Judith 12:15), on the sheepskins. Chosen in the form row. \"Recline\" as ἀναπίπτω; the two do not meet in one verse."
 
 - lemma: "κατάκλιτος"
   senses:
@@ -2207,6 +2235,13 @@
     - sense: pierce
       gloss: ["pierce", "pierced", "pierces", "piercing"]
       why: "To prick, stab; passive, to be pierced, stung with grief (Genesis 34:7, κατενύχθησαν οἱ ἄνδρες, the men were pierced; Acts 2:37, κατενύγησαν τὴν καρδίαν)."
+
+- lemma: "κατανωτίζομαι"
+  senses:
+    - sense: turn-the-back
+      verb: ["turn back on", "turned back on", "turned back on"]
+      gloss: ["turn back on", "turned back on", "turns back on", "turning back on"]
+      why: "(LXX, supplied.) To put behind one's back (νῶτος \"back\"), turn one's back on, refuse: διὰ τί κατενωτίσαντο τοῦ μὴ ἐλθεῖν εἰς ἀπάντησίν μοι (Judith 5:4). \"Turn back on\" from the νῶτος in it; παροράω has \"disregard\" and ἀπαναίνομαι \"spurn\"."
 
 - lemma: "καταξηραίνω"
   senses:
@@ -2650,6 +2685,7 @@
 - lemma: "κατασοφίζομαι"
   senses:
     - sense: outwit
+      verb: ["outwit", "outwitted", "outwitted"]
       gloss: ["outwit", "outwitted", "outwits", "outwitting"]
       why: "To get the better of by cunning, outwit (Exodus 1:10 δεῦτε οὖν κατασοφισώμεθα αὐτούς, Pharaoh's plan; Acts 7:19 κατασοφισάμενος τὸ γένος ἡμῶν, of the same plan). From σοφός \"wise\"."
 
@@ -2759,6 +2795,10 @@
       verb: ["lay low", "laid low", "laid low"]
       gloss: ["lay low", "laid low", "lays low", "laying low"]
       why: "(LXX, supplied.) To strew on the ground, lay low, of the slain (Numbers 14:16 κατέστρωσεν αὐτοὺς ἐν τῇ ἐρήμῳ; 1 Corinthians 10:5 κατεστρώθησαν ἐν τῇ ἐρήμῳ, recalling it)."
+    - sense: lay-out
+      verb: ["lay out", "laid out", "laid out"]
+      gloss: ["lay out", "laid out", "lays out", "laying out"]
+      why: "To spread out, lay out (κατά + στρώννυμι \"spread\"), of a meal set before a guest: συνέταξεν καταστρῶσαι αὐτῇ ἀπὸ τῶν ὀψοποιημάτων αὐτοῦ (Judith 12:1). Chosen by word override; lay-low stays the sense for laying men low (Judith 14:4)."
 
 - lemma: "κατασύρω"
   senses:
@@ -3125,6 +3165,12 @@
       gloss: ["press", "pressed", "presses", "pressing"]
       why: "(LXX, supplied.) To press hard, urge on, of a creditor pressing a debtor (Exodus 22:25 οὐκ ἔσῃ αὐτὸν κατεπείγων). Kept apart from ἐνέχω \"press hard\"."
 
+- lemma: "κατεπίθυμος"
+  senses:
+    - sense: desirous
+      gloss: ["desirous"]
+      why: "(LXX, supplied.) Very eager for, with the genitive (κατά + ἐπιθυμία \"desire\"): ἦν κατεπίθυμος σφόδρα τοῦ συγγενέσθαι μετ’ αὐτῆς (Judith 12:16). \"Desirous\", with \"of\" for the genitive."
+
 - lemma: "κατεπικύπτω"
   senses:
     - sense: stoop-down-upon
@@ -3176,6 +3222,12 @@
     - sense: steer
       gloss: ["steer", "steered", "steers", "steering"]
       why: "(LXX sense, supplied.) Transitive, to make go straight, direct: κατηύθυνεν Κύριος τὴν βασιλείαν ἐν χειρὶ αὐτοῦ (2 Chronicles 17:5); Hezekiah κατηύθυνεν αὐτὰ κάτω, the waters (32:30); 1 Thessalonians 3:11; Luke 1:79. \"Steer\" because συντάσσω has \"direct\" and ὁδηγέω \"guide\". Chosen by form row."
+
+- lemma: "κατευλογέω"
+  senses:
+    - sense: bless
+      gloss: ["bless", "blessed", "blesses", "blessing"]
+      why: "κατά + εὐλογέω, to bless over and over: κατευλόγει Ῥαγουὴλ καὶ Ἔδναν (Tobit 11:1), κατευλόγησεν αὐτὴν λέγων (11:17). It shares \"bless\" with εὐλογέω, as ἐνευλογέω does; the alignment shows which verb stands behind it."
 
 - lemma: "κατευοδόω"
   senses:
@@ -4055,6 +4107,13 @@
       gloss: ["play harp", "played harp", "plays harp", "playing harp"]
       why: "(LXX, supplied.) To play the κιθάρα \"harp\" (1 Corinthians 14:7; Revelation 14:2): καλῶς κιθάρισον (Isaiah 23:16)."
 
+- lemma: "Κιλικία"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kilikia"]
+      why: "Greek Κιλικία (Judith 1:7), transliterated by the #182 scheme: Kilikia. A place in the Greek: τοὺς κατοικοῦντας τὴν Κιλικίαν (Judith 1:7), τὰ ὅρια τῆς Κιλικίας (1:12; 2:25)."
+
 - lemma: "κινδυνεύω"
   senses:
     - sense: be-in-danger
@@ -4250,6 +4309,12 @@
     - sense: steal
       gloss: ["steal", "stole", "stolen", "steals", "stealing"]
       why: "To steal."
+
+- lemma: "κλεψιμαῖος"
+  senses:
+    - sense: stolen
+      gloss: ["stolen"]
+      why: "(LXX, supplied.) Got by theft, stolen (κλέπτω \"steal\"): μὴ κλεψιμαῖόν ἐστιν; (Tobit 2:13), of a kid."
 
 - lemma: "κληδονίζομαι"
   senses:
@@ -4618,6 +4683,12 @@
       gloss: ["partner", "partners"]
       why: "A sharer, companion (Luke 5:10; 2 Corinthians 8:23): καὶ ἐποίησαν κοινωνοὺς καὶ ἐχάραξαν τοῦ παροργίσαι τὸν κύριον (4 Kingdoms 17:11), among the deeds on the high places, the Greek word in its own sense."
 
+- lemma: "κοινῶς"
+  senses:
+    - sense: in-common
+      gloss: ["in common"]
+      why: "(LXX, supplied.) The adverb of κοινός \"common\": ὤρθρευσαν κοινῶς (Tobit 9:6), they did it together."
+
 - lemma: "κοιτάζομαι"
   senses:
     - sense: bed-down
@@ -4898,6 +4969,13 @@
     - sense: toil
       gloss: ["toil", "toils"]
       why: "Toil, wearying labor, trouble (Genesis 31:42 τὸν κόπον τῶν χειρῶν μου; John 4:38; 1 Corinthians 3:8). \"Toil\" because \"labor\" is ἐργασία's."
+
+- lemma: "κοπόω"
+  senses:
+    - sense: weary
+      verb: ["weary", "wearied", "wearied"]
+      gloss: ["weary", "wearied", "wearies", "wearying"]
+      why: "(LXX, supplied.) To tire out (κόπος \"labor\"); passive, to be worn out: ἦσαν γὰρ πάντες κεκοπωμένοι (Judith 13:1), the servants after the long drinking. \"Weary\" keeps it apart from κοπιάω."
 
 - lemma: "κοπρία"
   senses:
@@ -5476,6 +5554,12 @@
       gloss: ["hide", "hid", "hidden", "hides", "hiding"]
       why: "(Supplied in Genesis 3:8, 10.) To hide. The aorist passive (ἐκρύβησαν) is intransitive \"hid\", as in John 8:59."
 
+- lemma: "κρυπτῶς"
+  senses:
+    - sense: hiddenly
+      gloss: ["hiddenly"]
+      why: "(LXX, supplied.) The adverb of κρυπτός \"hidden\": καλέσας τοὺς δύο κρυπτῶς εἶπεν αὐτοῖς (Tobit 12:6), calling the two aside. \"Hiddenly\" follows κρυπτός \"hidden\"; it shares the English with κεκρυμμένως, since κρυφῇ has \"secretly\" and λάθρᾳ \"covertly\"."
+
 - lemma: "κρυσταλλοειδής"
   senses:
     - sense: crystal-like
@@ -5600,6 +5684,13 @@
       gloss: ["bean", "beans"]
       why: "(LXX, supplied.) A bean, beans as food: καὶ κύαμον καὶ φακόν, among the provisions brought to David at Mahanaim (2 Kingdoms 17:28); the singular as a collective."
 
+- lemma: "Κυαμών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kyamon"]
+      why: "Greek Κυαμών (Judith 7:3, genitive Κυαμῶνος), transliterated by the #182 scheme: Kyamon. A place in the Greek: ἕως Κυαμῶνος ἥ ἐστιν ἀπέναντι τοῦ Ἐσδρηλών (Judith 7:3)."
+
 - lemma: "κυβερνάω"
   senses:
     - sense: pilot
@@ -5625,6 +5716,13 @@
     - sense: cube
       gloss: ["cube", "cubes"]
       why: "(LXX, supplied.) A cube, a squared block: ἐπὶ κύβοις χρυσοῖς καὶ ἀργυροῖς (Esther 1:6), the hangings fastened on gold and silver blocks."
+
+- lemma: "Κυδιώς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kydios"]
+      why: "Greek Κυδιώς (Tobit 1:2), transliterated by the #182 scheme: Kydios. A place in the Greek: ἐκ δεξιῶν Κυδιὼς τῆς Νεφθαλείμ, a landmark for Θίσβη (Tobit 1:2)."
 
 - lemma: "κυδοιμός"
   senses:
@@ -6000,12 +6098,25 @@
       gloss: ["carousal", "carousals"]
       why: "A drunken revel, a festal procession: ἐμμανεῖς ἐξάλλων θεσμῶν κώμους ἄγοντες (Wisdom 14:23); Romans 13:13. \"Carousal\" because κατατρυφάω has \"revel\"."
 
+- lemma: "Κωνά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kona"]
+      why: "Greek Κωνά (Judith 4:4), transliterated by the #182 scheme: Kona. A place in the Greek: εἰς πᾶν ὅριον Σαμαρίας καὶ Κωνά (Judith 4:4)."
+
 - lemma: "Κωνενιά"
   senses:
     - sense: name
       person: true
       gloss: ["Konenia"]
       why: "Greek Κωνενιά (1 Chronicles 15:22), transliterated by the #182 scheme: Konenia."
+
+- lemma: "κωνώπιον"
+  senses:
+    - sense: gnat-net
+      gloss: ["gnat-net", "gnat-nets"]
+      why: "(LXX, supplied.) A net or curtain against gnats, from κώνωψ \"gnat\": Olophernes resting ἐπὶ τῆς κλίνης αὐτοῦ ἐν τῷ κωνωπίῳ, of purple and gold (Judith 10:21). \"Gnat-net\" keeps the word's own make."
 
 - lemma: "κώπη"
   senses:

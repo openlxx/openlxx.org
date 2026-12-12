@@ -63,6 +63,12 @@
       gloss: ["chabratha"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated by the Greek and printed lowercase by Swete, a stretch of land (Genesis 35:16 ἤγγισεν χαβραθὰ εἰς γῆν; 48:7 κατὰ τὸν ἱππόδρομον χαβραθὰ τῆς γῆς, set beside the hippodrome as a distance). The English transliterates it as the Greek does, lowercase, since it is not a name."
 
+- lemma: "Χαβρείς"
+  senses:
+    - sense: name
+      gloss: ["Chabreis"]
+      why: "Greek Χαβρείς (Judith 6:15 Χαβρεὶς, 8:10 accusative Χάβρειν), transliterated by the #182 scheme: Chabreis. One of the elders of Baityloua (Judith 8:10 τοὺς πρεσβυτέρους τῆς πόλεως αὐτῆς)."
+
 - lemma: "Χαβώρ"
   senses:
     - sense: name
@@ -89,6 +95,12 @@
       person: true
       gloss: ["Chailon"]
       why: "Greek Χαιλών (Numbers 1:9), transliterated by the #182 scheme: Chailon. One person in the Greek: Ἐλιὰβ υἱὸς Χαιλών (Numbers 1:9)."
+
+- lemma: "χαιρετίζω"
+  senses:
+    - sense: greet
+      gloss: ["greet", "greeted", "greets", "greeting"]
+      why: "(LXX, supplied.) From χαῖρε, the word of greeting: ἐχαιρέτισεν αὐτὸν καὶ αὐτὸς αὐτούς (Tobit 7:1). It shares \"greet\" with ἀσπάζομαι."
 
 - lemma: "χαίρω"
   senses:
@@ -526,6 +538,13 @@
       gloss: ["Charmeis"]
       why: "Greek Χαρμεις (Jeremiah 46:2), transliterated by the #182 scheme: Charmeis."
 
+- lemma: "Χαρμείς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Charmeis"]
+      why: "Greek Χαρμείς (Judith 6:15), transliterated by the #182 scheme: Charmeis. One person in the Greek: Χαρμεὶς υἱὸς Μελχειήλ (Judith 6:15)."
+
 - lemma: "Χαρμί"
   senses:
     - sense: name
@@ -542,7 +561,7 @@
 - lemma: "χαρμοσύνη"
   senses:
     - sense: joyfulness
-      gloss: ["joyfulness"]
+      gloss: ["joyfulness", "joyfulnesses"]
       why: "(LXX, supplied.) Joy, rejoicing, a feast of joy (χάρμα, from χαίρω \"rejoice\"): θυσίαν εὐχὴν χαρμοσύνης, \"sacrifice, vow of joyfulness\" (Leviticus 22:29). \"Joyfulness\" leaves \"joy\" for χαρά and \"gladness\" for εὐφροσύνη."
 
 - lemma: "χαροποιός"
@@ -777,6 +796,13 @@
       gloss: ["hand", "hands"]
       why: "Hand. Greek often has the article where English has a possessive (τὴν χεῖρα, Genesis 3:22): the literal layer keeps \"the hand\"."
 
+- lemma: "χειραγωγέω"
+  senses:
+    - sense: lead-by-hand
+      verb: ["lead by hand", "led by hand", "led by hand"]
+      gloss: ["lead by hand", "led by hand", "leads by hand", "leading by hand"]
+      why: "(LXX, supplied.) χείρ + ἄγω, to lead by the hand, as the blind are led: ὑπὸ μηδενὸς χειραγωγούμενον (Tobit ℵ 11:16)."
+
 - lemma: "Χειράμ"
   senses:
     - sense: name
@@ -789,6 +815,12 @@
     - sense: manage
       gloss: ["manage", "managed", "manages", "managing"]
       why: "(LXX, supplied.) To handle, administer (χείρ \"hand\"): τῶν πιστευθέντων χειρίζειν φίλων τὰ πράγματα (Esther E:5)."
+
+- lemma: "χειρόγραφον"
+  senses:
+    - sense: handwriting
+      gloss: ["handwriting", "handwritings"]
+      why: "χείρ + γράφω, a thing written by hand, a signed bond: ἔδωκεν αὐτῷ τὸ χειρόγραφον (Tobit 9:5)."
 
 - lemma: "χειροπέδη"
   senses:
@@ -853,6 +885,12 @@
       gloss: ["Cheleththei"]
       why: "Greek Χελεθθεί (1 Kingdoms 30:14), transliterated by the #182 scheme: Cheleththei."
 
+- lemma: "Χελεούλ"
+  senses:
+    - sense: name
+      gloss: ["Cheleoul"]
+      why: "Greek Χελεούλ (Judith 1:6), transliterated by the #182 scheme: Cheleoul. εἰς παράταξιν υἱῶν Χελεούλ (Judith 1:6)."
+
 - lemma: "χελιδών"
   senses:
     - sense: swallow
@@ -905,6 +943,13 @@
       gloss: ["Chelmath"]
       why: "Greek Χελμάθ (1 Kingdoms 26:1), transliterated by the #182 scheme: Chelmath."
 
+- lemma: "Χελούς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chelous"]
+      why: "Greek Χελούς (Judith 1:9), transliterated by the #182 scheme: Chelous. A place in the Greek: ἕως Ἰερουσαλὴμ καὶ Βαιτανὴ καὶ Χελούς (Judith 1:9)."
+
 - lemma: "Χελχά"
   senses:
     - sense: name
@@ -917,6 +962,12 @@
     - sense: tortoise
       gloss: ["tortoise", "tortoises"]
       why: "(LXX, supplied.) A tortoise: τὰ θυσιαστήρια αὐτῶν ὡς χελῶναι ἐπὶ χέρσον ἀγροῦ (Hosea 12:11), their altars squatting like tortoises on a dry field."
+
+- lemma: "χελωνίς"
+  senses:
+    - sense: threshold
+      gloss: ["threshold", "thresholds"]
+      why: "(LXX, supplied.) From χελώνη \"tortoise\", a thing shaped like its shell; the threshold or raised step of a room: εὗρεν αὐτὸν ἐπὶ τῆς χελωνίδος ἐριμμένον νεκρόν (Judith 14:15), the body thrown off the bed. \"Threshold\"; the shape could also be a footstool, and the verse does not settle it."
 
 - lemma: "Χενάρα"
   senses:
@@ -1420,6 +1471,12 @@
       gloss: ["string", "strings"]
       why: "(LXX, supplied.) A gut string of an instrument: αἰνεῖτε αὐτὸν ἐν χορδαῖς καὶ ὀργάνῳ (Psalm 150:4). The noun; ἐνείρω has the verb \"string\", another word."
 
+- lemma: "χορεία"
+  senses:
+    - sense: dancing
+      gloss: ["dancing", "dancings"]
+      why: "(LXX, supplied.) Dancing in a chorus, from χορεύω (Judith 15:13, προῆλθεν ... ἐν χορείᾳ). \"Dancing\" because χορός has \"dance\"."
+
 - lemma: "χορεύω"
   senses:
     - sense: dance-in-chorus
@@ -1856,6 +1913,19 @@
       gloss: ["stem-pot", "stem-pots"]
       why: "(LXX, supplied.) A pot on a stem (χύτρα \"pot\" + καυλός \"stalk\"), the bronze basins set on the ten stands: ἐποίησεν δέκα χυτροκαύλους χαλκοῦς (3 Kingdoms 7:38, 43). \"Stem-pot\" keeps the parts of the word; \"cauldron\" is λέβης's and \"laver\" λουτήρ's."
 
+- lemma: "Χωβά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Choba"]
+      why: "(LXX, supplied.) Greek Χωβά (Judith 15:5), transliterated by the #182 scheme: Choba. Swete also prints Χωβαί (Judith 15:4), a different form, so its own lemma. A place in the Greek: ἔκοπτον αὐτοὺς ἕως Χωβά (Judith 15:5)."
+
+- lemma: "Χωβαί"
+  senses:
+    - sense: name
+      gloss: ["Chobai"]
+      why: "(LXX, supplied.) Greek Χωβαί (Judith 15:4), transliterated by the #182 scheme: Chobai. Swete prints Χωβά at 15:5, a different form, so its own lemma."
+
 - lemma: "Χωβάλ"
   senses:
     - sense: name
@@ -1895,6 +1965,12 @@
       plural: "chothareth"
       gloss: ["chothareth"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated and lowercase, what sits on the heads of the pillars: γωλὰθ τῇ χωθαρὲθ ἐπὶ τῶν κεφαλῶν τῶν στύλων (2 Chronicles 4:12-13). Transliterated by its sound; close to χωθάρ (4 Kingdoms 25:17), also on a pillar, but kept as its own word because the Greek spells it differently. Indeclinable."
+
+- lemma: "Χωλά"
+  senses:
+    - sense: name
+      gloss: ["Chola"]
+      why: "(LXX, supplied.) Greek Χωλά (Judith 15:4), transliterated by the #182 scheme: Chola."
 
 - lemma: "χωλαίνω"
   senses:
@@ -1981,6 +2057,13 @@
     - sense: smelt
       gloss: ["smelt", "smelted", "smelts", "smelting"]
       why: "(LXX sense, supplied.) To melt metal down in a furnace to refine it, with no mold: Israel mixed like dross into silver, καθὼς εἰσδέχεται ἄργυρος ... εἰς μέσον καμίνου ... οὕτως ... χωνεύσω ὑμᾶς, ὃν τρόπον χωνεύεται ἀργύριον ἐν μέσῳ καμίνου (Ezekiel 22:20-22). Shares \"smelt\" with its noun χώνευσις \"smelting\". Chosen by form row."
+
+- lemma: "χώννυμι"
+  senses:
+    - sense: heap-up
+      verb: ["heap up", "heaped up", "heaped up"]
+      gloss: ["heap up", "heaped up", "heaps up", "heaping up"]
+      why: "(LXX, supplied.) To heap up earth, to fill in: ἐκέλευσεν ... χῶσαι τὸν τάφον (Tobit 8:18)."
 
 - lemma: "χώρα"
   senses:

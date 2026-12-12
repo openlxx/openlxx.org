@@ -63,6 +63,13 @@
       gloss: ["Gabaeth"]
       why: "Greek Γαβαέθ (2 Kingdoms 23:29), transliterated by the #182 scheme: Gabaeth. One person in the Greek: Ῥειβὰ ἐκ Γαβαὲθ υἱὸς Βενιαμεὶν (2 Kingdoms 23:29)."
 
+- lemma: "Γαβαήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gabael", "Gabael's"]
+      why: "Greek Γαβαήλ (Tobit 1:14), transliterated by the #182 scheme: Gabael. One person in the Greek: ηὐλίσθη παρὰ Γαβαήλ, καὶ ἔδωκεν αὐτῷ τὸ χειρόγραφον (Tobit 9:5)."
+
 - lemma: "Γαβαηρά"
   senses:
     - sense: name
@@ -153,6 +160,13 @@
       gloss: ["Gaber"]
       why: "Greek Γάβερ (Numbers 33:35), transliterated by the #182 scheme: Gaber."
 
+- lemma: "Γάβηλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gabelos"]
+      why: "Greek Γάβηλος, the nominative of Γαβήλῳ (Tobit ℵ 1:14), transliterated by the #182 scheme: Gabelos. The nominative is not printed in these chapters, so assumed from the dative. One person in the Greek: παρεθέμην Γαβήλῳ ... τῷ ἀδελφῷ (Tobit ℵ 1:14)."
+
 - lemma: "Γαβηρωχαμάα"
   senses:
     - sense: name
@@ -171,6 +185,20 @@
       person: true
       gloss: ["Gabouza"]
       why: "Greek Γαβουζά (3 Kingdoms 16:28a), transliterated by the #182 scheme: Gabouza."
+
+- lemma: "Γαβρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gabrei"]
+      why: "(LXX, supplied.) Greek Γαβρεί, indeclinable (Tobit ℵ 1:14, 4:20), transliterated by the #182 scheme: Gabrei. One person in the Greek: Γαβαήλῳ τῷ τοῦ Γαβρεί, \"Gabael the [one] of Gabrei\" (Tobit ℵ 4:20)."
+
+- lemma: "Γαβρείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gabreias"]
+      why: "Greek Γαβρείας, printed in the genitive Γαβρεία (Tobit 4:20), transliterated by the #182 scheme: Gabreias. One person in the Greek: Γαβαήλῳ τῷ τοῦ Γαβρεία, the father named after the article."
 
 - lemma: "Γαβριήλ"
   senses:
@@ -393,6 +421,13 @@
       gentilic: true
       gloss: ["Gaian"]
       why: "Greek Γαιάν (1 Chronicles 7:28), transliterated by the #182 scheme: Gaian."
+
+- lemma: "Γαιβαί"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gaibai"]
+      why: "Greek Γαιβαί (Judith 3:10), transliterated by the #182 scheme: Gaibai. A place in the Greek: ἀνὰ μέσον Γαιβαὶ καὶ Σκυθῶν πόλεως (Judith 3:10)."
 
 - lemma: "Γαιβάλ"
   senses:
@@ -795,6 +830,14 @@
       gloss: ["Garizein"]
       why: "Greek Γαριζείν (Deuteronomy 11:29), transliterated by the #182 scheme: Garizein. A place in the Greek: πλησίον ὄρους Γαριζείν καὶ οἳ (Joshua 8:33)."
 
+- lemma: "Γάρραι"
+  senses:
+    - sense: name
+      place: true
+      plural: "Garrai"
+      gloss: ["Garrai"]
+      why: "(LXX, supplied.) Greek Γάρρας (Tobit ℵ 5:6), an accusative plural after εἰς; the nominative Γάρραι is assumed from it, transliterated by the #182 scheme: Garrai. A place in the Greek: ἀπὸ Ἐκβατάνων εἰς Γάρρας (Tobit ℵ 5:6)."
+
 - lemma: "Γαρτασεί"
   senses:
     - sense: name
@@ -842,6 +885,12 @@
     - sense: swagger
       gloss: ["swagger"]
       why: "(LXX, supplied.) Proud bearing, exultation: γαυρίαμα δὲ δρακόντων ἐσβέσθη (Job 4:10), from γαυριόω \"exult\". Swagger, because exultation belongs to ἀγαλλίαμα."
+
+- lemma: "γαυριάω"
+  senses:
+    - sense: exult
+      gloss: ["exult", "exulted", "exults", "exulting"]
+      why: "(LXX, supplied.) To carry oneself proudly, exult: Judith 9:7 ἐγαυρίασαν ἐν βραχίονι πεζῶν, of the Assyrians. A contract verb in -άω (aorist ἐγαυρίασα), beside γαυριόω and γαυρόω of the same meaning, which also have \"exult\"."
 
 - lemma: "γαυριόω"
   senses:
@@ -1539,6 +1588,13 @@
       verb: ["grow old", "grew old", "grown old"]
       gloss: ["grow old", "grew old", "grown old", "grows old", "growing old"]
       why: "To grow old (Genesis 18:13 ἐγὼ δὲ γεγήρακα \"but I have grown old\"; John 21:18; Hebrews 8:13)."
+
+- lemma: "γηροβοσκέω"
+  senses:
+    - sense: tend-in-old-age
+      verb: ["tend in old age", "tended in old age", "tended in old age"]
+      gloss: ["tend in old age", "tended in old age", "tends in old age", "tending in old age"]
+      why: "(LXX, supplied.) To feed and tend someone in old age (γῆρας \"old age\" + βόσκω \"feed\"): ἐγηροβόσκησεν αὐτοὺς ἐντίμως (Tobit ℵ 14:13)."
 
 - lemma: "Γηρσάμ"
   senses:

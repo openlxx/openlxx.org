@@ -115,6 +115,13 @@
       gloss: ["moist"]
       why: "Moist, green, still full of sap (Luke 23:31 ἐν ὑγρῷ ξύλῳ, \"in the green wood\"): νευραὶ ὑγραί, bowstrings not yet dried (Judges 16:7-8). (LXX form supplied.)"
 
+- lemma: "Ὑδάσπης"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Hydaspes"]
+      why: "Greek Ὑδάσπης (Judith 1:6), transliterated by the #182 scheme: Hydaspes. A place in the Greek, a river beside two others: οἱ κατοικοῦντες τὸν Εὐφράτην καὶ τὸν Τίγριν καὶ τὸν Ὑδάσπην (Judith 1:6)."
+
 - lemma: "ὑδραγωγός"
   senses:
     - sense: conduit
@@ -509,6 +516,12 @@
       gloss: ["lie above", "lay above", "lain above", "lies above", "lying above"]
       why: "(LXX, supplied.) To lie above, and so to surpass (ὑπέρ + κεῖμαι \"lie\"): σὺ δὲ ὑπέρκεισαι καὶ ὑπερῆρας πάσας (Proverbs 31:29). The literal \"lie above\" keeps κεῖμαι's English."
 
+- lemma: "ὑπερκεράω"
+  senses:
+    - sense: outflank
+      gloss: ["outflank", "outflanked", "outflanks", "outflanking"]
+      why: "(LXX, supplied.) To get beyond an army's wing (κέρας, the wing of a line), to outflank (Judith 15:5, ὑπερεκέρασαν αὐτοὺς πληγῇ μεγάλῃ)."
+
 - lemma: "ὑπέρμαχος"
   senses:
     - sense: defending
@@ -609,6 +622,13 @@
     - sense: terrifying
       gloss: ["terrifying"]
       why: "(LXX, supplied.) Exceedingly fearful (ὑπέρ + φόβος), of the fourth beast: καὶ ὑπερφόβου (Daniel 7:19 Old Greek). \"Terrifying\" because φοβερός has \"fearful\"."
+
+- lemma: "ὑπερφωνέω"
+  senses:
+    - sense: sound-out
+      verb: ["sound out", "sounded out", "sounded out"]
+      gloss: ["sound out", "sounded out", "sounds out", "sounding out"]
+      why: "(LXX, supplied.) ὑπέρ + φωνέω: to sound with the voice over and above, to sound out loud (Judith 15:14, ὑπερεφώνει πᾶς ὁ λαὸς τὴν αἴνεσιν ταύτην, the people answering Ioudeith's song)."
 
 - lemma: "ὑπερχαρής"
   senses:
@@ -749,6 +769,12 @@
       gloss: ["indicate", "indicated", "indicates", "indicating"]
       why: "To show, point out, indicate (Luke 3:7; 6:47; Acts 20:35). 3 Kingdoms 9:20 πάντα τὸν λαὸν τὸν ὑποδεδειγμένον ὑπὸ τοῦ Χετταίου, as Swete prints it, where the parallel 2 Chronicles 8:7 has ὁ λαὸς ὁ καταλειφθεὶς ἀπὸ τοῦ Χετταίου: perhaps a corruption of ὑπολελειμμένον. \"Indicate\" keeps it apart from δείκνυμι \"show\" and παραδείκνυμι \"point out\". For the owner."
 
+- lemma: "ὑποδέχομαι"
+  senses:
+    - sense: welcome
+      gloss: ["welcome", "welcomed", "welcomes", "welcoming"]
+      why: "ὑπό + δέχομαι, to receive a guest under one's roof: ὑπεδέξαντο αὐτοὺς προθύμως (Tobit 7:8)."
+
 - lemma: "ὑποδέω"
   senses:
     - sense: shoe
@@ -769,6 +795,12 @@
     - sense: undergarment
       gloss: ["undergarment", "undergarments"]
       why: "(LXX, supplied.) A garment one slips into, worn under (ὑπό + δύω): the high priest's ὑποδύτης ποδήρης ὅλος ὑακίνθινος \"foot-length undergarment all blue\" (Exodus 28:31-34). \"Undergarment\" keeps it apart from στολή \"robe\", χιτών \"tunic\" and ἱμάτιον. Use this English in every tabernacle chapter."
+
+- lemma: "ὑποδύω"
+  senses:
+    - sense: slip-under
+      gloss: ["slip under", "slipped under", "slips under", "slipping under"]
+      why: "(LXX, supplied.) To go down (δύω) under, slip in beneath: ὑποδύσαντες ὑποκάτω τοῦ ὄρους (Judith 6:13), the men going in under cover at the foot of the mountain; ὑποδύτης, the garment worn under, is \"undergarment\"."
 
 - lemma: "ὑποζύγιον"
   senses:

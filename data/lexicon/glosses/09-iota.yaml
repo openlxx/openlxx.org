@@ -170,6 +170,12 @@
       gloss: ["Iael"]
       why: "Greek Ἰαήλ (2 Esdras 10:43), transliterated by the #182 scheme: Iael."
 
+- lemma: "Ἰαθάν"
+  senses:
+    - sense: name
+      gloss: ["Iathan"]
+      why: "Greek Ἰαθάν (Tobit 5:14), transliterated by the #182 scheme: Iathan."
+
 - lemma: "Ἰαιεήλ"
   senses:
     - sense: name
@@ -1384,6 +1390,13 @@
       gloss: ["Iemna"]
       why: "Greek Ἰεμνά (Genesis 46:17), transliterated by the #182 scheme: Iemna."
 
+- lemma: "Ἰεμνάαν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Iemnaan"]
+      why: "Greek Ἰεμνάαν (Judith 2:28), transliterated by the #182 scheme: Iemnaan. A place in the Greek: πάντας τοὺς κατοικοῦντας Ἰεμνάαν (Judith 2:28)."
+
 - lemma: "Ἰεμολόχ"
   senses:
     - sense: name
@@ -1622,6 +1635,13 @@
       gloss: ["Ierobaal"]
       why: "Greek Ἰεροβάαλ (Judges 8:35), transliterated by the #182 scheme: Ierobaal."
 
+- lemma: "Ἰεροβεάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ierobeam"]
+      why: "Greek Ἰεροβεάμ (Tobit ℵ 1:5), transliterated by the #182 scheme: Ierobeam. Sinaiticus's form with ε, a different form from Ἰεροβοάμ, so its own lemma (rule 8). One person in the Greek: Ἰεροβεὰμ ὁ βασιλεὺς Ἰσραήλ (Tobit ℵ 1:5)."
+
 - lemma: "Ἰεροβοάμ"
   senses:
     - sense: name
@@ -1638,6 +1658,7 @@
 - lemma: "Ἱεροσόλυμα"
   senses:
     - sense: name
+      plural: "Hierosolyma"
       gloss: ["Hierosolyma"]
       why: "Greek Ἱεροσόλυμα, transliterated by the #182 scheme: Hierosolyma. Swete's Ἰερουσαλήμ is a different form of the name and its own lemma (#182)."
 
@@ -2381,6 +2402,14 @@
     - sense: name
       gloss: ["Ioudas"]
       why: "Greek Ἰούδας (Genesis 29:35), transliterated by the #182 scheme: Ioudas."
+
+- lemma: "Ἰουδείθ"
+  senses:
+    - sense: name
+      person: true
+      female: true
+      gloss: ["Ioudeith"]
+      why: "Greek Ἰουδείθ (Judith 8:1), transliterated by the #182 scheme: Ioudeith. One woman: Ἰουδεὶθ θυγάτηρ Μεραρεί (Judith 8:1), a feminine kin noun in apposition."
 
 - lemma: "Ἰουδείν"
   senses:

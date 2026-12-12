@@ -561,6 +561,12 @@
       gloss: ["perfect", "perfected", "perfects", "perfecting"]
       why: "To make complete, perfect (John 17:23; Hebrews 2:10; 5:9; 7:28): in Exodus the ordination of the priests, τελειώσεις Ἀαρὼν τὰς χεῖρας \"you will perfect the hands of Aaron\" (29:9, 29, 33, 35), the consecrating that completes them for service. \"Perfect\", the verb of τέλειος as that entry says; the noun τελείωσις is \"perfection\". Hebrews uses the same words of priesthood (7:11, 28). Use this English in every tabernacle chapter."
 
+- lemma: "τελείως"
+  senses:
+    - sense: perfectly
+      gloss: ["perfectly"]
+      why: "Adverb of τέλειος \"perfect\": τελείως πρᾶγμα ποιήσει μετὰ σοῦ ὁ θεός (Judith 11:6); 1 Peter 1:13. \"Perfectly\", from \"perfect\"."
+
 - lemma: "τελείωσις"
   senses:
     - sense: perfection
@@ -1811,6 +1817,9 @@
       verb: ["happen upon", "happened upon", "happened upon"]
       gloss: ["happen upon", "happened upon", "happens upon", "happening upon"]
       why: "To hit upon, light on, with the genitive: τὸ σιδήριον ... τύχῃ τοῦ πλησίον (Deuteronomy 19:5), the axe head striking the neighbor; Luke 20:35 τοῦ αἰῶνος ἐκείνου τυχεῖν; Acts 24:2. Its noun τύχη is \"fortune\"."
+    - sense: happen
+      gloss: ["happen", "happened", "happens", "happening"]
+      why: "With a predicate and no participle, to happen to be: καὶ σὺ τυγχάνεις ἀδελφός μου (Tobit 5:14). Nothing is met with here, so not happen-upon. Chosen by word override."
 
 - lemma: "τυλόω"
   senses:
@@ -1955,12 +1964,39 @@
       gloss: ["Tobeia"]
       why: "Greek Τωβειά (2 Esdras 2:60), transliterated by the #182 scheme: Tobeia."
 
+- lemma: "Τωβείθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tobeith"]
+      why: "Greek Τωβείθ (Tobit ℵ 1:1), transliterated by the #182 scheme: Tobeith. One person: Γινώσκετε Τωβεὶθ τὸν ἀδελφὸν ἡμῶν; (Tobit ℵ 7:4)."
+
+- lemma: "Τώβεις"
+  senses:
+    - sense: name
+      gloss: ["Tobeis"]
+      why: "Greek Τώβεις (Tobit ℵ 12:4), a short declined form of the name that ℵ prints beside Τωβείθ (accusative Τώβειν), transliterated by the #182 scheme: Tobeis."
+
+- lemma: "Τωβείτ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tobeit"]
+      why: "Greek Τωβείτ (Tobit 12:1; Swete also prints it with the grave, Τωβεὶτ), transliterated by the #182 scheme: Tobeit. Indeclinable. One person in the Greek: Τωβεὶτ τοῦ πατρὸς αὐτοῦ (Tobit 14:13), καὶ ἐκάλεσεν Τωβεὶτ Τωβείαν τὸν υἱὸν αὐτοῦ (12:1)."
+
 - lemma: "Τωβίας"
   senses:
     - sense: name
       person: true
       gloss: ["Tobias"]
       why: "Greek Τωβίας (2 Esdras 12:19), transliterated by the #182 scheme: Tobias."
+
+- lemma: "Τωβιήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tobiel"]
+      why: "Greek Τωβιήλ (Tobit 1:1), transliterated by the #182 scheme: Tobiel. One person in the Greek: Tobeith's father in his line, Τωβεὶθ τοῦ Τωβιήλ (Tobit 1:1)."
 
 - lemma: "Τωζαβάθ"
   senses:

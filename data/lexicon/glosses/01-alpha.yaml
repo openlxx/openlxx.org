@@ -645,6 +645,13 @@
       gloss: ["drought", "droughts"]
       why: "(LXX, supplied.) Lack of rain (ἀ- + βροχή \"rain\"): Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἰερεμίαν περὶ τῆς ἀβροχίας (Jeremiah 14:1). \"Drought\" is the one English word for it; kept apart from ξηρασία and αὐχμός if those come."
 
+- lemma: "Ἀβρωνά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Abrona"]
+      why: "Greek Ἀβρωνά (Judith 2:24), transliterated by the #182 scheme: Abrona. A place in the Greek, a torrent's name: τοῦ χειμάρρου Ἀβρωνά (Judith 2:24)."
+
 - lemma: "ἄβρωτος"
   senses:
     - sense: inedible
@@ -702,6 +709,11 @@
       verb: ["do good to", "did good to", "done good to"]
       gloss: ["do good to", "did good to", "done good to", "does good to", "doing good to"]
       why: "To do good (ἀγαθός + ποιέω); in the Septuagint with an accusative of the one benefited (Numbers 10:32 ὅσα ἐὰν ἀγαθοποιήσῃ Κύριος ἡμᾶς). \"Do good to\" so the accusative reads; the New Testament's absolute \"do good\" (Luke 6:9, 33; 1 Peter 2:15) may need its own sense. (LXX form supplied.)"
+    - sense: do-good
+      intransitive: true
+      verb: ["do good", "did good", "done good"]
+      gloss: ["do good", "did good", "done good", "does good", "doing good"]
+      why: "Used absolutely, with no one named as benefited: οὐκ ἔλαθές με ἀγαθοποιῶν (Tobit 12:13); Luke 6:9, 33; 1 Peter 2:15. \"Do good\", with no \"to\" left hanging."
 
 - lemma: "ἀγαθός"
   senses:
@@ -1124,6 +1136,13 @@
     - sense: buying
       gloss: ["buying", "buyings"]
       why: "(LXX, supplied.) A buying, what is bought (Genesis 42:19, 33 τὸν ἀγορασμὸν τῆς σιτοδοσίας ὑμῶν, the grain the brothers bought); from ἀγοράζω \"buy\". \"Buying\" because ὠνέομαι has \"purchase\"."
+
+- lemma: "ἀγοραστής"
+  senses:
+    - sense: purchaser
+      person: true
+      gloss: ["purchaser", "purchasers"]
+      why: "(LXX, supplied.) One who buys at the market (ἀγοράζω \"buy\"), the king's purveyor: ἤμην αὐτοῦ ἀγοραστής (Tobit 1:13). \"Purchaser\" keeps it apart from the verb ἀγοράζω."
 
 - lemma: "ἀγρεύω"
   senses:
@@ -1686,6 +1705,13 @@
       verb: ["be inglorious", "was inglorious", "been inglorious"]
       gloss: ["be inglorious", "is inglorious", "was inglorious", "were inglorious", "been inglorious", "being inglorious", "are inglorious"]
       why: "(LXX, supplied.) To be without glory, held in no esteem (ἀ- + δόξα): οὕτως ἀδοξήσει ἀπὸ ἀνθρώπων τὸ εἶδός σου (Isaiah 52:14). Kept apart from ἀτιμάζω \"dishonor\" and ἄτιμος \"ignoble\"."
+
+- lemma: "Ἀδουήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Adouel"]
+      why: "Greek Ἀδουήλ (Tobit 1:1), transliterated by the #182 scheme: Adouel. One person in the Greek: a father in Tobeith's line, τοῦ Ἁνανιὴλ τοῦ Ἀδουὴλ τοῦ Γαβαήλ (Tobit 1:1)."
 
 - lemma: "Ἀδούρ"
   senses:
@@ -2288,6 +2314,12 @@
       gloss: ["unviewed"]
       why: "(LXX, supplied.) Not seen, not to be seen (ἀ- + θεωρέω \"view\"): σκιρτώντων ζῴων δρόμος ἀθεώρητος (Wisdom 17:19). \"Unviewed\" follows θεωρέω \"view\" and keeps it apart from ἀφανής \"unseen\"."
 
+- lemma: "Ἀθήρ"
+  senses:
+    - sense: name
+      gloss: ["Ather"]
+      why: "Greek Ἀθήρ (Tobit ℵ 14:4), transliterated by the #182 scheme: Ather. Named beside Νινευή, ἀπαντήσει ἐπὶ Ἀθὴρ καὶ Νινευή; the Greek does not show whether a place or a people."
+
 - lemma: "ἆθλον"
   senses:
     - sense: prize
@@ -2299,6 +2331,12 @@
     - sense: athoukiein
       gloss: ["athoukiein"]
       why: "(LXX, supplied.) ἁβεδηρεὶν ἀθουκιείν (1 Chronicles 4:22): a foreign word the Greek keeps untranslated and lowercase, beside ἁβεδηρείν at the end of the verse. Transliterated by the #182 scheme: athoukiein. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
+- lemma: "Ἀθουρεία"
+  senses:
+    - sense: name
+      gloss: ["Athoureia"]
+      why: "Greek Ἀθουρείας (Tobit ℵ 14:15), a genitive, transliterated from its nominative by the #182 scheme: Athoureia. Beside Νινευή: τοὺς υἱοὺς Νινευὴ καὶ Ἀθουρείας."
 
 - lemma: "ἀθροίζω"
   senses:
@@ -2419,6 +2457,10 @@
       verb: ["defer to", "deferred to", "deferred to"]
       gloss: ["defer to", "deferred to", "defers to", "deferring to"]
       why: "(LXX, supplied.) To feel awe or respect before, to have regard for: αἰδεῖσθαι πρόσωπον ἐν κρίσει οὐ καλόν (Proverbs 24:23), favoring a person in judgment. \"Defer to\" keeps it apart from ἐντρέπω \"respect\" and σέβομαι \"revere\". Deponent."
+    - sense: feel-shame-at
+      verb: ["feel shame at", "felt shame at", "felt shame at"]
+      gloss: ["feel shame at", "felt shame at", "feels shame at", "feeling shame at"]
+      why: "(LXX sense, supplied.) The shame the word names, felt at a thing rather than respect for a person: Judith 9:3, of the bed, ἣ ᾐδέσατο τὴν ἀπάτην αὐτῶν, which felt shame at their deceit; \"defer to\" does not fit a thing as object. Deponent."
 
 - lemma: "ἀΐδιος"
   senses:
@@ -2968,6 +3010,13 @@
       gloss: ["bring shame on", "brought shame on", "brings shame on", "bringing shame on"]
       why: "The active, transitive: to bring shame on (\"put to shame\" is καταισχύνω's, \"disgrace\" ἀτιμόω's): παῖς δὲ πλανώμενος αἰσχύνει γονεῖς αὐτοῦ (Proverbs 29:15). The existing sense is the middle/passive \"be ashamed\" with (voice active), which cannot take an object."
 
+- lemma: "Αἱσωρά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Haisora"]
+      why: "Greek Αἱσωρά (Judith 4:4), transliterated by the #182 scheme: Haisora. A place in the Greek: one of those sent to, after εἰς, in a list with Ἰερειχώ (Judith 4:4)."
+
 - lemma: "Αἰτάμ"
   senses:
     - sense: name
@@ -3202,6 +3251,14 @@
       gloss: ["disorder", "disorders"]
       why: "Unsettledness, disorder, tumult (Proverbs 26:28 στόμα δὲ ἄστεγον ποιεῖ ἀκαταστασίας; Luke 21:9; 1 Corinthians 14:33; James 3:16). \"Disorder\" because ταραχή has \"turmoil\". (LXX form supplied.)"
 
+- lemma: "ἀκαταστατέω"
+  senses:
+    - sense: be-unsettled
+      intransitive: true
+      verb: ["be unsettled", "was unsettled", "been unsettled"]
+      gloss: ["be unsettled", "is unsettled", "are unsettled", "was unsettled", "were unsettled", "been unsettled", "being unsettled"]
+      why: "(LXX, supplied.) From ἀκατάστατος \"unsettled\" (ἀ- + καθίστημι): to be unsettled, in disorder: αἱ ὁδοὶ αὐτοῦ ἠκαταστάτησαν (Tobit 1:15), the roads no longer safe to travel."
+
 - lemma: "ἀκατάστατος"
   senses:
     - sense: unstable
@@ -3269,6 +3326,14 @@
     - sense: name
       gloss: ["Akiezei"]
       why: "Greek Ἀκιεζεί (Joshua 15:44), transliterated by the #182 scheme: Akiezei."
+
+- lemma: "ἀκινάκης"
+  senses:
+    - sense: akinakes
+      transliterated: true
+      plural: "akinakai"
+      gloss: ["akinakes", "akinakai"]
+      why: "(LXX, supplied.) A short sword of the Persians and Medes, a foreign word the Greek takes over and declines as its own (Judith 13:6, 16:9 διῆλθεν ὁ ἀκινάκης τὸν τράχηλον αὐτοῦ). By the owner's ruling on foreign words kept in Greek letters (#177, #215) the English keeps the Greek word, transliterated by the #182 scheme: akinakes, plural akinakai, the Greek plural. Kept apart from ῥομφαία and μάχαιρα, the Greek's own words for a sword."
 
 - lemma: "ἀκίνητος"
   senses:
@@ -5352,6 +5417,9 @@
       verb: ["put off", "put off", "put off"]
       gloss: ["put off", "puts off", "putting off"]
       why: "(LXX sense.) Middle, to put off, defer, set aside: σὺ δὲ ἀπώσω καὶ ἐξουδένωσας, ἀνεβάλου τὸν χριστόν σου (Psalm 88:39), between \"thrust away\" and \"set at naught\"; Acts 24:22 ἀνεβάλετο αὐτούς, Felix put them off. \"Throw on\" does not fit a person; the form row ἀνεβάλου carries it. Psalm 103:2 ἀναβαλλόμενος φῶς ὡς ἱμάτιον stays \"throw on\"."
+    - sense: throw-up
+      gloss: ["throw up", "threw up", "thrown up", "throws up", "throwing up"]
+      why: "(LXX sense, supplied.) To throw up, cast upward and out: ἀνέβαλεν αὐτὸν ἐπὶ τὴν γῆν (Tobit 6:4), the lad flinging the fish up onto the land. No garment is put on here, so not throw-on. Chosen by word override."
 
 - lemma: "ἀνάβασις"
   senses:
@@ -5556,6 +5624,13 @@
       gloss: ["rekindle", "rekindled", "rekindles", "rekindling"]
       why: "To kindle again, come to life again (Genesis 45:27, the spirit of Jacob rekindled; 2 Timothy 1:6, ἀναζωπυρεῖν τὸ χάρισμα). Intransitive in Genesis."
 
+- lemma: "Ἁναήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hanael"]
+      why: "Greek Ἁναήλ (Tobit 1:21), transliterated by the #182 scheme: Hanael. One person in the Greek: Ἀχείχαρον τὸν Ἁναὴλ τὸν τοῦ ἀδελφοῦ μου υἱόν, Tobit's brother (Tobit ℵ 1:21)."
+
 - lemma: "Ἀνάθ"
   senses:
     - sense: name
@@ -5681,6 +5756,12 @@
       verb: ["bend back", "bent back", "bent back"]
       gloss: ["bend back", "bent back", "bends back", "bending back"]
       why: "(LXX, supplied.) To bend back, turn back the way one came, return (Exodus 32:27, διέλθατε καὶ ἀνακάμψατε ἀπὸ πύλης ἐπὶ πύλην, the Levites through the camp; Matthew 2:12; Luke 10:6). \"Bend back\" renders the verb's own picture and keeps it apart from ἀποστρέφω \"turn back\", ἀναστρέφω \"come back\", ὑποστρέφω \"return\" and μεταστρέφω \"turn about\"."
+
+- lemma: "ἀνάκειμαι"
+  senses:
+    - sense: recline
+      gloss: ["recline", "reclined", "reclines", "reclining"]
+      why: "(LXX, supplied.) ἀνά + κεῖμαι, to lie up, recline at a meal: εὗρον Τωβείαν ἀνακείμενον (Tobit ℵ 9:6), at the wedding feast. Shares \"recline\" with ἀναπίπτω."
 
 - lemma: "ἀνάκλισις"
   senses:
@@ -5935,6 +6016,13 @@
       gloss: ["Hananias"]
       why: "Greek Ἁνανίας (1 Chronicles 3:19), transliterated by the #182 scheme: Hananias."
 
+- lemma: "Ἁνανιήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hananiel"]
+      why: "Greek Ἁνανιήλ (Tobit 1:1), transliterated by the #182 scheme: Hananiel. One person in the Greek: Δεββώρα ἡ μήτηρ Ἁνανιὴλ τοῦ πατρὸς ἡμῶν (Tobit ℵ 1:8)."
+
 - lemma: "ἀναντλέω"
   senses:
     - sense: drain
@@ -5990,6 +6078,12 @@
     - sense: seduce
       gloss: ["seduce", "seduced", "seduces", "seducing"]
       why: "To persuade over, win over, mostly to a wrong course: μὴ ἀναπειθέτωσαν ὑμᾶς οἱ ψευδοπροφῆται (Jeremiah 29:8); Acts 18:13 παρὰ τὸν νόμον ἀναπείθει οὗτος τοὺς ἀνθρώπους. \"Seduce\" because πείθω has \"persuade\" and ἐξαπατάω \"beguile\"."
+
+- lemma: "ἀνάπειρος"
+  senses:
+    - sense: maimed
+      gloss: ["maimed"]
+      why: "(LXX, supplied.) Maimed, disabled in a part of the body (ἀνά + πηρός \"disabled\"): ἐγένετο ἀνάπειρος τοῖς ὀφθαλμοῖς (Tobit ℵ 14:2), of the eyes."
 
 - lemma: "ἀναπετάννυμι"
   senses:
@@ -6190,6 +6284,16 @@
       intransitive: true
       gloss: ["behave", "behaved", "behaves", "behaving"]
       why: "(LXX sense, supplied.) The middle/passive of how one conducts oneself toward others, the New Testament's \"conduct oneself\" (2 Corinthians 1:12 ἀνεστράφημεν; 1 Timothy 3:15): προσήλυτον ἀνεστρέφοντο ἐν ἀδικίαις (Ezekiel 22:7), πρὸς τὸν προσήλυτον οὐκ ἀναστρεφόμενοι μετὰ κρίματος (22:29), ἄνδρα ἀναστρεφόμενον ὀρθῶς (22:30). Here no place is moved about in, only a way of dealing. Chosen by word override; move-about stays for living in a place."
+    - sense: turn-back
+      verb: ["turn back", "turned back", "turned back"]
+      gloss: ["turn back", "turned back", "turns back", "turning back"]
+      why: "Transitive, to make persons go back where they came from: ἀνέστρεψαν τοὺς ἀγγέλους αὐτοῦ κενούς (Judith 1:11), the messengers sent back empty. Not 'turn over', which overturns a thing. Chosen by word override."
+
+- lemma: "ἀναστροφή"
+  senses:
+    - sense: behavior
+      gloss: ["behavior"]
+      why: "A turning about among others, the way one goes about, conduct: ἴσθι πεπαιδευμένος ἐν πάσῃ ἀναστροφῇ σου (Tobit 4:14), schooled in all one's dealings; Galatians 1:13. The noun of ἀναστρέφω, whose middle of dealing with others is \"behave\" (Ezekiel 22:7, 29-30), so \"behavior\"; kept apart from διαγωγή \"conduct\"."
 
 - lemma: "ἀνασύρω"
   senses:
@@ -6221,6 +6325,13 @@
     - sense: raise
       gloss: ["raise", "raised", "raises", "raising"]
       why: "Transitive: to make rise, make spring up (Genesis 3:18, the earth raising thorns). A separate English verb because English \"rise\" cannot take an object."
+
+- lemma: "ἀνατέμνω"
+  senses:
+    - sense: cut-open
+      verb: ["cut open", "cut open", "cut open"]
+      gloss: ["cut open", "cuts open", "cutting open"]
+      why: "(LXX, supplied.) To cut up, cut open (ἀνά + τέμνω \"cut\"): Ἀνάτεμε τὸν ἰχθύν (Tobit 6:5), the fish opened to take out its heart, liver and gall. \"Cut open\" keeps it apart from συγκόπτω \"cut up\"."
 
 - lemma: "ἀνατίθημι"
   senses:
@@ -6262,6 +6373,13 @@
     - sense: nurture
       gloss: ["nurture", "nurtured", "nurtures", "nurturing"]
       why: "To bring up, rear (τρέφω \"feed\"): ἐν σπαργάνοις ἀνετράφην (Wisdom 7:4), of an infant; Acts 7:20-21, 22:3."
+
+- lemma: "ἀνατρέχω"
+  senses:
+    - sense: run-up
+      verb: ["run up", "ran up", "run up"]
+      gloss: ["run up", "ran up", "runs up", "running up"]
+      why: "(LXX, supplied.) ἀνά + τρέχω, to run up: ἀνέδραμεν καὶ ἐπέπεσεν ἐπὶ τὸν τράχηλον (Tobit ℵ 11:9). Formed like ἀποτρέχω \"run off\" and προτρέχω."
 
 - lemma: "ἀνατροπή"
   senses:
@@ -7247,6 +7365,12 @@
       gloss: ["waterless"]
       why: "Without water (ὕδωρ): ἐν γῇ ἀνύδρῳ (Deuteronomy 32:10); Matthew 12:43 δι’ ἀνύδρων τόπων; 2 Peter 2:17. (LXX form supplied.)"
 
+- lemma: "ἀνυπέρβλητος"
+  senses:
+    - sense: unsurpassable
+      gloss: ["unsurpassable"]
+      why: "(LXX, supplied.) Not to be thrown beyond, from ἀ- + ὑπερβάλλω \"exceed\": that which nothing exceeds (Judith 16:13, of the lord: θαυμαστὸς ἐν ἰσχύι, ἀνυπέρβλητος)."
+
 - lemma: "ἀνυπόδετος"
   senses:
     - sense: barefoot
@@ -7325,6 +7449,12 @@
     - sense: nameless
       gloss: ["nameless"]
       why: "(LXX, supplied.) Without a name (ἀ- + ὄνομα \"name\"): ἡ γὰρ τῶν ἀνωνύμων εἰδώλων θρησκεία (Wisdom 14:27). \"Nameless\" is used by no other lemma."
+
+- lemma: "ἀνώτατος"
+  senses:
+    - sense: uppermost
+      gloss: ["uppermost"]
+      why: "(LXX, supplied.) The superlative from ἄνω \"up\", the highest or furthest up: ἔφυγεν εἰς τὰ ἀνώτατα Αἰγύπτου (Tobit 8:3), the uppermost [parts] of Aigyptos. \"Uppermost\", beside ἀνώτερος \"higher\"."
 
 - lemma: "ἀνώτερος"
   senses:
@@ -7676,11 +7806,24 @@
       gloss: ["entire"]
       why: "All, the whole, a stronger πᾶς (Genesis 19:4 ἅπας ὁ λαός; Luke 3:21; Acts 2:44). \"Entire\" because πᾶς has \"all\"."
 
+- lemma: "ἀπασπάζομαι"
+  senses:
+    - sense: take-leave
+      verb: ["take leave", "took leave", "taken leave"]
+      gloss: ["take leave", "took leave", "taken leave", "takes leave", "taking leave"]
+      why: "(LXX, supplied.) ἀπό + ἀσπάζομαι \"greet\": to greet on parting, take leave: ἀπασπασάμενος ἀπέλυσεν αὐτούς (Tobit ℵ 10:12)."
+
 - lemma: "ἀπατάω"
   senses:
     - sense: deceive
       gloss: ["deceive", "deceived", "deceives", "deceiving"]
       why: "(Supplied in Genesis 3:13.) To deceive (1 Timothy 2:14; Ephesians 5:6). The compound ἐξαπατάω (2 Corinthians 11:3, retelling Genesis 3:13) will need its own gloss, such as \"deceive thoroughly\", so the difference shows."
+
+- lemma: "ἀπάτη"
+  senses:
+    - sense: deceit
+      gloss: ["deceit", "deceits"]
+      why: "Deceit, trickery: Judith 9:3 τὴν ἀπάτην αὐτῶν ἀπατηθεῖσαν, beside its own verb ἀπατάω \"deceive\", and 9:10 ἐκ χειλέων ἀπάτης μου; Mark 4:19 ἡ ἀπάτη τοῦ πλούτου. \"Deceit\" keeps it beside ἀπατάω \"deceive\" and apart from δόλος."
 
 - lemma: "ἀπαύγασμα"
   senses:
@@ -7787,6 +7930,13 @@
     - sense: untried
       gloss: ["untried"]
       why: "(LXX sense.) Of a land: untried, not traveled through (ἀ- + πεῖρα \"trial\"): ἐν γῇ ἀπείρῳ καὶ ἀβάτῳ (Jeremiah 2:6), the wilderness. \"Untried\" because \"inexperienced\" is said of persons. Unsure: the homograph ἄπειρος \"boundless\" (from πέρας) could be read; the context (a land no one passed through) favors untried."
+
+- lemma: "ἀπεκδίδωμι"
+  senses:
+    - sense: give-away
+      verb: ["give away", "gave away", "given away"]
+      gloss: ["give away", "gave away", "given away", "gives away", "giving away"]
+      why: "(LXX, supplied.) To give out from oneself (ἀπό + ἐκδίδωμι), of a daughter given in marriage: ἰδοὺ ἤδη ἀπεκδέδοσαι ἑπτὰ ἀνδράσιν (Tobit ℵ 3:8), \"behold already you have been given away to seven men\". \"Give away\" keeps it apart from ἐκδίδωμι \"give out\" and ἀποδίδωμι \"repay\"."
 
 - lemma: "ἀπέκτασις"
   senses:
@@ -8069,6 +8219,12 @@
       gloss: ["designate", "designated", "designates", "designating"]
       why: "(LXX form supplied.) To point out, display, and so to appoint or prove (ἀπό + δείκνυμι \"show\"): τὰ ἑπτὰ κοράσια τὰ ἀποδεδειγμένα αὐτῇ (Esther 2:9), the girls designated for her; πίστει ἀποδεδειγμένος (B:3), proved in faithfulness; Acts 2:22 ἀποδεδειγμένον; 1 Corinthians 4:9; 2 Thessalonians 2:4. \"Designate\", the pointing out for a task or a standing, since ἐπιδείκνυμι has \"show forth\" and δείκνυμι \"show\". Swete spells the perfect ἀποδεδιγμ-."
 
+- lemma: "ἀποδεκατίζω"
+  senses:
+    - sense: tithe
+      gloss: ["tithe", "tithed", "tithes", "tithing"]
+      why: "(LXX, supplied.) To take off the tenth, tithe: τὴν δεκάτην τὴν δευτέραν ἀπεδεκάτιζον (Tobit ℵ 1:7). The -ίζω form of ἀποδεκατόω, with the same meaning, so the same English \"tithe\"; the two do not meet in one verse."
+
 - lemma: "ἀποδεκατόω"
   senses:
     - sense: tithe
@@ -8087,6 +8243,12 @@
     - sense: sachet
       gloss: ["sachet", "sachets"]
       why: "(LXX, supplied.) Something tied up, a little bag or bundle worn on the body: ἀπόδεσμος τῆς στακτῆς ἀδελφιδός μου ἐμοί (Song 1:13), a sachet of myrrh oil between the breasts. \"Sachet\" because \"bundle\" is δεσμός's and \"pouch\" κάδιον's."
+
+- lemma: "ἀποδέχομαι"
+  senses:
+    - sense: accept
+      gloss: ["accept", "accepted", "accepts", "accepting"]
+      why: "ἀπό + δέχομαι, to take from another and receive it gladly: ἀπεδέξατο τὰ δάκρυα τῆς θυγατρὸς αὐτῆς (Tobit 7:16). \"Accept\" keeps it apart from δέχομαι."
 
 - lemma: "ἀποδέω"
   senses:
@@ -8448,6 +8610,10 @@
       verb: ["renounce", "renounced", "renounced"]
       gloss: ["renounce", "renounced", "renounces", "renouncing"]
       why: "(LXX, supplied.) To give up, renounce; in the middle, to despair of: ἀπελέγετο τὴν ψυχὴν αὐτοῦ (Jonah 4:8), \"was renouncing his soul\" (he asked to die). \"Renounce\" is shared with ἀπεῖπον, which serves as the aorist of this same verb."
+    - sense: choose-out
+      verb: ["choose out", "chose out", "chosen out"]
+      gloss: ["choose out", "chose out", "chosen out", "chooses out", "choosing out"]
+      why: "(LXX, supplied.) To pick out from a number (ἀπό + λέγω \"gather, pick\"): ἀπέλεξαν ἐξ αὐτῶν ἄνδρας ἑκατόν (Judith 10:17), a hundred men picked from the guard. \"Choose out\", apart from ἐπιλέγω \"pick out\" and ἐκλέγω."
 
 - lemma: "ἀπολείπω"
   senses:
@@ -8466,6 +8632,13 @@
     - sense: desert
       gloss: ["desert", "deserted", "deserts", "deserting"]
       why: "(LXX sense.) To leave someone, fail them: ἡ δὲ σωτηρία αὐτοὺς ἀπολείψει (Job 11:20), salvation will desert them. \"Desert\" because ἐγκαταλείπω has \"forsake\", ἀνίημι \"abandon\" and ὑπολείπω \"leave behind\". Chosen by the form row ἀπολείψει."
+
+- lemma: "ἀπολεπίζω"
+  senses:
+    - sense: peel-off
+      verb: ["peel off", "peeled off", "peeled off"]
+      gloss: ["peel off", "peeled off", "peels off", "peeling off"]
+      why: "(LXX, supplied.) ἀπό + λεπίζω, from λεπίς \"scale\": to peel off, strip as scales: ἀπολεπίσει τὰ λευκώματα (Tobit ℵ 11:8), ἀπελέπισεν (11:12-13)."
 
 - lemma: "ἀπολήγω"
   senses:
@@ -8554,6 +8727,13 @@
       gloss: ["go mad", "went mad", "gone mad", "goes mad", "going mad"]
       why: "(LXX, supplied.) To go raving mad, rage to the end (ἀπό + μαίνομαι \"be mad\"), a deponent: ἕως ἂν ἀπομανῶσιν οἱ πολλοί (Daniel 12:4), until the many go mad. \"Go mad\" keeps μαίνομαι's \"mad\" and marks the onset."
 
+- lemma: "ἀπομάσσω"
+  senses:
+    - sense: wipe-away
+      verb: ["wipe away", "wiped away", "wiped away"]
+      gloss: ["wipe away", "wiped away", "wipes away", "wiping away"]
+      why: "(LXX, supplied.) μάσσω with ἀπό: to wipe off, wipe away, in the middle of one's own tears: ἀπεμάξατο τὰ δάκρυα (Tobit ℵ 7:16). \"Wipe away\" because ἐκμάσσω has \"wipe off\"."
+
 - lemma: "ἀπομέμφομαι"
   senses:
     - sense: find-fault
@@ -8633,6 +8813,7 @@
   senses:
     - sense: fall-off
       intransitive: true
+      genitive: "from"
       verb: ["fall off", "fell off", "fallen off"]
       gloss: ["fall off", "fell off", "fallen off", "falls off", "falling off"]
       why: "(LXX, supplied.) To fall off, drop: τὰ ἀποπίπτοντα τοῦ θερισμοῦ σου, the gleanings that drop in harvesting (Leviticus 19:9; compare Acts 9:18)."
@@ -8682,6 +8863,13 @@
     - sense: dismissal
       gloss: ["dismissal", "dismissals"]
       why: "(LXX, supplied.) A sending away: ὥστε ἀποστεῖλαι αὐτὸν εἰς τὴν ἀποπομπήν (Leviticus 16:10), the he-goat sent into the wilderness. The noun of ἀποπομπαῖος \"dismissed\"."
+
+- lemma: "ἀποπρατίζομαι"
+  senses:
+    - sense: sell-off
+      verb: ["sell off", "sold off", "sold off"]
+      gloss: ["sell off", "sold off", "sells off", "selling off"]
+      why: "(LXX, supplied.) ἀπό + a verb of selling (πρᾶσις \"sale\", πιπράσκω): to sell off, turn into money: τὴν δευτέραν δεκάτην ἀπεπρατιζόμην, καὶ ἐπορευόμην καὶ ἐδαπάνων αὐτά (Tobit 1:7), the second tithe sold and the money spent in Ierousalem. \"Sell off\" keeps it apart from πωλέω and ἀποδίδωμι."
 
 - lemma: "ἀπόπτωμα"
   senses:
@@ -8935,6 +9123,12 @@
       gloss: ["turning", "turnings"]
       why: "(LXX, supplied.) A turning (away or back) to someone, recourse. Genesis 3:16 πρὸς τὸν ἄνδρα σου ἡ ἀποστροφή σου, \"your turning [is] to your man\", as 4:7 πρὸς σὲ ἡ ἀποστροφὴ αὐτοῦ. Same root as ἀποστρέφω (sense turn-back), as in Genesis 3:19."
 
+- lemma: "ἀποστύφω"
+  senses:
+    - sense: contract
+      gloss: ["contract", "contracted", "contracts", "contracting"]
+      why: "(LXX, supplied.) ἀπό + στύφω \"draw together, make astringent\": of a drug, to contract, draw tight: ἀποστύψει τὸ φάρμακον (Tobit ℵ 11:8)."
+
 - lemma: "ἀποσυνάγω"
   senses:
     - sense: gather-away
@@ -9029,6 +9223,7 @@
 - lemma: "ἀποτρέχω"
   senses:
     - sense: run-off
+      intransitive: true
       gloss: ["run off", "ran off", "runs off", "running off"]
       why: "(LXX, supplied.) To run off, go away (Genesis 12:19, Pharaoh to Abram: \"having taken, run off\"). \"Run off\" keeps the run of τρέχω and leaves \"go away\" to ἀπέρχομαι."
 
@@ -9142,6 +9337,12 @@
       gloss: ["part off", "parted off", "parts off", "parting off"]
       why: "To separate off, part from (ἀπό + χωρίζω \"detach\"; Acts 15:39, Paul and Barnabas parted; Revelation 6:14): the bull of the sin offering κατακαυθήσεται ἐν τῷ ἀποκεχωρισμένῳ τοῦ οἴκου (Ezekiel 43:21), in the parted-off [place] of the house. \"Part off\" because χωρίζω has \"detach\", διαχωρίζω \"separate\" and ἀφορίζω \"set apart\". (LXX form supplied.)"
 
+- lemma: "ἄπρακτος"
+  senses:
+    - sense: ineffectual
+      gloss: ["ineffectual"]
+      why: "(LXX, supplied.) Not doing, achieving nothing (ἀ- + πράσσω \"do\"): ἵνα μὴ γένηται ὁ κύριός μου ἔκβολος καὶ ἄπρακτος (Judith 11:11), lest the lord come to be cast out and ineffectual. \"Ineffectual\", one who gets nothing done."
+
 - lemma: "ἀπροσδόκητος"
   senses:
     - sense: unawaited
@@ -9166,6 +9367,10 @@
       genitive: ""
       gloss: ["touch", "touched", "touches", "touching"]
       why: "(Supplied in Genesis 3:3.) Middle: to touch, take hold of (Matthew 8:3; John 20:17). The active \"kindle\" (Luke 8:16) becomes its own sense."
+    - sense: light
+      verb: ["light", "lit", "lit"]
+      gloss: ["light", "lit", "lights", "lighting"]
+      why: "The active ἅπτω: to light, set fire to: ἧψαν τὸν λύχνον (Tobit ℵ 8:13); the middle is \"touch\". The English verb \"light\" is also φῶς's noun; the two do not meet in one verse here."
 
 - lemma: "ἄπυρος"
   senses:
@@ -9508,6 +9713,14 @@
       gloss: ["Argob"]
       why: "Greek Ἀργόβ (Deuteronomy 3:4), transliterated by the #182 scheme: Argob. One person in the Greek: συνκυροῦντα περίχωρα Ἀργὸβ βασιλέως Ὢγ (Deuteronomy 3:4)."
 
+- lemma: "Ἄργοι"
+  senses:
+    - sense: name
+      place: true
+      plural: "Argoi"
+      gloss: ["Argoi"]
+      why: "(LXX, supplied.) Greek Ἄργοις (Tobit ℵ 4:20), a dative plural; the nominative Ἄργοι is assumed from it, transliterated by the #182 scheme: Argoi. The manuscript's reading where it names the town ἐν Ῥάγοις τῆς Μηδίας at 4:1, kept as printed. A place in the Greek: ἐν Ἄργοις τῆς Μηδείας (Tobit ℵ 4:20)."
+
 - lemma: "ἀργός"
   senses:
     - sense: unwrought
@@ -9554,6 +9767,12 @@
       person: true
       gloss: ["silver-caster", "silver-casters"]
       why: "(LXX, supplied.) One who pours silver, a silversmith (ἄργυρος + χέω \"pour\"): χρυσουργοῖς καὶ ἀργυροχόοις (Wisdom 15:9). \"Silver-caster\" renders both halves and keeps it apart from ἀργυροκόπος \"silversmith\"."
+
+- lemma: "ἀργύρωμα"
+  senses:
+    - sense: silver-vessel
+      gloss: ["silver vessel", "silver vessels"]
+      why: "(LXX, supplied.) A thing wrought of silver, a piece of silver plate, from ἀργυρόω; in the plural the silver vessels of a household (Judith 15:11, πάντα τὰ ἀργυρώματα, with the couches and the bowls of the tent). \"Silver vessel\" keeps it apart from ἀργύριον \"silver\" and ἀργυροῦς \"silver\" the adjective."
 
 - lemma: "ἀργυρώνητος"
   senses:
@@ -11153,6 +11372,12 @@
       gloss: ["Askaloneites", "Askaloneitai"]
       why: "Greek Ἀσκαλωνείτης (Joshua 13:3), transliterated by the #182 scheme: Askaloneites, plural Askaloneitai, the Greek plural."
 
+- lemma: "ἀσκοπυτίνη"
+  senses:
+    - sense: skin-flask
+      gloss: ["skin-flask", "skin-flasks"]
+      why: "(LXX, supplied.) A leather flask, ἀσκός \"skin\" + πυτίνη \"flask\": Judith gives her maid ἀσκοπυτίνην οἴνου, a skin-flask of wine (Judith 10:5). \"Skin-flask\" keeps both parts, apart from φακός \"flask\"."
+
 - lemma: "ἀσκός"
   senses:
     - sense: skin
@@ -11171,6 +11396,18 @@
       intransitive: true
       gloss: ["approve", "approved", "approves", "approving"]
       why: "(LXX, supplied.) To be glad at, well content with, welcome (from ἄσμενος \"glad\"): οὐκ ἠσμένισαν οἱ υἱοὶ Ἰεχονίου (1 Kingdoms 6:19), they did not approve. \"Approve\" (one verb, so a negation can stand before it) keeps it apart from εὐφραίνω \"gladden\", χαίρω \"rejoice\" and προσδέχομαι \"welcome\"."
+
+- lemma: "Ἀσμοδαῖος"
+  senses:
+    - sense: name
+      gloss: ["Asmodaios"]
+      why: "(LXX, supplied.) Greek Ἀσμοδαῖος (Tobit ℵ 3:8, 3:17), transliterated by the #182 scheme: Asmodaios. A demon in the Greek: Ἀσμοδαῖος τὸ δαιμόνιον τὸ πονηρόν (Tobit ℵ 3:8)."
+
+- lemma: "Ἀσμόδαυς"
+  senses:
+    - sense: name
+      gloss: ["Asmodaus"]
+      why: "Greek Ἀσμόδαυς (Tobit 3:8), transliterated by the #182 scheme: Asmodaus. The evil demon of the Greek: Ἀσμόδαυς τὸ πονηρὸν δαιμόνιον (Tobit 3:8)."
 
 - lemma: "Ἀσμώθ"
   senses:
@@ -11324,6 +11561,12 @@
       gloss: ["Assarei"]
       why: "Greek Ἀσσαρέι (Joshua 19:37), transliterated by the #182 scheme: Assarei."
 
+- lemma: "Ἀσσήρ"
+  senses:
+    - sense: name
+      gloss: ["Asser"]
+      why: "Greek Ἀσσήρ (Tobit ℵ 1:2, ὑπεράνω Ἀσσήρ), transliterated by the #182 scheme: Asser. Sinaiticus prints σσ, a different form from Ἀσήρ, so its own lemma (rule 8)."
+
 - lemma: "Ἀσσούρ"
   senses:
     - sense: name
@@ -11469,6 +11712,12 @@
       gentilic: true
       gloss: ["Asyberei"]
       why: "Greek Ἀσυβηρεί (Numbers 26:38), transliterated by the #182 scheme: Asyberei."
+
+- lemma: "Ἀσύηρος"
+  senses:
+    - sense: name
+      gloss: ["Asyeros"]
+      why: "Greek Ἀσύηρος (Tobit 14:15, ἣν ᾐχμαλώτισεν Ναβουχοδονοσὸρ καὶ Ἀσύηρος), transliterated by the #182 scheme: Asyeros."
 
 - lemma: "ἄσυλος"
   senses:
@@ -11862,6 +12111,12 @@
       gloss: ["steam", "steams"]
       why: "(LXX, supplied.) Vapor, steam, smoke (akin to ἀτμίς): πᾶσαι ἡμέραι ἀτμοῦ σου (Ecclesiastes 9:9), in the same verse as πάσας ἡμέρας ζωῆς ματαιότητός σου, so a second word for the fleeting life the book elsewhere calls ματαιότης. \"Steam\" because ἀτμίς has \"vapor\" and ματαιότης \"vanity\". For the owner."
 
+- lemma: "ἀτοπία"
+  senses:
+    - sense: impropriety
+      gloss: ["impropriety", "improprieties"]
+      why: "(LXX, supplied.) Out-of-placeness, a deed out of place, from ἄτοπος \"amiss\" (ἀ- + τόπος \"place\"): ὁπηνίκα ἂν ποιήσωσιν ἀτοπίαν (Judith 11:11), of a wrong deed. \"Impropriety\", a thing not proper to its place."
+
 - lemma: "ἄτοπος"
   senses:
     - sense: amiss
@@ -12145,6 +12400,12 @@
     - sense: self-sufficient
       gloss: ["self-sufficient"]
       why: "Sufficient in itself, enough (αὐτός + ἀρκέω \"suffice\"): σύνταξον δέ μοι τὰ δέοντα καὶ τὰ αὐτάρκη (Proverbs 30:8); Philippians 4:11 of the content man. \"Self-sufficient\" because ἱκανός has \"sufficient\". (LXX, supplied.)"
+
+- lemma: "αὐτόθεν"
+  senses:
+    - sense: from-right-here
+      gloss: ["from right here"]
+      why: "(LXX, supplied.) Adverb from αὐτός + -θεν, from the very spot: λάμβανε αὐτόθεν τὸ ἥμισυ (Tobit ℵ 8:21). \"From right here\" keeps it apart from ἐντεῦθεν \"from here\"."
 
 - lemma: "αὐτόθι"
   senses:
@@ -12470,6 +12731,18 @@
     - sense: fearlessly
       gloss: ["fearlessly"]
       why: "(LXX form supplied.) Without fear (Proverbs 1:33 καὶ ἡσυχάσει ἀφόβως; Luke 1:74; Philippians 1:14). The adverb of ἄφοβος \"fearless\"."
+
+- lemma: "ἀφόδευμα"
+  senses:
+    - sense: excrement
+      gloss: ["excrement"]
+      why: "(LXX, supplied.) What is voided, excrement, from ἀφοδεύω \"void\": τὸ ἀφόδευμα αὐτῶν, of sparrows, fell into Tobit's eyes (Tobit ℵ 2:10). \"Excrement\" keeps it apart from κόπρος \"dung\" and βόλβιτον \"dropping\"."
+
+- lemma: "ἀφοδεύω"
+  senses:
+    - sense: excrete
+      gloss: ["excrete", "excreted", "excretes", "excreting"]
+      why: "(LXX, supplied.) ἀπό + ὁδεύω, to go off, of the body: to void excrement: ἀφώδευσαν τὰ στρουθία θερμὸν εἰς τοὺς ὀφθαλμούς μου (Tobit 2:10), the sparrows' warm droppings."
 
 - lemma: "ἀφόμοιος"
   senses:
@@ -12892,6 +13165,13 @@
       gloss: ["Hacheipha"]
       why: "Greek Ἁχειφά (2 Esdras 17:53), transliterated by the #182 scheme: Hacheipha."
 
+- lemma: "Ἀχείχαρος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheicharos"]
+      why: "Greek Ἀχείχαρος (Tobit ℵ 1:21-22), transliterated by the #182 scheme: Acheicharos. Sinaiticus's form with χ, a different form from Ἀχίκαρος and Ἀχιάχαρος. One person in the Greek: Ἀχείχαρον τὸν Ἁναὴλ τὸν τοῦ ἀδελφοῦ μου υἱόν (Tobit ℵ 1:21)."
+
 - lemma: "Ἁχέλ"
   senses:
     - sense: name
@@ -12919,12 +13199,26 @@
       gloss: ["hachechar"]
       why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable, after ἄνδρες of the priests who repaired the next part of the wall: οἱ ἱερεῖς ἄνδρες ἁχεχάρ (2 Esdras 13:22, Nehemiah 3:22). The Greek transliterates, so the English transliterates it. For the owner."
 
+- lemma: "Ἀχηρείλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Achereil"]
+      why: "Greek Ἀχηρείλ (Tobit 1:15), transliterated by the #182 scheme: Achereil. One person in the Greek: ἐβασίλευσεν Ἀχηρεὶλ ὁ υἱὸς αὐτοῦ (Tobit 1:15)."
+
 - lemma: "Ἀχιάβ"
   senses:
     - sense: name
       person: true
       gloss: ["Achiab"]
       why: "Greek Ἀχιάβ (Jeremiah 29:21), transliterated by the #182 scheme: Achiab."
+
+- lemma: "Ἀχιάχαρος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Achiacharos"]
+      why: "Greek Ἀχιάχαρος (Tobit 14:10, Ἀχιαχάρῳ τῷ θρέψαντι αὐτόν), transliterated by the #182 scheme: Achiacharos. One person in the Greek: τῷ θρέψαντι αὐτόν in apposition, Ἀχιάχαρον μὲν ἔσωσεν (14:10)."
 
 - lemma: "Ἀχιεζειρεί"
   senses:
@@ -12939,6 +13233,12 @@
       person: true
       gloss: ["Achiezer"]
       why: "Greek Ἀχιέζερ (Numbers 1:12), transliterated by the #182 scheme: Achiezer. One person in the Greek: τῶν Δὰν Ἀχιέζερ υἱὸς Ἀμεισαδαί (Numbers 1:12)."
+
+- lemma: "Ἀχίκαρος"
+  senses:
+    - sense: name
+      gloss: ["Achikaros"]
+      why: "Greek Ἀχίκαρος (Tobit ℵ 14:10), transliterated by the #182 scheme: Achikaros. ℵ also prints Ἀχεικάρῳ and Ἀχείκαρον (14:10), the same form spelled ει for ι, kept under this lemma."
 
 - lemma: "Ἀχιναάν"
   senses:
@@ -13012,6 +13312,12 @@
       verb: ["make useless", "made useless", "made useless"]
       gloss: ["make useless", "made useless", "makes useless", "making useless"]
       why: "(LXX form supplied.) To make useless, spoil (ἀχρεῖος \"useless\"): πᾶσαν μερίδα ἀγαθὴν ἀχρειώσετε ἐν λίθοις (4 Kingdoms 3:19), of the good fields of Moab; Romans 3:12 ἠχρεώθησαν quoting Psalm 13:3."
+
+- lemma: "ἀχρεότης"
+  senses:
+    - sense: uselessness
+      gloss: ["uselessness"]
+      why: "(LXX, supplied.) Uselessness, the state of being ἀχρεῖος \"useless\": ἐν τῇ ἀχρεότητι ἐλάττωσις καὶ ἔνδεια μεγάλη· ἡ γὰρ ἀχρεότης μήτηρ ἐστὶν τοῦ λιμοῦ (Tobit 4:13), set beside want and famine. \"Uselessness\" keeps its tie to ἀχρεῖος."
 
 - lemma: "ἄχρηστος"
   senses:
