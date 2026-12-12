@@ -420,6 +420,12 @@
       gloss: ["make apparent", "made apparent", "makes apparent", "making apparent"]
       why: "To make visible, bring into the open (φανερός \"apparent\"): καὶ φανερώσω αὐτοῖς (Jeremiah 33:6); John 1:31 ἵνα φανερωθῇ τῷ Ἰσραήλ; Romans 1:19 ὁ θεὸς γὰρ αὐτοῖς ἐφανέρωσεν. \"Make apparent\" ties it to φανερός; \"manifest\" belongs to ἐπιφαίνω, and \"reveal\" is left free for ἀποκαλύπτω."
 
+- lemma: "φανερῶς"
+  senses:
+    - sense: manifestly
+      gloss: ["manifestly"]
+      why: "The adverb of φανερός \"apparent\": openly, plainly to be seen: manifestly (2 Maccabees 3:28 φανερῶς τὴν δυναστίαν ἐπεγνωκότα; Mark 1:45, John 7:10)."
+
 - lemma: "Φανουήλ"
   senses:
     - sense: name
@@ -569,6 +575,9 @@
       verb: ["use sorcery", "used sorcery", "used sorcery"]
       gloss: ["use sorcery", "used sorcery", "uses sorcery", "using sorcery"]
       why: "(LXX, supplied.) To practice sorcery, use spells and potions (φαρμακεία \"sorcery\"): of Manasseh, καὶ ἐκληδονίζετο καὶ ἐφαρμακεύετο (2 Chronicles 33:6). Middle, rendered active."
+    - sense: poison
+      gloss: ["poison", "poisoned", "poisons", "poisoning"]
+      why: "To give a drug, poison: φαρμακεύσας ἑαυτὸν ἐξέλειπεν τὸν βίον (2 Maccabees 10:13), of a man who took his own life. \"Poison\"."
 
 - lemma: "φάρμακον"
   senses:
@@ -1123,6 +1132,14 @@
       gloss: ["sin-loving"]
       why: "(LXX, supplied.) Fond of sin (φίλος + ἁμάρτημα): φιλαμαρτήμων χαίρει μάχαις (Proverbs 17:19b)."
 
+- lemma: "φιλανθρωπέω"
+  senses:
+    - sense: treat-humanely
+      intransitive: true
+      verb: ["treat humanely", "treated humanely", "treated humanely"]
+      gloss: ["treat humanely", "treated humanely", "treats humanely", "treating humanely"]
+      why: "(LXX, supplied.) To show φιλανθρωπία, kindness: ἐφιλανθρώπησεν (2 Maccabees 13:23)."
+
 - lemma: "φιλανθρωπία"
   senses:
     - sense: love-for-mankind
@@ -1140,6 +1157,13 @@
     - sense: humanely
       gloss: ["humanely"]
       why: "(LXX, supplied.) With love for people, kindly (φιλάνθρωπος \"human-loving\"): τοῖς πᾶσιν ἔθνεσιν φιλανθρώπως ἀπαντήσαντες (3 Maccabees 3:20). \"Humanely\" for the adverb of φιλάνθρωπος."
+
+- lemma: "φιλαργυρέω"
+  senses:
+    - sense: be-avaricious
+      verb: ["be avaricious", "was avaricious", "been avaricious"]
+      gloss: ["be avaricious", "was avaricious", "were avaricious", "been avaricious", "being avaricious"]
+      why: "(LXX, supplied.) To love silver (φίλος + ἄργυρος), the verb of φιλάργυρος \"avaricious\": οἱ δὲ περὶ τὸν Σίμωνα φιλαργυρήσαντες (2 Maccabees 10:20). \"Be avaricious\", as its adjective."
 
 - lemma: "φιλαργυρία"
   senses:
@@ -1205,6 +1229,13 @@
       gloss: ["befriend", "befriended", "befriends", "befriending"]
       why: "(LXX, supplied.) To be a friend, make a friend of (from φίλος \"friend\"): Samson's wife was given ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν (Judges 14:20), to one of his friends whom he befriended (the relative attracted to the genitive of φίλων). \"Befriend\" keeps it apart from φιλέω."
 
+- lemma: "Φίλιππος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Philippos"]
+      why: "Greek Φίλιππος (2 Maccabees 8:8), transliterated by the #182 scheme: Philippos. One person in the Greek: Φίλιππος ὁ σύντροφος αὐτοῦ (9:29)."
+
 - lemma: "φιλογύνης"
   senses:
     - sense: lover-of-women
@@ -1246,6 +1277,13 @@
       gloss: ["mother-loving"]
       why: "(LXX, supplied.) Loving one's mother (φίλος \"dear\" + μήτηρ \"mother\"): καὶ φιλομήτορες οὕτως (4 Maccabees 15:10)."
 
+- lemma: "Φιλομήτωρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Philometor"]
+      why: "Greek Φιλομήτωρ (2 Maccabees 9:29, Φιλομήτορα), a king's surname, transliterated by the #182 scheme: Philometor. One person in the Greek: πρὸς Πτολεμαῖον τὸν Φιλομήτορα (9:29). (LXX, supplied.)"
+
 - lemma: "φιλονεικέω"
   senses:
     - sense: love-strife
@@ -1271,6 +1309,13 @@
       person: true
       gloss: ["Philopator"]
       why: "Greek Φιλοπάτωρ (3 Maccabees 1:1, Ὁ δὲ Φιλοπάτωρ), the king's epithet standing alone as his name, transliterated by the #182 scheme: Philopator. One person: the subject of ἐξώρμησεν, with τὴν ἀδελφήν beside him."
+
+- lemma: "φιλοπολίτης"
+  senses:
+    - sense: citizen-lover
+      person: true
+      gloss: ["citizen-lover", "citizen-lovers"]
+      why: "(LXX, supplied.) φίλος \"friend\" + πολίτης \"citizen\": one who loves his fellow citizens. ἀνὴρ φιλοπολίτης (2 Maccabees 14:37)."
 
 - lemma: "φιλοπονέω"
   senses:
@@ -1326,6 +1371,12 @@
       gloss: ["affectionate"]
       why: "(LXX, supplied.) Tenderly loving one's own (φίλος \"dear\" + στοργή \"affection\"): γονεῦσιν φιλόστοργε (4 Maccabees 15:13); Romans 12:10."
 
+- lemma: "φιλοστόργως"
+  senses:
+    - sense: affectionately
+      gloss: ["affectionately"]
+      why: "(LXX, supplied.) With tender family love (φίλος + στοργή \"affection\"): ἐμνημόνευον φιλοστόργως (2 Maccabees 9:21)."
+
 - lemma: "φιλοτεκνία"
   senses:
     - sense: child-love
@@ -1356,6 +1407,19 @@
     - sense: honor-loving
       gloss: ["honor-loving"]
       why: "(LXX, supplied.) Loving honor (φίλος + τιμή), and so lavish, generous: ἥλιον δὲ ἀβλαβῆ φιλοτίμου ξενιτείας (Wisdom 18:3)."
+
+- lemma: "φιλοτίμως"
+  senses:
+    - sense: ambitiously
+      gloss: ["ambitiously"]
+      why: "(LXX, supplied.) The adverb of φιλότιμος, loving honor, and so eagerly, with zeal for honor: τοῖς ὑπὲρ τοῦ Ἰουδαισμοῦ φιλοτίμως ἀνδραγαθήσασιν (2 Maccabees 2:21)."
+
+- lemma: "φιλοφρονέω"
+  senses:
+    - sense: show-fondness
+      verb: ["show fondness", "showed fondness", "shown fondness"]
+      gloss: ["show fondness", "showed fondness", "shown fondness", "shows fondness", "showing fondness"]
+      why: "(LXX, supplied.) To be kindly minded, take pleasure in (φίλος + φρήν): τοῖς δὲ φιλοφρονοῦσιν εἰς τὸ διὰ μνήμης ἀναλαβεῖν (2 Maccabees 2:25)."
 
 - lemma: "φιλοφρόνως"
   senses:
@@ -1780,11 +1844,24 @@
       gloss: ["well", "wells"]
       why: "A well, a dug water-pit (Genesis 16:14; 21:19; John 4:11-12). It shares the spelling \"well\" with the adverb εὖ; the alignment shows which."
 
+- lemma: "φρενόω"
+  senses:
+    - sense: puff-up
+      verb: ["puff up", "puffed up", "puffed up"]
+      gloss: ["puff up", "puffed up", "puffs up", "puffing up"]
+      why: "(LXX, supplied.) To fill the mind (φρήν) with oneself, make proud: πεφρενωμένος δὲ ταῖς μυριάσιν τῶν πεζῶν (2 Maccabees 11:4). \"Puff up\"."
+
 - lemma: "φρήν"
   senses:
     - sense: wit
       gloss: ["wit", "wits"]
       why: "(LXX form supplied.) The mind, sense, mostly plural: ὁ δὲ μοιχὸς δι’ ἔνδειαν φρενῶν (Proverbs 6:32), ἐνδεὴς φρενῶν \"lacking wits\" throughout Proverbs; 1 Corinthians 14:20. \"Wits\" keeps the tie to ἄφρων \"witless\"; διάνοια and νοῦς have \"mind\"."
+
+- lemma: "φρικασμός"
+  senses:
+    - sense: shuddering
+      gloss: ["shuddering"]
+      why: "(LXX, supplied.) From φρίσσω \"shudder\" (as φρικτός): a shivering of the body: shuddering (2 Maccabees 3:17 φρικασμὸς σώματος)."
 
 - lemma: "φρίκη"
   senses:
@@ -1823,6 +1900,12 @@
       gloss: ["think", "thought", "thinks", "thinking"]
       why: "To have understanding, think, be minded: οὐκ ἐφρόνησαν συνιέναι (Deuteronomy 32:29); Matthew 16:23; Romans 8:5; 12:3; Philippians 2:5. Beside φρόνιμος. (LXX form supplied.)"
 
+- lemma: "φρόνημα"
+  senses:
+    - sense: mindset
+      gloss: ["mindset", "mindsets"]
+      why: "(LXX, supplied.) What one has in mind, from φρονέω \"think\" (Romans 8:6 τὸ φρόνημα τῆς σαρκός): Τοῖς δὲ φρονήμασιν ὁ βασιλεὺς βεβαρημένος (2 Maccabees 13:9)."
+
 - lemma: "φρόνησις"
   senses:
     - sense: prudence
@@ -1849,6 +1932,12 @@
       gloss: ["concern", "concerns"]
       why: "(LXX, supplied.) Thought, care: ἐκ δὲ μερίμνης καὶ φροντίδος ἀναφανεῖταί σοι εἰρήνη (Job 11:18); ἐν φροντίδι (15:20). \"Concern\" because μέριμνα has \"anxiety\" and ἐπιμέλεια \"care\"."
 
+- lemma: "φροντιστέος"
+  senses:
+    - sense: to-be-taken-thought-for
+      gloss: ["to be taken thought for"]
+      why: "(LXX, supplied.) The verbal adjective of φροντίζω \"take thought\", what must be taken thought for; the neuter, impersonal, with the genitive: ἀρχιτέκτονι τῆς ὅλης καταβολῆς φροντιστέον (2 Maccabees 2:29). Read as a neuter adjective, as ἡγητέον \"to be regarded\" (Proverbs 26:23)."
+
 - lemma: "φρουρά"
   senses:
     - sense: garrison
@@ -1866,6 +1955,12 @@
     - sense: ward
       gloss: ["ward", "warded", "wards", "warding"]
       why: "To keep watch, hold under guard (φρουρά \"garrison\"): ἐφρουρεῖτο εἰς τὴν ἀσίδηρον εἱρκτὴν κατακλεισθείς (Wisdom 17:16); 2 Corinthians 11:32; Galatians 3:23. \"Ward\" because φυλάσσω has \"guard\"."
+
+- lemma: "φρούριον"
+  senses:
+    - sense: fort
+      gloss: ["fort", "forts"]
+      why: "(LXX, supplied.) A guarded post, from φρουρός \"watcher\": ἐπὶ Βαιθσούροις φρούριον (2 Maccabees 13:19)."
 
 - lemma: "φρύαγμα"
   senses:
@@ -1898,6 +1993,14 @@
       gloss: ["parch", "parched", "parches", "parching"]
       why: "(LXX, supplied.) To roast, parch grain at the fire (Leviticus 2:14 νέα πεφρυγμένα χίδρα, \"new parched grits\"). \"Parch\" keeps it apart from ὀπτάω \"bake\" and ὀπτός \"roasted\"."
 
+- lemma: "Φρύξ"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Phryges"
+      gloss: ["Phryx", "Phryges"]
+      why: "Greek Φρύξ, one of the people of Φρυγία (2 Maccabees 5:22, τὸ μὲν γένος Φρύγα \"Phryx as to race\"), transliterated by the #182 scheme with its Greek plural: Phryx, Phryges."
+
 - lemma: "φυγαδεῖον"
   senses:
     - sense: hideout
@@ -1917,6 +2020,10 @@
       verb: ["flee away", "fled away", "fled away"]
       gloss: ["flee away", "fled away", "flees away", "fleeing away"]
       why: "(LXX, supplied.) To be a fugitive, flee into exile (φυγάς \"fugitive\"); transitive, to banish: ἰδοὺ ἐμάκρυνα φυγαδεύων (Psalm 54:8). A transitive \"banish\" will be its own sense when met. Kept apart from φεύγω \"flee\"."
+    - sense: make-fugitive
+      verb: ["make fugitive", "made fugitive", "made fugitive"]
+      gloss: ["make fugitive", "made fugitive", "makes fugitive", "making fugitive"]
+      why: "(LXX, supplied.) Transitive, to drive someone into flight or exile, with an accusative: τῶν πεφυγαδευκότων αὐτόν (2 Maccabees 9:4), of the men who routed Antiochos. \"make fugitive\" keeps φυγάς \"fugitive\" in it; \"banish\" is ἀποξενόω's and \"put to flight\" τροπόω's."
 
 - lemma: "φυγάδιον"
   senses:
@@ -1988,6 +2095,13 @@
       gloss: ["guard", "guards"]
       why: "A guard, keeper (Acts 5:23): the noun of φυλάσσω \"guard\". Genesis 4:9 \"Am I the guard of my brother?\"."
 
+- lemma: "φυλάρχης"
+  senses:
+    - sense: tribe-ruler
+      person: true
+      gloss: ["tribe-ruler", "tribe-rulers"]
+      why: "(LXX, supplied.) Ruler of a tribe or troop (φυλή + ἄρχω \"rule\"): τὸν δὲ φυλάρχην τῶν περὶ Τιμόθεον (2 Maccabees 8:32). Translated from its parts, not taken over as a loanword."
+
 - lemma: "φύλαρχος"
   senses:
     - sense: tribe-ruler
@@ -2048,6 +2162,12 @@
     - sense: knead
       gloss: ["knead", "kneaded", "kneads", "kneading"]
       why: "(LXX, supplied.) To mix, knead dough (Genesis 18:6 φύρασον τρία μέτρα σεμιδάλεως). The noun φύραμα \"lump\" (Romans 9:21; 1 Corinthians 5:6-7) is from the same root."
+
+- lemma: "φύρδην"
+  senses:
+    - sense: pell-mell
+      gloss: ["pell-mell"]
+      why: "(LXX, supplied.) Mixed, in confusion (φύρω \"mix\"): φύρδην ἐνετίνασσον (2 Maccabees 4:41), they were hurling in pell-mell."
 
 - lemma: "φυρμός"
   senses:

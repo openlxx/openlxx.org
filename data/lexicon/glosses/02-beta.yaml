@@ -653,6 +653,7 @@
 - lemma: "Βαιθσουρά"
   senses:
     - sense: name
+      plural: "Baithsoura"
       gloss: ["Baithsoura"]
       why: "(LXX, supplied.) Swete's Βαιθσουρά (2 Chronicles 11:7), spelled otherwise than Βαιθσούρ: a different form of the name, so its own lemma (#197). Greek Βαιθσουρά, transliterated by the #182 scheme: Baithsoura."
 
@@ -853,6 +854,13 @@
       gloss: ["Bakedmoth"]
       why: "Greek Βακεδμώθ (Joshua 13:18), transliterated by the #182 scheme: Bakedmoth."
 
+- lemma: "Βακήνωρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bakenor"]
+      why: "Greek Βακήνωρ (2 Maccabees 12:35), transliterated by the #182 scheme: Bakenor. One person: Δωσίθεος δέ τις τῶν τοῦ Βακήνορος."
+
 - lemma: "Βακκούκ"
   senses:
     - sense: name
@@ -879,6 +887,13 @@
       person: true
       gloss: ["Bakcheir"]
       why: "Greek Βακχείρ (Numbers 34:22), transliterated by the #182 scheme: Bakcheir. One person in the Greek: Δάν ἄρχων Βακχεὶρ υἱὸς Ἐγλεί (Numbers 34:22)."
+
+- lemma: "Βακχίδης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bakchides"]
+      why: "Greek Βακχίδης (2 Maccabees 8:30, Βακχίδην), transliterated by the #182 scheme: Bakchides. One person in the Greek: τοῖς περὶ Τιμόθεον καὶ Βακχίδην, the men about a leader, as about Timotheos (8:30). (LXX, supplied.)"
 
 - lemma: "βακχούρια"
   senses:
@@ -1403,6 +1418,12 @@
     - sense: barbarian
       gloss: ["barbarian", "barbarians"]
       why: "(LXX form supplied.) Of a foreign tongue, not speaking Greek, and so of any people of another tongue: ἐκ λαοῦ βαρβάρου (Psalm 113:1, of Egypt); Acts 28:2, 4; Romans 1:14; 1 Corinthians 14:11; Colossians 3:11. \"Barbarian\" serves as adjective and noun; \"foreign\" is ἀλλότριος's."
+
+- lemma: "βαρβάρως"
+  senses:
+    - sense: barbarously
+      gloss: ["barbarously"]
+      why: "(LXX, supplied.) The adverb of βάρβαρος \"barbarian\", in a barbarian's way: Μηδαμῶς οὕτως ἀγρίως καὶ βαρβάρως ἀπολέσῃς (2 Maccabees 15:2). \"Barbarously\" keeps the root."
 
 - lemma: "Βαργαά"
   senses:
@@ -2120,6 +2141,13 @@
       gloss: ["Bethleem"]
       why: "Greek Βεθλέεμ (Genesis 48:7), transliterated by the #182 scheme: Bethleem."
 
+- lemma: "Βεθσουρών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethsouron"]
+      why: "(LXX, supplied.) Greek Βεθσουρών (2 Maccabees 11:5), transliterated by the #182 scheme: Bethsouron. A place in the Greek: συνεγγίσας Βεθσουρών, ὄντι μὲν ἐρυμνῷ χωρίῳ (11:5). A form of its own beside Βαιθσουρά."
+
 - lemma: "βειρά"
   senses:
     - sense: beira
@@ -2265,6 +2293,13 @@
       person: true
       gloss: ["Bericha"]
       why: "(LXX, supplied.) Swete's Βεριχά (1 Chronicles 7:31), spelled otherwise than Βεριγά: a different form of the name, so its own lemma (#197). Greek Βεριχά, transliterated by the #182 scheme: Bericha."
+
+- lemma: "Βέροια"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Beroia"]
+      why: "Greek Βέροια (2 Maccabees 13:4), transliterated by the #182 scheme: Beroia. A place in the Greek: ἀγαγόντας εἰς Βέροιαν."
 
 - lemma: "Βερχειά"
   senses:
@@ -3188,6 +3223,12 @@
       gloss: ["grow hoarse", "grew hoarse", "grows hoarse", "growing hoarse", "grown hoarse"]
       why: "(LXX, supplied.) To be hoarse, have a sore throat (from βράγχος, hoarseness): ἐκοπίασα κράζων, ἐβραγχίασεν ὁ λάρυγξ μου (Psalm 68:4), my throat grew hoarse from crying out."
 
+- lemma: "βραδέως"
+  senses:
+    - sense: slowly
+      gloss: ["slowly"]
+      why: "(LXX, supplied.) Adverb of βραδύς \"slow\": slowly. βραδέως δέ (2 Maccabees 14:17)."
+
 - lemma: "βραδύγλωσσος"
   senses:
     - sense: slow-tongued
@@ -3218,6 +3259,9 @@
     - sense: brief
       gloss: ["brief"]
       why: "Short, small, few; τὰ βραχέα τῶν κριμάτων, the small matters among the cases (Exodus 18:22); Luke 22:58; Hebrews 2:7 βραχύ τι \"a little\". \"Brief\" because μικρός has \"small\"."
+    - sense: briefly
+      gloss: ["briefly"]
+      why: "The adverb βραχέως, briefly, for a short while: ἀπώργισται βραχέως ὁ δεσπότης (2 Maccabees 5:17), the master has been angered briefly. Chosen by word override (the form is also the genitive βραχέως, 4 Maccabees)."
 
 - lemma: "βραχυτελής"
   senses:
@@ -3350,6 +3394,13 @@
       plural: "Byblioi"
       gloss: ["Byblios", "Byblioi"]
       why: "Greek Βύβλιος (Ezekiel 27:9), transliterated by the #182 scheme: Byblios, plural Byblioi, the Greek plural."
+
+- lemma: "βυθίζω"
+  senses:
+    - sense: sink
+      verb: ["sink", "sank", "sunk"]
+      gloss: ["sink", "sank", "sunk", "sinks", "sinking"]
+      why: "(LXX, supplied.) To plunge into the deep, from βυθός \"depth\": ἀχθέντας αὐτοὺς ἐβύθισαν (2 Maccabees 12:4), they drowned the Ioudaioi they had led out."
 
 - lemma: "βυθός"
   senses:

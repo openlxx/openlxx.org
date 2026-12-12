@@ -24,6 +24,12 @@
       gloss: ["trap", "traps"]
       why: "(LXX, supplied.) A snare, trap for birds or beasts (πήγνυμι \"fix\"): the nations left in the land ἔσονται ὑμῖν εἰς παγίδας (Joshua 23:13); Luke 21:35; Romans 11:9. \"Trap\" because σκάνδαλον, beside it in Joshua 23:13, has \"snare\"."
 
+- lemma: "παγκρατής"
+  senses:
+    - sense: all-ruling
+      gloss: ["all-ruling"]
+      why: "(LXX, supplied.) πᾶς \"all\" and κράτος \"might, rule\": having power over all: all-ruling (2 Maccabees 3:22 τὸν πανκρατῆ κύριον, Swete's unassimilated spelling); kept apart from παντοκράτωρ \"Almighty\" and παντοδύναμος \"all-powerful\"."
+
 - lemma: "πάγος"
   senses:
     - sense: ice
@@ -84,6 +90,12 @@
       gloss: ["Pathoure"]
       why: "Greek Παθούρη (Jeremiah 44:1), transliterated by the #182 scheme: Pathoure."
 
+- lemma: "παιάν"
+  senses:
+    - sense: paean
+      gloss: ["paean", "paeans"]
+      why: "(LXX, supplied.) A war song or song of triumph: Οἱ δὲ περὶ τὸν Νικάνορα μετὰ σαλπίγγων καὶ παιάνων προσῆγον (2 Maccabees 15:25). \"Paean\", the English word made from it."
+
 - lemma: "παιγνία"
   senses:
     - sense: sport
@@ -139,6 +151,13 @@
       person: true
       gloss: ["maiden", "maidens"]
       why: "The diminutive of παῖς in its first meaning, a young girl, not a slave: Shechem's word for Dinah, Λάβε μοι τὴν παιδίσκην ταύτην εἰς γυναῖκα (Genesis 34:4), whom the chapter also calls ἡ παῖς and ἡ παρθένος. \"Maiden\", not \"girl\", which is παῖς's (feminine), so the two words stay apart in the same chapter. Chosen by override."
+
+- lemma: "παιδοποιέω"
+  senses:
+    - sense: beget-children
+      verb: ["beget children", "begot children", "begotten children"]
+      gloss: ["beget children", "begot children", "begotten children", "begets children", "begetting children"]
+      why: "(LXX, supplied.) παῖς \"child\" + ποιέω \"make\": to have children. γῆμαι καὶ παιδοποιήσασθαι (2 Maccabees 14:25)."
 
 - lemma: "παιδοποιία"
   senses:
@@ -217,6 +236,12 @@
       gloss: ["handbreadth", "handbreadths"]
       why: "(LXX, supplied.) A palm, the breadth of a hand as a measure (Exodus 25:24, a rim of a handbreadth round the table). Not παλαιστής \"wrestler\", which Swete's text does not use here."
 
+- lemma: "παλαίστρα"
+  senses:
+    - sense: wrestling-school
+      gloss: ["wrestling school", "wrestling schools"]
+      why: "(LXX, supplied.) The place for wrestling (παλαίω \"wrestle\"): τῆς ἐν παλαίστρῃ παρανόμου χορηγίας (2 Maccabees 4:14). \"Wrestling school\" keeps it apart from παλαιστής \"handbreadth\"."
+
 - lemma: "παλαίω"
   senses:
     - sense: wrestle
@@ -276,11 +301,29 @@
       gloss: ["all-foul"]
       why: "(LXX, supplied.) Utterly foul (πᾶς + μιαρός \"foul\"): ὁ αἱμοβόρος καὶ φονώδης καὶ πανμιερώτατος Ἀντίοχος (4 Maccabees 10:17), Swete's πανμιερ- for παμμιαρ-. Renders both parts."
 
+- lemma: "παμμιγής"
+  senses:
+    - sense: all-mixed
+      gloss: ["all-mixed"]
+      why: "(LXX, supplied.) πᾶς \"all\" and μίγνυμι \"mix\": mixed of every kind, of all sorts together: all-mixed (2 Maccabees 3:21 τὴν τοῦ πλήθους πανμιγῆ πρόπτωσιν, Swete's unassimilated spelling)."
+
+- lemma: "παμπληθής"
+  senses:
+    - sense: vast
+      gloss: ["vast"]
+      why: "(LXX, supplied.) Of the whole multitude, in full numbers (πᾶν + πλῆθος): ξένας δυνάμεις πανπληθεῖς (2 Maccabees 10:24). \"Vast\"."
+
 - lemma: "παμποίκιλος"
   senses:
     - sense: all-varied
       gloss: ["all-varied"]
       why: "(LXX, supplied.) Of every variety (πᾶς \"all\" + ποικίλος \"varied\"): αἱ πανποίκιλοι βάσανοι (4 Maccabees 15:11), Swete printing ν unassimilated."
+
+- lemma: "παμπόνηρος"
+  senses:
+    - sense: all-evil
+      gloss: ["all-evil"]
+      why: "(LXX, supplied.) πᾶς + πονηρός \"evil\": evil through and through; Swete prints it unassimilated, πανπονήρου. ταῖς τοῦ πανπονήρου διαβολαῖς (2 Maccabees 14:27)."
 
 - lemma: "πάμφυλος"
   senses:
@@ -311,6 +354,12 @@
     - sense: with-whole-people
       gloss: ["with whole people"]
       why: "(LXX, supplied.) With the whole people, all together (πᾶς + δῆμος \"people\"): the spoils of the anathematized city are burned πανδημεί before the Lord (Deuteronomy 13:16). Built like πανοικεί \"with whole household\", whose form of English it keeps."
+
+- lemma: "πάνδημος"
+  senses:
+    - sense: all-public
+      gloss: ["all-public"]
+      why: "(LXX, supplied.) πᾶς \"all\" and δῆμος \"people\": of the whole people: all-public (2 Maccabees 3:18 ἐπὶ πάνδημον ἱκετίαν); kept apart from δημόσιος \"public\"."
 
 - lemma: "πανεθνεί"
   senses:
@@ -431,6 +480,18 @@
       gloss: ["total"]
       why: "πᾶς + τέλος, complete: παντελῆ σωτηρίαν (3 Maccabees 7:16). \"total\", shared with σύνολος; they do not meet in one verse. (LXX, supplied.)"
 
+- lemma: "παντελῶς"
+  senses:
+    - sense: totally
+      gloss: ["totally"]
+      why: "(LXX, supplied.) The adverb of παντελής \"total\": totally, utterly (2 Maccabees 3:12 παντελῶς ἀμήχανον εἶναι, 3:31 τῷ παντελῶς ἐν ἐσχάτῃ πνοῇ κειμένῳ)."
+
+- lemma: "παντεπόπτης"
+  senses:
+    - sense: all-seeing
+      gloss: ["all-seeing"]
+      why: "(LXX, supplied.) Overseer of all (πᾶς + ἐπόπτης \"watcher\"), of God, with the article as an attribute: ὁ δὲ παντεπόπτης κύριος (2 Maccabees 9:5)."
+
 - lemma: "πάντῃ"
   senses:
     - sense: everywhere
@@ -490,6 +551,12 @@
     - sense: by-all-means
       gloss: ["by all means"]
       why: "(LXX form supplied.) In every way, certainly: Naaman, Πρὸς μὲ πάντως ἐξελεύσεται (4 Kingdoms 5:11); Luke 4:23; Acts 21:22; 1 Corinthians 9:22. \"By all means\" keeps it apart from μήν \"surely\"."
+
+- lemma: "πάνυ"
+  senses:
+    - sense: quite
+      gloss: ["quite"]
+      why: "(LXX, supplied.) Altogether, very: τοῖς Ἰούδου λόγοις πάνυ καλοῖς (2 Maccabees 15:17). \"Quite\" because λίαν has \"very\" and σφόδρα \"exceedingly\"."
 
 - lemma: "πανυπέρτατος"
   senses:
@@ -702,6 +769,9 @@
     - sense: gallery
       gloss: ["gallery", "galleries"]
       why: "(LXX, supplied.) A running alongside, a passage or colonnade to walk or run in: βασιλεὺς δεδεμένος ἐν παραδρομαῖς (Song 7:5). \"Gallery\" for the covered walk; unsure of the exact sense, for the owner."
+    - sense: running-escort
+      gloss: ["running escort", "running escorts"]
+      why: "A running alongside, here the men who run beside a great man as his escort: μετὰ πολλῆς παραδρομῆς καὶ πάσης δορυφορίας (2 Maccabees 3:28), beside δορυφορία \"spear-escort\". Set by word override."
 
 - lemma: "παραζεύγνυμι"
   senses:
@@ -804,6 +874,13 @@
       gloss: ["implore", "implored", "implores", "imploring"]
       why: "(LXX, supplied.) With a person as object, to beg someone for mercy: ὁ δὲ Ἁμὰν παρῃτεῖτο τὴν βασίλισσαν (Esther 7:7), Haman pleading with the queen for his life. \"Was begging off the queen\" would say he excused himself. \"Implore\" is no other lemma's gloss (δέομαι \"beg\", καταδέομαι \"entreat\")."
 
+- lemma: "παραίτιος"
+  senses:
+    - sense: responsible
+      genitive: "for"
+      gloss: ["responsible"]
+      why: "(LXX, supplied.) Partly the cause of something (παρά + αἴτιος \"cause\"), with the genitive of what is caused: πειράσομαι παραίτιος ἀγαθῶν γενέσθαι (2 Maccabees 11:19). \"Responsible\", its genitive \"for\"."
+
 - lemma: "παρακαθεύδω"
   senses:
     - sense: sleep-beside
@@ -829,6 +906,13 @@
       verb: ["sit down beside", "sat down beside", "sat down beside"]
       gloss: ["sit down beside", "sat down beside", "sits down beside", "sitting down beside"]
       why: "To sit down beside: παρεκάθισαν αὐτῷ ἑπτὰ ἡμέρας (Job 2:13); Luke 10:39 παρακαθεσθεῖσα (TR). The aorist of taking a seat, kept apart from παρακάθημαι \"sit beside\"."
+
+- lemma: "παρακαθίστημι"
+  senses:
+    - sense: set-beside
+      verb: ["set beside", "set beside", "set beside"]
+      gloss: ["set beside", "sets beside", "setting beside"]
+      why: "(LXX, supplied.) παρά + καθίστημι, to station beside or near: τὰ παρακατασταθέντα ὑπ’ αὐτῶν σκάφη (2 Maccabees 12:3), the boats the Ioppeitai had set by the shore."
 
 - lemma: "παρακαλέω"
   senses:
@@ -887,6 +971,13 @@
       gloss: ["bid", "bade", "bidden", "bids", "bidding"]
       why: "(LXX, supplied.) To call on, order, with the dative of the person (κελεύω \"order\" with παρά): παρεκέλευεν τοῖς δορυφόροις ἕνα ἕκαστον τῶν Ἐβραίων περισπᾶσθαι (4 Maccabees 5:2). \"Bid\" because κελεύω and προστάσσω have \"order\"."
 
+- lemma: "παρακλείω"
+  senses:
+    - sense: shut-aside
+      verb: ["shut aside", "shut aside", "shut aside"]
+      gloss: ["shut aside", "shuts aside", "shutting aside"]
+      why: "(LXX, supplied.) To shut off aside (παρά + κλείω \"shut\"), put out of the way: ὃν καὶ παραχρῆμα παρέκλεισεν (2 Maccabees 4:34), whom he at once shut aside."
+
 - lemma: "παράκλησις"
   senses:
     - sense: consolation
@@ -905,6 +996,20 @@
       person: true
       gloss: ["comforter", "comforters"]
       why: "(LXX, supplied.) One who consoles: παρακλήτορες κακῶν πάντες (Job 16:2). Kept apart from παράκλητος (John 14:16), which will need its own English."
+
+- lemma: "παρακολουθέω"
+  senses:
+    - sense: attend
+      dative: ""
+      gloss: ["attend", "attended", "attends", "attending"]
+      why: "To follow beside, go along with (παρά + ἀκολουθέω \"follow\"), with the dative: τὴν ... μέλλουσαν παρακολουθοῦσαν αὐτῷ δίκην (2 Maccabees 8:11). \"attend\", since \"follow\" is ἀκολουθέω's and \"follow closely\" κατακολουθέω's."
+
+- lemma: "παρακομίζω"
+  senses:
+    - sense: carry-along
+      verb: ["carry along", "carried along", "carried along"]
+      gloss: ["carry along", "carried along", "carries along", "carrying along"]
+      why: "(LXX, supplied.) παρά + κομίζω \"carry\": to convey, of a sick king borne in a litter: ἐν φορίῳ παρεκομίζετο (2 Maccabees 9:8), παρακομίζειν οὐδεὶς ἐδύνατο (9:10), and his body (9:29)."
 
 - lemma: "παρακούω"
   senses:
@@ -994,6 +1099,12 @@
       gloss: ["abide", "abode", "abides", "abiding"]
       verb: ["abide", "abode", "abode"]
       why: "To stay beside, remain on, abide (Genesis 44:33 παραμενῶ σοι παῖς, \"I will abide to you [as] servant\", Judah offering himself; Philippians 1:25; Hebrews 7:23). \"Abide\" keeps it apart from μένω \"stay\" and καταμένω \"remain\"."
+
+- lemma: "παραμυθέομαι"
+  senses:
+    - sense: reassure
+      gloss: ["reassure", "reassured", "reassures", "reassuring"]
+      why: "(LXX, supplied.) To speak to, encourage, comfort: παραμυθούμενος αὐτοὺς ἐκ τοῦ νόμου καὶ τῶν προφητῶν (2 Maccabees 15:9). \"Reassure\" because παρακαλέω has \"comfort\", παρηγορέω \"console\" and θαρσύνω \"encourage\"."
 
 - lemma: "παραμυθία"
   senses:
@@ -1151,6 +1262,13 @@
       gloss: ["cast aside", "casts aside", "casting aside"]
       why: "(LXX, supplied.) To throw aside (παρά + ῥίπτω \"throw\"); passive, to be cast aside, lie at the threshold: ἐξελεξάμην παραριπτεῖσθαι ἐν τῷ οἴκῳ τοῦ θεοῦ μᾶλλον ἢ οἰκεῖν ἐπὶ σκηνώμασιν ἁμαρτωλῶν (Psalm 83:11). Swete spells it with one ρ. \"Aside\" renders the παρά and keeps it apart from ῥίπτω \"throw\"."
 
+- lemma: "παραρίπτω"
+  senses:
+    - sense: fling
+      verb: ["fling", "flung", "flung"]
+      gloss: ["fling", "flung", "flings", "flinging"]
+      why: "(LXX, supplied.) To throw aside, cast to (παρά + ῥίπτω \"hurl\"): τὰς κεφαλὰς τοῖς ἔξω παραρίψαντες (2 Maccabees 1:16). \"Fling\" keeps it apart from ῥίπτω and ῥιπίζω \"toss\"."
+
 - lemma: "παραρρέω"
   senses:
     - sense: drift-away
@@ -1302,6 +1420,17 @@
       gloss: ["immediately"]
       why: "On the spot, immediately (Numbers 6:9, a death beside the vowed man ἐξάπινα, and παραχρῆμα his head is defiled; Luke 1:64; 5:25; Acts 3:7). \"Immediately\" keeps it apart from εὐθύς \"at once\" and ἐξάπινα \"suddenly\"."
 
+- lemma: "παραχωρέω"
+  senses:
+    - sense: give-way
+      verb: ["give way", "gave way", "given way"]
+      gloss: ["give way", "gave way", "given way", "gives way", "giving way"]
+      why: "(LXX, supplied.) To make room, yield a thing to another (παρά + χωρέω): τὸ μὲν διακριβοῦν περὶ ἑκάστων τῷ συγγραφεῖ παραχωρήσαντες (2 Maccabees 2:28). \"Give way\" keeps it apart from συγχωρέω \"concede\" and ἐπιδίδωμι \"yield\"."
+    - sense: make-over
+      verb: ["make over", "made over", "made over"]
+      gloss: ["make over", "made over", "makes over", "making over"]
+      why: "(LXX, supplied.) Transitive, to give up a thing to another, hand over to a buyer: ἐνενήκοντα σώματα ταλάντου παραχωρήσειν (2 Maccabees 8:11), ninety bodies for a talent. \"make over\", since \"give way\" has no object; \"cede\" is εἴκω's and \"concede\" συγχωρέω's."
+
 - lemma: "παρδάλιος"
   senses:
     - sense: leopard-like
@@ -1343,6 +1472,14 @@
       verb: ["go by", "went by", "gone by"]
       gloss: ["go by", "went by", "gone by", "goes by", "going by"]
       why: "(LXX, supplied.) To go by, pass, from εἶμι \"go\", not πάρειμι \"be present\" (from εἰμί): προσκαλουμένη τοὺς παριόντας (Proverbs 9:15), summoning those going by. Spelled as ἄπειμι (II). \"Go by\" because \"pass by\" is παρέρχομαι's."
+
+- lemma: "παρεισπορεύομαι"
+  senses:
+    - sense: slip-in
+      intransitive: true
+      verb: ["slip in", "slipped in", "slipped in"]
+      gloss: ["slip in", "slipped in", "slips in", "slipping in"]
+      why: "(LXX, supplied.) παρά + εἰσπορεύομαι \"go in\": to go in by the side, steal in: παρεισπορευόμενοι λεληθότως εἰς τὰς κώμας (2 Maccabees 8:1)."
 
 - lemma: "παρεκτείνω"
   senses:
@@ -1398,12 +1535,25 @@
       gloss: ["go out of mind", "went out of mind", "gone out of mind", "goes out of mind", "going out of mind"]
       why: "(LXX, supplied.) To put out of one's senses; the perfect, deranged: ὁ προφήτης ὁ παρεξεστηκώς (Hosea 9:7). \"Go out of mind\" because ἀπομαίνομαι has \"go mad\"."
 
+- lemma: "παρεπιδείκνυμι"
+  senses:
+    - sense: show-besides
+      verb: ["show besides", "showed besides", "shown besides"]
+      gloss: ["show besides", "showed besides", "shown besides", "shows besides", "showing besides"]
+      why: "(LXX, supplied.) To show alongside, παρά + ἐπιδείκνυμι: ἅμα παρεπιδεικνὺς τὴν τῶν ἐθνῶν ἀθεσίαν (2 Maccabees 15:10). \"Show besides\" because ἐπιδείκνυμι has \"exhibit\" and ἐνδείκνυμι \"display\"."
+
 - lemma: "παρεπίδημος"
   senses:
     - sense: temporary-resident
       person: true
       gloss: ["temporary resident", "temporary residents"]
       why: "One staying for a time among a foreign people, a temporary resident (Genesis 23:4, Πάροικος καὶ παρεπίδημος, taken up in Hebrews 11:13 and 1 Peter 2:11, \"strangers and pilgrims\"). Kept apart from πάροικος \"sojourner\" and ξένος, which will take \"stranger\"."
+
+- lemma: "πάρεργος"
+  senses:
+    - sense: incidental
+      gloss: ["incidental"]
+      why: "(LXX, supplied.) Beside the main work, by the way, παρά + ἔργον: οὐ πάρεργος ἀγωνία (2 Maccabees 15:19), an agony that was no small matter. \"Incidental\"."
 
 - lemma: "παρέρχομαι"
   senses:
@@ -1582,6 +1732,12 @@
       gloss: ["provocation", "provocations"]
       why: "A sharpening, a stirring up; of God, anger provoked: ἐν θυμῷ καὶ ὀργῇ καὶ παροξυσμῷ μεγάλῳ σφόδρα (Deuteronomy 29:28); Acts 15:39, the sharp contention of Paul and Barnabas; Hebrews 10:24. The noun of παροξύνω \"provoke\". (LXX form supplied.)"
 
+- lemma: "παρόρασις"
+  senses:
+    - sense: oversight
+      gloss: ["oversight", "oversights"]
+      why: "(LXX, supplied.) A looking past, overlooking (παροράω \"disregard\"): διὸ γέγονεν περὶ τὸν τόπον παρόρασις (2 Maccabees 5:17)."
+
 - lemma: "παροράω"
   senses:
     - sense: disregard
@@ -1638,6 +1794,13 @@
       verb: ["speak boldly", "spoke boldly", "spoken boldly"]
       gloss: ["speak boldly", "spoke boldly", "spoken boldly", "speaks boldly", "speaking boldly"]
       why: "To speak freely, be bold to say: τίς παρρησιάσεται καθαρὸς εἶναι ἀπὸ ἁμαρτιῶν; (Proverbs 20:9); Acts 9:27, 14:3, Ephesians 6:20. Deponent."
+
+- lemma: "παρωθέω"
+  senses:
+    - sense: thrust-aside
+      verb: ["thrust aside", "thrust aside", "thrust aside"]
+      gloss: ["thrust aside", "thrusts aside", "thrusting aside"]
+      why: "(LXX, supplied.) To push aside (παρά + ὠθέω \"push\"): τὰ κείμενα τοῖς Ἰουδαίοις φιλάνθρωπα βασιλικὰ ... παρώσας (2 Maccabees 4:11), having thrust aside the royal favors."
 
 - lemma: "παρωμίς"
   senses:
@@ -1781,6 +1944,13 @@
       gloss: ["fatherland", "fatherlands"]
       why: "One's fathers' land, home country: ἕκαστος εἰς τὴν πατρίδα αὐτοῦ ἀπελεύσεσθε (Leviticus 25:10); Luke 4:24; Hebrews 11:14. \"Fatherland\" shows the πατήρ in it. (LXX form supplied.)"
 
+- lemma: "Πάτροκλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Patroklos"]
+      why: "Greek Πάτροκλος (2 Maccabees 8:9, Πατρόκλου), transliterated by the #182 scheme: Patroklos. One person in the Greek: Νικάνορα τὸν τοῦ Πατρόκλου, the father named by τὸν τοῦ (8:9). (LXX, supplied.)"
+
 - lemma: "Πατροσωνιείμ"
   senses:
     - sense: name
@@ -1794,6 +1964,12 @@
     - sense: ancestral
       gloss: ["ancestral"]
       why: "Belonging to the fathers, inherited, ancestral (πατήρ; Acts 22:3 τοῦ πατρῴου νόμου; 24:14; 28:17): Ἀαρὼν τοῦ ἱερέως τοῦ πατρῴου (2 Esdras 7:5)."
+
+- lemma: "παῦλα"
+  senses:
+    - sense: pause
+      gloss: ["pause", "pauses"]
+      why: "(LXX, supplied.) A stopping, rest (παύω \"stop\"): τὸν Σίμωνα παῦλαν οὐ λημψόμενον τῆς ἀνοίας (2 Maccabees 4:6), Simon not going to take pause of his folly."
 
 - lemma: "παῦσις"
   senses:
@@ -2149,6 +2325,12 @@
       gloss: ["be poor", "was poor", "were poor", "is poor", "are poor", "been poor", "being poor"]
       why: "(LXX, supplied.) To be poor, toil for a living (Exodus 30:15 ὁ πενόμενος, \"the [one] being poor\", against ὁ πλουτῶν; 2 Corinthians 9:9 πένησιν, the adjective πένης). The verb form \"be poor\" leaves the adjective \"poor\" to πτωχός when it comes."
 
+- lemma: "πενταετηρικός"
+  senses:
+    - sense: five-yearly
+      gloss: ["five-yearly"]
+      why: "(LXX, supplied.) Held every fifth year (πέντε + ἔτος): Ἀγομένου δὲ πενταετηρικοῦ ἀγῶνος ἐν Τύρῳ (2 Maccabees 4:18), a five-yearly contest."
+
 - lemma: "πενταετής"
   senses:
     - sense: five-years-old
@@ -2392,6 +2574,12 @@
       gloss: ["mantle", "mantles"]
       why: "(LXX, supplied.) Something thrown around one, a cloak or covering (περιβάλλω \"throw around\"): Numbers 31:20 καὶ πᾶν περίβλημα καὶ πᾶν σκεῦος δερμάτινον, to be purged after the war. \"Mantle\" keeps it apart from περιβόλαιον \"wrap\", περιβολή \"covering\" and ἱμάτιον."
 
+- lemma: "περιβόητος"
+  senses:
+    - sense: far-famed
+      gloss: ["far-famed"]
+      why: "(LXX, supplied.) Shouted about, much talked of (περί + βοάω): τὸ περιβόητον καθ’ ὅλην τὴν οἰκουμένην ἱερόν (2 Maccabees 2:22). \"Far-famed\" keeps it apart from ὀνομαστός \"renowned\"."
+
 - lemma: "περιβόλαιον"
   senses:
     - sense: wrap
@@ -2538,6 +2726,10 @@
       verb: ["bring around", "brought around", "brought around"]
       gloss: ["bring around", "brought around", "brings around", "bringing around"]
       why: "(LXX, supplied.) Transitive, to bring someone round into another state: ἄνθρωπον τυφλὸν εἰς ὅρασιν οὐ μὴ περιστήσωσιν (Epistle of Jeremiah 1:36), a blind man brought round to sight. \"Station around\" would set him in a place. Chosen by word override."
+    - sense: beset
+      verb: ["beset", "beset", "beset"]
+      gloss: ["beset", "besets", "besetting"]
+      why: "Passive, to be stood around, hemmed in by troubles: τοῦ περιισταμένου γένους ἡμῶν (2 Maccabees 14:9). \"Beset\". Chosen by the form row."
 
 - lemma: "περικαθαίρω"
   senses:
@@ -2585,6 +2777,12 @@
     - sense: cover-around
       gloss: ["cover around", "covered around", "covers around", "covering around"]
       why: "To cover all around (Mark 14:64-65; Luke 22:64; Hebrews 9:4, the ark περικεκαλυμμένην πάντοθεν χρυσίῳ): the oracle's stones περικεκαλυμμένα χρυσίῳ \"covered around with gold\" (Exodus 28:20). \"Cover around\" keeps it apart from καλύπτω \"cover\"."
+
+- lemma: "περικατάλημπτος"
+  senses:
+    - sense: hemmed-in
+      gloss: ["hemmed in"]
+      why: "(LXX, supplied.) περί + καταλαμβάνω \"overtake\": caught on every side. περικατάλημπτος γενόμενος (2 Maccabees 14:41)."
 
 - lemma: "περίκειμαι"
   senses:
@@ -2872,6 +3070,13 @@
       gloss: ["accident", "accidents"]
       why: "(LXX, supplied.) What one falls in with, a chance happening, the noun of περιπίπτω \"chance upon\": Περιπτώματι περιέπεσαν ἐν τῷ ὄρει τῷ Γελβουέ (2 Kingdoms 1:6), \"by accident they chanced upon\". \"Accident\" keeps it apart from πταῖσμα \"mishap\"."
 
+- lemma: "περιρήγνυμι"
+  senses:
+    - sense: tear-off
+      verb: ["tear off", "tore off", "torn off"]
+      gloss: ["tear off", "tore off", "tears off", "tearing off", "torn off"]
+      why: "To tear off all around (περί + ῥήγνυμι \"break\"): τοὺς χιτῶνας περιρήξας (2 Maccabees 4:38); Acts 16:22."
+
 - lemma: "περιρραίνω"
   senses:
     - sense: sprinkle-around
@@ -2907,6 +3112,12 @@
       gloss: ["breeches"]
       plural: "breeches"
       why: "(LXX, supplied.) Around the legs (περί + σκέλος); the neuter plural as a noun, the priests' breeches, περισκελῆ λινᾶ \"linen breeches\" to cover the body from the waist to the thighs (Exodus 28:42; Leviticus 6:10; 16:4). Analyzed as a noun."
+
+- lemma: "περισκυθίζω"
+  senses:
+    - sense: scalp
+      gloss: ["scalp", "scalped", "scalps", "scalping"]
+      why: "(LXX, supplied.) To strip the scalp round about (περί + Σκύθης, \"Scythian fashion\"): περισκυθίσαντας ἀκρωτηριάζειν (2 Maccabees 7:4). \"Scalp\" as ἀποσκυθίζω, a near synonym."
 
 - lemma: "περισπασμός"
   senses:
@@ -3207,6 +3418,13 @@
       gloss: ["ripen", "ripened", "ripens", "ripening"]
       why: "(LXX, supplied.) Of grapes, to darken, ripen: περκάσει ἡ σταφυλή (Amos 9:13)."
 
+- lemma: "Περσέπολις"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Persepolis"]
+      why: "Greek Περσέπολις (2 Maccabees 9:2, Περσέπολιν), transliterated by the #182 scheme: Persepolis. A place in the Greek: εἰσεληλύθει γὰρ εἰς τὴν λεγομένην Περσέπολιν, ... τὴν πόλιν συνέχειν (9:2). (LXX, supplied.)"
+
 - lemma: "Πέρσης"
   senses:
     - sense: name
@@ -3215,6 +3433,12 @@
       plural: "Persai"
       gloss: ["Perses", "Persai"]
       why: "Greek Πέρσης (2 Chronicles 36:22), transliterated by the #182 scheme: Perses, plural Persai, the Greek plural."
+
+- lemma: "Περσικός"
+  senses:
+    - sense: persian
+      gloss: ["Persikos"]
+      why: "(LXX, supplied.) Greek Περσικός, the adjective of Πέρσης, transliterated by the #182 scheme: Persikos (as Λακωνικός Lakonikos). The feminine with the article stands for the land: εἰς τὴν Περσικὴν ἤγοντο ἡμῶν οἱ πατέρες (2 Maccabees 1:19)."
 
 - lemma: "Περσίς"
   senses:
@@ -3233,6 +3457,12 @@
     - sense: plate
       gloss: ["plate", "plates"]
       why: "(LXX, supplied.) A leaf, and so a thin leaf of metal, a plate: πέταλον χρυσοῦν καθαρόν \"golden pure plate\" on the high priest's miter, engraved \"holy thing of [the] Lord\" (Exodus 28:36; 29:6; 36:37). \"Plate\" for the metal leaf (English \"gold leaf\" is something else). Use this English in every tabernacle chapter."
+
+- lemma: "πέτασος"
+  senses:
+    - sense: brimmed-hat
+      gloss: ["brimmed hat", "brimmed hats"]
+      why: "(LXX, supplied.) The broad-brimmed hat of the young men of the gymnasium (πετάννυμι \"spread out\"): ὑπὸ πέτασον ἤγαγεν (2 Maccabees 4:12), he led them under the brimmed hat."
 
 - lemma: "πετεινός"
   senses:
@@ -3290,6 +3520,12 @@
     - sense: stone-throwing
       gloss: ["stone-throwing"]
       why: "(LXX.) As an adjective with λίθος, stones that pelt like those hurled from a sling, hailstones: δώσω λίθους πετροβόλους εἰς τοὺς ἐνδέσμους αὐτῶν (Ezekiel 13:11, 13). \"Stone-throwers stones\" would make the stones engines, so a second sense, chosen by form row for the adjective. Not \"hail\", which χάλαζα has."
+
+- lemma: "πέτρος"
+  senses:
+    - sense: boulder
+      gloss: ["boulder", "boulders"]
+      why: "(LXX, supplied.) A stone, a piece of rock as thrown, masculine beside πέτρα \"rock\": βάλλοντες πέτρους συνεκεραύνωσαν τὸν ἡγεμόνα (2 Maccabees 1:16). \"Boulder\" keeps it apart from πέτρα and λίθος \"stone\"."
 
 - lemma: "πεύκη"
   senses:
@@ -3896,6 +4132,14 @@
       gloss: ["infilling", "infillings"]
       why: "(LXX, supplied.) A filling up, filling in (πληρόω \"fill\"): τοὺς λίθους τῆς πληρώσεως (Exodus 35:27; compare 35:9), the stones set to fill the settings of the ephod and the oracle. \"Infilling\" keeps it apart from the participle \"filling\" of πληρόω. Tabernacle term."
 
+- lemma: "πλησιάζω"
+  senses:
+    - sense: come-close
+      dative: "to"
+      verb: ["come close", "came close", "come close"]
+      gloss: ["come close", "came close", "comes close", "coming close"]
+      why: "(LXX, supplied.) To come near (πλησίον \"near\"), with the dative: γυναιξὶ πλησιαζόντων (2 Maccabees 6:4), of the gentiles in the temple's enclosures. \"Come close\" because \"approach\" and \"draw near\" are other verbs'."
+
 - lemma: "πλησίον"
   senses:
     - sense: neighbor
@@ -4264,6 +4508,13 @@
       gloss: ["war", "wars"]
       why: "War, battle (Genesis 14:2, 8, they made war; Matthew 24:6). \"War\" keeps it apart from μάχη \"quarrel\"."
 
+- lemma: "πολεμοτροφέω"
+  senses:
+    - sense: nourish-war
+      verb: ["nourish war", "nourished war", "nourished war"]
+      gloss: ["nourish war", "nourished war", "nourishes war", "nourishing war"]
+      why: "(LXX, supplied.) πόλεμος \"war\" + τρέφω \"nourish\": to keep a war fed. πολεμοτροφοῦσιν καὶ στασιάζουσιν (2 Maccabees 14:6)."
+
 - lemma: "πολιά"
   senses:
     - sense: gray-hair
@@ -4300,6 +4551,12 @@
     - sense: polity
       gloss: ["polity", "polities"]
       why: "(LXX, supplied.) Citizenship, the constitution and way of life of a people (πολίτης \"citizen\"): τὴν Ἐβραίων πολιτίαν καταλῦσαι θέλοντος (4 Maccabees 17:9), with Swete's ι for ει."
+
+- lemma: "πολίτευμα"
+  senses:
+    - sense: commonwealth
+      gloss: ["commonwealth"]
+      why: "(LXX, supplied.) The body of citizens, from πολιτεύω (Philippians 3:20): τὸ σύμπαν τῶν Ἰοππιτῶν ἐκριζῶσαι πολίτευμα (2 Maccabees 12:7)."
 
 - lemma: "πολιτεύομαι"
   senses:
@@ -4433,6 +4690,18 @@
       gloss: ["increase manifold", "increased manifold", "increases manifold", "increasing manifold"]
       why: "(LXX, supplied.) To make manifold, multiply many times over; passive, to become many (Deuteronomy 8:1, ἵνα ζῆτε καὶ πολυπλασιασθῆτε). Kept apart from πληθύνω \"multiply\" and πολυπληθύνω \"greatly multiply\"."
 
+- lemma: "πολυπλάσιος"
+  senses:
+    - sense: many-fold
+      gloss: ["many-fold"]
+      why: "(LXX, supplied.) Many times as much (πολύς + -πλάσιος \"-fold\"): τὰ ἱερὰ σκεύη πολυπλάσια πάντα ἀποδώσειν (2 Maccabees 9:16). \"many-fold\", since \"manifold\" is πολλοστός's."
+
+- lemma: "πολυπλήθεια"
+  senses:
+    - sense: great-number
+      gloss: ["great number"]
+      why: "(LXX, supplied.) A great multitude (πολύς + πλῆθος): τὴν τῶν ... ἐθνῶν πολυπλήθειαν (2 Maccabees 8:16). \"great number\", since \"multitude\" is πλῆθος's and \"throng\" πληθύς's."
+
 - lemma: "πολυπληθέω"
   senses:
     - sense: teem
@@ -4452,6 +4721,12 @@
     - sense: intricate
       gloss: ["intricate"]
       why: "(LXX, supplied.) Much-twisted, intricate, wily (πολύς + πλέκω \"plait\"): πολυπλόκοις μεθόδων παραλογισμοῖς (Esther E:13)."
+
+- lemma: "πολυπραγμονέω"
+  senses:
+    - sense: investigate
+      gloss: ["investigate", "investigated", "investigates", "investigating"]
+      why: "(LXX, supplied.) To busy oneself with many things, inquire into the particulars (πολύς + πρᾶγμα): πολυπραγμονεῖν ἐν τοῖς κατὰ μέρος (2 Maccabees 2:30)."
 
 - lemma: "πολυρήμων"
   senses:
@@ -4730,6 +5005,13 @@
       gloss: ["how manifoldly"]
       why: "(LXX, supplied.) In how many ways, how many times over (πόσος \"how much\" + -πλοῦς \"-fold\"): ἐδίψησέν σοι ἡ ψυχή μου, ποσαπλῶς σοι ἡ σάρξ μου (Psalm 62:2)."
 
+- lemma: "Ποσιδώνιος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Posidonios"]
+      why: "(LXX, supplied.) Greek Ποσιδώνιος (2 Maccabees 14:19), transliterated by the #182 scheme: Posidonios. One person, an envoy, in the Greek: ἔπεμψεν Ποσιδώνιον καὶ Θεόδοτον καὶ Ματταθίαν (2 Maccabees 14:19)."
+
 - lemma: "πόσις"
   senses:
     - sense: drinking
@@ -4882,6 +5164,9 @@
     - sense: deed
       gloss: ["deed", "deeds"]
       why: "A doing, an act, deed (πράσσω \"act\"): the rest of Rehoboam's story, γεγραμμένοι ἐν τοῖς λόγοις Σαμμαία ... καὶ πράξεις αὐτοῦ (2 Chronicles 12:15); Acts 19:18; Romans 8:13. \"Deed\" because ἔργον has \"work\"."
+    - sense: collection
+      gloss: ["collection", "collections"]
+      why: "The doing of a business, of money the exacting of it, its collection: ποιουμένου δὲ τὴν ἀπαίτησιν Σωστράτου ... πρὸς τοῦτον γὰρ ἦν ἡ τῶν διαφόρων πρᾶξις (2 Maccabees 4:28), the collection of the funds was his. \"Collection\" keeps it apart from ἀπαίτησις \"exaction\" in the same verse. Chosen by word override."
 
 - lemma: "πράσινος"
   senses:
@@ -4908,6 +5193,12 @@
       gloss: ["act", "acted", "acts", "acting"]
       why: "To do, practice, act (Genesis 31:28 ἀφρόνως ἔπραξας; Luke 23:41; Acts 26:20). \"Act\" keeps it apart from ποιέω."
 
+- lemma: "πρατός"
+  senses:
+    - sense: salable
+      gloss: ["salable"]
+      why: "(LXX, supplied.) Sold, for sale, the verbal adjective of πιπράσκω \"sell\": πρατὴν δὲ κατὰ ἔτος τὴν ἀρχιερωσύνην ποιήσειν (2 Maccabees 11:3). \"Salable\"."
+
 - lemma: "πρᾳΰθυμος"
   senses:
     - sense: meek-tempered
@@ -4933,11 +5224,23 @@
       gloss: ["meekness"]
       why: "Meekness, gentleness: God μετέβαλεν ... τὸ πνεῦμα τοῦ βασιλέως εἰς πραΰτητα, changed the king's spirit to meekness (Esther D.8; Swete prints πραύτητα); Galatians 5:23; Colossians 3:12; James 1:21. The noun of πραΰς (Matthew 5:5, 11:29)."
 
+- lemma: "πρεπόντως"
+  senses:
+    - sense: becomingly
+      gloss: ["becomingly"]
+      why: "(LXX, supplied.) The adverb of the participle of πρέπω \"befit\": λαλιὰν προιέμενον πρεπόντως (2 Maccabees 15:12). \"Becomingly\" because προσηκόντως has \"fittingly\"."
+
 - lemma: "πρέπω"
   senses:
     - sense: befit
       gloss: ["befit", "befits", "befitted", "befitting"]
       why: "(LXX form supplied.) To be fitting, suit, usually third person: τοῖς εὐθέσι πρέπει αἴνεσις (Psalm 32:1; 64:2; 92:5); Matthew 3:15; Hebrews 2:10. \"Befit\" because ἁρμόζω has \"fit\" and εὔθετος \"well-suited\"."
+
+- lemma: "πρεσβεία"
+  senses:
+    - sense: embassy
+      gloss: ["embassy", "embassies"]
+      why: "(LXX, supplied.) The office or mission of envoys (πρέσβυς \"envoy\"): τοῦ ποιησαμένου τὴν πρεσβίαν ὑπὲρ φιλίας καὶ συμμαχίας (2 Maccabees 4:11), as Swete prints it, an ει/ι spelling; Luke 14:32."
 
 - lemma: "πρεσβεῖον"
   senses:
@@ -5188,6 +5491,13 @@
       gloss: ["projecting"]
       why: "(LXX, supplied.) Jutting out, thrown forward (προβάλλω \"put forward\"): προβλῆτες λιμένων πύργοι (4 Maccabees 13:6), the towers on a harbor's moles."
 
+- lemma: "προγίνομαι"
+  senses:
+    - sense: come-to-be-before
+      verb: ["come to be before", "came to be before", "come to be before"]
+      gloss: ["come to be before", "came to be before", "comes to be before", "coming to be before"]
+      why: "(LXX, supplied.) To happen before, πρό + γίνομαι: τὰ προγεγονότα αὐτοῖς ἀπ’ οὐρανοῦ βοηθήματα (2 Maccabees 15:8). \"Come to be before\" keeps γίνομαι's \"come to be\"."
+
 - lemma: "προγινώσκω"
   senses:
     - sense: foreknow
@@ -5200,6 +5510,12 @@
     - sense: foreknowledge
       gloss: ["foreknowledge"]
       why: "Knowing beforehand, πρό + γνῶσις: Judith 9:6 ἡ κρίσις σου ἐν προγνώσει, after the things God planned stood ready; Acts 2:23 τῇ ὡρισμένῃ βουλῇ καὶ προγνώσει τοῦ θεοῦ."
+
+- lemma: "προγονικός"
+  senses:
+    - sense: ancestral
+      gloss: ["ancestral"]
+      why: "(LXX, supplied.) Of one's forefathers (from πρόγονος \"forefather\"): τὴν τῆς προγονικῆς πολιτίας κατάλυσιν (2 Maccabees 8:17). \"ancestral\", shared with πατρῷος (owner, #86 O1: lemmas may share a gloss)."
 
 - lemma: "πρόγονος"
   senses:
@@ -5253,6 +5569,13 @@
       gloss: ["bring forth first", "brought forth first", "brings forth first", "bringing forth first"]
       why: "(LXX, supplied.) To bring out before, put out first (Genesis 38:28, one of Tamar's twins προεξήνεγκεν τὴν χεῖρα). Kept with ἐκφέρω \"bring forth\"."
 
+- lemma: "προεξαποστέλλω"
+  senses:
+    - sense: send-out-before
+      verb: ["send out before", "sent out before", "sent out before"]
+      gloss: ["send out before", "sent out before", "sends out before", "sending out before"]
+      why: "(LXX, supplied.) πρό + ἐξαποστέλλω \"send out\": προεξαπέστειλεν ὁ Τιμόθεος τὰς γυναῖκας (2 Maccabees 12:21)."
+
 - lemma: "προέρχομαι"
   senses:
     - sense: go-forward
@@ -5274,6 +5597,21 @@
       verb: ["go on ahead", "went on ahead", "gone on ahead"]
       gloss: ["go on ahead", "went on ahead", "gone on ahead", "goes on ahead", "going on ahead"]
       why: "To go before, lead the way, with the genitive: ἄρχοντας τῆς στρατιᾶς προηγουμένους τοῦ λαοῦ (Deuteronomy 20:9); Romans 12:10, to lead the way in honoring. \"Go on ahead\" keeps it apart from ἡγέομαι \"go ahead\" (its root sense) and προπορεύομαι \"go before\"."
+
+- lemma: "προηγορέω"
+  senses:
+    - sense: plead-for
+      verb: ["plead for", "pleaded for", "pleaded for"]
+      genitive: ""
+      gloss: ["plead for", "pleaded for", "pleads for", "pleading for"]
+      why: "(LXX, supplied.) To speak on behalf of (πρό + ἀγορεύω \"speak\"), as an advocate: οἱ περὶ πόλεως καὶ δήμων καὶ τῶν ἱερῶν σκευῶν προηγορήσαντες (2 Maccabees 4:48)."
+
+- lemma: "προήγορος"
+  senses:
+    - sense: spokesman
+      person: true
+      gloss: ["spokesman"]
+      why: "(LXX, supplied.) One who speaks for others (πρό + ἀγορεύω \"speak\"): εἷς δὲ αὐτῶν γενόμενος προήγορος (2 Maccabees 7:2), τὸν γενόμενον αὐτῶν προήγορον (7:4)."
 
 - lemma: "προήκω"
   senses:
@@ -5300,7 +5638,8 @@
 - lemma: "πρόθυμος"
   senses:
     - sense: eager
-      gloss: ["eager"]
+      comparative: "more eager"
+      gloss: ["eager", "more eager"]
       why: "Ready, willing, eager (Matthew 26:41; Mark 14:38): καὶ πᾶς πρόθυμος ἐν σοφίᾳ (1 Chronicles 28:21). \"Eager\", since ἑκών has \"willing\"; its verb προθυμέομαι is \"be eager\"."
 
 - lemma: "προθύμως"
@@ -5369,6 +5708,12 @@
       gloss: ["mistreat beforehand", "mistreated beforehand", "mistreats beforehand", "mistreating beforehand"]
       why: "(LXX, supplied.) To mistreat beforehand (πρό + κακόω \"mistreat\"): τὸν Ἰσραὴλ προκακωθέντα διέσωσεν (4 Maccabees 17:22)."
 
+- lemma: "προκαλέω"
+  senses:
+    - sense: invite
+      gloss: ["invite", "invited", "invites", "inviting"]
+      why: "(LXX, supplied.) πρό + καλέω \"call\": to call forth, middle, to invite: προκαλούμενος ἐπ’ ἀγορασμὸν Ἰουδαίων σωμάτων (2 Maccabees 8:11). \"invite\" keeps it apart from καλέω \"call\" and προσκαλέω \"summon\"."
+
 - lemma: "προκαταλαμβάνω"
   senses:
     - sense: overtake-first
@@ -5404,6 +5749,12 @@
       verb: ["lie forth", "lay forth", "lain forth"]
       gloss: ["lie forth", "lay forth", "lain forth", "lies forth", "lying forth"]
       why: "(LXX form supplied.) To lie before, lie set out in view (πρό + κεῖμαι \"lie\"), serving as the passive of προτίθημι \"set forth\": the table τὴν προκειμένην, set out with the loaves (Exodus 37:10; 39:36 τοὺς ἄρτους τοὺς προκειμένους); of what lies ahead, Hebrews 6:18; 12:1-2; Jude 7. \"Lie forth\" matches προτίθημι \"set forth\" and keeps it apart from πρόσκειμαι \"lie before\"."
+
+- lemma: "προκοπή"
+  senses:
+    - sense: advancement
+      gloss: ["advancement"]
+      why: "A going forward, progress (from προκόπτω \"advance\"): κατὰ μικρὸν εἰς προκοπὴν ἐρχόμενον τὸν ἄνδρα (2 Maccabees 8:8). \"advancement\", since \"progress\" is the verb προήκω's."
 
 - lemma: "προκουρία"
   senses:
@@ -5509,6 +5860,13 @@
       gloss: ["eve of new moon", "eves of new moon"]
       why: "(LXX, supplied.) The day before the new moon, πρό + νουμηνία: Judith 8:6 χωρὶς προσαββάτων καὶ σαββάτων καὶ προνουμηνιῶν, beside προσάββατον, the day before the sabbaton. νουμηνία is a Greek word (νεομηνία \"new moon\"), so it is translated, not transliterated."
 
+- lemma: "προοδηγός"
+  senses:
+    - sense: fore-guide
+      person: true
+      gloss: ["fore-guide", "fore-guides"]
+      why: "(LXX, supplied.) πρό + ὁδηγός \"guide\", one who leads the way in front: προοδηγὸν φανῆναι τοῦ πολέμου (2 Maccabees 12:36)."
+
 - lemma: "πρόοιδα"
   senses:
     - sense: know-beforehand
@@ -5564,6 +5922,11 @@
       verb: ["fall prostrate", "fell prostrate", "fallen prostrate"]
       gloss: ["fall prostrate", "fell prostrate", "fallen prostrate", "falls prostrate", "falling prostrate"]
       why: "(LXX, supplied.) To fall forward, fall down before someone (πρό + πίπτω): ἐνώπιον αὐτοῦ προπεσοῦνται πάντες οἱ καταβαίνοντες εἰς τὴν γῆν (Psalm 21:30). \"Fall prostrate\" because προσπίπτω has \"fall forward\"; \"fall before\" would double the ἐνώπιον that comes with it."
+    - sense: fall-down
+      intransitive: true
+      verb: ["fall down", "fell down", "fallen down"]
+      gloss: ["fall down", "fell down", "fallen down", "falls down", "falling down"]
+      why: "Of the fallen in battle, with no one before whom to fall: τὰ σώματα τῶν προπεπτωκότων ἀνακομίσασθαι (2 Maccabees 12:39), τοὺς προπεπτωκότας ἀναστῆναι (12:44)."
 
 - lemma: "προπομπή"
   senses:
@@ -5578,6 +5941,19 @@
       genitive: ""
       gloss: ["go before", "went before", "goes before", "going before", "gone before"]
       why: "To go on ahead, go before (Genesis 32:16-21, Jacob's droves sent ahead; Luke 1:76; Acts 7:40). Middle, rendered active."
+
+- lemma: "προπτύω"
+  senses:
+    - sense: spit-forth
+      verb: ["spit forth", "spat forth", "spat forth"]
+      gloss: ["spit forth", "spat forth", "spits forth", "spitting forth"]
+      why: "(LXX, supplied.) To spit out before (πρό + πτύω \"spit\"): προπτύσας δέ (2 Maccabees 6:20), Eleazaros spitting out the meat."
+
+- lemma: "πρόπτωσις"
+  senses:
+    - sense: prostration
+      gloss: ["prostration"]
+      why: "(LXX, supplied.) The noun of προπίπτω \"fall forward\": a falling down before someone: prostration (2 Maccabees 3:21 τὴν τοῦ πλήθους πανμιγῆ πρόπτωσιν)."
 
 - lemma: "πρόπυλον"
   senses:
@@ -5660,6 +6036,13 @@
       gloss: ["climb", "climbs"]
       why: "(LXX, supplied.) A going up toward, a climb (προσαναβαίνω \"climb up\"): ἀπέναντι τῆς προσαναβάσεως Ἀκραβείν (Joshua 15:3), where Numbers 34:4 has ἀνάβασιν \"ascent\". \"Climb\" keeps it apart from ἀνάβασις \"ascent\"."
 
+- lemma: "προσαναλέγω"
+  senses:
+    - sense: recount-further
+      verb: ["recount further", "recounted further", "recounted further"]
+      gloss: ["recount further", "recounted further", "recounts further", "recounting further"]
+      why: "(LXX, supplied.) πρός + ἀναλέγω \"recount\": to tell over in addition, middle: προσαναλεξάμενος δὲ αὐτοῖς καὶ τὰς ... ἀντιλήμψεις (2 Maccabees 8:19). \"recount further\", since \"recount\" is καταλέγω's."
+
 - lemma: "προσαναπαύομαι"
   senses:
     - sense: rest-with
@@ -5692,6 +6075,14 @@
       gloss: ["request", "requested", "requests", "requesting"]
       why: "πρός + ἀξιόω, ask besides, request: τὸν βασιλέα προσηξίωσαν (3 Maccabees 7:10). \"request\", shared with αἰτέω; they do not meet in one verse. (LXX, supplied.)"
 
+- lemma: "προσαπέρχομαι"
+  senses:
+    - sense: come-on-besides
+      intransitive: true
+      verb: ["come on besides", "came on besides", "come on besides"]
+      gloss: ["come on besides", "came on besides", "comes on besides", "coming on besides"]
+      why: "(LXX, supplied.) πρός + ἀπέρχομαι \"go off\": to come about in addition, of a misfortune: ἐάν τι παράδοξον ἀποβαίη καὶ προσαπέλθῃ τι δυσχερές (2 Maccabees 9:24)."
+
 - lemma: "προσαποθνῄσκω"
   senses:
     - sense: die-besides
@@ -5699,6 +6090,20 @@
       intransitive: true
       gloss: ["die besides", "died besides", "dies besides", "dying besides"]
       why: "(LXX, supplied.) To die as well, die in addition (Exodus 21:29, the owner of a known goring bull καὶ ὁ κύριος αὐτοῦ προσαποθανεῖται). Kept apart from ἀποθνῄσκω \"die\" by the added word."
+
+- lemma: "προσαπόλλυμι"
+  senses:
+    - sense: destroy-besides
+      verb: ["destroy besides", "destroyed besides", "destroyed besides"]
+      gloss: ["destroy besides", "destroyed besides", "destroys besides", "destroying besides"]
+      why: "(LXX, supplied.) πρός + ἀπόλλυμι, to destroy in addition: προσέταξεν ... προσαπολέσαι (2 Maccabees 13:4)."
+
+- lemma: "προσαποστέλλω"
+  senses:
+    - sense: send-in-addition
+      verb: ["send in addition", "sent in addition", "sent in addition"]
+      gloss: ["send in addition", "sent in addition", "sends in addition", "sending in addition"]
+      why: "(LXX, supplied.) To send besides, send further (πρός + ἀποστέλλω \"send\"): προσαποστείλας ἔπεισεν (2 Maccabees 11:13-14). \"Send in addition\", apart from ἀποστέλλω \"send\"."
 
 - lemma: "προσαρτίως"
   senses:
@@ -5736,6 +6141,12 @@
     - sense: plated
       gloss: ["plated"]
       why: "(LXX, supplied.) Put on, applied (προσβάλλω \"put to\"): ἀργύριον προσβλητὸν ἀπὸ Θαρσεὶς ἥξει (Jeremiah 10:9), silver laid on as plate, the idol overlaid by the craftsman. Unsure: the Greek may mean imported silver; \"plated\" follows the verb. For the owner."
+
+- lemma: "προσβολή"
+  senses:
+    - sense: attack
+      gloss: ["attack", "attacks"]
+      why: "(LXX, supplied.) A putting to, an assault, from προσβάλλω: ταρασσομένοις τῆς ἐν ὑπαίθρῳ προσβολῆς (2 Maccabees 15:19). \"Attack\" because ἐπίθεσις has \"assault\"."
 
 - lemma: "προσγίνομαι"
   senses:
@@ -5806,6 +6217,14 @@
       gloss: ["approach", "approached", "approaches", "approaching"]
       why: "(LXX, supplied.) To come near to, approach (Genesis 33:6-7, the maidservants, Leah and Rachel approached and bowed down; Mark 2:4 in some texts). Kept apart from ἐγγίζω \"draw near\"."
 
+- lemma: "προσεγκρούω"
+  senses:
+    - sense: dash-against
+      intransitive: true
+      verb: ["dash against", "dashed against", "dashed against"]
+      gloss: ["dash against", "dashed against", "dashes against", "dashing against"]
+      why: "(LXX, supplied.) πρός + ἐν + κρούω \"strike\", to strike against, to meet a check: προσῆγεν, ἐτροποῦτο, προσενέκρουσεν (2 Maccabees 13:19), read as the aorist of this compound."
+
 - lemma: "προσεδρία"
   senses:
     - sense: assiduity
@@ -5847,6 +6266,14 @@
       verb: ["set fire to", "set fire to", "set fire to"]
       gloss: ["set fire to", "sets fire to", "setting fire to"]
       why: "(LXX, supplied.) To set on fire besides, set fire to (Exodus 22:6, the spreading fire προσεμπρήσῃ ἅλωνας). Kept apart from ἐκκαίω \"kindle\", καίω \"burn\" and κατακαίω \"burn up\"."
+
+- lemma: "προσενέχομαι"
+  senses:
+    - sense: be-entangled
+      dative: "in"
+      verb: ["be entangled", "was entangled", "been entangled"]
+      gloss: ["be entangled", "was entangled", "were entangled", "been entangled", "is entangled", "being entangled"]
+      why: "(LXX, supplied.) To be held fast in, caught up in (πρός + ἐνέχω \"hold in\"): εἰ δὲ μὴ συνέβη προσενέχεσθαι πολλοῖς ἁμαρτήμασιν (2 Maccabees 5:18), to be entangled in many sins."
 
 - lemma: "προσεπιαπατάω"
   senses:
@@ -5908,6 +6335,13 @@
     - sense: connect
       gloss: ["connect", "connected", "connects", "connecting"]
       why: "(LXX sense, supplied.) To hold on to, adjoin, of the parts of a structure: τὰ προσέχοντα χαλκᾶ, the bronze parts joined on to the stand (3 Kingdoms 7:30). \"Connect\" because \"adjoin\" is συγκυρέω's; \"giving heed\" would be false of bronze."
+
+- lemma: "προσηγέομαι"
+  senses:
+    - sense: relate-besides
+      verb: ["relate besides", "related besides", "related besides"]
+      gloss: ["relate besides", "related besides", "relates besides", "relating besides"]
+      why: "(LXX, supplied.) πρός + ἡγέομαι, read as setting forth a thing besides: καὶ προσηγησάμενος ὄνειρον ἀξιόπιστον ὑπέρ τι πάντας ηὔφρανεν (2 Maccabees 15:11), the dream told on top of the words of exhortation. Unsure: the compound is rare; Swete's apparatus gives προεξηγησαμενος to another copy. \"Relate besides\", after διηγέομαι \"relate\"."
 
 - lemma: "προσηκόντως"
   senses:
@@ -6055,6 +6489,19 @@
       gloss: ["fore-tent", "fore-tents"]
       why: "(LXX, supplied.) The space before a tent (πρό + σκηνή \"tent\"): ἐξῆλθεν εἰς τὸ προσκήνιον (Judith 10:22), Olophernes coming out to the front of his tent. \"Fore-tent\" keeps its parts."
 
+- lemma: "πρόσκλησις"
+  senses:
+    - sense: summons
+      gloss: ["summons", "summonses"]
+      plural: "summonses"
+      why: "(LXX, supplied.) A calling to (προσκαλέω \"summon\"): μετὰ τὴν τοῦ δίσκου πρόσκλησιν (2 Maccabees 4:14), after the summons of the discus; 1 Timothy 5:21 (κατὰ πρόσκλισιν, another word)."
+
+- lemma: "προσκλίνω"
+  senses:
+    - sense: incline
+      gloss: ["incline", "inclined", "inclines", "inclining"]
+      why: "πρός + κλίνω: to lean toward; passive, to be attached to, with a dative: ψυχικῶς τῷ ἀνδρὶ προσεκέκλιτο (2 Maccabees 14:24)."
+
 - lemma: "προσκολλάω"
   senses:
     - sense: be-joined
@@ -6095,6 +6542,14 @@
     - sense: obeisance
       gloss: ["obeisance", "obeisances"]
       why: "(LXX, supplied.) Bowing down, obeisance (the noun of προσκυνέω \"bow down, worship\"): τὴν δὲ περὶ τῶν προσκυνήσεων καὶ τροφῶν διάστασιν (3 Maccabees 3:7). \"Obeisance\" for the act, apart from the verb's English."
+
+- lemma: "προσκύπτω"
+  senses:
+    - sense: lean-toward
+      dative: ""
+      verb: ["lean toward", "leaned toward", "leaned toward"]
+      gloss: ["lean toward", "leaned toward", "leans toward", "leaning toward"]
+      why: "(LXX, supplied.) To stoop toward (πρός + κύπτω \"stoop\"), with the dative: προσκύψασα δὲ αὐτῷ (2 Maccabees 7:27), the mother bending to her son."
 
 - lemma: "προσλαλέω"
   senses:
@@ -6147,6 +6602,11 @@
       verb: ["mix in", "mixed in", "mixed in"]
       gloss: ["mix in", "mixed in", "mixes in", "mixing in"]
       why: "(LXX, supplied.) To mix with, add by mixing (πρός + μίγνυμι): ἐν εὐφροσύναις οὐ προσμίγνυται λύπη (Proverbs 14:13). \"Mix in\" because μίγνυμι has \"mix\" and ἐπιμίγνυμι \"intermix\"."
+    - sense: close-in
+      verb: ["close in", "closed in", "closed in"]
+      intransitive: true
+      gloss: ["close in", "closed in", "closes in", "closing in"]
+      why: "(LXX, supplied.) Of armies, to come into contact, join battle: καὶ ἤδη προσμιξάντων τῶν πολεμίων (2 Maccabees 15:20), the enemy drawing up to engage. \"Close in\" for the meeting of foes; the sense \"mix in\" is of things mingled."
 
 - lemma: "προσνέμω"
   senses:
@@ -6165,6 +6625,9 @@
     - sense: revenue
       gloss: ["revenue", "revenues"]
       why: "(LXX, supplied.) A coming in, income: βασιλεὺς ἐνδεὴς προσόδων (Proverbs 28:16)."
+    - sense: admittance
+      gloss: ["admittance"]
+      why: "A way to, an approach: οὐδὲ πρὸς τὸ ἅγιον θυσιαστήριον ἔτι πρόσοδος (2 Maccabees 14:3). \"Admittance\" because \"approach\" and \"access\" are other lemmas'. Chosen by word override."
 
 - lemma: "προσοδύρομαι"
   senses:
@@ -6187,6 +6650,14 @@
     - sense: close
       gloss: ["close", "closed", "closes", "closing"]
       why: "(LXX, supplied.) To shut to, close (Genesis 19:6 τὴν θύραν προσέῳξεν ὀπίσω αὐτοῦ). Kept apart from κλείω \"shut\" and ἀποκλείω \"shut off\"."
+
+- lemma: "προσονομάζω"
+  senses:
+    - sense: name-after
+      genitive: ""
+      verb: ["name after", "named after", "named after"]
+      gloss: ["name after", "named after", "names after", "naming after"]
+      why: "(LXX, supplied.) To call by a further name (πρός + ὀνομάζω \"name\"), with the genitive of whose it is named: προσονομάσαι Διὸς Ὀλυμπίου (2 Maccabees 6:2), the temple to be named after Zeus Olympios."
 
 - lemma: "προσοράω"
   senses:
@@ -6233,6 +6704,13 @@
       gloss: ["frolic", "frolicked", "frolics", "frolicking"]
       why: "(LXX, supplied.) To play, sport: τὰ δὲ παιδία αὐτῶν προσπαίζουσιν (Job 21:11). \"Frolic\" because παίζω has \"play\"."
 
+- lemma: "προσπαρακαλέω"
+  senses:
+    - sense: exhort-besides
+      verb: ["exhort besides", "exhorted besides", "exhorted besides"]
+      gloss: ["exhort besides", "exhorted besides", "exhorts besides", "exhorting besides"]
+      why: "(LXX, supplied.) πρός + παρακαλέω \"exhort\", to exhort further: εὐχαριστήσαντες καὶ προσπαρακαλέσαντες (2 Maccabees 12:31)."
+
 - lemma: "προσπάσσω"
   senses:
     - sense: sprinkle-on
@@ -6272,6 +6750,13 @@
       dative: ""
       gloss: ["come toward", "came toward", "comes toward", "coming toward"]
       why: "(LXX form supplied.) To come up to, approach someone (Exodus 24:14, whoever has a dispute, προσπορευέσθωσαν αὐτοῖς, \"let them come toward them\"; Mark 10:35). \"Come toward\" because προσέρχομαι and προσεγγίζω have \"approach\"; the dative is the person approached."
+
+- lemma: "προσπυρόω"
+  senses:
+    - sense: fire-up
+      verb: ["fire up", "fired up", "fired up"]
+      gloss: ["fire up", "fired up", "fires up", "firing up"]
+      why: "(LXX, supplied.) πρός + πυρόω \"set on fire\": to inflame further. προσεπύρωσαν τὸν Δημήτριον (2 Maccabees 14:11). \"Fire up\" because \"inflame\" and \"enkindle\" are other lemmas'."
 
 - lemma: "προσραίνω"
   senses:
@@ -6325,12 +6810,25 @@
       gloss: ["add", "added", "adds", "adding"]
       why: "To add; with an infinitive, to do again (Genesis 4:2, \"added to bear\"; 4:12). The literal layer keeps \"add\"."
 
+- lemma: "πρόστιμον"
+  senses:
+    - sense: penalty
+      gloss: ["penalty", "penalties"]
+      why: "(LXX, supplied.) A penalty laid on (πρός + τιμή \"price\"): δίκαια τὰ πρόστιμα τῆς ὑπερηφανίας ἀποίσῃ (2 Maccabees 7:36). \"Penalty\" as ἐπιζήμιον and ἐπιτιμία."
+
 - lemma: "προστρέχω"
   senses:
     - sense: run-to
       verb: ["run to", "ran to", "run to"]
       gloss: ["run to", "ran to", "runs to", "running to"]
       why: "To run to, run up (Genesis 18:2 προσέδραμεν εἰς συνάντησιν αὐτοῖς; Mark 9:15; Acts 8:30). Built on τρέχω \"run\"."
+
+- lemma: "προσυμνέω"
+  senses:
+    - sense: hymn-to
+      verb: ["hymn to", "hymned to", "hymned to"]
+      gloss: ["hymn to", "hymned to", "hymns to", "hymning to"]
+      why: "(LXX, supplied.) πρός + ὑμνέω, to sing the praise of a thing to someone: προσυμνήσας δὲ αὐτοὺς καὶ τοὺς ἀγῶνας οὓς ἦσαν ἐκτετελεκότες (2 Maccabees 15:9). \"Hymn to\" keeps ὑμνέω's \"hymn\"."
 
 - lemma: "προσυστέλλω"
   senses:
@@ -6425,6 +6923,13 @@
       gloss: ["go across", "went across", "gone across", "goes across", "going across"]
       why: "(LXX, supplied.) To go over to, join a side: καὶ ἀπὸ Μανασσὴ προσεχώρησαν πρὸς Δαυείδ (1 Chronicles 12:19-20), men who left Saul for David. \"Go across\" because μετέρχομαι has \"go over\", ἐπέρχομαι \"come over\" and αὐτομολέω \"defect\"."
 
+- lemma: "προσωθέω"
+  senses:
+    - sense: thrust-forward
+      verb: ["thrust forward", "thrust forward", "thrust forward"]
+      gloss: ["thrust forward", "thrusts forward", "thrusting forward"]
+      why: "(LXX, supplied.) πρός + ὠθέω \"thrust\", to push toward: ἅπαντες προσωθοῦσιν εἰς ὄλεθρον (2 Maccabees 13:6)."
+
 - lemma: "προσωπεῖον"
   senses:
     - sense: mask
@@ -6438,6 +6943,12 @@
       dative: "in"
       gloss: ["face", "faces"]
       why: "Face; ἀπὸ προσώπου, \"from [the] face of\", is kept in the literal layer (Genesis 3:8)."
+
+- lemma: "προτείνω"
+  senses:
+    - sense: stretch-forth
+      gloss: ["stretch forth", "stretched forth", "stretches forth", "stretching forth"]
+      why: "(LXX, supplied.) To stretch out before one, πρό + τείνω: τοῦτον τὰς χεῖρας προτείναντα (2 Maccabees 15:12), προτείναντα δὲ Ἰερεμίαν τὴν δεξιάν (15:15). \"Stretch forth\" because ἐκτείνω has \"stretch out\" and ἀνατείνω \"stretch up\"."
 
 - lemma: "προτείχισμα"
   senses:
@@ -6676,6 +7187,19 @@
       gloss: ["prowman", "prowmen"]
       why: "(LXX, supplied.) The officer at a ship's prow (πρῷρα), the lookout under the helmsman: οἱ πρωρεῖς τῆς θαλάσσης (Ezekiel 27:29), beside the rowers and the marines. \"Prowman\", from the prow, because κυβερνήτης has \"helmsman\"."
 
+- lemma: "πρωταγωνιστής"
+  senses:
+    - sense: champion
+      person: true
+      gloss: ["champion", "champions"]
+      why: "(LXX, supplied.) The first contender in a contest, πρῶτος + ἀγωνιστής: ὁ καθ’ ἅπαν σώματι καὶ ψυχῇ πρωταγωνιστὴς ὑπὲρ τῶν πολιτῶν (2 Maccabees 15:30). \"Champion\", the foremost fighter for others."
+
+- lemma: "πρώταρχος"
+  senses:
+    - sense: first-ruling
+      gloss: ["first-ruling"]
+      why: "(LXX, supplied.) First in rule (πρῶτος + ἄρχω \"rule\"), of a chief commander: Κοίλης δὲ Συρίας καὶ Φοινίκης στρατηγὸν πρώταρχον (2 Maccabees 10:11). \"First-ruling\"."
+
 - lemma: "πρωτεύω"
   senses:
     - sense: be-first
@@ -6717,6 +7241,13 @@
     - sense: first-ripe
       gloss: ["first-ripe"]
       why: "(LXX, supplied.) First-born, of fruit first-ripe: τοῦ φαγεῖν τὰ πρωτόγονα (Micah 7:1). \"First-ripe\" because πρωτότοκος has \"firstborn\"."
+
+- lemma: "πρωτοκλήσια"
+  senses:
+    - sense: inauguration
+      gloss: ["inauguration", "inaugurations"]
+      plural: "inaugurations"
+      why: "(LXX, supplied.) The first proclaiming (πρῶτος + κλῆσις \"calling\") of a king, the festival of his accession, a neuter plural: διὰ τὰ πρωτοκλήσια τοῦ Φιλομήτορος βασιλέως (2 Maccabees 4:21)."
 
 - lemma: "πρωτοκουρά"
   senses:
@@ -6885,6 +7416,14 @@
     - sense: alarm
       gloss: ["alarm", "alarms"]
       why: "(LXX form supplied.) Fluttering fear, alarm: καὶ οὐ φοβηθήσῃ πτόησιν ἐπελθοῦσαν (Proverbs 3:25; 1 Peter 3:6 μὴ φοβούμεναι μηδεμίαν πτόησιν). \"Alarm\" because φόβος has \"fear\"."
+
+- lemma: "Πτολεμαεύς"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Ptolemaeis"
+      gloss: ["Ptolemaeus", "Ptolemaeis"]
+      why: "Greek Πτολεμαεύς (2 Maccabees 13:25 Πτολεμαεῖς), the people of Πτολεμαΐς, transliterated by the #182 scheme: Ptolemaeus, plural Ptolemaeis, the Greek plural."
 
 - lemma: "Πτολεμαϊκός"
   senses:

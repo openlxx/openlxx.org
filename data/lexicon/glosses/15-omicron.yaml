@@ -63,6 +63,12 @@
       gloss: ["eighty"]
       why: "The numeral eighty (Genesis 5:25-28; Luke 2:37)."
 
+- lemma: "ὀγδοηκοστός"
+  senses:
+    - sense: eightieth
+      gloss: ["eightieth"]
+      why: "(LXX, supplied.) The ordinal of ὀγδοήκοντα: ἔτους ὀγδοηκοστοῦ καὶ ὀγδόου (2 Maccabees 1:10)."
+
 - lemma: "ὄγδοος"
   senses:
     - sense: eighth
@@ -489,6 +495,12 @@
     - sense: dwelling
       gloss: ["dwelling", "dwellings"]
       why: "(LXX, supplied.) A dwelling, a house to live in: καὶ ᾠκοδόμησεν οἰκήσεις ἐν τῇ Ἰουδαίᾳ (2 Chronicles 17:12; 27:4), the noun of οἰκέω \"dwell\", so \"dwelling\" shares its English as the Greek shares its stem; kept apart from κατοικητήριον \"dwelling place\" and κατοικία \"habitation\"."
+
+- lemma: "οἰκητήριον"
+  senses:
+    - sense: habitation
+      gloss: ["habitation", "habitations"]
+      why: "A place to dwell in, from οἰκέω \"dwell\": τὴν μὲν πόλιν Ἕλλησιν οἰκητήριον ποιήσειν (2 Maccabees 11:2); ἀπολιπόντας τὸ ἴδιον οἰκητήριον (Jude 6). \"Habitation\", apart from οἴκησις \"dwelling\" and κατοικητήριον \"dwelling place\"."
 
 - lemma: "οἰκητός"
   senses:
@@ -1096,6 +1108,12 @@
       gloss: ["bewail", "bewailed", "bewails", "bewailing"]
       why: "(LXX, supplied.) To lament aloud, wail for: ὠλοφύρετο ἂν ἐπ’ αὐτοῖς (4 Maccabees 16:5); οὐδένα ὀλοφύρετο (16:11). \"Bewail\", shared with κόπτω; the two do not meet in one verse."
 
+- lemma: "Ὀλύμπιος"
+  senses:
+    - sense: name
+      gloss: ["Olympios"]
+      why: "(LXX, supplied.) Greek Ὀλύμπιος, \"of Olympos\", Zeus's title: Διὸς Ὀλυμπίου (2 Maccabees 6:2). A title printed with a capital, transliterated by the #182 scheme: Olympios."
+
 - lemma: "ὄλυνθος"
   senses:
     - sense: unripe-fig
@@ -1256,6 +1274,12 @@
       with-preposition: ["εἰς", "for"]
       gloss: ["similarity"]
       why: "Similarity, resemblance (Genesis 1:11-12; Hebrews 4:15; 7:15). Kept apart from ὁμοίωσις (\"likeness\", Genesis 1:26; James 3:9) and ὁμοίωμα (Romans 8:3; Philippians 2:7), which will need its own gloss."
+
+- lemma: "ὁμοιόψηφος"
+  senses:
+    - sense: unanimous
+      gloss: ["unanimous"]
+      why: "(LXX, supplied.) ὅμοιος \"like\" + ψῆφος \"vote\": of one vote. φανείσης ὁμοιοψήφου συγγνώμης (2 Maccabees 14:20)."
 
 - lemma: "ὁμοιόω"
   senses:
@@ -1705,6 +1729,13 @@
       gloss: ["armory", "armories"]
       why: "(LXX, supplied.) A store for arms (ὅπλον \"weapon\" + θήκη \"case\"): among Hezekiah's treasuries, καὶ ὁπλοθήκας (2 Chronicles 32:27)."
 
+- lemma: "ὁπλολογέω"
+  senses:
+    - sense: strip-of-arms
+      verb: ["strip of arms", "stripped of arms", "stripped of arms"]
+      gloss: ["strip of arms", "stripped of arms", "strips of arms", "stripping of arms"]
+      why: "(LXX, supplied.) To collect the arms (ὅπλον + λέγω \"gather\") of the fallen: ὁπλολογήσαντες δὲ αὐτούς (2 Maccabees 8:27, 8:31)."
+
 - lemma: "ὁπλομάχος"
   senses:
     - sense: man-at-arms
@@ -1732,6 +1763,12 @@
       person: true
       gloss: ["weapon bearer", "weapon bearers"]
       why: "(LXX, supplied.) Bearing arms (ὅπλον \"weapon\" + φέρω); as a noun, an armed soldier: δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα (2 Chronicles 14:8), Asa's army. \"Weapon bearer\" keeps both halves and stays apart from πελταστής \"shield bearer\"."
+
+- lemma: "ὁποῖος"
+  senses:
+    - sense: what-sort-of
+      gloss: ["what sort of"]
+      why: "Of what kind, the relative and indirect form of ποῖος \"what sort of\": ὁποίας ἐστὲ γνώμης (2 Maccabees 11:37); ὁποῖοί ποτε ἦσαν (Galatians 2:6). \"What sort of\", as ποῖος."
 
 - lemma: "ὁπόταν"
   senses:
@@ -1805,6 +1842,9 @@
     - sense: in-order-that
       gloss: ["in order that"]
       why: "Purpose: \"in order that\", kept apart from ἵνα \"so that\"."
+    - sense: how
+      gloss: ["how"]
+      why: "In an indirect question, the way in which: Οὐκ οἶδ’ ὅπως εἰς τὴν ἐμὴν ἐφάνητε κοιλίαν (2 Maccabees 7:22), \"I do not know how you appeared in my belly\"; after a verb of knowing no purpose is meant."
 
 - lemma: "ὅραμα"
   senses:
@@ -1851,6 +1891,12 @@
     - sense: behold
       gloss: ["behold"]
       why: "The particle ἰδού, which the table lemmatizes under ὁράω: \"behold\" everywhere (Genesis 1:29, 31; 3:22; Matthew 1:20), never dropped and never \"look\" or \"see\", so it is recognizable at every use."
+
+- lemma: "ὀργανικός"
+  senses:
+    - sense: instrumental
+      gloss: ["instrumental"]
+      why: "(LXX, supplied.) Of an ὄργανον, an instrument or engine: ἄτερ κριῶν καὶ μηχανῶν ὀργανικῶν (2 Maccabees 12:15)."
 
 - lemma: "ὄργανον"
   senses:
@@ -2369,6 +2415,9 @@
     - sense: why
       gloss: ["why"]
       why: "Interrogative, for τί ὅτι: \"why\" (Genesis 18:13 Ὅτι ἐγέλασεν Σάρρα; Mark 2:16, 9:11). Chosen by word override."
+    - sense: as
+      gloss: ["as"]
+      why: "Before a superlative ὅτι strengthens it, \"as ... as can be\": ὅτι κάλλιστα \"as most good\" (2 Maccabees 3:1). Set by word override."
 
 - lemma: "ὀτρύνω"
   senses:
@@ -2593,6 +2642,12 @@
     - sense: therefore
       gloss: ["therefore"]
       why: "The inferential particle, \"therefore\" (Genesis 6:14; Matthew 3:8). Always rendered and placed first in its English clause, as with γάρ and δέ."
+
+- lemma: "οὗπερ"
+  senses:
+    - sense: where
+      gloss: ["where"]
+      why: "The adverb οὗ \"where\" with -περ, the very place where: ἐπ’ αὐτὸν τὸν τόπον οὗπερ τὸν Ὀνίαν ἠσέβησεν (2 Maccabees 4:38). It shares \"where\" with οὗ. (LXX, supplied.)"
 
 - lemma: "οὔπω"
   senses:

@@ -308,6 +308,11 @@
       dative: ""
       gloss: ["obey", "obeyed", "obeys", "obeying"]
       why: "To listen under, obey (Genesis 16:2 ὑπήκουσεν δὲ Ἀβρὰμ τῆς φωνῆς αὐτῆς; Matthew 8:27; Romans 6:16). \"Obey\" keeps it apart from ἀκούω \"hear\" and ἐπακούω."
+    - sense: give-ear
+      verb: ["give ear", "gave ear", "given ear"]
+      genitive: "to"
+      gloss: ["give ear", "gave ear", "given ear", "gives ear", "giving ear"]
+      why: "To listen to, hear and answer, with the genitive, of God hearing prayer: ὑπακούσαι ὑμῶν τῶν δεήσεων (2 Maccabees 1:5). Shares \"give ear\" with ἐνωτίζομαι (the two do not meet in a verse)."
 
 - lemma: "ὕπανδρος"
   senses:
@@ -404,6 +409,18 @@
     - sense: regarding
       gloss: ["regarding"]
       why: "With the genitive of a topic: about, regarding: καὶ ἐλάλησεν ὑπὲρ τῶν ξύλων (3 Kingdoms 4:33), Solomon's sayings on the trees, then περὶ τῶν κτηνῶν; 2 Corinthians 8:23 ὑπὲρ Τίτου. \"On behalf of\" would make him plead for the trees; \"regarding\" keeps it apart from περί \"concerning\" and ὡσεί \"about\". Chosen by word override."
+
+- lemma: "ὑπεράγαν"
+  senses:
+    - sense: beyond-measure
+      gloss: ["beyond measure"]
+      why: "(LXX, supplied.) ὑπέρ + ἄγαν \"very much\": ἐδειλίαζον γὰρ ὑπεράγαν (2 Maccabees 13:25)."
+
+- lemma: "ὑπεραγόντως"
+  senses:
+    - sense: extraordinarily
+      gloss: ["extraordinarily"]
+      why: "(LXX, supplied.) Beyond measure, an adverb from ὑπεράγω \"surpass\": Ὑπεραγόντως δὲ ἡ μήτηρ ἀγαθή (2 Maccabees 7:20). \"Extraordinarily\" because \"surpassingly\" is ὑπερβαλλόντως's."
 
 - lemma: "ὑπεραινετός"
   senses:
@@ -557,6 +574,12 @@
     - sense: arrogant
       gloss: ["arrogant"]
       why: "Haughty, arrogant: τὸν ὑπερήφανον Ἁμάν (Esther C.5); ἀντὶ τῶν ὑπερηφάνων ἡδυσμάτων, instead of the arrogant perfumes, the trappings of pride (C.13); Luke 1:51; James 4:6 and 1 Peter 5:5 quoting Proverbs 3:34. The adjective of ὑπερηφανία \"pride\"; \"arrogant\" keeps them apart."
+
+- lemma: "ὑπερηφάνως"
+  senses:
+    - sense: arrogantly
+      gloss: ["arrogantly"]
+      why: "(LXX, supplied.) The adverb of ὑπερήφανος \"arrogant\": οὕτως γὰρ ὑπερηφάνως εἶπεν (2 Maccabees 9:4)."
 
 - lemma: "ὑπέρθυρον"
   senses:
@@ -759,6 +782,13 @@
       gloss: ["accountable"]
       why: "(LXX, supplied.) Answerable, liable to: καὶ ὑπεύθυνοι ἐγένοντο ἐλέγχοις (Proverbs 1:23). \"Accountable\" because ἔνοχος has \"liable\"."
 
+- lemma: "ὑπευλαβέομαι"
+  senses:
+    - sense: be-cautious
+      verb: ["be cautious", "was cautious", "been cautious"]
+      gloss: ["be cautious", "is cautious", "was cautious", "were cautious", "been cautious", "being cautious"]
+      why: "(LXX, supplied.) ὑπό + εὐλαβέομαι \"be wary\": to be somewhat wary, to shrink from. ὑπευλαβεῖτο τὴν κρίσιν δι’ αἱμάτων ποιήσασθαι (2 Maccabees 14:18). \"Be cautious\" keeps it apart from εὐλαβέομαι \"be wary\"."
+
 - lemma: "ὑπέχω"
   senses:
     - sense: undergo
@@ -849,12 +879,24 @@
       gloss: ["subterranean"]
       why: "(LXX, supplied.) Under the ground (ὑπό + γῆ): εἰσῆλθεν εἰς τὴν οἰκίαν τοῦ βασιλέως τὴν ὑπόγειον (Jeremiah 38:11), where Ebed-melech found old rags. Two-ending adjective. \"Subterranean\" because κατάγαιος has \"underground\"."
 
+- lemma: "ὑπογραμμός"
+  senses:
+    - sense: outline
+      gloss: ["outline", "outlines"]
+      why: "(LXX, supplied.) A writing beneath, a pattern traced to copy (ὑπογράφω): τὸ δὲ ἐπιπορεύεσθαι τοῖς ὑπογραμμοῖς τῆς ἐπιτομῆς (2 Maccabees 2:28); 1 Peter 2:21."
+
 - lemma: "ὑπογράφω"
   senses:
     - sense: write-below
       verb: ["write below", "wrote below", "written below"]
       gloss: ["write below", "wrote below", "written below", "writes below", "writing below"]
       why: "(LXX, supplied.) To write under, subjoin: Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς τὰ ὑπογεγραμμένα (Esther E:1), the letter's copy that follows. \"Below\" renders ὑπό."
+
+- lemma: "ὑπόγυος"
+  senses:
+    - sense: imminent
+      gloss: ["imminent"]
+      why: "(LXX, supplied.) Close at hand (ὑπό + γυῖον, under the hand): τῆς τῶν ἑβδομάδων ἑορτῆς οὔσης ὑπογύου (2 Maccabees 12:31)."
 
 - lemma: "ὑπόδειγμα"
   senses:
@@ -1027,6 +1069,13 @@
       gloss: ["left-behind"]
       why: "(LXX, supplied.) Left over, remaining behind (ὑπό + λοιπός): τὸ καταλειφθὲν ὑπόλοιπον τοῦ λαοῦ (Isaiah 11:11). \"Left-behind\" keeps it apart from λοιπός \"remaining\", ἐπίλοιπος \"leftover\", περίλοιπος \"residual\", κατάλοιπος \"residue\" and κατάλειμμα \"remnant\"."
 
+- lemma: "ὑπολυπέω"
+  senses:
+    - sense: grieve-somewhat
+      verb: ["grieve somewhat", "grieved somewhat", "grieved somewhat"]
+      gloss: ["grieve somewhat", "grieved somewhat", "grieves somewhat", "grieving somewhat"]
+      why: "(LXX, supplied.) To grieve a little, or inwardly (ὑπό + λυπέω \"grieve\"): ψυχικῶς οὖν ὁ Ἀντίοχος ὑπολυπηθείς (2 Maccabees 4:37)."
+
 - lemma: "ὑπόλυσις"
   senses:
     - sense: unloosening
@@ -1108,6 +1157,12 @@
       gloss: ["surmise", "surmised", "surmises", "surmising"]
       why: "To suppose, suspect, have in mind (Acts 13:25 Τί ἐμὲ ὑπονοεῖτε εἶναι; 25:18; 27:27). \"Surmise\" because οἴομαι has \"suppose\"."
 
+- lemma: "ὑπονοθεύω"
+  senses:
+    - sense: supplant
+      gloss: ["supplant", "supplanted", "supplants", "supplanting"]
+      why: "(LXX, supplied.) To get by fraud, underhand (ὑπό + νοθεύω \"corrupt\"), to supplant: ὑπενόθευσεν Ἰάσων ... τὴν ἀρχιερωσύνην (2 Maccabees 4:7); ὁ τὸν ἴδιον ἀδελφὸν ὑπονοθεύσας, ὑπονοθευθεὶς ὑφ’ ἑτέρου (4:26)."
+
 - lemma: "ὑπόνοια"
   senses:
     - sense: suspicion
@@ -1138,6 +1193,12 @@
     - sense: suspect
       gloss: ["suspect", "suspected", "suspects", "suspecting"]
       why: "(LXX, supplied.) To suspect, apprehend: τὸν ὀνειδισμόν μου ὃν ὑπώπτευσα (Psalm 118:39)."
+
+- lemma: "ὕποπτος"
+  senses:
+    - sense: suspicious
+      gloss: ["suspicious"]
+      why: "(LXX, supplied.) From ὑποπτεύω \"suspect\": having suspicion: suspicious (2 Maccabees 3:32 ὕποπτος δὲ γενόμενος ὁ ἀρχιερεύς)."
 
 - lemma: "ὑποπυρρίζω"
   senses:
@@ -1253,6 +1314,13 @@
       gloss: ["assistant", "assistants"]
       why: "(LXX, supplied.) One who works under another, an assistant, aide (ὑπό + ἔργον): Joshua τῷ ὑπουργῷ Μωυσῆ (Joshua 1:1). \"Assistant\" keeps it apart from θεράπων \"attendant\", παῖς \"servant\" and λειτουργέω \"minister\"."
 
+- lemma: "ὑποφαίνω"
+  senses:
+    - sense: glimmer
+      intransitive: true
+      gloss: ["glimmer", "glimmered", "glimmers", "glimmering"]
+      why: "(LXX, supplied.) ὑπό + φαίνω, to begin to show: ὑποφαινούσης δὲ ἤδη τῆς ἡμέρας (2 Maccabees 13:17), the day dawning."
+
 - lemma: "ὑπόφαυσις"
   senses:
     - sense: slit
@@ -1303,6 +1371,12 @@
       gloss: ["give ground", "gave ground", "given ground", "gives ground", "giving ground"]
       why: "(LXX, supplied.) To go back, retire before an enemy (ὑπό + χωρέω \"make room\"): ἐν τῷ αὐτοὺς ὑποχωρῆσαι (Judges 20:37), Israel's feigned retreat before Gibeah; Luke 5:16; 9:10, withdrawing. \"Give ground\" keeps it apart from ἀναχωρέω \"retreat\" and ἀφίστημι \"withdraw\"."
 
+- lemma: "ὑποψία"
+  senses:
+    - sense: suspicion
+      gloss: ["suspicion", "suspicions"]
+      why: "(LXX, supplied.) Suspicion (ὑφοράω \"suspect\"): καίπερ ἐν ὑποψίᾳ κείμενος (2 Maccabees 4:34), though lying in suspicion."
+
 - lemma: "ὑπτιάζω"
   senses:
     - sense: turn-upward
@@ -1321,6 +1395,13 @@
     - sense: black-eye
       gloss: ["black eye", "black eyes"]
       why: "(LXX, supplied.) The part under the eye, so a bruise there: ὑπώπια καὶ συντρίμματα συναντᾷ κακοῖς (Proverbs 20:30); 1 Corinthians 9:27 has the verb ὑπωπιάζω. \"Black eye\" says what the word says and stays apart from θλάω \"bruise\"."
+
+- lemma: "Ὑρκανός"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hyrkanos"]
+      why: "Greek Ὑρκανός (2 Maccabees 3:11), transliterated by the #182 scheme: Hyrkanos. One person in the Greek: Ὑρκανοῦ τοῦ Τωβίου σφόδρα ἀνδρὸς ἐν ὑπεροχῇ κειμένου (2 Maccabees 3:11)."
 
 - lemma: "ὗς"
   senses:
@@ -1400,6 +1481,13 @@
     - sense: woven
       gloss: ["woven"]
       why: "Woven (ὑφαίνω \"weave\"): the veil ἔργον ὑφαντόν, \"woven work\" (Exodus 26:31; 28; 36); the tunic woven from the top (John 19:23). Kept beside ὑφάντης \"weaver\"."
+
+- lemma: "ὑφάπτω"
+  senses:
+    - sense: set-fire-under
+      verb: ["set fire under", "set fire under", "set fire under"]
+      gloss: ["set fire under", "sets fire under", "setting fire under"]
+      why: "(LXX, supplied.) ὑπό + ἅπτω \"kindle\": to set fire to from below: τοὺς ἐμπρήσαντας ... καὶ Καλλισθένην ὑφῆψαν (2 Maccabees 8:33). \"set fire under\", since \"set alight\" is ἀνάπτω's and \"kindle\" ἐκκαίω's."
 
 - lemma: "ὕφασμα"
   senses:

@@ -279,6 +279,13 @@
       gloss: ["Sagae"]
       why: "Greek Σάγαε (1 Chronicles 2:47), transliterated by the #182 scheme: Sagae."
 
+- lemma: "σαγή"
+  senses:
+    - sense: trapping
+      dative: "with"
+      gloss: ["trapping", "trappings"]
+      why: "(LXX, supplied.) The harness and gear a horse is decked with: trapping (2 Maccabees 3:25 καλλίστῃ σαγῇ διακεκοσμημένος)."
+
 - lemma: "σαγήνη"
   senses:
     - sense: dragnet
@@ -2611,6 +2618,12 @@
       gloss: ["venerable"]
       why: "(LXX form supplied.) Worthy of reverence, dignified: τήν τε ἐργασίαν ὡς σεμνὴν ποιεῖται (Proverbs 6:8a); ῥήσεις σεμναί (15:26); Philippians 4:8; 1 Timothy 3:8."
 
+- lemma: "σεμνότης"
+  senses:
+    - sense: venerableness
+      gloss: ["venerableness"]
+      why: "The noun of σεμνός \"venerable\": venerableness (2 Maccabees 3:12 τῇ τοῦ τετιμημένου ... ἱεροῦ σεμνότητι; 1 Timothy 2:2)."
+
 - lemma: "σεμνῶς"
   senses:
     - sense: reverently
@@ -2950,6 +2963,12 @@
     - sense: name
       gloss: ["Seth"]
       why: "Greek Σήθ (Genesis 4:25), transliterated by the #182 scheme: Seth."
+
+- lemma: "σηκός"
+  senses:
+    - sense: shrine
+      gloss: ["shrine", "shrines"]
+      why: "(LXX, supplied.) A pen or fold, and so a sacred enclosure: τόνδε τὸν τοῦ θεοῦ σηκόν (2 Maccabees 14:33). \"Shrine\" because \"precinct\" is τέμενος's and \"fold\" another lemma's."
 
 - lemma: "Σηλεί"
   senses:
@@ -3418,6 +3437,12 @@
       gloss: ["tub", "tubs"]
       why: "(LXX, supplied.) A hollowed vessel, tub or trough (from σκάπτω \"dig\", a thing hollowed out): Ambakoum's loaves crumbled in ἐν σκάφῃ (Bel and the Dragon 1:33). \"Tub\" because \"trough\" and \"bowl\" are other words'."
 
+- lemma: "σκάφος"
+  senses:
+    - sense: skiff
+      gloss: ["skiff", "skiffs"]
+      why: "(LXX, supplied.) A hull, a boat (σκάπτω, a hollowed thing): ἐμβῆναι εἰς τὰ ... σκάφη (2 Maccabees 12:3), τὰ σκάφη κατέφλεξεν (12:6). \"Skiff\", since ναῦς is \"boat\"."
+
 - lemma: "σκελίζω"
   senses:
     - sense: upend
@@ -3542,6 +3567,12 @@
     - sense: tenting
       gloss: ["tenting", "tentings"]
       why: "A tent pitched to live in, a dwelling (Deuteronomy 33:18 Ἰσσαχὰρ ἐν τοῖς σκηνώμασιν αὐτοῦ; Acts 7:46 σκήνωμα τῷ θεῷ; 2 Peter 1:13-14, the body). \"Tenting\" keeps it apart from σκηνή \"tent\", κατοικία \"habitation\" and κατοικητήριον \"dwelling place\". (LXX form supplied.)"
+
+- lemma: "σκήνωσις"
+  senses:
+    - sense: tent-dwelling
+      gloss: ["tent-dwelling"]
+      why: "(LXX, supplied.) Noun of σκηνόω \"pitch tent\": a dwelling as in a tent. ναὸν τῆς σῆς σκηνώσεως (2 Maccabees 14:35). \"Tent-dwelling\" keeps it apart from κατασκήνωσις \"tenting\"."
 
 - lemma: "σκῆπτρον"
   senses:
@@ -3780,6 +3811,14 @@
       plural: "Skythai"
       gloss: ["Skythes", "Skythai"]
       why: "Greek Σκύθης (Judges 1:27), transliterated by the #182 scheme: Skythes, plural Skythai, the Greek plural."
+
+- lemma: "Σκυθοπολείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Skythopoleitai"
+      gloss: ["Skythopoleites", "Skythopoleitai"]
+      why: "Greek Σκυθοπολεῖται (2 Maccabees 12:30), the people of Σκυθῶν πόλις (12:29), transliterated by the #182 scheme: Skythopoleites, plural Skythopoleitai, the Greek plural."
 
 - lemma: "σκυθρωπάζω"
   senses:
@@ -4495,6 +4534,12 @@
       gloss: ["thread", "threads"]
       why: "(LXX, supplied.) A small cord, thread (Genesis 14:23, from a thread to a sandal's thong)."
 
+- lemma: "σπασμός"
+  senses:
+    - sense: drawing
+      gloss: ["drawing", "drawings"]
+      why: "(LXX, supplied.) A drawing, pulling (σπάω \"draw\"): μαχαιρῶν σπασμούς (2 Maccabees 5:3), drawings of knives."
+
 - lemma: "σπαταλάω"
   senses:
     - sense: live-wantonly
@@ -4515,6 +4560,12 @@
     - sense: cohort
       gloss: ["cohort", "cohorts"]
       why: "(LXX, supplied.) Anything wound round, a coil; of soldiers, a body of men, a company: ἐξήλθοσαν κατὰ σπείρας ἐπὶ τὰς ἀναβάσεις (Judith 14:11); Matthew 27:27, John 18:3. \"Cohort\" because other lemmas have \"company\", \"troop\" and \"band\"."
+
+- lemma: "σπειρηδόν"
+  senses:
+    - sense: by-cohorts
+      gloss: ["by cohorts"]
+      why: "(LXX, supplied.) Adverb of σπεῖρα \"cohort\": διατάξας τὴν περὶ αὐτὸν στρατιὰν σπειρηδόν (2 Maccabees 12:20)."
 
 - lemma: "σπείρω"
   senses:
@@ -4582,6 +4633,19 @@
     - sense: spark
       gloss: ["spark", "sparks"]
       why: "(LXX, supplied.) A spark: αἱ ἐργασίαι αὐτῶν ὡς σπινθῆρες (Isaiah 1:31). \"Spark\" keeps it apart from φλόξ \"flame\" and ἄνθραξ \"coal\"."
+
+- lemma: "σπλαγχνίζω"
+  senses:
+    - sense: eat-entrails
+      verb: ["eat entrails", "ate entrails", "eaten entrails"]
+      gloss: ["eat entrails", "ate entrails", "eaten entrails", "eats entrails", "eating entrails"]
+      why: "(LXX, supplied.) The active, to eat the entrails of a sacrifice (σπλάγχνα \"entrails\"): τὴν αὐτὴν ἀγωγὴν κατὰ τῶν Ἰουδαίων ἄγειν καὶ σπλαγχνίζειν (2 Maccabees 6:8), beside σπλαγχνισμός (6:7). Not the middle σπλαγχνίζομαι, to feel pity."
+
+- lemma: "σπλαγχνισμός"
+  senses:
+    - sense: entrail-feast
+      gloss: ["entrail feast", "entrail feasts"]
+      why: "(LXX, supplied.) The eating of a sacrifice's inner parts (σπλάγχνα \"entrails\", σπλαγχνίζω): ἐπὶ σπλαγχνισμόν (2 Maccabees 6:7), πρὸς τῷ παρανόμῳ σπλαγχνισμῷ (6:21), τὰ περὶ τοὺς σπλαγχνισμούς (7:42). Compare σπλαγχνοφάγος \"entrail-eating\"."
 
 - lemma: "σπλάγχνον"
   senses:
@@ -4903,6 +4967,12 @@
       gloss: ["narrow", "narrows"]
       why: "Narrow, strait (Numbers 22:26 ἐν τόπῳ στενῷ, where the donkey could turn neither right nor left; Matthew 7:13-14). (LXX form supplied.)"
 
+- lemma: "στενότης"
+  senses:
+    - sense: narrowness
+      gloss: ["narrowness"]
+      why: "(LXX, supplied.) The quality of στενός \"narrow\": διὰ τὴν πάντων τῶν τόπων στενότητα (2 Maccabees 12:21)."
+
 - lemma: "στενοχωρέω"
   senses:
     - sense: cramp
@@ -5174,6 +5244,12 @@
       gloss: ["element", "elements"]
       why: "A member of a row (στοῖχος), a first element: δι’ ἑαυτῶν γὰρ τὰ στοιχεῖα μεθαρμοζόμενα (Wisdom 19:18); Galatians 4:3; 2 Peter 3:10."
 
+- lemma: "στοιχείωσις"
+  senses:
+    - sense: makeup
+      gloss: ["makeup"]
+      why: "(LXX, supplied.) An arranging of elements (στοιχεῖον \"element\"), a body's composition: τὴν ἑκάστου στοιχείωσιν οὐκ ἐγὼ διερύθμισα (2 Maccabees 7:22). \"Makeup\" because \"composition\" and \"constitution\" are other words'."
+
 - lemma: "στοιχέω"
   senses:
     - sense: keep-in-step
@@ -5233,6 +5309,11 @@
     - sense: calculate
       gloss: ["calculate", "calculated", "calculates", "calculating"]
       why: "(LXX, supplied.) To aim at, reckon, work out by estimate: στόχασαί σοι τὴν ὁδόν (Deuteronomy 19:3), measure out the road to the cities of refuge."
+    - sense: aim-at
+      genitive: ""
+      verb: ["aim at", "aimed at", "aimed at"]
+      gloss: ["aim at", "aimed at", "aims at", "aiming at"]
+      why: "With a genitive, to aim at, have regard for: καὶ τῶν ἰδίων πολιτῶν στοχασάμενος (2 Maccabees 14:8). Chosen by word override."
 
 - lemma: "στοχαστής"
   senses:
@@ -5297,6 +5378,24 @@
       intransitive: true
       gloss: ["campaign", "campaigned", "campaigns", "campaigning"]
       why: "To serve in the field, be on campaign as a soldier (Luke 3:14; 1 Corinthians 9:7; 2 Timothy 2:4): David at the river crossings, ἐγώ εἰμι στρατεύομαι ἐν ἀραβὼθ τῆς ἐρήμου (2 Kingdoms 15:28). Kept apart from στρατοπεδεύω \"encamp\" and πολεμέω. (LXX form supplied.)"
+
+- lemma: "στρατηγέω"
+  senses:
+    - sense: outgeneral
+      verb: ["outgeneral", "outgeneraled", "outgeneraled"]
+      gloss: ["outgeneral", "outgeneraled", "outgenerals", "outgeneraling"]
+      why: "To act as στρατηγός \"general\"; passive, to be outmaneuvered by another's generalship: γενναίως ὑπὸ τοῦ ἀνδρὸς ἐστρατήγηται (2 Maccabees 14:31)."
+    - sense: be-general
+      intransitive: true
+      verb: ["be general", "was general", "been general"]
+      gloss: ["be general", "is general", "was general", "were general", "been general", "being general"]
+      why: "To be a general, hold command (στρατηγός \"general\"): στρατηγοῦντος ἐκεῖ Χαιρέου (2 Maccabees 10:32). \"Be general\", from στρατηγός."
+
+- lemma: "στρατήγημα"
+  senses:
+    - sense: stratagem
+      gloss: ["stratagem", "stratagems"]
+      why: "(LXX, supplied.) A general's act (στρατηγέω): a stratagem. εὔκαιρον ἐτήρει στρατηγήματι (2 Maccabees 14:29). The English word comes from this one."
 
 - lemma: "στρατηγία"
   senses:
@@ -5576,6 +5675,10 @@
       dative: ""
       gloss: ["pardon", "pardoned", "pardons", "pardoning"]
       why: "(LXX, supplied.) Think with (σύν, γινώσκω), excuse, with a dative of the person: συγγνώσεται δὲ ἡμῖν (4 Maccabees 8:22). \"Pardon\", as συγγνώμη."
+    - sense: become-aware
+      verb: ["become aware", "became aware", "become aware"]
+      gloss: ["become aware", "became aware", "becomes aware", "becoming aware"]
+      why: "To know with oneself, to become aware, with ὅτι: Συγγνοὺς δὲ ὁ ἕτερος ὅτι γενναίως ὑπὸ τοῦ ἀνδρὸς ἐστρατήγηται (2 Maccabees 14:31). Chosen by the form row."
 
 - lemma: "συγγνώμη"
   senses:
@@ -5595,6 +5698,13 @@
     - sense: pardonable
       gloss: ["pardonable"]
       why: "(LXX, supplied.) Deserving pardon (συγγνώμη \"pardon\"): ὁ γὰρ ἐλάχιστος συγγνωστός ἐστιν ἐλέους (Wisdom 6:6)."
+
+- lemma: "συγγραφεύς"
+  senses:
+    - sense: writer
+      person: true
+      gloss: ["writer", "writers"]
+      why: "(LXX, supplied.) One who writes up a history (συγγράφω \"write up\"): τὸ μὲν διακριβοῦν περὶ ἑκάστων τῷ συγγραφεῖ παραχωρήσαντες (2 Maccabees 2:28). \"Writer\" keeps it apart from γραμματεύς."
 
 - lemma: "συγγραφή"
   senses:
@@ -5728,6 +5838,13 @@
       gloss: ["conspire", "conspired", "conspires", "conspiring"]
       why: "(LXX, supplied.) Deponent: to lie together, be set together, be agreed, and so to be in league: ὅτι σύγκεισθε πάντες ὑμεῖς ἐπ’ ἐμέ, Saul to his servants, \"that you all conspire upon me\" (1 Kingdoms 22:8). \"Conspire\" for the agreement against someone; the bare \"lie together\" would mislead. Kept apart from συντίθημι \"plot\"."
 
+- lemma: "συγκεντέω"
+  senses:
+    - sense: stab-down
+      verb: ["stab down", "stabbed down", "stabbed down"]
+      gloss: ["stab down", "stabbed down", "stabs down", "stabbing down"]
+      why: "(LXX, supplied.) σύν + κεντέω \"prick, stab\", to stab together, cut down: συνκεντῶν τοὺς ἀλιτηρίους (2 Maccabees 12:23), Swete's spelling συνκ-."
+
 - lemma: "συγκεράννυμι"
   senses:
     - sense: blend-together
@@ -5745,6 +5862,13 @@
       verb: ["lock horns", "locked horns", "locked horns"]
       gloss: ["lock horns", "locked horns", "locks horns", "locking horns"]
       why: "(LXX, supplied.) To butt one another with the horns (σύν + κερατίζω \"gore\", κέρας \"horn\"), of kings at war: συγκερατισθήσεται αὐτῷ ὁ βασιλεὺς Αἰγύπτου (Daniel 11:40). Passive in form, rendered active. \"Lock horns\" keeps the horns of the vision and stays apart from κερατίζω \"gore\"."
+
+- lemma: "συγκεραυνόω"
+  senses:
+    - sense: thunderstrike
+      verb: ["thunderstrike", "thunderstruck", "thunderstruck"]
+      gloss: ["thunderstrike", "thunderstruck", "thunderstrikes", "thunderstriking"]
+      why: "(LXX, supplied.) To strike down as with a thunderbolt (σύν + κεραυνόω, κεραυνός \"thunderbolt\"): βάλλοντες πέτρους συνεκεραύνωσαν τὸν ἡγεμόνα (2 Maccabees 1:16)."
 
 - lemma: "συγκλασμός"
   senses:
@@ -5859,6 +5983,13 @@
       gloss: ["strike together", "struck together", "strikes together", "striking together"]
       why: "(LXX, supplied.) To strike together, clap (Numbers 24:10 συνεκρότησεν ταῖς χερσὶν αὐτοῦ, Balak in anger: \"struck together with his hands\"). The dative is the instrument."
 
+- lemma: "συγκρύπτω"
+  senses:
+    - sense: hide-from
+      verb: ["hide from", "hid from", "hidden from"]
+      gloss: ["hide from", "hid from", "hidden from", "hides from", "hiding from"]
+      why: "(LXX, supplied.) σύν + κρύπτω \"hide\": middle, to keep oneself hidden from, with an accusative: συνεκρύπτετο τὸν Νικάνορα (2 Maccabees 14:30)."
+
 - lemma: "συγκύπτω"
   senses:
     - sense: hunch
@@ -5909,6 +6040,12 @@
       dative: "to"
       gloss: ["concede", "conceded", "concedes", "conceding"]
       why: "(LXX, supplied.) To go along with, yield a point, give leave (σύν + χωρέω \"make room\"): asked for authority, συνεχώρησεν αὐτῷ ὁ βασιλεύς (Bel and the Dragon 1:26). \"Concede\" because \"allow\" and \"grant\" are other words'."
+
+- lemma: "συγχωρητέος"
+  senses:
+    - sense: to-be-conceded
+      gloss: ["to be conceded"]
+      why: "(LXX, supplied.) The verbal adjective of συγχωρέω \"concede\", what must be conceded; the neuter, impersonal, in Swete's spelling συνχωρητέον: τῷ τὴν μετάφρασιν ποιουμένῳ συνχωρητέον (2 Maccabees 2:31). Read as a neuter adjective, as ἡγητέον \"to be regarded\" (Proverbs 26:23)."
 
 - lemma: "συζεύγνυμι"
   senses:
@@ -6070,6 +6207,12 @@
       verb: ["grieve with", "grieved with", "grieved with"]
       gloss: ["grieve with", "grieved with", "grieves with", "grieving with"]
       why: "(LXX form supplied.) In the passive, to grieve together with someone (σύν + λυπέω \"grieve\"): ὑπέμεινα συνλυπούμενον, καὶ οὐχ ὑπῆρξεν (Psalm 68:21; Swete's unassimilated συν-), one grieving with [me]; Mark 3:5 συλλυπούμενος, of Jesus. Passive forms are rendered active, as the passive is the verb's intransitive use."
+
+- lemma: "συλλύω"
+  senses:
+    - sense: reconcile
+      gloss: ["reconcile", "reconciled", "reconciles", "reconciling"]
+      why: "(LXX, supplied.) σύν + λύω, to settle a quarrel; passive, to come to terms: συνελύθη (2 Maccabees 13:23)."
 
 - lemma: "Συμαέρ"
   senses:
@@ -6245,6 +6388,21 @@
       gloss: ["confederacy", "confederacies"]
       why: "(LXX, supplied.) An alliance in war, allies (σύν + μάχη): ἀπώλετο ἡ συμμαχία σου (Isaiah 16:4). \"Confederacy\" keeps it apart from σύναψις \"alliance\" and σύστασις \"league\"."
 
+- lemma: "σύμμαχος"
+  senses:
+    - sense: ally
+      person: true
+      gloss: ["ally", "allies"]
+      why: "(LXX, supplied.) A fellow fighter (σύν + μάχη \"battle\"): γενομένου δὲ αὐτοῖς τοῦ παντοκράτορος συμμάχου (2 Maccabees 8:24). \"ally\" as a noun; the verb συμμαχέω has it as a verb."
+
+- lemma: "συμμετέχω"
+  senses:
+    - sense: share-in
+      genitive: ""
+      verb: ["share in", "shared in", "shared in"]
+      gloss: ["share in", "shared in", "shares in", "sharing in"]
+      why: "(LXX, supplied.) To partake along with (σύν + μετέχω \"partake\"): συνμετασχὼν τοῦ ἔθνους δυσπετημάτων (2 Maccabees 5:20), having shared in the nation's mishaps."
+
 - lemma: "συμμετρία"
   senses:
     - sense: symmetry
@@ -6289,6 +6447,14 @@
     - sense: intermixture
       gloss: ["intermixture", "intermixtures"]
       why: "(LXX, supplied.) A mixing together (συμμίγνυμι \"mingle\"): Joash took τοὺς υἱοὺς τῶν συμμίξεων (4 Kingdoms 14:14), \"the sons of the intermixtures\", carried off to Samaria with the gold, the silver and the vessels. The literal layer keeps the Greek word's sense; \"intermixture\" avoids \"mingle\", the verb's gloss."
+
+- lemma: "συμμισοπονηρέω"
+  senses:
+    - sense: hate-evil-with
+      intransitive: true
+      verb: ["hate evil with", "hated evil with", "hated evil with"]
+      gloss: ["hate evil with", "hated evil with", "hates evil with", "hating evil with"]
+      why: "(LXX, supplied.) To hate wickedness along with others (σύν + μισοπονηρέω): συνμισοπονηρούντων καὶ τῶν Ἑλλήνων (2 Maccabees 4:36), the Hellenes also hating evil with [them]."
 
 - lemma: "συμμολύνω"
   senses:
@@ -6549,12 +6715,27 @@
       gloss: ["profit", "profited", "profits", "profiting"]
       why: "To bring together; intransitive, to be of use, profit (Matthew 5:29 συμφέρει σοι; John 11:50; 1 Corinthians 6:12): τὰ συμφέροντα, profiting [things], what is to someone's good (Deuteronomy 23:6, not sought for the Ammonite and Moabite). (LXX form supplied.)"
 
+- lemma: "συμφεύγω"
+  senses:
+    - sense: flee-together
+      intransitive: true
+      verb: ["flee together", "fled together", "fled together"]
+      gloss: ["flee together", "fled together", "flees together", "fleeing together"]
+      why: "(LXX, supplied.) σύν + φεύγω, to flee together or for refuge: τοὺς δὲ ἐκεῖ συμφυγόντας ἐξεκέντησεν (2 Maccabees 12:6)."
+
 - lemma: "συμφλέγω"
   senses:
     - sense: burn-together
       verb: ["burn together", "burned together", "burned together"]
       gloss: ["burn together", "burned together", "burns together", "burning together"]
       why: "(LXX, supplied.) To burn up together, set on fire all at once (σύν + φλέγω): οἱ συμφλέγοντες αὐτοὺς κύκλῳ (Isaiah 42:25). \"Burn together\" keeps it apart from φλέγω, καταφλέγω, κατακαίω \"burn up\" and ἐμπίμπρημι \"set ablaze\"."
+
+- lemma: "συμφλογίζω"
+  senses:
+    - sense: burn-together
+      verb: ["burn together", "burned together", "burned together"]
+      gloss: ["burn together", "burned together", "burns together", "burning together"]
+      why: "(LXX, supplied.) To burn up together (σύν + φλογίζω \"set aflame\"): μηνυθέντες τῷ Φιλίππῳ συνεφλογίσθησαν (2 Maccabees 6:11), all burned in the caves at once. \"Burn together\" as συμφλέγω, a near synonym."
 
 - lemma: "συμφορά"
   senses:
@@ -6568,6 +6749,12 @@
       intransitive: true
       gloss: ["bemoan", "bemoaned", "bemoans", "bemoaning"]
       why: "(LXX, supplied.) Read as the verb of συμφορά \"misfortune\", to bewail one's misfortune: συμφοράσουσιν ἕτερος πρὸς τὸν ἕτερον (Isaiah 13:8), of the dismayed in the day of the Lord. \"Bemoan\" keeps it apart from θρηνέω \"wail\" and κόπτω \"bewail\". Unsure of the lemma: for the owner."
+
+- lemma: "σύμφορος"
+  senses:
+    - sense: advantageous
+      gloss: ["advantageous"]
+      why: "Bringing together, so profitable (συμφέρω \"bring together\"): τὸ δὲ σύμφορον κοινῇ καὶ κατ’ ἰδίαν παντὶ τῷ πλήθει σκοπῶν (2 Maccabees 4:5), viewing the advantageous; 1 Corinthians 7:35."
 
 - lemma: "συμφράσσω"
   senses:
@@ -6698,6 +6885,12 @@
       verb: ["raise together", "raised together", "raised together"]
       gloss: ["raise together", "raised together", "raises together", "raising together"]
       why: "To take up together; with λόγον, to settle accounts (Exodus 23:5 συναρεῖς αὐτὸ μετ’ αὐτοῦ, lifting the fallen beast with its owner; Matthew 18:23-24; 25:19 συναίρει λόγον). Kept apart from αἴρω \"lift\"."
+
+- lemma: "συνακολουθέω"
+  senses:
+    - sense: follow-along
+      gloss: ["follow along", "followed along", "follows along", "following along"]
+      why: "(LXX, supplied.) To follow with, accompany (σύν + ἀκολουθέω \"follow\"): ἐκέλευσεν ... συνακολουθεῖν (2 Maccabees 2:4), τινὲς τῶν συνακολουθούντων (2:6); Mark 5:37, Luke 23:49."
 
 - lemma: "συνάλλαγμα"
   senses:
@@ -6913,6 +7106,13 @@
       gloss: ["bind together", "bound together", "binds together", "binding together"]
       why: "To bind together, fetter (Exodus 14:25, συνέδησεν τοὺς ἄξονας τῶν ἁρμάτων αὐτῶν, clogged the chariots' axles; Hebrews 13:3, as bound with them)."
 
+- lemma: "συνδιώκω"
+  senses:
+    - sense: pursue-together
+      verb: ["pursue together", "pursued together", "pursued together"]
+      gloss: ["pursue together", "pursued together", "pursues together", "pursuing together"]
+      why: "(LXX, supplied.) σύν + διώκω \"pursue\": συνδιώξαντες δὲ αὐτοὺς ἐφ’ ἱκανόν (2 Maccabees 8:25)."
+
 - lemma: "σύνδουλος"
   senses:
     - sense: fellow-bondman
@@ -6934,6 +7134,15 @@
       intransitive: true
       gloss: ["consort", "consorted", "consorts", "consorting"]
       why: "(LXX, supplied.) To join as a pair, keep company (σύν + δύο): οὐ μὴ συνδοιάσω μετὰ τῶν ἐκλεκτῶν αὐτῶν (Psalm 140:4; Swete prints συνδοιάσω). \"Consort\" is used by no other lemma."
+
+- lemma: "συνεγγίζω"
+  senses:
+    - sense: draw-close
+      intransitive: true
+      dative: "to"
+      verb: ["draw close", "drew close", "drawn close"]
+      gloss: ["draw close", "drew close", "drawn close", "draws close", "drawing close"]
+      why: "(LXX, supplied.) To come near to, close in (σύν + ἐγγίζω \"draw near\"): συνεγγίσαντες δὲ τοῖς πολεμίοις (2 Maccabees 10:27); συνεγγίσας Βεθσουρών (11:5). \"Draw close\", apart from ἐγγίζω \"draw near\"."
 
 - lemma: "σύνεγγυς"
   senses:
@@ -7020,6 +7229,13 @@
       gloss: ["go in together", "went in together", "gone in together", "goes in together", "going in together"]
       why: "To go in with someone, go in together (Exodus 21:3, ἐὰν δὲ γυνὴ συνεισέλθῃ μετ’ αὐτοῦ; John 6:22; 18:15). \"Together\" renders the συν- and keeps it apart from εἰσέρχομαι \"go in\". (LXX form supplied.)"
 
+- lemma: "συνεκκεντέω"
+  senses:
+    - sense: stab-together
+      verb: ["stab together", "stabbed together", "stabbed together"]
+      gloss: ["stab together", "stabbed together", "stabs together", "stabbing together"]
+      why: "(LXX, supplied.) To pierce through all together (σύν + ἐκκεντέω \"pierce\"): τοὺς ἐλθόντας πάντας ἐπὶ τὴν θεωρίαν συνεξεκέντησεν (2 Maccabees 5:26)."
+
 - lemma: "συνεκπολεμέω"
   senses:
     - sense: battle-together-against
@@ -7055,6 +7271,13 @@
       verb: ["rub out together", "rubbed out together", "rubbed out together"]
       gloss: ["rub out together", "rubbed out together", "rubs out together", "rubbing out together"]
       why: "(LXX, supplied.) To destroy utterly together (σύν + ἐκτρίβω \"rub out\"): ἡ βλάβη ἠδύνατο συνεκτρῖψαι αὐτούς (Wisdom 11:19). \"Rub out together\" adds the σύν to ἐκτρίβω's \"rub out\"."
+
+- lemma: "συνελαύνω"
+  senses:
+    - sense: drive-together
+      verb: ["drive together", "drove together", "driven together"]
+      gloss: ["drive together", "drove together", "drives together", "driving together", "driven together"]
+      why: "To drive together, force (σύν + ἐλαύνω \"drive\"): πάντας δὲ εἰς φυγὴν συνήλασαν (2 Maccabees 4:42); passive φυγὰς εἰς τὴν Ἀμμανῖτιν χώραν συνήλαστο (4:26), had been driven together; Acts 7:26."
 
 - lemma: "συνέλευσις"
   senses:
@@ -7144,6 +7367,20 @@
       gloss: ["work together with", "worked together with", "works together with", "working together with"]
       why: "To work together, help (σύν + ἔργον \"work\"), with a dative: συνεργοῦντες τοῖς πρεσβυτέροις τῶν Ἰουδαίων (1 Esdras 7:2); Mark 16:20; Romans 8:28. \"Work together with\" renders the parts."
 
+- lemma: "συνεργός"
+  senses:
+    - sense: co-worker
+      gloss: ["co-worker", "co-workers"]
+      why: "Working with (σύν + ἔργον \"work\"), a helper: τὰς νύκτας ... συνεργοὺς ἐλάμβανεν (2 Maccabees 8:7), the nights taken as helpers in raids. \"co-worker\" keeps the parts; the verb συνεργέω is \"work together\"."
+
+- lemma: "συνερείδω"
+  senses:
+    - sense: clash-with
+      dative: ""
+      verb: ["clash with", "clashed with", "clashed with"]
+      gloss: ["clash with", "clashed with", "clashes with", "clashing with"]
+      why: "(LXX, supplied.) σύν + ἐρείδω \"press\": to close with in battle, with the dative: τοῖς περὶ Τιμόθεον καὶ Βακχίδην συνερείσαντες (2 Maccabees 8:30)."
+
 - lemma: "συνέρχομαι"
   senses:
     - sense: come-together
@@ -7199,6 +7436,13 @@
       gloss: ["understandingly"]
       why: "(LXX, supplied.) With understanding, intelligently, the adverb of συνετός \"intelligent\": ψάλατε συνετῶς (Psalm 46:8). \"Understandingly\" because νοητῶς already has \"intelligently\"."
 
+- lemma: "συνευδοκέω"
+  senses:
+    - sense: consent
+      dative: "to"
+      gloss: ["consent", "consented", "consents", "consenting"]
+      why: "To be well pleased together, agree, consent: μὴ συνευδοκοῦντας τῇ τοῦ πατρὸς ... μεταθέσει (2 Maccabees 11:24); καὶ ἡμεῖς συνευδοκοῦμεν (11:35); Σαῦλος δὲ ἦν συνευδοκῶν (Acts 8:1). \"Consent\"."
+
 - lemma: "συνευφραίνω"
   senses:
     - sense: gladden-together
@@ -7225,6 +7469,12 @@
     - sense: intimacy
       gloss: ["intimacy"]
       why: "(LXX, supplied.) Close acquaintance, familiarity, custom (σύν + ἦθος): τῆς φίλων συνηθείας δεσπόζει (4 Maccabees 2:12)."
+
+- lemma: "συνήθης"
+  senses:
+    - sense: intimate
+      gloss: ["intimate", "intimates"]
+      why: "(LXX, supplied.) σύν \"with\" and ἦθος \"custom\": living in close company with someone; as a noun, an intimate (2 Maccabees 3:31 τινες τῶν τοῦ Ἡλιοδώρου συνήθων)."
 
 - lemma: "συνηχέω"
   senses:
@@ -7265,6 +7515,12 @@
       gloss: ["agreement", "agreements"]
       why: "(LXX, supplied.) A compact, treaty: μετὰ τοῦ θανάτου συνθήκας (Isaiah 28:15), beside διαθήκην in the same verse. \"Agreement\" keeps it apart from διαθήκη \"covenant\" and σύνθεμα \"compact\"."
 
+- lemma: "σύνθημα"
+  senses:
+    - sense: watchword
+      gloss: ["watchword", "watchwords"]
+      why: "(LXX, supplied.) A sign agreed on (from συντίθημι \"put together\"), a battle cry: δοὺς σύνθημα θεοῦ βοηθείας (2 Maccabees 8:23)."
+
 - lemma: "συνθλάω"
   senses:
     - sense: smash
@@ -7292,6 +7548,9 @@
       verb: ["bring about", "brought about", "brought about"]
       gloss: ["bring about", "brought about", "brings about", "bringing about"]
       why: "(LXX sense, supplied.) Transitive, of trouble: to put together, bring about, stir up: ὁ τοιοῦτος ταραχὰς συνίστησιν πόλει, such a one brings about turmoils for a city (Proverbs 6:14). \"Commend\" would be false there; \"put together\" is συντίθημι's and \"stir up\" ἐπεγείρω's. Chosen by override."
+    - sense: constitute
+      gloss: ["constitute", "constituted", "constitutes", "constituting"]
+      why: "To set together, to establish as a body: τὸν ἄχρι αἰῶνος συστήσαντα τὸν αὑτοῦ λαόν (2 Maccabees 14:15). \"Constitute\". Chosen by the form row."
 
 - lemma: "συνίστωρ"
   senses:
@@ -7317,6 +7576,13 @@
     - sense: cloudy
       gloss: ["cloudy"]
       why: "(LXX, supplied.) Clouded over, overcast (σύν + νέφος); Deuteronomy 33:28 ὁ οὐρανός σοι συννεφὴς δρόσῳ, the heaven cloudy with dew. The adjective beside συννεφέω \"mass\"."
+
+- lemma: "συννοέω"
+  senses:
+    - sense: think-over
+      verb: ["think over", "thought over", "thought over"]
+      gloss: ["think over", "thought over", "thinks over", "thinking over"]
+      why: "(LXX, supplied.) σύν + νοέω \"perceive\": to turn over in the mind, reflect. συννοήσας ὅτι ... οὐκ ἔστιν αὐτῷ σωτηρία (2 Maccabees 14:3). \"Think over\" because \"comprehend\" is another lemma's."
 
 - lemma: "σύννους"
   senses:
@@ -7413,6 +7679,12 @@
       gloss: ["confess together", "confessed together", "confesses together", "confessing together"]
       why: "(LXX, supplied.) To agree with, grant along with others (σύν + ὁμολογέω \"profess\"): συνομολογεῖται πανταχόθεν, ὅτι (4 Maccabees 13:1)."
 
+- lemma: "συνοράω"
+  senses:
+    - sense: discern
+      gloss: ["discern", "discerned", "discerns", "discerning"]
+      why: "(LXX, supplied.) To see together, take in at a view (σύν + ὁράω): συνορῶντες γὰρ τὸ χύμα τῶν ἀριθμῶν (2 Maccabees 2:24); Acts 12:12, 14:6. \"Discern\" keeps it apart from ὁράω \"see\"."
+
 - lemma: "συνούλωσις"
   senses:
     - sense: scarring
@@ -7442,6 +7714,9 @@
     - sense: edict
       gloss: ["edict", "edicts"]
       why: "(LXX, supplied.) A thing arranged, an ordinance: ἢ σύνταγμα κυρίου ἀκήκοας; (Job 15:8). \"Edict\" because πρόσταγμα has \"ordinance\", θέμα \"arrangement\", διάταξις \"disposition\" and δογματίζω \"decree\"."
+    - sense: composition
+      gloss: ["composition", "compositions"]
+      why: "A thing put together in writing, a treatise: δι’ ἑνὸς συντάγματος ἐπιτεμεῖν (2 Maccabees 2:23), of the five books abridged into one. Shares \"composition\" with σύνθεσις (the two do not meet in a verse)."
 
 - lemma: "σύνταξις"
   senses:
@@ -7595,6 +7870,15 @@
       gloss: ["roll together", "rolled together", "rolls together", "rolling together"]
       why: "(LXX, supplied.) To run together, run round (σύν + τροχάζω, of a wheel, τροχός): συντροχάσῃ ὁ τροχὸς ἐπὶ τὸν λάκκον (Ecclesiastes 12:6). Unsure of the lemma and force (the wheel collapsing at the cistern); \"roll together\" keeps the wheel and leaves \"run\" for τρέχω. For the owner."
 
+- lemma: "συντυγχάνω"
+  senses:
+    - sense: fall-in-with
+      intransitive: true
+      dative: ""
+      verb: ["fall in with", "fell in with", "fallen in with"]
+      gloss: ["fall in with", "fell in with", "fallen in with", "falls in with", "falling in with"]
+      why: "To meet, come upon (σύν + τυγχάνω \"happen\"), here of meeting the enemy: πρὶν συντυχεῖν (2 Maccabees 8:14). \"fall in with\", since \"meet with\" is συναντάω's."
+
 - lemma: "συνυφαίνω"
   senses:
     - sense: weave-together
@@ -7746,6 +8030,13 @@
       gloss: ["token", "tokens"]
       why: "(LXX, supplied as to this form.) A sign agreed beforehand, a token: ἀνενέγκαι αὐτοὺς σύσσημον καπνοῦ ἀπὸ τῆς πόλεως (Judges 20:38, 40), the smoke the ambush was to send up; Mark 14:44, Judas's kiss. \"Token\" keeps it apart from σημεῖον \"sign\" and σημασία \"signal\"."
 
+- lemma: "συσσύρω"
+  senses:
+    - sense: sweep-together
+      verb: ["sweep together", "swept together", "swept together"]
+      gloss: ["sweep together", "swept together", "sweeps together", "sweeping together"]
+      why: "(LXX, supplied.) To drag or sweep together (σύν + σύρω \"drag\"): ταῖς βεβήλοις χερσὶν συνσύρων (2 Maccabees 5:16), as Swete spells it, sweeping together with the profane hands."
+
 - lemma: "σύστασις"
   senses:
     - sense: league
@@ -7823,6 +8114,12 @@
       gentilic: true
       gloss: ["Sychemeei"]
       why: "Greek Συχεμεεί (Numbers 26:31), transliterated by the #182 scheme: Sychemeei."
+
+- lemma: "συχνός"
+  senses:
+    - sense: numerous
+      gloss: ["numerous"]
+      why: "(LXX, supplied.) Many, frequent: ὁ συχνοὺς τῆς πατρίδος ἀποξενώσας (2 Maccabees 5:9), the [one] having banished numerous [ones] of the fatherland. \"Numerous\" keeps it apart from πολύς \"many\"."
 
 - lemma: "σφαγή"
   senses:
@@ -8034,6 +8331,12 @@
       intransitive: true
       gloss: ["complain", "complained", "complains", "complaining"]
       why: "(LXX, supplied.) To cry out in indignation (σχέτλιος \"cruel\"): τῶν ὑπερασπιστῶν ἐπὶ τῇ τοῦ βασιλέως ἐπιθυμίᾳ σχετλιαζόντων (4 Maccabees 3:12)."
+
+- lemma: "σχέτλιος"
+  senses:
+    - sense: cruel
+      gloss: ["cruel"]
+      why: "(LXX, supplied.) Hard, merciless, outrageous: οὐ κατέσχεν ἐπιτελέσαι τὸ σχέτλιον αὐτοῦ βούλημα (2 Maccabees 15:5), Nikanor's purpose to attack on the sabbath. \"Cruel\" because ἐφύβριστος has \"outrageous\" and ἀνηλεής \"merciless\"."
 
 - lemma: "σχῆμα"
   senses:
@@ -8408,6 +8711,20 @@
       person: true
       gloss: ["Sosin"]
       why: "Greek Σωσίν (1 Chronicles 8:8), transliterated by the #182 scheme: Sosin."
+
+- lemma: "Σωσίπατρος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sosipatros"]
+      why: "Greek Σωσίπατρος (2 Maccabees 12:19), transliterated by the #182 scheme: Sosipatros. One person: Δωσίθεος δὲ καὶ Σωσίπατρος, τῶν περὶ τὸν Μακκαβαῖον ἡγεμόνων."
+
+- lemma: "Σώστρατος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sostratos"]
+      why: "Greek Σώστρατος (2 Maccabees 4:28, Σωστράτου τοῦ τῆς ἀκροπόλεως ἐπάρχου), transliterated by the #182 scheme: Sostratos. One person: ἔπαρχος, the governor, in apposition."
 
 - lemma: "σωτήρ"
   senses:

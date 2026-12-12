@@ -201,6 +201,14 @@
       gloss: ["Laisa"]
       why: "Greek Λάισα (Judges 18:7), transliterated by the #182 scheme: Laisa. A place in the Greek: ἦλθον εἰς Λάισα καὶ εἶδαν (Judges 18:7)."
 
+- lemma: "Λακεδαιμόνιος"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Lakedaimonioi"
+      gloss: ["Lakedaimonios", "Lakedaimonioi"]
+      why: "Greek Λακεδαιμόνιος, one of the people of Λακεδαίμων (2 Maccabees 5:9, πρὸς Λακεδαιμονίους ἀναχθείς), transliterated by the #182 scheme with its Greek plural: Lakedaimonios, Lakedaimonioi."
+
 - lemma: "Λακεείμ"
   senses:
     - sense: name
@@ -578,6 +586,12 @@
       gloss: ["say", "said", "says", "saying"]
       why: "To say. The table lemmatizes εἶπον under λέγω; both are \"say\"."
 
+- lemma: "λεηλατέω"
+  senses:
+    - sense: pillage
+      gloss: ["pillage", "pillaged", "pillages", "pillaging"]
+      why: "(LXX, supplied.) To drive off booty, plunder a land (λεία \"booty\" + ἐλαύνω): τὴν ὅλην χώραν ὀλίγους ὄντας λεηλατεῖν (2 Maccabees 2:21). \"Pillage\" keeps it apart from διαρπάζω \"plunder\" and σκυλεύω \"despoil\"."
+
 - lemma: "Λεία"
   senses:
     - sense: name
@@ -667,6 +681,12 @@
       gloss: ["basin", "basins"]
       why: "(LXX, supplied.) A dish or basin: ἐν λεκάνῃ ὑπερεχόντων προσήνεγκεν βούτυρον (Judges 5:25); πλήρης λεκάνη ὕδατος (6:38), the water wrung from Gideon's fleece."
 
+- lemma: "λεληθότως"
+  senses:
+    - sense: unnoticed
+      gloss: ["unnoticed"]
+      why: "(LXX, supplied.) Secretly, the adverb from λέληθα, perfect of λανθάνω \"escape notice\": παρεισπορευόμενοι λεληθότως (2 Maccabees 8:1)."
+
 - lemma: "Λεμνά"
   senses:
     - sense: name
@@ -684,6 +704,12 @@
     - sense: speech
       gloss: ["speech", "speeches"]
       why: "(LXX, supplied.) A way of speaking, diction, language: κατὰ χώραν, κατὰ τὴν λέξιν αὐτῶν (Esther 1:22; 3:12), each people in its own tongue."
+
+- lemma: "λεόντινος"
+  senses:
+    - sense: lionlike
+      gloss: ["lionlike"]
+      why: "(LXX, supplied.) Of a lion (λέων), like a lion; the neuter as an adverb: λεόντινον δὲ ἐντινάξαντες εἰς τοὺς πολεμίους (2 Maccabees 11:11). \"Lionlike\"."
 
 - lemma: "λεπίζω"
   senses:
@@ -755,6 +781,13 @@
     - sense: rind
       gloss: ["rind", "rinds"]
       why: "(LXX, supplied.) The rind, husk of a fruit: ὡς λέπυρον τῆς ῥόας (Song 4:3; 6:7). \"Rind\" because \"husk\" is in στέμφυλον's \"grape husk\"."
+
+- lemma: "Λεσσαού"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Lessaou"]
+      why: "(LXX, supplied.) Greek Λεσσαού (2 Maccabees 14:16), transliterated by the #182 scheme: Lessaou. A place in the Greek: ἐπὶ κώμην Λεσσαού (2 Maccabees 14:16)."
 
 - lemma: "λέσχη"
   senses:
@@ -890,6 +923,12 @@
     - sense: nonsense
       gloss: ["nonsense"]
       why: "(LXX, supplied.) Silly talk, trash: ἀποσκεδάσεις σου τὸν λῆρον τὸν λογισμόν (4 Maccabees 5:11), the noun set beside λογισμός."
+
+- lemma: "ληρώδης"
+  senses:
+    - sense: silly
+      gloss: ["silly"]
+      why: "(LXX, supplied.) Full of λῆρος \"nonsense\": περισσὸν καὶ ληρῶδες ὑπὲρ νεκρῶν εὔχεσθαι (2 Maccabees 12:44)."
 
 - lemma: "λῃστεύω"
   senses:
@@ -1439,6 +1478,13 @@
       gloss: ["grievous"]
       why: "(LXX, supplied.) Painful, grievous (Genesis 34:7, λυπηρὸν ἦν αὐτοῖς σφόδρα, it was grievous to them exceedingly). The adjective of λύπη \"grief\"."
 
+- lemma: "Λυσίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Lysias"]
+      why: "Greek Λυσίας (2 Maccabees 14:2), transliterated by the #182 scheme: Lysias. One person in the Greek: τὸν τούτου ἐπίτροπον Λυσίαν (2 Maccabees 14:2)."
+
 - lemma: "Λυσίμαχος"
   senses:
     - sense: name
@@ -1451,6 +1497,12 @@
     - sense: untying
       gloss: ["untying", "untyings"]
       why: "A loosing, release, and so the solving of a riddle: τίς οἶδεν λύσιν ῥήματος (Ecclesiastes 8:1); 1 Corinthians 7:27 μὴ ζήτει λύσιν. The noun of λύω \"untie\", whose -ing form it shares, as ἐπιτίμησις \"rebuking\" shares its verb's."
+
+- lemma: "λυσιτέλεια"
+  senses:
+    - sense: advantage
+      gloss: ["advantage", "advantages"]
+      why: "(LXX, supplied.) Profit, what pays (λυσιτελής): ζητοῦντι τὴν ἑτέρων λυσιτέλειαν (2 Maccabees 2:27). \"Advantage\" keeps it apart from the verb συμφέρω \"profit\"."
 
 - lemma: "λυσιτελέω"
   senses:

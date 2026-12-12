@@ -1001,11 +1001,23 @@
       gloss: ["Hagein"]
       why: "Greek Ἁγείν (Joshua 19:19), transliterated by the #182 scheme: Hagein."
 
+- lemma: "ἀγελαῖος"
+  senses:
+    - sense: gregarious
+      gloss: ["gregarious"]
+      why: "(LXX, supplied.) Of the herd (ἀγέλη \"herd\"), said of a common crowd: τοὺς δὲ συναχθέντας ἀγελαίους ὄχλους (2 Maccabees 14:23). \"Gregarious\" (from Latin grex, herd) keeps the herd image apart from ἀγέλη's own \"herd\"."
+
 - lemma: "ἀγέλη"
   senses:
     - sense: herd
       gloss: ["herd", "herds"]
       why: "A herd or flock of animals driven together (1 Kingdoms 17:34, the lion takes a sheep ἐκ τῆς ἀγέλης; Matthew 8:30-32, the herd of swine). It shares \"herd\" with βουκόλιον, a herd of cattle; the alignment shows which Greek word stands behind it. (LXX form supplied.)"
+
+- lemma: "ἀγεληδόν"
+  senses:
+    - sense: in-herds
+      gloss: ["in herds"]
+      why: "(LXX, supplied.) Adverb from ἀγέλη \"herd\" with the ending -δόν \"in the manner of\": in herds, in crowds (2 Maccabees 3:18 οἱ δὲ ἐκ τῶν οἰκιῶν ἀγεληδὸν ἐξεπήδων)."
 
 - lemma: "Ἁγεραῖος"
   senses:
@@ -1074,6 +1086,12 @@
     - sense: holy
       gloss: ["holy"]
       why: "Holy, set apart to God (Exodus 3:5, γῆ ἁγία ἐστίν, \"is holy ground\" said of the place of the bush; Matthew 4:5 the holy city; 1 Peter 1:16 quoting Leviticus). The adjective of ἁγιάζω \"sanctify\". (LXX form supplied.)"
+
+- lemma: "ἁγιότης"
+  senses:
+    - sense: holiness
+      gloss: ["holiness"]
+      why: "(LXX, supplied.) The quality of ἅγιος \"holy\": the day honored μεθ’ ἁγιότητος (2 Maccabees 15:2). \"Holiness\", the gloss ἁγιωσύνη has too; the two lemmas share it (owner, #86, O1) and are not known to meet in one verse."
 
 - lemma: "ἁγιωσύνη"
   senses:
@@ -1209,6 +1227,12 @@
       gloss: ["buy", "bought", "buys", "buying"]
       why: "To buy in the market (ἀγορά): Genesis 47:14, the grain the Egyptians were buying from Joseph; Matthew 13:44; 1 Corinthians 6:20. Kept apart from κτάομαι \"acquire\"."
 
+- lemma: "ἀγορανομία"
+  senses:
+    - sense: market-oversight
+      gloss: ["market oversight"]
+      why: "(LXX, supplied.) The office of the ἀγορανόμος, the overseer of the ἀγορά \"market\" (ἀγορά + νέμω \"manage\"): market oversight (2 Maccabees 3:4 περὶ τῆς κατὰ τὴν πόλιν ἀγορανομίας)."
+
 - lemma: "ἀγορασμός"
   senses:
     - sense: buying
@@ -1241,12 +1265,24 @@
       gloss: ["wild"]
       why: "Of the field, wild, not tame (Exodus 23:11 τὰ ἄγρια θηρία, the wild beasts; Matthew 3:4 μέλι ἄγριον; Jude 13)."
 
+- lemma: "ἀγριότης"
+  senses:
+    - sense: wildness
+      gloss: ["wildness", "wildnesses"]
+      why: "(LXX, supplied.) The noun of ἄγριος \"wild\", fierceness: τήν τε τῶν θηρίων ἐπὶ μέρος εὔκαιρον ἀγριότητα (2 Maccabees 15:21), of the war beasts. \"Wildness\" keeps the root of \"wild\"."
+
 - lemma: "ἀγριόω"
   senses:
     - sense: make-savage
       verb: ["make savage", "made savage", "made savage"]
       gloss: ["make savage", "made savage", "makes savage", "making savage"]
       why: "(LXX, supplied.) To make ἄγριος \"wild\": ἀγριωθέντας τῇ τοῦ πόματος ἀφθόνῳ χορηγίᾳ (3 Maccabees 5:2), the elephants maddened by drink."
+
+- lemma: "ἀγρίως"
+  senses:
+    - sense: wildly
+      gloss: ["wildly"]
+      why: "(LXX, supplied.) The adverb of ἄγριος \"wild\": Μηδαμῶς οὕτως ἀγρίως καὶ βαρβάρως ἀπολέσῃς (2 Maccabees 15:2). \"Wildly\" keeps the root of \"wild\"."
 
 - lemma: "ἄγροικος"
   senses:
@@ -1387,6 +1423,12 @@
     - sense: struggle
       gloss: ["struggle", "struggles"]
       why: "A contest, struggle, agony: ἐν ἀγῶνι θανάτου κατειλημμένη (Esther C.12), Esther seized in a struggle of death; Philippians 1:30; Colossians 2:1; 1 Timothy 6:12 (\"fight the good fight\"); Hebrews 12:1 (\"race\"). \"Struggle\" covers the fight and the anguish; the race of Hebrews 12:1 may later be its own sense."
+
+- lemma: "ἀγωνία"
+  senses:
+    - sense: agony
+      gloss: ["agony", "agonies"]
+      why: "(LXX, supplied.) The strain of a contest, anguish, from ἀγών: ἦν δὲ καὶ τοῖς ἐν τῇ πόλει κατειλημμένοις οὐ πάρεργος ἀγωνία (2 Maccabees 15:19), of those shut in the city before the battle. \"Agony\" keeps the tie to ἀγωνιάω \"agonize\"; ὀδύνη has \"anguish\"."
 
 - lemma: "ἀγωνιάω"
   senses:
@@ -2535,6 +2577,15 @@
       gloss: ["unviewed"]
       why: "(LXX, supplied.) Not seen, not to be seen (ἀ- + θεωρέω \"view\"): σκιρτώντων ζῴων δρόμος ἀθεώρητος (Wisdom 17:19). \"Unviewed\" follows θεωρέω \"view\" and keeps it apart from ἀφανής \"unseen\"."
 
+- lemma: "Ἀθηναῖος"
+  senses:
+    - sense: athenian
+      gentilic: true
+      person: true
+      plural: "Athenaioi"
+      gloss: ["Athenaios", "Athenaioi"]
+      why: "Greek Ἀθηναῖος (2 Maccabees 9:15, Ἀθηναίοις), one of a people, transliterated by the #182 scheme: Athenaios, plural Athenaioi, the Greek plural. Persons in the Greek: πάντας αὐτοὺς ἴσους Ἀθηναίοις ποιήσειν. (LXX, supplied.)"
+
 - lemma: "Ἀθήρ"
   senses:
     - sense: name
@@ -3512,6 +3563,12 @@
       gloss: ["heartless"]
       why: "(LXX, supplied.) Without heart (ἀ- + καρδία), that is without sense, the heart being the seat of understanding in Proverbs: ῥάβδῳ τύπτει ἄνδρα ἀκάρδιον (Proverbs 10:13). Kept literal, \"heartless\", apart from ἄφρων \"witless\" and the other words for the fool; not \"cruel\"."
 
+- lemma: "ἀκαριαῖος"
+  senses:
+    - sense: momentary
+      gloss: ["momentary"]
+      why: "(LXX, supplied.) Lasting a moment (ἀκαρής \"tiny\"): διὰ τὸ μικρὸν καὶ ἀκαριαῖον ζῇν (2 Maccabees 6:25)."
+
 - lemma: "ἀκαρπία"
   senses:
     - sense: fruitlessness
@@ -3523,6 +3580,12 @@
     - sense: fruitless
       gloss: ["fruitless"]
       why: "(LXX, supplied.) Without fruit: ἐν γῇ ἀνύδρῳ καὶ ἀκάρπῳ (Jeremiah 2:6); Matthew 13:22; Jude 12. \"Fruitless\" beside ἀκαρπία \"fruitlessness\"."
+
+- lemma: "ἀκατάγνωστος"
+  senses:
+    - sense: uncondemned
+      gloss: ["uncondemned"]
+      why: "Not condemned (ἀ- + καταγινώσκω \"condemn\"): ἀπελύθησαν ἀκατάγνωστοι (2 Maccabees 4:47), they were released uncondemned; Titus 2:8."
 
 - lemma: "ἀκατάλυτος"
   senses:
@@ -3697,6 +3760,13 @@
       gloss: ["inglorious"]
       why: "(LXX, supplied.) Without fame (ἀ- + κλέος \"fame\"): τὴν ἀκλεῆ τῶν ἀδελφῶν ταλαιπωρίαν (3 Maccabees 4:12). \"Inglorious\" against δυσκλεής \"infamous\"."
 
+- lemma: "ἀκληρέω"
+  senses:
+    - sense: be-unfortunate
+      verb: ["be unfortunate", "was unfortunate", "been unfortunate"]
+      gloss: ["be unfortunate", "is unfortunate", "are unfortunate", "was unfortunate", "were unfortunate", "been unfortunate", "being unfortunate"]
+      why: "(LXX, supplied.) ἀ- + κλῆρος \"lot\": to be without a good lot, to fare badly. τὸ σύμπαν ἡμῶν γένος οὐ μικρῶς ἀκληρεῖ (2 Maccabees 14:8)."
+
 - lemma: "ἄκλητος"
   senses:
     - sense: uncalled
@@ -3851,6 +3921,12 @@
     - sense: unbecoming
       gloss: ["unbecoming"]
       why: "(LXX, supplied.) Without order or seemliness (ἀ- + κόσμος): οὕτως ἄκοσμον δίκαιον πεπτωκέναι ἐνώπιον ἀσεβοῦς (Proverbs 25:26). \"Unbecoming\" because ἀσχήμων has \"unseemly\" and ἀκαταστασία \"disorder\"."
+
+- lemma: "ἀκόσμως"
+  senses:
+    - sense: chaotically
+      gloss: ["chaotically"]
+      why: "(LXX, supplied.) Without order (ἀ- + κόσμος \"order\"), of a retreat: ἐτύγχανεν Ἀντίοχος ἀναλελυκὼς ἀκόσμως (2 Maccabees 9:1). \"chaotically\", since \"disorderly\" is ἄτακτος's and \"unseemly\" ἀσχήμων's."
 
 - lemma: "Ἀκού"
   senses:
@@ -4034,6 +4110,12 @@
     - sense: top
       gloss: ["top", "tops"]
       why: "The extremity, top, tip (Genesis 28:18, poured oil on the top of the stone; Luke 16:24 τὸ ἄκρον τοῦ δακτύλου; Hebrews 11:21). (LXX, supplied.)"
+
+- lemma: "ἀκρόπολις"
+  senses:
+    - sense: acropolis
+      gloss: ["acropolis", "acropolises"]
+      why: "(LXX, supplied.) The upper city (ἄκρος \"topmost\" + πόλις \"city\"), the fortified height of a town: ὑπ’ αὐτὴν ἀκρόπολιν γυμνάσιον καθίδρυσεν (2 Maccabees 4:12), Σωστράτου τοῦ τῆς ἀκροπόλεως ἐπάρχου (4:28). \"Acropolis\", the English form of this word, keeps it apart from ἄκρα \"citadel\"."
 
 - lemma: "ἄκρος"
   senses:
@@ -4491,6 +4573,13 @@
       gloss: ["prowess"]
       why: "(LXX, supplied.) Strength to defend, might in battle, prowess: οὐ κατὰ τὴν ἀλκὴν αὐτοῦ (Daniel 11:4), the divided kingdom not according to its founder's prowess. \"Prowess\" because κράτος has \"might\" and the other words for strength their own English."
 
+- lemma: "Ἄλκιμος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Alkimos"]
+      why: "(LXX, supplied.) Greek Ἄλκιμος (2 Maccabees 14:3), transliterated by the #182 scheme: Alkimos. One person in the Greek: Ἄλκιμος δέ τις προγεγονὼς ἀρχιερεύς (2 Maccabees 14:3)."
+
 - lemma: "ἀλλά"
   senses:
     - sense: rather
@@ -4611,6 +4700,12 @@
       gloss: ["another", "others"]
       why: "Other, another (of the same kind): Genesis 19:12 εἴ τίς σοι ἄλλος ἐστίν; Matthew 2:12; John 4:37. \"Another\" because ἕτερος already has \"other\"; the plural is \"others\". It stays \"another\" with the article too, \"the another\" (owner, 2026-12-03, #72)."
 
+- lemma: "ἄλλοτε"
+  senses:
+    - sense: at-other-times
+      gloss: ["at other times"]
+      why: "(LXX, supplied.) ἄλλος + -τε, at another time: εἴ ποτε καὶ ἄλλοτε, καὶ νῦν (2 Maccabees 13:10)."
+
 - lemma: "ἀλλότριος"
   senses:
     - sense: foreign
@@ -4647,6 +4742,12 @@
       verb: ["go foreign", "went foreign", "gone foreign"]
       gloss: ["go foreign", "went foreign", "gone foreign", "goes foreign", "going foreign"]
       why: "(LXX, supplied.) To take up the ways of another race, from ἀλλόφυλος \"of another tribe\": ἀναγκάσαι τοὺς Ἰεροσολυμείτας ἀλλοφυλῆσαι (4 Maccabees 18:5), beside ἐκδιαιτηθῆναι, being turned from ancestral ways."
+
+- lemma: "ἀλλοφυλισμός"
+  senses:
+    - sense: foreignism
+      gloss: ["foreignism"]
+      why: "(LXX, supplied.) The taking up of the ways of other races (ἀλλόφυλος \"foreigner\"): ἀκμὴ τοῦ Ἑλληνισμοῦ καὶ πρόσβασις ἀλλοφυλισμοῦ (2 Maccabees 4:13)."
 
 - lemma: "ἀλλόφυλος"
   senses:
@@ -4715,6 +4816,12 @@
     - sense: thresh
       gloss: ["thresh", "threshed", "threshes", "threshing"]
       why: "To thresh, tread out grain: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; 1 Corinthians 9:10. Its noun ἅλων is \"threshing floor\": the English shares the stem as the Greek does."
+
+- lemma: "ἀλογέω"
+  senses:
+    - sense: disregard
+      gloss: ["disregard", "disregarded", "disregards", "disregarding"]
+      why: "(LXX, supplied.) ἀ- + λόγος, to take no account of: τούτους ἀλογηθῆναι συμβήσεται (2 Maccabees 12:24)."
 
 - lemma: "ἀλογιστία"
   senses:
@@ -5478,6 +5585,12 @@
       gloss: ["reaping", "reapings"]
       why: "(LXX, supplied.) Reaping, the gathering of a harvest (Genesis 45:6, no plowing nor reaping). \"Reaping\" keeps it apart from θερισμός \"harvest\"."
 
+- lemma: "ἀμήχανος"
+  senses:
+    - sense: impracticable
+      gloss: ["impracticable"]
+      why: "(LXX, supplied.) ἀ- \"without\" and μηχανή \"means, contrivance\": without means, not to be done: impracticable (2 Maccabees 3:12 παντελῶς ἀμήχανον εἶναι)."
+
 - lemma: "ἀμίαντος"
   senses:
     - sense: undefiled
@@ -5489,6 +5602,12 @@
     - sense: name
       gloss: ["Amiel"]
       why: "Greek Ἀμιήλ (Joshua 19:26), transliterated by the #182 scheme: Amiel."
+
+- lemma: "ἀμιξία"
+  senses:
+    - sense: separateness
+      gloss: ["separateness"]
+      why: "(LXX, supplied.) ἀ- + μῖξις \"mixing\": a not mixing, keeping apart from others. ἐν τοῖς τῆς ἀμιξίας χρόνοις (2 Maccabees 14:3, 38), the times when the Ioudaioi kept apart. \"Separateness\"."
 
 - lemma: "Ἀμιουείδ"
   senses:
@@ -5997,6 +6116,12 @@
       gloss: ["make go up", "made go up", "makes go up", "making go up"]
       why: "The causative of ἀναβαίνω, of bringing a people up out of a land (Exodus 17:3, Ἵνα τί τοῦτο ἀνεβίβασας ἡμᾶς ἐξ Αἰγύπτου;). \"Make go up\" because \"bring up\" is ἀναφέρω's and \"lead up\" ἀνάγω's; chosen by the form row of ἀνεβίβασας."
 
+- lemma: "ἀναβίωσις"
+  senses:
+    - sense: revival
+      gloss: ["revival"]
+      why: "(LXX, supplied.) A coming back to life (ἀναβιόω \"live again\"): εἰς αἰώνιον ἀναβίωσιν ζωῆς (2 Maccabees 7:9)."
+
 - lemma: "ἀναβλαστάνω"
   senses:
     - sense: sprout-up
@@ -6080,6 +6205,12 @@
       gloss: ["necessity", "necessities"]
       why: "(LXX, supplied.) Constraint, need, distress: πᾶς ἐν ἀνάγκῃ, every man in necessity who gathered to David at Adullam (1 Kingdoms 22:2); Luke 21:23; 1 Corinthians 7:26 διὰ τὴν ἐνεστῶσαν ἀνάγκην. \"Necessity\" keeps it apart from θλῖψις \"affliction\" and κατοδυνάω \"distress\"."
 
+- lemma: "ἀναγνεία"
+  senses:
+    - sense: impurity
+      gloss: ["impurity", "impurities"]
+      why: "(LXX, supplied.) Want of purity, unholiness (ἀ- + ἁγνεία \"purity\"): διὰ τὴν τοῦ ἀσεβοῦς ... Ἰάσονος ὑπερβάλλουσαν ἀναγνείαν (2 Maccabees 4:13)."
+
 - lemma: "ἀναγνωρίζω"
   senses:
     - sense: make-known
@@ -6106,6 +6237,12 @@
       gloss: ["acclaim", "acclaimed", "acclaims", "acclaiming"]
       why: "(LXX, supplied.) To proclaim publicly, hail as: ὥστε ἀναγορεύεσθαι ἡμῶν πατέρα (Esther E:11), Haman acclaimed \"our father\". \"Acclaim\" because \"proclaim\" is κηρύσσω's."
 
+- lemma: "ἀναγραφή"
+  senses:
+    - sense: chronicle
+      gloss: ["chronicle", "chronicles"]
+      why: "(LXX, supplied.) A writing up, a public record (ἀναγράφω \"write up\"): ἐν ταῖς ἀναγραφαῖς καὶ ἐν τοῖς ὑπομνηματισμοῖς (2 Maccabees 2:13). \"Chronicle\" keeps it apart from ἀπογραφή \"registration\", ὑπομνηματισμός \"memorandum\" and ὑπόμνημα \"record\"."
+
 - lemma: "ἀναγράφω"
   senses:
     - sense: write-up
@@ -6120,6 +6257,13 @@
       gloss: ["lead up", "led up", "leads up", "leading up"]
       why: "(LXX form supplied.) To lead or bring up (Genesis 50:24, God will lead you up out of this land; Luke 2:22; Matthew 4:1). \"Lead up\" because ἀναφέρω has \"bring up\"."
 
+- lemma: "ἀνάγωγος"
+  senses:
+    - sense: ill-bred
+      comparative: "more ill-bred"
+      gloss: ["ill-bred", "more ill-bred"]
+      why: "(LXX, supplied.) Untrained, unmannered (ἀ- + ἀγωγή \"training\"): ἀναγωγότερον ἐχρῶντο τοῖς περὶ τὸν Ἰούδαν (2 Maccabees 12:14), the neuter comparative as adverb."
+
 - lemma: "ἀναδείκνυμι"
   senses:
     - sense: show-openly
@@ -6132,6 +6276,19 @@
     - sense: tree-vine
       gloss: ["tree-vine", "tree-vines"]
       why: "(LXX, supplied.) A vine trained up a tree (ἀνά + δένδρον \"tree\"): ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς, καὶ αἱ ἀναδενδράδες αὐτῆς τὰς κέδρους τοῦ θεοῦ (Psalm 79:11), of the vine out of Egypt. \"Tree-vine\" keeps the δένδρον in it and stays apart from κλῆμα \"vine-branch\", ἕλιξ \"tendril\" and παραφυάς \"side-shoot\"."
+
+- lemma: "ἀναδέχομαι"
+  senses:
+    - sense: assume
+      gloss: ["assume", "assumed", "assumes", "assuming"]
+      why: "To take upon oneself, undertake (ἀνά + δέχομαι \"receive\"): ὁ τοῖς Ῥωμαίοις ἀναδεξάμενος φόρον ... κατορθώσασθαι (2 Maccabees 8:36), who undertook to make up the tribute. \"assume\", since \"undertake\" is πραγματεύομαι's."
+
+- lemma: "ἀναδίδωμι"
+  senses:
+    - sense: give-out
+      verb: ["give out", "gave out", "given out"]
+      gloss: ["give out", "gave out", "given out", "gives out", "giving out"]
+      why: "(LXX, supplied.) ἀνά + δίδωμι, to hand up, issue (Acts 23:33): ἀναδοὺς δὲ τοῖς περὶ αὐτὸν σύνθημα (2 Maccabees 13:15)."
 
 - lemma: "ἀνάδυσις"
   senses:
@@ -6367,6 +6524,14 @@
       gloss: ["backrest", "backrests"]
       why: "(LXX, supplied.) Something to lean back on (ἀνακλίνω), the back of a seat: ἀνάκλιτον αὐτοῦ χρυσοῦν (Song 3:10), of Solomon's litter. Unsure whether the noun or the neuter of the adjective ἀνάκλιτος; read as a noun."
 
+- lemma: "ἀνακοινόω"
+  senses:
+    - sense: confer
+      dative: "with"
+      verb: ["confer", "conferred", "conferred"]
+      gloss: ["confer", "conferred", "confers", "conferring"]
+      why: "(LXX, supplied.) Middle: to communicate with, take counsel with, with a dative of the person: τοῦ ἡγουμένου τοῖς πλήθεσιν ἀνακοινωσαμένου (2 Maccabees 14:20). \"Confer\", with \"with\" for the dative."
+
 - lemma: "ἀνακομίζω"
   senses:
     - sense: carry-home
@@ -6449,6 +6614,12 @@
     - sense: rampart
       gloss: ["rampart", "ramparts"]
       why: "(LXX, supplied.) Something built up, a supporting wall or rampart (ἀναλαμβάνω \"take up\"): κατίσχυσεν τὸ ἀνάλημμα πόλεως Δαυείδ (2 Chronicles 32:5), Hezekiah strengthening the defenses of the city. \"Rampart\" keeps it apart from προτείχισμα \"outwork\" in the same verse."
+
+- lemma: "ἀναλημπτέος"
+  senses:
+    - sense: to-be-taken-up
+      gloss: ["to be taken up"]
+      why: "(LXX, supplied.) Verbal adjective in -τέος of ἀναλαμβάνω \"take up\", saying what must be done: to be taken up (2 Maccabees 3:13 εἰς τὸ βασιλικὸν ἀναλημπτέα ταῦτα εἶναι), as ἡγητέος \"to be regarded\"."
 
 - lemma: "ἀναλημπτήρ"
   senses:
@@ -6680,6 +6851,12 @@
       gloss: ["installation", "installations"]
       why: "(LXX, supplied.) A leading up (ἀνά + ἄγω), the bringing forward of one into office: ἐν ἀνάξει χριστοῦ αὐτοῦ (Psalms of Solomon 18:6), at the installation of his anointed. \"Installation\" because ἀνάγω has \"lead up\" and \"bring up\" is another verb's; unsure whether the word means the anointed one's appearing or his enthronement, and \"installation\" leans to the second."
 
+- lemma: "ἀναξίως"
+  senses:
+    - sense: unworthily
+      gloss: ["unworthily"]
+      why: "Adverb of ἀνάξιος \"unworthy\": unworthily, in a way unworthy of. τῆς ἰδίας εὐγενείας ἀναξίως ὑβρισθῆναι (2 Maccabees 14:42)."
+
 - lemma: "ἀνάπαλιν"
   senses:
     - sense: conversely
@@ -6716,6 +6893,13 @@
     - sense: maimed
       gloss: ["maimed"]
       why: "(LXX, supplied.) Maimed, disabled in a part of the body (ἀνά + πηρός \"disabled\"): ἐγένετο ἀνάπειρος τοῖς ὀφθαλμοῖς (Tobit ℵ 14:2), of the eyes."
+
+- lemma: "ἀναπείρω"
+  senses:
+    - sense: pierce-through
+      verb: ["pierce through", "pierced through", "pierced through"]
+      gloss: ["pierce through", "pierced through", "pierces through", "piercing through"]
+      why: "(LXX, supplied.) ἀνά + πείρω, to spit, run through: ταῖς τῶν ξιφῶν ἀκμαῖς ἀναπείρεσθαι (2 Maccabees 12:22)."
 
 - lemma: "ἀναπετάννυμι"
   senses:
@@ -6773,6 +6957,14 @@
       verb: ["draw breath", "drew breath", "drawn breath"]
       gloss: ["draw breath", "drew breath", "drawn breath", "draws breath", "drawing breath"]
       why: "(LXX, supplied.) To breathe again, take breath: οὐκ ἐᾷ γάρ με ἀναπνεῦσαι (Job 9:18). Draw breath, kept apart from ἐμφυσάω."
+
+- lemma: "ἀναποδίζω"
+  senses:
+    - sense: step-back
+      intransitive: true
+      verb: ["step back", "stepped back", "stepped back"]
+      gloss: ["step back", "stepped back", "steps back", "stepping back"]
+      why: "(LXX, supplied.) ἀνά + ποδίζω: to step back, give way (ἀναποδισμός \"reversal\" is its noun). τῶν δὲ ταχέως ἀναποδισάντων (2 Maccabees 14:44), the crowd drawing back."
 
 - lemma: "ἀναποδισμός"
   senses:
@@ -6893,6 +7085,15 @@
     - sense: standing-thing
       gloss: ["standing thing", "standing things"]
       why: "(LXX, supplied.) That which stands up or has been raised up: every living thing standing on the earth (Genesis 7:4, 23, πᾶν τὸ ἀνάστημα, all that the flood wipes out). Swete prints the spelling ἀνάστεμα. \"Standing thing\" keeps the root ἀνίστημι \"stand up\" visible."
+
+- lemma: "ἀναστρατοπεδεύω"
+  senses:
+    - sense: march-back
+      intransitive: true
+      actor: person
+      verb: ["march back", "marched back", "marched back"]
+      gloss: ["march back", "marched back", "marches back", "marching back"]
+      why: "(LXX, supplied.) ἀνά \"back, up\" and στρατοπεδεύω \"encamp\": to break camp and go back with one's force: march back (2 Maccabees 3:35 ἀνεστρατοπέδευσεν πρὸς τὸν βασιλέα)."
 
 - lemma: "ἀναστρέφω"
   senses:
@@ -7113,6 +7314,14 @@
       gloss: ["cry aloud", "cried aloud", "cries aloud", "crying aloud"]
       why: "(LXX, supplied.) To call out, sound aloud (ἀνά + φωνέω): of the Levites and Asaph with harps and cymbals, ἀναφωνοῦντες νάβλαις (1 Chronicles 15:28; 16:4-5, 42); Luke 1:42 ἀνεφώνησεν. \"Cry aloud\" keeps it apart from φωνέω \"call aloud\", βοάω \"cry out\" and κράζω \"shout\"."
 
+- lemma: "ἀναχαίνω"
+  senses:
+    - sense: gape-open
+      intransitive: true
+      verb: ["gape open", "gaped open", "gaped open"]
+      gloss: ["gape open", "gaped open", "gapes open", "gaping open"]
+      why: "(LXX, supplied.) To open the mouth wide (ἀνά + χαίνω \"gape\"): ἀναχαίνων ἠναγκάζετο φαγεῖν ὕειον κρέας (2 Maccabees 6:18), Eleazaros's mouth forced open. \"Gape open\" because \"gape\" is χάσκω's."
+
 - lemma: "Ἀναχερέθ"
   senses:
     - sense: name
@@ -7145,6 +7354,13 @@
       gloss: ["revive", "revived", "revives", "reviving"]
       why: "(LXX, supplied.) To cool again, get breath again, revive: καὶ ἀνέψυχεν Σαούλ, Saul eased when David played (1 Kingdoms 16:23); transitive in 2 Timothy 1:16, Onesiphorus πολλάκις με ἀνέψυξεν. \"Revive\" fits both; kept apart from ἀναπαύω \"repose\"."
 
+- lemma: "ἀνδραγαθέω"
+  senses:
+    - sense: act-valiantly
+      verb: ["act valiantly", "acted valiantly", "acted valiantly"]
+      gloss: ["act valiantly", "acted valiantly", "acts valiantly", "acting valiantly"]
+      why: "(LXX, supplied.) To act as a good man, be brave (ἀνήρ + ἀγαθός): τοῖς ὑπὲρ τοῦ Ἰουδαισμοῦ φιλοτίμως ἀνδραγαθήσασιν (2 Maccabees 2:21). \"Act valiantly\" for the compound of ἀνήρ and ἀγαθός, kept apart from ἀνδρίζομαι."
+
 - lemma: "ἀνδραγαθία"
   senses:
     - sense: valor
@@ -7175,6 +7391,12 @@
       gloss: ["embolden", "emboldened", "emboldens", "emboldening"]
       why: "(LXX, supplied.) To make manly, give courage (ἀνδρεῖος \"manly\"): ὁ εὐσεβὴς λογισμὸς ... ἀνδρειώσας (4 Maccabees 15:23), having made her inward parts brave."
 
+- lemma: "ἀνδρείως"
+  senses:
+    - sense: manfully
+      gloss: ["manfully"]
+      why: "(LXX, supplied.) The adverb of ἀνδρεῖος \"manly\": ἀνδρείως μὲν νῦν διαλλάξας τὸν βίον (2 Maccabees 6:27)."
+
 - lemma: "ἀνδρίζομαι"
   senses:
     - sense: be-manly
@@ -7197,6 +7419,19 @@
       gloss: ["effeminate"]
       why: "(LXX, supplied.) Man-woman (ἀνήρ + γυνή), an unmanly man: ψυχαὶ δὲ ἀνδρογύνων πεινάσουσιν (Proverbs 18:8), beside ὀκνηρούς \"lazy\". \"Effeminate\" is the word's sense; the literal \"man-woman\" would not read."
 
+- lemma: "ἀνδρολογεῖον"
+  senses:
+    - sense: per-man-collection
+      gloss: ["per-man collection"]
+      why: "(LXX, supplied.) ἀνήρ + λέγω \"gather\", a collection taken man by man: ποιησάμενός τε κατ’ ἀνδρολογεῖον (2 Maccabees 12:43), Swete's spelling -εῖον."
+
+- lemma: "Ἀνδρόνικος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Andronikos"]
+      why: "Greek Ἀνδρόνικος (2 Maccabees 4:31, καταλείπων τὸν διαδεχόμενον Ἀνδρόνικον; 4:32-38; 5:23), transliterated by the #182 scheme: Andronikos. One person: the deputy left by the king, whose purple is stripped off (4:38)."
+
 - lemma: "ἀνδροφονέω"
   senses:
     - sense: commit-manslaughter
@@ -7204,6 +7439,13 @@
       verb: ["commit manslaughter", "committed manslaughter", "committed manslaughter"]
       gloss: ["commit manslaughter", "committed manslaughter", "commits manslaughter", "committing manslaughter"]
       why: "(LXX, supplied.) Kill (φονεύω) a man (ἀνήρ): οὐκ ἀνδροφονήσαντά με (4 Maccabees 9:15). \"Commit manslaughter\"."
+
+- lemma: "ἀνδροφόνος"
+  senses:
+    - sense: man-slayer
+      person: true
+      gloss: ["man-slayer", "man-slayers"]
+      why: "(LXX, supplied.) One who kills men (ἀνήρ + φόνος \"slaughter\"): Ὁ μὲν οὖν ἀνδροφόνος καὶ βλάσφημος (2 Maccabees 9:28). \"man-slayer\" keeps the parts of the compound."
 
 - lemma: "ἀνδρόω"
   senses:
@@ -7213,6 +7455,12 @@
       verb: ["come to manhood", "came to manhood", "come to manhood"]
       gloss: ["come to manhood", "came to manhood", "comes to manhood", "coming to manhood"]
       why: "(LXX, supplied.) Passive, to become a man (ἀνήρ), grow up: ἐὰν δὲ καὶ ἀνδρωθῶσιν, προσαιτήσουσιν (Job 27:14), of the wicked man's sons; ἀποκαταστήσει δὲ αὐτὸν ἀνδρωθέντα (33:25). The passive is rendered active, \"come to manhood\"."
+
+- lemma: "ἀνδρωδῶς"
+  senses:
+    - sense: manfully
+      gloss: ["manfully"]
+      why: "(LXX, supplied.) Adverb of ἀνδρώδης \"manly\" (ἀνήρ \"man\"): manfully. κατεκρήμνισεν ἑαυτὸν ἀνδρωδῶς (2 Maccabees 14:43)."
 
 - lemma: "ἀνέγκλητος"
   senses:
@@ -7390,6 +7638,12 @@
       person: true
       gloss: ["cousin", "cousins"]
       why: "A cousin (Colossians 4:10, Mark ὁ ἀνεψιὸς Βαρνάβα): Numbers 36:11, Zelophehad's daughters became wives τοῖς ἀνεψιοῖς αὐτῶν, \"to their cousins\". (LXX form supplied.)"
+
+- lemma: "ἄνηβος"
+  senses:
+    - sense: under-age
+      gloss: ["under-age"]
+      why: "(LXX, supplied.) Not yet come to youth (ἀ- + ἥβη \"youth\"): ἀνήβων τε καὶ γυναικῶν καὶ τέκνων ἀφανισμός (2 Maccabees 5:13)."
 
 - lemma: "ἀνήκεστος"
   senses:
@@ -7717,6 +7971,12 @@
       gloss: ["lawless"]
       why: "Without law, lawless (ἀ- + νόμος): ψυχὴ ἡ ἄνομος \"the lawless soul\" that swears rashly (Leviticus 5:4); Mark 15:28; 1 Corinthians 9:21. The adjective of ἀνομία \"lawlessness\"."
 
+- lemma: "ἀνόμως"
+  senses:
+    - sense: lawlessly
+      gloss: ["lawlessly"]
+      why: "Without law, the adverb of ἄνομος \"lawless\": τὴν ἀνόμως εἰς τὸν ἅγιον τόπον συντετελεσμένην ... ὕβριν (2 Maccabees 8:17). \"lawlessly\", shared with ἀθέσμως (owner, #86 O1: lemmas may share a gloss), since it follows ἄνομος."
+
 - lemma: "ἀνόνητος"
   senses:
     - sense: profitless
@@ -7918,6 +8178,12 @@
       gloss: ["because"]
       why: "ἀνθ’ ὧν, \"in return for which [things]\", the Septuagint's idiom for \"because\" (Deuteronomy 8:20; also Genesis 22:18, Leviticus 26:43): word for word \"in place of which you did not hear\" does not read. ἀντί carries the English; ὧν is aligned with it (ὅς, sense anth-phrase). Shares \"because\" with ὅτι. Chosen by override."
 
+- lemma: "ἀντιβάλλω"
+  senses:
+    - sense: compare
+      gloss: ["compare", "compared", "compares", "comparing"]
+      why: "To throw one thing against another, set side by side, compare: πρὸς ἑαυτὸν ἀντιβάλλων τὸ γεγονὸς περὶ αὐτὸν ἐλάττωμα (2 Maccabees 11:13); τίνες οἱ λόγοι οὗτοι οὓς ἀντιβάλλετε πρὸς ἀλλήλους (Luke 24:17). \"Compare\"."
+
 - lemma: "ἀντίγραφον"
   senses:
     - sense: copy
@@ -7945,6 +8211,14 @@
       owner: person
       gloss: ["opponent", "opponents"]
       why: "(LXX, supplied.) An opponent at law, an adversary: Κύριος ἀσθενῆ ποιήσει ἀντίδικον αὐτοῦ (1 Kingdoms 2:10); Matthew 5:25; 1 Peter 5:8. \"Opponent\" because ὑπεναντίος has \"adversary\"."
+
+- lemma: "ἀντιδοκέω"
+  senses:
+    - sense: vie-with
+      dative: ""
+      verb: ["vie with", "vied with", "vied with"]
+      gloss: ["vie with", "vied with", "vies with", "vying with"]
+      why: "(LXX, supplied.) ἀντί + δοκέω: to think oneself a match for, with the dative of the rival: ὁ δ’ ἀντιδοκῶν τοῖς τῆς θαλάσσης κύμασιν (2 Maccabees 9:8), of a man who thought he could command the sea. A rare compound; the sense is read from its parts and its dative. \"vie with\", since \"rival\" is ἀντίζηλος's."
 
 - lemma: "ἀντιδοξέω"
   senses:
@@ -8031,6 +8305,13 @@
       gloss: ["assist", "assisted", "assists", "assisting"]
       why: "(LXX sense, supplied.) Middle, with the dative of the person: to take another's part, come to his aid: ἀντιλαβέσθαι τῷ Σαλωμὼν υἱῷ αὐτοῦ (1 Chronicles 22:17, the rulers told to support Solomon); Acts 20:35, Luke 1:54. \"Assist\" because βοηθέω has \"help\" and συναντιλαμβάνομαι \"take hold with\"."
 
+- lemma: "ἀντιλάμπω"
+  senses:
+    - sense: shine-back
+      verb: ["shine back", "shone back", "shone back"]
+      gloss: ["shine back", "shone back", "shines back", "shining back"]
+      why: "(LXX, supplied.) To shine in answer, reflect light (ἀντί + λάμπω): τοῦ δὲ ἀπὸ τοῦ θυσιαστηρίου ἀντιλάμψαντος φωτός (2 Maccabees 1:32). \"Shine back\" for ἀντί, beside ἐκλάμπω \"shine out\"."
+
 - lemma: "ἀντιλέγω"
   senses:
     - sense: speak-against
@@ -8065,11 +8346,41 @@
       gloss: ["contention", "contentions"]
       why: "(LXX form supplied.) Speaking against, a dispute brought for judgment (Exodus 18:16, ὅταν γένηται αὐτοῖς ἀντιλογία, the cases brought to Moses; Hebrews 6:16; Jude 11). \"Contention\" because \"dispute\" is κρίνω's middle sense."
 
+- lemma: "ἀντιμαρτυρέω"
+  senses:
+    - sense: testify-in-answer
+      verb: ["testify in answer", "testified in answer", "testified in answer"]
+      gloss: ["testify in answer", "testified in answer", "testifies in answer", "testifying in answer"]
+      why: "(LXX, supplied.) To bear witness in turn or against (ἀντί + μαρτυρέω \"testify\"): διὰ τῆς κατὰ πρόσωπον ἀντιμαρτυρούσης ᾠδῆς (2 Maccabees 7:6). \"Testify in answer\" because \"testify against\" is καταμαρτυρέω's."
+
 - lemma: "ἀντίον"
   senses:
     - sense: loom-beam
       gloss: ["loom-beam", "loom-beams"]
       why: "(LXX, supplied.) The beam of a loom: τὸ ξύλον τοῦ δόρατος αὐτοῦ ὡς ἀντίον ὑφαινόντων (2 Kingdoms 21:19), the shaft of the giant's spear like a weavers' beam. \"Loom-beam\" keeps it apart from δοκός \"beam\" (timber)."
+
+- lemma: "Ἀντιόχεια"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Antiocheia"]
+      why: "Greek Ἀντιόχεια (2 Maccabees 8:35), transliterated by the #182 scheme: Antiocheia. A place in the Greek: ἧκεν εἰς Ἀντιόχειαν (8:35)."
+
+- lemma: "Ἀντιοχεύς"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Antiocheis"
+      gloss: ["Antiocheus", "Antiocheis"]
+      why: "Greek Ἀντιοχεύς, a citizen of Ἀντιόχεια (2 Maccabees 4:9, τοὺς ἐν Ἱεροσολύμοις Ἀντιοχεῖς ἀναγράψαι; 4:19), transliterated by the #182 scheme with its Greek plural: Antiocheus, Antiocheis."
+
+- lemma: "Ἀντιοχίς"
+  senses:
+    - sense: name
+      person: true
+      female: true
+      gloss: ["Antiochis"]
+      why: "Greek Ἀντιοχίς (2 Maccabees 4:30, Ἀντιοχίδι τῇ παλλακῇ τοῦ βασιλέως), transliterated by the #182 scheme: Antiochis. One woman: παλλακή, the king's concubine, in apposition."
 
 - lemma: "Ἀντίοχος"
   senses:
@@ -8138,6 +8449,14 @@
       intransitive: true
       gloss: ["feud", "feuded", "feuds", "feuding"]
       why: "(LXX, supplied.) To be a political opponent, to oppose another in the affairs of the city (πολιτεύομαι \"live as citizen\" with ἀντί \"against\"): Σίμων γάρ τις πρὸς Ὀνίαν ἀντιπολιτευόμενος (4 Maccabees 4:1)."
+
+- lemma: "ἀντιπράσσω"
+  senses:
+    - sense: act-against
+      dative: ""
+      verb: ["act against", "acted against", "acted against"]
+      gloss: ["act against", "acted against", "acts against", "acting against"]
+      why: "(LXX, supplied.) ἀντί + πράσσω \"act\": to act against, oppose, with a dative: τῷ βασιλεῖ ἀντιπράττειν οὐκ ἦν (2 Maccabees 14:29)."
 
 - lemma: "ἀντιπρόσωπος"
   senses:
@@ -8231,6 +8550,12 @@
     - sense: cavern
       gloss: ["cavern", "caverns"]
       why: "(LXX, supplied.) A cave, hollow, here a cave-like inner chamber: Zimri's men πορεύονται εἰς ἄντρον τοῦ οἴκου τοῦ βασιλέως (3 Kingdoms 16:18). \"Cavern\" because σπήλαιον has \"cave\"."
+
+- lemma: "ἀντρώδης"
+  senses:
+    - sense: cavelike
+      gloss: ["cavelike"]
+      why: "(LXX, supplied.) Like a cave (ἄντρον \"cave\" + -ώδης): εὗρεν οἶκον ἀντρώδη (2 Maccabees 2:5)."
 
 - lemma: "ἄνυδρος"
   senses:
@@ -8685,6 +9010,12 @@
       gloss: ["unimpeded"]
       why: "ἀ- + παραποδίζω hinder: ἀπαραπόδιστον εὐστάθειαν (3 Maccabees 6:28). \"unimpeded\", apart from ἀκώλυτος and ἀνεμπόδιστος \"unhindered\". (LXX, supplied.)"
 
+- lemma: "ἀπαρασήμαντος"
+  senses:
+    - sense: unremarked
+      gloss: ["unremarked"]
+      why: "(LXX, supplied.) Not marked out, from ἀ- + παρασημαίνω \"mark beside\": μηδαμῶς ἐᾶσαι ἀπαρασήμαντον τήνδε τὴν ἡμέραν (2 Maccabees 15:36), the day not to be let pass without its mark. \"Unremarked\" because ἄσημος has \"unmarked\"."
+
 - lemma: "ἀπαρνέομαι"
   senses:
     - sense: disavow
@@ -8841,6 +9172,13 @@
       gloss: ["ignorant of good"]
       why: "(LXX, supplied.) Without experience of good (ἄπειρος + ἀγαθός): τοῖς τῶν ἀπειραγάθων κόμποις (Esther E:4). Rendered as a phrase, \"ignorant of good\"; used as a noun with the article, \"of the ignorant of good [ones]\"."
 
+- lemma: "ἀπείργω"
+  senses:
+    - sense: keep-away
+      verb: ["keep away", "kept away", "kept away"]
+      gloss: ["keep away", "kept away", "keeps away", "keeping away"]
+      why: "(LXX, supplied.) ἀπό + εἴργω \"shut out\", to bar from: ἀφ’ ὧν ὁ νόμος ἀπήργει τοὺς Ἰουδαίους (2 Maccabees 12:40), Swete's ἀπήργει read as this verb's imperfect."
+
 - lemma: "ἄπειρος"
   senses:
     - sense: inexperienced
@@ -8901,6 +9239,12 @@
       gloss: ["facing"]
       why: "Over against, facing (Matthew 27:61, sitting facing the tomb). Kept apart from κατέναντι \"opposite\" (Genesis 2:14) so the two prepositions are distinguishable in English."
 
+- lemma: "ἀπένθητος"
+  senses:
+    - sense: unmourned
+      gloss: ["unmourned"]
+      why: "(LXX, supplied.) Not mourned (ἀ- + πενθέω \"mourn\"): ὁ πλῆθος ἀτάφων ἐκρίψας ἀπένθητος ἐγενήθη (2 Maccabees 5:10)."
+
 - lemma: "ἀπέραντος"
   senses:
     - sense: endless
@@ -8949,6 +9293,14 @@
       intransitive: true
       gloss: ["go away", "goes away", "going away", "went away", "gone away"]
       why: "(Supplied in Genesis 3:19.) To go away, depart. \"Go away\" keeps the ἀπο- of the compound against πορεύομαι \"go\"."
+
+- lemma: "ἀπευθανατίζω"
+  senses:
+    - sense: die-well
+      intransitive: true
+      verb: ["die well", "died well", "died well"]
+      gloss: ["die well", "died well", "dies well", "dying well"]
+      why: "(LXX, supplied.) To die a good death (ἀπό + εὖ + θάνατος \"death\"): εἰς τὸ προθύμως καὶ γενναίως ὑπὲρ τῶν σεμνῶν καὶ ἁγίων νόμων ἀπευθανατίζειν (2 Maccabees 6:28)."
 
 - lemma: "ἀπέχθεια"
   senses:
@@ -9113,6 +9465,13 @@
       gloss: ["cast away", "casts away", "casting away"]
       why: "To throw off, cast away, let go (Mark 10:50 ἀποβαλὼν τὸ ἱμάτιον; Hebrews 10:35). Deuteronomy 26:5, Συρίαν ἀπέβαλεν ὁ πατήρ μου, \"my father cast away Syria\": the Greek's own reading of the confession, kept as it stands. \"Cast away\" keeps it with βάλλω \"cast\" and apart from ῥίπτω \"throw\". (LXX form supplied.)"
 
+- lemma: "ἀποβάπτω"
+  senses:
+    - sense: dip-out
+      verb: ["dip out", "dipped out", "dipped out"]
+      gloss: ["dip out", "dipped out", "dips out", "dipping out"]
+      why: "(LXX, supplied.) To dip and draw off (ἀπό + βάπτω \"dip\"): ἐκέλευσεν αὐτοὺς ἀποβάψαντας φέρειν (2 Maccabees 1:21), of the thick water."
+
 - lemma: "ἀποβιάζομαι"
   senses:
     - sense: force-away
@@ -9233,6 +9592,13 @@
       verb: ["bind up", "bound up", "bound up"]
       gloss: ["bind up", "bound up", "binds up", "binding up"]
       why: "(LXX, supplied.) To tie off, bind up (ἀπό + δέω \"bind\"): the Gibeonites' old wineskins κατερρωγότας ἀποδεδεμένους, \"burst apart, bound up\", mended by tying (Joshua 9:4)."
+
+- lemma: "ἀποδιαστέλλω"
+  senses:
+    - sense: separate-off
+      verb: ["separate off", "separated off", "separated off"]
+      gloss: ["separate off", "separated off", "separates off", "separating off"]
+      why: "(LXX, supplied.) To part off, set apart (ἀπό + διαστέλλω \"distinguish\"): τοῖς ἀποδιεσταλμένοις ἀπὸ τῶν νόμων ἀθεμίτοις (2 Maccabees 6:5), the nefarious things the laws exclude."
 
 - lemma: "ἀποδιδράσκω"
   senses:
@@ -9506,11 +9872,29 @@
       gloss: ["cut away", "cuts away", "cutting away"]
       why: "To cut off, cut away (Mark 9:43, 45; John 18:10; Galatians 5:12); the perfect passive participle ἀποκεκομμένος, one cut away, a man castrated, kept out of the assembly (Deuteronomy 23:1). \"Cut away\" keeps it apart from ἐκκόπτω \"cut off\". (LXX form supplied.)"
 
+- lemma: "ἀποκοσμέω"
+  senses:
+    - sense: do-away-with
+      verb: ["do away with", "did away with", "done away with"]
+      gloss: ["do away with", "did away with", "does away with", "doing away with", "done away with"]
+      why: "(LXX, supplied.) To put away out of order or out of the world (ἀπό + κόσμος): ἐκεῖ τὸν μιαιφόνον ἀπεκόσμησεν (2 Maccabees 4:38), there he did away with the murderous [one]."
+
+- lemma: "ἀπόκρημνος"
+  senses:
+    - sense: sheer
+      gloss: ["sheer"]
+      why: "(LXX, supplied.) ἀπό + κρημνός \"cliff\", dropping steeply: ὄργανον ... περιφερὲς πάντοθεν ἀπόκρημνον εἰς τὴν σποδόν (2 Maccabees 13:5)."
+
 - lemma: "ἀποκρίνομαι"
   senses:
     - sense: answer
       gloss: ["answer", "answered", "answers", "answering"]
       why: "To answer, reply (Genesis 18:9, 27 ὁ δὲ ἀποκριθεὶς εἶπεν; very often in the Gospels). The passive-deponent aorist is rendered active."
+    - sense: adjudge
+      verb: ["adjudge", "adjudged", "adjudged"]
+      dative: "to"
+      gloss: ["adjudge", "adjudged", "adjudges", "adjudging"]
+      why: "The active ἀποκρίνω, to set apart, decide, award by sentence: τοῖς δὲ ταλαιπώροις ... τούτοις θάνατον ἀπέκρινεν (2 Maccabees 4:47), to these he adjudged death. Chosen by the form row of ἀπέκρινεν, the active."
 
 - lemma: "ἀπόκρισις"
   senses:
@@ -9643,6 +10027,13 @@
       gloss: ["petrify", "petrified", "petrifies", "petrifying"]
       why: "(LXX, supplied.) To turn to stone, petrify (Exodus 15:16 ἀπολιθωθήτωσαν, \"let them be petrified\", the nations struck motionless with fear); from λίθος \"stone\"."
 
+- lemma: "Ἀπολλοφάνης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Apollophanes"]
+      why: "(LXX, supplied.) Greek Ἀπολλοφάνης (2 Maccabees 10:37), transliterated by the #182 scheme: Apollophanes. One person in the Greek, slain with Chaireas: κατέσφαξαν ... τὸν Ἀπολλοφάνην (10:37)."
+
 - lemma: "ἀπόλλυμι"
   senses:
     - sense: destroy
@@ -9730,12 +10121,25 @@
       gloss: ["go mad", "went mad", "gone mad", "goes mad", "going mad"]
       why: "(LXX, supplied.) To go raving mad, rage to the end (ἀπό + μαίνομαι \"be mad\"), a deponent: ἕως ἂν ἀπομανῶσιν οἱ πολλοί (Daniel 12:4), until the many go mad. \"Go mad\" keeps μαίνομαι's \"mad\" and marks the onset."
 
+- lemma: "ἀπομαρτυρέω"
+  senses:
+    - sense: testify
+      gloss: ["testify", "testified", "testifies", "testifying"]
+      why: "(LXX, supplied.) ἀπό + μαρτυρέω, to bear witness: ἀπομαρτυρησάντων δὲ τῶν ἐκεῖ καθεστώτων Ἰουδαίων (2 Maccabees 12:30)."
+
 - lemma: "ἀπομάσσω"
   senses:
     - sense: wipe-away
       verb: ["wipe away", "wiped away", "wiped away"]
       gloss: ["wipe away", "wiped away", "wipes away", "wiping away"]
       why: "(LXX, supplied.) μάσσω with ἀπό: to wipe off, wipe away, in the middle of one's own tears: ἀπεμάξατο τὰ δάκρυα (Tobit ℵ 7:16). \"Wipe away\" because ἐκμάσσω has \"wipe off\"."
+
+- lemma: "ἀπομάχομαι"
+  senses:
+    - sense: fight-off
+      verb: ["fight off", "fought off", "fought off"]
+      gloss: ["fight off", "fought off", "fights off", "fighting off"]
+      why: "(LXX, supplied.) ἀπό + μάχομαι, to fight from a position, to beat off: εὐρώστως ἀπεμάχοντο (2 Maccabees 12:27)."
 
 - lemma: "ἀπομέμφομαι"
   senses:
@@ -9924,6 +10328,14 @@
       gloss: ["lapse", "lapses"]
       why: "(LXX, supplied.) A falling away, a lapse, a misdeed (ἀποπίπτω \"fall off\"): ὅτι ἐποίησαν ζέμα καὶ ἀπόπτωμα ἐν Ἰσραήλ, and ποιῆσαι αὐτῇ κατὰ πᾶν τὸ ἀπόπτωμα (Judges 20:6, 10), of the crime at Gibeah. \"Lapse\" keeps the falling of the root and stays apart from ἁμαρτία \"sin\" and παράπτωμα."
 
+- lemma: "ἀποργίζομαι"
+  senses:
+    - sense: be-angered
+      verb: ["be angered", "was angered", "been angered"]
+      intransitive: true
+      gloss: ["be angered", "was angered", "were angered", "been angered", "is angered", "being angered"]
+      why: "(LXX, supplied.) To be made angry (ἀπό + ὀργίζω \"anger\"): ἀπώργισται βραχέως ὁ δεσπότης (2 Maccabees 5:17), the master has been angered briefly."
+
 - lemma: "ἀπορέω"
   senses:
     - sense: be-perplexed
@@ -9975,6 +10387,9 @@
     - sense: precipice
       gloss: ["precipice", "precipices"]
       why: "(LXX, supplied.) Broken off, sheer (ἀπό + ῥήγνυμι \"break\"), used as a noun of a broken-off rock face: φαράγγων ἀπορρῶγας (4 Maccabees 14:16), where birds nest. \"Precipice\", since κρημνός has \"cliff\" and σκόπελος \"crag\"."
+    - sense: sheer
+      gloss: ["sheer"]
+      why: "As an adjective, broken off, abrupt: ἐπί τινος πέτρας ἀπορρῶγος (2 Maccabees 14:45), a sheer rock. Chosen by the form row."
 
 - lemma: "ἀποσάσσω"
   senses:
@@ -10177,6 +10592,13 @@
     - sense: offshoot
       gloss: ["offshoot", "offshoots"]
       why: "What a plant sends out, its shoots: ἀποστολαί σου παράδεισος ῥοῶν (Song 4:13), the bride as a garden. \"Offshoot\" keeps the sense of sending out and stays apart from βλαστός \"shoot\". Chosen by the form row."
+
+- lemma: "ἀποστρεβλόω"
+  senses:
+    - sense: twist-apart
+      verb: ["twist apart", "twisted apart", "twisted apart"]
+      gloss: ["twist apart", "twisted apart", "twists apart", "twisting apart"]
+      why: "(LXX, supplied.) ἀπό + στρεβλόω \"twist, rack\": to wrench out of joint, passive of limbs after a fall: πάντα τὰ μέλη τοῦ σώματος ἀποστρεβλοῦσθαι (2 Maccabees 9:7). \"twist apart\", since \"wrench\" is στρεβλωτήριον's."
 
 - lemma: "ἀποστρέφω"
   senses:
@@ -10495,6 +10917,12 @@
     - sense: unawaited
       gloss: ["unawaited"]
       why: "(LXX, supplied.) Not looked for (ἀ- + προσδοκάω \"look for\"): αἰφνίδιος γὰρ αὐτοῖς καὶ ἀπροσδόκητος φόβος ἐπῆλθεν (Wisdom 17:15). \"Unawaited\" renders the προσδοκάω and keeps it apart from παράδοξος \"unexpected\" and ἀδόκητος \"unlooked-for\"."
+
+- lemma: "ἀπροσδοκήτως"
+  senses:
+    - sense: unawares
+      gloss: ["unawares"]
+      why: "(LXX, supplied.) Unexpectedly (ἀ- + προσδοκάω \"expect\"), of Judas's raids: πόλεις δὲ καὶ χώρας ἀπροσδοκήτως ἐρχόμενος ἐνεπίμπρα (2 Maccabees 8:6). \"unawares\", since \"unexpectedly\" is ἀνελπίστως's."
 
 - lemma: "ἀπρόσκοπος"
   senses:
@@ -10919,6 +11347,12 @@
       gloss: ["silversmith", "silversmiths"]
       why: "A silver-beater, silversmith (ἄργυρος + κόπτω \"strike\"): Micah's mother ἔδωκεν αὐτὸ ἀργυροκόπῳ (Judges 17:4); Demetrius in Acts 19:24."
 
+- lemma: "ἀργυρολόγητος"
+  senses:
+    - sense: silver-levied
+      gloss: ["silver-levied"]
+      why: "(LXX, supplied.) Liable to a levy of silver, from ἀργυρολογέω \"collect silver\": τὸ δὲ ἱερὸν ἀργυρολόγητον ... ποιήσειν (2 Maccabees 11:3). \"Silver-levied\"."
+
 - lemma: "ἄργυρος"
   senses:
     - sense: silver
@@ -11060,6 +11494,13 @@
       gloss: ["pleasing"]
       why: "Pleasing, acceptable (John 8:29, the things pleasing to him). \"Pleasing\" against εὐάρεστος, which will take \"well-pleasing\"."
 
+- lemma: "Ἀρέτας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Aretas"]
+      why: "Greek Ἀρέτας (2 Maccabees 5:8, πρὸς Ἀρέταν τὸν τῶν Ἀράβων τύραννον), transliterated by the #182 scheme: Aretas. One person: the tyrant of the Arabes, in apposition."
+
 - lemma: "ἀρετή"
   senses:
     - sense: excellence
@@ -11187,6 +11628,13 @@
       gloss: ["triumph", "triumphed", "triumphs", "triumphing"]
       why: "(LXX, supplied.) To be ἄριστος, best, to win the prize of valor: δυνατὸς γὰρ ὁ σώφρων νοῦς ... κατὰ τῶν παθῶν ἀριστεῦσαι (4 Maccabees 2:18)."
 
+- lemma: "Ἀριστόβουλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Aristoboulos", "Aristoboulos's"]
+      why: "(LXX, supplied.) Greek Ἀριστόβουλος (2 Maccabees 1:10), transliterated by the #182 scheme: Aristoboulos. One person in the Greek: Ἀριστοβούλῳ διδασκάλῳ Πτολεμαίου τοῦ βασιλέως (2 Maccabees 1:10)."
+
 - lemma: "ἄριστον"
   senses:
     - sense: lunch
@@ -11281,6 +11729,13 @@
     - sense: name
       gloss: ["Armaith"]
       why: "Greek Ἀρμαίθ (Joshua 19:36), transliterated by the #182 scheme: Armaith."
+
+- lemma: "ἁρματηλάτης"
+  senses:
+    - sense: chariot-driver
+      person: true
+      gloss: ["chariot-driver", "chariot-drivers"]
+      why: "(LXX, supplied.) One who drives a chariot (ἅρμα + ἐλαύνω \"drive\"): συνέταξεν τὸν ἁρματηλάτην ἀδιαλείπτως ἐλαύνοντα (2 Maccabees 9:4). \"chariot-driver\", since \"charioteer\" is ἡνίοχος's."
 
 - lemma: "Ἁρματταρεί"
   senses:
@@ -11525,6 +11980,12 @@
       person: true
       gloss: ["Arran"]
       why: "Greek Ἀρράν (Ruth 4:19), transliterated by the #182 scheme: Arran. One person in the Greek: Ἀρράν καὶ Ἀρρὰν ἐγέννησεν τὸν (Ruth 4:19)."
+
+- lemma: "ἀρρενωδῶς"
+  senses:
+    - sense: manfully
+      gloss: ["manfully"]
+      why: "(LXX, supplied.) Adverb of ἀρρενώδης \"manlike\" (ἄρρην \"male\"): νεανίαι ... ἀρρενωδῶς καὶ θηριώδει θυμῷ ... ἔκοπτον (2 Maccabees 10:35). \"Manfully\"."
 
 - lemma: "ἄρρηκτος"
   senses:
@@ -11773,6 +12234,13 @@
     - sense: column
       gloss: ["column", "columns"]
       why: "(LXX, supplied.) A body of troops under one head, a column of an army: ἔθετο Σαοὺλ τὸν λαὸν εἰς τρεῖς ἀρχάς (1 Kingdoms 11:11), the people set in three columns for the attack. \"Beginning\" or \"rule\" would say something the Greek does not; kept apart from τάγμα \"division\" and σύστρεμμα \"band\". Chosen by word override."
+
+- lemma: "ἀρχηγενέτης"
+  senses:
+    - sense: originator
+      person: true
+      gloss: ["originator", "originators"]
+      why: "(LXX, supplied.) The first begetter or founder of a thing (ἀρχή + γενέτης): τῷ τῆς ἱστορίας ἀρχηγενέτῃ καθήκει (2 Maccabees 2:30), the history's first author. Shares \"originator\" with γενεσιάρχης (the two do not meet in a verse)."
 
 - lemma: "ἀρχηγός"
   senses:
@@ -12623,6 +13091,15 @@
       gloss: ["hasida"]
       why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: πτέρυξ τερπομένων, ἐὰν συλλάβῃ ἁσιδὰ καὶ νεσσά (Job 39:13), in the passage on birds, beside νεσσά. The Greek does not translate it, so the English transliterates it by the #182 scheme: hasida. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
+- lemma: "Ἁσιδαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Hasidaioi"
+      gloss: ["Hasidaios", "Hasidaioi"]
+      why: "(LXX, supplied.) Greek Ἁσιδαῖος, transliterated by the #182 scheme: Hasidaios, plural Hasidaioi. A party named in the Greek: Οἱ λεγόμενοι τῶν Ἰουδαίων Ἁσιδαῖοι (2 Maccabees 14:6)."
+
 - lemma: "ἀσίδηρος"
   senses:
     - sense: ironless
@@ -12677,6 +13154,12 @@
       plural: "Askaloneitai"
       gloss: ["Askaloneites", "Askaloneitai"]
       why: "Greek Ἀσκαλωνείτης (Joshua 13:3), transliterated by the #182 scheme: Askaloneites, plural Askaloneitai, the Greek plural."
+
+- lemma: "ἀσκέω"
+  senses:
+    - sense: practice
+      gloss: ["practice", "practiced", "practices", "practicing"]
+      why: "(LXX, supplied.) To work at, exercise, practice: ὁ κελεύσας ἀσκεῖν τὴν ἑβδομάδα (2 Maccabees 15:4), the one who bade keep the seventh day in practice. \"Practice\" the verb; ἐπιτήδευμα's \"practice\" is a noun."
 
 - lemma: "ἄσκησις"
   senses:
@@ -13016,6 +13499,12 @@
       gloss: ["comely"]
       why: "Of the town, refined, and so well-formed, comely, of a child (Exodus 2:2 ἰδόντες δὲ αὐτὸ ἀστεῖον; quoted in Acts 7:20 ἀστεῖος τῷ θεῷ and Hebrews 11:23). \"Comely\" keeps it apart from καλός \"fair\" and ὡραῖος \"beautiful\"."
 
+- lemma: "ἀστείως"
+  senses:
+    - sense: handsomely
+      gloss: ["handsomely"]
+      why: "(LXX, supplied.) Adverb of ἀστεῖος \"comely\", in a refined, becoming way: πάνυ καλῶς καὶ ἀστείως πράττων (2 Maccabees 12:43)."
+
 - lemma: "ἄστεκτος"
   senses:
     - sense: unbearable
@@ -13068,6 +13557,12 @@
       gloss: ["star", "stars"]
       why: "A star, a heavenly body (Exodus 32:13, ὡσεὶ τὰ ἄστρα τοῦ οὐρανοῦ τῷ πλήθει, the promise to Abraham; Hebrews 11:12 quoting it; Luke 21:25; Acts 27:20). It shares \"star\" with ἀστήρ: English has no other plain word, and the promise reads ἀστήρ in Genesis 15:5 and 22:17, ἄστρον here, the same stars."
 
+- lemma: "ἀστυγείτων"
+  senses:
+    - sense: neighboring
+      gloss: ["neighboring"]
+      why: "(LXX, supplied.) Of a neighboring city (ἄστυ \"city\" + γείτων \"neighbor\"): εἰς τὰς ἀστυγείτονας Ἑλληνίδας πόλεις (2 Maccabees 6:8)."
+
 - lemma: "Ἀσυβήρ"
   senses:
     - sense: name
@@ -13086,6 +13581,12 @@
     - sense: name
       gloss: ["Asyeros"]
       why: "Greek Ἀσύηρος (Tobit 14:15, ἣν ᾐχμαλώτισεν Ναβουχοδονοσὸρ καὶ Ἀσύηρος), transliterated by the #182 scheme: Asyeros."
+
+- lemma: "ἀσυλία"
+  senses:
+    - sense: inviolability
+      gloss: ["inviolability"]
+      why: "(LXX, supplied.) ἀ- \"not\" and σῦλον \"right of seizure\": the state of a place that may not be plundered: inviolability (2 Maccabees 3:12 τῇ τοῦ τετιμημένου ... ἱεροῦ σεμνότητι καὶ ἀσυλίᾳ)."
 
 - lemma: "ἄσυλος"
   senses:
@@ -13364,6 +13865,12 @@
       gloss: ["Ataroth"]
       why: "Greek Ἀταρώθ (Numbers 32:3), transliterated by the #182 scheme: Ataroth."
 
+- lemma: "ἄταφος"
+  senses:
+    - sense: unburied
+      gloss: ["unburied"]
+      why: "(LXX, supplied.) Not buried (ἀ- + τάφος \"tomb\"): ὁ πλῆθος ἀτάφων ἐκρίψας (2 Maccabees 5:10), the [one] having thrown out multitude of unburied."
+
 - lemma: "Ἀταφούτ"
   senses:
     - sense: name
@@ -13447,6 +13954,19 @@
       gloss: ["look intently", "looked intently", "looks intently", "looking intently"]
       why: "To fix the eyes on, look intently (ἀτενής \"strained, intent\"): οὐκ εἰμὶ ἄξιος ἀτενίσαι καὶ ἰδεῖν τὸ ὕψος τοῦ οὐρανοῦ (Odes 8:9), beside ἰδεῖν \"see\"; Luke 4:20; Acts 1:10; 3:4. \"Look intently\" because ἐπιβλέπω has \"gaze\" and κατεμβλέπω \"stare at\"."
 
+- lemma: "ἄτερ"
+  senses:
+    - sense: apart-from
+      gloss: ["apart from"]
+      why: "Without, with the genitive (Luke 22:6, 35): τὸν ἄτερ κριῶν καὶ μηχανῶν (2 Maccabees 12:15). \"Apart from\", since ἄνευ is \"without\"."
+
+- lemma: "Ἀτεργάτιον"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Atergation"]
+      why: "Greek Ἀτεργάτιον (2 Maccabees 12:26), transliterated by the #182 scheme: Atergation. A place in the Greek: Ἐξελθὼν δὲ ἐπὶ τὸ Κάρνιον καὶ τὸ Ἀτεργάτιον."
+
 - lemma: "Ἁτεφά"
   senses:
     - sense: name
@@ -13520,6 +14040,12 @@
     - sense: steam
       gloss: ["steam", "steams"]
       why: "(LXX, supplied.) Vapor, steam, smoke (akin to ἀτμίς): πᾶσαι ἡμέραι ἀτμοῦ σου (Ecclesiastes 9:9), in the same verse as πάσας ἡμέρας ζωῆς ματαιότητός σου, so a second word for the fleeting life the book elsewhere calls ματαιότης. \"Steam\" because ἀτμίς has \"vapor\" and ματαιότης \"vanity\". For the owner."
+
+- lemma: "ἀτονέω"
+  senses:
+    - sense: slacken
+      gloss: ["slacken", "slackened", "slackens", "slackening"]
+      why: "(LXX, supplied.) To be without tension, flag (ἄτονος \"slack\"): τὸ δὲ ἐπιπορεύεσθαι τοῖς ὑπογραμμοῖς τῆς ἐπιτομῆς ἀτονοῦντες (2 Maccabees 2:28). Shares \"slacken\" with περιχαλάω (the two do not meet in a verse)."
 
 - lemma: "ἀτοπία"
   senses:
@@ -13604,6 +14130,12 @@
       gloss: ["fare ill", "fared ill", "fares ill", "faring ill"]
       why: "(LXX, supplied.) To be unlucky, meet misfortune (ἀ- + τύχη \"fortune\"): μὴ εἰσέλθῃς ἀτυχῶν (Proverbs 27:10), \"faring ill\"."
 
+- lemma: "ἀτυχία"
+  senses:
+    - sense: misadventure
+      gloss: ["misadventure", "misadventures"]
+      why: "(LXX, supplied.) ἀ- + τύχη \"fortune\": ill fortune. τὰς τῶν Ἰουδαίων ἀτυχίας καὶ συμφοράς (2 Maccabees 14:14). \"Misadventure\" because \"misfortune\" and \"mishap\" are other lemmas' and \"calamity\" συμφορά's, beside it here."
+
 - lemma: "Αὔα"
   senses:
     - sense: name
@@ -13640,7 +14172,7 @@
 - lemma: "αὐγή"
   senses:
     - sense: dawn-light
-      gloss: ["dawn-light"]
+      gloss: ["dawn-light", "dawn-lights"]
       why: "The first light, brightness of day: μείναντες αὐγὴν ἐν ἀωρίᾳ περιεπάτησαν (Isaiah 59:9); Acts 20:11 ἄχρι αὐγῆς, until daybreak. \"Dawn-light\" because ἑωθινός has \"daybreak\", αὐγάζω \"gleam\", τηλαύγησις \"radiance\" and φέγγος \"brightness\". (LXX form supplied.)"
 
 - lemma: "Αὐγία"
@@ -13704,6 +14236,12 @@
     - sense: curtain
       gloss: ["curtain", "curtains"]
       why: "(LXX, supplied.) A curtain, hanging (from αὐλή \"court\"): the ten curtains of the tabernacle (Exodus 26:1-6; 36). Tabernacle term: \"curtain\" for αὐλαία only; καταπέτασμα is \"veil\", ἐπίσπαστρον \"screen\", ἱστίον \"sheet\", δέρρις \"skin-cloth\", κάλυμμα \"cover\"."
+
+- lemma: "αὐλαῖος"
+  senses:
+    - sense: courtyard
+      gloss: ["courtyard"]
+      why: "(LXX, supplied.) Adjective of αὐλή \"court\": of the court. τὴν αὐλαίαν θύραν (2 Maccabees 14:41), the courtyard door; the noun αὐλαία \"curtain\" does not fit a door being forced."
 
 - lemma: "αὖλαξ"
   senses:
@@ -13785,6 +14323,12 @@
       gloss: ["grow", "grew", "grown", "grows", "growing"]
       why: "(Supplied in Genesis 1:22, 28.) To grow, increase (Matthew 6:28; Luke 2:40; Acts 6:7). Genesis 1:22, 28 αὐξάνεσθε καὶ πληθύνεσθε is \"grow and multiply\": growing in size, kept apart from πληθύνω \"multiply\" in number. The middle/passive forms are rendered with intransitive English \"grow\"."
 
+- lemma: "αὔξησις"
+  senses:
+    - sense: growth
+      gloss: ["growth", "growths"]
+      why: "(LXX, supplied.) Growing, increase (αὐξάνω \"grow\"): τὰ ... ἀνασταθέντα πρὸς αὔξησιν καὶ δόξαν τοῦ τόπου (2 Maccabees 5:16), set up for the growth and glory of the place. \"Growth\" follows αὐξάνω \"grow\"."
+
 - lemma: "αὔρα"
   senses:
     - sense: breeze
@@ -13797,6 +14341,13 @@
       place: true
       gloss: ["Hauranitis"]
       why: "Greek Αὑρανῖτις (Ezekiel 47:16), transliterated by the #182 scheme: Hauranitis. A place in the Greek: τῶν ὁρίων Αὑρανείτιδος (Ezekiel 47:16)."
+
+- lemma: "Αὑρανός"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hauranos"]
+      why: "Greek Αὑρανός (2 Maccabees 4:40, προηγησαμένου τινὸς Αὑρανοῦ), transliterated by the #182 scheme: Hauranos. One person: τινός, a certain man, leading the attack."
 
 - lemma: "Αὐρημώθ"
   senses:
@@ -13824,6 +14375,19 @@
       place: true
       gloss: ["Ausitis"]
       why: "Greek Αὐσῖτις (Job 1:1), transliterated by the #182 scheme: Ausitis. A place in the Greek: Ῥάμ τῆς Αὐσείτιδος χώρας ὠργίσθη (Job 32:2)."
+
+- lemma: "αὐστηρία"
+  senses:
+    - sense: austerity
+      gloss: ["austerity"]
+      why: "(LXX, supplied.) Noun of αὐστηρός \"austere\": harshness of manner. νοήσας οὐκ ἀπὸ τοῦ βελτίστου τὴν αὐστηρίαν εἶναι (2 Maccabees 14:30). \"Austerity\", matching αὐστηρός."
+
+- lemma: "αὐστηρός"
+  senses:
+    - sense: austere
+      comparative: "more austere"
+      gloss: ["austere", "more austere"]
+      why: "Harsh, stern, rough in manner. Its neuter comparative as adverb: αὐστηρότερον διεξαγαγόντα (2 Maccabees 14:30). \"Austere\" (the English word comes from this one), since \"harsh\" and \"severe\" are other lemmas'."
 
 - lemma: "Αὐταίας"
   senses:
@@ -14052,6 +14616,12 @@
     - sense: name
       gloss: ["Apharpha"]
       why: "Greek Ἀφαρφά (4 Kingdoms 5:12), transliterated by the #182 scheme: Apharpha."
+
+- lemma: "ἀφασία"
+  senses:
+    - sense: speechlessness
+      gloss: ["speechlessness"]
+      why: "(LXX, supplied.) ἀ- + φάσις \"speaking\": speechlessness, dumb dismay. διὰ τὴν ἐφνίδιον τῶν ἀντιπάλων ἀφασίαν (2 Maccabees 14:17)."
 
 - lemma: "ἀφεγγής"
   senses:
@@ -14283,6 +14853,12 @@
       verb: ["look steadily", "looked steadily", "looked steadily"]
       gloss: ["look steadily", "looked steadily", "looks steadily", "looking steadily"]
       why: "(LXX, supplied.) To look away from all else toward one thing, to fix the eyes on it (ἀπό + ὁράω): εἰς θεὸν ἀφορῶντες (4 Maccabees 17:10); its aorist participle ἀφιδών (17:23). \"Look steadily\" because ἀτενίζω and εἰσβλέπω have \"look intently\"."
+
+- lemma: "ἀφόρητος"
+  senses:
+    - sense: insufferable
+      gloss: ["insufferable"]
+      why: "(LXX, supplied.) Not to be borne (ἀ- + φορέω \"bear\"): διὰ τὸ τῆς ὀσμῆς ἀφόρητον βάρος (2 Maccabees 9:10). \"insufferable\", since \"unbearable\" is ἄστεκτος's."
 
 - lemma: "ἀφορία"
   senses:

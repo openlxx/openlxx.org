@@ -329,6 +329,14 @@
       gloss: ["Tarossotomos"]
       why: "(LXX, supplied.) Greek Ταροσσότομος (1 Esdras 8:32), transliterated by the #182 scheme: Tarossotomos."
 
+- lemma: "Ταρσεύς"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Tarseis"
+      gloss: ["Tarseus", "Tarseis"]
+      why: "Greek Ταρσεύς, one of the people of Ταρσός (2 Maccabees 4:30, Ταρσεῖς καὶ Μαλλώτας στασιάζειν), transliterated by the #182 scheme with its Greek plural: Tarseus, Tarseis."
+
 - lemma: "ταρσός"
   senses:
     - sense: pinion
@@ -461,6 +469,9 @@
     - sense: quick
       gloss: ["quick"]
       why: "The adjective, quick, swift, ready (James 1:19 ταχὺς εἰς τὸ ἀκοῦσαι): Ezra γραμματεὺς ταχὺς ἐν νόμῳ Μωυσῆ, \"quick scribe in law of Moses\" (2 Esdras 7:6), quick, ready in it. Chosen by word override."
+    - sense: more-quickly
+      gloss: ["more quickly"]
+      why: "The comparative adverb θᾶττον, more quickly, sooner: θᾶττον οὖν ὁ βασιλεὺς ἧκεν (2 Maccabees 4:31), θᾶττον εἰς τὴν Ἀντιοχίαν ἐχωρίσθη (5:21). Chosen by word override; the form row's plain \"quickly\" lost the degree."
 
 - lemma: "τέ"
   senses:
@@ -873,6 +884,12 @@
       gloss: ["four hundredth"]
       why: "(LXX, supplied.) The ordinal four hundredth: ἐν τῷ τεσσερακοστῷ καὶ τετρακοσιοστῷ ἔτει τῆς ἐξόδου (3 Kingdoms 6:1)."
 
+- lemma: "τετραμερής"
+  senses:
+    - sense: four-part
+      gloss: ["four-part"]
+      why: "(LXX, supplied.) In four parts (τέτρα- + μέρος \"part\"): τετραμερές τι ἐποίησεν τὸ στράτευμα (2 Maccabees 8:21)."
+
 - lemma: "τετράπεδος"
   senses:
     - sense: four-square
@@ -948,6 +965,12 @@
       plural: "craftswomen"
       gloss: ["craftswoman", "craftswomen"]
       why: "(LXX, supplied.) The feminine of τεχνίτης \"craftsman\": ἡ γὰρ πάντων τεχνῖτις ἐδίδαξέν με σοφία (Wisdom 7:22), τίς αὐτῆς τῶν ὄντων μᾶλλόν ἐστιν τεχνῖτις; (8:6)."
+
+- lemma: "τηγανίζω"
+  senses:
+    - sense: fry
+      gloss: ["fry", "fried", "fries", "frying"]
+      why: "(LXX, supplied.) To fry in a pan (τήγανον \"pan\"): προσάγειν ἔνπνουν καὶ τηγανίζειν (2 Maccabees 7:5). \"Fry\" as ἀποτηγανίζω."
 
 - lemma: "τήγανον"
   senses:
@@ -1112,11 +1135,25 @@
       gloss: ["assess", "assessed", "assesses", "assessing"]
       why: "(LXX, supplied.) To register a valuation, assess for tax (τιμή + γράφω): ἐτιμογράφησαν τὴν γῆν τοῦ δοῦναι τὸ ἀργύριον (4 Kingdoms 23:35)."
 
+- lemma: "Τιμόθεος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Timotheos"]
+      why: "Greek Τιμόθεος (2 Maccabees 8:30, Τιμόθεον), transliterated by the #182 scheme: Timotheos. One person in the Greek: τοῖς περὶ Τιμόθεον, the men about a leader (8:30, 8:32, 9:3)."
+
 - lemma: "τιμωρέω"
   senses:
     - sense: punish
       gloss: ["punish", "punished", "punishes", "punishing"]
       why: "To punish: πανοῦργος ἰδὼν πονηρὸν τιμωρούμενον (Proverbs 22:3); Acts 22:5, 26:11. The verb of τιμωρία \"punishment\". Kept apart from ἐκδικέω \"avenge\" and τίνω \"pay\"."
+
+- lemma: "τιμωρητής"
+  senses:
+    - sense: punisher
+      person: true
+      gloss: ["punisher", "punishers"]
+      why: "(LXX, supplied.) One who punishes (τιμωρέω \"punish\"): τοὺς πολεμίους καὶ τιμωρητὰς ἔσχον (2 Maccabees 4:16)."
 
 - lemma: "τιμωρία"
   senses:
@@ -1184,6 +1221,13 @@
       gloss: ["Titan", "Titanes"]
       why: "Greek Τιτάν (2 Kingdoms 5:18), transliterated by the #182 scheme: Titan, plural Titanes, the Greek plural."
 
+- lemma: "Τίτος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Titos"]
+      why: "Greek Τίτος (2 Maccabees 11:34), transliterated by the #182 scheme: Titos. One person in the Greek, an envoy of the Rhomaioi: Τίτος Μάνιος (11:34)."
+
 - lemma: "τιτρώσκω"
   senses:
     - sense: wound
@@ -1238,6 +1282,12 @@
     - sense: suchlike
       gloss: ["suchlike"]
       why: "(LXX, supplied.) Of such a kind, the simple form of τοιοῦτος \"such\": καὶ τοῖα εἶπαν αὐτοῖς, \"and suchlike [things] they said to them\" (2 Esdras 5:3). \"Suchlike\" keeps it apart from τοιοῦτος. For the owner: rare in prose; Swete's reading checked only against our transcription."
+
+- lemma: "τοιόσδε"
+  senses:
+    - sense: such
+      gloss: ["such"]
+      why: "(LXX, supplied.) Such as this, of what follows (τοῖος + -δε, as ὅδε beside οὗτος): ἦν δὲ ἡ τούτου θεωρία τοιάδε (2 Maccabees 15:12), before the vision is told. \"Such\", shared with τοιοῦτος (owner, #86, O1)."
 
 - lemma: "τοιοῦτος"
   senses:
@@ -1393,6 +1443,14 @@
       gloss: ["at that time"]
       why: "Then, at that time (Genesis 12:6, \"the Canaanites at that time were inhabiting the land\"; Matthew 4:1). \"At that time\" because \"then\" is ἄρα's English."
 
+- lemma: "Τουβεινός"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Toubeinoi"
+      gloss: ["Toubeinos", "Toubeinoi"]
+      why: "Greek Τουβεινούς (2 Maccabees 12:17), transliterated by the #182 scheme: Toubeinos, plural Toubeinoi, the Greek plural: τοὺς λεγομένους Τουβεινοὺς Ἰουδαίους."
+
 - lemma: "Τουδείας"
   senses:
     - sense: name
@@ -1545,6 +1603,12 @@
       gloss: ["run", "ran", "runs", "running"]
       why: "To run (Genesis 18:7 εἰς τὰς βόας ἔδραμεν Ἀβραάμ; Luke 15:20; 1 Corinthians 9:24)."
 
+- lemma: "τριακάς"
+  senses:
+    - sense: thirtieth-day
+      gloss: ["thirtieth day", "thirtieth days"]
+      why: "(LXX, supplied.) The thirtieth (τριάκοντα), the last day of a month: μέχρι τριακάδος Ξανθικοῦ (2 Maccabees 11:30). \"Thirtieth day\", as τετράς \"fourth day\"."
+
 - lemma: "τριάκοντα"
   senses:
     - sense: thirty
@@ -1595,6 +1659,9 @@
     - sense: three-year-old
       gloss: ["three-year-old", "three-year-olds"]
       why: "(LXX, supplied.) Three years old; as a noun, one three years old: ἀπὸ τριετοῦς καὶ ἐπάνω (2 Chronicles 31:16), the males counted from that age. \"Three-year-old\" because τριετίζω has \"be three years old\"."
+    - sense: three-year
+      gloss: ["three-year"]
+      why: "Lasting three years, of a span of time: Μετὰ δὲ τριετῆ χρόνον (2 Maccabees 14:1). \"Three-year\", since \"three-year-old\" is of an age."
 
 - lemma: "τριετίζω"
   senses:
@@ -1607,6 +1674,12 @@
     - sense: three-day-period
       gloss: ["three-day period"]
       why: "(LXX, supplied.) A space of three days: εἰς τὴν τριημερίαν τὰ ἐπιδέκατα ὑμῶν (Amos 4:4)."
+
+- lemma: "τριήρης"
+  senses:
+    - sense: trireme
+      gloss: ["trireme", "triremes"]
+      why: "(LXX, supplied.) A ship with three banks of oars (τρι- + ἐρέσσω \"row\"): εἰς τὰς τῶν τριηρέων κατασκευάς (2 Maccabees 4:20)."
 
 - lemma: "τρικυμία"
   senses:
@@ -1638,6 +1711,13 @@
     - sense: treble
       gloss: ["treble"]
       why: "(LXX, supplied.) Threefold, triple, in three stories (τρίς + -πλοῦς \"-fold\"): διότι τριπλαῖ ἦσαν (Ezekiel 42:6), the halls of the temple. \"Treble\" keeps it apart from τρισσός and τρισσῶς \"threefold\" and τρισσόω \"triple\"."
+
+- lemma: "Τρίπολις"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Tripolis"]
+      why: "(LXX, supplied.) Greek Τρίπολις (2 Maccabees 14:1), transliterated by the #182 scheme: Tripolis. A place in the Greek: διὰ τοῦ κατὰ Τρίπολιν λιμένος (2 Maccabees 14:1)."
 
 - lemma: "τρίς"
   senses:
@@ -1754,6 +1834,12 @@
     - sense: trembling
       gloss: ["trembling"]
       why: "Trembling, quaking from fear (Genesis 9:2, ὁ τρόμος ὑμῶν καὶ ὁ φόβος; Mark 16:8; 1 Corinthians 2:3, \"in fear and in much trembling\"). It shares \"trembling\" with the participle of its own verb τρέμω; φόβος is \"fear\"."
+
+- lemma: "τρόπαιον"
+  senses:
+    - sense: trophy
+      gloss: ["trophy", "trophies"]
+      why: "(LXX, supplied.) A monument of an enemy's rout (τροπή \"turning\"): πολεμίων καὶ οὐχ ὁμοεθνῶν τρόπαια καταβάλλεσθαι (2 Maccabees 5:6)."
 
 - lemma: "τροπή"
   senses:

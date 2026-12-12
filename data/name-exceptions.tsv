@@ -4,3 +4,5 @@
 # sense. Add a line only with a reason the scheme cannot give the gloss.
 lemma	sense	why
 Ἑβραῖος	woman	The feminine Ἑβραία (Exodus 1:16, 19) under the lemma Ἑβραῖος: the gloss is the feminine, Hebraia / Hebraiai, not the lemma.
+Θρᾷξ	name	A third-declension gentilic: its Greek nominative plural is Θρᾷκες (2 Maccabees 12:35 Θρᾳκῶν), transliterated Thrakes; the scheme's THIRD_DECLENSION list in src/gsb/names.ts does not have it yet.
+Φρύξ	name	A third-declension gentilic: its Greek nominative plural is Φρύγες (2 Maccabees 5:22 Φρύγα, the accusative singular), transliterated Phryges; the scheme's THIRD_DECLENSION list in src/gsb/names.ts does not have it yet.
