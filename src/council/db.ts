@@ -107,7 +107,7 @@ export function councilUnavailableHandler(nodeEnv: string): ErrorRequestHandler 
     console.error(`council database unavailable: ${(error as Error).message}`);
     const body =
       nodeEnv === "production"
-        ? "The council is unavailable just now. The rest of the site works; please try again later.\n"
+        ? "The council is unavailable right now. The rest of the site still works; try again later.\n"
         : `The council database is not available (${(error as Error).message}).\nTo start it, ${START_HINT}.\n`;
     res.status(503).type("text/plain").send(body);
   };

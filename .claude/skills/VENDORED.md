@@ -17,3 +17,8 @@ To update: copy `skills/` from a newer upstream commit over these directories,
 keep the license file, and update the commit above. Project-specific changes
 belong in new skills of our own, not in these copies, so updates stay a plain
 copy.
+
+- `writing-whip`: vendored from [tropes.fyi](https://tropes.fyi) by
+  [Ossama Chaib](https://ossama.is) (v0.1.0), licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A tool for writing
+  and copy review, not part of the translation or its data.

@@ -246,9 +246,9 @@ describe("review pages", () => {
     expect(html).toContain("<q>In the beginning God<sup");
     // The text box keeps the markup, to edit.
     expect(html).toMatch(/<textarea[^>]*>In the beginning \[God\]\(θεός\)/);
-    // The editor: the Footnote button names the text box, its hint says how.
+    // The editor: the Add footnote button names the text box, its hint says how.
     expect(html).toMatch(
-      /<button type="button" class="text-button" data-footnote="text"[^>]*>Footnote</
+      /<button type="button" class="text-button" data-footnote="text"[^>]*>Add footnote</
     );
     expect(html).toContain('aria-describedby="text-hint footnote-hint"');
   });
@@ -289,9 +289,9 @@ describe("review pages", () => {
     expect(chapterPage).toContain('<a href="#genesis-1-1">Go to verse 1</a>');
     expect(chapterPage).toContain('action="/review/genesis/1/1/approve#genesis-1-1"');
     expect(chapterPage).toContain('<input type="hidden" name="back" value="genesis-1-1"/>');
-    expect(chapterPage.match(/class="button primary"/g)).toHaveLength(1);
+    expect(chapterPage).not.toContain('class="button primary"');
     expect(chapterPage).toContain(
-      'Approve v2<span class="visually-hidden"> of verse 1</span></button>'
+      '<button type="submit" class="button">Approve v2<span class="visually-hidden"> of verse 1</span></button>'
     );
     expect(chapterPage).toContain(
       '<a class="button" href="/review/genesis/1/2/#write">Write the first version<span class="visually-hidden"> of verse 2</span></a>'
@@ -346,7 +346,11 @@ describe("review pages", () => {
     expect(basil).toContain('<span class="you">Your approval is on v1</span>');
     expect(basil).toContain('action="/review/genesis/1/1/approve#approvals"');
     expect(basil.match(/>Approve v2</g)).toHaveLength(1);
-    expect(basil.match(/class="button primary"/g)).toHaveLength(1);
+    expect(basil).toContain('<button type="submit" class="button primary">Approve v2</button>');
+    expect(basil).toContain('<button type="submit" class="button primary">Save as v3</button>');
+    expect(basil).toContain(
+      '<button type="submit" class="button primary">Save alignment as v3</button>'
+    );
     expect(basil).toContain(
       '<a href="/review/genesis/1/5/">Next verse that needs you: Genesis 1:5</a>'
     );
@@ -357,7 +361,7 @@ describe("review pages", () => {
       verse: "1",
       council: { ...council, csrf: "t", view: { open: 1 }, you: { name: "Basil", admin: false } },
     });
-    expect(older).not.toContain("button primary");
+    expect(older).not.toContain('<button type="submit" class="button primary">Approve v2</button>');
     // The next verse is the one that needs you: one link says both.
     const merged = page({
       chapter: gen,
@@ -438,9 +442,9 @@ describe("review pages", () => {
       }),
     });
     expect(partial).toContain('<h2 id="align">Alignment <span class="count">v2</span></h2>');
-    expect(partial).toContain(`${greek.length - 2} Greek and 1 English word are left.`);
+    expect(partial).toContain(`${greek.length - 2} Greek words and 1 English word are left.`);
     expect(partial).toContain(
-      `Align every word before approving: ${greek.length - 2} Greek and 1 English word are left.`
+      `Align every word before approving: ${greek.length - 2} Greek words and 1 English word are left.`
     );
     expect(partial).toMatch(
       /<button type="button" class="button" aria-disabled="true" aria-describedby="status-blocked">Approve v2<\/button>/
@@ -493,7 +497,7 @@ describe("review pages", () => {
       council: council({ aligned: false }),
     });
     expect(chapterPage).toContain(
-      '<a class="button primary" href="/review/genesis/1/1/#align">Align v2<span class="visually-hidden"> of verse 1</span></a>'
+      '<a class="button" href="/review/genesis/1/1/#align">Align v2<span class="visually-hidden"> of verse 1</span></a>'
     );
   });
 
@@ -610,11 +614,11 @@ describe("review pages", () => {
     const signedOut = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
     // A Greek word opens its details (ReviewWords.tsx, #275), which link to its threads.
     expect(signedOut).toContain(
-      `<span class="w threaded" role="button" tabindex="0" aria-expanded="false" aria-controls="${one.anchor}-details" data-s="${w1!.n}" data-e="${w1!.n}" data-threads="2" data-href="#thread-2">`
+      `<span class="w threaded" role="button" tabindex="0" aria-expanded="false" data-s="${w1!.n}" data-e="${w1!.n}" data-threads="2" data-href="#thread-2">`
     );
-    expect(signedOut).toContain(`<span class="visually-hidden"> (1 thread)</span>`);
+    expect(signedOut).toContain(`<span class="visually-hidden" lang="en"> (1 thread)</span>`);
     expect(signedOut).toContain(
-      `<span class="w" role="button" tabindex="-1" aria-expanded="false" aria-controls="${one.anchor}-details" data-s="${one.words[2]!.n}" data-e="${one.words[2]!.n}">`
+      `<span class="w" role="button" tabindex="-1" aria-expanded="false" data-s="${one.words[2]!.n}" data-e="${one.words[2]!.n}">`
     );
     expect(signedOut).toContain(`data-words="/study/genesis/1/chapter.json"`);
     // The hooks a text selection is read from (council.ts).
@@ -763,7 +767,7 @@ describe("progress pages", () => {
     expect(out).toContain(`<a href="/review/genesis/">Genesis</a>`);
     expect(out).toContain(`href="${SIGN_IN}"`);
     expect(out).toContain("10 <span>of 50 verses</span>");
-    expect(out).toContain(`<td class="num">35</td>`);
+    expect(out).toContain(`<td class="num" data-label="No version yet">35</td>`);
     const admin = render(hub, { name: "a", admin: true });
     expect(admin).not.toContain(SIGN_IN);
     expect(admin).toContain(`href="${ACCOUNT}"`);

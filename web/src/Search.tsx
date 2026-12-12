@@ -2,7 +2,7 @@
 // (web/search.ts), so it works without JavaScript and nothing hydrates. The
 // summary line is the page's only live region.
 import type { Search, SearchKind } from "./page";
-import { SEARCH, SEARCH_PAGE, searchHref } from "./page";
+import { CONCORDANCE, SEARCH, SEARCH_PAGE, searchHref } from "./page";
 
 const plural = (n: number, word: string) =>
   `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
@@ -27,6 +27,10 @@ export function SearchPage({ search: s }: { search: Search }) {
   return (
     <div className="reading search">
       <h1>Search</h1>
+      <p className="lede">
+        Find verses by Greek word, lemma or English, or{" "}
+        <a href={CONCORDANCE}>browse the concordance</a>.
+      </p>
       <form role="search" action={SEARCH} method="get" className="search-form">
         <div className="field">
           <label htmlFor="q">Words to find</label>
@@ -35,7 +39,7 @@ export function SearchPage({ search: s }: { search: Search }) {
             name="q"
             type="search"
             defaultValue={s.q}
-            placeholder="κῆτος"
+            placeholder={s.in === "english" ? "firmament" : "κῆτος"}
             lang={s.in === "english" ? "en" : "grc"}
             autoComplete="off"
             autoCapitalize="none"
@@ -47,8 +51,9 @@ export function SearchPage({ search: s }: { search: Search }) {
           </button>
         </div>
         <p id="q-help" className="meta">
-          Accents, breathings and capitals are optional: κητος finds κῆτος. A verse must have every
-          word. End a word with * to find every word it begins: ποιε*.
+          Accents, breathings and capitals are optional (<span lang="grc">κητος</span> finds{" "}
+          <span lang="grc">κῆτος</span>). Verses must match every word. Add * to match prefixes (
+          <span lang="grc">ποιε*</span>).
         </p>
         <fieldset>
           <legend>Search in</legend>

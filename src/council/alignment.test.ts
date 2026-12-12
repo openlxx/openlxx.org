@@ -34,8 +34,8 @@ describe("alignment coverage", () => {
   it("says what is left on both sides", () => {
     const c = coverage(NS, 7, [{ greek: [1, 2], readable: [1, 2, 3] }]);
     expect(c).toEqual({ greek: [3, 4, 5, 6, 7], readable: [4, 5, 6, 7], complete: false });
-    expect(leftToAlign(c)).toBe("5 Greek and 4 English words are left");
-    expect(leftToAlign(coverage([1], 1, []))).toBe("1 Greek and 1 English word are left");
+    expect(leftToAlign(c)).toBe("5 Greek words and 4 English words are left");
+    expect(leftToAlign(coverage([1], 1, []))).toBe("1 Greek word and 1 English word are left");
     expect(leftToAlign(coverage([], 1, []))).toBe("1 English word is left");
     expect(leftToAlign(coverage([1], 1, [{ greek: [1], readable: [1] }]))).toBeNull();
   });
@@ -46,10 +46,10 @@ describe("alignment coverage", () => {
         { greek: [1], readable: [1] },
         { greek: [1], readable: [2] },
       ])
-    ).toMatch(/only one group/);
+    ).toMatch(/only belong to one group/);
     expect(alignmentProblem(NS, 7, [{ greek: [9], readable: [1] }])).toMatch(/not in this verse/);
     expect(alignmentProblem(NS, 7, [{ greek: [1], readable: [8] }])).toMatch(/not in this verse/);
-    expect(alignmentProblem(NS, 7, [{ greek: [1], readable: [] }])).toMatch(/readable word/);
+    expect(alignmentProblem(NS, 7, [{ greek: [1], readable: [] }])).toMatch(/English word/);
   });
 });
 

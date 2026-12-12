@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import {
   ACCOUNT,
   ATTENTION,
+  CONCORDANCE,
   DATA,
   MCP,
   MEMBERS,
@@ -18,6 +19,7 @@ import { Seal } from "./Seal";
 export const LINKS = {
   read: READ,
   study: STUDY,
+  concordance: CONCORDANCE,
   genesis: `${READ}genesis/1/`,
   listen: LISTEN,
   search: SEARCH,
@@ -46,6 +48,7 @@ export function Layout({
   current?: string;
 }) {
   const here = (href: string) => (href === current ? "page" : undefined);
+  const active = (href: string) => (href === current ? "true" : undefined);
   return (
     <>
       <a className="skip" href="#main">
@@ -58,6 +61,19 @@ export function Layout({
             Open<span>LXX</span>
           </span>
         </a>
+        <div className="masthead-mobile-actions">
+          <a className="mobile-search" href={LINKS.search}>
+            Search
+          </a>
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            Menu
+          </button>
+        </div>
         <nav aria-label="Main">
           <ul>
             <li>
@@ -68,6 +84,11 @@ export function Layout({
             <li>
               <a href={LINKS.study} aria-current={here(LINKS.study)}>
                 Study
+              </a>
+            </li>
+            <li>
+              <a href={LINKS.concordance} aria-current={here(LINKS.concordance)}>
+                Concordance
               </a>
             </li>
             <li>
@@ -90,11 +111,8 @@ export function Layout({
                 Review
               </a>
             </li>
-            <li>
-              <a href={LINKS.repo}>GitHub</a>
-            </li>
             {viewer ? (
-              <li>
+              <li className="nav-council">
                 <a
                   className="attention-link"
                   href={ATTENTION}
@@ -107,20 +125,20 @@ export function Layout({
               </li>
             ) : null}
             {viewer?.admin ? (
-              <li>
+              <li className="nav-council">
                 <a href={MEMBERS} aria-current={here(MEMBERS)}>
                   Members
                 </a>
               </li>
             ) : null}
             {viewer ? (
-              <li>
+              <li className="nav-council">
                 <a className="button me" href={ACCOUNT} aria-current={here(ACCOUNT)}>
                   {viewer.name}
                 </a>
               </li>
             ) : viewer === null ? (
-              <li>
+              <li className="nav-council">
                 <a className="button signin" href={SIGN_IN}>
                   Council members sign in
                 </a>
@@ -128,6 +146,118 @@ export function Layout({
             ) : null}
           </ul>
         </nav>
+        <dialog id="site-menu" className="site-menu" aria-label="Site navigation">
+          <div className="site-menu-inner">
+            <div className="site-menu-head">
+              <span className="site-menu-title">
+                Open<span>LXX</span>
+              </span>
+              <button type="button" className="close" data-menu-close aria-label="Close menu">
+                <svg
+                  viewBox="0 0 16 16"
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" />
+                </svg>
+              </button>
+            </div>
+            <div className="site-menu-groups">
+              <section className="site-menu-group" aria-labelledby="menu-scripture">
+                <h2 id="menu-scripture">Scripture</h2>
+                <ul>
+                  <li>
+                    <a href={LINKS.read} data-current={active(LINKS.read)}>
+                      Read
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.study} data-current={active(LINKS.study)}>
+                      Study
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.concordance} data-current={active(LINKS.concordance)}>
+                      Concordance
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.listen} data-current={active(LINKS.listen)}>
+                      Hear
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.search} data-current={active(LINKS.search)}>
+                      Search
+                    </a>
+                  </li>
+                </ul>
+              </section>
+              <section className="site-menu-group" aria-labelledby="menu-council">
+                <h2 id="menu-council">Council</h2>
+                <ul>
+                  <li>
+                    <a href={REVIEW} data-current={active(REVIEW)}>
+                      Review
+                    </a>
+                  </li>
+                  {viewer ? (
+                    <li>
+                      <a
+                        className="attention-link"
+                        href={ATTENTION}
+                        data-current={active(ATTENTION)}
+                      >
+                        Needs attention
+                        {viewer.attention ? (
+                          <span className="count">{viewer.attention}</span>
+                        ) : null}
+                      </a>
+                    </li>
+                  ) : null}
+                  {viewer?.admin ? (
+                    <li>
+                      <a href={MEMBERS} data-current={active(MEMBERS)}>
+                        Members
+                      </a>
+                    </li>
+                  ) : null}
+                  {viewer ? (
+                    <li>
+                      <a href={ACCOUNT} data-current={active(ACCOUNT)}>
+                        {viewer.name}
+                      </a>
+                    </li>
+                  ) : viewer === null ? (
+                    <li>
+                      <a href={SIGN_IN}>Sign in</a>
+                    </li>
+                  ) : null}
+                </ul>
+              </section>
+              <section className="site-menu-group" aria-labelledby="menu-project">
+                <h2 id="menu-project">Project</h2>
+                <ul>
+                  <li>
+                    <a href={LINKS.data} data-current={active(LINKS.data)}>
+                      Data &amp; API
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.mcp} data-current={active(LINKS.mcp)}>
+                      MCP
+                    </a>
+                  </li>
+                  <li>
+                    <a href={LINKS.repo}>GitHub</a>
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </dialog>
       </header>
 
       <main id="main">{children}</main>
@@ -140,7 +270,10 @@ export function Layout({
           <a href={LINKS.cc0}>CC0 1.0</a>. No permission or attribution is needed. The software is
           MIT-0.
         </p>
-        <p>OpenLXX · openlxx.org · Also called the New James Version, the NJV.</p>
+        <p>
+          OpenLXX · openlxx.org · <a href={LINKS.repo}>GitHub</a> · Also called the New James
+          Version, the NJV.
+        </p>
       </footer>
     </>
   );

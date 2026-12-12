@@ -61,6 +61,10 @@ export function Options({
     } catch {
       // No storage (private window, blocked): the options start at their defaults.
     }
+    const announce = (msg: string) => {
+      setSaid("");
+      requestAnimationFrame(() => setSaid(msg));
+    };
     const go = (href: string) => window.location.assign(href);
     const actions: Record<string, () => void> = {
       ...Object.fromEntries(
@@ -68,7 +72,7 @@ export function Options({
           l.key,
           () => {
             input(`input[value="${l.value}"]`)?.click();
-            setSaid(`${l.label} English`);
+            announce(`${l.label} English`);
           },
         ])
       ),
@@ -113,17 +117,19 @@ export function Options({
         onChange={(e) => remember(LAYER_KEY, (e.nativeEvent.target as HTMLInputElement).value)}
       >
         <legend>English</legend>
-        {LAYERS.map((l) => (
-          <label key={l.value}>
-            <input
-              type="radio"
-              name="layer"
-              value={l.value}
-              defaultChecked={l.value === "literal"}
-            />
-            {l.label}
-          </label>
-        ))}
+        <div className="segmented">
+          {LAYERS.map((l) => (
+            <label key={l.value}>
+              <input
+                type="radio"
+                name="layer"
+                value={l.value}
+                defaultChecked={l.value === "literal"}
+              />
+              <span>{l.label}</span>
+            </label>
+          ))}
+        </div>
       </fieldset>
       <button type="button" className="text-button" hidden={!ready} onClick={showKeys}>
         Keyboard shortcuts

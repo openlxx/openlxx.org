@@ -53,11 +53,11 @@ export function alignmentProblem(
   const greek = groups.flatMap((g) => g.greek);
   const readable = groups.flatMap((g) => g.readable);
   if (groups.some((g) => g.readable.length === 0))
-    return "Every group needs at least one readable word.";
+    return "Select at least one English word for each group, or unpair it.";
   if (greek.some((n) => !ns.includes(n)) || readable.some((i) => i < 1 || i > count))
-    return "The alignment names a word that is not in this verse or this version.";
+    return "This alignment names a word that is not in this verse or version. Reload the page and align again.";
   if (new Set(greek).size !== greek.length || new Set(readable).size !== readable.length)
-    return "A word can be in only one group.";
+    return "A word can only belong to one group. Reload the page and pair each word once.";
   return null;
 }
 
@@ -74,14 +74,14 @@ export function coverage(ns: readonly number[], count: number, groups: readonly 
 
 const words = (n: number, what: string) => `${n} ${what} ${n === 1 ? "word" : "words"}`;
 
-/** "3 Greek and 2 English words are left", or null when nothing is. */
+/** "3 Greek words and 2 English words are left", or null when nothing is. */
 export function leftToAlign(c: Coverage): string | null {
   const parts = [
     c.greek.length > 0 && words(c.greek.length, "Greek"),
     c.readable.length > 0 && words(c.readable.length, "English"),
   ].filter((p): p is string => typeof p === "string");
   if (!parts.length) return null;
-  const said = parts.join(" and ").replace(/ words? and /, " and ");
+  const said = parts.join(" and ");
   return `${said} ${c.greek.length + c.readable.length === 1 ? "is" : "are"} left`;
 }
 

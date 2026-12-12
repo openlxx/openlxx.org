@@ -296,7 +296,7 @@ describe("reviewHandler", () => {
                 { greek: [1], readable: [2] },
               ]),
             });
-            expect(await twice.text()).toContain("only one group");
+            expect(await twice.text()).toContain("only belong to one group");
             const groups = JSON.stringify([
               { greek: [1, 2], readable: [1, 3] },
               { greek: [], readable: [2] },
@@ -502,7 +502,8 @@ describe("suggestHandler (#260)", () => {
       const res = await post(base, "t");
       expect(res.status).toBe(503);
       expect(await res.json()).toEqual({
-        error: "AI suggestions are not configured on this server.",
+        error:
+          "AI suggestions aren't configured on this server. Write the verse yourself, or ask an admin to enable them.",
       });
     }, true).finally(() => vi.unstubAllEnvs());
   });

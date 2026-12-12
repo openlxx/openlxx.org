@@ -5,16 +5,9 @@
 import type { Members, Role } from "./page";
 import { MEMBERS, REVIEW } from "./page";
 import { Crumbs } from "./Reading";
+import { formatDate } from "./Review";
 
 const Csrf = ({ token }: { token: string }) => <input type="hidden" name="_csrf" value={token} />;
-
-const day = (iso: string) =>
-  new Date(iso).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    timeZone: "UTC",
-  });
 
 const ROLE: Record<Role, string> = { member: "Member", admin: "Admin" };
 
@@ -25,6 +18,8 @@ function Action({
   change,
   label,
   who,
+  danger,
+  confirm,
 }: {
   csrf: string;
   action: string;
@@ -32,12 +27,14 @@ function Action({
   label: string;
   /** Whom it acts on, for screen readers: every row has the same buttons. */
   who: string;
+  danger?: boolean;
+  confirm?: string;
 }) {
   return (
-    <form method="post" action={action}>
+    <form method="post" action={action} data-submit-guard="" data-confirm={confirm}>
       <Csrf token={csrf} />
       {change ? <input type="hidden" name="change" value={change} /> : null}
-      <button type="submit" className="text-button">
+      <button type="submit" className={danger ? "text-button danger" : "text-button"}>
         {label}
         <span className="visually-hidden">: {who}</span>
       </button>
@@ -57,7 +54,7 @@ function NewLink({ link }: { link: NonNullable<Members["link"]> }) {
           "Send this link yourself. It works once, for 3 days, and is shown only now.",
         ];
   return (
-    <div className="panel new-link" role="status">
+    <div className="panel new-link">
       <label htmlFor="new-link">{title}</label>
       <p className="hint" id="new-link-hint">
         {hint}
@@ -91,7 +88,7 @@ export function MembersPage({ members: m }: { members: Members }) {
       ) : null}
       {m.link ? <NewLink link={m.link} /> : null}
 
-      <div className="table-scroll">
+      <div className="table-scroll" role="region" aria-label="Council members" tabIndex={0}>
         <table>
           <thead>
             <tr>
@@ -110,23 +107,25 @@ export function MembersPage({ members: m }: { members: Members }) {
               const at = `${MEMBERS}${x.id}`;
               return (
                 <tr key={x.id} className={x.active ? undefined : "inactive"}>
-                  <th scope="row">{x.name}</th>
-                  <td>{ROLE[x.role]}</td>
-                  <td>{x.active ? "Active" : "Deactivated"}</td>
-                  <td>{x.lastSeen ? day(x.lastSeen) : "Never"}</td>
-                  <td className="num">
+                  <th scope="row" data-label="Name">
+                    {x.name}
+                  </th>
+                  <td data-label="Role">{ROLE[x.role]}</td>
+                  <td data-label="Status">{x.active ? "Active" : "Deactivated"}</td>
+                  <td data-label="Last active">{x.lastSeen ? formatDate(x.lastSeen) : "Never"}</td>
+                  <td className="num" data-label="Waiting">
                     {x.waiting === null
                       ? "Not counted"
                       : `${x.waiting} ${x.waiting === 1 ? "verse" : "verses"}`}
                   </td>
-                  <td>
+                  <td data-label="Actions">
                     <div className="acts">
                       {x.active ? (
                         <>
                           <Action
                             csrf={m.csrf}
                             action={`${at}/reset`}
-                            label="Reset link"
+                            label="Create reset link"
                             who={x.name}
                           />
                           <Action
@@ -135,6 +134,12 @@ export function MembersPage({ members: m }: { members: Members }) {
                             change={x.role === "admin" ? "make-member" : "make-admin"}
                             label={x.role === "admin" ? "Make member" : "Make admin"}
                             who={x.name}
+                            danger={x.role === "admin"}
+                            confirm={
+                              x.role === "admin"
+                                ? `Remove admin privileges from ${x.name}?`
+                                : undefined
+                            }
                           />
                           <Action
                             csrf={m.csrf}
@@ -142,6 +147,8 @@ export function MembersPage({ members: m }: { members: Members }) {
                             change="deactivate"
                             label="Deactivate"
                             who={x.name}
+                            danger
+                            confirm={`Deactivate ${x.name}? Signs them out immediately and lowers the active member count. Any verse waiting only on ${x.name} will be permanently accepted — reactivating them later will not undo acceptances.`}
                           />
                         </>
                       ) : (
@@ -163,7 +170,12 @@ export function MembersPage({ members: m }: { members: Members }) {
       </div>
 
       <div className="members-more">
-        <form method="post" action={`${MEMBERS}invite`} className="account-form panel">
+        <form
+          method="post"
+          action={`${MEMBERS}invite`}
+          className="account-form panel"
+          data-submit-guard=""
+        >
           <h2>Invite someone</h2>
           <Csrf token={m.csrf} />
           <div className="field">
@@ -198,7 +210,7 @@ export function MembersPage({ members: m }: { members: Members }) {
                   <span>
                     {i.note || "No note"}
                     <small>
-                      {ROLE[i.role]} · expires {day(i.expires)}
+                      {ROLE[i.role]} · expires {formatDate(i.expires)}
                       {i.invitedBy ? ` · from ${i.invitedBy}` : ""}
                     </small>
                   </span>
@@ -207,6 +219,8 @@ export function MembersPage({ members: m }: { members: Members }) {
                     action={`${MEMBERS}invites/${i.id}/revoke`}
                     label="Revoke"
                     who={i.note || "the invite with no note"}
+                    danger
+                    confirm={`Revoke the invite for ${i.note || "this unnamed invite"}? The link will stop working immediately and cannot be restored.`}
                   />
                 </li>
               ))}

@@ -11,7 +11,7 @@ export function Renderings({ precedents: all }: { precedents: readonly Precedent
   // A phrase that stands twice in the verse is listed once.
   const precedents = all.filter((p, i) => all.findIndex((q) => q.greek === p.greek) === i);
   return (
-    <section aria-labelledby="renderings" className="renderings">
+    <section aria-labelledby="renderings" className="renderings" data-tab="write">
       <h2 id="renderings">
         Earlier renderings
         {precedents.length > 0 && <span className="count"> {precedents.length}</span>}
@@ -62,7 +62,7 @@ export function Renderings({ precedents: all }: { precedents: readonly Precedent
  */
 export function SuggestedVerse({ suggestion, edit }: { suggestion: Suggestion; edit: boolean }) {
   return (
-    <section aria-labelledby="suggested" className="suggested">
+    <section aria-labelledby="suggested" className="suggested" data-tab="write">
       <h2 id="suggested">A suggested version</h2>
       <p className="hint">
         Built from the renderings below, with the literal where there is none, in Greek word order.

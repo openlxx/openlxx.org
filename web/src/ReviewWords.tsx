@@ -28,14 +28,39 @@ export function reviewWords(review: HTMLElement): void {
       }));
   let open: { word: HTMLElement; root: Root; box: HTMLElement } | null = null;
 
+  const rove = (word: HTMLElement) => {
+    const container = word.closest(".words");
+    if (!container) return;
+    for (const w of container.querySelectorAll<HTMLElement>(WORD)) w.tabIndex = w === word ? 0 : -1;
+  };
+
+  const onKeyDown = (e: KeyboardEvent) => {
+    if (e.key !== "Escape" || !open) return;
+    e.preventDefault();
+    const inside = Boolean(open.word.closest(".verse")?.contains(e.target as Node));
+    close(inside);
+  };
+
+  const onFocusIn = (e: FocusEvent) => {
+    if (open && !open.word.closest(".verse")?.contains(e.target as Node)) close(false);
+  };
+
+  const onPointerDown = (e: PointerEvent) => {
+    if (open && !open.word.closest(".verse")?.contains(e.target as Node)) close(false);
+  };
+
   const close = (refocus: boolean) => {
     if (!open) return;
     const { word, root, box } = open;
     open = null;
+    document.removeEventListener("keydown", onKeyDown);
+    document.removeEventListener("focusin", onFocusIn);
+    document.removeEventListener("pointerdown", onPointerDown);
     root.unmount();
     box.remove();
     word.classList.remove("pointed");
     word.setAttribute("aria-expanded", "false");
+    word.removeAttribute("aria-controls");
     if (refocus && word.isConnected) word.focus();
   };
 
@@ -48,8 +73,12 @@ export function reviewWords(review: HTMLElement): void {
     body.append(box);
     const root = createRoot(box);
     open = { word, root, box };
+    document.addEventListener("keydown", onKeyDown);
+    document.addEventListener("focusin", onFocusIn);
+    document.addEventListener("pointerdown", onPointerDown);
     word.classList.add("pointed");
     word.setAttribute("aria-expanded", "true");
+    word.setAttribute("aria-controls", `${verse.id}-details`);
     try {
       const data = await load();
       if (open?.word !== word) return;
@@ -78,7 +107,8 @@ export function reviewWords(review: HTMLElement): void {
       );
       // On a narrow screen the details are a sheet over the lower 60% of it:
       // keep the word above it, as /study/ does (styles.css).
-      if (window.matchMedia("(max-width: 45em)").matches) word.scrollIntoView({ block: "nearest" });
+      if (window.matchMedia("(max-width: 45em)").matches)
+        word.scrollIntoView({ block: "nearest", behavior: "instant" });
     } catch {
       if (open?.word !== word) return;
       root.render(
@@ -95,19 +125,16 @@ export function reviewWords(review: HTMLElement): void {
     const word = (e.target as Element).closest<HTMLElement>(WORD);
     // A drag that selects words offers a thread on them (council.ts), not the details.
     if (!word || !getSelection()?.isCollapsed) return;
+    rove(word);
     toggle(word);
   });
 
   review.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && open && open.word.closest(".verse")?.contains(e.target as Node)) {
-      e.preventDefault();
-      close(true);
-      return;
-    }
     const word = (e.target as Element).closest<HTMLElement>(WORD);
     if (!word) return;
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
+      rove(word);
       toggle(word);
       return;
     }
@@ -118,13 +145,8 @@ export function reviewWords(review: HTMLElement): void {
     if (to === undefined) return;
     e.preventDefault();
     const next = words[Math.max(0, Math.min(last, to))]!;
-    for (const w of words) w.tabIndex = w === next ? 0 : -1;
+    rove(next);
     next.focus();
     if (open) void show(next);
-  });
-
-  // The details are not modal: a press outside their verse closes them.
-  document.addEventListener("pointerdown", (e) => {
-    if (open && !open.word.closest(".verse")?.contains(e.target as Node)) close(false);
   });
 }

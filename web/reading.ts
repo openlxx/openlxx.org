@@ -176,20 +176,20 @@ export function assemble(
   return { books: parts.map((p) => p.book), chapters };
 }
 
-/** "9-10", "1, 11-12": chapter numbers, runs joined. */
+/** "9–10", "1, 11–12": chapter numbers, runs joined. */
 const runs = (ns: number[]): string =>
   ns
     .reduce<number[][]>((acc, n) => {
       const last = acc.at(-1);
       return last && n === last.at(-1)! + 1 ? [...acc.slice(0, -1), [...last, n]] : [...acc, [n]];
     }, [])
-    .map((r) => (r.length > 1 ? `${r[0]}-${r.at(-1)}` : String(r[0])))
+    .map((r) => (r.length > 1 ? `${r[0]}–${r.at(-1)}` : String(r[0])))
     .join(", ");
 
 /**
  * A chapter's number in English Bibles where it differs (#67), from its
  * numbered verses' english_ref: "Hebrew 23" (Psalm 22: the same book, so
- * the Hebrew psalm numbers English Bibles follow), "Hebrew 9-10" (Psalm 9),
+ * the Hebrew psalm numbers English Bibles follow), "Hebrew 9–10" (Psalm 9),
  * "Nehemiah 4" (2 Esdras 14). Lettered verses (Esther's additions) are left
  * out; undefined where English numbers the chapter as we do.
  */

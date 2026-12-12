@@ -1,6 +1,7 @@
 // The page on /mcp/ (#134): how to connect an AI assistant to the MCP
 // endpoint (src/lib/mcp.ts), its tools and what to ask, and the JSON API
 // under it. Static: nothing hydrates. A browser's GET of the endpoint gets it.
+import type { ReactNode } from "react";
 import { CALLS_PER_MINUTE, TOOLS } from "../../src/lib/mcp-tools";
 import { LINKS } from "./Layout";
 import { API, MCP, OPENAPI_JSON } from "./page";
@@ -9,20 +10,65 @@ import { API, MCP, OPENAPI_JSON } from "./page";
 export const ENDPOINT = `https://openlxx.org${MCP}`;
 
 /** Things to ask once it is connected. */
-export const PROMPTS = [
-  "Show me Genesis 1:1–3 in the Septuagint, the Greek beside the literal English.",
-  "Where does the Septuagint use κῆτος, and how is it translated each time?",
-  "Parse every word of Psalm 22:1 in the Septuagint (Psalm 23:1 in English Bibles).",
-  "What senses does the concordance give ἀρχή, and why?",
-  "Find “firmament” in the literal English and show the Greek word behind each use.",
+export const PROMPTS: readonly { id: string; text: ReactNode }[] = [
+  {
+    id: "gen-1",
+    text: "Show me Genesis 1:1–3 in the Septuagint, the Greek beside the literal English.",
+  },
+  {
+    id: "ketos",
+    text: (
+      <>
+        Where does the Septuagint use <span lang="grc">κῆτος</span>, and how is it translated each
+        time?
+      </>
+    ),
+  },
+  {
+    id: "ps-22",
+    text: "Parse every word of Psalm 22:1 in the Septuagint (Psalm 23:1 in English Bibles).",
+  },
+  {
+    id: "arche",
+    text: (
+      <>
+        What senses does the concordance give <span lang="grc">ἀρχή</span>, and why?
+      </>
+    ),
+  },
+  {
+    id: "firmament",
+    text: "Find “firmament” in the literal English and show the Greek word behind each use.",
+  },
 ];
 
 const json = (value: object) => JSON.stringify(value, null, 2);
 
-const Code = ({ children }: { children: string }) => (
-  <pre>
-    <code>{children}</code>
-  </pre>
+const Code = ({
+  children,
+  label,
+  copyLabel,
+}: {
+  children: string;
+  label: string;
+  copyLabel: string;
+}) => (
+  <div className="code-block">
+    <div className="code-head">
+      <span className="code-label">{label}</span>
+      <button
+        type="button"
+        className="text-button copy-code"
+        data-copy={children}
+        aria-label={`Copy ${copyLabel}`}
+      >
+        Copy
+      </button>
+    </div>
+    <pre>
+      <code>{children}</code>
+    </pre>
+  </div>
 );
 
 /** A tool's arguments as a reader would write them: "book, chapter, verses (optional)". */
@@ -42,7 +88,9 @@ export function McpPage() {
 
       <section className="download" aria-labelledby="endpoint">
         <h2 id="endpoint">The MCP server</h2>
-        <Code>{ENDPOINT}</Code>
+        <Code label="URL" copyLabel="MCP server URL">
+          {ENDPOINT}
+        </Code>
         <p>
           A remote <a href="https://modelcontextprotocol.io">MCP</a> server: give its address to
           your assistant and it can call the tools below. No account or key is needed, it only
@@ -54,7 +102,9 @@ export function McpPage() {
       <p>
         Add it once, then type <code>/mcp</code> in Claude Code to check that it is connected:
       </p>
-      <Code>{`claude mcp add --transport http openlxx ${ENDPOINT}`}</Code>
+      <Code label="Shell" copyLabel="Claude Code command">
+        {`claude mcp add --transport http openlxx ${ENDPOINT}`}
+      </Code>
 
       <h2 id="claude">Claude on the web and Claude Desktop</h2>
       <ol>
@@ -65,7 +115,7 @@ export function McpPage() {
           Name it <b>OpenLXX</b> and paste <code>{ENDPOINT}</code> as its URL. Leave the
           authentication settings empty.
         </li>
-        <li>In a conversation, turn OpenLXX on from the tools menu, then ask away.</li>
+        <li>In a conversation, enable OpenLXX from the tools menu.</li>
       </ol>
       <p>A connector added on claude.ai shows in Claude Desktop under the same account.</p>
 
@@ -74,16 +124,20 @@ export function McpPage() {
         Any client that speaks MCP&rsquo;s Streamable HTTP transport takes the address as it is. In
         VS Code, in <code>.vscode/mcp.json</code>:
       </p>
-      <Code>{json({ servers: { openlxx: { type: "http", url: ENDPOINT } } })}</Code>
+      <Code label="JSON" copyLabel="VS Code MCP config">
+        {json({ servers: { openlxx: { type: "http", url: ENDPOINT } } })}
+      </Code>
       <p>
         In Cursor, in <code>~/.cursor/mcp.json</code>:
       </p>
-      <Code>{json({ mcpServers: { openlxx: { url: ENDPOINT } } })}</Code>
+      <Code label="JSON" copyLabel="Cursor MCP config">
+        {json({ mcpServers: { openlxx: { url: ENDPOINT } } })}
+      </Code>
       <p>
         A client that only runs local servers can reach it through{" "}
         <a href="https://www.npmjs.com/package/mcp-remote">mcp-remote</a>, which needs Node.js:
       </p>
-      <Code>
+      <Code label="JSON" copyLabel="mcp-remote config">
         {json({ mcpServers: { openlxx: { command: "npx", args: ["mcp-remote", ENDPOINT] } } })}
       </Code>
 
@@ -111,15 +165,15 @@ export function McpPage() {
         </table>
       </div>
       <p>
-        The readable English is there only where the review council has approved it, as on the
+        The readable English is there only where the review council has accepted it, as on the
         reading pages. Verses are numbered as in the Septuagint, and each one says its number in
         English Bibles where that differs.
       </p>
 
-      <h2 id="ask">What to ask</h2>
+      <h2 id="ask">Example prompts</h2>
       <ul>
         {PROMPTS.map((p) => (
-          <li key={p}>{p}</li>
+          <li key={p.id}>{p.text}</li>
         ))}
       </ul>
 
@@ -128,7 +182,9 @@ export function McpPage() {
         The tools answer from a public JSON API, which you can call from your own code, with no key
         and from any origin:
       </p>
-      <Code>{`curl https://openlxx.org${API}books/genesis/1/1-3`}</Code>
+      <Code label="Shell" copyLabel="curl example">
+        {`curl https://openlxx.org${API}books/genesis/1/1-3`}
+      </Code>
       <ul>
         <li>
           <a href={API}>{API}</a>: the routes.

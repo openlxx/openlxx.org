@@ -96,7 +96,13 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
     .use("/members", ...requireAdmin)
     .param("id", (_req, res, next, value: string) => {
       if (/^\d{1,9}$/.test(value)) next();
-      else res.status(404).type("text/plain").send("No such member or invite.\n");
+      else
+        res
+          .status(404)
+          .type("text/plain")
+          .send(
+            "That member or invite wasn't found. Return to /review/members/ to see the current list.\n"
+          );
     })
     .get("/members/", (req, res) => page(req, res))
     .post("/members/invite", async (req, res) => {

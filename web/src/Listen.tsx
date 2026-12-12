@@ -23,9 +23,9 @@ export function ListenPage({ listen }: { listen: Listen }) {
         A spelling is turned into sounds by our rules, in{" "}
         <a href={source("src/gsb/koine.ts")}>src/gsb/koine.ts</a>, which follow Horrocks,{" "}
         <i>Greek: A History of the Language and its Speakers</i> (2nd ed., 2010), Gignac,{" "}
-        <i>A Grammar of the Greek Papyri of the Roman and Byzantine Periods</i> I (1976), and Buth's
-        Koine-era teaching pronunciation: a stress accent, no vowel length, no h, and β γ δ θ φ χ
-        said as fricatives. The speech synthesizer{" "}
+        <i>A Grammar of the Greek Papyri of the Roman and Byzantine Periods</i> I (1976), and Buth’s
+        Koine-era teaching pronunciation: a stress accent, no vowel length, no h, and{" "}
+        <span lang="grc">β γ δ θ φ χ</span> said as fricatives. The speech synthesizer{" "}
         <a href="https://github.com/espeak-ng/espeak-ng">espeak-ng</a> then says those sounds with
         its Ancient Greek voice, <code>grc</code>, and each is saved as an MP3:{" "}
         {listen.files.toLocaleString("en-US")} files, made with <code>{listen.settings}</code>.

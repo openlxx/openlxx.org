@@ -110,7 +110,7 @@ describe("the concordance from the study edition", () => {
 
     const genesis = renderToString(<App page={pages.get("/concordance/ὁ/genesis/")!} />);
     expect(genesis).toContain(`<a href="${verses[0].href}">1:1</a>`);
-    expect(genesis).toContain('<a href="/concordance/ὁ/">ὁ</a>');
+    expect(genesis).toContain('<a href="/concordance/ὁ/" lang="grc" class="crumb-parent">ὁ</a>');
 
     expect(() => lemmaBookPages([big, { ...big, lemma: "Ὁ" }])).toThrow(/two lemmas' page/);
   });

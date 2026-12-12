@@ -33,7 +33,8 @@ export class SuggestError extends Error {
   }
 }
 
-export const NOT_CONFIGURED = "AI suggestions are not configured on this server.";
+export const NOT_CONFIGURED =
+  "AI suggestions aren't configured on this server. Write the verse yourself, or ask an admin to enable them.";
 
 /** Asks the model: the system prompt and the verse's context in, its reply out. Throws SuggestError. */
 export type AskModel = (system: string, prompt: string) => Promise<string>;

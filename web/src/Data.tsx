@@ -1,5 +1,6 @@
 // The data page: /data/, the database to download, what it is for, how to
 // open it and what is in it (web/data.ts). Static: nothing hydrates.
+import type { ReactNode } from "react";
 import { LINKS } from "./Layout";
 import type { DataInfo } from "./page";
 
@@ -19,10 +20,15 @@ export const USFM: Readonly<Record<string, string>> = {
 };
 
 /** What the data is for, each with a query to paste into `sqlite3 gsb.sqlite`. */
-export const USES: { title: string; text: string; sql: string }[] = [
+export const USES: { title: string; text: ReactNode; sql: string; kind?: string }[] = [
   {
     title: "Find every use of a word",
-    text: "Every Old Testament verse with a form of λόγος, the word as printed and its English.",
+    text: (
+      <>
+        Every Old Testament verse with a form of <span lang="grc">λόγος</span>, the word as printed
+        and its English.
+      </>
+    ),
     sql: `SELECT e.ref, e.word, e.english
 FROM word_english e
 JOIN verses v USING (ref)
@@ -32,7 +38,12 @@ ORDER BY v.id;`,
   },
   {
     title: "Search the text",
-    text: "Full text over the Greek, the Greek without accents (write final sigma as σ), the lemmas and the English.",
+    text: (
+      <>
+        Full text over the Greek, the Greek without accents (write final sigma as{" "}
+        <span lang="grc">σ</span>), the lemmas and the English.
+      </>
+    ),
     sql: `SELECT v.ref, v.greek
 FROM search JOIN verses v ON v.id = search.rowid
 WHERE search MATCH 'greek_plain: αρχη'
@@ -40,7 +51,12 @@ ORDER BY v.id;`,
   },
   {
     title: "Check how a Greek word is translated",
-    text: "Which Greek words are translated “firmament”, and how each English rendering of ἀρχή is used.",
+    text: (
+      <>
+        Which Greek words are translated “firmament”, and how each English rendering of{" "}
+        <span lang="grc">ἀρχή</span> is used.
+      </>
+    ),
     sql: `SELECT ref, word, lemma, sense, english
 FROM word_english WHERE english LIKE '%firmament%';
 
@@ -60,7 +76,11 @@ WHERE v.ref = 'gen.1.1';`,
   },
   {
     title: "Look up a word in the lexicon and the concordance",
-    text: "Strong's entry for ἀρχή and our glosses, each with its reasoning.",
+    text: (
+      <>
+        Strong’s entry for <span lang="grc">ἀρχή</span> and our glosses, each with its reasoning.
+      </>
+    ),
     sql: `SELECT l.strong, l.gloss, l.definition, g.sense, g.gloss AS ours, g.why
 FROM lexicon l LEFT JOIN glosses g ON g.lemma = l.lemma
 WHERE l.lemma = 'ἀρχή';`,
@@ -76,16 +96,38 @@ SELECT * FROM progress_totals;`,
   {
     title: "Build your own reader or app",
     text: "A chapter with its Greek and English side by side, as JSON, from the command line.",
+    kind: "Shell",
     sql: `sqlite3 -json gsb.sqlite \\
   "SELECT verse, greek, literal FROM verse_text
    WHERE book = 'gen' AND chapter = 1" > genesis-1.json`,
   },
 ];
 
-const Code = ({ children }: { children: string }) => (
-  <pre>
-    <code>{children}</code>
-  </pre>
+const Code = ({
+  children,
+  label = "SQL",
+  copyLabel,
+}: {
+  children: string;
+  label?: string;
+  copyLabel: string;
+}) => (
+  <div className="code-block">
+    <div className="code-head">
+      <span className="code-label">{label}</span>
+      <button
+        type="button"
+        className="text-button copy-code"
+        data-copy={children}
+        aria-label={`Copy ${copyLabel}`}
+      >
+        Copy
+      </button>
+    </div>
+    <pre>
+      <code>{children}</code>
+    </pre>
+  </div>
 );
 
 export function DataPage({ data }: { data: DataInfo }) {
@@ -170,7 +212,7 @@ export function DataPage({ data }: { data: DataInfo }) {
         transcribing Swete's Septuagint from the page scans.
       </p>
 
-      <h2>What it is for</h2>
+      <h2>Example queries</h2>
       <p>
         There is no other public-domain Septuagint with its words tagged. Use it to study the Greek
         Old Testament and its use in the New, to check our translation word by word, or to build
@@ -181,16 +223,20 @@ export function DataPage({ data }: { data: DataInfo }) {
         <section key={u.title}>
           <h3>{u.title}</h3>
           <p>{u.text}</p>
-          <Code>{u.sql}</Code>
+          <Code label={u.kind ?? "SQL"} copyLabel={u.title.toLowerCase()}>
+            {u.sql}
+          </Code>
         </section>
       ))}
 
-      <h2>How to open it</h2>
+      <h2>Opening the database</h2>
       <ul>
         <li>
           The <code>sqlite3</code> command-line program, which comes with macOS and most Linux
-          systems. Open the file, then list the tables and show one table's columns:
-          <Code>{"sqlite3 gsb.sqlite\n.tables\n.schema words"}</Code>
+          systems. Open the file, then list the tables and show one table’s columns:
+          <Code label="Shell" copyLabel="sqlite3 open commands">
+            {"sqlite3 gsb.sqlite\n.tables\n.schema words"}
+          </Code>
         </li>
         <li>
           <a href="https://sqlitebrowser.org/">DB Browser for SQLite</a>, to browse and query it in
@@ -200,10 +246,10 @@ export function DataPage({ data }: { data: DataInfo }) {
           <a href="https://datasette.io/">Datasette</a>, which serves it as a website with search
           and JSON: <code>datasette gsb.sqlite</code>.
         </li>
-        <li>Any programming language's SQLite library.</li>
+        <li>Any programming language’s SQLite library.</li>
       </ul>
 
-      <h2 id="tables">What is in it</h2>
+      <h2 id="tables">Tables and views</h2>
       <p>
         Verses are addressed as <code>gen.1.1</code>, words as a verse and a number from 1. Empty
         values are NULL; flags and lists are JSON arrays. Query the views for values the tables
