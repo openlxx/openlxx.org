@@ -20,7 +20,7 @@ import {
   type Variant,
 } from "./page";
 import { Options } from "./Options";
-import { compare, firstHand, manuscriptOf, SWETE, witnessesOf } from "./compare";
+import { compare, firstHand, manuscriptOf, SWETE, witnessesOf, type Source } from "./compare";
 import { FootnoteList, FootnoteText, MarkedWords, shownNotes } from "./Footnotes";
 import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
 
@@ -572,70 +572,121 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
   );
 }
 
+/** The other editions in the compare view (#217), each its own group of witnesses. */
+const COMPARED: readonly {
+  source: Source;
+  name: string;
+  field: "brookeMcLean" | "holmesParsons";
+  about: string;
+  uncovered: string;
+}[] = [
+  {
+    source: "brooke-mclean",
+    name: "Brooke–McLean",
+    field: "brookeMcLean",
+    about:
+      "It prints B, as Swete does. A manuscript listed on its page and not cited reads as printed, small spelling differences aside; any other has its noted places only.",
+    uncovered: "Brooke–McLean's public-domain volumes don't cover this book.",
+  },
+  {
+    source: "holmes-parsons",
+    name: "Holmes–Parsons",
+    field: "holmesParsons",
+    about:
+      "Its notes compare the Sixtine edition, not Swete's text, so each manuscript has its noted places only.",
+    uncovered: "Holmes–Parsons doesn't cover this book.",
+  },
+];
+
+const EDITOR: Record<Source, string> = {
+  swete: "Swete",
+  "brooke-mclean": "Brooke–McLean",
+  "holmes-parsons": "Holmes–Parsons",
+};
+
 /**
- * The compare view (#217): pick two or more of a verse's witnesses and see
- * their words side by side, place by place, each difference from the first
- * column named. Where Swete's notes don't cover a witness the cell says so.
+ * The compare view (#217): pick two or more of a verse's witnesses, from
+ * Swete's notes, Brooke–McLean and Holmes–Parsons, each edition kept apart,
+ * and see their words side by side, place by place, each difference from the
+ * first column named. Where an edition's notes don't cover a witness the cell
+ * says so.
  */
 export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
   const c = verse.coverage!;
   const witnesses = witnessesOf(verse);
-  const full = new Map(witnesses.map((w) => [w.ms, w.full]));
-  const order = [SWETE, ...witnesses.map((w) => w.ms)];
-  // At first: Swete and each manuscript whose first hand reads otherwise here.
-  const differing = witnesses
-    .map((w) => w.ms)
-    .filter((ms) =>
-      (verse.variants ?? []).some((v) =>
-        v.readings.some(([t, ws]) => t !== "=" && ws.some((s) => firstHand(s, ms)))
-      )
-    );
+  const byId = new Map(witnesses.map((w) => [w.id, w]));
+  const order = [SWETE, ...witnesses.map((w) => w.id)];
+  const swete = witnesses.filter((w) => w.source === "swete").map((w) => w.ms);
+  // At first: Swete and each manuscript whose first hand reads otherwise in his notes.
+  const differing = swete.filter((ms) =>
+    (verse.variants ?? []).some((v) =>
+      v.readings.some(([t, ws]) => t !== "=" && ws.some((s) => firstHand(s, ms)))
+    )
+  );
   const [picked, setPicked] = useState<readonly string[]>(() => [
     SWETE,
-    ...(differing.length
-      ? differing
-      : witnesses
-          .map((w) => w.ms)
-          .filter((ms) => ms !== c.text)
-          .slice(0, 1)),
+    ...(differing.length ? differing : swete.filter((ms) => ms !== c.text).slice(0, 1)),
   ]);
   const shown = order.filter((id) => picked.includes(id));
   const places = shown.length > 1 ? compare(verse, shown) : [];
-  const name = (id: string) => (id === SWETE ? "Swete's text" : id);
+  const name = (id: string) => (id === SWETE ? "Swete's text" : byId.get(id)!.ms);
+  const edition = (id: string) => (id === SWETE ? null : EDITOR[byId.get(id)!.source]);
   const toggle = (id: string) =>
     setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+  const box = (id: string) => (
+    <label key={id}>
+      <input type="checkbox" checked={picked.includes(id)} onChange={() => toggle(id)} />
+      {name(id)}
+      {id === c.text && " (Swete prints it)"}
+      {id !== SWETE && !byId.get(id)!.full && " (noted places only)"}
+    </label>
+  );
   const n = c.unplaced ?? 0;
+  const missing = COMPARED.flatMap((e) => {
+    const notes = verse[e.field];
+    if (notes === undefined) return [e.uncovered];
+    if (notes === null) return [`${e.name} isn't gathered for this book yet.`];
+    return witnesses.some((w) => w.source === e.source) ? [] : [`${e.name} notes no variant here.`];
+  });
   return (
     <div className="compare">
       <fieldset>
-        <legend className="visually-hidden">Witnesses to compare</legend>
-        {order.map((id) => (
-          <label key={id}>
-            <input type="checkbox" checked={picked.includes(id)} onChange={() => toggle(id)} />
-            {name(id)}
-            {id === c.text && " (Swete prints it)"}
-            {id !== SWETE && !full.get(id) && " (noted places only)"}
-          </label>
-        ))}
+        <legend>Swete</legend>
+        {[SWETE, ...swete].map(box)}
       </fieldset>
+      {COMPARED.map((e) => {
+        const ids = witnesses.filter((w) => w.source === e.source).map((w) => w.id);
+        return (
+          ids.length > 0 && (
+            <fieldset key={e.source}>
+              <legend>{e.name}</legend>
+              <p>{e.about}</p>
+              {ids.map(box)}
+            </fieldset>
+          )
+        );
+      })}
       {shown.length < 2 ? (
         <p>Pick two or more to compare.</p>
       ) : (
         <>
           <p>
-            Differences are named against {name(shown[0])}. Swete prints the readings unaccented.
-            Correctors&apos; readings are listed above, not here.
+            Differences are named against {name(shown[0])}
+            {edition(shown[0]) && ` (${edition(shown[0])})`}. The editions print the readings
+            unaccented. Correctors&apos; readings are listed above, not here.
           </p>
           <div className="table-scroll">
             <table>
               <caption className="visually-hidden">
-                Verse {verse.verse} in {listed(shown.map(name))}
+                Verse {verse.verse} in{" "}
+                {listed(shown.map((id) => name(id) + (edition(id) ? ` (${edition(id)})` : "")))}
               </caption>
               <thead>
                 <tr>
                   {shown.map((id) => (
                     <th key={id} scope="col">
                       {name(id)}
+                      {edition(id) && <span className="edition">{edition(id)}</span>}
                     </th>
                   ))}
                 </tr>
@@ -646,7 +697,7 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
                     {p.cells.map((cell, i) => (
                       <td key={shown[i]} className={cell.kind ? "differs" : undefined}>
                         {cell.words === null ? (
-                          <span className="unknown">Not in Swete&apos;s notes</span>
+                          <span className="unknown">{`Not in ${edition(shown[i])}'s notes`}</span>
                         ) : cell.words.length ? (
                           <span lang="grc">{cell.words.join(" ")}</span>
                         ) : (
@@ -654,7 +705,7 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
                         )}
                         {cell.kind && <span className="kind">{cell.kind}</span>}
                         {cell.abbreviated && (
-                          <span className="kind">abbreviated by Swete, not completed</span>
+                          <span className="kind">{`abbreviated by ${edition(shown[i])}, not completed`}</span>
                         )}
                       </td>
                     ))}
@@ -672,10 +723,12 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
             : `${n} of Swete's notes on this verse aren't matched to its words, so they aren't in this comparison.`}
         </p>
       )}
-      <p>
-        {c.lacking.length > 0 && <>Not on this page: {listed(c.lacking)}. </>}
-        Brooke–McLean and Holmes–Parsons aren&apos;t gathered yet.
-      </p>
+      {(c.lacking.length > 0 || missing.length > 0) && (
+        <p>
+          {c.lacking.length > 0 && <>Not on Swete&apos;s page: {listed(c.lacking)}. </>}
+          {missing.join(" ")}
+        </p>
+      )}
     </div>
   );
 }

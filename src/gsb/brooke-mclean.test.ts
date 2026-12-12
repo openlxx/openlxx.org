@@ -8,6 +8,7 @@ import {
   parseBmLeaf,
   readBmLeaves,
   splitSigla,
+  wholeWitnesses,
 } from "./brooke-mclean.js";
 import { readText } from "./core.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
@@ -18,6 +19,14 @@ describe("Brooke–McLean's apparatus (#219)", () => {
   it("expands the leaf's witnesses and a note's sigla", () => {
     expect(W).toEqual([..."AMNabcdefghijkmnopqrstuvwxy", "a₂", "b₂", "e₂"]);
     expect(expandWitnesses("AMN(Δ₁₀)a-xa₂b₂e₂").slice(0, 4)).toEqual(["A", "M", "N", "Δ₁₀"]);
+    // extant on the whole page: those in parentheses left out (#217)
+    expect(wholeWitnesses("A(M)Na-i(m)n-qst(v)w-c₂e₂")).toEqual([
+      ..."ANabcdefghinopqstwxyz",
+      "a₂",
+      "b₂",
+      "c₂",
+      "e₂",
+    ]);
     expect(splitSigla("MNdefh-kmpr-vyb₂", W)).toEqual(
       "M N d e f h i j k m p r s t u v y b₂".split(" ")
     );

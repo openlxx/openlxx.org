@@ -283,7 +283,81 @@ describe("the study edition from the database", () => {
     const html = renderToString(<CompareWitnesses verse={v1} />);
     expect(html).toContain("Swete&#x27;s text");
     expect(html).toContain('<td class="differs"><span lang="grc">Βηθλεεμ</span>');
-    expect(html).toContain("Holmes–Parsons aren&#x27;t gathered yet.");
+    expect(html).not.toContain("gathered yet");
+  });
+
+  it("compares Brooke–McLean's and Holmes–Parsons's manuscripts too, each kept to its edition (#217)", async () => {
+    const { chapters } = await readReading(DB);
+    const [ruth1] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Ruth 1")
+    );
+    const v1 = ruth1.items[0] as StudyVerse;
+    // The manuscripts Brooke–McLean's page prints above its notes (AMNa-km-ya₂b₂e₂).
+    expect(v1.brookeMcLeanExtant).toEqual([..."AMNabcdefghijkmnopqrstuvwxy", "a₂", "b₂", "e₂"]);
+    const ws = witnessesOf(v1);
+    expect(ws).toContainEqual({ id: "B", source: "swete", ms: "B", full: true });
+    expect(ws).toContainEqual({ id: "bm:A", source: "brooke-mclean", ms: "A", full: true });
+    // Cited, not on the page's list: its noted places only.
+    expect(ws).toContainEqual({ id: "bm:131", source: "brooke-mclean", ms: "131", full: false });
+    expect(ws).toContainEqual({ id: "hp:16", source: "holmes-parsons", ms: "16", full: false });
+    const show = (picked: string[]) =>
+      compare(v1, picked).map((p) =>
+        p.cells.map((c) => `${c.words?.join(" ") ?? "?"}${c.kind ? ` [${c.kind}]` : ""}`)
+      );
+    // At Βαιθλέεμ: c reads βιθλεεμ; d, not named, is among `rell`; A from
+    // Swete's notes and A from Brooke–McLean's stay two columns.
+    expect(show([SWETE, "A", "bm:A", "bm:c", "bm:d"])).toContainEqual([
+      "Βαιθλέεμ",
+      "Βηθλεεμ [substitution]",
+      "βηθλεεμ [substitution]",
+      "βιθλεεμ [substitution]",
+      "βηθλεεμ [substitution]",
+    ]);
+    // Holmes–Parsons notes against the Sixtine: where it says nothing, unknown.
+    const hp = show([SWETE, "hp:16"]);
+    expect(hp).toContainEqual(["ἐν τῷ κρίνειν", "εν ταις ημεραις του κρινειν [substitution]"]);
+    expect(hp.at(-1)![1]).toBe("?");
+    const html = renderToString(<CompareWitnesses verse={v1} />);
+    expect(html).toContain("<legend>Brooke–McLean</legend>");
+    expect(html).toContain("<legend>Holmes–Parsons</legend>");
+    expect(html).not.toContain("gathered yet");
+    // Where an edition isn't gathered, or doesn't reach the book, it says so.
+    const none = renderToString(
+      <CompareWitnesses verse={{ ...v1, brookeMcLean: null, holmesParsons: undefined }} />
+    );
+    expect(none).toContain("Brooke–McLean isn&#x27;t gathered for this book yet.");
+    expect(none).toContain("Holmes–Parsons doesn&#x27;t cover this book.");
+  });
+
+  it("reads Brooke–McLean's hands, rell and omn for the compare view (#217)", () => {
+    const words = ["καὶ", "εἶπεν", "αὐτῷ"].map((word, i) => ({ n: i + 1, word }));
+    const verse = {
+      verse: "1",
+      words,
+      coverage: { text: "B", collated: ["A"], lacking: [] },
+      brookeMcLean: [
+        {
+          from: 1,
+          to: 1,
+          readings: [
+            ["om", ["c₂*", "b"]],
+            ["δε", ["rell"]],
+          ],
+        },
+        { from: 3, to: 3, readings: [["αυτοις", ["c₂ᵃ", "omn"]]] },
+      ],
+      brookeMcLeanExtant: ["A", "b", "o", "c₂"],
+      holmesParsons: [{ from: 2, to: 2, readings: [["ειπαν", ["19", "Cat. Nic."]]] }],
+    } as unknown as StudyVerse;
+    const cells = compare(verse, [SWETE, "bm:c₂", "bm:o", "hp:19", "hp:Cat. Nic."]).map((p) =>
+      p.cells.map((c) => c.words?.join(" ") ?? "?")
+    );
+    expect(cells).toEqual([
+      ["καὶ", "", "δε", "?", "?"],
+      ["εἶπεν", "εἶπεν", "εἶπεν", "ειπαν", "ειπαν"],
+      ["αὐτῷ", "αυτοις", "αυτοις", "?", "?"],
+    ]);
   });
 
   it("never shows a witness's silence as agreement (#217)", () => {
@@ -300,10 +374,10 @@ describe("the study edition from the database", () => {
       coverage: { text: "B", collated: ["ℵ", "Q"], lacking: ["A"], unplaced: 2 },
     } as unknown as StudyVerse;
     expect(witnessesOf(verse)).toEqual([
-      { ms: "B", full: true },
-      { ms: "ℵ", full: true },
-      { ms: "Q", full: true },
-      { ms: "C", full: false },
+      { id: "B", source: "swete", ms: "B", full: true },
+      { id: "ℵ", source: "swete", ms: "ℵ", full: true },
+      { id: "Q", source: "swete", ms: "Q", full: true },
+      { id: "C", source: "swete", ms: "C", full: false },
     ]);
     const places = compare(verse, [SWETE, "ℵ", "Q", "C"]);
     expect(places.map((p) => [p.from, p.to])).toEqual([
@@ -323,7 +397,7 @@ describe("the study edition from the database", () => {
     expect(html).toContain("Not in Swete&#x27;s notes");
     expect(html).toContain("C<!-- --> (noted places only)");
     expect(html).toContain("2 of Swete&#x27;s notes on this verse aren&#x27;t matched");
-    expect(html).toContain("Not on this page: <!-- -->A");
+    expect(html).toContain("Not on Swete&#x27;s page: <!-- -->A");
     expect(kindOf(["a", "b"], ["a", "c", "b"])).toBe("addition");
     expect(kindOf(["a", "b"], ["a", "c"])).toBe("substitution");
   });

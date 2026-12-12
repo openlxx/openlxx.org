@@ -190,6 +190,12 @@ export interface StudyVerse {
    * edition does not cover it.
    */
   brookeMcLean?: Variant[] | null;
+  /**
+   * The manuscripts Brooke–McLean prints above its notes on this verse's
+   * pages, extant on the whole of each (#217): one it doesn't cite reads as
+   * printed. Absent where none of its notes falls on the verse.
+   */
+  brookeMcLeanExtant?: string[];
   /** Holmes–Parsons's Greek manuscripts and Fathers on this verse (#220), the same way. */
   holmesParsons?: Variant[] | null;
 }

@@ -1,10 +1,11 @@
 // The compare view (#217): a verse's witnesses side by side. Each witness's
-// words are our text with its readings from Swete's notes applied, place by
-// place, and each place is marked against the first witness picked. A witness
-// Swete doesn't collate on the page has only the places his notes give;
-// elsewhere it is "not noted", never our text, so silence never reads as
-// agreement.
-import type { StudyVerse } from "./page";
+// words are our text with its readings from its edition's notes applied,
+// place by place, and each place is marked against the first witness picked.
+// The editions stay apart: A in Swete's notes and A in Brooke–McLean's are two
+// witnesses, never merged. A witness its edition doesn't collate in full on
+// the page has only the places its notes give; elsewhere it is "not noted",
+// never our text, so silence never reads as agreement.
+import type { StudyVerse, Variant } from "./page";
 
 /** Swete's printed text, the first column by default. */
 export const SWETE = "Swete";
@@ -45,21 +46,90 @@ export const firstHand = (siglum: string, ms: string) =>
   manuscriptOf(siglum) === ms &&
   siglum.slice(head(siglum).length).replace(/ᵛⁱᵈ|ˢⁱˡ|[\s*?()⁽⁾]/gu, "") === "";
 
+/** The editions a witness's readings come from, kept apart. */
+export type Source = "swete" | "brooke-mclean" | "holmes-parsons";
+
+/** A witness in the compare view: ID is MS for Swete's notes, else prefixed by its edition. */
+export interface Witness {
+  id: string;
+  source: Source;
+  ms: string;
+  /** Whether its edition's notes cover the whole verse for it, so a place it doesn't cite reads as printed. */
+  full: boolean;
+}
+
+const PREFIX: Record<Source, string> = {
+  swete: "",
+  "brooke-mclean": "bm:",
+  "holmes-parsons": "hp:",
+};
+
+/** Brooke–McLean's `rell` (the rest of the page's manuscripts) and `omn` (all). */
+const BM_ALL = new Set(["rell", "omn"]);
+
+/** A Brooke–McLean siglum's manuscript (`bmManuscript` in src/gsb/brooke-mclean.ts): `c₂*` c₂, `N*` N. */
+const bmManuscript = (w: string) => /^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Z]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w;
+
+/** A siglum's manuscript in SOURCE's notation; null for `rell` and `omn`. */
+function manuscriptIn(source: Source, siglum: string): string | null {
+  if (source === "swete") return manuscriptOf(siglum);
+  if (source === "holmes-parsons") return siglum;
+  return BM_ALL.has(siglum) ? null : bmManuscript(siglum);
+}
+
+/** A verse's notes from SOURCE. */
+const notesOf = (verse: StudyVerse, source: Source): readonly Variant[] =>
+  (source === "swete"
+    ? verse.variants
+    : source === "brooke-mclean"
+      ? verse.brookeMcLean
+      : verse.holmesParsons) ?? [];
+
 /**
- * How a verse's manuscripts stand in the compare view: `full` where Swete's
- * notes cover the whole verse for it (the text he prints, and those his
- * margin says he collates: he notes only differences), `noted` where only
- * the places his notes cite are known.
+ * Whether witness W's first hand reads a reading with sigla WS, in NOTE:
+ * its own siglum, or for Brooke–McLean `omn`, and `rell` where the note
+ * doesn't name it, if it is extant on the page.
  */
-export function witnessesOf(verse: StudyVerse): { ms: string; full: boolean }[] {
-  const c = verse.coverage;
-  if (!c) return [];
-  const cited = (verse.variants ?? []).flatMap((v) =>
-    v.readings.flatMap(([, ws]) => ws.map(manuscriptOf))
+function reads(verse: StudyVerse, w: Witness, ws: readonly string[], note: Variant) {
+  if (w.source === "swete") return ws.some((s) => firstHand(s, w.ms));
+  if (w.source === "holmes-parsons") return ws.includes(w.ms);
+  if (ws.some((s) => bmManuscript(s) === w.ms && /^[*?]*$/u.test(s.slice(w.ms.length))))
+    return true;
+  if (!(verse.brookeMcLeanExtant ?? []).includes(w.ms)) return false;
+  const named = note.readings.some(([, all]) =>
+    all.some((s) => !BM_ALL.has(s) && bmManuscript(s) === w.ms)
   );
-  return [...new Set([c.text, ...(c.collated ?? []), ...cited])]
-    .filter((ms) => !c.lacking.includes(ms))
-    .map((ms) => ({ ms, full: ms === c.text || (c.collated ?? []).includes(ms) }));
+  return ws.includes("omn") || (ws.includes("rell") && !named);
+}
+
+/**
+ * A verse's witnesses in the compare view, edition by edition. Swete's: the
+ * text he prints and those his margin says he collates are `full` (he notes
+ * only differences), any other his notes cite has its noted places only.
+ * Brooke–McLean's: those printed above its notes on the page are `full`
+ * (it prints B, as Swete does), any other cited has its noted places only.
+ * Holmes–Parsons's: noted places only, since it notes against the Sixtine.
+ */
+export function witnessesOf(verse: StudyVerse): Witness[] {
+  const of = (source: Source, mss: readonly string[], full: (ms: string) => boolean) =>
+    [...new Set(mss)].map((ms) => ({ id: PREFIX[source] + ms, source, ms, full: full(ms) }));
+  const cited = (source: Source) =>
+    notesOf(verse, source).flatMap((v) =>
+      v.readings.flatMap(([, ws]) => ws.flatMap((s) => manuscriptIn(source, s) ?? []))
+    );
+  const c = verse.coverage;
+  const extant = verse.brookeMcLeanExtant ?? [];
+  return [
+    ...(c
+      ? of(
+          "swete",
+          [c.text, ...(c.collated ?? []), ...cited("swete")],
+          (ms) => ms === c.text || (c.collated ?? []).includes(ms)
+        ).filter((w) => !c.lacking.includes(w.ms))
+      : []),
+    ...of("brooke-mclean", [...extant, ...cited("brooke-mclean")], (ms) => extant.includes(ms)),
+    ...of("holmes-parsons", cited("holmes-parsons"), () => false),
+  ];
 }
 
 /** A reading's words: printed `|` (a manuscript's line end) left out. */
@@ -114,21 +184,26 @@ export function kindOf(ref: readonly string[], w: readonly string[]): Kind | nul
 }
 
 /**
- * A verse's places for the witnesses PICKED (SWETE, or a manuscript): our
+ * A verse's places for the witnesses PICKED (SWETE, or a witness's id): our
  * words cut where any picked witness's readings start and end (notes that
  * overlap are one place), each witness's words there, and how they differ
  * from the first picked witness's.
  */
 export function compare(verse: StudyVerse, picked: readonly string[]): Place[] {
-  const full = new Map(witnessesOf(verse).map((w) => [w.ms, w.full]));
+  const byId = new Map(witnessesOf(verse).map((w) => [w.id, w]));
   const ours = new Map(verse.words.map((w) => [w.n, w.word]));
   const last = verse.words.at(-1)?.n ?? 0;
-  // Each picked manuscript's first-hand readings, in note order.
-  const notes = (verse.variants ?? []).flatMap((v) =>
-    v.readings.flatMap(([t, ws, resolved]) =>
-      picked
-        .filter((ms) => ms !== SWETE && ws.some((s) => firstHand(s, ms)))
-        .map((ms) => ({ ms, from: v.from, to: Math.min(v.to, last), t, resolved }))
+  // Each picked witness's first-hand readings, edition by edition, in note order.
+  const notes = (["swete", "brooke-mclean", "holmes-parsons"] as const).flatMap((source) =>
+    notesOf(verse, source).flatMap((v) =>
+      v.readings.flatMap(([t, ws, resolved]) =>
+        picked
+          .filter((id) => {
+            const w = byId.get(id);
+            return w?.source === source && reads(verse, w, ws, v);
+          })
+          .map((ms) => ({ ms, from: v.from, to: Math.min(v.to, last), t, resolved }))
+      )
     )
   );
   // Places: the notes' spans, overlapping ones merged, and the stretches between.
@@ -151,7 +226,7 @@ export function compare(verse: StudyVerse, picked: readonly string[]): Place[] {
       const base = Array.from({ length: to - from + 1 }, (_, i) => ours.get(from + i) ?? "");
       if (ms === SWETE) return { words: base, abbreviated: false };
       const here = notes.filter((n) => n.ms === ms && n.from >= from && n.to <= to);
-      if (!here.length) return { words: full.get(ms) ? base : null, abbreviated: false };
+      if (!here.length) return { words: byId.get(ms)?.full ? base : null, abbreviated: false };
       // Each of our words with what the witness reads before, for and after it.
       // ponytail: overlapping readings of one witness apply in note order, the later winning.
       const slots = base.map((w) => ({ pre: [] as string[], word: [w], post: [] as string[] }));
