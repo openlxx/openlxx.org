@@ -850,6 +850,13 @@
       gloss: ["exult", "exulted", "exults", "exulting"]
       why: "(LXX, supplied.) To carry oneself proudly, prance, exult; only middle/passive (Numbers 23:24 ὡς λέων γαυριωθήσεται, \"as lion he/she/it will exult\"), so rendered active."
 
+- lemma: "γαυρόω"
+  senses:
+    - sense: exult
+      voice: active
+      gloss: ["exult", "exulted", "exults", "exulting"]
+      why: "(LXX, supplied.) In the passive, to be proud, to pride oneself (γαῦρος \"proud\"): οἱ κρατοῦντες πλήθους καὶ γεγαυρωμένοι ἐπὶ ὄχλοις ἐθνῶν (Wisdom 6:2). Rendered active \"exult\", as γαυριόω, its near twin."
+
 - lemma: "Γαφέρ"
   senses:
     - sense: name
@@ -1246,6 +1253,20 @@
       gloss: ["reckon by genealogy", "reckoned by genealogy", "reckons by genealogy", "reckoning by genealogy"]
       why: "(LXX, supplied.) To trace descent, enter in a genealogy; passive, to be so entered: καὶ οὐκ ἐγενεαλογήθη εἰς πρωτοτοκεῖα (1 Chronicles 5:1); Hebrews 7:6 ὁ δὲ μὴ γενεαλογούμενος. \"Reckon by genealogy\" says what the verb does without a word another lemma has."
 
+- lemma: "γενεσιάρχης"
+  senses:
+    - sense: originator
+      person: true
+      gloss: ["originator"]
+      why: "(LXX, supplied.) The author of a thing's coming to be (γένεσις + ἄρχω \"begin\"): ὁ γὰρ τοῦ κάλλους γενεσιάρχης ἔκτισεν αὐτά (Wisdom 13:3). \"Originator\" keeps it apart from κτίστης \"creator\" and γενεσιουργός \"origin-maker\"."
+
+- lemma: "γενεσιουργός"
+  senses:
+    - sense: origin-maker
+      person: true
+      gloss: ["origin-maker"]
+      why: "(LXX, supplied.) The one who works a thing's coming to be (γένεσις + ἔργον): ἀναλόγως ὁ γενεσιουργὸς αὐτῶν θεωρεῖται (Wisdom 13:5). \"Origin-maker\" renders both parts and keeps it apart from γενεσιάρχης \"originator\" two verses before."
+
 - lemma: "γένεσις"
   senses:
     - sense: genesis
@@ -1401,6 +1422,12 @@
       gloss: ["taste", "tasted", "tastes", "tasting"]
       why: "To taste, take food, with the genitive of what is tasted (2 Kingdoms 3:35, David's oath οὐ μὴ γεύσωμαι ἄρτου; Matthew 27:34; Hebrews 2:9). The middle whose active γεύω is \"feed\"; shares \"taste\" with the noun γεῦμα."
 
+- lemma: "γεῦσις"
+  senses:
+    - sense: tasting
+      gloss: ["tasting", "tastings"]
+      why: "(LXX, supplied.) The sense or act of tasting, and so a flavor (γεύομαι \"taste\"): ξένην γεῦσιν (Wisdom 16:2), ξένης μετάσχωσι γεύσεως (16:3), πρὸς πᾶσαν ἁρμόνιον γεῦσιν (16:20). \"Tasting\" because γεύομαι and γεῦμα have \"taste\"."
+
 - lemma: "γεύω"
   senses:
     - sense: feed
@@ -1418,6 +1445,12 @@
     - sense: bridge
       gloss: ["bridge", "bridges"]
       why: "(LXX, supplied.) A bridge or causeway (a dam over water): καὶ ἔθηκα γέφυραν, καὶ ἠρήμωσα ὕδατα (Isaiah 37:25), the boast of the king of Assyria."
+
+- lemma: "γεώδης"
+  senses:
+    - sense: earthy
+      gloss: ["earthy"]
+      why: "(LXX, supplied.) Of the nature of earth (γῆ + -ώδης): τὸ γεῶδες σκῆνος (Wisdom 9:15), the body."
 
 - lemma: "γεωμετρία"
   senses:
@@ -1794,7 +1827,7 @@
 - lemma: "γνῶσις"
   senses:
     - sense: knowledge
-      gloss: ["knowledge"]
+      gloss: ["knowledge", "knowledges"]
       why: "Knowledge, the noun of γινώσκω \"know\": θεὸς γνώσεως Κύριος, \"God of knowledge [is the] Lord\" (1 Kingdoms 2:3); Luke 1:77; Romans 11:33; 1 Corinthians 8:1. (LXX form supplied.)"
 
 - lemma: "γνωστέος"

@@ -202,6 +202,15 @@
       plural: "brushwood"
       gloss: ["brushwood"]
       why: "Wood, timber, material for fire: καὶ τότε γνώσονται ποῦ ἔστιν αὐτῶν ἡ ὕλη (Job 19:29), where wrath comes like fire; James 3:5 ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει. \"Brushwood\" keeps the fuel of the image in both places; ξύλον has \"wood\". For the owner."
+    - sense: matter
+      gloss: ["matter"]
+      why: "(LXX sense.) The stuff a thing is made of: κτίσασα τὸν κόσμον ἐξ ἀμόρφου ὕλης (Wisdom 11:17), the world made out of formless matter. \"Matter\": no wood or fuel there. Chosen by word override."
+
+- lemma: "ὑλοτόμος"
+  senses:
+    - sense: woodcutting
+      gloss: ["woodcutting"]
+      why: "(LXX, supplied.) Cutting wood (ὕλη + τέμνω): εἰ δὲ καί τις ὑλοτόμος τέκτων (Wisdom 13:11). \"Woodcutting\" renders both parts."
 
 - lemma: "ὑλώδης"
   senses:
@@ -500,6 +509,12 @@
       gloss: ["lie above", "lay above", "lain above", "lies above", "lying above"]
       why: "(LXX, supplied.) To lie above, and so to surpass (ὑπέρ + κεῖμαι \"lie\"): σὺ δὲ ὑπέρκεισαι καὶ ὑπερῆρας πάσας (Proverbs 31:29). The literal \"lie above\" keeps κεῖμαι's English."
 
+- lemma: "ὑπέρμαχος"
+  senses:
+    - sense: defending
+      gloss: ["defending"]
+      why: "(LXX, supplied.) Fighting for another, championing (ὑπέρ + μάχομαι): τήν τε ὑπέρμαχόν σου χεῖρα ᾔνεσαν (Wisdom 10:20). \"Defending\": the hand that fought for them."
+
 - lemma: "ὑπερμεγέθης"
   senses:
     - sense: huge
@@ -652,12 +667,26 @@
       gloss: ["servantry"]
       why: "(LXX, supplied.) Service, and so the body of servants who give it: καὶ ὑπηρεσία πολλὴ σφόδρα (Job 1:3). Servantry, the collective noun, keeps it apart from λατρεία \"service\", θεραπεία \"retinue\" and οἰκεσία \"household\"."
 
+- lemma: "ὑπηρετέω"
+  senses:
+    - sense: do-service
+      dative: "to"
+      verb: ["do service", "did service", "done service"]
+      gloss: ["do service", "did service", "does service", "doing service", "done service"]
+      why: "To serve as an attendant (ὑπηρέτης \"underling\"), with the dative: ὑπηρετοῦσα ταῖς ἰδίαις ἐπιταγαῖς (Wisdom 19:6); Acts 13:36; 20:34. \"Do service\" because λατρεύω has \"serve\" and λειτουργέω \"minister\"."
+
 - lemma: "ὑπηρέτης"
   senses:
     - sense: underling
       person: true
       gloss: ["underling", "underlings"]
       why: "(LXX form supplied.) An under-rower, and so a subordinate, servant, attendant, officer: δεκτὸς βασιλεῖ ὑπηρέτης νοήμων (Proverbs 14:35); Matthew 5:25; John 18:3; Acts 13:5. \"Underling\" (one under another) because θεράπων has \"attendant\", ὑπουργός \"assistant\", διάκονος \"aide\" and δοῦλος, οἰκέτης the words for slave and servant. Put to the owner and confirmed (2026-12-07, #86, O55): \"underling\" can sound disparaging."
+
+- lemma: "ὑπισχνέομαι"
+  senses:
+    - sense: pledge
+      gloss: ["pledge", "pledged", "pledges", "pledging"]
+      why: "(LXX, supplied.) To undertake, promise (ὑπό + ἔχω \"hold\"): οἱ γὰρ ὑπισχνούμενοι δείματα καὶ ταραχὰς ἀπελαύνειν (Wisdom 17:8), those who pledge to drive out frights. \"Pledge\" because ἐπαγγέλλομαι has \"promise\" and ὁμολογέω \"profess\"; the noun ἀρραβών shares the word, and the two do not meet in one verse."
 
 - lemma: "ὕπνος"
   senses:
@@ -878,6 +907,9 @@
     - sense: wait
       gloss: ["wait", "waited", "waits", "waiting"]
       why: "To stay behind, wait, and so to hold out (Numbers 22:19 ὑπομείνατε αὐτοῦ καὶ ὑμεῖς τὴν νύκτα ταύτην; Luke 2:43 ὑπέμεινεν Ἰησοῦς). \"Wait\" for staying, kept apart from καταμένω \"remain\"; the New Testament's endure (Matthew 10:22) will be its own sense. (LXX form supplied.)"
+    - sense: brave
+      gloss: ["brave", "braved", "braves", "braving"]
+      why: "To stay under a thing and not give way, to bear up against it, and so to dare: χιὼν δὲ καὶ κρύσταλλος ὑπέμεινε πῦρ (Wisdom 16:22), snow that did not melt in fire; οὔτε ἄστρων ἔκλαμπροι φλόγες καταυγάζειν ὑπέμενον (17:5). \"Brave\" because ὑποφέρω has \"endure\", καρτερέω \"hold out\" and παραμένω \"abide\"."
 
 - lemma: "ὑπομιμνῄσκω"
   senses:
@@ -904,6 +936,12 @@
       person: true
       gloss: ["recorder", "recorders"]
       why: "(LXX, supplied.) A writer of records, the royal recorder (ὑπόμνημα \"memorandum\" + γράφω): τὸν Ἰουὰχ υἱὸν Ἰωὰχ τὸν ὑπομνηματογράφον αὐτοῦ (2 Chronicles 34:8). Traditional English recorder for this office; 4 Kingdoms 18:18 has ὁ ἀναμιμνήσκων for it."
+
+- lemma: "ὑπόμνησις"
+  senses:
+    - sense: reminder
+      gloss: ["reminder", "reminders"]
+      why: "A putting in mind (ὑπομιμνῄσκω \"remind\"): εἰς γὰρ ὑπόμνησιν τῶν λογίων σου (Wisdom 16:11); 2 Timothy 1:5; 2 Peter 1:13. \"Reminder\" is used by no other lemma."
 
 - lemma: "ὑπομονή"
   senses:
@@ -1020,6 +1058,12 @@
       verb: ["spread under", "spread under", "spread under"]
       gloss: ["spread under", "spreads under", "spreading under"]
       why: "(LXX, supplied.) To spread beneath (ὑπό + στρώννυμι): σάκκον καὶ σποδὸν ὑποστρώσῃ (Isaiah 58:5), as a bed of mourning. Kept apart from ἐκπετάννυμι \"spread out\"; compare ὑποστρωννύω in Luke 19:36."
+
+- lemma: "ὑπόσχεσις"
+  senses:
+    - sense: promise
+      gloss: ["promise", "promises"]
+      why: "(LXX, supplied.) An undertaking, a promise (ὑπισχνέομαι \"promise\"): ὅρκους καὶ συνθήκας ἔδωκας ἀγαθῶν ὑποσχέσεων (Wisdom 12:21). \"Promise\", the English ἐπαγγελία also has (lemmas may share a gloss, owner 2026-12-05, #86 O1); they do not meet in one verse here."
 
 - lemma: "ὑποτάσσω"
   senses:

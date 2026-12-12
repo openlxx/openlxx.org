@@ -277,6 +277,12 @@
       gloss: ["Magthan"]
       why: "Greek Μαγθάν (4 Kingdoms 11:18), transliterated by the #182 scheme: Magthan."
 
+- lemma: "μαγικός"
+  senses:
+    - sense: magical
+      gloss: ["magical"]
+      why: "(LXX, supplied.) Of the μάγοι, of sorcery: μαγικῆς δὲ ἐμπαίγματα κατέκειτο τέχνης (Wisdom 17:7). \"Magical\" is used by no other lemma."
+
 - lemma: "μαγίς"
   senses:
     - sense: kneaded-cake
@@ -1329,6 +1335,14 @@
       gloss: ["Maria"]
       why: "Greek Μαριά (2 Esdras 10:42), transliterated by the #182 scheme: Maria."
 
+- lemma: "Μαρία"
+  senses:
+    - sense: name
+      person: true
+      female: true
+      gloss: ["Maria", "Maria's"]
+      why: "Greek Μαρία, declined (genitive Μαρίας), transliterated by the #182 scheme: Maria. A declined form, so its own lemma beside the indeclinable Μαριάμ (Exodus 6:20) and the man's name Μαρίας (2 Chronicles 31:15). One woman in the Greek: Προσευχὴ Μαρίας τῆς θεοτόκου (Odes 11:1), the feminine article and title in apposition."
+
 - lemma: "Μαριάμ"
   senses:
     - sense: name
@@ -2210,6 +2224,12 @@
       gloss: ["Methathei"]
       why: "Greek Μεθαθεί (1 Chronicles 25:26), transliterated by the #182 scheme: Methathei."
 
+- lemma: "μεθαρμόζω"
+  senses:
+    - sense: retune
+      gloss: ["retune", "retuned", "retunes", "retuning"]
+      why: "(LXX, supplied.) To fit together differently, rearrange the tuning (ἁρμόζω \"fit, tune\" with μετά): δι’ ἑαυτῶν γὰρ τὰ στοιχεῖα μεθαρμοζόμενα, ὥσπερ ἐν ψαλτηρίῳ φθόγγοι (Wisdom 19:18), the elements likened to the notes of a stringed instrument."
+
 - lemma: "μεθαχαβείν"
   senses:
     - sense: methachabein
@@ -2774,6 +2794,14 @@
       gloss: ["Merrarei"]
       why: "(LXX, supplied.) Swete's Μερραρεί (1 Chronicles 6:47), spelled otherwise than Μεραρεί: a different form of the name, so its own lemma (#197). Greek Μερραρεί, transliterated by the #182 scheme: Merrarei. One person in the Greek: Μοσεὶ υἱοῦ Μερραρεὶ υἱοῦ Λευεί (1 Chronicles 6:47)."
 
+- lemma: "μεσάζω"
+  senses:
+    - sense: be-midway
+      intransitive: true
+      verb: ["be midway", "was midway", "been midway"]
+      gloss: ["be midway", "is midway", "was midway", "been midway", "being midway"]
+      why: "(LXX, supplied.) To be in the middle (μέσος): καὶ νυκτὸς ἐν ἰδίῳ τάχει μεσαζούσης (Wisdom 18:14)."
+
 - lemma: "μέσακλον"
   senses:
     - sense: loom-beam
@@ -2861,6 +2889,12 @@
     - sense: middle
       gloss: ["middle"]
       why: "The adjective, the middle of a time or place: Exodus 11:4 Περὶ μέσας νύκτας, \"Around middle nights\", about midnight (Matthew 25:6 μέσης δὲ νυκτός; Acts 26:13 ἡμέρας μέσης). Chosen by word override."
+
+- lemma: "μεσότης"
+  senses:
+    - sense: midpoint
+      gloss: ["midpoint", "midpoints"]
+      why: "(LXX, supplied.) The middle (μέσος): ἀρχὴν καὶ τέλος καὶ μεσότητα χρόνων (Wisdom 7:18)."
 
 - lemma: "Μεσουάμ"
   senses:
@@ -2954,6 +2988,14 @@
       gloss: ["after"]
       why: "With the accusative: \"after\" (Genesis 4:3 μεθ’ ἡμέρας, \"after days\"; Matthew 26:2). The generator picks it for an accusative object."
 
+- lemma: "μεταβαίνω"
+  senses:
+    - sense: move-over
+      intransitive: true
+      verb: ["move over", "moved over", "moved over"]
+      gloss: ["move over", "moved over", "moves over", "moving over"]
+      why: "To pass from one place to another (βαίνω with μετά): νηκτὰ μετέβαινεν ἐπὶ γῆς (Wisdom 19:19); John 13:1; Acts 18:7."
+
 - lemma: "μεταβάλλω"
   senses:
     - sense: transform
@@ -3026,6 +3068,20 @@
       gloss: ["shifting", "shiftings"]
       why: "(LXX, supplied.) A moving away, shifting, the noun of μετακινέω \"shift away\": γῆ μετακινουμένη ἐστὶν ἐν μετακινήσει λαῶν τῶν ἐθνῶν (2 Esdras 9:11, Ezra 9:11), with its own verb beside it. \"Shifting\", the noun beside its verb."
 
+- lemma: "μετακιρνάω"
+  senses:
+    - sense: remix
+      gloss: ["remix", "remixed", "remixes", "remixing"]
+      why: "(LXX, supplied.) To mix again, change by blending (μετά of change + κιρνάω \"mix\"): πρὸς ὅ τις ἐβούλετο μετεκιρνᾶτο (Wisdom 16:21), the manna changing to each one's wish. \"Remix\" renders both halves."
+
+- lemma: "μεταλαμβάνω"
+  senses:
+    - sense: take-part
+      genitive: "in"
+      verb: ["take part", "took part", "taken part"]
+      gloss: ["take part", "took part", "takes part", "taking part", "taken part"]
+      why: "To receive a share of (λαμβάνω with μετά), with the genitive: τῶν αὐτῶν ... ἀγαθῶν καὶ κινδύνων μεταλήμψεσθαι τοὺς ἁγίους (Wisdom 18:9); Acts 2:46; 2 Timothy 2:6; Hebrews 6:7. \"Take part\" because μετέχω has \"partake\"."
+
 - lemma: "μεταλλάσσω"
   senses:
     - sense: change-over
@@ -3038,6 +3094,9 @@
     - sense: mine
       gloss: ["mine", "mined", "mines", "mining"]
       why: "(LXX, supplied.) To dig out of a mine, mine (Deuteronomy 8:9, ἐκ τῶν ὀρέων αὐτῆς μεταλλεύσεις χαλκόν, \"out of its mountains you will mine bronze\", the ore χαλκός). The verb of μέταλλον \"mine\"."
+    - sense: transmute
+      gloss: ["transmute", "transmuted", "transmutes", "transmuting"]
+      why: "To change into another thing (μετά of change + ἀλλάσσω \"change\"): διὰ τοῦτο καὶ τότε εἰς πάντα μεταλλευομένη (Wisdom 16:25), creation changed into all things. \"Transmute\" is used by no other lemma, and keeps it apart from the sense \"mine\"."
 
 - lemma: "μεταμέλεια"
   senses:
@@ -3086,6 +3145,13 @@
     - sense: repentance
       gloss: ["repentance"]
       why: "(LXX form supplied.) A change of mind, repentance: πανοῦργος δὲ ἔρχεται εἰς μετάνοιαν (Proverbs 14:15); Matthew 3:8; Luke 24:47; Acts 20:21. In this verse of afterthought, \"repentance\" still keeps the New Testament word."
+
+- lemma: "μεταξύ"
+  senses:
+    - sense: between
+      genitive: ""
+      gloss: ["between"]
+      why: "(LXX, supplied.) In the midst of, among, with the genitive: ζῶν μεταξὺ ἁμαρτωλῶν μετετέθη (Wisdom 4:10); Matthew 18:15, Luke 11:51. \"Between\" (genitive with no \"of\"), as ἀνὰ μέσον is \"between\"."
 
 - lemma: "μεταπέμπω"
   senses:
@@ -3162,6 +3228,7 @@
 - lemma: "μετέχω"
   senses:
     - sense: partake
+      verb: ["partake", "partook", "partaken"]
       gloss: ["partake", "partook", "partaken", "partakes", "partaking"]
       why: "(LXX form supplied.) To have a share in, partake of, with the genitive: οἱ φόνου μετέχοντες (Proverbs 1:18); μηδεὶς ἀλλότριος μετασχέτω σοι (5:17); 1 Corinthians 10:17; Hebrews 2:14."
 
@@ -3337,6 +3404,12 @@
     - sense: question
       gloss: [""]
       why: "Opening a question, μή marks it as expecting the answer \"no\" (Genesis 18:14 μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; \"Is utterance impossible beside God?\"; 4:9; John 4:29). English has no word for it: it is not \"not\", which would turn the question into one expecting \"yes\" or into a statement, so the literal layer writes a plain yes/no question (auxiliary before the subject) and aligns μή with it unrendered."
+
+- lemma: "μηδαμόθεν"
+  senses:
+    - sense: from-nowhere
+      gloss: ["from nowhere"]
+      why: "(LXX, supplied.) From no place (μηδαμός \"none\" + -θεν \"from\"): τὸν μηδαμόθεν φευκτὸν ἀέρα (Wisdom 17:10), the air that could be escaped from no side. \"From nowhere\" renders both halves."
 
 - lemma: "μηδαμῶς"
   senses:
@@ -3589,6 +3662,12 @@
       gloss: ["defilement", "defilements"]
       why: "(LXX, supplied.) A stain, defilement, the thing or state that defiles (μιαίνω \"defile\"): the peace offering eaten on the third day μίασμά ἐστιν, \"it is defilement\" (Leviticus 7:18; 2 Peter 2:20 τὰ μιάσματα τοῦ κόσμου)."
 
+- lemma: "μιασμός"
+  senses:
+    - sense: befoulment
+      gloss: ["befoulment", "befoulments"]
+      why: "The act of defiling (μιαίνω \"defile\", -μός of the act): ψυχῶν μιασμός (Wisdom 14:26); 2 Peter 2:10. \"Befoulment\" because μίασμα has \"defilement\" and μίανσις \"defiling\"."
+
 - lemma: "μίγνυμι"
   senses:
     - sense: mix
@@ -3638,6 +3717,18 @@
     - sense: vermilion
       gloss: ["vermilion"]
       why: "(LXX, supplied.) Red earth, red paint: κεχρισμένα ἐν μίλτῳ (Jeremiah 22:14), the king's paneled house. \"Vermilion\" for the red pigment."
+
+- lemma: "μιμέομαι"
+  senses:
+    - sense: imitate
+      gloss: ["imitate", "imitated", "imitates", "imitating"]
+      why: "(LXX, supplied.) To copy, follow as a model (μῖμος \"mimic\"): παροῦσάν τε μιμοῦνται αὐτήν (Wisdom 4:2); 2 Thessalonians 3:7, Hebrews 13:7. \"Imitate\"."
+
+- lemma: "μίμημα"
+  senses:
+    - sense: imitation
+      gloss: ["imitation", "imitations"]
+      why: "(LXX, supplied.) A thing made like another (μιμέομαι \"imitate\"): θυσιαστήριον, μίμημα σκηνῆς ἁγίας (Wisdom 9:8). \"Imitation\", apart from ἀφόμοιος \"copy\"."
 
 - lemma: "μιμνῄσκω"
   senses:
@@ -3719,6 +3810,12 @@
       person: true
       gloss: ["hireling", "hirelings"]
       why: "Hired; as a noun, a hired man, hireling (Exodus 12:45 πάροικος ἢ μισθωτὸς οὐκ ἔδεται ἀπ’ αὐτοῦ; Mark 1:20; John 10:12-13). From μισθόω \"hire\"."
+
+- lemma: "μισοξενία"
+  senses:
+    - sense: stranger-hatred
+      gloss: ["stranger-hatred"]
+      why: "(LXX, supplied.) Hatred of strangers (μισέω + ξένος): καὶ γὰρ χαλεπωτέραν μισοξενίαν ἐπετήδευσαν (Wisdom 19:13)."
 
 - lemma: "μισοπόνηρος"
   senses:
@@ -3808,7 +3905,7 @@
 - lemma: "μνήμη"
   senses:
     - sense: memory
-      gloss: ["memory"]
+      gloss: ["memory", "memories"]
       why: "(LXX form supplied.) Remembrance, memory: καὶ ἄρωμεν αὐτοῦ τὴν μνήμην ἐκ γῆς (Proverbs 1:12; 2 Peter 1:15). \"Memory\" keeps it apart from μνημόσυνον \"memorial\"."
 
 - lemma: "μνημονεύω"
@@ -4009,6 +4106,12 @@
       gloss: ["single-girded"]
       why: "(LXX, supplied.) Girded with one belt only, lightly equipped, ready to run: ἐν σοὶ δραμοῦμαι μονόζωνος (2 Kingdoms 22:30). From μόνος + ζώνη."
 
+- lemma: "μονοήμερος"
+  senses:
+    - sense: one-day
+      gloss: ["one-day"]
+      why: "(LXX, supplied.) Lasting one day (μόνος + ἡμέρα): ὡς μνεία καταλύτου μονοημέρου (Wisdom 5:14). \"One-day\"."
+
 - lemma: "μονόκερως"
   senses:
     - sense: unicorn
@@ -4175,6 +4278,12 @@
     - sense: young-calf
       gloss: ["young calf", "young calves"]
       why: "(LXX, supplied.) The diminutive of μόσχος \"calf\" (Genesis 18:7-8). \"Young calf\" keeps both the link and the diminutive."
+
+- lemma: "μόσχευμα"
+  senses:
+    - sense: cutting
+      gloss: ["cutting", "cuttings"]
+      why: "(LXX, supplied.) A slip set in the ground to grow (μοσχεύω \"plant a layer\"): ἐκ νόθων μοσχευμάτων οὐ δώσει ῥίζαν εἰς βάθος (Wisdom 4:3). \"Cutting\"."
 
 - lemma: "μόσχος"
   senses:
@@ -4364,6 +4473,12 @@
       gloss: ["ten-thousandfold"]
       why: "(LXX, supplied.) Ten thousand times as many (μυρίοι + -πλάσιος): τὸ ἅρμα τοῦ θεοῦ μυριοπλάσιον (Psalm 67:18), the chariotry of God."
 
+- lemma: "μυριότης"
+  senses:
+    - sense: myriad-fold
+      gloss: ["myriad-fold"]
+      why: "(LXX, supplied.) Ten-thousandfold measure (μυρίος \"ten thousand\"): τοὺς ἐχθροὺς ἡμῶν ἐν μυριότητι μαστιγοῖς (Wisdom 12:22). \"Myriad-fold\" keeps the link with μυριάς \"myriad\"."
+
 - lemma: "μυρμηκιάω"
   senses:
     - sense: have-warts
@@ -4427,6 +4542,25 @@
     - sense: mystery
       gloss: ["mystery", "mysteries"]
       why: "A secret, a hidden thing made known only by revelation: the king's dream in Daniel 2 (περὶ τοῦ μυστηρίου τούτου 2:18; ἀνακαλύπτων μυστήρια 2:28); Matthew 13:11; Romans 16:25; Ephesians 3:3. \"Mystery\" as in the New Testament, so Daniel and Paul read alike."
+
+- lemma: "μύστης"
+  senses:
+    - sense: mystic
+      person: true
+      gloss: ["mystic", "mystics"]
+      why: "(LXX, supplied.) One initiated into secret rites (μυέω \"initiate\"): ἐκ μέσου μύστας θιάσου (Wisdom 12:5). \"Mystic\", the English word from the Greek, keeps it apart from τελεσφόρος \"initiate\"."
+
+- lemma: "μύστις"
+  senses:
+    - sense: initiate
+      gloss: ["initiate", "initiates"]
+      why: "(LXX, supplied.) A woman initiated into mysteries (μυέω \"initiate\", μυστήριον): wisdom is μύστις τῆς τοῦ θεοῦ ἐπιστήμης (Wisdom 8:4)."
+
+- lemma: "μυχός"
+  senses:
+    - sense: nook
+      gloss: ["nook", "nooks"]
+      why: "(LXX, supplied.) The innermost part of a place, a recess: ὁ κατέχων αὐτοὺς μυχός (Wisdom 17:4), ἐξ ἀδυνάτου ᾅδου μυχῶν (17:14). \"Nook\" because κόλπωμα has \"recess\"."
 
 - lemma: "Μωάβ"
   senses:

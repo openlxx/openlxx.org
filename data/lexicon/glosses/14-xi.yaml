@@ -44,6 +44,12 @@
       gloss: ["hospitality"]
       why: "(LXX, supplied.) Entertainment of guests, a meal given as host (ξενίζω, here \"entertain as guest\"): κρείσσων ξενισμὸς μετὰ λαχάνων (Proverbs 15:17)."
 
+- lemma: "ξενιτεία"
+  senses:
+    - sense: living-abroad
+      gloss: ["living abroad"]
+      why: "(LXX, supplied.) Life as a stranger (ξένος) in a foreign land (ξενιτεύω \"live abroad\"): ἥλιον δὲ ἀβλαβῆ φιλοτίμου ξενιτείας (Wisdom 18:3). \"Living abroad\" keeps it apart from the παροικ- words, \"sojourn\"."
+
 - lemma: "ξένος"
   senses:
     - sense: guest
@@ -54,6 +60,9 @@
       person: true
       gloss: ["outsider", "outsiders"]
       why: "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override."
+    - sense: strange
+      gloss: ["strange"]
+      why: "The adjective with a thing or a person, foreign, unfamiliar, never seen before: ἐκεῖνοι δὲ ξένον εὕρωσι θάνατον (Wisdom 19:5); οὗτοι δὲ εὐεργέτας ξένους ἐδουλοῦντο (19:14). \"Strange\" for the adjective, beside the nouns \"guest\" and \"outsider\"; chosen by override."
 
 - lemma: "Ξέρξης"
   senses:

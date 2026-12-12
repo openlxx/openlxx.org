@@ -1614,6 +1614,12 @@
       gloss: ["begrudge", "begrudged", "begrudges", "begrudging"]
       why: "(LXX, supplied.) To look on with an evil eye, grudge, envy; in the siege the tender man βασκανεῖ τῷ ὀφθαλμῷ his brother and wife and children, grudging them the flesh he eats (Deuteronomy 28:54, 56). Galatians 3:1 τίς ὑμᾶς ἐβάσκανεν, \"bewitched\", is the same verb in the sense of the evil eye's spell; that will need its own sense."
 
+- lemma: "βασκανία"
+  senses:
+    - sense: bewitchment
+      gloss: ["bewitchment"]
+      why: "(LXX, supplied.) The evil eye, a spell that dims the sight (βάσκανος \"bewitching\", βασκαίνω \"bewitch\"): βασκανία γὰρ φαυλότητος ἀμαυροῖ τὰ καλά (Wisdom 4:12). \"Bewitchment\"."
+
 - lemma: "βάσκανος"
   senses:
     - sense: grudging
@@ -2430,6 +2436,12 @@
       gloss: ["harmful"]
       why: "Hurtful, harmful (βλάπτω \"harm\"): ὥσπερ ὄμφαξ ὀδοῦσι βλαβερὸν (Proverbs 10:26); 1 Timothy 6:9 ἐπιθυμίας ... βλαβεράς. (LXX form supplied.)"
 
+- lemma: "βλάβη"
+  senses:
+    - sense: injury
+      gloss: ["injury", "injuries"]
+      why: "(LXX, supplied.) Harm done (βλάπτω \"hurt\"): ὧν οὐ μόνον ἡ βλάβη ἠδύνατο συνεκτρῖψαι αὐτούς (Wisdom 11:19), the harm the beasts could do. \"Injury\" keeps it apart from ζημία \"damage\"."
+
 - lemma: "βλάπτω"
   senses:
     - sense: hurt
@@ -2514,6 +2526,12 @@
       dative: ""
       gloss: ["help", "helped", "helps", "helping"]
       why: "(LXX form supplied.) To come to the aid of, help, with the dative (Genesis 49:25 ἐβοήθησέν σοι ὁ θεός; Matthew 15:25; Mark 9:24). The verb of βοηθός."
+
+- lemma: "βοήθημα"
+  senses:
+    - sense: succor
+      gloss: ["succor", "succors"]
+      why: "(LXX, supplied.) A thing that helps, a means of help (βοηθέω \"help\", -μα of the thing done): προδοσία τῶν ἀπὸ λογισμοῦ βοηθημάτων (Wisdom 17:12), the helps that reasoning gives. \"Succor\" because βοήθεια has \"aid\"; τιμωρία shares the word in another sense, and the two do not meet in one verse."
 
 - lemma: "βοηθός"
   senses:
@@ -2850,6 +2868,12 @@
       gloss: ["Bochorei"]
       why: "Greek Βοχορεί (2 Kingdoms 20:1), transliterated by the #182 scheme: Bochorei."
 
+- lemma: "βραβεύω"
+  senses:
+    - sense: award
+      gloss: ["award", "awarded", "awards", "awarding"]
+      why: "(LXX, supplied.) To act as umpire (βραβεύς) and so to award the prize: ἀγῶνα ἰσχυρὸν ἐβράβευσεν αὐτῷ (Wisdom 10:12); Colossians 3:15 has the umpire's ruling. \"Award\": wisdom gave him the decision in a strong contest."
+
 - lemma: "βραγχιάω"
   senses:
     - sense: grow-hoarse
@@ -2889,6 +2913,12 @@
       gloss: ["brief"]
       why: "Short, small, few; τὰ βραχέα τῶν κριμάτων, the small matters among the cases (Exodus 18:22); Luke 22:58; Hebrews 2:7 βραχύ τι \"a little\". \"Brief\" because μικρός has \"small\"."
 
+- lemma: "βραχυτελής"
+  senses:
+    - sense: brief-ending
+      gloss: ["brief-ending"]
+      why: "(LXX, supplied.) Short in its end, soon over (βραχύς \"short\" + τέλος \"end\"): οὐδ’ ὅτι βραχυτελῆ βίον ἔχει (Wisdom 15:9), of the potter's short life. \"Brief-ending\" renders both halves and keeps it apart from ὀλιγόβιος \"short-lived\"."
+
 - lemma: "βρέχω"
   senses:
     - sense: rain
@@ -2899,10 +2929,17 @@
       gloss: ["wet", "wetted", "wets", "wetting"]
       why: "To wet, soak: Luke 7:38, τοῖς δάκρυσιν ἤρξατο βρέχειν τοὺς πόδας αὐτοῦ; passive, βραχήσεται τὰ ὄρη ἀπὸ τοῦ αἵματος αὐτῶν (Isaiah 34:3), the mountains will be wetted from their blood. \"Rained\" would say blood fell on them as rain. Chosen by word override."
 
+- lemma: "βρίθω"
+  senses:
+    - sense: weigh-down
+      verb: ["weigh down", "weighed down", "weighed down"]
+      gloss: ["weigh down", "weighed down", "weighs down", "weighing down"]
+      why: "(LXX, supplied.) To be heavy, press down with weight: βρίθει τὸ γεῶδες σκῆνος νοῦν πολυφρόντιδα (Wisdom 9:15), beside βαρύνει \"makes heavy\" in the same verse. \"Weigh down\" is also βαρέω's gloss; lemmas may share a gloss (owner, #86, O1)."
+
 - lemma: "βρόμος"
   senses:
     - sense: stench
-      gloss: ["stench"]
+      gloss: ["stench", "stenches"]
       why: "(LXX, supplied.) A foul smell: βρόμον γὰρ ὁρῶ τὰ σῖτά μου ὥσπερ ὀσμὴν λέοντος (Job 6:7), set beside the smell of a lion; αἱ ἡμέραι μου παρῆλθον ἐν βρόμῳ (17:11). Unsure: the word is spelled as βρόμος \"noise, roar\"; Job 6:7 decides for the smell (as βρῶμος). For the owner."
 
 - lemma: "βροντάω"

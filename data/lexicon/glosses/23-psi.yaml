@@ -56,6 +56,12 @@
       gloss: ["psalm-singer", "psalm-singers"]
       why: "(LXX, supplied.) A singer of psalms (ψάλλω \"pluck\", ᾠδός \"singer\"): Αἱμὰν ὁ ψαλτῳδός, Heman the temple musician (1 Chronicles 6:33), and often of the Levite musicians in Chronicles. \"Psalm-singer\" keeps it apart from ᾠδός \"singer\" and ψαλμός \"psalm\"."
 
+- lemma: "ψάμμος"
+  senses:
+    - sense: sand
+      gloss: ["sand"]
+      why: "(LXX, supplied.) Sand, the form with ψ beside ἄμμος: ὑπὲρ ἀριθμὸν ψάμμου θαλάσσης (Odes 8:9), past counting. It shares \"sand\" with ἄμμος, as lemmas may (owner, #86, O1): they are one word in two spellings and do not meet in one verse."
+
 - lemma: "ψαρός"
   senses:
     - sense: dapple-gray
@@ -140,6 +146,12 @@
       gloss: ["falsehood", "falsehoods"]
       why: "(LXX form supplied.) A lie, untruth: καὶ ἀνέστη ἐν ἐμοὶ τὸ ψεῦδός μου (Job 16:8); John 8:44; Romans 1:25; Ephesians 4:25. \"Falsehood\" because ψεύδομαι and κεῖμαι have \"lie\"."
 
+- lemma: "ψεύδω"
+  senses:
+    - sense: deceive
+      gloss: ["deceive", "deceived", "deceives", "deceiving"]
+      why: "(LXX, supplied.) The active and passive, to cheat, and to be deceived (the middle ψεύδομαι \"lie\" has its own entry): νηπίων δίκην ἀφρόνων ψευσθέντες (Wisdom 12:24). \"Deceive\" in the passive: \"having been deceived\"."
+
 - lemma: "ψεύστης"
   senses:
     - sense: liar
@@ -153,6 +165,12 @@
       gloss: ["feel", "felt", "feels", "feeling"]
       verb: ["feel", "felt", "felt"]
       why: "To feel, touch, grope for (Genesis 27:12, 21-22, Isaac feeling Jacob; Luke 24:39; Acts 17:27; 1 John 1:1). Kept apart from ἅπτω. (LXX form supplied.)"
+
+- lemma: "ψηλάφησις"
+  senses:
+    - sense: feeling
+      gloss: ["feeling", "feelings"]
+      why: "(LXX, supplied.) A touching, feeling with the hand (ψηλαφάω \"feel\"): οὔτε δάκτυλοι χειρῶν εἰς ψηλάφησιν (Wisdom 15:15). \"Feeling\" follows ψηλαφάω \"feel\"."
 
 - lemma: "ψηλαφητός"
   senses:

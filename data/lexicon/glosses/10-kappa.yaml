@@ -202,6 +202,12 @@
       gloss: ["pure"]
       why: "Of metal, unmixed, refined: χρυσίον καθαρόν \"pure gold\" (Exodus 25:11-39, the ark, the propitiatory, the table and the lampstand; 28:14, 22, 36; 30:3; 37; 39; Revelation 21:18, 21 χρυσίον καθαρόν). \"Clean gold\" would read as washed gold. Chosen by word override wherever καθαρός qualifies gold or another metal; use it in every tabernacle chapter."
 
+- lemma: "καθαρότης"
+  senses:
+    - sense: cleanness
+      gloss: ["cleanness"]
+      why: "The quality of being καθαρός \"clean\": χωρεῖ διὰ πάντων διὰ τὴν καθαρότητα (Wisdom 7:24); Hebrews 9:13. \"Cleanness\", from καθαρός's first gloss, apart from ἁγνεία \"purity\"."
+
 - lemma: "κάθαρσις"
   senses:
     - sense: purification
@@ -561,6 +567,9 @@
     - sense: and-that
       gloss: ["and that", "and those", "And that", "And those", "and to those"]
       why: "Crasis of καί + ἐκεῖνος, \"and that [one]\" (Isaiah 57:6 κἀκείνοις ἐξέχεας σπονδάς; Matthew 15:18; John 6:57; Acts 5:37). Rendered \"and that\"/\"and those\" so both words stay visible, as κἀγώ \"and I\" and κἀκεῖ \"and there\". (LXX form supplied.)"
+    - sense: also-that
+      gloss: ["also that", "also those"]
+      why: "The crasis with καί adverbial, \"also that [one]\": ὅτι μὲν οὖν κἀκεῖνοι ἐπεπόνθεισαν, that those also had suffered (Wisdom 18:1), where \"and those\" would join nothing. Chosen by override."
 
 - lemma: "κακία"
   senses:
@@ -580,6 +589,12 @@
       verb: ["speak evil of", "spoke evil of", "spoken evil of"]
       gloss: ["speak evil of", "spoke evil of", "spoken evil of", "speaks evil of", "speaking evil of"]
       why: "To speak evil of, revile (Exodus 21:17, ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ, quoted at Matthew 15:4 and Mark 7:10; Mark 9:39). Kept apart from λοιδορέω \"revile\". (LXX form supplied.)"
+
+- lemma: "κακόμοχθος"
+  senses:
+    - sense: evil-toiling
+      gloss: ["evil-toiling"]
+      why: "(LXX, supplied.) Toiling to bad ends (κακός + μόχθος \"toil\"): καὶ κακόμοχθος θεὸν μάταιον ἐκ τοῦ αὐτοῦ πλάσσει πηλοῦ (Wisdom 15:8), of the potter. \"Evil-toiling\" renders both halves, as κακότεχνος is \"evil-devising\"."
 
 - lemma: "κακοπάθεια"
   senses:
@@ -618,11 +633,23 @@
       gloss: ["evildoer", "evildoers"]
       why: "Doing evil (κακός + ποιέω), as a noun an evildoer: ὡς ξύλῳ σκώληξ, οὕτως ἄνδρα ἀπόλλυσιν γυνὴ κακοποιός (Proverbs 12:4), as an adjective with γυνή; 1 Peter 2:12, 14 ὡς κακοποιῶν."
 
+- lemma: "κακοπραγία"
+  senses:
+    - sense: misdoing
+      gloss: ["misdoing"]
+      why: "(LXX, supplied.) Evil doing (κακός + πράσσω): ἡ κακοπραγία περιτρέψει θρόνους δυναστῶν (Wisdom 5:23). \"Misdoing\"."
+
 - lemma: "κακός"
   senses:
     - sense: bad
       gloss: ["bad"]
       why: "Bad, harmful; τὰ κακά, bad things, harm (Genesis 19:19 μὴ καταλάβῃ με τὰ κακά; Romans 12:17, 21). \"Bad\" because πονηρός has \"evil\"."
+
+- lemma: "κακότεχνος"
+  senses:
+    - sense: evil-devising
+      gloss: ["evil-devising"]
+      why: "(LXX, supplied.) Using art for evil (κακός + τέχνη \"craft\"): εἰς κακότεχνον ψυχὴν οὐκ εἰσελεύσεται σοφία (Wisdom 1:4). \"Evil-devising\"."
 
 - lemma: "κακουργία"
   senses:
@@ -772,6 +799,12 @@
       dative: "with"
       gloss: ["cover", "covers"]
       why: "A cover, covering (καλύπτω \"cover\"): the cover of rams' skins over the tabernacle (Exodus 26:14), the hanging at the gate of the court (27:16), Moses' veil (34:33-35; 2 Corinthians 3:13-16). \"Cover\", the noun of καλύπτω \"cover\", kept apart from περιβολή \"covering\" and καταπέτασμα \"veil\". Tabernacle term."
+
+- lemma: "κάλυξ"
+  senses:
+    - sense: bud
+      gloss: ["bud", "buds"]
+      why: "(LXX, supplied.) The cup of an unopened flower: στεψώμεθα ῥόδων κάλυξιν (Wisdom 2:8). \"Bud\"."
 
 - lemma: "καλυπτήρ"
   senses:
@@ -1379,6 +1412,12 @@
       gloss: ["weigh heavy", "weighed heavy", "weighs heavy", "weighing heavy"]
       why: "To weigh down, be a burden (κατά + βαρύνω): 2 Kingdoms 13:25 οὐ μὴ καταβαρυνθῶμεν ἐπὶ σέ, \"we will not at all weigh heavy upon you\"; 14:26 κατεβαρύνετο ἐπ’ αὐτόν, Absalom's hair; 2 Corinthians 12:16. The passive is rendered active, \"weigh heavy\", since \"be weighed down\" would make the guests the burdened. Kept apart from βαρύνω \"make heavy\" and βαρέω \"weigh down\". (LXX, supplied.)"
 
+- lemma: "καταβάσιος"
+  senses:
+    - sense: descending
+      gloss: ["descending"]
+      why: "(LXX, supplied.) Coming down (καταβαίνω \"go down\"): φυγόντα πῦρ καταβάσιον Πενταπόλεως (Wisdom 10:6), the fire that came down. \"Descending\"."
+
 - lemma: "κατάβασις"
   senses:
     - sense: descent
@@ -1451,6 +1490,12 @@
       gloss: ["underground"]
       why: "(LXX, supplied.) Under the earth, on the ground level, lowest (Genesis 6:16, the ark's κατάγαια, its lowest deck). \"Underground\" renders κατά + γῆ word for word."
 
+- lemma: "καταγέλαστος"
+  senses:
+    - sense: ridiculous
+      gloss: ["ridiculous"]
+      why: "(LXX, supplied.) Laughed down, to be laughed at (καταγελάω \"laugh at\"): οὗτοι καταγέλαστον εὐλάβειαν ἐνόσουν (Wisdom 17:8). \"Ridiculous\" is used by no other lemma."
+
 - lemma: "καταγελάω"
   senses:
     - sense: laugh-at
@@ -1508,6 +1553,13 @@
       gloss: ["bring down", "brought down", "brings down", "bringing down"]
       why: "To lead down, bring down (Genesis 39:1, Joseph brought down to Egypt; Acts 9:30; 23:15, 20). \"Bring down\" as ἀνάγω would be \"bring up\"; kept apart from καταβαίνω \"go down\"."
 
+- lemma: "καταδαπανάω"
+  senses:
+    - sense: consume-away
+      verb: ["consume away", "consumed away", "consumed away"]
+      gloss: ["consume away", "consumed away", "consumes away", "consuming away"]
+      why: "(LXX, supplied.) To spend down to nothing (κατά + δαπανάω \"spend\"): ἐν δὲ τῇ κακίᾳ ἡμῶν κατεδαπανήθημεν (Wisdom 5:13). \"Consume away\"."
+
 - lemma: "καταδείκνυμι"
   senses:
     - sense: show
@@ -1553,6 +1605,12 @@
     - sense: sentence
       gloss: ["sentence", "sentenced", "sentences", "sentencing"]
       why: "To give judgment against, condemn: καὶ αὐτὸς ἡσυχίαν παρέξει, καὶ τίς καταδικάσεται; (Job 34:29); Matthew 12:7, 37; Luke 6:37. \"Sentence\" because κατακρίνω and καταγινώσκω have \"condemn\". (LXX form supplied.)"
+
+- lemma: "καταδίκη"
+  senses:
+    - sense: condemnation
+      gloss: ["condemnation"]
+      why: "(LXX, supplied.) A judgment against, sentence (καταδικάζω \"sentence\"): τὸ τέρμα τῆς καταδίκης ἐπ’ αὐτοὺς ἐπῆλθεν (Wisdom 12:27). \"Condemnation\" keeps it apart from κρίμα \"decision\"."
 
 - lemma: "καταδιώκω"
   senses:
@@ -1718,6 +1776,12 @@
       gloss: ["break down", "broke down", "broken down", "breaks down", "breaking down"]
       why: "(LXX, supplied.) To break down, break off (κατά + κλάω \"break\"): of the vine, καὶ κατεκλάσθη ἐν θυμῷ (Ezekiel 19:12), \"and it was broken down in fury\"; Mark 6:41 and Luke 9:16 use it of breaking the loaves. \"Break down\" keeps it apart from κλάω \"break\", ἐκκλάω \"break off\" and συγκλάω \"snap\"."
 
+- lemma: "κατάκλειστος"
+  senses:
+    - sense: confined
+      gloss: ["confined"]
+      why: "(LXX, supplied.) Shut in, kept locked up (κατακλείω \"shut in\"): οἱ κατακλείστους φυλάξαντες τοὺς υἱούς σου (Wisdom 18:4). \"Confined\" because κατακλείω has \"shut in\"."
+
 - lemma: "κατακλείω"
   senses:
     - sense: shut-in
@@ -1877,6 +1941,12 @@
       gloss: ["talk against", "talked against", "talks against", "talking against"]
       why: "(LXX, supplied.) To speak against, speak ill of: Miriam and Aaron, διὰ τί οὐκ ἐφοβήθητε καταλαλῆσαι κατὰ τοῦ θεράποντός μου Μωυσῆ; (Numbers 12:8); James 4:11; 1 Peter 2:12. \"Talk against\", κατά + λαλέω; Malachi 3:16 has no defaming (owner, 2026-12-07, #86, O44). συκοφαντέω has \"slander\"."
 
+- lemma: "καταλαλιά"
+  senses:
+    - sense: slander
+      gloss: ["slander", "slanders"]
+      why: "(LXX, supplied.) Speaking against (καταλαλέω): ἀπὸ καταλαλιᾶς φείσασθε γλώσσης (Wisdom 1:11); 2 Corinthians 12:20, 1 Peter 2:1. \"Slander\"."
+
 - lemma: "καταλαμβάνω"
   senses:
     - sense: overtake
@@ -1887,6 +1957,13 @@
       dative: "with"
       gloss: ["lay over", "laid over", "lays over", "laying over"]
       why: "(LXX sense, supplied.) The perfect passive of a surface seized all over by a metal, overlaid: πάντα τὰ σκεύη οἴκου δρυμοῦ τοῦ Λιβάνου χρυσίῳ κατειλημμένα (2 Chronicles 9:20). \"Overtaken with gold\" misleads; \"lay over\" because περίθεμα has \"overlay\" and καταχρυσόω \"gild over\". Chosen by form row."
+
+- lemma: "καταλάμπω"
+  senses:
+    - sense: light-up
+      verb: ["light up", "lit up", "lit up"]
+      gloss: ["light up", "lit up", "lights up", "lighting up"]
+      why: "(LXX, supplied.) To shine down upon, illuminate (κατά + λάμπω \"shine\"): ὅλος γὰρ ὁ κόσμος λαμπρῷ κατελάμπετο φωτί (Wisdom 17:20). \"Light up\" because φωτίζω has \"illuminate\"; ἐξάπτω has \"light up\" too, of kindling, and the two do not meet in one verse."
 
 - lemma: "καταλεαίνω"
   senses:
@@ -1997,6 +2074,13 @@
     - sense: lodgment
       gloss: ["lodgment"]
       why: "(LXX, supplied.) A halting for the night, a lodging, and so a dwelling (καταλύω \"lodge\"): κατάλυσις αὐτῶν (Jeremiah 49:20). \"Lodgment\" keeps the root of καταλύω \"lodge\" and stays apart from κατάλυμα \"lodging place\"."
+
+- lemma: "καταλύτης"
+  senses:
+    - sense: lodger
+      person: true
+      gloss: ["lodger", "lodgers"]
+      why: "(LXX, supplied.) One who puts up for the night (καταλύω \"lodge\"): ὡς μνεία καταλύτου μονοημέρου παρώδευσεν (Wisdom 5:14). \"Lodger\"."
 
 - lemma: "καταλύω"
   senses:
@@ -2142,6 +2226,13 @@
     - sense: deserved
       gloss: ["deserved"]
       why: "(LXX, supplied.) Fully worthy, well deserved: τὴν καταξίαν ... κρίσιν (Esther E:18), the judgment Haman deserved. \"Deserved\" because \"worthy\" is ἄξιος's."
+
+- lemma: "καταξιόω"
+  senses:
+    - sense: count-worthy
+      verb: ["count worthy", "counted worthy", "counted worthy"]
+      gloss: ["count worthy", "counted worthy", "counts worthy", "counting worthy"]
+      why: "(LXX, supplied.) To count fully worthy (κατά + ἀξιόω \"deem worthy\"), and so to grant as a favor, with an infinitive: καταξίωσον, Κύριε, ... ἀναμαρτήτους φυλαχθῆναι ἡμᾶς (Odes 14:32-33); Luke 20:35; Acts 5:41. \"Count worthy\" keeps the compound apart from ἀξιόω \"deem worthy\"."
 
 - lemma: "καταξύω"
   senses:
@@ -2606,6 +2697,12 @@
       gloss: ["revolt", "revolted", "revolts", "revolting"]
       why: "(LXX, supplied.) To form a faction against, revolt (κατά + στασιάζω, from στάσις): the men τοῖς καταστασιάσασι μετὰ τῆς Κόρε συναγωγῆς, whose bronze firepans became the altar's (Exodus 38:1-2; Numbers 16-17)."
 
+- lemma: "κατάστασις"
+  senses:
+    - sense: appointment
+      gloss: ["appointment", "appointments"]
+      why: "(LXX, supplied.) A setting, a being set in place (καθίστημι \"install\"); in Wisdom 12:12 a standing against in a trial: τίς εἰς κατάστασίν σοι ἐλεύσεται ἔκδικος; \"Appointment\" keeps the root of καθίστημι (to install, appoint)."
+
 - lemma: "καταστενάζω"
   senses:
     - sense: groan-heavily
@@ -2773,6 +2870,13 @@
       gloss: ["hit upon", "hits upon", "hitting upon"]
       why: "(LXX, supplied.) To light on, attain what one seeks: ἐὰν κατατύχωσιν (Job 3:22), of those who long for death. Hit upon, kept apart from τυγχάνω \"happen upon\", ἐπιτυγχάνω \"succeed\" and the \"attain\" and \"obtain\" verbs."
 
+- lemma: "καταυγάζω"
+  senses:
+    - sense: brighten-down
+      verb: ["brighten down", "brightened down", "brightened down"]
+      gloss: ["brighten down", "brightened down", "brightens down", "brightening down"]
+      why: "(LXX, supplied.) To shed light down upon (κατά + αὐγάζω \"beam\", αὐγή \"ray of light\"): οὔτε ἄστρων ἔκλαμπροι φλόγες καταυγάζειν ὑπέμενον τὴν στυγνὴν ἐκείνην νύκτα (Wisdom 17:5). \"Brighten down\" renders the κατά and keeps it apart from ἀναλάμπω \"brighten\"."
+
 - lemma: "καταφαίνομαι"
   senses:
     - sense: become-apparent
@@ -2917,6 +3021,13 @@
       gloss: ["use up", "used up", "uses up", "using up"]
       why: "(LXX, supplied.) To use to the full, use up, use for oneself (κατά + χράομαι \"use\"): the priests sell the sacrifices καὶ καταχρῶνται (Epistle of Jeremiah 1:27). \"Use up\" keeps it apart from χράομαι \"use\"."
 
+- lemma: "κατάχρεως"
+  senses:
+    - sense: indebted
+      genitive: "to"
+      gloss: ["indebted"]
+      why: "(LXX, supplied.) Deep in debt (κατά + χρέος \"debt\"), with the genitive of what is owed to: ἐν σώματι καταχρέῳ ἁμαρτίας (Wisdom 1:4), \"in body indebted to sin\". \"Indebted\"."
+
 - lemma: "καταχρίω"
   senses:
     - sense: daub
@@ -2955,6 +3066,13 @@
     - sense: enroll
       gloss: ["enroll", "enrolled", "enrolls", "enrolling"]
       why: "(LXX, supplied.) To enter in a list or record: καὶ οὐ κατεχωρίσθη ὁ ἀριθμὸς ἐν βιβλίῳ (1 Chronicles 27:24), the number was not enrolled in the book. \"Enroll\", since ἐπαξονέω has \"register\"."
+
+- lemma: "καταψεύδομαι"
+  senses:
+    - sense: lie-against
+      verb: ["lie against", "lied against", "lied against"]
+      gloss: ["lie against", "lied against", "lies against", "lying against"]
+      why: "(LXX, supplied.) To tell lies against (κατά + ψεύδομαι \"lie\"): στόμα δὲ καταψευδόμενον ἀναιρεῖ ψυχήν (Wisdom 1:11). \"Lie against\", the parts of the compound."
 
 - lemma: "καταψύχω"
   senses:
@@ -3086,6 +3204,12 @@
       person: true
       gloss: ["accuser", "accusers"]
       why: "(LXX form supplied.) An accuser (κατηγορέω \"accuse\"): δίκαιος ἑαυτοῦ κατήγορος ἐν πρωτολογίᾳ (Proverbs 18:17); Acts 23:30; Revelation 12:10 in the Textus Receptus."
+
+- lemma: "κατηφής"
+  senses:
+    - sense: downcast
+      gloss: ["downcast"]
+      why: "(LXX, supplied.) With eyes cast down, gloomy: φάσματα ἀμειδήτοις κατηφῆ προσώποις ἐνεφανίζετο (Wisdom 17:4). \"Downcast\" is used by no other lemma."
 
 - lemma: "κατισχύω"
   senses:
@@ -3616,6 +3740,12 @@
       gloss: ["Keneroth"]
       why: "Greek Κενερώθ (Joshua 11:2), transliterated by the #182 scheme: Keneroth."
 
+- lemma: "κενοδοξία"
+  senses:
+    - sense: vainglory
+      gloss: ["vainglory"]
+      why: "Empty glory, conceit (κενός \"empty\" + δόξα \"glory\"): κενοδοξίᾳ γὰρ ἀνθρώπων εἰσῆλθεν εἰς κόσμον (Wisdom 14:14), of idols; Philippians 2:3. \"Vainglory\" is used by no other lemma."
+
 - lemma: "κενολογέω"
   senses:
     - sense: prattle
@@ -3824,6 +3954,12 @@
       gloss: ["spot", "spotted", "spots", "spotting"]
       why: "(LXX, supplied.) To stain, mark with a spot (κηλίς \"spot, stain\"): κεκηλίδωσαι ἐν ταῖς ἀδικίαις σου (Jeremiah 2:22), what lye and soap cannot wash off. \"Spot\" because \"stain\" is μολύνω, \"defile\" μιαίνω and \"blemish\" μῶμος."
 
+- lemma: "κηλίς"
+  senses:
+    - sense: smudge
+      gloss: ["smudge", "smudges"]
+      why: "(LXX, supplied.) A stain, blemish (the noun behind κηλιδόω \"spot\"): πᾶσαν κηλῖδα τὴν ἐν αὐτῷ καταχρίσας (Wisdom 13:14), every flaw in the wood daubed over. \"Smudge\" keeps it apart from μῶμος \"blemish\"."
+
 - lemma: "κημός"
   senses:
     - sense: noseband
@@ -3946,6 +4082,13 @@
     - sense: movement
       gloss: ["movement", "movements"]
       why: "(LXX form supplied.) A moving, motion: κίνησιν δὲ χειλέων οὐ φείσομαι (Job 16:5); John 5:3 τὴν τοῦ ὕδατος κίνησιν. The noun of κινέω \"move\"."
+
+- lemma: "κινητικός"
+  senses:
+    - sense: mobile
+      comparative: "more mobile"
+      gloss: ["mobile", "more mobile"]
+      why: "(LXX, supplied.) Apt to move (κινέω \"move\"): πάσης γὰρ κινήσεως κινητικώτερον σοφία (Wisdom 7:24), with κίνησις \"movement\" beside it."
 
 - lemma: "κιννάμωμον"
   senses:
@@ -4342,6 +4485,13 @@
       gloss: ["nip", "nipped", "nips", "nipping"]
       why: "(LXX, supplied.) To scratch, nip: κνίζων συκάμινα (Amos 7:14), the dresser who nicks sycamine figs to ripen them."
 
+- lemma: "κνώδαλον"
+  senses:
+    - sense: vermin
+      plural: "vermin"
+      gloss: ["vermin"]
+      why: "(LXX, supplied.) A wild creature, beast of a low kind: ἄλογα ἑρπετὰ καὶ κνώδαλα εὐτελῆ (Wisdom 11:15). \"Vermin\" keeps it apart from θηρίον \"beast\" and ζῷον \"animal\"."
+
 - lemma: "Κοδιά"
   senses:
     - sense: name
@@ -4395,6 +4545,12 @@
     - sense: ceiled
       gloss: ["ceiled"]
       why: "(LXX, supplied.) Lined with a hollowed, framed ceiling, the adjective of κοιλοσταθμέω \"ceil\": ἐν οἴκοις ὑμῶν κοιλοστάθμοις (Haggai 1:4), the people's finished houses beside the Lord's ruined one. \"Ceiled\" is also the verb's past participle: the shared English shows the shared word."
+
+- lemma: "κοιλότης"
+  senses:
+    - sense: hollowness
+      gloss: ["hollowness"]
+      why: "(LXX, supplied.) A hollow, a cavity (κοῖλος \"hollow\"): ἀντανακλωμένη ἐκ κοιλότητος ὀρέων ἠχώ (Wisdom 17:19). \"Hollowness\" because κοῖλος and κοίλωμα have \"hollow\"."
 
 - lemma: "κοίλωμα"
   senses:
@@ -4866,6 +5022,12 @@
       gloss: ["club", "clubs"]
       why: "(LXX, supplied.) A club, a cudgel: αὐτὸς περιεζωσμένος κορύνην (2 Kingdoms 21:16), the giant girded with a club."
 
+- lemma: "κόρυς"
+  senses:
+    - sense: helm
+      gloss: ["helm", "helms"]
+      why: "(LXX, supplied.) A war helmet: περιθήσεται κόρυθα κρίσιν ἀνυπόκριτον (Wisdom 5:18). \"Helm\", the old word for helmet, because περικεφαλαία has \"helmet\"."
+
 - lemma: "κορυφή"
   senses:
     - sense: summit
@@ -4899,6 +5061,9 @@
     - sense: adornment
       gloss: ["adornment"]
       why: "The root sense of κόσμος is order, arrangement, adornment (1 Peter 3:3). Genesis 2:1 συνετελέσθησαν ὁ οὐρανὸς καὶ ἡ γῆ καὶ πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\", the array of heaven and earth now finished. The New Testament's usual sense, \"world\", becomes its own sense when first translated; the owner may prefer \"world\" or \"array\" here."
+    - sense: world
+      gloss: ["world", "worlds"]
+      why: "The ordered whole, the world, and the humans in it: ὁ αἴρων τὰς ἁμαρτίας τοῦ κόσμου (Odes 14:19, 21), sins taken away belong to persons, not to an adornment; John 1:29; 3:16. The sense the entry above held back for its first use. Chosen by override."
 
 - lemma: "κόσυμβος"
   senses:
@@ -5061,6 +5226,12 @@
       gloss: ["mixing bowl", "mixing bowls"]
       why: "(LXX, supplied.) A mixing bowl, the bowl for mixing wine with water (from κεράννυμι \"mix\"): the bowls into which Moses poured half the blood (Exodus 24:6), and the cup-shaped bowls on the lampstand's reeds (25:31-34). \"Mixing bowl\" keeps it apart from φιάλη \"bowl\" (27:3) and ποτήριον \"cup\". Tabernacle term."
 
+- lemma: "κράτησις"
+  senses:
+    - sense: mastery
+      gloss: ["mastery"]
+      why: "(LXX, supplied.) A holding, power held (κρατέω \"hold, master\"): ἐδόθη παρὰ τοῦ κυρίου ἡ κράτησις ὑμῖν, καὶ ἡ δυναστεία παρὰ Ὑψίστου (Wisdom 6:3). \"Mastery\", apart from δυναστεία \"dominion\" in the same verse and κράτος \"might\"."
+
 - lemma: "κράτιστος"
   senses:
     - sense: most-excellent
@@ -5072,6 +5243,13 @@
     - sense: might
       gloss: ["might", "mights"]
       why: "(LXX form supplied.) Strength, might, dominion (Genesis 49:24 μετὰ κράτους, \"with might\"; Ephesians 6:10 τῷ κράτει τῆς ἰσχύος; 1 Peter 4:11). \"Might\" keeps it apart from ἰσχύς and δύναμις."
+
+- lemma: "κρατύνω"
+  senses:
+    - sense: make-mighty
+      verb: ["make mighty", "made mighty", "made mighty"]
+      gloss: ["make mighty", "made mighty", "makes mighty", "making mighty"]
+      why: "(LXX, supplied.) To make strong, establish (κράτος \"might\"): εἶτα ἐν χρόνῳ κρατυνθὲν τὸ ἀσεβὲς ἔθος (Wisdom 14:16). \"Make mighty\" keeps κράτος \"might\" in view and keeps it apart from ἐνισχύω \"strengthen\" and κραταιόω."
 
 - lemma: "κραυγάζω"
   senses:
@@ -5298,6 +5476,12 @@
       gloss: ["hide", "hid", "hidden", "hides", "hiding"]
       why: "(Supplied in Genesis 3:8, 10.) To hide. The aorist passive (ἐκρύβησαν) is intransitive \"hid\", as in John 8:59."
 
+- lemma: "κρυσταλλοειδής"
+  senses:
+    - sense: crystal-like
+      gloss: ["crystal-like"]
+      why: "(LXX, supplied.) Like ice or crystal (κρύσταλλος + εἶδος \"look\"): τηκτὸν εὔτηκτον κρυσταλλοειδὲς γένος (Wisdom 19:21)."
+
 - lemma: "κρύσταλλος"
   senses:
     - sense: crystal
@@ -5385,12 +5569,24 @@
       gloss: ["creation", "creations"]
       why: "(LXX form supplied.) A creating, and what is created, the noun of κτίζω \"create\": μνήσθητι ταύτης τῆς κτίσεώς σου (Psalm 73:18); Mark 10:6 ἀπὸ δὲ ἀρχῆς κτίσεως; Romans 8:19-22."
 
+- lemma: "κτίσμα"
+  senses:
+    - sense: creature
+      gloss: ["creature", "creatures"]
+      why: "A thing made, created (κτίζω \"create\"): δεσπόζῃ τῶν ὑπὸ σοῦ γενομένων κτισμάτων (Wisdom 9:2); 1 Timothy 4:4, James 1:18. \"Creature\", apart from κτίσις \"creation\"."
+
 - lemma: "κτίστης"
   senses:
     - sense: creator
       person: true
       gloss: ["creator", "creators"]
       why: "One who founds or creates, the noun of κτίζω \"create\": τίς κτίστης ἔσται πλὴν τοῦ θεοῦ ἡμῶν; (2 Kingdoms 22:32); 1 Peter 4:19 πιστῷ κτίστῃ. (LXX form supplied.)"
+
+- lemma: "κτύπος"
+  senses:
+    - sense: crash
+      gloss: ["crash", "crashes"]
+      why: "(LXX, supplied.) A loud noise of a blow or a fall: κτύπος ἀπηνὴς καταριπτομένων πετρῶν (Wisdom 17:19). \"Crash\" is used by no other lemma."
 
 - lemma: "κύαθος"
   senses:
@@ -5797,6 +5993,12 @@
     - sense: village
       gloss: ["village", "villages"]
       why: "A village, an unwalled settlement (Numbers 32:42 τὴν Καὰθ καὶ τὰς κώμας αὐτῆς, Kenath and its villages; Mark 8:23; Luke 9:56). Kept apart from πόλις \"city\" and ἔπαυλις \"homestead\"."
+
+- lemma: "κῶμος"
+  senses:
+    - sense: carousal
+      gloss: ["carousal", "carousals"]
+      why: "A drunken revel, a festal procession: ἐμμανεῖς ἐξάλλων θεσμῶν κώμους ἄγοντες (Wisdom 14:23); Romans 13:13. \"Carousal\" because κατατρυφάω has \"revel\"."
 
 - lemma: "Κωνενιά"
   senses:

@@ -375,6 +375,13 @@
       gloss: ["Phanouel"]
       why: "Greek Φανουήλ (Judges 8:8), transliterated by the #182 scheme: Phanouel."
 
+- lemma: "φαντάζω"
+  senses:
+    - sense: appear
+      voice: active
+      gloss: ["appear", "appeared", "appears", "appearing"]
+      why: "To make visible; in the passive, to show oneself, appear (φαίνω): ἐν ταῖς τρίβοις φαντάζεται αὐτοῖς εὐμενῶς (Wisdom 6:16); Hebrews 12:21. It shares \"appear\" with φαίνω's sense, as lemmas may (owner, #86, O1)."
+
 - lemma: "φαντασία"
   senses:
     - sense: pomp
@@ -383,6 +390,12 @@
     - sense: showing
       gloss: ["showing", "showings"]
       why: "(LXX sense.) Of the sky before rain, visible showings, appearances in the heavens: Κύριος ἐποίησεν φαντασίας, καὶ ὑετὸν χειμερινὸν δώσει αὐτοῖς (Zechariah 10:1). \"Pomps\" would put a human display into a weather verse; \"showing\" renders the root φαίνω \"show\" and is free in the concordance. Chosen by word override. Put to the owner and confirmed (2026-12-07, #86, O56)."
+
+- lemma: "φάντασμα"
+  senses:
+    - sense: specter
+      gloss: ["specter", "specters"]
+      why: "A thing made to appear, a phantom (φαντάζω \"make appear\"): τὰ μὲν τέρασιν ἠλαύνοντο φαντασμάτων (Wisdom 17:15); Matthew 14:26. \"Specter\" because ἴνδαλμα has \"phantom\" and φάσμα \"apparition\"."
 
 - lemma: "Φαρά"
   senses:
@@ -667,6 +680,12 @@
       gloss: ["worthless"]
       why: "(LXX form supplied.) Paltry, base, bad: μὴ πρόσεχε φαύλῃ γυναικί (Proverbs 5:3); John 3:20; 5:29; James 3:16. \"Worthless\" keeps it apart from κακός \"bad\" and πονηρός \"evil\"."
 
+- lemma: "φαυλότης"
+  senses:
+    - sense: worthlessness
+      gloss: ["worthlessness"]
+      why: "(LXX, supplied.) Paltriness, baseness (φαῦλος \"worthless\"): βασκανία γὰρ φαυλότητος ἀμαυροῖ τὰ καλά (Wisdom 4:12). \"Worthlessness\"."
+
 - lemma: "φαῦσις"
   senses:
     - sense: illumination
@@ -875,6 +894,12 @@
       gloss: ["flee", "fled", "flees", "fleeing"]
       why: "To flee, run away (Genesis 14:10, the king of Sodom fled; Matthew 2:13)."
 
+- lemma: "φευκτός"
+  senses:
+    - sense: escapable
+      gloss: ["escapable"]
+      why: "(LXX, supplied.) To be fled from, escapable (φεύγω \"flee\"): τὸν μηδαμόθεν φευκτὸν ἀέρα (Wisdom 17:10). \"Escapable\" is used by no other lemma."
+
 - lemma: "φήμη"
   senses:
     - sense: fame
@@ -945,6 +970,12 @@
       gloss: ["tone", "tones"]
       why: "A sound, a musical tone, a voice (φθέγγομαι): εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν (Psalm 18:5, quoted in Romans 10:18); 1 Corinthians 14:7 διαστολὴν τοῖς φθόγγοις. \"Tone\" because ἦχος has \"sound\", φωνή \"voice\" and ῥῆμα \"utterance\"."
 
+- lemma: "φθόνος"
+  senses:
+    - sense: envy
+      gloss: ["envy", "envies"]
+      why: "(LXX, supplied.) Grudging ill will at another's good: φθόνῳ δὲ διαβόλου θάνατος εἰσῆλθεν εἰς τὸν κόσμον (Wisdom 2:24); Matthew 27:18, Romans 1:29. \"Envy\"."
+
 - lemma: "φθορά"
   senses:
     - sense: destruction
@@ -972,6 +1003,12 @@
       gloss: ["Phikol"]
       why: "Greek Φικόλ (Genesis 21:22), transliterated by the #182 scheme: Phikol. One person in the Greek: αὐτοῦ καὶ Φικὸλ ὁ ἀρχιστράτηγος (Genesis 21:22)."
 
+- lemma: "φιλάγαθος"
+  senses:
+    - sense: good-loving
+      gloss: ["good-loving"]
+      why: "Loving the good (φίλος + ἀγαθός): among the marks of wisdom's spirit, φιλάγαθον (Wisdom 7:22); Titus 1:8."
+
 - lemma: "φιλαμαρτήμων"
   senses:
     - sense: sin-loving
@@ -984,6 +1021,12 @@
     - sense: love-for-mankind
       gloss: ["love for mankind"]
       why: "Love of man, kindness: ἧς ἔχομεν πρὸς πᾶν ἔθνος φιλανθρωπίας (Esther E:11); Acts 28:2; Titus 3:4. Rendered as a phrase to keep φίλος + ἄνθρωπος visible."
+
+- lemma: "φιλάνθρωπος"
+  senses:
+    - sense: human-loving
+      gloss: ["human-loving"]
+      why: "(LXX, supplied.) Loving humans (φίλος + ἄνθρωπος), kindly: φιλάνθρωπον γὰρ πνεῦμα σοφία (Wisdom 1:6). \"Human-loving\", the parts of the compound, since ἄνθρωπος is \"human\"."
 
 - lemma: "φιλεχθρέω"
   senses:
@@ -1094,6 +1137,24 @@
       gloss: ["philosopher", "philosophers"]
       why: "A lover of wisdom, philosopher (φίλος + σοφία): ὑπὲρ τοὺς σοφιστὰς καὶ τοὺς φιλοσόφους (Daniel 1:20 Old Greek); Acts 17:18. (LXX form supplied.)"
 
+- lemma: "φιλοτιμία"
+  senses:
+    - sense: ambition
+      gloss: ["ambition", "ambitions"]
+      why: "(LXX, supplied.) Love of honor, ambition (φίλος + τιμή \"honor\"): ἡ τοῦ τεχνίτου προετρέψατο φιλοτιμία (Wisdom 14:18). \"Ambition\" is used by no other lemma."
+
+- lemma: "φιλότιμος"
+  senses:
+    - sense: honor-loving
+      gloss: ["honor-loving"]
+      why: "(LXX, supplied.) Loving honor (φίλος + τιμή), and so lavish, generous: ἥλιον δὲ ἀβλαβῆ φιλοτίμου ξενιτείας (Wisdom 18:3)."
+
+- lemma: "φιλόψυχος"
+  senses:
+    - sense: soul-loving
+      gloss: ["soul-loving"]
+      why: "(LXX, supplied.) Loving souls, lover of life (φίλος + ψυχή): Δέσποτα φιλόψυχε (Wisdom 11:26). \"Soul-loving\" renders both parts and keeps the link with ψυχή \"soul\"."
+
 - lemma: "φιμός"
   senses:
     - sense: muzzle
@@ -1168,6 +1229,12 @@
       gloss: ["flaming"]
       why: "(LXX, supplied.) Flaming, fiery (Genesis 3:24). φλόξ \"flame\" is in the New Testament (Acts 7:30)."
 
+- lemma: "φλοιός"
+  senses:
+    - sense: bark
+      gloss: ["bark", "barks"]
+      why: "(LXX, supplied.) The bark of a tree: περιέξυσεν εὐμαθῶς πάντα τὸν φλοιὸν αὐτοῦ (Wisdom 13:11). \"Bark\", the noun; ὑλακτέω's verb \"bark\" is another part of speech and does not meet it in a verse."
+
 - lemma: "φλόξ"
   senses:
     - sense: flame
@@ -1209,6 +1276,10 @@
     - sense: fear
       gloss: ["fear", "feared", "fears", "fearing"]
       why: "(Supplied in Genesis 3:10.) Lemma form as in the New Testament table. Middle/passive: to fear, be afraid (Genesis 3:10, \"I feared\"). \"Fear\" also for reverence (Luke 1:50)."
+    - sense: make-afraid
+      verb: ["make afraid", "made afraid", "made afraid"]
+      gloss: ["make afraid", "made afraid", "makes afraid", "making afraid"]
+      why: "The active, causative: to put in fear, with the one frightened as object: εἰ μηδὲν αὐτοὺς ταραχῶδες ἐφόβει (Wisdom 17:9), if nothing turbulent was frightening them. \"Make afraid\" keeps the English of the passive \"fear\" and keeps it apart from φοβερίζω \"frighten\"; chosen by override."
 
 - lemma: "φόβητρον"
   senses:
@@ -1268,6 +1339,13 @@
       person: true
       gloss: ["Phoinissa"]
       why: "Greek Φοίνισσα (Exodus 6:15), transliterated by the #182 scheme: Phoinissa."
+
+- lemma: "φονεύς"
+  senses:
+    - sense: slayer
+      person: true
+      gloss: ["slayer", "slayers"]
+      why: "One who kills (φόνος \"slaughter\"): τέκνων τε φονέας ἀνελεήμονας (Wisdom 12:5); Matthew 22:7, Acts 7:52. \"Slayer\" keeps it apart from φονευτής \"murderer\"."
 
 - lemma: "φονευτής"
   senses:
@@ -1457,6 +1535,12 @@
       gloss: ["horrible"]
       why: "(LXX, supplied.) Causing a shudder, horrible (φρίσσω \"bristle\", φρίκη \"horror\"): Ἔκστασις καὶ φρικτὰ ἐγενήθη ἐπὶ τῆς γῆς (Jeremiah 5:30); φρικτὰ ἐποίησεν (18:13); 23:14, in each a neuter plural standing alone, horrible things. \"Horrible\" keeps it apart from φρίκη \"horror\" and δεινός \"terrible\". Form rows name this sense."
 
+- lemma: "φρικτῶς"
+  senses:
+    - sense: horribly
+      gloss: ["horribly"]
+      why: "(LXX, supplied.) Adverb of φρικτός \"horrible\": φρικτῶς καὶ ταχέως ἐπιστήσεται ὑμῖν (Wisdom 6:5)."
+
 - lemma: "φρικώδης"
   senses:
     - sense: dreadful
@@ -1513,6 +1597,12 @@
     - sense: name
       gloss: ["Phrourai"]
       why: "Greek Φρουραί (Esther 9:26), transliterated by the #182 scheme: Phrourai."
+
+- lemma: "φρουρέω"
+  senses:
+    - sense: ward
+      gloss: ["ward", "warded", "wards", "warding"]
+      why: "To keep watch, hold under guard (φρουρά \"garrison\"): ἐφρουρεῖτο εἰς τὴν ἀσίδηρον εἱρκτὴν κατακλεισθείς (Wisdom 17:16); 2 Corinthians 11:32; Galatians 3:23. \"Ward\" because φυλάσσω has \"guard\"."
 
 - lemma: "φρύαγμα"
   senses:
@@ -1591,6 +1681,12 @@
       gloss: ["growth"]
       why: "(LXX, supplied.) Growth, stature (φύω \"grow\"): ἀνέβη ἡ φυὴ τοῖς τείχεσιν Ἰερουσαλήμ, \"the growth went up to the walls of Jerusalem\" (2 Esdras 14:7, Nehemiah 4:7), the walls rising as the building went on."
 
+- lemma: "φῦκος"
+  senses:
+    - sense: rouge
+      gloss: ["rouge"]
+      why: "(LXX, supplied.) Seaweed, and the red paint made from it: καταχρίσας μίλτῳ καὶ φύκει ἐρυθήνας χρόαν αὐτοῦ (Wisdom 13:14). \"Rouge\": the red paint the verse names beside μίλτος."
+
 - lemma: "φύλαγμα"
   senses:
     - sense: observance
@@ -1608,6 +1704,12 @@
     - sense: duty
       gloss: ["duty", "duties"]
       why: "A charge kept, a duty of guarding: the Levites φυλάξουσιν τὰς φυλακὰς αὐτοῦ, \"will guard his duties\" (Numbers 3:7-8, 28, 32, 38), and ἡ φυλακὴ υἱῶν Γεδσών, the things in the Gershonites' charge (3:25, 31, 36; 4:28, 32; Leviticus 8:35; Numbers 1:53). \"Custody\" would read as imprisonment; \"charge\" is αἰτία's. Chosen by word override."
+
+- lemma: "φυλακίζω"
+  senses:
+    - sense: imprison
+      gloss: ["imprison", "imprisoned", "imprisons", "imprisoning"]
+      why: "To put in prison (φυλακή \"guard, prison\"): ἄξιοι μὲν γὰρ ἐκεῖνοι ... φυλακισθῆναι σκότει (Wisdom 18:4); Acts 22:19."
 
 - lemma: "φυλάκισσα"
   senses:
@@ -1702,6 +1804,12 @@
       plural: "bellows"
       gloss: ["bellows"]
       why: "(LXX, supplied.) A bellows (φυσάω \"blow\"): ἢ ὥσπερ φυσητὴρ χαλκέως ἐρρηγώς (Job 32:19), a smith's bellows burst. The English is singular and plural alike."
+
+- lemma: "φύσις"
+  senses:
+    - sense: nature
+      gloss: ["nature", "natures"]
+      why: "The nature of a thing, how it has grown (φύω \"grow\"): φύσεις ζώων (Wisdom 7:20); Romans 1:26, James 3:7."
 
 - lemma: "φυτεία"
   senses:
