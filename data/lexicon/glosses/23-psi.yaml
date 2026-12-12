@@ -35,6 +35,13 @@
       gloss: ["psaltery", "psalteries"]
       why: "(LXX, supplied.) A stringed instrument, the psaltery (Genesis 4:21); the word behind \"Psalter\"."
 
+- lemma: "ψάλτης"
+  senses:
+    - sense: praise-singer
+      person: true
+      gloss: ["praise-singer", "praise-singers"]
+      why: "(LXX, supplied.) One who sings praise to the strings (ψάλλω \"sing praise\"): ψάλται καὶ ψαλτῳδοί (1 Esdras 5:42), beside ψαλτῳδός \"psalm-singer\", so a word of its own; \"praise-singer\" as in ἱεροψάλτης \"sacred praise-singer\"."
+
 - lemma: "ψαλτός"
   senses:
     - sense: singable
@@ -67,6 +74,12 @@
     - sense: dapple-gray
       gloss: ["dapple-gray"]
       why: "(LXX, supplied.) Starling-colored (ψάρ \"starling\"): gray flecked with white, of horses, ἵπποι πυρροὶ καὶ ψαροὶ καὶ ποικίλοι καὶ λευκοί (Zechariah 1:8). \"Dapple-gray\" is the English horse color; it keeps apart from φαιός \"gray\", διάραντος \"dappled\" and ποικίλος \"many-colored\"."
+
+- lemma: "ψαύω"
+  senses:
+    - sense: brush
+      gloss: ["brush", "brushed", "brushes", "brushing"]
+      why: "(LXX, supplied.) To touch lightly, graze: ἵνα μὴ ψαύσειέν τι τοῦ σώματος αὐτῆς (4 Maccabees 17:1). \"Brush\" for the light touch."
 
 - lemma: "ψεκάς"
   senses:
@@ -285,11 +298,24 @@
       gloss: ["soul", "souls"]
       why: "Soul, the life of a living being, a living being itself. \"Soul\" everywhere in the literal layer, including the animals of Genesis 1 (ψυχὴ ζῶσα \"living soul\", 1:20-24, 30): the Greek uses the same phrase for animals and for the human in 2:7, and Paul quotes 2:7 in 1 Corinthians 15:45 (\"the first human, Adam, came to be into a living soul\"). \"Creature\" or \"being\" would hide that. \"Life\" (Matthew 16:25) is the owner's call when the New Testament is translated."
 
+- lemma: "ψυχικός"
+  senses:
+    - sense: psychical
+      gloss: ["psychical"]
+      why: "(LXX, supplied.) Of the soul (ψυχή), opposed to σωματικός \"bodily\": τῶν δὲ ἐπιθυμιῶν αἱ μέν εἰσιν ψυχικαί (4 Maccabees 1:32)."
+
 - lemma: "ψῦχος"
   senses:
     - sense: cold
       gloss: ["cold", "colds"]
       why: "Cold (Genesis 8:22, cold and heat; John 18:18; 2 Corinthians 11:27)."
+
+- lemma: "ψυχουλκέω"
+  senses:
+    - sense: agonize
+      voice: active
+      gloss: ["agonize", "agonized", "agonizes", "agonizing"]
+      why: "(LXX, supplied.) ψυχή + ἕλκω, to draw the soul, be in death's agony: ψυχουλκούμενοι (3 Maccabees 5:25); the passive is rendered active."
 
 - lemma: "ψυχρός"
   senses:

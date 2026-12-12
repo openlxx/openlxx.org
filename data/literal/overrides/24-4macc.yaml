@@ -1,0 +1,2831 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for 4 Maccabees (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# 4 Maccabees 17
+- word: "4macc.17.1#1"
+  tag: "V-IAI-3P"
+  why: "ἔλεγον third plural: its subject is τινές \"certain [ones]\" of the spearmen."
+- word: "4macc.17.1#3"
+  sense: also
+  why: "καί adverbial before the subject phrase, \"also\" some of the spearmen; no second verb for it to join."
+- word: "4macc.17.1#6"
+  sense: certain
+  after: "[ones]"
+  why: "τινές plural, the subject of ἔλεγον: \"one\" would make it singular."
+- word: "4macc.17.1#12"
+  sense: seize
+  why: "συλλαμβάνεσθαι πρὸς θάνατον: the passive of seizing a person for death, not conceiving."
+- word: "4macc.17.2#5"
+  sense: child
+  why: "σὺν ἑπτὰ παισίν: the mother's seven sons, her children, not servants (μήτηρ τῶν ἑπτὰ παίδων, 17:13)."
+- word: "4macc.17.2#6"
+  sense: dissolve
+  why: "καταλύσασα τὴν τοῦ τυράννου βίαν: undoing the tyrant's violence, not lodging."
+- word: "4macc.17.3#9"
+  sense: child
+  why: "τῶν παίδων: the mother's seven children (17:2)."
+- word: "4macc.17.5#15"
+  sense: child
+  why: "τοὺς ... ἑπτὰ παῖδας: the mother's seven children (17:2)."
+- word: "4macc.17.5#24"
+  sense: set-steadfastly
+  why: "ἐστήρισαι ἐν οὐρανῷ: set fast in heaven, the perfect passive of fixing in place, not of supporting."
+- word: "4macc.17.9#9"
+  sense: child
+  why: "ἑπτὰ παῖδες: the mother's seven children (17:2)."
+- word: "4macc.17.9#17"
+  sense: dissolve
+  why: "τὴν Ἐβραίων πολιτίαν καταλῦσαι: to undo a polity, not to lodge."
+- word: "4macc.17.9#18"
+  helper: ""
+  why: "θέλοντος agrees with τυράννου before it (\"of tyrant ... wanting\"); a second \"of\" after the infinitive does not read."
+- word: "4macc.17.10#1"
+  english: "Who"
+  why: "οἵ, nominative plural relative, takes up the persons of 17:9 (the priest, the woman, the seven children): \"Who\", not \"Which\"."
+- word: "4macc.17.10#2"
+  sense: also
+  why: "οἳ καί: adverbial \"also\" after the relative."
+- word: "4macc.17.10#3"
+  subject: ""
+  why: "The relative οἵ is the subject of ἐξεδίκησαν; a pronoun would add a second subject."
+- word: "4macc.17.10#14"
+  sense: brave
+  why: "τὰς βασάνους ὑπομείναντες: enduring torments, not waiting."
+- word: "4macc.17.13#9"
+  sense: child
+  why: "ἡ μήτηρ τῶν ἑπτὰ παίδων: her seven children (17:2)."
+- word: "4macc.17.14#6"
+  sense: world
+  why: "ὁ κόσμος beside ὁ τῶν ἀνθρώπων βίος as the onlookers of the contest: the world, not adornment."
+- word: "4macc.17.18#3"
+  sense: also
+  why: "δι’ ἣν καί: adverbial \"also\" after the relative."
+- word: "4macc.17.18#5"
+  lemma: "θεῖος"
+  tag: "A-DSM"
+  sense: divine
+  why: "τῷ θείῳ ... θρόνῳ: the adjective agreeing with θρόνῳ, \"the divine throne\", not θεῖον \"sulfur\"."
+
+# 4 Maccabees 18
+- word: "4macc.18.1#6"
+  sense: child
+  why: "ἀπόγονοι παῖδες: the descendants addressed as children of Abraam's stock, not servants."
+- word: "4macc.18.1#8"
+  tag: "V-PPM-2P"
+  why: "πείθεσθε τῷ νόμῳ: the passive imperative, \"be persuaded\" (be won over) by the law, not the active \"persuade\"."
+- word: "4macc.18.1#15"
+  tag: "V-PAM-2P"
+  why: "εὐσεβεῖτε joined by καί to the imperative πείθεσθε: a command, \"be godly\"."
+- word: "4macc.18.2#16"
+  sense: also
+  why: "οὐ μόνον ... ἀλλὰ καί: \"rather also\", adverbial καί."
+- word: "4macc.18.3#19"
+  sense: also
+  why: "οὐ μόνον ... ἀλλὰ καί: \"rather also\", adverbial καί."
+- word: "4macc.18.5#5"
+  sense: also
+  why: "καὶ ἐπὶ γῆς τετιμώρηται: adverbial \"also\" on earth, beside καὶ ἀποθανὼν κολάζεται after death; the subject ὁ τύραννος Ἀντίοχος stands before it."
+- word: "4macc.18.5#8"
+  subject: ""
+  why: "The subject ὁ τύραννος Ἀντίοχος opens the verse; a pronoun would add a second subject."
+- word: "4macc.18.5#15"
+  sense: in-any-way
+  why: "οὐδὲν οὐδαμῶς: the negation doubled after οὐδέν, which English would cancel (\"nothing ... in no way\")."
+- word: "4macc.18.5#22"
+  helper: "from"
+  why: "τῶν πατρίων ἐθνῶν ἐκδιαιτηθῆναι: the genitive of separation of ἐκδιαιτάω, set before its infinitive."
+- word: "4macc.18.6#16"
+  sense: child
+  why: "ἡ μήτηρ τῶν ἑπτὰ παίδων: her seven children (17:2)."
+- word: "4macc.18.6#17"
+  sense: also
+  why: "Ἔλεγεν ... καὶ ταῦτα: \"also these\", adverbial καί before the object."
+- word: "4macc.18.7#11"
+  tag: "V-IAI-1S"
+  why: "The mother speaks of herself (Ἐγὼ ἐγενήθην ..., οὐχ ὑπερέβην): ἐφύλασσον is \"I was guarding\"."
+- word: "4macc.18.10#1"
+  english: "who"
+  why: "ὅς takes up ὁ πατήρ, ἐκεῖνος (18:9), a person: \"who\"."
+- word: "4macc.18.11#2"
+  sense: slay
+  why: "τὸν ἀναιρεθέντα Ἅβελ ὑπὸ Κάιν: Habel slain by Kain, not taken away."
+- word: "4macc.18.11#4"
+  sense: by
+  why: "ὑπὸ Κάιν after a passive: the agent, \"by\"; the indeclinable name hides the genitive."
+- word: "4macc.18.13#3"
+  sense: also
+  why: "ἐδόξαζεν δὲ καί: adverbial \"also\" before the object."
+- word: "4macc.18.13#9"
+  english: "whom"
+  why: "ὅν takes up Δανιήλ, a person: \"whom\"."
+- word: "4macc.18.13#10"
+  sense: also
+  why: "ὃν καί: adverbial \"also\" after the relative."
+- word: "4macc.18.13#11"
+  subject: "he/she/it"
+  why: "ἐμακάριζεν in its relative clause: its subject is the teacher of 18:10-13, not Δανιήλ; the open pronoun."
+- word: "4macc.18.18#15"
+  sense: make
+  why: "ζῇν ποιήσω: \"I will make [to] live\", causing, not doing."
+- word: "4macc.18.21#10"
+  helper: "with"
+  why: "βασάνοις ποικίλαις ἀπέκτεινεν: the dative of means, \"with\" torments."
+- word: "4macc.18.23#4"
+  sense: child
+  why: "οἱ Ἀβραμιαῖοι παῖδες with their mother: her children (17:2)."
+- word: "4macc.18.24#1"
+  english: "to whom"
+  why: "ᾧ takes up τοῦ θεοῦ (18:23): \"to whom\"."
+
+# 4 Maccabees 7
+- word: "4macc.7.1#10"
+  sense: reason
+  why: "ὁ ... λογισμός: the faculty of reason steering through the passions, the book's theme."
+- word: "4macc.7.2#3"
+  helper: "by"
+  why: "ταῖς ... ἀπειλαῖς: the dative of means with a passive participle, maltreated by the threats."
+- word: "4macc.7.2#9"
+  helper: "by"
+  why: "ταῖς ... τρικυμίαις: the dative of means with a passive participle, poured over by the breakers."
+- word: "4macc.7.4#8"
+  sense: withstand
+  subject: ""
+  why: "ἀντέσχεν with a dative: a besieged city holding out against engines, not clinging to them; its subject πόλις stands before it, so no pronoun."
+- word: "4macc.7.4#18"
+  helper: "by"
+  why: "αἰκισμοῖς τε καὶ στρέβλαις: datives of means with the passive πυρπολούμενος."
+- word: "4macc.7.4#23"
+  subject: ""
+  why: "ἐκίνησεν: its subject ὁ πανάγιος ἐκεῖνος stands before it, past the participle phrase; no second pronoun."
+- word: "4macc.7.4#31"
+  sense: reason
+  why: "τὸν ... λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.7.6#19"
+  helper: "in"
+  why: "ἐκοινώνησας μιεροφαγίᾳ: κοινωνέω with a dative of what is shared, a share in the foul eating."
+- word: "4macc.7.7#6"
+  lemma: "θεῖος"
+  tag: "A-GSM"
+  why: "θείου βίου: the adjective \"divine\" agreeing with βίου, not the noun θεῖον \"sulfur\"."
+- word: "4macc.7.8#8"
+  helper: "by"
+  why: "ἰδίῳ αἵματι: the dative of means, by their own blood."
+- word: "4macc.7.8#11"
+  helper: "by"
+  why: "γενναίῳ ἱδρῶτι: the dative of means, by noble sweat."
+- word: "4macc.7.11#6"
+  helper: "with"
+  why: "τῷ θυμιατηρίῳ καθωπλισμένος: armed with the censer, a dative of means."
+- word: "4macc.7.11#15"
+  subject: ""
+  why: "ἐνίκησεν: its subject ὁ πατὴρ Ἀαρών stands before it, past the participle phrases; no second pronoun."
+- word: "4macc.7.12#12"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.7.14#4"
+  sense: reason
+  why: "τοῦ λογισμοῦ: the faculty of reason, the book's theme."
+- word: "4macc.7.14#6"
+  helper: "by"
+  why: "τῷ Ἰσακείῳ λογισμῷ: the dative of means with ἠκύρωσεν."
+- word: "4macc.7.14#8"
+  sense: reason
+  why: "λογισμῷ: the faculty of reason, the book's theme."
+- word: "4macc.7.16#19"
+  sense: reason
+  why: "ὁ εὐσεβὴς λογισμός: the faculty of reason, the book's theme."
+- word: "4macc.7.17#5"
+  sense: certain
+  after: "[ones]"
+  why: "τινες plural, the subject of εἴποιεν: \"one\" would make it singular."
+- word: "4macc.7.17#17"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.7.20#6"
+  sense: certain
+  after: "[ones]"
+  why: "τινας plural, the subject of the infinitive: \"one\" would make it singular."
+- word: "4macc.7.20#11"
+  sense: reason
+  why: "τὸν ἀσθενῆ λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.7.21#1"
+  sense: since
+  why: "ἐπεί gives the ground of the argument, not a time."
+- word: "4macc.7.22#9"
+  sense: brave
+  why: "πάντα πόνον ὑπομένειν: to endure every pain, not to wait."
+- word: "4macc.7.24#5"
+  sense: also
+  why: "καί adverbial before the subject μειρακίσκοι: even striplings; there is nothing for it to join."
+- word: "4macc.7.24#7"
+  helper: "by"
+  why: "τῷ ... λογισμῷ: the dative of means, philosophizing by the reason."
+- word: "4macc.7.24#10"
+  sense: reason
+  why: "λογισμῷ: the faculty of reason, the book's theme."
+- word: "4macc.7.24#12"
+  helper: "over"
+  why: "χαλεπωτέρων βασανιστηρίων ἐπεκράτησαν: the genitive object of ἐπικρατέω stands before it and takes the verb's \"over\" (rule fault: a noun genitive object before its verb keeps \"of\")."
+- verse: "4macc.7.3"
+  why: "ἐπὶ τὸν τῆς θανάτου νίκης λιμένα: τῆς goes with νίκης, θανάτου its genitive between (an article-disagrees error; rule fault: article + anarthrous genitive + noun). κατ’ οὐδένα τρόπον: οὐδείς of a thing, \"no\"."
+  literal:
+    - ["according to", 1]
+    - ["no", [2, no]]
+    - ["manner", 3]
+    - ["he/she/it turned about", [4, turn-about, "μετατρέπω"]]
+    - ["the tillers", 5, [8, tiller, "οἴαξ"]]
+    - ["of the godliness,", 6, 7]
+    - ["until", 9]
+    - ["which", 10]
+    - ["he/she/it sailed", [11, sail, "πλέω"]]
+    - ["upon", 12]
+    - ["the harbor", 13, 17]
+    - ["of the victory", 14, [16, victory, "νίκη"]]
+    - ["of death.", 15]
+- word: "4macc.7.4#4"
+  helper: ""
+  why: "πολλοῖς καὶ ποικίλοις μηχανήμασιν: the dative object of ἀντέσχεν \"withstood\", before its verb."
+- word: "4macc.7.4#21"
+  helper: "by"
+  why: "στρέβλαις: the dative of means, joined to αἰκισμοῖς by τε καί."
+- word: "4macc.7.5#12"
+  subject: ""
+  why: "περιέκλασεν: its subject ὁ πατὴρ Ἐλεάζαρος stands before it in the participle's phrase; no second pronoun."
+- word: "4macc.7.11#5"
+  helper: ""
+  why: "ὁ πατὴρ Ἀαρών: the name is in apposition to ὁ πατήρ, the father Aaron, not his genitive."
+- word: "4macc.7.18#3"
+  helper: ""
+  why: "τῆς εὐσεβείας προνοοῦσιν: the genitive object of προνοέω stands before its verb and takes no \"of\" (rule fault: a noun genitive object before its verb)."
+- word: "4macc.7.22#11"
+  subject: ""
+  why: "μακάριόν ἐστιν: its subject is the infinitive phrase πάντα πόνον ὑπομένειν, not a person."
+
+# 4 Maccabees 14
+- word: "4macc.14.3#2"
+  helper: ""
+  why: "ὦ + genitive is an exclamation, not a possessive: ὦ ἱερᾶς ... συμφωνίας \"O sacred ... symphony\", with no \"of\" (rule fault: ὦ + genitive of exclamation)."
+- word: "4macc.14.3#4"
+  helper: ""
+  why: "As word 2: the exclamatory genitive takes no \"of\"."
+- word: "4macc.14.3#11"
+  helper: ""
+  why: "As word 2: συμφωνίας is the head of the exclamatory genitive."
+- word: "4macc.14.8#4"
+  sense: heptad
+  why: "τὴν ἑβδομάδα: the seven brothers, the ἑβδομάς of 14:7, not a week."
+- word: "4macc.14.9#24"
+  sense: also
+  why: "ἀλλὰ καὶ πάσχοντες \"rather also suffering\": adverbial καί after ἀλλά, after οὐ μόνον."
+- word: "4macc.14.15#12"
+  english: "defend"
+  subject: ""
+  why: "τὰ μὲν ἥμερα ... προασπίζει: the neuter plural τὰ ἥμερα is the subject before its verb; the rules gave the verb its own \"he/she/it\" after the stated subject (a second actor). Plural English for the neuter plural subject, as the rules give it."
+- word: "4macc.14.17#11"
+  helper: "with"
+  why: "ἀλγοῦντα τῇ στοργῇ: the dative of cause, \"aching with the affection\"."
+- word: "4macc.14.19#3"
+  sense: also
+  why: "ὅπου γε καί \"where even also\": adverbial καί, no clause joined."
+- word: "4macc.14.19#15"
+  helper: "with"
+  why: "καθάπερ σιδήρῳ τῷ κέντρῳ πλήσσουσι: the dative of means, \"with iron, with the goad they smite\"."
+- word: "4macc.14.19#16"
+  helper: "with"
+  why: "As word 15."
+
+# 4 Maccabees 15
+- word: "4macc.15.5#7"
+  tag: "V-PAI-3P"
+  sense: exist
+  why: "ὑπάρχουσιν is the verb of the ὅσῳ clause (mothers exist weak-souled), not a dative participle, and its sense is being, not belonging."
+- word: "4macc.15.5#3"
+  sense: both
+  why: "ὅσῳ γὰρ καὶ ἀσθενόψυχοι καὶ πολυγονώτεραι: καί ... καί \"both ... and\"."
+- word: "4macc.15.9#5"
+  sense: also
+  why: "οὐ μὴν δέ, ἀλλὰ καί \"rather also\": adverbial καί after ἀλλά."
+- word: "4macc.15.10#17"
+  sense: also
+  why: "ὥστε καὶ μέχρι θανάτου \"so as also up to death\": adverbial καί."
+- word: "4macc.15.13#15"
+  sense: passion
+  why: "μητέρων ἀδάμαστα πάθη: the passions of mothers, the πάθη reason masters in 4 Maccabees."
+- word: "4macc.15.14#5"
+  sense: set-aflame
+  why: "καθ’ ἕνα στρεβλούμενον καὶ φλεγόμενον: each son being set aflame, a true passive, not flaring."
+- word: "4macc.15.24#11"
+  sense: variety
+  why: "τὴν τῶν στρεβλῶν πολύπλοκον ποικιλίαν: the variety of the racks, not embroidery."
+- word: "4macc.15.26#8"
+  lemma: "σωτήριος"
+  tag: "A-ASF"
+  why: "θανατηφόρον τε καὶ σωτήριον: two adjectives of the ψῆφοι (feminine), death-bearing and salvific, not the noun σωτήριον."
+- word: "4macc.15.28#3"
+  tag: "A-GSF"
+  why: "τῆς θεοσεβοῦς ... καρτερίας: the two-ending adjective agrees with καρτερίας (feminine), its article τῆς."
+
+# 4 Maccabees 16
+- word: "4macc.16.1#10"
+  sense: child
+  why: "ἑπτὰ παίδων μήτηρ: the mother's sons, children, not servants."
+- word: "4macc.16.1#12"
+  sense: brave
+  why: "ὑπέμεινεν τὰς ... βασάνους: endured the torments, ὑπομένω's sense brave."
+- word: "4macc.16.1#24"
+  sense: passion
+  why: "αὐτοκράτωρ ... τῶν παθῶν ὁ εὐσεβὴς λογισμός: the passions, the thesis of 4 Maccabees."
+- word: "4macc.16.5#5"
+  sense: that
+  why: "ἐπιλογίσασθαι, ὅτι: the content of the reckoning, \"that\"."
+- word: "4macc.16.6#9"
+  sense: child
+  why: "ἑπτὰ παῖδας τεκοῦσα: having borne seven children."
+- word: "4macc.16.8#5"
+  sense: child
+  why: "ὦ παῖδες: the mother addresses her children."
+- word: "4macc.16.8#7"
+  sense: brave
+  why: "πολλὰς ὑπέμεινα ὠδῖνας: endured many pangs."
+- word: "4macc.16.9#4"
+  sense: child
+  why: "τῶν ἐμῶν παίδων: the mother's children."
+- word: "4macc.16.9#2"
+  helper: ""
+  why: "ὦ τῶν ἐμῶν παίδων: ὦ + genitive is an exclamation, not a possessive, so no \"of\" (rule fault: ὦ + genitive of exclamation)."
+- word: "4macc.16.13#23"
+  english: "was impelling"
+  subject: "she"
+  why: "προετρέπετο: the generator spells \"impeling\" (impel is not in the doubling list; reported). The feminine participles ἔχουσα ... ἱκετεύουσα give \"she\", as the rules did."
+- word: "4macc.16.14#12"
+  sense: also
+  why: "διὰ καρτερίαν καὶ τύραννον ἐνίκησας \"you conquered also tyrant\": adverbial καί."
+- word: "4macc.16.14#22"
+  helper: "than"
+  why: "δυνατωτέρα ... ἀνδρός: the genitive of comparison after the comparative, separated from it (rule fault: \"than\" only right after the comparative)."
+- word: "4macc.16.15#7"
+  sense: child
+  why: "μετὰ τῶν παίδων: the mother's sons."
+- word: "4macc.16.15#16"
+  sense: child
+  why: "τοῖς παισίν: the mother's sons."
+- word: "4macc.16.16#2"
+  sense: child
+  why: "Ὦ παῖδες: the mother addresses her sons."
+- word: "4macc.16.17#3"
+  before: "[it is]"
+  why: "αἰσχρὸν ... ὑπομένειν ...: a verbless clause whose subject is the infinitives; it does not read without the linking words."
+- word: "4macc.16.17#8"
+  sense: brave
+  why: "ὑπομένειν τὰς ... ἀλγηδόνας: endure the sorenesses."
+- word: "4macc.16.19#7"
+  sense: brave
+  why: "πάντα πόνον ὑπομένειν: endure every pain."
+- word: "4macc.16.20#3"
+  sense: also
+  why: "δι’ ὃν καὶ ὁ πατὴρ ἡμῶν \"because of whom also our father\": adverbial καί."
+- word: "4macc.16.21#19"
+  sense: brave
+  why: "ὑπέμειναν: they endured, as the brothers and the mother."
+- word: "4macc.16.23#1"
+  before: "[it is]"
+  why: "ἀλόγιστον γὰρ ... μὴ ἀνθίστασθαι: a verbless clause whose subject is the infinitive; it does not read without the linking words."
+- word: "4macc.16.25#3"
+  sense: also
+  why: "ἔτι δὲ καί \"but further also\": adverbial καί."
+
+# 4 Maccabees 8
+- word: "4macc.8.1#7"
+  subject: ""
+  why: "ἐνικήθη: its subject ὁ τύραννος follows past the predicate περιφανής; no pronoun."
+- word: "4macc.8.2#6"
+  english: "others"
+  why: "ἄλλους plural with no noun: the others brought out, not one."
+- word: "4macc.8.3#5"
+  subject: ""
+  why: "παρῆσαν: its subject ἑπτὰ ἀδελφοί follows; no pronoun."
+- word: "4macc.8.4#12"
+  subject: ""
+  why: "ᾔσθετο: its subject ὁ τύραννος stands before it in the participle's phrase; no pronoun."
+- word: "4macc.8.4#25"
+  sense: near
+  why: "πλησίον καλέσας: the adverb, having called [them] near, not the noun \"neighbor\"."
+- word: "4macc.8.5#5"
+  sense: by
+  why: "καθ’ ἑνὸς ἑκάστου ὑμῶν: κατά + genitive of each one in turn, not against him."
+- word: "4macc.8.6#2"
+  sense: also
+  why: "ἀλλὰ καί after οὐ μόνον: \"rather also\"."
+- word: "4macc.8.6#3"
+  sense: exhort
+  why: "παρακαλῶ + participle and infinitive: urging them to enjoy his friendship, not comforting them."
+- word: "4macc.8.6#12"
+  sense: just-as
+  why: "ὥσπερ ... οὕτως καί: the comparison \"just as ... so also\"."
+- word: "4macc.8.6#20"
+  sense: also
+  why: "οὕτως καί: \"so also\", answering ὥσπερ."
+- word: "4macc.8.7#4"
+  sense: office
+  why: "ἀρχὰς ... ἡγεμονικὰς λήμψεσθε: posts of command he offers, not beginnings."
+- word: "4macc.8.8#8"
+  helper: "in"
+  why: "ἐντρυφήσατε ταῖς νεότησιν ὑμῶν: the dative of what one revels in."
+- word: "4macc.8.9#1"
+  sense: since
+  why: "ἐπεί gives the ground (otherwise), not a time."
+- word: "4macc.8.10#5"
+  sense: also
+  why: "οὓς καί: \"whom also\" the enemy pities; καί adverbial."
+- word: "4macc.8.10#15"
+  subject: ""
+  why: "οἰκτείρομαι: its subject ὁ πολέμιος ἔγωγε stands before it; no second \"I\"."
+- word: "4macc.8.11#13"
+  subject: ""
+  why: "ἀπόκειται: its subject is οὐδέν before it; no pronoun."
+- word: "4macc.8.14#9"
+  subject: ""
+  why: "ἔσται: its subject is ἣν ... δίκην, the justice which they revere (the antecedent drawn into the relative's case); no pronoun."
+- word: "4macc.8.14#12"
+  helper: ""
+  why: "παρανομήσασιν agrees with ὑμῖν: to you having acted unlawfully; no second \"to\"."
+- word: "4macc.8.15#13"
+  sense: also
+  why: "ἀλλὰ καί after οὐ μόνον: \"rather also\"."
+- word: "4macc.8.15#22"
+  sense: tyranny
+  why: "τὴν τυραννίδα αὐτοῦ: the tyrant's despotic rule, which they dissolved."
+- word: "4macc.8.15#24"
+  sense: dissolve
+  why: "τὴν τυραννίδα ... κατέλυσαν: they undid his tyranny, not lodged."
+- word: "4macc.8.18#1"
+  sense: why
+  why: "τί with a verb and its object ἑαυτούς: \"why\", not the object."
+- word: "4macc.8.18#2"
+  helper: "with"
+  why: "βουλήμασιν κενοῖς: the dative of means, gladdening with empty intentions."
+- word: "4macc.8.20#4"
+  tag: "N-APF"
+  why: "τὰς ἑαυτῶν ἡλικίας: accusative plural with τάς, the object of ἐλεήσωμεν."
+- word: "4macc.8.22#12"
+  helper: ""
+  why: "φοβηθεῖσιν agrees with ἡμῖν: us having feared the king; no second \"to\"."
+- word: "4macc.8.23#1"
+  sense: why
+  why: "τί with a verb and its object ἑαυτούς: \"why\", not the object."
+- word: "4macc.8.23#12"
+  sense: world
+  why: "τοῦ γλυκέος κόσμου: the sweet world they would leave with life, beside τοῦ ἡδίστου βίου."
+- word: "4macc.8.29#18"
+  sense: same
+  english: "same"
+  why: "ἀπὸ τῆς αὐτῆς ψυχῆς: article + αὐτός, \"the same\" soul, not \"her\" (rule fault: article + αὐτός after ἀπό)."
+- word: "4macc.8.10#4"
+  english: "whom"
+  why: "οὓς takes up ἑαυτούς, the young men themselves: persons, \"whom\"."
+- verse: "4macc.8.5"
+  why: "οὐ μόνον συμβουλεύω ... ἀλλὰ καὶ παρακαλῶ (8:6): \"not only do I advise\"; the rules joined οὐ to the verb, \"I do not advise only\", a denial the Greek does not make. τὴν αὐτὴν τῷ προβασανισθέντι γέροντι μανίαν: the article's noun μανίαν goes with it, the dative of comparison after (rule fault: article + adjective + dative phrase + noun)."
+  literal:
+    - ["O", 1]
+    - ["young men,", [2, young-man, "νεανίας"]]
+    - ["kindly", 3]
+    - ["I", 4]
+    - ["by", [5, by]]
+    - ["one", 6]
+    - ["each", 7]
+    - ["of you", 8]
+    - ["marvel at", 9]
+    - ["the beauty;", 10, [11, beauty, "κάλλος"]]
+    - ["and", 12]
+    - ["the multitude", 13, 14]
+    - ["of so many", 15]
+    - ["brothers", 16]
+    - ["esteeming highly,", [17, esteem-highly, "ὑπερτιμάω"]]
+    - ["not", 18]
+    - ["only", [19, only]]
+    - ["I advise", 20]
+    - ["not", 21]
+    - ["to be mad", [22, be-mad, "μαίνομαι"]]
+    - ["the same", 23, [24, same]]
+    - ["madness", 28]
+    - ["to the aged man", 25, [27, aged-man, "γέρων"]]
+    - ["having been tortured before,", [26, torture-before, "προβασανίζω"]]
+- verse: "4macc.8.6"
+  why: "τῆς ἐμῆς ἀπολαῦσαι φιλίας: the possessive and its noun split by the infinitive, \"to enjoy my friendship\"; the rules gave \"of my [one] to enjoy friendship\" (rule fault: article + possessive adjective with its noun after a verb)."
+  literal:
+    - ["rather", 1]
+    - ["also", [2, also]]
+    - ["I exhort", [3, exhort]]
+    - ["having yielded", [4, yield, "συνείκω"]]
+    - ["to me", 5]
+    - ["to enjoy", [8, enjoy, "ἀπολαύω"]]
+    - ["my", [6, absorbed], 7]
+    - ["friendship;", [9, friendship, "φιλία"]]
+    - ["for", 11]
+    - ["may I be able", 10]
+    - ["just as", [12, just-as]]
+    - ["to chastise", [13, chastise, "κολάζω"]]
+    - ["the [ones] disobeying", 14, [15, disobey, "ἀπειθέω"]]
+    - ["my", 16]
+    - ["injunctions,", [17, absorbed], [18, injunction, "ἐπίταγμα"]]
+    - ["so", 19]
+    - ["also", [20, also]]
+    - ["to do kindness", [21, do-kindness, "εὐεργετέω"]]
+    - ["the [ones] complying", 22, [23, comply, "εὐπειθέω"]]
+    - ["with me.", 24]
+- verse: "4macc.8.12"
+  why: "εἰς τὸ ἔμπροσθεν προτεθῆναι τὰ βασανιστήρια: τό goes with the adverb ἔμπροσθεν (\"into the [place] ahead\"), and τὰ βασανιστήρια is the passive infinitive's subject; the rules made τό the infinitive's article, \"into the torture devices' being set forth ahead of\" (rule fault: εἰς τό + adverb before an infinitive). ὅπως καί: \"also\"."
+  literal:
+    - ["But", 2]
+    - ["these", 1]
+    - ["saying,", 3]
+    - ["he ordered", 4]
+    - ["the torture devices", 9, [10, torture-device, "βασανιστήριον"]]
+    - ["to be set forth", [8, set-forth, "προτίθημι"]]
+    - ["into", 5]
+    - ["the", 6]
+    - ["[place]"]
+    - ["ahead,", [7, ahead]]
+    - ["in order that", 11]
+    - ["also", [12, also]]
+    - ["through", 13]
+    - ["the fear", 14, 15]
+    - ["he/she/it may persuade", [16, persuade, "πείθω"]]
+    - ["them", 17]
+    - ["to eat foul food.", [18, eat-foul-food, "μιαροφαγέω"]]
+- verse: "4macc.8.16"
+  why: "ποίοις ἂν ἐχρήσαντο λόγοις; οὐχὶ τούτοις;: ποίοις goes with λόγοις, the dative object of χράομαι (\"what sort of words would they have used?\"), and οὐχὶ τούτοις asks again with the same verb understood, \"not these?\"; the rules gave \"to what sort of they would have used words? [Is] not to these?\" (rule fault: an interrogative adjective split from its noun; a verbless οὐχί question after a verb). τινες plural, \"certain [ones]\"."
+  literal:
+    - ["And yet", 1]
+    - ["let us reckon;", [2, reckon, "λογίζομαι"]]
+    - ["if", 3]
+    - ["faint-souled", [4, faint-souled, "δειλόψυχος"]]
+    - ["certain", [5, certain]]
+    - ["[ones]"]
+    - ["were", 6]
+    - ["and", 7]
+    - ["unmanly", [8, unmanly, "ἄνανδρος"]]
+    - ["in", 9]
+    - ["them,", 10]
+    - ["what sort of", [11, what-sort-of, "ποῖος"]]
+    - ["words", 14]
+    - ["would they have used?", [12, unrendered], [13, use, "χράομαι"]]
+    - ["not", [15, not]]
+    - ["these?", 16]
+- verse: "4macc.8.17"
+  why: "βασιλέως ἡμᾶς παρακαλοῦντος καὶ ἐπὶ εὐεργεσίᾳ φωνοῦντος: a genitive absolute, the king exhorting us (rule fault: its subject before the object pronoun and the participle). μὴ πεισθείημεν αὐτῷ;: the cowards' own question whether they should not obey, μή with the optative; the μή-question rule dropped the negation, \"may we be persuaded to him?\", which asks the opposite."
+  literal:
+    - ["O", 1]
+    - ["miserable", [2, miserable, "τάλας"]]
+    - ["[are]"]
+    - ["we,", 3]
+    - ["and", 4]
+    - ["very", 5]
+    - ["senseless;", 6]
+    - ["king", 7]
+    - ["exhorting", [9, exhort]]
+    - ["us", 8]
+    - ["and", 10]
+    - ["calling aloud", [13, call-aloud, "φωνέω"]]
+    - ["upon", 11]
+    - ["good deed,", 12]
+    - ["may we not be persuaded", [14, not], [15, persuade, "πείθω"]]
+    - ["by him?", 16]
+- verse: "4macc.8.26"
+  why: "ἡ τοσαύτη ἐντέτηκεν φιλονεικία, καὶ ἡ θανατηφόρος ἀρέσκει καρτερία: each article and adjective with its noun split by the verb (rule fault: article + adjective, verb, noun); ἐντέτηκεν with ἡμῖν, \"has melted into us\"."
+  literal:
+    - ["From where", 1]
+    - ["the so much", 3, [4, so-much, "τοσοῦτος"]]
+    - ["contentiousness", 6]
+    - ["has melted into", [5, melt-into, "ἐντήκω"]]
+    - ["us,", 2]
+    - ["and", 7]
+    - ["the death-bearing", 8, [9, death-bearing, "θανατηφόρος"]]
+    - ["fortitude", [11, fortitude, "καρτερία"]]
+    - ["pleases,", [10, please, "ἀρέσκω"]]
+    - ["being present", 12]
+    - ["with", 13]
+    - ["tranquility", [14, tranquility, "ἀταραξία"]]
+    - ["to live", 15]
+    - ["having been persuaded", [18, persuade, "πείθω"]]
+    - ["by the king?", 16, 17]
+- word: "4macc.7.4#6"
+  helper: ""
+  why: "ποικίλοις μηχανήμασιν: joined by καί to πολλοῖς, the same dative object of ἀντέσχεν \"withstood\"."
+
+# 4 Maccabees 1
+- word: "4macc.1.1#7"
+  subject: ""
+  why: "The subject ὁ εὐσεβὴς λογισμός is stated after the genitive; no second pronoun."
+- word: "4macc.1.1#13"
+  english: "would advise"
+  subject: "I"
+  why: "συμβουλεύσαιμ’ ἂν: optative with ἄν, potential (\"would\"); the rules read the ἄν as \"ever\" after the εἰ clause."
+- word: "4macc.1.1#14"
+  sense: unrendered
+  why: "ἄν of the potential optative συμβουλεύσαιμ’ ἄν, said by \"would\"."
+- word: "4macc.1.2#3"
+  after: "[is]"
+  why: "ἀναγκαῖος ... ὁ λόγος: a verbless clause, \"necessary ... the word\" does not read without the linking verb."
+- word: "4macc.1.5#13"
+  helper: "of"
+  why: "λήθης καὶ ἀγνοίας is the genitive object of δεσπόζει, set before it: \"of forgetfulness\", not its subject."
+- word: "4macc.1.7#10"
+  sense: that
+  why: "ὅτι after ἐπιδεῖξαι \"exhibit\" gives what is shown: a content clause."
+- word: "4macc.1.8#3"
+  sense: more
+  why: "πολὺ πλέον \"much more\": the comparative πλέον, not \"more many\"."
+- word: "4macc.1.8#10"
+  sense: on-behalf-of
+  why: "ὑπὲρ ἀρετήν, those having died for virtue (as ὑπὲρ τῆς καλοκἀγαθίας, 1:10), not \"beyond\"."
+- word: "4macc.1.11#28"
+  sense: tyranny
+  why: "τυραννίς here is the tyrant's rule over the nation, put down by the brothers, not a princess."
+- word: "4macc.1.8#12"
+  helper: ""
+  why: "τῶν ... ἀποθανόντων is one phrase with its article; the participle takes no second \"of\"."
+- word: "4macc.1.12#2"
+  sense: also
+  why: "ἀλλὰ καί: \"rather also\"."
+- word: "4macc.1.12#22"
+  sense: veer
+  why: "τρέψομαι εἰς τὸν ... λόγον: the middle, \"I will turn\" to the account, not \"rout\"."
+- word: "4macc.1.12#14"
+  english: "am wont"
+  subject: "I"
+  why: "εἴωθα is a perfect with present sense, \"I am wont\", as οἶδα."
+- word: "4macc.1.14#9"
+  sense: passion
+  why: "πάθος here is the passion that reason masters, set beside λογισμός, as παθῶν in the same verse."
+- word: "4macc.1.14#17"
+  subject: ""
+  why: "The subject ὁ λογισμός follows; no second pronoun."
+- word: "4macc.1.16#13"
+  sense: cause
+  why: "αἰτία here is the cause of things, beside θείων καὶ ἀνθρωπίνων πραγμάτων, not a charge."
+- word: "4macc.1.17#8"
+  lemma: "παιδεία"
+  tag: "N-NSF"
+  why: "Swete's παιδία is παιδεία (-ία for -εία, as ἀνδρία for ἀνδρεία): ἡ τοῦ νόμου παιδία δι’ ἧς ... μανθάνομεν, the law's teaching through which we learn; the feminine article and relative rule out παιδίον."
+- word: "4macc.1.19#3"
+  after: "[is]"
+  why: "κυριωτάτη δὲ πάντων ἡ φρόνησις: a verbless clause, predicate first."
+- word: "4macc.1.20#4"
+  subject: ""
+  why: "The subject φύσεις stands before the verb; no second pronoun."
+- word: "4macc.1.20#15"
+  sense: also
+  why: "καί before περὶ τὴν ψυχήν is \"also\": each has grown also around the soul."
+- word: "4macc.1.20#19"
+  subject: ""
+  why: "The subject ἑκάτερον stands before the verb."
+- word: "4macc.1.21#3"
+  sense: also
+  why: "πολλαὶ δὲ καὶ περὶ τὴν ἡδονήν: καί \"also\", not joining."
+- word: "4macc.1.24#4"
+  sense: passion
+  why: "πάθος here is a passion of the soul (θυμός, the passion common to pleasure and pain)."
+- word: "4macc.1.26#1"
+  sense: according-to
+  why: "κατὰ ψυχῆς, in respect of the soul, set against κατὰ τὸ σῶμα (1:27): not \"against\"."
+- word: "4macc.1.29#18"
+  subject: ""
+  why: "The subject ὁ πανγέωργος λογισμός is stated; the participle's \"he\" would double it."
+- word: "4macc.1.33#15"
+  subject: ""
+  why: "The subject ὁ λογισμός follows the infinitive; no second pronoun."
+- word: "4macc.1.34#8"
+  helper: "from"
+  why: "παντοίων βρωμάτων is the genitive of ἀπεχόμεθα \"keep away from\", set before it."
+- word: "4macc.1.6#25"
+  sense: dissolve
+  why: "καταλῦσαι of the passions: reason does not dissolve them, it does not yield to them; not \"lodge\"."
+- word: "4macc.1.35#1"
+  tag: "V-PPI-3S"
+  sense: check
+  subject: ""
+  english: "are checked"
+  why: "ἀντέχεται (a singular verb with the neuter plural subject: English plural) with ὑπὸ τοῦ σώφρονος νοός is passive, \"are checked\"; its subject τὰ ... πάθη follows."
+- word: "4macc.1.35#13"
+  subject: ""
+  why: "The subject πάντα τὰ τοῦ σώματος κινήματα follows; no second pronoun."
+# 4 Maccabees 2
+- word: "4macc.2.2#8"
+  helper: "by"
+  why: "τῷ λογισμῷ is the dative of means: Ioseph mastered by reason, not \"to\" it."
+- word: "4macc.2.3#9"
+  helper: "by"
+  why: "τῷ λογισμῷ is the dative of means, as in 2:2."
+- word: "4macc.2.4#13"
+  sense: also
+  why: "οὐ μόνον ... ἀλλὰ καί: \"rather also\"."
+- word: "4macc.2.6#10"
+  sense: more
+  why: "πολὺ πλέον \"much more\", as in 1:8."
+- word: "4macc.2.6#11"
+  english: "would persuade"
+  subject: "I"
+  why: "πείσαιμ’ ἄν: optative with ἄν, potential (\"would\"), as in 1:1."
+- word: "4macc.2.6#12"
+  sense: unrendered
+  why: "ἄν of the potential optative, said by \"would\"."
+- word: "4macc.2.6#14"
+  sense: that
+  why: "ὅτι after πείσαιμι \"persuade\" gives what one is persuaded of: a content clause."
+- word: "4macc.2.8#1"
+  sense: for-instance
+  why: "αὐτίκα γοῦν brings an example of the law's mastery, \"for instance\", not \"right away\"."
+- word: "4macc.2.9#25"
+  subject: "it"
+  after: "[possible]"
+  why: "ἔστιν with an infinitive, ἔστιν ἐπιγνῶναι, is impersonal, \"it is [possible] to recognize\"; \"he/she/it is to recognize\" names no subject the Greek has."
+- word: "4macc.2.10#4"
+  sense: also
+  why: "καὶ τῆς πρὸς γονεῖς εὐνοίας: the law masters also the goodwill to parents; καί \"also\"."
+- word: "4macc.2.10#9"
+  subject: ""
+  why: "The subject ὁ νόμος is stated at the head of the verse."
+- word: "4macc.2.13#7"
+  sense: also
+  why: "ὅπου καὶ ἔχθραν: \"where also enmity\"."
+- word: "4macc.2.16#12"
+  sense: also
+  why: "ὥσπερ καὶ τὸν θυμόν: \"as also the fury\"."
+- word: "4macc.2.17#5"
+  sense: against
+  why: "κατὰ Δαθὰν καὶ Ἀβειρών: angered against them (κατ’ αὐτῶν in the same verse); the indeclinable names hide the genitive."
+- word: "4macc.2.17#10"
+  helper: "by"
+  why: "θυμῷ, like λογισμῷ after it, is the dative of means: he did nothing by fury."
+- word: "4macc.2.17#11"
+  sense: anything
+  why: "τι after οὐ, the neuter \"anything\", not \"one\"."
+- word: "4macc.2.17#14"
+  subject: ""
+  why: "The subject Μωσῆς is stated in the verse with its participle θυμούμενος."
+- word: "4macc.2.17#16"
+  helper: "by"
+  why: "λογισμῷ is the dative of means: by reason he arbitrated the fury."
+- word: "4macc.2.17#19"
+  subject: ""
+  why: "The subject Μωσῆς is stated in the verse; the two verbs share it."
+- word: "4macc.2.18#17"
+  sense: the
+  english: "the [things]"
+  why: "τὰ μὲν ... τὰ δέ: the second article is \"the [things]\" like the first, not the pronoun \"they\"."
+- word: "4macc.2.18#19"
+  sense: also
+  why: "τὰ δὲ καὶ ἀκυρῶσαι: \"but others also to nullify\"; καί \"also\"."
+- word: "4macc.2.19#8"
+  helper: ""
+  why: "Ἰακώβ is in apposition to ὁ πάνσοφος ἡμῶν πατήρ, \"our father Iakob\", not its genitive."
+- word: "4macc.2.19#14"
+  subject: ""
+  why: "The subject ὁ πάνσοφος ἡμῶν πατὴρ Ἰακώβ is stated before the verb."
+- word: "4macc.2.19#16"
+  helper: "by"
+  why: "μὴ λογισμῷ, dative of means: having massacred not by reason."
+- word: "4macc.2.19#22"
+  after: "[is]"
+  why: "Ἐπικατάρατος ὁ θυμὸς αὐτῶν: a verbless curse inside the question, \"Cursed [is] their fury\"."
+- word: "4macc.2.20#4"
+  subject: ""
+  why: "The subject ὁ λογισμός follows the genitive; no second pronoun."
+- word: "4macc.2.22#7"
+  tag: "A-ASM"
+  why: "τὸν ἱερὸν ἡγεμόνα νοῦν: ἱερόν is the adjective with the masculine νοῦν, not the noun \"temple\"."
+- word: "4macc.2.24#12"
+  helper: "of"
+  why: "λήθης καὶ ἀγνοίας is the genitive object of κρατεῖ, set before it, as in 1:5."
+# 4 Maccabees 3
+- word: "4macc.3.1#1"
+  subject: ""
+  why: "The subject ὁ λογισμός follows the predicate; no second pronoun."
+- word: "4macc.3.2#11"
+  helper: "to"
+  why: "δουλωθῆναι τῇ ἐπιθυμίᾳ: to be enslaved to desire; the dative is the master, not \"with\"."
+- word: "4macc.3.3#12"
+  before: "[it is]"
+  why: "ἀλλὰ τῷ θυμῷ δυνατὸν βοηθῆσαι: δυνατόν with no verb is impersonal; \"rather to the fury mighty to help\" does not read."
+- word: "4macc.3.4#13"
+  after: "[is]"
+  why: "δυνατὸν ὁ λογισμὸς συμμαχῆσαι: a verbless clause, \"mighty [is] the calculation to ally\"."
+- word: "4macc.3.7#6"
+  sense: assail
+  why: "προσβάλλων τοῖς ἀλλοφύλοις: attacking the foreigners in battle, not \"putting forward\"."
+- word: "4macc.3.8#11"
+  tag: "A-ASF"
+  why: "τὴν βασίλειον σκηνήν: βασίλειος has two endings, and βασίλειον is the feminine accusative with σκηνήν."
+- word: "4macc.3.8#13"
+  subject: "he"
+  why: "ἦλθεν: Dauid is the one who came, and the participles ἱδρῶν, κεκμηκώς give the masculine; the rules gave \"it\"."
+- word: "4macc.3.10#12"
+  subject: ""
+  why: "The subject ὁ βασιλεύς is stated at the head of the verse."
+- word: "4macc.3.12#2"
+  helper: ""
+  why: "τῶν ὑπερασπιστῶν ... σχετλιαζόντων is a genitive absolute, \"the protectors ... complaining\", with no \"of\"."
+- word: "4macc.3.12#9"
+  helper: ""
+  why: "The participle of the genitive absolute takes no \"of\"."
+- word: "4macc.3.12#21"
+  subject: ""
+  why: "The subject δύο νεανίσκοι στρατιῶται καρτεροί is stated; no second pronoun."
+- word: "4macc.3.12#25"
+  subject: ""
+  why: "Joined by καί to καθωπλίσαντο, with the same stated subject."
+- word: "4macc.3.15#3"
+  sense: also
+  why: "ὁ δὲ καὶ περὶ τὴν δίψαν διαπυρούμενος: \"he also\", καί not joining."
+- word: "4macc.3.15#8"
+  subject: ""
+  why: "The subject is ὁ δέ, \"he\", at the head of the verse; no second pronoun."
+- word: "4macc.3.16#2"
+  sense: set-against
+  why: "ἀντιθεὶς τῇ ἐπιθυμίᾳ τὸν λογισμόν: reason set against desire, not one thing put in place of another."
+- word: "4macc.3.19#3"
+  sense: also
+  why: "Ἤδη δὲ καὶ ὁ καιρός: \"also the season\"."
+- word: "4macc.3.20#16"
+  sense: also
+  why: "ὥστε καὶ τὸν ... βασιλέα: \"so as also the king\"; the next καί begins καὶ ... καί \"both ... and\"."
+- word: "4macc.3.20#24"
+  sense: both
+  why: "καὶ χρήματα ... καὶ τὴν πολιτίαν: \"both ... and\"."
+- word: "4macc.17.17#1"
+  sense: intensive
+  english: "Himself"
+  why: "Αὐτός ... ὁ τύραννος: the intensive with the subject, \"the tyrant himself\", not a second subject \"He\"."
+- word: "4macc.17.17#7"
+  tag: "A-NSN"
+  why: "ὅλον τὸ συνέδριον joined by καί to ὁ τύραννος: a nominative, part of the subject of ἐξεθαύμασαν."
+- word: "4macc.17.17#8"
+  tag: "T-NSN"
+  why: "τὸ συνέδριον: nominative, part of the subject (17:17#7)."
+- word: "4macc.17.17#9"
+  tag: "N-NSN"
+  why: "τὸ συνέδριον: nominative, part of the subject (17:17#7)."
+- word: "4macc.17.17#11"
+  subject: ""
+  why: "ὁ τύραννος καὶ ὅλον τὸ συνέδριον αὐτῶν is the subject of ἐξεθαύμασαν; a pronoun would add a second subject."
+- word: "4macc.18.11#17"
+  helper: ""
+  why: "τὸν ἐν φυλακῇ Ἰωσήφ: the article's name, \"the [one] in custody, Ioseph\", not his genitive."
+- word: "4macc.18.12#6"
+  helper: ""
+  why: "τὸν ζηλωτὴν Φινεές: the name in apposition to ζηλωτήν, not its genitive."
+- word: "4macc.18.13#8"
+  helper: ""
+  why: "τὸν ἐν λάκκῳ λεόντων Δανιήλ: the article's name, not a genitive of λεόντων."
+- word: "4macc.18.15#5"
+  tag: "N-ASM"
+  why: "τὸν ὑμνογράφον ... Δαυεὶδ τὸν λέγοντα: the name between the article's noun and the participle is accusative, the object of ἐμελῴδει; the subject is the father of 18:10."
+- word: "4macc.18.17#8"
+  tag: "T-NPN"
+  why: "τὰ ὀστᾶ τὰ ξηρὰ ταῦτα is the subject of ζήσεται: nominative."
+- word: "4macc.18.17#9"
+  tag: "N-NPN"
+  why: "τὰ ὀστᾶ, the subject of ζήσεται: nominative."
+- word: "4macc.18.17#10"
+  tag: "T-NPN"
+  why: "τὰ ξηρά, attributive to the subject τὰ ὀστᾶ: nominative plural."
+- word: "4macc.18.17#11"
+  tag: "A-NPN"
+  why: "ξηρά agrees with τὰ ὀστᾶ: neuter plural, not feminine singular."
+- word: "4macc.18.17#12"
+  tag: "D-NPN"
+  why: "ταῦτα agrees with the subject τὰ ὀστᾶ: nominative."
+- word: "4macc.18.16#5"
+  english: "the [one]"
+  why: "τὸν λέγοντα: the article with its participle, \"the [one] saying\", as in 18:17."
+
+# 4 Maccabees 9
+- word: "4macc.9.1#1"
+  sense: why
+  why: "Τί μέλλεις: \"why\" do you delay, not the object of μέλλω."
+- word: "4macc.9.2#9"
+  helper: ""
+  why: "τῇ ... εὐπειθείᾳ: the dative object of χρησαίμεθα \"we may use\"."
+- word: "4macc.9.2#13"
+  helper: ""
+  why: "συμβούλῳ: in apposition to εὐπειθείᾳ, obedience to the law as counselor; no second \"to\"."
+- word: "4macc.9.2#15"
+  lemma: "γνῶσις"
+  tag: "N-DSF"
+  helper: ""
+  why: "καὶ γνώσει: the noun \"knowledge\", joined by καί to εὐπειθείᾳ, the object of χρησαίμεθα; not the future of γινώσκω."
+- word: "4macc.9.5#12"
+  sense: not
+  why: "ὥσπερ οὐχὶ ... μαθών: \"as if not having learned\"; οὐχί with the participle, not the answer \"no\"."
+- word: "4macc.9.6#12"
+  sense: brave
+  why: "βασανισμοὺς ὑπομείναντες: having endured tortures, not waited."
+- word: "4macc.9.6#13"
+  subject: ""
+  why: "ἀπέθανον: its subject οἱ γέροντες opens the clause; no pronoun."
+- word: "4macc.9.6#27"
+  sense: also
+  why: "ἃς καί: \"which also\" the old instructor conquered; καί adverbial."
+- word: "4macc.9.10#14"
+  sense: also
+  why: "ἀλλ’ ὡς καί after οὐ μόνον: \"rather as also\"."
+- word: "4macc.9.11#20"
+  helper: "with"
+  why: "ἱμᾶσιν: the dative of means, tied with thongs."
+- word: "4macc.9.12#9"
+  sense: throw-up
+  why: "ἀνέβαλον αὐτὸν ἐπὶ τὸν τροχόν: threw him up onto the wheel; ἐπί already gives \"upon\"."
+- word: "4macc.9.17#17"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.9.17#23"
+  sense: set-on-fire
+  why: "πυροῦτε τὰς σάρκας: burn the flesh, not refine metal."
+- word: "4macc.9.18#8"
+  sense: that
+  why: "πείσω ... ὅτι: the content of the persuading, \"that\"."
+- word: "4macc.9.18#11"
+  sense: child
+  why: "οἱ παῖδες Ἐβραίων: the young men of the nation, its children, not servants."
+- word: "4macc.9.22#8"
+  sense: brave
+  why: "ὑπέμεινεν ... τὰς στρέβλας: endured the racks, not waited."
+- word: "4macc.9.27#3"
+  sense: question
+  why: "εἰ φαγεῖν βούλοιτο ... πυνθανόμενοι: εἰ of an indirect question, \"whether\", after the participle of inquiring; not \"if\"."
+- word: "4macc.9.28#10"
+  helper: ""
+  why: "μέχρι γε τῶν γενείων: μέχρι governs the genitive, \"up to the chins\"."
+- word: "4macc.9.28#24"
+  sense: pronoun
+  english: "he"
+  why: "ὁ δέ: the article as pronoun, \"but he\", turning to the young man."
+- word: "4macc.9.28#31"
+  subject: ""
+  why: "ἔλεγεν: its subject ὁ δέ opens the clause; no second pronoun."
+- word: "4macc.9.29#1"
+  sense: how
+  why: "Ὡς ἡδύς: the exclamation \"how pleasant\"."
+- word: "4macc.9.30#18"
+  sense: reason
+  why: "τὸν ... λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.9.31#4"
+  helper: "by"
+  why: "ταῖς ... ἡδοναῖς: the dative of means, lightening the pain by the pleasures."
+- word: "4macc.9.32#18"
+  sense: justice
+  why: "τὰς τῆς θείας ὀργῆς δίκας: the penalties, justice dealt by the divine wrath, not causes at law."
+- word: "4macc.9.26#15"
+  tag: "A-ASM"
+  why: "τὸν ... δεύτερον: the second brother, masculine with τόν."
+
+# 4 Maccabees 10
+- word: "4macc.10.1#2"
+  helper: ""
+  why: "τούτου ... καρτερήσαντος, a genitive absolute with its object between: \"this ... having endured\", not \"of this\" (rule fault: a genitive absolute's subject before an object phrase and its participle)."
+- word: "4macc.10.1#6"
+  sense: endure
+  helper: ""
+  why: "τὸν ἀοίδιμον θάνατον καρτερήσαντος: enduring the death, with an object; part of the genitive absolute with τούτου, so no \"of\"."
+- word: "4macc.10.1#10"
+  sense: exhort
+  why: "παρακαλούμενος πολλὰ ὑπὸ πολλῶν ὅπως ...σώζοιτο: urged by many to save himself, not comforted."
+- word: "4macc.10.5#9"
+  helper: "with"
+  why: "ἀρθρεμβόλοις ὀργάνοις: the instruments they dislocated him with, a dative of means."
+- word: "4macc.10.11#9"
+  sense: endure
+  why: "ἀκαταλύτους καρτερήσεις βασάνους: enduring torments, with an object."
+- word: "4macc.10.14#1"
+  sense: pronoun
+  english: "he"
+  why: "ὁ δὲ αὐτοῖς ἔφη: the article before δέ is the subject \"he\", the fourth brother; with no participle or noun after it, \"the\" does not read."
+- word: "4macc.10.16#1"
+  sense: think-up
+  why: "ἐπινόει, τύραννε, βασάνους: devise torments, not detect them."
+- word: "4macc.10.16#5"
+  sense: also
+  why: "ἵνα καὶ διὰ τούτων μάθῃς: \"also through these\", adverbial καί."
+- word: "4macc.10.19#11"
+  sense: reason
+  why: "τὸν λογισμὸν ἡμῶν: the reasoning faculty, the book's theme, not a reckoning."
+
+# 4 Maccabees 11
+- word: "4macc.11.1#3"
+  sense: also
+  why: "Ὡς δὲ καὶ οὗτος: \"this one also\", adverbial καί."
+- word: "4macc.11.1#5"
+  helper: "by"
+  why: "ταῖς βασάνοις καταικισθείς: maltreated by the torments, a dative of means with the passive."
+- word: "4macc.11.3#5"
+  tag: "V-2AAI-1S"
+  why: "αὐτὸς δ’ ἀπ’ ἐμαυτοῦ παρῆλθον: first singular, the fifth brother speaking of himself (ἐμαυτοῦ, κἀμέ)."
+- word: "4macc.11.3#12"
+  english: "may owe"
+  subject: "you"
+  why: "ὀφιλήσῃς is the aorist subjunctive of ὅπως, its purpose, which the participle between hides from the rule."
+- word: "4macc.11.5#5"
+  sense: that
+  why: "κακόν σοι δοκεῖ, ὅτι ...: the ὅτι clause is what seems bad, a content clause."
+- word: "4macc.11.5#9"
+  sense: revere
+  why: "τὸν πάντων κτίστην εὐσεβοῦμεν: revering the creator, with an object."
+- word: "4macc.11.6#3"
+  lemma: "τιμή"
+  tag: "N-GPF"
+  why: "ταῦτα τιμῶν, οὐ βασάνων ἐστὶν ἄξια: genitive plural of τιμή beside βασάνων, both after ἄξια \"worthy of honors, not of torments\"; not the participle of τιμάω."
+- word: "4macc.11.10#10"
+  helper: "with"
+  why: "ταῦτα ποδάγραις σιδηραῖς ἐφαρμόσαντες: fitting the knees with iron foot-traps, a dative of means."
+- word: "4macc.11.13#1"
+  helper: ""
+  why: "Τελευτήσαντος δὲ καὶ τούτου: a genitive absolute, \"this also having expired\", with καί between participle and subject (rule fault)."
+- word: "4macc.11.13#3"
+  sense: also
+  why: "καὶ τούτου: \"this one also\", adverbial καί."
+- word: "4macc.11.13#4"
+  helper: ""
+  why: "τούτου is the subject of the genitive absolute Τελευτήσαντος, not \"of this\"."
+- word: "4macc.11.17#4"
+  tag: "V-IAI-3P"
+  why: "παρῆγον third plural: narrative, the guards bring the sixth brother to the wheel."
+- word: "4macc.11.19#4"
+  sense: heat-red-hot
+  why: "ὀβελίσκους ὀξεῖς πυρώσαντες: skewers heated in fire, not refined."
+- word: "4macc.11.20#7"
+  subject: ""
+  why: "ὁ δὲ βασανιζόμενος ... ἔλεγεν: the participle phrase is the subject; a pronoun would add a second."
+- word: "4macc.11.21#3"
+  subject: ""
+  why: "ἀνίκητος γάρ ἐστιν ... ἡ εὐσεβὴς ἐπιστήμη: the subject is ἡ ἐπιστήμη after the vocative; \"he\" from the predicate adjective would add a second subject."
+- word: "4macc.11.22#1"
+  helper: "with"
+  why: "καλοκἀγαθίᾳ καθωπλισμένος: fully armed with nobleness, a dative of means."
+- word: "4macc.11.23#4"
+  sense: also
+  why: "καὶ αὐτός: \"I myself also\", adverbial καί with the intensive."
+- word: "4macc.11.23#5"
+  sense: intensive
+  english: "myself"
+  why: "αὐτός with the first person τεθνήξομαι κἀγώ (11:22): the speaker himself, not \"he\"."
+- word: "4macc.11.24#3"
+  sense: dissolve
+  why: "κατελύσαμέν σου τὴν τυραννίδα: dissolving the tyranny, not lodging."
+- word: "4macc.11.24#6"
+  sense: tyranny
+  why: "τὴν τυραννίδα of the tyrant (σου): his tyranny, not a princess."
+- word: "4macc.11.25#8"
+  sense: reason
+  why: "τὸν λογισμὸν ἡμῶν: the reasoning faculty, not a reckoning."
+- word: "4macc.11.25#16"
+  sense: undoing
+  why: "οὐ κατάλυσίς ἐστίν σου: the tyrant's undoing, not a lodging."
+- word: "4macc.11.27#5"
+  lemma: "θεῖος"
+  tag: "A-GSM"
+  why: "θείου νόμου: the adjective \"divine\" with νόμου, set against τυράννου; not θεῖον \"sulfur\"."
+- word: "4macc.11.27#16"
+  sense: reason
+  why: "ἀνίκητον ἔχομεν τὸν λογισμόν: the reasoning faculty."
+
+# 4 Maccabees 12
+- word: "4macc.12.1#3"
+  sense: also
+  why: "Ὡς δὲ καὶ οὗτος: \"this one also\", adverbial καί."
+- word: "4macc.12.2#1"
+  english: "Whom"
+  why: "ὅν takes up ὁ ἕβδομος (12:1), the seventh brother, a person; the adjective gives the rule no person noun."
+- word: "4macc.12.4#13"
+  sense: rack
+  why: "στρεβλωθέντες τεθνήκασιν: racked to death, tortured."
+- word: "4macc.12.6#3"
+  sense: exhort
+  why: "ταῦτα παρακαλῶν: urging these things on the boy, not comforting."
+- word: "4macc.12.6#7"
+  sense: child
+  why: "τὴν μητέρα τοῦ παιδός: the mother's child, the seventh son."
+- word: "4macc.12.7#1"
+  sense: pronoun
+  english: "he"
+  why: "ὁ δέ with a genitive absolute after it: \"he\", the boy; \"the [one] of the mother\" misreads τῆς μητρός as its genitive."
+- word: "4macc.12.7#3"
+  helper: ""
+  why: "τῆς μητρὸς ... προτρεψαμένης αὐτόν: a genitive absolute, \"the mother having urged him\"."
+- word: "4macc.12.7#8"
+  helper: ""
+  why: "προτρεψαμένης is the participle of the genitive absolute with τῆς μητρός, not \"of having impelled\"."
+- word: "4macc.12.8#4"
+  english: "let me say"
+  why: "εἴπω, a first singular aorist subjunctive opening its clause: hortatory, \"let me say\", not a statement."
+- word: "4macc.12.9#8"
+  sense: child
+  why: "τοῦ παιδός: the mother's child, the seventh son (12:6)."
+- word: "4macc.12.10#4"
+  sense: near
+  why: "ἐπὶ πλησίον τῶν τηγάνων: the adverb \"near\", not a neighbor."
+- word: "4macc.12.11#29"
+  sense: rack
+  why: "τοὺς τῆς εὐσεβείας ἀσκητὰς στρεβλῶσαι: to rack them, torture."
+- word: "4macc.12.12#8"
+  english: "for more frequent"
+  why: "πυκνοτέρῳ ... πυρί, an adjective with its noun, not the adverb \"more frequently\"; the dative is what justice stores the tyrant up for."
+- word: "4macc.12.16#2"
+  sense: also
+  why: "ὅθεν καὶ αὐτός: \"he also\", adverbial καί."
+- word: "4macc.12.16#6"
+  subject: ""
+  why: "αὐτός ... μέλλων, ἔφη: αὐτός is the subject; a second pronoun would double it."
+- word: "4macc.12.18#8"
+  subject: "he/she/it"
+  why: "ὅπως ἵλεως γένηται: the subject is θεόν before, not an impersonal \"it\"; the open pronoun, as the Greek names no subject in the clause."
+- word: "4macc.12.19#3"
+  sense: both
+  why: "καὶ ἐν τῷ νῦν βίῳ καὶ θανόντα: \"both ... and\"."
+- word: "4macc.12.19#7"
+  helper: ""
+  why: "ἐν τῷ νῦν βίῳ: one phrase after ἐν, \"in the now lifetime\"; no second helper inside it."
+- word: "4macc.12.20#11"
+  sense: give-back
+  why: "καὶ οὕτως ἀπέδωκεν: he gave back (his life), not repaid."
+
+# 4 Maccabees 13
+- word: "4macc.13.1#14"
+  sense: that
+  why: "συνομολογεῖται ..., ὅτι: what is agreed, a content clause."
+- word: "4macc.13.1#16"
+  subject: ""
+  why: "αὐτοδέσποτός ἐστιν ... ὁ εὐσεβὴς λογισμός: the subject is ὁ λογισμός after the verb; \"he\" from the predicate adjective would add a second."
+- word: "4macc.13.1#18"
+  sense: passion
+  why: "τῶν παθῶν that reason masters: the passions, the book's theme."
+- word: "4macc.13.1#21"
+  sense: reason
+  why: "ὁ εὐσεβὴς λογισμός: the reasoning faculty."
+- word: "4macc.13.2#5"
+  sense: passion
+  why: "τοῖς πάθεσιν δουλωθέντες: enslaved to the passions."
+- word: "4macc.13.3#6"
+  helper: "by"
+  why: "τῷ ἐπαινουμένῳ λογισμῷ ... περιεγένοντο: they overcame by reason, a dative of means."
+- word: "4macc.13.3#8"
+  sense: reason
+  why: "τῷ ... λογισμῷ: the reasoning faculty."
+- word: "4macc.13.3#11"
+  sense: overcome
+  why: "περιεγένοντο τῶν παθῶν: got the better of the passions, with the genitive, not accrued."
+- word: "4macc.13.3#13"
+  sense: passion
+  why: "τῶν παθῶν: the passions."
+- word: "4macc.13.4#11"
+  sense: both
+  why: "καὶ πάθους καὶ πόνων: \"both ... and\"."
+- word: "4macc.13.4#12"
+  sense: passion
+  why: "πάθους: passion, mastered by reason."
+- word: "4macc.13.5#5"
+  tag: "D-DPM"
+  why: "τούτοις, the seven brothers, whom οἵ takes up: masculine, not neuter."
+- word: "4macc.13.5#11"
+  english: "who"
+  why: "οἵ takes up τούτοις, the brothers: persons."
+- word: "4macc.13.5#12"
+  sense: the
+  english: "the"
+  why: "τῶν ... ἀλγηδόνων: the article of ἀλγηδόνων, with διὰ πυρός between, not a pronoun."
+- word: "4macc.13.5#16"
+  helper: ""
+  why: "ἀλγηδόνων takes its \"of\" from its article τῶν; a second helper inside the phrase does not read."
+- word: "4macc.13.7#14"
+  sense: passion
+  why: "τῶν παθῶν: the passions."
+- word: "4macc.13.8#1"
+  tag: "A-ASM"
+  why: "ἱερὸν ... χορόν: the adjective with χορόν, not the noun \"temple\"."
+- word: "4macc.13.11#6"
+  subject: ""
+  why: "ὁ μέν ... ἔλεγεν: the article is the subject; a pronoun would double it."
+- word: "4macc.13.12#15"
+  sense: brave
+  why: "σφαγιασθῆναι ... ὑπέμεινεν ὁ Ἰσαάκ: Isaak endured being slaughtered, not waited."
+- word: "4macc.13.15#1"
+  after: "[is]"
+  why: "μέγας γὰρ ψυχῆς ἀγὼν καὶ κίνδυνος ...: a verbless clause with its predicate first; without \"[is]\" it does not read."
+- word: "4macc.13.15#9"
+  helper: ""
+  why: "ἐν αἰωνίῳ βασάνῳ: one phrase after ἐν; αἰωνίῳ is two-ended, so the feminine noun agrees with it, and no second helper reads."
+- word: "4macc.13.16#3"
+  helper: "with"
+  why: "καθοπλισώμεθα ... τῇ ... παθοκρατίᾳ: arm ourselves with the mastery, a dative of means."
+- word: "4macc.13.16#5"
+  lemma: "θεῖος"
+  tag: "A-GSM"
+  why: "τοῦ θείου λογισμοῦ: the adjective \"divine\" with λογισμοῦ, not θεῖον \"sulfur\"."
+- word: "4macc.13.16#6"
+  sense: reason
+  why: "τοῦ θείου λογισμοῦ: the reasoning faculty."
+- word: "4macc.13.18#16"
+  after: "[to]"
+  why: "μηδὲ ψεύσῃ τοὺς προαποθανόντας: ψεύδομαι with the accusative, to play false to; \"lie the [ones]\" does not read."
+- word: "4macc.13.20#17"
+  sense: same
+  english: "same"
+  why: "ἀπὸ τοῦ αὐτοῦ αἵματος: article + αὐτός, \"the same blood\", not a possessive."
+- word: "4macc.13.20#18"
+  helper: ""
+  why: "ἀπὸ τοῦ αὐτοῦ αἵματος: one phrase after ἀπό, \"from the same blood\"; no \"of\" inside it."
+- word: "4macc.13.20#23"
+  sense: same
+  english: "the same"
+  why: "διὰ τῆς αὐτῆς ψυχῆς: article + αὐτός, \"the same soul\", not \"her\"."
+- word: "4macc.13.22#3"
+  english: "more violent"
+  why: "σφοδρότερον, a comparative: the bare \"violent\" loses its degree."
+- word: "4macc.13.23#11"
+  english: "more sympathetic"
+  why: "συνπαθέστερον, a comparative: the bare \"sympathetic\" loses its degree."
+- verse: "4macc.17.7"
+  why: "τὴν τῆς ἱστορίας σου εὐσέβειαν: the rule moving the article's genitive after its noun left σου behind, \"the godliness of the history your\"; σου is the possessive of ἱστορίας (rule fault: article + genitive + possessive + noun)."
+  literal:
+    - ["But", 2]
+    - ["if", 1]
+    - ["being lawful", 3]
+    - ["for us", 4]
+    - ["it was,", 5]
+    - ["as if", 6]
+    - ["of one,", 7]
+    - ["to portray", [8, portray, "ζωγραφέω"]]
+    - ["the godliness", 9, 13]
+    - ["of your", 12, [10, absorbed]]
+    - ["history,", [11, history, "ἱστορία"]]
+    - ["would", [16, bristle, "φρίσσω"]]
+    - ["the [ones] viewing", 17, 18]
+    - ["not be bristling", 14, {cont: 16}]
+    - ["mother", [15, unrendered], 19]
+    - ["of seven", 20]
+    - ["children", 21]
+    - ["because of", [22, because-of]]
+    - ["godliness", 23]
+    - ["many-colored", [24, many-colored, "ποικίλος"]]
+    - ["torments", [25, torment, "βάσανος"]]
+    - ["up to", 26]
+    - ["death", 27]
+    - ["having braved?", [28, brave, "ὑπομένω"]]
+- verse: "4macc.17.8"
+  why: "ἐπὶ αὐτοῦ τοῦ ἐπιταφίου: the intensive αὐτός before article + noun after a preposition, \"upon the epitaph itself\"; the rules read αὐτοῦ as a pronoun, \"upon him/it of the epitaph\", a person the Greek does not name (rule fault: the intensive αὐτός after ἐπί)."
+  literal:
+    - ["For", 2]
+    - ["also", [1, also]]
+    - ["worthy", 3]
+    - ["he/she/it was", 4]
+    - ["also", [5, also]]
+    - ["upon", 6]
+    - ["the epitaph", 8, [9, epitaph, "ἐπιτάφιος"]]
+    - ["itself", [7, intensive]]
+    - ["to write up", [10, write-up, "ἀναγράφω"]]
+    - ["and", 11]
+    - ["these", 12]
+    - ["to the [ones] from", 13, 14]
+    - ["the nation", 15, 16]
+    - ["into", 17]
+    - ["remembrance", 18]
+    - ["being said", 19]
+- verse: "4macc.17.16"
+  why: "τοὺς τῆς ἀληθείας νομοθεσίας ἀθλητάς: two genitives between the article and its noun came out \"the of the truth of legislation athletes\"; the noun goes after its article, the genitives after it (rule fault: article + two genitives + noun)."
+  literal:
+    - ["Who", 1]
+    - ["did not marvel at", 2, 3]
+    - ["the athletes", 4, [8, athlete, "ἀθλητής"]]
+    - ["of legislation", [7, legislation, "νομοθεσία"]]
+    - ["of the truth?", 5, 6]
+    - ["Who", 9]
+    - ["were not amazed?", 10, 11]
+- verse: "4macc.17.20"
+  why: "τῷ δι’ αὐτοὺς τὸ ἔθνος ἡμῶν τοὺς πολεμίους μὴ ἐπικρατῆσαι: a dative articular infinitive with its words between, rendered \"to the [one] because of them our nation the hostile not to prevail\", which does not say who does not prevail over whom. τοὺς πολεμίους, right before μή and the infinitive, is its subject and τὸ ἔθνος ἡμῶν what it does not prevail over; the dative is the means of the honoring, as ταύτῃ τῇ τιμῇ, \"with\" (rule fault: a dative articular infinitive with its subject and object between, outside a preposition)."
+  literal:
+    - ["And", 1]
+    - ["therefore", 3]
+    - ["these", 2]
+    - ["having been sanctified", [4, sanctify, "ἁγιάζω"]]
+    - ["because of", [5, because-of]]
+    - ["God", 6]
+    - ["have been honored", [7, honor, "τιμάω"]]
+    - ["therefore", 10]
+    - ["not", 8]
+    - ["only", [9, only]]
+    - ["with this", 11]
+    - ["honor,", [12, absorbed], 13]
+    - ["rather", 14]
+    - ["also", [15, also]]
+    - ["with", [16, infinitive]]
+    - ["the hostile's", 22, [23, hostile, "πολέμιος"]]
+    - ["not", 24]
+    - ["prevailing", [25, prevail, "ἐπικρατέω"]]
+    - ["over our", 21]
+    - ["nation", [19, absorbed], 20]
+    - ["because of", [17, because-of]]
+    - ["them,", 18]
+- verse: "4macc.18.8"
+  why: "οὐδὲ ἐλυμήνατό μου τὰ ἁγνὰ τῆς παρθενίας λυμεὼν ἀπάτης ὄφις: the subject λυμεὼν ... ὄφις stands last; the rules kept the Greek order and made \"the chaste of the virginity\" the one that marred, with μου as \"of me\" (rule fault: a nominative subject after the verb's object and a genitive pronoun). The subject goes first, μου is the possessive of τὰ ἁγνά."
+  literal:
+    - ["Marrer", [4, marrer, "λυμεών"]]
+    - ["of the solitude", 5, 6]
+    - ["corrupter", [7, corrupter, "φθορεύς"]]
+    - ["in", 8]
+    - ["plain", [9, plain, "πεδίον"]]
+    - ["did not ravage", 1, [2, ravage, "διαφθείρω"]]
+    - ["me;", 3]
+    - ["not even", 10]
+    - ["marrer", [17, marrer, "λυμεών"]]
+    - ["of deceit", 18]
+    - ["serpent", 19]
+    - ["marred", [11, mar, "λυμαίνομαι"]]
+    - ["my", 12]
+    - ["chaste [things]", [13, absorbed], 14]
+    - ["of the virginity;", 15, 16]
+    - ["but", 21]
+    - ["I stayed", [20, stay, "μένω"]]
+    - ["time", 22]
+    - ["of peak", [23, peak, "ἀκμή"]]
+    - ["with", 24]
+    - ["man.", 25]
+- verse: "4macc.18.9"
+  why: "τούτων δὲ ἐνηλίκων γενομένων is a genitive absolute (\"these having come to be grown\"), and τὸν τῆς ἀτεκνίας ... καιρόν an article and its noun around the verb; the rules gave \"of these of grown having come to be\" and \"the of the childlessness he/she/it was not anguished season\" (rule faults: a genitive absolute whose pronoun and predicate adjective differ in tag; article + genitive with its noun after the verb). The participle ἐπιζητήσας gives \"he\"; βίος is lifetime here."
+  literal:
+    - ["But", 2]
+    - ["these", 1]
+    - ["having come to be", 4]
+    - ["grown,", [3, grown, "ἐνῆλιξ"]]
+    - ["the father", 6, 7]
+    - ["expired.", 5]
+    - ["On one hand", 9]
+    - ["happy", 8]
+    - ["[is]"]
+    - ["that;", 10]
+    - ["for", 12]
+    - ["having sought after", 16]
+    - ["the lifetime", 11, [15, lifetime]]
+    - ["of the child-blessedness,", 13, [14, child-blessedness, "εὐτεκνία"]]
+    - ["he was not anguished", 20, [21, anguish, "ὀδυνάω"]]
+    - ["the season", 17, 22]
+    - ["of the childlessness;", 18, [19, childlessness, "ἀτεκνία"]]
+- verse: "4macc.18.20"
+  why: "Ὦ πικρᾶς τῆς τότε ἡμέρας: the genitive of exclamation, one day (ἡμέρας genitive singular with πικρᾶς and τῆς), not \"days\"; πῦρ φλέξας is \"having set aflame fire\", the fire its object, not \"fire having flared\"; ζέουσι θυμοῖς is the manner, \"with\"; the seven children are the object of ἀγαγών; αὐτοῦ is the tyrant's or the catapult's, open (rule faults: the exclamatory genitive; an object before its participle read as subject)."
+  literal:
+    - ["O", 1]
+    - ["of bitter", [2, bitter, "πικρός"]]
+    - ["the", 3]
+    - ["day", 5]
+    - ["at that time,", 4]
+    - ["and", 6]
+    - ["not", 7]
+    - ["of bitter,", [8, bitter, "πικρός"]]
+    - ["when", 9]
+    - ["the bitter", 10, [11, bitter, "πικρός"]]
+    - ["tyrant", [13, tyrant, "τύραννος"]]
+    - ["of Hellenes", 12]
+    - ["having set aflame", [15, set-aflame, "φλέγω"]]
+    - ["fire", 14]
+    - ["to raw", [17, raw, "ὠμός"]]
+    - ["cauldrons,", [16, cauldron, "λέβης"]]
+    - ["and", 18]
+    - ["with bubbling", [19, bubble, "ζέω"]]
+    - ["furies", [20, fury, "θυμός"]]
+    - ["having led", [21, lead, "ἄγω"]]
+    - ["the seven", 30, 31]
+    - ["children", [32, child]]
+    - ["of the Abramitis", 33, [34, name, "Ἀβραμῖτις"]]
+    - ["upon", 22]
+    - ["the catapult", 23, [24, catapult, "καταπέλτης"]]
+    - ["and", 25]
+    - ["again", 26]
+    - ["his/its", 29]
+    - ["torments,", [27, absorbed], [28, torment, "βάσανος"]]
+
+# 4 Maccabees 14-16: pinned verses
+- verse: "4macc.14.1"
+  why: "ὡς μὴ μόνον τῶν ἀλγηδόνων περιφρονῆσαι αὐτούς: αὐτούς is the infinitive's subject, not its object (the rules gave \"to disdain them\", a wrong actor), and the genitive before περιφρονέω is its object, with no \"of\"; παθῶν κρατῆσαι likewise (κρατέω's genitive object before it). καί after προσέτι and ἀλλά is \"also\". Rule fault: a genitive object noun phrase before its verb, and an infinitive's accusative pronoun subject after it."
+  literal:
+    - ["Moreover", [1, moreover, "προσέτι"]]
+    - ["also", [2, also]]
+    - ["upon", 3]
+    - ["the mistreatment", 4, [5, mistreatment, "αἰκισμός"]]
+    - ["spurring on,", [6, spur-on, "ἐποτρύνω"]]
+    - ["as", 7]
+    - ["not", 8]
+    - ["only", [9, only]]
+    - ["them", 13]
+    - ["to disdain", [12, disdain, "περιφρονέω"]]
+    - ["the sorenesses,", 10, [11, soreness, "ἀλγηδών"]]
+    - ["rather", 14]
+    - ["also", [15, also]]
+    - ["to hold", 21]
+    - ["passions", [20, passion, "πάθος"]]
+    - ["of the brotherly love", 16, 19]
+    - ["of the brothers.", 17, 18]
+- verse: "4macc.14.2"
+  why: "βασιλέως ... βασιλικώτεροι, ἐλευθέρων ἐλευθερώτεροι: genitives of comparison before their comparatives, with the noun between; the rules gave \"of king more kingly calculations\" (rule fault: a genitive before its comparative takes \"than\" only right before it)."
+  literal:
+    - ["O", 1]
+    - ["calculations", [3, calculation, "λογισμός"]]
+    - ["more kingly", [4, kingly, "βασιλικός"]]
+    - ["than king", 2]
+    - ["and", 5]
+    - ["more free", [7, free, "ἐλεύθερος"]]
+    - ["than free;", 6]
+- verse: "4macc.14.6"
+  why: "πρὸς τὸν ὑπὲρ αὐτῆς συνεφώνησαν θάνατον: the article's noun stands after the verb, so the rules gave \"to the [one] on behalf of it they agreed death\" (rule fault: article + prepositional phrase + verb + noun); the demonstrative after article + adjective + noun goes before it, \"those sacred youngsters\". The verb of the καθάπερ clause goes after its subject."
+  literal:
+    - ["For", 2]
+    - ["even as", 1]
+    - ["hands", 3]
+    - ["and", 4]
+    - ["feet", 5]
+    - ["move", [11, move, "κινέω"]]
+    - ["harmoniously", [6, harmoniously, "συμφώνως"]]
+    - ["to the directions", 7, [10, direction, "ἀφήγημα"]]
+    - ["of the soul;", 8, 9]
+    - ["so", 12]
+    - ["those", 16]
+    - ["sacred", [13, absorbed], [14, sacred, "ἱερός"]]
+    - ["youngsters", [15, youngster, "μεῖραξ"]]
+    - ["as", 17]
+    - ["by", [18, by]]
+    - ["immortal", [20, immortal, "ἀθάνατος"]]
+    - ["soul", 19]
+    - ["of the godliness", 21, 22]
+    - ["agreed", [27, agree, "συμφωνέω"]]
+    - ["to", [23, to]]
+    - ["the death", 24, 28]
+    - ["on behalf of", [25, on-behalf-of]]
+    - ["it.", 26]
+- verse: "4macc.14.7"
+  why: "ὦ πανάγιε συμφώνων ἀδελφῶν ἑβδομάς: the vocative adjective and its noun around a genitive (\"O all-holy of concordant brothers heptad\"); ἑπτὰ τῆς κοσμοποιίας ἡμέραι: the numeral and its noun around a genitive (\"seven of the world-making days\", read as days that make the world). The καθάπερ clause is verbless: \"[are]\" supplied (rule fault: a genitive between an attributive and its noun outside an article)."
+  literal:
+    - ["O", 1]
+    - ["all-holy", [2, all-holy, "πανάγιος"]]
+    - ["heptad", [5, heptad, "ἑβδομάς"]]
+    - ["of concordant", [3, concordant, "σύμφωνος"]]
+    - ["brothers;", 4]
+    - ["for", 7]
+    - ["even as", 6]
+    - ["seven", 8]
+    - ["days", 11]
+    - ["of the world-making", 9, [10, world-making, "κοσμοποιία"]]
+    - ["[are]"]
+    - ["around", [12, around]]
+    - ["the godliness,", 13, 14]
+- verse: "4macc.14.10"
+  why: "ἡ τοῦ πυρὸς οὖσα δύναμις: article + genitive + participle + noun, which the rules split (\"the of the fire power being\"); the predicate adjectives ὀξεῖα καὶ σύντομος go with the participle. Rule fault: article + genitive + noun with a participle between."
+  literal:
+    - ["Of which", 1]
+    - ["what", 2]
+    - ["may come to be", 3]
+    - ["more painful?", [4, painful, "ἐπαλγής"]]
+    - ["For", 6]
+    - ["the power", 9, 13]
+    - ["of the fire", 10, 11]
+    - ["being", 12]
+    - ["keen", 5]
+    - ["and", 7]
+    - ["cut-short", [8, cut-short, "σύντομος"]]
+    - ["quickly", [14, quickly, "ταχύς"]]
+    - ["dissolved", [15, dissolve, "διαλύω"]]
+    - ["the bodies.", 16, 17]
+- verse: "4macc.14.11"
+  why: "πολυτροπωτέρων ὑπερεφρόνησεν ἀλγηδόνων: the adjective and its noun around the verb, the genitive the verb's object (the rules gave \"intellect of more many-sided looked down on\", as if the intellect were many-sided); ἡγεῖσθε here is \"account\", καί after ὅπου γε \"also\". Rule fault: an adjective split from its noun by the verb."
+  literal:
+    - ["And", 1]
+    - ["do not account", 2, [4, account]]
+    - ["wonderful", 3]
+    - ["if", 5]
+    - ["the calculation", 6, [7, calculation, "λογισμός"]]
+    - ["mastered", [8, master, "περικρατέω"]]
+    - ["those", 11]
+    - ["men", [9, absorbed], 10]
+    - ["in", 12]
+    - ["the torments,", 13, 14]
+    - ["where", 15]
+    - ["even", 16]
+    - ["also", [17, also]]
+    - ["intellect", 19]
+    - ["of woman", 18]
+    - ["looked down on", [21, look-down-on, "ὑπερφρονέω"]]
+    - ["more many-sided", [20, many-sided, "πολύτροπος"]]
+    - ["sorenesses.", [22, soreness, "ἀλγηδών"]]
+- verse: "4macc.14.14"
+  why: "τὰ ἄλογα ζῷα ... ἔχει: the neuter plural subject stands before its verb, which the rules gave its own \"he/she/it\", a wrong actor; τὴν πρὸς τὰ ἐξ αὐτῶν γεννώμενα συνπάθειαν: the article's noun after the phrase. καί after ὅπου γε is \"also\"; ἄλογα \"unreasoning\" of animals (as 14:18)."
+  literal:
+    - ["where", 1]
+    - ["even", 2]
+    - ["also", [3, also]]
+    - ["the unreasoning", 4, [5, unreasoning, "ἄλογος"]]
+    - ["animals", 6]
+    - ["have", 17]
+    - ["the sympathy", 8, [14, sympathy, "συμπάθεια"]]
+    - ["and", 15]
+    - ["affection", [16, affection, "στοργή"]]
+    - ["to", [9, to]]
+    - ["the [things] being begotten", 10, [13, beget, "γεννάω"]]
+    - ["out of", 11]
+    - ["them", 12]
+    - ["like", [7, like, "ὅμοιος"]]
+    - ["to the humans.", 18, 19]
+- verse: "4macc.14.16"
+  why: "τὰ δὲ ... ἀποτίκτει ... κωλύει: τὰ δέ is the subject (the other birds), not a pronoun \"they\" with \"he/she/it\" verbs after it; τὰς τούτων ἄκρας are the extreme parts (ἄκρος) of the trees, not a citadel; the genitives before their nouns go after them. Rule fault: article + δέ as subject of a singular verb with a neuter plural."
+  literal:
+    - ["but", 2]
+    - ["the [ones]", 1]
+    - ["according to", 3]
+    - ["the summits", 4, [5, summit, "κορυφή"]]
+    - ["of mountains", 6]
+    - ["and", 7]
+    - ["precipices", [9, precipice, "ἀπορρώξ"]]
+    - ["of ravines", [8, ravine, "φάραγξ"]]
+    - ["and", 10]
+    - ["holes", [12, hole, "ὀπή"]]
+    - ["of trees", 11]
+    - ["and", 13]
+    - ["the extreme [parts]", 14, [16, extreme, "ἄκρος"]]
+    - ["of these", 15]
+    - ["having built nests", [17, build-nests, "νοσσοποιέω"]]
+    - ["breed forth,", [18, breed-forth, "ἀποτίκτω"]]
+    - ["and", 19]
+    - ["keep back", 22]
+    - ["the [one] coming toward;", 20, [21, come-toward, "πρόσειμι"]]
+- verse: "4macc.14.18"
+  why: "τὴν διὰ τῶν ἀλόγων ζῴων ἐπιδεικνύναι τὴν πρὸς τὰ τέκνα συνπάθειαν: one noun with two articles around the infinitive; the rules gave \"the [one] through ... to exhibit the sympathy\". Rule fault: article + prepositional phrase + infinitive + article + noun."
+  literal:
+    - ["And", 1]
+    - ["what", 2]
+    - ["is it needful", 3]
+    - ["to exhibit", [9, exhibit, "ἐπιδείκνυμι"]]
+    - ["the sympathy", 4, [14, sympathy, "συμπάθεια"]]
+    - ["through", 5]
+    - ["the unreasoning", 6, [7, unreasoning, "ἄλογος"]]
+    - ["animals", 8]
+    - ["to", [10, attributive], [11, to]]
+    - ["the children?", 12, 13]
+- verse: "4macc.14.20"
+  why: "οὐχὶ τὴν ... μητέρα μετεκίνησεν ἡ συμπάθεια: the object fronted before the verb and its subject after; the rules kept the Greek order, \"no Abraam same-souled of the young men mother the sympathy of children shifted away\", which does not read. οὐχί negates the verb. Ἀβραάμ, indeclinable, goes with ὁμόψυχον; \"[with]\" supplied."
+  literal:
+    - ["Rather", 1]
+    - ["the sympathy", 10, [11, sympathy, "συμπάθεια"]]
+    - ["of children", 12]
+    - ["did not shift away", [2, not], [9, shift-away, "μετακινέω"]]
+    - ["the mother", 3, 8]
+    - ["of the young men", 6, [7, young-man, "νεανίας"]]
+    - ["same-souled", [5, same-souled, "ὁμόψυχος"]]
+    - ["[with] Abraam.", 4]
+- verse: "4macc.15.1"
+  why: "λογισμὲ τέκνων παθῶν τύραννε: the vocative noun and its apposition around genitives; μητρὶ τέκνων ποθεινοτέρα: τέκνων is the genitive of comparison (\"than children\"), split from its comparative. Rule fault: a genitive before its comparative past a dative."
+  literal:
+    - ["O", 1]
+    - ["calculation", [2, calculation, "λογισμός"]]
+    - ["of children", 3]
+    - ["tyrant", [5, tyrant, "τύραννος"]]
+    - ["of passions,", [4, passion, "πάθος"]]
+    - ["and", 6]
+    - ["godliness", 7]
+    - ["more longed for", [10, longed-for, "ποθεινός"]]
+    - ["to mother", 8]
+    - ["than children.", 9]
+- verse: "4macc.15.2"
+  why: "δυεῖν προκειμένων, εὐσεβείας, καὶ τῆς ... σωτηρίας: a genitive absolute, two [things] lying forth, and its two members; τῆς ἑπτὰ υἱῶν σωτηρίας προσκαίρου: article + numeral + genitive + noun + adjective, which the rules split (\"of the of seven sons of temporary safety\", an article-disagrees error)."
+  literal:
+    - ["Mother", 1]
+    - ["two [things]", [2, two, "δύο"]]
+    - ["lying forth,", [3, lie-forth, "πρόκειμαι"]]
+    - ["godliness,", 4]
+    - ["and", 5]
+    - ["the temporary", 6, [10, temporary, "πρόσκαιρος"]]
+    - ["safety", 9]
+    - ["of seven", 7]
+    - ["sons", 8]
+    - ["according to", 11]
+    - ["the promise", 12, [15, promise, "ὑπόσχεσις"]]
+    - ["of the tyrant;", 13, [14, tyrant, "τύραννος"]]
+- verse: "4macc.15.4"
+  why: "διὰ τὸ τῶν πατέρων τοῖς γεννηθεῖσιν τὰς μητέρας καθεστάναι συνπαθεστέρας: an articular infinitive with its subject τὰς μητέρας, its dative and the genitive of comparison τῶν πατέρων (\"than the fathers\") between; the rules gave \"the [thing] of the fathers ... the mothers to have been installed\". Written as the gerund rule writes it. φιλότεκνα γονέων πάθη: \"child-loving passions of parents\"; the participle ἐναποσφραγίζοντα goes before its object (rule fault: articular infinitive with several words between)."
+  literal:
+    - ["O", 1]
+    - ["what", 2]
+    - ["manner", 3]
+    - ["I may characterize", [4, characterize, "ἠθολογέω"]]
+    - ["child-loving", [5, child-loving, "φιλότεκνος"]]
+    - ["passions", [7, passion]]
+    - ["of parents,", 6]
+    - ["stamping in", [17, stamp-in, "ἐναποσφραγίζω"]]
+    - ["similarity", 12]
+    - ["both", 9]
+    - ["of soul", 8]
+    - ["and", 10]
+    - ["of form", [11, form, "μορφή"]]
+    - ["into", 13]
+    - ["small", 14]
+    - ["marvelous", [16, marvelous, "θαυμάσιος"]]
+    - ["child-imprint,", [15, child-imprint, "παιδοχαρακτήρ"]]
+    - ["especially", 18]
+    - ["because of", [19, because-of]]
+    - ["the mothers'", 25, 26]
+    - ["having been installed", [20, infinitive], [27, be-installed, "καθίστημι"]]
+    - ["more sympathetic", [28, sympathetic, "συμπαθής"]]
+    - ["than the fathers", 21, 22]
+    - ["to the [ones] having been begotten.", 23, [24, beget, "γεννάω"]]
+- verse: "4macc.15.6"
+  why: "ἡ τῶν ἑπτὰ μήτηρ: article + genitive + noun (the rules gave \"the of the seven more child-loving mother\", an article-disagrees error, and an impersonal \"it came to be\" before the stated subject); πασῶν τῶν μητέρων is the genitive of comparison, \"than all the mothers\". τὴν πρὸς αὐτοὺς ... φιλοστοργίαν: the article's noun after the participle."
+  literal:
+    - ["But", 2]
+    - ["the mother", 6, 9]
+    - ["of the seven", 7, 8]
+    - ["came to be", 5]
+    - ["more child-loving", [10, child-loving, "φιλότεκνος"]]
+    - ["than all", 1]
+    - ["the mothers,", 3, [4, mother, "μήτηρ"]]
+    - ["who", 11]
+    - ["planting in", [17, plant-in, "ἐπιφυτεύω"]]
+    - ["by seven", 12]
+    - ["pregnancies", [13, pregnancy, "κυοφορία"]]
+    - ["the fond affection", 14, [18, fond-affection, "φιλοστοργία"]]
+    - ["to", [15, to]]
+    - ["them,", 16]
+- verse: "4macc.15.7"
+  why: "διὰ πολλὰς τὰς καθ’ ἕκαστον αὐτῶν ὠδῖνας: the article's noun after its prepositional phrase (\"many according to each their pangs\"); τὴν εἰς αὐτοὺς ἔχειν συμπάθειαν: the article's noun after the infinitive. αὐτῶν is partitive after ἕκαστον."
+  literal:
+    - ["and", 1]
+    - ["because of", [2, because-of]]
+    - ["the many", 4, 3]
+    - ["pangs", 8]
+    - ["according to", 5]
+    - ["each", 6]
+    - ["of them", 7]
+    - ["coerced", [9, coerce, "ἀναγκάζω"]]
+    - ["to have", 13]
+    - ["the sympathy", 10, [14, sympathy, "συμπάθεια"]]
+    - ["into", 11]
+    - ["them,", 12]
+- verse: "4macc.15.8"
+  why: "τὸν πρὸς τὸν θεὸν φόβον: article + prepositional phrase + noun with θεός in the phrase, which the rules leave (\"the [one] to God fear\"); the noun goes after its article."
+  literal:
+    - ["because of", [1, because-of]]
+    - ["the fear", 2, 6]
+    - ["to", [3, to]]
+    - ["God", [4, unrendered], 5]
+    - ["he/she/it overlooked", [7, overlook, "ὑπεροράω"]]
+    - ["the temporary", 8, 11]
+    - ["safety", 12]
+    - ["of the children.", 9, 10]
+- verse: "4macc.15.11"
+  why: "καίπερ τοσούτων ὄντων τῶν ... ἑλκόντων τὴν μητέρα: a genitive absolute whose subject is the articular participle (the [things] around child-love dragging the mother into sympathy); the rules gave \"so many being around child-love into sympathy of dragging the mother\". The main clause's fronted object goes after its verb."
+  literal:
+    - ["rather", 1]
+    - ["nevertheless,", 2]
+    - ["although", 3]
+    - ["the [things]", 6]
+    - ["around", [7, around]]
+    - ["child-love", [8, child-love, "φιλοτεκνία"]]
+    - ["dragging", [11, drag, "ἕλκω"]]
+    - ["the mother", 12, 13]
+    - ["into", 9]
+    - ["sympathy", [10, sympathy, "συμπάθεια"]]
+    - ["being", 5]
+    - ["so many,", 4]
+    - ["the all-varied", 20, [21, all-varied, "παμποίκιλος"]]
+    - ["torments", [22, torment, "βάσανος"]]
+    - ["had strength", 23]
+    - ["upon", 14]
+    - ["no one", 15]
+    - ["of them", 16]
+    - ["to turn about", [24, turn-about, "μετατρέπω"]]
+    - ["her", 19]
+    - ["calculation.", [17, absorbed], [18, calculation, "λογισμός"]]
+- verse: "4macc.15.12"
+  why: "ἐπὶ τὸν τῆς εὐσεβείας προετρέπετο θάνατον: article + genitive + verb + noun (\"upon the of the godliness was impeling death\"); the generator also spells \"impeling\" (impel is not in its doubling list; reported). παῖδα is the mother's child, καί after ἀλλά \"also\"."
+  literal:
+    - ["Rather", 1]
+    - ["also", [2, also]]
+    - ["according to", 3]
+    - ["one", 4]
+    - ["child", [5, child]]
+    - ["and", 6]
+    - ["jointly", 7]
+    - ["all", 8]
+    - ["the mother", 9, 10]
+    - ["was impelling", [15, impel, "προτρέπω"]]
+    - ["upon", 11]
+    - ["the death", 12, 16]
+    - ["of the godliness.", 13, 14]
+- verse: "4macc.15.15"
+  why: "τὰς τῶν κεφαλῶν μέχρι τῶν περὶ τὰ γένεια σάρκας: article + genitive + prepositional phrase + noun (the flesh of the heads up to the [parts] around the chins); the rules gave \"the [ones] of the heads ... fleshes\". Rule fault: article + genitive + noun with a phrase between."
+  literal:
+    - ["The fleshes", 1, 2]
+    - ["of the children", 3, 4]
+    - ["he/she/it was seeing", [5, see, "ὁράω"]]
+    - ["around", [6, around]]
+    - ["the fire", 7, 8]
+    - ["melting,", [9, melt, "τήκω"]]
+    - ["and", 10]
+    - ["the fingers", 11, 16]
+    - ["of the feet", 12, 13]
+    - ["and", 14]
+    - ["of hands", 15]
+    - ["upon", 17]
+    - ["earth", 18]
+    - ["twitching,", [19, twitch, "σπαίρω"]]
+    - ["and", 20]
+    - ["the fleshes", 21, 29]
+    - ["of the heads", 22, 23]
+    - ["up to", 24]
+    - ["the [parts]", 25]
+    - ["around", [26, around]]
+    - ["the chins", 27, [28, chin, "γένειον"]]
+    - ["as if", 30]
+    - ["masks", [31, mask, "προσωπεῖον"]]
+    - ["lying forth.", [32, lie-forth, "πρόκειμαι"]]
+- verse: "4macc.15.16"
+  why: "πικροτέρων ... πόνων πειρασθεῖσα: the participle's genitive object, adjective and noun around the vocative μήτηρ; the rules gave \"of more bitter now mother of pains having tried\". πειράομαι takes the genitive as its object (\"having tried more bitter pains\"); ἤπερ τῶν ... ὠδίνων \"than the pangs\"."
+  literal:
+    - ["O", 1]
+    - ["mother", 5]
+    - ["on one hand", 3]
+    - ["now", 4]
+    - ["having tried", [7, try, "πειράω"]]
+    - ["more bitter", [2, bitter, "πικρός"]]
+    - ["pains,", 6]
+    - ["than", 8]
+    - ["the pangs", 9, 12]
+    - ["upon", 10]
+    - ["them.", 11]
+- verse: "4macc.15.21"
+  why: "ὦ τέκνων φωναὶ ... μητέρα φωνούντων: the genitive participle φωνούντων agrees with τέκνων (children calling aloud [their] mother), not a genitive of its own (\"mother of calling aloud\")."
+  literal:
+    - ["Not", 1]
+    - ["so", 2]
+    - ["siren-like", [3, siren-like, "σειρήνιος"]]
+    - ["tunes", [4, tune, "μελῳδία"]]
+    - ["not even", 5]
+    - ["swanlike", [6, swanlike, "κύκνειος"]]
+    - ["to", [7, to]]
+    - ["attentiveness", [8, attentiveness, "φιληκοΐα"]]
+    - ["voices", 9]
+    - ["the [ones] hearing", 10, 11]
+    - ["draw on,", [12, draw-on, "ἐφέλκω"]]
+    - ["O", 13]
+    - ["voices", 15]
+    - ["of children", 14]
+    - ["calling aloud", [19, call-aloud, "φωνέω"]]
+    - ["mother", 18]
+    - ["with", 16]
+    - ["torments.", [17, torment, "βάσανος"]]
+- verse: "4macc.15.22"
+  why: "πηλίκαις καὶ πόσαις ... βασάνοις: datives of means, the interrogatives split from their noun by the whole clause; τροχοῖς τε καὶ καυτηρίοις likewise \"with\". The rules gave \"To how large and to how many ... he/she/it was being tortured to torments?\", with a second subject for the mother's verb."
+  literal:
+    - ["With how large", [1, how-large, "πηλίκος"]]
+    - ["and", 2]
+    - ["how many", [3, how-many, "πόσος"]]
+    - ["torments", 15]
+    - ["at that time", 4]
+    - ["the mother,", 5, 6]
+    - ["the sons", 7, 8]
+    - ["being tortured", [9, torture, "βασανίζω"]]
+    - ["both", 11]
+    - ["with wheels", [10, wheel, "τροχός"]]
+    - ["and", 12]
+    - ["with branding irons,", [13, branding-iron, "καυτήριον"]]
+    - ["was being tortured?", [14, torture, "βασανίζω"]]
+- verse: "4macc.15.23"
+  why: "τὰ σπλάγχνα αὐτῆς ὁ εὐσεβὴς λογισμὸς ... ἀνδρειώσας: the participle's object fronted before the subject, read as \"her inward parts the godly calculation\"; ἐν αὐτοῖς τοῖς πάθεσιν is \"in the passions themselves\" (intensive αὐτός), not \"in them to the passions\"."
+  literal:
+    - ["Rather", 1]
+    - ["the godly", 5, 6]
+    - ["calculation", [7, calculation, "λογισμός"]]
+    - ["having emboldened", [12, embolden, "ἀνδρειόω"]]
+    - ["her", 4]
+    - ["inward parts", [2, absorbed], 3]
+    - ["in", 8]
+    - ["the passions", 10, [11, passion, "πάθος"]]
+    - ["themselves", [9, intensive]]
+    - ["stretched", [13, stretch, "ἐπιτείνω"]]
+    - ["to disregard", [17, disregard, "παροράω"]]
+    - ["the temporary", 14, [15, temporary, "πρόσκαιρος"]]
+    - ["child-love.", [16, child-love, "φιλοτεκνία"]]
+- verse: "4macc.15.28"
+  why: "τῆς θεοσεβοῦς Ἀβραὰμ καρτερίας ... ἐμνήσθη: article + adjective + name + noun, the genitive object of μιμνῄσκω before it; the rules gave \"of the pious Abraam of fortitude\". The object takes no \"of\"; the name is its genitive."
+  literal:
+    - ["rather", 1]
+    - ["the daughter", 6, 7]
+    - ["remembered", 8]
+    - ["the pious", 2, [3, pious, "θεοσεβής"]]
+    - ["fortitude", [5, fortitude, "καρτερία"]]
+    - ["of Abraam.", 4]
+- verse: "4macc.15.29"
+  why: "τοῦ διὰ σπλάγχνων ἀγῶνος ἀθλοφόρε: article + prepositional phrase + noun, the genitive before the vocative adjective; the rules gave \"of the [one] through inward parts of struggle prize-bearing\"."
+  literal:
+    - ["O", 1]
+    - ["mother", 2]
+    - ["of nation,", 3]
+    - ["vindicator", [4, vindicator, "ἔκδικος"]]
+    - ["of the law,", 5, 6]
+    - ["and", 7]
+    - ["protection", [8, protection, "ὑπερασπίστεια"]]
+    - ["of the godliness,", 9, 10]
+    - ["and", 11]
+    - ["prize-bearing", [16, prize-bearing, "ἀθλοφόρος"]]
+    - ["of the struggle", 12, [15, struggle, "ἀγών"]]
+    - ["through", 13]
+    - ["inward parts.", [14, inward-parts, "σπλάγχνον"]]
+- verse: "4macc.15.30"
+  why: "ἀρρένων ... γενναιοτέρα, ἀνδρῶν ... ἀνδρειοτέρα: genitives of comparison before their comparatives with a prepositional phrase between; the rules gave \"O of males to fortitude more gallant\" (rule fault: a genitive before its comparative past a phrase)."
+  literal:
+    - ["O", 1]
+    - ["more gallant", [5, gallant, "γενναῖος"]]
+    - ["than males", [2, male, "ἄρρην"]]
+    - ["to", [3, to]]
+    - ["fortitude,", [4, fortitude, "καρτερία"]]
+    - ["and", 6]
+    - ["more manly", [10, manly, "ἀνδρεῖος"]]
+    - ["than men", 7]
+    - ["to", [8, to]]
+    - ["endurance.", 9]
+- verse: "4macc.15.32"
+  why: "ἐν τῷ τῶν παθῶν περιαντλουμένη κατακλυσμῷ: article + genitive + participle + noun (\"in the of the passions being flooded around to flood\"); καρτεροῖς ἀνέμοις ταῖς τῶν υἱῶν βασάνοις συνεχομένη: datives of agent, the winds being the torments, before the participle, which hems in (συνέχω), not restrains."
+  literal:
+    - ["so", 1]
+    - ["you,", 2]
+    - ["the law-guardian,", 3, [4, law-guardian, "νομοφύλαξ"]]
+    - ["being flooded around", [10, flood-around, "περιαντλέω"]]
+    - ["from everywhere", [5, from-everywhere, "πανταχόθεν"]]
+    - ["in", 6]
+    - ["the flood", 7, [11, flood, "κατακλυσμός"]]
+    - ["of the passions,", 8, [9, passion, "πάθος"]]
+    - ["and", 12]
+    - ["being hemmed in", [19, hem-in, "συνέχω"]]
+    - ["by stubborn", [13, stubborn, "καρτερός"]]
+    - ["winds", 14]
+    - ["by the torments", 15, 18]
+    - ["of the sons,", 16, 17]
+    - ["gallantly", [20, gallantly, "γενναίως"]]
+    - ["you braved", [21, brave, "ὑπομένω"]]
+    - ["the winters", 22, [25, winter, "χειμών"]]
+    - ["of the godliness.", 23, 24]
+- verse: "4macc.16.2"
+  why: "τῶν παθῶν ἄνδρες ἐπεκράτησαν, γυνὴ τῶν μεγίστων βασάνων ὑπερεφρόνησεν: genitive objects fronted before their subjects and verbs; the rules gave \"of the passions men prevailed\" and \"woman of the most great torments looked down on\". ἀπέδειξα is \"demonstrated\" and its ὅτι \"that\" (rule fault: a fronted genitive object noun phrase)."
+  literal:
+    - ["Therefore", 2]
+    - ["I demonstrated", [1, demonstrate, "ἀποδείκνυμι"]]
+    - ["that", [3, that]]
+    - ["not", 4]
+    - ["only", [5, only]]
+    - ["men", 8]
+    - ["prevailed", [9, prevail, "ἐπικρατέω"]]
+    - ["over the passions,", 6, [7, passion, "πάθος"]]
+    - ["rather", 10]
+    - ["also", [11, also]]
+    - ["woman", 12]
+    - ["looked down on", [16, look-down-on, "ὑπερφρονέω"]]
+    - ["the most great", 13, [14, great, "μέγας"]]
+    - ["torments.", [15, torment, "βάσανος"]]
+- verse: "4macc.16.4"
+  why: "κατέσβεσε ... πάθη ἡ μήτηρ: the subject after the neuter plural object; the rules gave \"he/she/it extinguished ... passions the mother\", reading the mother as the object (a wrong actor). The dative τῷ λογισμῷ is the means, \"with\"."
+  literal:
+    - ["Rather", 1]
+    - ["with the calculation", 2, [3, calculation, "λογισμός"]]
+    - ["of the godliness", 4, 5]
+    - ["the mother", 11, 12]
+    - ["extinguished", [6, extinguish, "κατασβέννυμι"]]
+    - ["so many", 7]
+    - ["and", 8]
+    - ["so great", 9]
+    - ["passions.", [10, passion]]
+- verse: "4macc.16.11"
+  why: "οὐδένα ὀλοφύρετο ἡ ἱερὰ καὶ θεοσεβὴς μήτηρ: the subject after the verb and its object, which the rules split (\"no one the sacred was bewailing and pious mother\"); ἂν ἀποθάνω is \"if I die\" (ἄν for ἐάν), τούτῳ τῷ θρήνῳ the means, \"with this dirge\"."
+  literal:
+    - ["not even", 1]
+    - ["if", [2, if]]
+    - ["I die,", [3, die, "ἀποθνῄσκω"]]
+    - ["I will have", [7, have, "ἔχω"]]
+    - ["one", 8]
+    - ["of the sons", 5, 6]
+    - ["burying.", [4, bury, "θάπτω"]]
+    - ["Rather", 9]
+    - ["the sacred", 15, 16]
+    - ["and", 17]
+    - ["pious", 18]
+    - ["mother", 19]
+    - ["was bewailing", [14, bewail, "ὀλοφύρομαι"]]
+    - ["no one", 13]
+    - ["with this dirge,", 10, [11, absorbed], [12, dirge, "θρῆνος"]]
+- verse: "4macc.16.18"
+  why: "τοῦ κόσμου μετελάβετε: the genitive object of μεταλαμβάνω, \"took part in the world\"; the rules read it as θεοῦ's genitive, \"God of the world\". τοῦ βίου ἀπελαύσατε \"enjoyed the lifetime\"; ὅτι after ἀναμνήσθητε is \"that\" (rule fault: a genitive object before its verb read as the noun's genitive)."
+  literal:
+    - ["Call to mind", [1, call-to-mind, "ἀναμιμνῄσκω"]]
+    - ["that", [2, that]]
+    - ["because of", [3, because-of]]
+    - ["God", [4, unrendered], 5]
+    - ["you took part", [8, take-part, "μεταλαμβάνω"]]
+    - ["in the world,", 6, [7, world]]
+    - ["and", 9]
+    - ["you enjoyed", [12, enjoy, "ἀπολαύω"]]
+    - ["the lifetime;", 10, [11, lifetime]]
+- verse: "4macc.9.4"
+  why: "χαλεπώτερον ... αὐτοῦ τοῦ θανάτου: αὐτός before article + noun is intensive, \"than the death itself\", the genitive of comparison; the rules gave \"more harsh of his/its than death\" (rule fault: an intensive αὐτός after a comparative). τὸν ... ἔλεον, the subject of εἶναι, with its phrase."
+  literal:
+    - ["For", 2]
+    - ["more harsh", [1, harsh, "χαλεπός"]]
+    - ["than the death", 4, 5]
+    - ["itself", [3, intensive]]
+    - ["we presume", [6, presume, "νομίζω"]]
+    - ["your", 8]
+    - ["mercy", [9, absorbed], 15]
+    - ["upon", 10]
+    - ["our", 14]
+    - ["lawbreaking", [11, absorbed], [12, lawbreaking, "παράνομος"]]
+    - ["safety", 13]
+    - ["to be.", 7]
+- verse: "4macc.9.7"
+  why: "μὴ νομίσῃς ἡμᾶς βλάπτειν βασανίζων: ἡμᾶς is the object of βλάπτειν, the tyrant hurting them; the rules' order \"do not presume us to hurt torturing\" makes the brothers the ones who hurt (a wrong actor; rule fault: an object pronoun before an infinitive whose subject is the main verb's)."
+  literal:
+    - ["For", 2]
+    - ["therefore", 3]
+    - ["test,", [1, test, "πειράζω"]]
+    - ["tyrant;", [4, tyrant, "τύραννος"]]
+    - ["and", 5]
+    - ["our", [6, absorbed], 7]
+    - ["souls", 8]
+    - ["if", 9]
+    - ["you will put to death", [10, put-to-death, "θανατόω"]]
+    - ["because of", [11, because-of]]
+    - ["the godliness,", 12, 13]
+    - ["do not presume", 14, [15, presume, "νομίζω"]]
+    - ["to hurt", [17, hurt, "βλάπτω"]]
+    - ["us", 16]
+    - ["torturing.", [18, torture, "βασανίζω"]]
+- verse: "4macc.9.13"
+  why: "ἔξαρθρος ἐγίνετο: the predicate of ἐγίνετο, the young man coming to be dislocated; the rules moved it into the subject, \"the well-born dislocated young man ... was coming to be\" (rule fault: a predicate adjective inside the subject phrase before γίνομαι)."
+  literal:
+    - ["Around", [1, around]]
+    - ["which", 2]
+    - ["the well-born", 4, 5]
+    - ["young man", 6]
+    - ["being overstrained", [3, overstrain, "κατατείνω"]]
+    - ["was coming to be", 8]
+    - ["dislocated.", [7, dislocated, "ἔξαρθρος"]]
+- verse: "4macc.9.15"
+  why: "οὐκ ἀνδροφονήσαντά με τοῦτον καταικίζεις τὸν τρόπον: με is the object of καταικίζεις, and τοῦτον goes with τὸν τρόπον, \"you maltreat me this manner\"; the rules put \"me\" inside the gloss of the intransitive participle (\"having committed me manslaughter\"). θείου νόμου: the adjective \"divine\", not θεῖον \"sulfur\"."
+  literal:
+    - ["Most foul", [2, foul, "μιαρός"]]
+    - ["tyrant", [1, tyrant, "τύραννος"]]
+    - ["and", 3]
+    - ["of the heavenly", 4, 5]
+    - ["justice", [6, justice, "δίκη"]]
+    - ["enemy", 7]
+    - ["and", 8]
+    - ["savage-minded,", [9, savage-minded, "ὠμόφρων"]]
+    - ["not", 10]
+    - ["having committed manslaughter", [11, commit-manslaughter, "ἀνδροφονέω"]]
+    - ["you maltreat", [14, maltreat, "καταικίζω"]]
+    - ["me", 12]
+    - ["this", 13]
+    - ["manner,", [15, absorbed], 16]
+    - ["not even", 17]
+    - ["having acted ungodly,", [18, act-ungodly, "ἀσεβέω"]]
+    - ["rather", 19]
+    - ["defending", [22, defend, "προασπίζω"]]
+    - ["divine", [20, divine, "θεῖος"]]
+    - ["law.", 21]
+- verse: "4macc.9.20"
+  why: "τοῖς τῶν ἰχώρων ἐσβέννυτο σταλαγμοῖς: the article τοῖς goes with σταλαγμοῖς past the verb, \"by the drips of the oozes\", a dative of means, as αἵματι \"with blood\"; the rules gave \"to the of the oozes was being quenched to drips\" (rule fault: article + genitive, verb, noun)."
+  literal:
+    - ["But", 2]
+    - ["the wheel", 5, [6, wheel, "τροχός"]]
+    - ["was being stained", [1, stain, "μολύνω"]]
+    - ["from every side", 3]
+    - ["with blood,", 4]
+    - ["and", 7]
+    - ["the pile", 8, [9, pile, "σωρός"]]
+    - ["of the coal fire", 10, [11, coal-fire, "ἀνθρακιά"]]
+    - ["was being quenched", [15, quench, "σβέννυμι"]]
+    - ["by the drips", 12, [16, drip, "σταλαγμός"]]
+    - ["of the oozes,", 13, [14, ooze, "ἰχώρ"]]
+    - ["and", 17]
+    - ["around", [18, around]]
+    - ["the axles", 19, [20, axle, "ἄξων"]]
+    - ["of the instrument", 21, [22, instrument, "ὄργανον"]]
+    - ["the fleshes", 24, [25, flesh, "σάρξ"]]
+    - ["were flowing around.", [23, flow-around, "περιρρέω"]]
+- verse: "4macc.9.26"
+  why: "Θαυμασάντων δὲ πάντων: a genitive absolute, its subject πάντων after the participle, \"all having marveled at\"; σιδηρᾶς ... χεῖρας ὀξέσιν τοῖς ὄνυξιν: iron hands with the keen claws, a dative of means (rule faults: the genitive absolute's subject after its participle; an adjective before its articular noun). αὐτόν is the second brother, open \"him/it\": the rules took the catapult nearest."
+  literal:
+    - ["But", 2]
+    - ["all", 3]
+    - ["having marveled at", [1, marvel-at, "θαυμάζω"]]
+    - ["his/its", 6]
+    - ["stout-heartedness,", [4, absorbed], [5, stout-heartedness, "καρτεροψυχία"]]
+    - ["the spearmen", 8, [9, spearman, "δορυφόρος"]]
+    - ["were bringing", [7, bring, "ἄγω"]]
+    - ["the [one] according to", 10, 11]
+    - ["lifespan", 12]
+    - ["of the former", 13, [14, former, "πρότερος"]]
+    - ["second,", 15]
+    - ["and", 16]
+    - ["having attuned", [18, attune, "ἐναρμόζω"]]
+    - ["iron", [17, iron, "σιδηροῦς"]]
+    - ["hands", 19]
+    - ["with the keen", 21, [20, keen, "ὀξύς"]]
+    - ["nails,", [22, nail, "ὄνυξ"]]
+    - ["to the instruments", 23, [24, instrument, "ὄργανον"]]
+    - ["and", 25]
+    - ["to catapult", [26, catapult, "καταπέλτης"]]
+    - ["they bound to", [27, bind-to, "προσδέω"]]
+    - ["him/it.", 28]
+- verse: "4macc.9.29"
+  why: "Ὡς ἡδὺς πᾶς τρόπος θανάτου: an exclamation, ἡδύς the predicate, \"How pleasant [is] every manner of death\"; the rules moved πᾶς before the adjective, \"How every pleasant manner\", making it attributive (rule fault: πᾶς after a predicate adjective in a verbless exclamation)."
+  literal:
+    - ["How", [1, how]]
+    - ["pleasant", [2, pleasant, "ἡδύς"]]
+    - ["[is]"]
+    - ["every", [3, every]]
+    - ["manner", 4]
+    - ["of death", 5]
+    - ["because of", [6, because-of]]
+    - ["our", 9]
+    - ["hereditary", [7, absorbed], [8, hereditary, "πάτριος"]]
+    - ["godliness;", 10]
+    - ["and", [12, and]]
+    - ["he/she/it was affirming", 11]
+    - ["to", [13, to]]
+    - ["the tyrant", 14, [15, tyrant, "τύραννος"]]
+
+# 4 Maccabees 10-11, pinned verses
+- verse: "4macc.10.2"
+  why: "Ἦ ἀγνοεῖτε ὅτι αὐτός με ... ἔσπειρεν πατήρ ...; the rules make αὐτός a subject \"he\" beside πατήρ and ὅτι \"because\" (rule faults: an intensive αὐτός separated from its noun; ὅτι after ἀγνοέω, a verb of knowing), and split ἐπὶ τοῖς αὐτοῖς ... δόγμασιν (\"to decrees\"). A question with ὅτι \"that\", \"father himself\" and the decrees inside their phrase."
+  literal:
+    - ["But", 2]
+    - ["the [one] having cried aloud", 1, 3]
+    - ["was affirming,", 4]
+    - ["Verily", [5, verily, "ἦ"]]
+    - ["are you ignorant", 6]
+    - ["that", [7, that]]
+    - ["father", 13]
+    - ["himself", [8, intensive]]
+    - ["sowed", 12]
+    - ["me", 9]
+    - ["to the [ones] having died,", 10, [11, die, "ἀποθνῄσκω"]]
+    - ["and", 14]
+    - ["the same", 15, [16, same]]
+    - ["mother", 17]
+    - ["begot,", 18]
+    - ["and", 19]
+    - ["upon the same", 20, 21, [22, same]]
+    - ["decrees", 24]
+    - ["I was nurtured?", [23, nurture, "ἀνατρέφω"]]
+- verse: "4macc.10.7"
+  why: "ἰσχύοντες αὐτὸν ἄγξαι: the rules put the infinitive's object inside the gloss of ἰσχύω (\"having it strength\", rule fault: the object pronoun of a complementary infinitive taken as the main verb's), and give σὺν ἄκραις ταῖς ... κορυφαῖς a second helper inside the phrase after σύν. Pinned with the pronoun after its infinitive, open as no noun names him, and one helper."
+  literal:
+    - ["And", 1]
+    - ["according to", 2]
+    - ["no one", [3, no-one]]
+    - ["manner", 4]
+    - ["having strength", 5]
+    - ["to throttle", [7, throttle, "ἄγχω"]]
+    - ["him/it,", 6]
+    - ["having stripped off", [8, strip-off, "περισύρω"]]
+    - ["the skin", 9, [10, skin, "δέρμα"]]
+    - ["with", 11]
+    - ["extreme", [12, extreme, "ἄκρος"]]
+    - ["the summits", 13, [16, summit, "κορυφή"]]
+    - ["of the fingers", 14, 15]
+    - ["they were scalping,", [17, scalp, "ἀποσκυθίζω"]]
+    - ["and", 18]
+    - ["straightway", 19]
+    - ["they were bringing", [20, bring, "ἄγω"]]
+    - ["upon", 21]
+    - ["the wheel.", 22, 23]
+- verse: "4macc.10.13"
+  why: "Μὴ μανῇς καὶ σύ: a prohibition, μή + second person aorist subjunctive; the rules moved σύ before it as a subject (\"You do not be mad\", a statement for a command; rule fault: καὶ σύ after a prohibition's verb). Pinned as the command, \"you also\" after it."
+  literal:
+    - ["Do not be mad,", 1, [2, be-mad, "μαίνομαι"]]
+    - ["you", 4]
+    - ["also,", [3, also]]
+    - ["to your", 7]
+    - ["brothers", [5, absorbed], 6]
+    - ["the same", 8, [9, same]]
+    - ["madness,", 10]
+    - ["rather", 11]
+    - ["having been persuaded", [12, persuade, "πείθω"]]
+    - ["to the king", 13, 14]
+    - ["save", [15, save, "σῴζω"]]
+    - ["yourself.", 16]
+- verse: "4macc.10.17"
+  why: "ταῦτα ἀκούσας ὁ ... Ἀντίοχος, ἐκέλευσεν: the rules took ταῦτα for a demonstrative of the name (\"These ... Antiochos\") and left ἐκέλευσεν without its subject (\"he/she/it ordered\"; rule fault: an object before its participle and an articular subject after it). Pinned with ταῦτα the object and the name the subject of ἐκέλευσεν."
+  literal:
+    - ["Having heard", 2]
+    - ["these,", 1]
+    - ["blood-devouring", [3, attributive], [4, blood-devouring, "αἱμοβόρος"]]
+    - ["and", 5]
+    - ["murderous", [6, murderous, "φονώδης"]]
+    - ["and", 7]
+    - ["most all-foul", [8, all-foul, "παμμίαρος"]]
+    - ["Antiochos", [9, name, "Ἀντίοχος"]]
+    - ["ordered", 10]
+    - ["his", 13]
+    - ["tongue", [11, absorbed], [12, tongue, "γλῶσσα"]]
+    - ["to cut out.", [14, cut-out, "ἐκτέμνω"]]
+- verse: "4macc.11.2"
+  why: "πρὸς τὸν ὑπὲρ τῆς ἀρετῆς βασανισμὸν παραιτεῖσθαι: the rules read τόν as the article of the infinitive (\"to begging off ... torture\"; rule fault: article + prepositional phrase + noun after πρός, with an infinitive after the noun). Pinned with the article on βασανισμόν, its phrase after it."
+  literal:
+    - ["I am not about,", 1, 2]
+    - ["tyrant,", [3, tyrant, "τύραννος"]]
+    - ["to beg off", 10]
+    - ["toward", [4, toward]]
+    - ["the torture", 5, 9]
+    - ["on behalf of", [6, on-behalf-of]]
+    - ["the excellence.", 7, 8]
+
+# 4 Maccabees 1-3: pinned verses
+- verse: "4macc.1.3"
+  why: "Rule fault: an article, a genitive, then an adjective with its own genitive complement and the noun (τῶν σωφροσύνης κωλυτικῶν παθῶν, the passions preventive of sobriety) is not recognized; the rules gave \"of the of sobriety of preventive passions\" and the article disagrees. ἐπιθυμίας is the genitive singular with γαστριμαργίας."
+  literal:
+    - ["If", 1]
+    - ["then", 2]
+    - ["the calculation", 7, [8, calculation, "λογισμός"]]
+    - ["appears", [9, appear]]
+    - ["to prevail", [10, prevail, "ἐπικρατέω"]]
+    - ["over the passions", 3, [6, passion, "πάθος"]]
+    - ["preventive", [5, preventive, "κωλυτικός"]]
+    - ["of sobriety,", 4]
+    - ["both", 12]
+    - ["over gluttony", [11, gluttony, "γαστριμαργία"]]
+    - ["and", 13]
+    - ["desire;", 14]
+- verse: "4macc.1.4"
+  why: "Rule fault as 1:3: τῶν τῆς δικαιοσύνης ἐμποδιστικῶν παθῶν, the passions obstructive of righteousness, came out \"of the of the righteousness of obstructive passions\" (twice). ἀλλὰ καί: καί is \"also\"."
+  literal:
+    - ["rather", 1]
+    - ["also", [2, also]]
+    - ["he/she/it shows up", [9, show-up, "ἀναφαίνω"]]
+    - ["to be lord", [8, be-lord, "κυριεύω"]]
+    - ["of the passions", 3, [7, passion, "πάθος"]]
+    - ["obstructive", [6, obstructive, "ἐμποδιστικός"]]
+    - ["of the righteousness,", 4, 5]
+    - ["such as", 10]
+    - ["of malignity,", 11]
+    - ["and", 12]
+    - ["of the passions", 13, [17, passion, "πάθος"]]
+    - ["obstructive", [16, obstructive, "ἐμποδιστικός"]]
+    - ["of the manliness,", 14, [15, manliness, "ἀνδρεία"]]
+    - ["both", 19]
+    - ["of fury", 18]
+    - ["and", 20]
+    - ["of pain", 21]
+    - ["and", 22]
+    - ["of fear.", 23]
+- verse: "4macc.1.9"
+  why: "Rule fault: the genitive object of the participle with its article and a prepositional phrase between (τῶν ἕως θανάτου πόνων ὑπεριδόντες) came out \"of the until death of pains having overlooked\". ὅτι after ἐπεδείξαντο \"exhibited\" is \"that\"."
+  literal:
+    - ["For", 2]
+    - ["entire", 1]
+    - ["these,", 3]
+    - ["having overlooked", [8, overlook, "ὑπεροράω"]]
+    - ["the pains", 4, 7]
+    - ["until", 5]
+    - ["death,", 6]
+    - ["exhibited", [9, exhibit, "ἐπιδείκνυμι"]]
+    - ["that", [10, that]]
+    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["masters", [11, master, "περικρατέω"]]
+    - ["the passions.", 12, [13, passion, "πάθος"]]
+- verse: "4macc.1.10"
+  why: "Rule fault: the article and its noun far apart (τοὺς ... ἀποθανόντας μετὰ τῆς μητρὸς ἄνδρας) gave \"the [ones] ... men\"; τῶν before ἀρετῶν was read as the pronoun \"they\", and τιμῶν as the participle \"honoring\": it is the noun τιμή beside ἀρετῶν (τῶν μὲν ... ἀρετῶν ... τῶν δὲ τιμῶν). ἔπεστί μοι is impersonal, \"it is on me\"."
+  literal:
+    - ["On one hand", 2]
+    - ["therefore", 3]
+    - ["of the excellences", [1, the], [4, excellence, "ἀρετή"]]
+    - ["it is on", [5, be-on, "ἔπειμι"]]
+    - ["to me", 6]
+    - ["to praise", [7, praise, "ἐπαινέω"]]
+    - ["the men", [8, the], 20]
+    - ["having died", [16, die, "ἀποθνῄσκω"]]
+    - ["according to", 9]
+    - ["this", 10]
+    - ["season", [11, absorbed], 12]
+    - ["on behalf of", [13, on-behalf-of]]
+    - ["the nobleness", 14, [15, nobleness, "καλοκἀγαθία"]]
+    - ["with", 17]
+    - ["the mother;", 18, 19]
+    - ["but", 22]
+    - ["of the honors", [21, the], [23, honor, "τιμή"]]
+    - ["I would call happy.", [24, call-happy, "μακαρίζω"], [25, unrendered]]
+- verse: "4macc.1.11"
+  why: "Rule fault: the participle θαυμασθέντες before its subject ἐκεῖνοι and the main verb κατέστησαν far after got a supplied \"[are]\"; the article and its noun with a phrase between (τὴν κατὰ τοῦ ἔθνους τυραννίδα) and τοῦ + infinitive after αἴτιοι came out \"to be lodged the tyranny\". κατέστησαν with αἴτιοι is intransitive, \"were installed responsible\"; καταλυθῆναι is \"to be dissolved\" (not \"lodged\"); τῇ ὑπομονῇ is the dative of means, \"by\"."
+  literal:
+    - ["For", 2]
+    - ["those,", 3]
+    - ["having been marveled at", [1, marvel-at, "θαυμάζω"]]
+    - ["not", 4]
+    - ["only", [5, only]]
+    - ["by", [6, by]]
+    - ["all", 7]
+    - ["humans", 8]
+    - ["upon", 9]
+    - ["the manliness", 10, [11, manliness, "ἀνδρεία"]]
+    - ["and", 12]
+    - ["the endurance,", 13, 14]
+    - ["rather", 15]
+    - ["also", [16, also]]
+    - ["by", [17, by]]
+    - ["the [ones] having outraged,", 18, [19, outrage, "αἰκίζομαι"]]
+    - ["were installed", [21, be-installed, "καθίστημι"]]
+    - ["responsible", [20, responsible, "αἴτιος"]]
+    - ["[for]"]
+    - ["the tyranny", 24, [28, tyranny, "τυραννίς"]]
+    - ["against", [25, against]]
+    - ["the nation", 26, 27]
+    - ["to be dissolved,", [22, infinitive], [23, dissolve, "καταλύω"]]
+    - ["having conquered", [29, conquer, "νικάω"]]
+    - ["the tyrant", 30, [31, tyrant, "τύραννος"]]
+    - ["by the endurance,", 32, 33]
+    - ["so as", 34]
+    - ["the fatherland", 38, 39]
+    - ["to be cleansed", [35, cleanse, "καθαρίζω"]]
+    - ["through", 36]
+    - ["them.", 37]
+- verse: "4macc.1.28"
+  why: "Rule fault: the genitive absolute δυοῖν ... φυτῶν ὄντων ἡδονῆς τε καὶ πόνου, its subject after the participle, came out as genitives, and πολλαί ... εἰσιν παραφυάδες as \"many of these passions are side-shoots\", making the passions many instead of the side-shoots (a false statement)."
+  literal:
+    - ["Therefore", 2]
+    - ["even as", 1]
+    - ["both", 12]
+    - ["pleasure", [11, pleasure, "ἡδονή"]]
+    - ["and", 13]
+    - ["pain", 14]
+    - ["being", 10]
+    - ["two", [3, two, "δύο"]]
+    - ["plants", [9, plant, "φυτόν"]]
+    - ["of the body", 4, 5]
+    - ["and", 6]
+    - ["of the soul,", 7, 8]
+    - ["[there]"]
+    - ["are", 19]
+    - ["many", 15]
+    - ["side-shoots", [20, side-shoot, "παραφυάς"]]
+    - ["of these passions;", 16, [17, absorbed], [18, passion, "πάθος"]]
+- verse: "4macc.1.30"
+  why: "Rule fault as 1:3: διὰ τῶν κωλυτικῶν τῆς σωφροσύνης ἔργων, through the works preventive of sobriety, came out \"through the preventive of the sobriety of works\". ὅτι after ἐπιθεώρει \"contemplate\" is \"that\", and its subject ὁ λογισμός is stated, so no \"he\"."
+  literal:
+    - ["For", 2]
+    - ["the calculation", 1, [3, calculation, "λογισμός"]]
+    - ["on one hand", 5]
+    - ["of the excellences", 4, [6, excellence, "ἀρετή"]]
+    - ["is", 7]
+    - ["chief,", 8]
+    - ["but", 10]
+    - ["of the passions", 9, [11, passion, "πάθος"]]
+    - ["autocrat.", [12, autocrat, "αὐτοκράτωρ"]]
+    - ["Contemplate", [13, contemplate, "ἐπιθεωρέω"]]
+    - ["even", 14]
+    - ["accordingly", 15]
+    - ["first", 16]
+    - ["through", 17]
+    - ["the works", 18, 22]
+    - ["preventive", [19, preventive, "κωλυτικός"]]
+    - ["of the sobriety,", 20, 21]
+    - ["that", [23, that]]
+    - ["the calculation", 28, [29, calculation, "λογισμός"]]
+    - ["is", 25]
+    - ["self-master", [24, self-master, "αὐτοδέσποτος"]]
+    - ["of the passions.", 26, [27, passion, "πάθος"]]
+- verse: "4macc.1.32"
+  why: "Rule fault: αἱ μὲν ... αἱ δέ, \"the [ones] ... the [ones]\", came out \"on one hand they are psychical, bodily but\": the second article lost and its δέ left at the end."
+  literal:
+    - ["But", 2]
+    - ["of the desires", 1, 3]
+    - ["on one hand", 5]
+    - ["the [ones]", [4, the]]
+    - ["are", 6]
+    - ["psychical,", [7, psychical, "ψυχικός"]]
+    - ["but", 9]
+    - ["the [ones]", [8, the]]
+    - ["bodily;", [10, bodily, "σωματικός"]]
+    - ["and", 11]
+    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["appears", [17, appear]]
+    - ["to prevail", [16, prevail, "ἐπικρατέω"]]
+    - ["over these", 12]
+    - ["both.", 13]
+- verse: "4macc.2.6"
+  why: "Rule fault as 1:3: ὥσπερ καὶ τῶν κωλυτικῶν τῆς δικαιοσύνης παθῶν came out \"as if and of the preventive of the righteousness of passions\". ὅτι after πείσαιμι is \"that\"; πείσαιμ’ ἄν is the potential \"would persuade\"."
+  literal:
+    - ["And yet", 1]
+    - ["when", 2]
+    - ["the law", 7, 8]
+    - ["has said", [5, say, "λέγω"]]
+    - ["us", 6]
+    - ["not", 3]
+    - ["to desire,", [4, desire, "ἐπιθυμέω"]]
+    - ["much", 9]
+    - ["more", [10, more]]
+    - ["I would persuade", [11, persuade, "πείθω"], [12, unrendered]]
+    - ["you", 13]
+    - ["that", [14, that]]
+    - ["the calculation", 19, [20, calculation, "λογισμός"]]
+    - ["is able", 18]
+    - ["to hold", 17]
+    - ["the desires,", 15, 16]
+    - ["as if", 21]
+    - ["also", [22, also]]
+    - ["the passions", 23, [27, passion, "πάθος"]]
+    - ["preventive", [24, preventive, "κωλυτικός"]]
+    - ["of the righteousness.", 25, 26]
+- verse: "4macc.2.8"
+  why: "Rule fault: the genitive absolute τῶν ἑβδομάδων ἐνστασῶν, its articular subject before the participle, came out \"the loan of the weeks having set in\", the weeks read as the loan's."
+  literal:
+    - ["For instance", [1, for-instance, "αὐτίκα"]]
+    - ["at any rate", [2, at-any-rate, "γοῦν"]]
+    - ["to the law", 3, 4]
+    - ["living as citizen,", [5, live-as-citizen, "πολιτεύομαι"]]
+    - ["and if", 6]
+    - ["avaricious", [7, avaricious, "φιλάργυρος"]]
+    - ["one", 8]
+    - ["may be,", 9]
+    - ["he/she/it forces", [10, force, "βιάζομαι"]]
+    - ["the manner", 11, 13]
+    - ["of himself,", 12]
+    - ["to the [ones] begging", 14, [15, beg, "δέομαι"]]
+    - ["loaning", [16, loan, "δανείζω"]]
+    - ["apart from", 17]
+    - ["interests,", [18, interest, "τόκος"]]
+    - ["and", 19]
+    - ["writing off", [25, write-off, "χρεοκοπέω"]]
+    - ["the loan,", 20, [21, loan, "δάνειον"]]
+    - ["the weeks", 22, [23, week, "ἑβδομάς"]]
+    - ["having set in.", [24, set-in, "ἐνίστημι"]]
+- verse: "4macc.2.11"
+  why: "Rule fault: τῆς πρὸς γαμετῆς φιλίας, the article and its noun with a prepositional phrase between, came out \"of the [one] with wife of friendship\". αὐτήν may be the wife or the friendship: open."
+  literal:
+    - ["and", 1]
+    - ["he/she/it prevails", [6, prevail, "ἐπικρατέω"]]
+    - ["over the friendship", 2, [5, friendship, "φιλία"]]
+    - ["toward", [3, toward]]
+    - ["wife,", [4, wife, "γαμετή"]]
+    - ["because of", [7, because-of]]
+    - ["transgression", [8, transgression, "παρανομία"]]
+    - ["refuting", [10, refute, "ἀπελέγχω"]]
+    - ["her/it;", 9]
+- verse: "4macc.2.12"
+  why: "Rule fault: an article, a genitive noun, then the article's noun (τῆς τέκνων φιλίας, τῆς φίλων συνηθείας) came out \"of the of children of friendship\", and the article disagrees with the word after it."
+  literal:
+    - ["and", 1]
+    - ["he/she/it is lord", 5]
+    - ["of the friendship", 2, [4, friendship, "φιλία"]]
+    - ["of children,", 3]
+    - ["because of", [6, because-of]]
+    - ["their wickedness", 7, 8]
+    - ["chastising;", [9, chastise, "κολάζω"]]
+    - ["and", 10]
+    - ["he/she/it is master", [14, be-master, "δεσπόζω"]]
+    - ["of the intimacy", 11, [13, intimacy, "συνήθεια"]]
+    - ["of friends,", 12]
+    - ["through", 15]
+    - ["malice", 16]
+    - ["convicting", [18, convict, "ἐξελέγχω"]]
+    - ["them.", 17]
+- verse: "4macc.2.14"
+  why: "Rule fault: τὰ ἥμερα τῶν πολεμίων φυτά, the article and its adjective before a genitive and the noun, came out \"the tame of the hostile plants\". τοῖς ἀπολέσασιν are those who lost the things, not destroyers."
+  literal:
+    - ["nor", 1]
+    - ["hewing down", [2, hew-down, "δενδροτομέω"]]
+    - ["the tame", 3, [4, tame, "ἥμερος"]]
+    - ["plants", [7, plant, "φυτόν"]]
+    - ["of the hostile,", 5, [6, hostile, "πολέμιος"]]
+    - ["but", 9]
+    - ["the [things]", 8]
+    - ["of the enemies", 10, 11]
+    - ["rescuing", [14, rescue, "διασῴζω"]]
+    - ["to the [ones] having lost,", 12, [13, lose, "ἀπόλλυμι"]]
+    - ["and", 15]
+    - ["raising up together", [18, raise-up-together, "συνεγείρω"]]
+    - ["the [things] having fallen.", 16, 17]
+- verse: "4macc.3.6"
+  why: "ἔστιν with an infinitive is impersonal, \"it is [possible] to reckon up\"; the rules gave \"This is ... clear to reckon up\", τοῦτο read as the subject, and \"of thirst\" after the king, the article τῆς and its noun δίψης far apart."
+  literal:
+    - ["It is", 1]
+    - ["[possible]"]
+    - ["at any rate", [2, at-any-rate, "γοῦν"]]
+    - ["to reckon up", [11, reckon-up, "ἐπιλογίζομαι"]]
+    - ["this", 3]
+    - ["more clear", [10, clear, "σαφής"]]
+    - ["through", 4]
+    - ["the thirst", [5, unrendered], [9, thirst, "δίψα"]]
+    - ["of Dauid", 6]
+    - ["the king.", 7, 8]
+- verse: "4macc.3.8"
+  why: "Rule fault: article + πᾶς + a genitive + the noun (ὁ πᾶς τῶν προγόνων στρατός) came out \"all the [one] of the forefathers soldiery\"."
+  literal:
+    - ["at that time", 1]
+    - ["indeed", 2]
+    - ["evening", 4]
+    - ["having come to be,", 3]
+    - ["sweating", [5, sweat, "ἱδρόω"]]
+    - ["and", 6]
+    - ["exceedingly", 7]
+    - ["having been weary,", [8, be-weary, "κάμνω"]]
+    - ["upon", 9]
+    - ["the royal", 10, 11]
+    - ["tent", 12]
+    - ["he came,", 13]
+    - ["around", [14, around]]
+    - ["which", 15]
+    - ["all the soldiery", 17, 16, [20, soldiery, "στρατός"]]
+    - ["of the forefathers", 18, 19]
+    - ["had encamped.", [21, encamp, "στρατοπεδεύω"]]
+- verse: "4macc.3.9"
+  why: "οἱ μὲν ... ἄλλοι πάντες: the article came out as the pronoun \"they\" and ἄλλοι as \"another\"; it is \"all the others\"."
+  literal:
+    - ["On one hand", 2]
+    - ["therefore", 3]
+    - ["all", 5]
+    - ["the others", [1, the], 4]
+    - ["were", 9]
+    - ["upon", 6]
+    - ["the supper;", 7, 8]
+- verse: "4macc.3.11"
+  why: "Rule fault: τις with its noun (τις ... ἐπιθυμία, \"certain desire\") was read as a pronoun, and the article τοῦ with its noun ὕδατος far after came out \"of the [one] beside the hostile of water\". The object αὐτόν belongs to συνέφρυγε."
+  literal:
+    - ["Rather", 1]
+    - ["certain", [2, certain]]
+    - ["irrational", [4, irrational, "ἀλόγιστος"]]
+    - ["desire", 5]
+    - ["of the water", 6, 10]
+    - ["beside", 7]
+    - ["the hostile,", 8, [9, hostile, "πολέμιος"]]
+    - ["stretching,", [11, stretch, "ἐπιτείνω"]]
+    - ["was parching together", [12, parch-together, "συμφρύγω"]]
+    - ["him,", 3]
+    - ["and", 13]
+    - ["untying", [14, untie, "λύω"]]
+    - ["was burning down.", [15, burn-down, "καταφλέγω"]]
+- verse: "4macc.3.21"
+  why: "Rule fault: πρὸς τὴν κοινὴν νεωτερίσαντες ὁμόνοιαν, the participle between the article's adjective and its noun, came out \"to the common having innovated concord\"; τινες is plural, \"certain [ones]\"."
+  literal:
+    - ["at that time", 1]
+    - ["indeed", 2]
+    - ["certain [ones],", [3, certain]]
+    - ["having innovated", [7, innovate, "νεωτερίζω"]]
+    - ["against", [4, against]]
+    - ["the common", 5, 6]
+    - ["concord,", [8, concord, "ὁμόνοια"]]
+    - ["variously", 9]
+    - ["used", [10, use, "χράομαι"]]
+    - ["calamities.", [11, calamity, "συμφορά"]]
+
+
+# 4 Maccabees 4
+- word: "4macc.4.1#13"
+  sense: lifetime
+  why: "διὰ βίου: through his life, not his livelihood."
+- word: "4macc.4.3#19"
+  sense: sacred-place
+  why: "τῷ ἱερῷ: the temple, the neuter used as a noun."
+- word: "4macc.4.3#23"
+  sense: befit
+  why: "προσήκειν ταῦτα Σελεύκῳ: the money pertains to Seleukos, not comes up to him."
+- word: "4macc.4.7#17"
+  sense: entrust
+  why: "οἱ τὰς παρακαταθήκας πιστεύσαντες τῷ ἱερῷ θησαυρῷ: having entrusted the deposits to the treasury."
+- word: "4macc.4.7#19"
+  tag: "A-DSM"
+  why: "τῷ ἱερῷ θησαυρῷ: ἱερῷ the adjective of θησαυρῷ, \"the sacred treasure\", not the noun \"temple\"."
+- word: "4macc.4.8#9"
+  tag: "N-ASN"
+  sense: sacred-place
+  why: "εἰς τὸ ἱερόν: into the temple, the neuter used as a noun."
+- word: "4macc.4.9#10"
+  sense: sacred-place
+  why: "ἐν τῷ ἱερῷ: in the temple."
+- word: "4macc.4.9#14"
+  tag: "V-AAN"
+  why: "ἱκετευσάντων τὸν θεὸν ὑπερασπίσαι: the infinitive after supplicating, \"to shield\", not the optative."
+- word: "4macc.4.10#18"
+  helper: "with"
+  why: "περιαστράπτοντες τοῖς ὅπλοις: flashing with their weapons, the dative of means."
+- word: "4macc.4.11#11"
+  sense: sacred-place
+  why: "τοῦ ἱεροῦ περίβολον: the enclosure of the temple."
+- word: "4macc.4.11#24"
+  sense: exhort
+  why: "μετὰ δακρύων τοὺς Ἐβραίους παρεκάλει ὅπως: entreating the Hebrews to pray, not comforting them."
+- word: "4macc.4.11#28"
+  sense: petition
+  why: "περὶ αὐτοῦ εὐξόμενοι: to pray for him, not to vow."
+- word: "4macc.4.12#5"
+  sense: also
+  why: "ὥστε καὶ ἀποθανεῖν ἄξιος: adverbial καί, \"so as also to die\"; nothing for it to join."
+- word: "4macc.4.12#8"
+  sense: exist
+  why: "ἄξιος ὑπάρχειν: to be worthy; ὑπάρχω here is being, not belonging."
+- word: "4macc.4.12#16"
+  tag: "A-GSM"
+  why: "τοῦ ἱεροῦ τόπου: ἱεροῦ the adjective of τόπου, \"of the sacred place\"."
+- word: "4macc.4.13#27"
+  sense: petition
+  why: "ηὔξατο περὶ αὐτοῦ: Onias prayed for Apollonios, not vowed."
+- word: "4macc.4.15#8"
+  sense: rule
+  why: "διαδέχεται τὴν ἀρχήν: succeeds to the kingdom's rule, not its beginning."
+- word: "4macc.4.16#1"
+  english: "who"
+  why: "ὅς takes up Antiochos, the man of the verse before (4:15), a person; the relative rule looks only within its verse."
+- word: "4macc.4.16#2"
+  sense: dissolve
+  why: "καταλύσας τὸν Ὀνίαν τῆς ἀρχιερωσύνης: putting Onias down from office, not lodging."
+- word: "4macc.4.17#7"
+  sense: office
+  why: "ἐπιτρέψειεν αὐτῷ τὴν ἀρχήν: the high priest's office of 4:16."
+- word: "4macc.4.19#1"
+  english: "Who"
+  why: "ὅς is the subject of ἐξεζήτησεν and takes up Iason of 4:16, a person."
+- word: "4macc.4.19#2"
+  sense: also
+  why: "ὃς καὶ ἐξεζήτησεν: adverbial καί after the relative."
+- word: "4macc.4.19#3"
+  subject: ""
+  why: "The relative ὅς is the subject; a pronoun would add a second."
+- word: "4macc.4.20#5"
+  sense: intensive
+  english: "itself"
+  why: "ἐπ’ αὐτῇ τῇ ἄκρᾳ: the intensive, \"the citadel itself\", not a pronoun (rule fault: the intensive before article + noun after ἐπί)."
+- word: "4macc.4.20#6"
+  helper: ""
+  why: "τῇ ἄκρᾳ is ἐπί's object with the intensive αὐτῇ, not a dative of its own."
+- word: "4macc.4.20#14"
+  sense: also
+  why: "ἀλλὰ καί: \"but also\" after οὐ μόνον."
+- word: "4macc.4.20#15"
+  sense: dissolve
+  why: "καταλῦσαι τὴν ... κηδεμονίαν: undoing the care of the temple, not lodging."
+- word: "4macc.4.20#18"
+  sense: sacred-place
+  why: "τοῦ ἱεροῦ: the temple."
+- word: "4macc.4.23#5"
+  tag: "N-ASN"
+  why: "δόγμα ἔθετο: the decree is the object of the middle ἔθετο, not its subject."
+- word: "4macc.4.24#7"
+  sense: dissolve
+  why: "καταλῦσαι ... τὴν τοῦ ἔθνους εὔνοιαν: undoing the nation's loyalty, not lodging."
+- word: "4macc.4.24#18"
+  english: "himself/itself"
+  why: "τὰς ἑαυτοῦ ἀπειλάς: the reflexive takes the unstated subject of ἑώρα; the open form, not \"itself\" for a thing."
+- word: "4macc.4.24#21"
+  tag: "N-APF"
+  why: "ἀπειλὰς καὶ τιμωρίας: accusative plural beside ἀπειλάς, \"threats and punishments\", not a genitive."
+- word: "4macc.4.24#23"
+  sense: dissolve
+  why: "καταλυομένας: the threats being undone, not lodged."
+- word: "4macc.4.25#2"
+  sense: also
+  why: "ὥστε καὶ γυναῖκας: adverbial καί, \"so as also women\"."
+- word: "4macc.4.25#13"
+  sense: that
+  why: "προειδυίας ὅτι τοῦτο πείσονται: knowing beforehand that, a content clause after a verb of knowing (πρόοιδα, not in the rule's list)."
+
+# 4 Maccabees 5
+- word: "4macc.5.1#11"
+  sense: certain
+  why: "ἐπί τινος ὑψηλοῦ τόπου: τις with its noun, \"a certain high place\"."
+- word: "4macc.5.1#12"
+  helper: ""
+  why: "ὑψηλοῦ τόπου is ἐπί's object with τινος, not a genitive of it."
+- word: "4macc.5.3#9"
+  sense: slay
+  why: "τροχισθέντας ἀναιρεθῆναι: to be put to death after the wheel, not taken away."
+- word: "4macc.5.4#10"
+  helper: "by"
+  why: "ὀνόματι Ἐλεάζαρος: by name, a dative of respect."
+- word: "4macc.5.4#32"
+  subject: ""
+  why: "παρήχθη has its subject εἷς ... Ἐλεάζαρος earlier in the sentence; a pronoun would add a second."
+- word: "4macc.5.4#33"
+  sense: near
+  tag: "ADV"
+  why: "παρήχθη πλησίον αὐτοῦ: led near him, the adverb with its genitive, not the noun \"neighbor\" as the subject."
+- word: "4macc.5.6#3"
+  sense: begin
+  why: "πρὶν ἄρξασθαι τῶν ... βασάνων: the middle, before beginning the torments, not ruling over them."
+- word: "4macc.5.6#10"
+  english: "would advise"
+  subject: ""
+  why: "συμβουλεύσαιμ’ ἄν: the potential optative with ἄν, \"would advise\" (rule fault: the elided form is missed); its subject Ἐγώ opens the verse."
+- word: "4macc.5.8#4"
+  before: "[is]"
+  why: "ἀνόητον τοῦτο τὸ μὴ ἀπολαύειν: a verbless clause, \"senseless [is] this\"."
+- word: "4macc.5.9#4"
+  sense: also
+  why: "καὶ ἀνοητότερον: adverbial καί, \"even more senseless\"."
+- word: "4macc.5.9#7"
+  subject: ""
+  why: "σὺ ... δοκεῖς: the subject σύ opens the verse; a second \"you\" before \"seem\" reads as the object of \"make\"."
+- word: "4macc.5.10#2"
+  sense: me-also
+  why: "κἀμοῦ καταφρονήσεις: καί + ἐμοῦ, \"me also\" as the genitive object of καταφρονέω."
+- word: "4macc.5.11#7"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.5.13#7"
+  lemma: "τὶς"
+  tag: "X-NSF"
+  why: "εἰ καί τίς ἐστιν ... ἐποπτικὴ δύναμις: the enclitic indefinite with its accent thrown on by ἐστιν, \"if also one\", not the interrogative."
+- word: "4macc.5.16#3"
+  lemma: "θεῖος"
+  tag: "A-DSM"
+  why: "θείῳ ... νόμῳ: the adjective \"divine\" with νόμῳ, not θεῖον \"sulfur\"."
+- word: "4macc.5.16#12"
+  helper: "than"
+  why: "βιαιοτέραν ... τῆς ... εὐπειθείας: the genitive of comparison after the comparative, words between."
+- word: "4macc.5.18#20"
+  lemma: "θεῖος"
+  tag: "A-ASM"
+  why: "αὐτὸν εἶναι θεῖον: the law to be divine, the adjective, not θεῖον \"sulfur\"."
+- word: "4macc.5.20#10"
+  subject: ""
+  why: "τὸ ... παρανομεῖν is the subject of ἐστιν; a pronoun would add a second."
+- word: "4macc.5.23#14"
+  lemma: "ἀνδρεία"
+  tag: "N-ASF"
+  why: "ἀνδρείαν ἐξασκεῖν: the noun \"manliness\" as the infinitive's object, beside σωφροσύνην and δικαιοσύνην, not the adjective."
+- word: "4macc.5.23#20"
+  sense: brave
+  why: "πάντα πόνον ἑκουσίως ὑπομένειν: to endure every pain, not to wait."
+- word: "4macc.5.25#12"
+  sense: also
+  why: "ὅτι καὶ κατὰ φύσιν: adverbial καί."
+- word: "4macc.5.25#20"
+  sense: world
+  why: "ὁ τοῦ κόσμου κτίστης: the creator of the world, not of adornment."
+- word: "4macc.5.27#9"
+  sense: also
+  why: "ἀλλὰ καί: \"but also\" after οὐ μόνον."
+- word: "4macc.5.27#13"
+  sense: hostile
+  why: "τῇ ἐχθίστῃ ... μιεροφαγίᾳ: the superlative adjective, \"most hostile\", not the noun \"enemy\"."
+- word: "4macc.5.31#16"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.5.32#8"
+  sense: blow-forth
+  why: "τὸ πῦρ ἐκφύσα: blow up the fire, not blow it away."
+- word: "4macc.5.32#9"
+  english: "more violent"
+  why: "σφοδρότερον: the comparative adverb, \"more violent\"; the generator writes no degree for an adverb."
+- word: "4macc.5.33#13"
+  sense: dissolve
+  why: "τὸν πάτριον καταλῦσαι νόμον: to undo the ancestral law, not lodge it."
+- word: "4macc.5.36#10"
+  sense: lifetime
+  why: "νομίμου βίου: of a lawful life."
+- word: "4macc.5.38#11"
+  sense: reason
+  why: "τῶν ... ἐμῶν ... λογισμῶν: the faculty of reason, the book's theme."
+- word: "4macc.5.38#13"
+  helper: "by"
+  why: "οὔτε λόγοις ... οὔτε δι’ ἔργων: by words, the dative of means beside διά."
+
+# 4 Maccabees 6
+- word: "4macc.6.6#18"
+  helper: "with"
+  why: "κατερρεῖτο τῷ αἵματι: streaming with blood, the dative of means."
+- word: "4macc.6.7#19"
+  sense: reason
+  why: "τὸν λογισμόν: the faculty of reason, the book's theme."
+- word: "4macc.6.9#3"
+  sense: brave
+  why: "ὑπέμεινεν τοὺς πόνους: endured the pains, not waited."
+- word: "4macc.6.17#6"
+  english: "Abraam's"
+  why: "οἱ Ἀβραὰμ παῖδες: the indeclinable name is the genitive between article and noun, \"Abraam's children\" (rule fault: it was read as a plural name)."
+- word: "4macc.6.17#7"
+  sense: child
+  why: "Ἀβραὰμ παῖδες: Abraam's children, his descendants, not servants."
+- word: "4macc.6.18#11"
+  sense: lifetime
+  why: "τὸν μέχρι γήρως βίον: the life up to old age."
+- word: "4macc.6.21#6"
+  english: "may be despised"
+  subject: "we"
+  why: "καταφρονηθῶμεν goes on with the εἰ clause of 6:20 (a subjunctive of the condition), not an exhortation \"let us be despised\"."
+- word: "4macc.6.21#11"
+  lemma: "θεῖος"
+  tag: "A-ASM"
+  why: "τὸν ... θεῖον ἡμῶν νόμον: the adjective \"divine\", not θεῖον \"sulfur\"."
+- word: "4macc.6.22#6"
+  english: "Abraam's"
+  why: "ὦ Ἀβραὰμ παῖδες: the indeclinable name is the genitive of παῖδες, \"Abraam's children\"."
+- word: "4macc.6.22#7"
+  sense: child
+  why: "Ἀβραὰμ παῖδες: Abraam's children, not servants."
+- word: "4macc.6.28#11"
+  helper: ""
+  why: "δίκῃ is the noun of τῇ ἡμετέρᾳ, whose phrase has the helper \"with\"."
+- word: "4macc.6.28#7"
+  helper: "with"
+  why: "ἀρκεσθεὶς τῇ ἡμετέρᾳ ... δίκῃ: being satisfied with our penalty."
+- word: "4macc.6.30#18"
+  helper: "with"
+  why: "ἀντέστη τῷ λογισμῷ: he stood firm with his reason, the dative of means; \"withstood the reason\" would make reason his opponent."
+- word: "4macc.6.30#19"
+  sense: reason
+  why: "τῷ λογισμῷ: the faculty of reason, the book's theme."
+- word: "4macc.6.31#6"
+  sense: passion
+  why: "τῶν παθῶν: the passions that reason masters, the book's theme."
+- word: "4macc.6.31#9"
+  sense: reason
+  why: "ὁ εὐσεβὴς λογισμός: the faculty of reason, the book's theme."
+- word: "4macc.6.33#4"
+  sense: reason
+  why: "τοῦ λογισμοῦ: the faculty of reason, the book's theme."
+- word: "4macc.6.34#10"
+  sense: reason
+  why: "τοῦ λογισμοῦ: the faculty of reason, the book's theme."
+
+# 4 Maccabees 4-6: pinned verses
+- verse: "4macc.4.21"
+  why: "The subject ἡ θεία δίκη stands before its verb with αὐτόν ... τὸν Ἀντίοχον between; in Greek order \"him assuredly Antiochos battled\" reads as Antiochos battling. The verb goes before its object (rule fault: a fronted object phrase between a stated subject and its verb)."
+  literal:
+    - ["Upon", 1]
+    - ["which", 2]
+    - ["the divine", 4, [5, divine, "θεῖος"]]
+    - ["justice", 6]
+    - ["having been vexed", [3, be-vexed, "ἀγανακτέω"]]
+    - ["battled", 11]
+    - ["him", 7]
+    - ["assuredly", [8, assuredly, "τοί"]]
+    - ["Antiochos.", [9, unrendered], [10, name, "Ἀντίοχος"]]
+- verse: "4macc.5.19"
+  why: "μὴ ... νομίσῃς is a prohibition, \"do not presume\", with an infinitive and its predicate between μή and the verb; the rules made it a statement (rule fault: μή + infinitive phrase + second person aorist subjunctive)."
+  literal:
+    - ["Therefore", 3]
+    - ["do not presume", 1, [5, presume, "νομίζω"]]
+    - ["this", 6]
+    - ["to be", 4]
+    - ["small,", 2]
+    - ["if", 7]
+    - ["we may eat foul food,", [8, eat-foul-food, "μιαροφαγέω"]]
+    - ["sin.", 9]
+- verse: "4macc.5.29"
+  why: "περὶ τοῦ φυλάξαι τὸν νόμον: the law is what is guarded, the object; the rules took it as the gerund's subject because another accusative (ὅρκους, the oaths of the main clause) follows (rule fault)."
+  literal:
+    - ["nor", 1]
+    - ["the sacred", 2, [3, sacred, "ἱερός"]]
+    - ["of the forefathers", 4, 5]
+    - ["concerning", 6]
+    - ["guarding", [7, infinitive], 8]
+    - ["the law", 9, 10]
+    - ["oaths", 11]
+    - ["I will leave alone,", [12, unrendered], [13, leave-alone, "παρίημι"]]
+- verse: "4macc.6.10"
+  why: "ὁ γέρων, last in the verse, is the subject of ἐνίκα; in Greek order it read as the object of the participle (\"the [ones] torturing the aged man\") and the verb had no subject (rule fault: a subject after the verb's articular participle object)."
+  literal:
+    - ["and", 1]
+    - ["even as", 2]
+    - ["gallant", [3, gallant, "γενναῖος"]]
+    - ["athlete", [4, athlete, "ἀθλητής"]]
+    - ["being beaten", [5, beat, "τύπτω"]]
+    - ["the aged man", 9, 10]
+    - ["was conquering", [6, conquer, "νικάω"]]
+    - ["the [ones] torturing.", 7, [8, torture, "βασανίζω"]]
+- verse: "4macc.6.32"
+  why: "τὰ πάθη is the subject of κεκρατήκει (a neuter plural with a singular verb) and τοῦ λογισμοῦ its genitive object; the rules read the genitive as the passions' own and gave the verb a pronoun subject (rule fault: a neuter plural subject before a verb taking the genitive)."
+  literal:
+    - ["For", 2]
+    - ["if", 1]
+    - ["the passions", 3, [4, passion]]
+    - ["had held", [7, hold, "κρατέω"]]
+    - ["the reason,", 5, [6, reason, "λογισμός"]]
+    - ["with these", 8]
+    - ["I would have repaid", [9, unrendered], [10, repay, "ἀποδίδωμι"]]
+    - ["the testimony", 11, 14]
+    - ["of the sway.", 12, [13, sway, "ἐπικράτεια"]]
+- verse: "4macc.6.35"
+  why: "κεκρατηκέναι τὸν λογισμόν τῶν ἀλγηδόνων: reason is the subject of the infinitive and the pains its genitive object; in Greek order reason read as the object (rule fault: an accusative subject after a perfect infinitive taking the genitive). ἐπεί gives the ground, \"since\"; καί adverbial."
+  literal:
+    - ["since", [1, since]]
+    - ["also", [2, also]]
+    - ["laughable.", [3, laughable, "γελοῖος"]]
+    - ["And", 4]
+    - ["not", 5]
+    - ["only", [6, only]]
+    - ["I exhibit", [9, exhibit, "ἐπιδείκνυμι"]]
+    - ["the reason", 11, [12, reason, "λογισμός"]]
+    - ["to have held", 10]
+    - ["the sorenesses,", 7, [8, soreness, "ἀλγηδών"]]
+    - ["rather", 13]
+    - ["also", [14, also]]
+    - ["to hold", 17]
+    - ["the pleasures,", 15, 16]
+    - ["nor", 18]
+    - ["to them", 19]
+    - ["to submit.", [20, submit, "ὑπείκω"]]

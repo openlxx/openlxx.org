@@ -582,6 +582,19 @@
       gloss: ["unweaned"]
       why: "(LXX, supplied.) Still feeding on milk (γάλα \"milk\" + θῆσθαι \"suck\"), unweaned: ἄρνα γαλαθηνὸν ἕνα \"one unweaned lamb\" (1 Kingdoms 7:9), Samuel's whole burning. \"Unweaned\" because θηλάζω has \"suckle\" (\"suckling\")."
 
+- lemma: "γαλακτοποτέω"
+  senses:
+    - sense: drink-milk
+      verb: ["drink milk", "drank milk", "drunk milk"]
+      gloss: ["drink milk", "drank milk", "drunk milk", "drinks milk", "drinking milk"]
+      why: "(LXX, supplied.) To drink milk (γάλα + πίνω), to be suckled: ἀπὸ τῶν αὐτῶν γαλακτοποτοῦντες πηγῶν (4 Maccabees 13:21). Renders both parts."
+
+- lemma: "γαλακτοτροφία"
+  senses:
+    - sense: milk-feeding
+      gloss: ["milk-feeding", "milk-feedings"]
+      why: "(LXX, supplied.) Feeding with milk (γάλα \"milk\" + τροφή \"food\"): ταλαίπωροι γαλακτοτροφίαι (4 Maccabees 16:7)."
+
 - lemma: "Γαλαμαάν"
   senses:
     - sense: name
@@ -642,6 +655,12 @@
     - sense: weasel
       gloss: ["weasel", "weasels"]
       why: "(LXX, supplied.) The weasel, first of the unclean creeping things on the ground (Leviticus 11:29)."
+
+- lemma: "γαληνός"
+  senses:
+    - sense: serene
+      gloss: ["serene"]
+      why: "(LXX, supplied.) Calm, of the sea (γαλήνη \"calm\"): γαληνὸν παρέχουσιν τοῖς εἰσπλέουσιν τὸν ὅρμον (4 Maccabees 13:6). \"Serene\" keeps it apart from ἥσυχος \"calm\"."
 
 - lemma: "Γαληρώ"
   senses:
@@ -742,12 +761,31 @@
       gloss: ["Games"]
       why: "Greek Γαμές (1 Chronicles 2:55), transliterated by the #182 scheme: Games. A place in the Greek: γραμμάτων κατοικοῦντες Γαμές Ἀργαθιείμ Σαμαθιείμ (1 Chronicles 2:55)."
 
+- lemma: "γαμετή"
+  senses:
+    - sense: wife
+      person: true
+      gloss: ["wife", "wives"]
+      why: "(LXX, supplied.) A wedded wife (γαμέω \"marry\"): τῆς πρὸς γαμετῆς φιλίας (4 Maccabees 2:11). \"Wife\" keeps it apart from γυνή \"woman\"."
+
 - lemma: "γαμέω"
   senses:
     - sense: marry
       actor: person
       gloss: ["marry", "married", "marries", "marrying"]
       why: "To marry: Ἐσθήρ ἐστιν ὁ ποταμός, ἣν ἐγάμησεν ὁ βασιλεύς (Esther F:3); Matthew 5:32; 1 Corinthians 7:9-10. (The Greek table has the form from the New Testament.) Its past form \"married\" is also the adjective ὕπανδρος: unavoidable."
+
+- lemma: "Γάμηλος"
+  senses:
+    - sense: name
+      gloss: ["Gamelos"]
+      why: "(LXX, supplied.) Greek Γάμηλος (1 Esdras 8:32), transliterated by the #182 scheme: Gamelos."
+
+- lemma: "γαμικός"
+  senses:
+    - sense: nuptial
+      gloss: ["nuptial"]
+      why: "(LXX, supplied.) Of marriage (γάμος): γαμικὸν ... παστόν (3 Maccabees 4:6). \"Nuptial\" from γάμος."
 
 - lemma: "γάμος"
   senses:
@@ -845,6 +883,12 @@
       gloss: ["Gartasei"]
       why: "Greek Γαρτασεί (Deuteronomy 3:14), transliterated by the #182 scheme: Gartasei. A place in the Greek: τῶν ὁρίων Γαρτασεὶ καὶ Ὁμαχαθεί (Deuteronomy 3:14)."
 
+- lemma: "Γάς"
+  senses:
+    - sense: name
+      gloss: ["Gas"]
+      why: "(LXX, supplied.) Greek Γάς (1 Esdras 5:34), transliterated by the #182 scheme: Gas."
+
 - lemma: "Γασείν"
   senses:
     - sense: name
@@ -867,6 +911,18 @@
     - sense: stomach
       gloss: ["stomach", "stomachs"]
       why: "The belly of anyone, not the womb: ἡ γαστήρ μου συνκέκαυται ἀπὸ κλαυθμοῦ (Job 16:16), Job's; 32:19 ἡ δὲ γαστήρ μου ὥσπερ ἀσκός, Elihu's; 20:14 χολὴ ἀσπίδος ἐν γαστρὶ αὐτοῦ; Titus 1:12 γαστέρες ἀργαί. \"Stomach\" because κοιλία has \"belly\". Chosen by the form row γαστήρ; the dative γαστρί stays womb by default and needs an override at Job 20:14."
+
+- lemma: "γαστριμαργία"
+  senses:
+    - sense: gluttony
+      gloss: ["gluttony"]
+      why: "(LXX, supplied.) Madness of the belly (γαστήρ + μάργος \"mad\"): γαστριμαργίας τε καὶ ἐπιθυμίας (4 Maccabees 1:3)."
+
+- lemma: "γαστρίμαργος"
+  senses:
+    - sense: gluttonous
+      gloss: ["gluttonous"]
+      why: "(LXX, supplied.) Belly-mad, the adjective of γαστριμαργία: μονοφάγος τις ὢν ... καὶ γαστρίμαργος (4 Maccabees 2:7)."
 
 - lemma: "Γαυλών"
   senses:
@@ -1239,6 +1295,12 @@
       gloss: ["jester", "jesters"]
       why: "(LXX, supplied.) A jester, a mocker (γελοιάζω \"jest\"): εἰ δὲ ἤμην πεπορευμένος μετὰ γελοιαστῶν (Job 31:5). \"Jester\" keeps the link with γελοιάζω."
 
+- lemma: "γελοῖος"
+  senses:
+    - sense: laughable
+      gloss: ["laughable"]
+      why: "(LXX, supplied.) Provoking laughter, absurd (γελάω \"laugh\"): γελοῖον ἐπιχειροῦντες λέγειν (4 Maccabees 1:5), ἔστι δὲ κομιδῇ γελοῖος ὁ λογισμός (3:1)."
+
 - lemma: "Γελωνείτης"
   senses:
     - sense: name
@@ -1302,6 +1364,13 @@
       gloss: ["reckon by genealogy", "reckoned by genealogy", "reckons by genealogy", "reckoning by genealogy"]
       why: "(LXX, supplied.) To trace descent, enter in a genealogy; passive, to be so entered: καὶ οὐκ ἐγενεαλογήθη εἰς πρωτοτοκεῖα (1 Chronicles 5:1); Hebrews 7:6 ὁ δὲ μὴ γενεαλογούμενος. \"Reckon by genealogy\" says what the verb does without a word another lemma has."
 
+- lemma: "γένειον"
+  senses:
+    - sense: chin
+      owner: body
+      gloss: ["chin", "chins"]
+      why: "(LXX, supplied.) The chin, where the beard grows (γένυς jaw): μέχρι γε τῶν γενείων (4 Maccabees 9:28). \"Chin\"."
+
 - lemma: "γενεσιάρχης"
   senses:
     - sense: originator
@@ -1334,6 +1403,30 @@
     - sense: product
       gloss: ["product", "products"]
       why: "What is produced, the yield of the land (Genesis 40:17, the baked products Pharaoh eats; Matthew 26:29 τοῦ γενήματος τῆς ἀμπέλου; 2 Corinthians 9:10). Kept apart from γέννημα \"offspring\" and καρπός \"fruit\"."
+
+- lemma: "γενικός"
+  senses:
+    - sense: genealogical
+      gloss: ["genealogical"]
+      why: "(LXX, supplied.) Of the γένος, the kin or line of descent: τῆς γενικῆς γραφῆς (1 Esdras 5:39), the writing of the families searched for the priests' descent. \"Genealogical\" names a writing of descent; \"generic\" would mislead."
+
+- lemma: "γενναῖος"
+  senses:
+    - sense: gallant
+      gloss: ["gallant"]
+      why: "(LXX, supplied.) Well-born, and so noble in spirit, brave: ἔσχεν τε αὐτοὺς γενναίους καὶ ἀνδρείους (4 Maccabees 17:24). \"Gallant\" for the courage of the well-born; μεγιστάν has \"noble\", ἀνδρεῖος \"manly\"."
+
+- lemma: "γενναιότης"
+  senses:
+    - sense: gallantry
+      gloss: ["gallantry"]
+      why: "(LXX, supplied.) The quality of the γενναῖος \"gallant\", nobility of spirit, courage: ἐπιδείξασα τὴν τῆς πίστεως γενναιότητα (4 Maccabees 17:2). \"Gallantry\" as γενναῖος \"gallant\"; εὐγένεια has \"nobility\"."
+
+- lemma: "γενναίως"
+  senses:
+    - sense: gallantly
+      gloss: ["gallantly"]
+      why: "(LXX, supplied.) Adverb of γενναῖος \"gallant\": στέγη ... γενναίως ἱδρυμένη (4 Maccabees 17:3), τὴν ἐλπίδα ... γενναίως ἔχουσα (17:4)."
 
 - lemma: "γεννάω"
   senses:
@@ -1368,12 +1461,31 @@
       gloss: ["race", "races"]
       why: "A people of common descent, race, kin (Genesis 19:38 ὁ υἱὸς τοῦ γένους μου, explaining the name Ἀμμάν; Acts 7:13, 19; 1 Peter 2:9 γένος ἐκλεκτόν)."
 
+- lemma: "Γεουήλ"
+  senses:
+    - sense: name
+      gloss: ["Geouel"]
+      why: "(LXX, supplied.) Greek Γεουήλ (1 Esdras 8:42; indeclinable), transliterated by the #182 scheme: Geouel."
+
 - lemma: "Γερά"
   senses:
     - sense: name
       person: true
       gloss: ["Gera"]
       why: "Greek Γερά (1 Chronicles 8:5), transliterated by the #182 scheme: Gera."
+
+- lemma: "γεραιός"
+  senses:
+    - sense: elderly
+      gloss: ["elderly"]
+      why: "(LXX, supplied.) Old, of a person: γυνὴ γεραιά beside γέρων ἱερεύς (4 Maccabees 17:9). \"Elderly\" because γέρων has \"aged man\"."
+
+- lemma: "γεραίρω"
+  senses:
+    - sense: dignify
+      verb: ["dignify", "dignified", "dignified"]
+      gloss: ["dignify", "dignified", "dignifies", "dignifying"]
+      why: "(LXX, supplied.) To honor with a mark of rank (γέρας \"gift of honor\"): γεραιρομένους (3 Maccabees 5:17), the guests dignified by the banquet. \"Dignify\" keeps it apart from τιμάω."
 
 - lemma: "Γέραρα"
   senses:
@@ -1806,6 +1918,13 @@
       gloss: ["tongue-cut"]
       why: "(LXX, supplied.) With the tongue cut (γλῶσσα \"tongue\" + τέμνω \"cut\"), of an animal unfit for the altar (Leviticus 22:22). Made as ὠτότμητος \"ear-cut\" is."
 
+- lemma: "γλωσσοτομέω"
+  senses:
+    - sense: tongue-cut
+      verb: ["tongue-cut", "tongue-cut", "tongue-cut"]
+      gloss: ["tongue-cut", "tongue-cuts", "tongue-cutting"]
+      why: "(LXX, supplied.) To cut out the tongue (γλῶσσα + τέμνω): οὐ ... τὸν λογισμὸν ἡμῶν γλωσσοτομήσεις (4 Maccabees 10:19); spelled γλωττοτομῆσαι in 12:13. Renders both parts."
+
 - lemma: "γλωσσοχαριτέω"
   senses:
     - sense: tongue-please
@@ -1824,6 +1943,18 @@
       person: true
       gloss: ["fuller", "fullers"]
       why: "One who cleans and thickens cloth (Mark 9:3): τοῦ ἀγροῦ τοῦ γναφέως (4 Kingdoms 18:17), \"the field of the fuller\"."
+
+- lemma: "γνήσιος"
+  senses:
+    - sense: sincere
+      gloss: ["sincere"]
+      why: "(LXX, supplied.) True-born, genuine of heart: οὐδὲν γνήσιον βούλονται φέρειν (3 Maccabees 3:19). \"Sincere\" because ἀληθινός has \"genuine\"."
+
+- lemma: "γνησίως"
+  senses:
+    - sense: sincerely
+      gloss: ["sincerely"]
+      why: "(LXX, supplied.) Truly, without pretense (γνήσιος \"sincere\"): πρὸς ἡμᾶς γνησίως διακειμένους (3 Maccabees 3:23). \"Sincerely\" for the adverb of γνήσιος."
 
 - lemma: "γνοφερός"
   senses:
@@ -1951,6 +2082,12 @@
       gloss: ["Godomathei"]
       why: "Greek Γοδομαθεί (1 Chronicles 25:29), transliterated by the #182 scheme: Godomathei."
 
+- lemma: "γοερός"
+  senses:
+    - sense: mournful
+      gloss: ["mournful"]
+      why: "(LXX, supplied.) From γόος \"wail\": ἐν μέλεσιν γοεροῖς (3 Maccabees 5:25), \"in mournful strains\"."
+
 - lemma: "Γοθά"
   senses:
     - sense: name
@@ -1964,6 +2101,12 @@
       female: true
       gloss: ["Gotholia"]
       why: "Greek Γοθολία (4 Kingdoms 8:26), transliterated by the #182 scheme: Gotholia. One person in the Greek: μητρὸς αὐτοῦ Γοθολία θυγάτηρ Ἀμβρεὶ (4 Kingdoms 8:26). A woman in the Greek: μητρὸς αὐτοῦ Γοθολία θυγάτηρ Ἀμβρεὶ (4 Kingdoms 8:26)."
+
+- lemma: "Γοθολίας"
+  senses:
+    - sense: name
+      gloss: ["Gotholias"]
+      why: "(LXX, supplied.) Greek Γοθολίας (1 Esdras 8:36; Γοθολίου, genitive; nominative inferred; declined, unlike Γοθολία, so its own lemma), transliterated by the #182 scheme: Gotholias."
 
 - lemma: "Γοθόμ"
   senses:
@@ -2063,6 +2206,10 @@
     - sense: semen
       gloss: ["semen"]
       why: "(LXX, supplied.) That which is begotten, offspring; in Leviticus 15:3 (ῥέων γόνον ἐκ σώματος αὐτοῦ) the seed that flows from a man's body. \"Semen\" because σπέρμα has \"seed\" (κοίτη σπέρματος, Leviticus 15:16); a γόνος meaning offspring would want its own sense."
+    - sense: offspring
+      plural: "offspring"
+      gloss: ["offspring"]
+      why: "What is begotten, children: ὅσοι γονεῖς παρῆσαν ἢ παίδων γόνοι (3 Maccabees 5:31), \"or offspring of children\". Shares \"offspring\" with ἔκγονος."
 
 - lemma: "γόνυ"
   senses:
@@ -2077,6 +2224,12 @@
       person: true
       gloss: ["Goonei"]
       why: "Greek Γοονεί (1 Chronicles 26:7), transliterated by the #182 scheme: Goonei."
+
+- lemma: "γόος"
+  senses:
+    - sense: wail
+      gloss: ["wail", "wails"]
+      why: "(LXX, supplied.) A cry of grief: εἰς οἶκτον καὶ γόους (3 Maccabees 5:49)."
 
 - lemma: "Γόσομ"
   senses:
@@ -2103,6 +2256,12 @@
     - sense: gouza
       gloss: ["gouza"]
       why: "(LXX, supplied.) A word the Greek does not explain: Δεῦρο εὑρέ μοι τὴν γοῦζαν (1 Kingdoms 20:21), what Jonathan sends the lad to find, where the rest of the passage has ἡ σχίζα \"the splinter\". Feminine, declined; transliterated, as the literal layer does with ἐργάβ. For the owner: the word is unknown to us and may be a transcription matter."
+
+- lemma: "γοῦν"
+  senses:
+    - sense: at-any-rate
+      gloss: ["at any rate"]
+      why: "(LXX, supplied.) γε + οὖν, at least then, at any rate, bringing an instance: ταύτῃ γοῦν ὁ σώφρων Ἰωσὴφ ἐπαινεῖται (4 Maccabees 2:2), λέγει γοῦν ὁ νόμος (2:5)."
 
 - lemma: "Γουνεί"
   senses:
@@ -2179,6 +2338,12 @@
       gloss: ["writing", "writings"]
       why: "A writing, what is written (Exodus 32:16, ἡ γραφὴ γραφὴ θεοῦ, the writing on the tablets). In the New Testament \"the writing\" is Scripture (John 2:22; 2 Timothy 3:16); one English word, \"writing\", shared with γράφω's -ing form, its verb."
 
+- lemma: "γραφικός"
+  senses:
+    - sense: writing
+      gloss: ["writing"]
+      why: "(LXX, supplied.) For writing (γράφω \"write\"): τοὺς γραφικοὺς καλάμους (3 Maccabees 4:20), the reed pens. \"Writing\" as the adjective of γράφω."
+
 - lemma: "γραφίς"
   senses:
     - sense: stylus
@@ -2219,6 +2384,18 @@
     - sense: griffin
       gloss: ["griffin", "griffins"]
       why: "(LXX, supplied.) The griffin, the hook-beaked creature of Greek story; in the list of unclean birds (Deuteronomy 14:12; Leviticus 11:13) a large hook-beaked bird of prey, perhaps a kind of vulture or eagle. \"Griffin\" is the Greek word's own meaning; which bird the translators meant is uncertain. Kept apart from γύψ \"vulture\"."
+
+- lemma: "γυμνασία"
+  senses:
+    - sense: exercise
+      gloss: ["exercise", "exercises"]
+      why: "(LXX, supplied.) Bodily training, exercise (γυμνάζω \"exercise\"): εἰς γυμνασίαν πόνων (4 Maccabees 11:20). Shares \"exercise\" with ἐμμελέτημα (rule 9, O1)."
+
+- lemma: "γυμνάσιον"
+  senses:
+    - sense: gymnasium
+      gloss: ["gymnasium", "gymnasiums"]
+      why: "(LXX, supplied.) A place of athletic exercise, where men trained naked (γυμνός \"naked\"): ἐπ’ αὐτῇ τῇ ἄκρᾳ τῆς πατρίδος ἡμῶν γυμνάσιον κατασκευάσαι (4 Maccabees 4:20). \"Gymnasium\" is the English word formed from it."
 
 - lemma: "γυμνός"
   senses:

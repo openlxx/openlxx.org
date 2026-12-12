@@ -4,12 +4,24 @@
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
 
+- lemma: "μά"
+  senses:
+    - sense: by
+      gloss: ["by"]
+      why: "(LXX, supplied.) The particle of oath, with the accusative of what one swears by: μὰ τὸν μακάριον τῶν ἀδελφῶν μου θάνατον (4 Maccabees 10:15). \"By\", as νή."
+
 - lemma: "Μάαθ"
   senses:
     - sense: name
       person: true
       gloss: ["Maath"]
       why: "Greek Μάαθ (2 Chronicles 29:12), transliterated by the #182 scheme: Maath."
+
+- lemma: "Μααθμωάβ"
+  senses:
+    - sense: name
+      gloss: ["Maathmoab"]
+      why: "(LXX, supplied.) Greek Μααθμωάβ (1 Esdras 8:34; indeclinable), transliterated by the #182 scheme: Maathmoab."
 
 - lemma: "Μααλά"
   senses:
@@ -112,6 +124,12 @@
       person: true
       gloss: ["Maaseia"]
       why: "(LXX, supplied.) Swete's Μαασειά (2 Esdras 21:5), spelled otherwise than Μαασσαιά: a different form of the name, so its own lemma (#197). Greek Μαασειά, transliterated by the #182 scheme: Maaseia."
+
+- lemma: "Μαασμᾶν"
+  senses:
+    - sense: name
+      gloss: ["Maasman"]
+      why: "(LXX, supplied.) Greek Μαασμᾶν (1 Esdras 8:45; indeclinable as printed (perhaps the accusative of a declined Μαασμᾶς; unsure)), transliterated by the #182 scheme: Maasman."
 
 - lemma: "Μαασσαιά"
   senses:
@@ -416,6 +434,13 @@
       gloss: ["Maeber"]
       why: "Greek Μαέβερ (3 Kingdoms 4:12), transliterated by the #182 scheme: Maeber. A place in the Greek: Ἐβελμαωλὰ ἕως Μαέβερ Λουκάμ εἷς (3 Kingdoms 4:12)."
 
+- lemma: "Μαεήλας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Maeelas"]
+      why: "Greek Μαεήλας (1 Esdras 9:19), transliterated by the #182 scheme: Maeelas. One person: a man named in the list of 1 Esdras 9:19."
+
 - lemma: "Μάεθ"
   senses:
     - sense: name
@@ -475,6 +500,13 @@
       plural: "mazouroth"
       gloss: ["mazouroth"]
       why: "(LXX, supplied.) A foreign word kept untranslated and lowercase: τῷ ἡλίῳ καὶ τῇ σελήνῃ καὶ τοῖς μαζουρὼθ καὶ πάσῃ τῇ δυνάμει τοῦ οὐρανοῦ (4 Kingdoms 23:5), worshiped beside the sun and moon and all the host of heaven. Transliterated by the #182 scheme: mazouroth. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
+- lemma: "Μάηρος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Maeros"]
+      why: "Greek Μάηρος (1 Esdras 9:34), transliterated by the #182 scheme: Maeros. One person: a man named in the list of 1 Esdras 9:34."
 
 - lemma: "Μάθ"
   senses:
@@ -542,6 +574,13 @@
     - sense: name
       gloss: ["Maianei"]
       why: "Greek Μαιανεί (Joshua 15:34), transliterated by the #182 scheme: Maianei."
+
+- lemma: "Μαιάννας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Maiannas"]
+      why: "Greek Μαιάννας (1 Esdras 9:48), transliterated by the #182 scheme: Maiannas. One person: a man named in the list of 1 Esdras 9:48."
 
 - lemma: "Μαιδαβά"
   senses:
@@ -624,6 +663,12 @@
       gloss: ["Makaloth"]
       why: "Greek Μακαλώθ (1 Chronicles 8:31), transliterated by the #182 scheme: Makaloth."
 
+- lemma: "Μακαλῶν"
+  senses:
+    - sense: name
+      gloss: ["Makalon"]
+      why: "(LXX, supplied.) Greek Μακαλῶν (1 Esdras 5:21), transliterated by the #182 scheme: Makalon."
+
 - lemma: "μακαρίζω"
   senses:
     - sense: call-happy
@@ -637,11 +682,23 @@
       gloss: ["happy"]
       why: "Happy, fortunate, blessed in the sense of well off (Genesis 30:13 Μακαρία ἐγώ; Matthew 5:3-11; Psalm 1:1). \"Happy\" keeps it apart from εὐλογητός \"blessed\" and the verb εὐλογέω \"bless\", which name a blessing spoken."
 
+- lemma: "μακαριότης"
+  senses:
+    - sense: happiness
+      gloss: ["happiness"]
+      why: "(LXX, supplied.) The state of the μακάριος \"happy\": ἡ μακαριότης τῶν ἡμερῶν (4 Maccabees 18:19)."
+
 - lemma: "μακαριστός"
   senses:
     - sense: fortunate
       gloss: ["fortunate"]
       why: "(LXX, supplied.) To be called happy, deemed blessed (μακαρίζω \"call happy\"): ἐλεῶν δὲ πτωχοὺς μακαριστός (Proverbs 14:21; 16:20; 29:18). \"Fortunate\" because μακάριος has \"happy\" and ζηλωτός \"enviable\"."
+
+- lemma: "μακαρίως"
+  senses:
+    - sense: happily
+      gloss: ["happily"]
+      why: "(LXX, supplied.) The adverb of μακάριος \"happy\": ὡς δὲ καὶ οὗτος μακαρίως ἐναπέθανεν (4 Maccabees 12:1)."
 
 - lemma: "Μακεδών"
   senses:
@@ -871,6 +928,14 @@
       gloss: ["soft", "softer"]
       why: "Soft: γλῶσσα δὲ μαλακὴ συντρίβει ὀστᾶ (Proverbs 25:15); λόγοι κερκώπων μαλακοί (26:22); Matthew 11:8, soft clothing. Of a man in 1 Corinthians 6:9 it is a sense for later. (LXX form supplied.)"
 
+- lemma: "μαλακοψυχέω"
+  senses:
+    - sense: grow-faint-hearted
+      intransitive: true
+      verb: ["grow faint-hearted", "grew faint-hearted", "grown faint-hearted"]
+      gloss: ["grow faint-hearted", "grew faint-hearted", "grown faint-hearted", "grows faint-hearted", "growing faint-hearted"]
+      why: "(LXX, supplied.) To be soft of soul (μαλακός \"soft\" and ψυχή \"soul\"): ὥστε μαλακοψυχήσαντας ἀπρεπὲς ἡμῖν δρᾶμα ὑποκρίνασθαι (4 Maccabees 6:17)."
+
 - lemma: "μαλακύνω"
   senses:
     - sense: make-soft
@@ -933,6 +998,12 @@
       gloss: ["Malesear"]
       why: "Greek Μαλησεάρ (Esther 1:14), transliterated by the #182 scheme: Malesear."
 
+- lemma: "μάλιστα"
+  senses:
+    - sense: especially
+      gloss: ["especially"]
+      why: "(LXX, supplied.) The superlative adverb of μάλα \"very\": τοὺς μάλιστα τῶν φίλων (3 Maccabees 5:3), \"the especially [ones] of the friends\"."
+
 - lemma: "μᾶλλον"
   senses:
     - sense: more
@@ -959,6 +1030,13 @@
       person: true
       gloss: ["Malsar"]
       why: "Greek Μαλσάρ (2 Esdras 2:2), transliterated by the #182 scheme: Malsar."
+
+- lemma: "Μαλτανναῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Maltannaios"]
+      why: "Greek Μαλτανναῖος (1 Esdras 9:33), transliterated by the #182 scheme: Maltannaios. One person: a man named in the list of 1 Esdras 9:33."
 
 - lemma: "Μαλχειά"
   senses:
@@ -993,11 +1071,39 @@
       gloss: ["Mambren"]
       why: "(LXX, supplied.) Swete's Μαμβρήν (Genesis 13:18), spelled otherwise than Μαμβρή: a different form of the name, so its own lemma (#197). Greek Μαμβρήν, transliterated by the #182 scheme: Mambren."
 
+- lemma: "Μαμδαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mamdai"]
+      why: "Greek Μαμδαί (1 Esdras 9:34), transliterated by the #182 scheme: Mamdai. One person: a man named in the list of 1 Esdras 9:34."
+
+- lemma: "μάμμη"
+  senses:
+    - sense: grandmother
+      person: true
+      gloss: ["grandmother", "grandmothers"]
+      why: "(LXX, supplied.) A grandmother: οὐδὲ μάμμη κληθεῖσα μακαρισθήσομαι (4 Maccabees 16:9), the mother who will see no grandchildren (οὐκ ὄψομαι ὑμῶν τέκνα)."
+
+- lemma: "Μάμουχος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mamouchos"]
+      why: "Greek Μάμουχος (1 Esdras 9:30), transliterated by the #182 scheme: Mamouchos. One person: a man named in the list of 1 Esdras 9:30."
+
 - lemma: "Μαμρώθ"
   senses:
     - sense: name
       gloss: ["Mamroth"]
       why: "Greek Μαμρώθ (Joshua 12:20), transliterated by the #182 scheme: Mamroth."
+
+- lemma: "Μαμτάναιμος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mamtanaimos"]
+      why: "Greek Μαμτάναιμος (1 Esdras 9:34), transliterated by the #182 scheme: Mamtanaimos. One person: a man named in the list of 1 Esdras 9:34."
 
 - lemma: "Μαμφείν"
   senses:
@@ -1065,6 +1171,13 @@
       gloss: ["Manasse"]
       why: "Greek Μανασσῆ (Genesis 41:51), transliterated by the #182 scheme: Manasse."
 
+- lemma: "Μανασσήας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Manasseas"]
+      why: "Greek Μανασσήας (1 Esdras 9:31), transliterated by the #182 scheme: Manasseas. One person: a man named in the list of 1 Esdras 9:31."
+
 - lemma: "Μανασσῆς"
   senses:
     - sense: name
@@ -1103,6 +1216,13 @@
       gloss: ["Mane"]
       why: "Greek Μανή (Daniel 5:1), transliterated by the #182 scheme: Mane."
 
+- lemma: "Μάνης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Manes"]
+      why: "Greek Μάνης (1 Esdras 9:21), transliterated by the #182 scheme: Manes. One person: a man named in the list of 1 Esdras 9:21."
+
 - lemma: "Μανθαναείν"
   senses:
     - sense: name
@@ -1130,6 +1250,12 @@
       gloss: ["Manthei"]
       why: "Greek Μανθεί (1 Chronicles 25:4), transliterated by the #182 scheme: Manthei."
 
+- lemma: "Μανί"
+  senses:
+    - sense: name
+      gloss: ["Mani"]
+      why: "Greek Μανί (1 Esdras 9:30), transliterated by the #182 scheme: Mani. Named after ἐκ τῶν υἱῶν or τοῦ, a father or a house; no mark."
+
 - lemma: "μανία"
   senses:
     - sense: madness
@@ -1141,6 +1267,12 @@
     - sense: neck-chain
       gloss: ["neck chain", "neck chains"]
       why: "(LXX, supplied.) A torque, a chain of gold worn around the neck as a mark of honor: στολιῶ σε πορφύραν καὶ μανιάκην χρυσοῦν περιθήσω σοι (Daniel 5:16; also 5:7, 29). \"Neck chain\" because κλοιός has \"collar\" and ὁρμίσκος \"necklace\"."
+
+- lemma: "μανιώδης"
+  senses:
+    - sense: frenzied
+      gloss: ["frenzied"]
+      why: "(LXX, supplied.) μανία \"madness\" + -ώδης \"like\": εἰς κατάστεμα μανιῶδες (3 Maccabees 5:45)."
 
 - lemma: "μάννα"
   senses:
@@ -1409,6 +1541,12 @@
       person: true
       gloss: ["Marmoth"]
       why: "Greek Μαρμώθ (1 Chronicles 9:11), transliterated by the #182 scheme: Marmoth."
+
+- lemma: "Μαρμωθί"
+  senses:
+    - sense: name
+      gloss: ["Marmothi"]
+      why: "(LXX, supplied.) Greek Μαρμωθί (1 Esdras 8:63; indeclinable; a different form from Μαρμώθ, so its own lemma), transliterated by the #182 scheme: Marmothi."
 
 - lemma: "Μαρρών"
   senses:
@@ -1706,6 +1844,13 @@
       gloss: ["lash", "lashes"]
       why: "A whip, a lash, and a stroke of it: ὁ πατήρ μου ἐπαίδευσεν ὑμᾶς ἐν μάστιγξιν (3 Kingdoms 12:11, 14; 12:24r ἐμαστίγου ὑμᾶς μάστιγξιν); Acts 22:24; Hebrews 11:36; of afflictions, Mark 3:10. \"Lash\" keeps it apart from the verbs μαστιγόω \"scourge\" and μαστίζω \"whip\"."
 
+- lemma: "μαστιστής"
+  senses:
+    - sense: scourger
+      person: true
+      gloss: ["scourger", "scourgers"]
+      why: "(LXX, supplied.) One who wields the μάστιξ \"scourge\": παρήγαγον οἱ μαστισταί (4 Maccabees 9:11). \"Scourger\"."
+
 - lemma: "μαστός"
   senses:
     - sense: breast
@@ -1757,6 +1902,12 @@
       gloss: ["vanity", "vanities"]
       why: "Emptiness, futility: ματαιότητα ἔργων αὐτοῦ συντελέσει (Proverbs 22:8a); the refrain of Ecclesiastes, ματαιότης ματαιοτήτων (1:2); Romans 8:20, Ephesians 4:17. \"Vanity\", the traditional word, in its old sense \"emptiness\"; the noun of μάταιος \"vain\"."
 
+- lemma: "ματαιόφρων"
+  senses:
+    - sense: vain-minded
+      gloss: ["vain-minded"]
+      why: "μάταιος + φρήν: οἱ ματαιόφρονες (3 Maccabees 6:11), beside τοῖς ματαίοις. \"vain-minded\". (LXX, supplied.)"
+
 - lemma: "ματαιόω"
   senses:
     - sense: make-futile
@@ -1769,6 +1920,13 @@
     - sense: vainly
       gloss: ["vainly"]
       why: "(LXX, supplied.) In vain, to no purpose, the adverb of μάταιος \"vain\": πλὴν ματαίως Ἀχαάβ, ὡς ἐπράθη ποιῆσαι τὸ πονηρόν (3 Kingdoms 21:25). \"Vainly\" because μάτην has \"in vain\"."
+
+- lemma: "Ματάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Matan"]
+      why: "Greek Ματάν (1 Esdras 9:27), transliterated by the #182 scheme: Matan. One person: a man named in the list of 1 Esdras 9:27."
 
 - lemma: "Ματεκκά"
   senses:
@@ -2059,6 +2217,12 @@
       gloss: ["talk big", "talked big", "talks big", "talking big"]
       why: "(LXX, supplied.) To boast loudly, vaunt oneself (μέγα + αὐχέω): τοῦ μὴ προσθῇ ἔτι μεγαλαυχεῖν ἄνθρωπος ἐπὶ τῆς γῆς (Psalm 9:39). \"Talk big\" because καυχάομαι has \"boast\", ἀλαζονεύομαι \"brag\" and κόμπος \"vaunt\". Put to the owner and confirmed (2026-12-07, #86, O57)."
 
+- lemma: "μεγαλαυχία"
+  senses:
+    - sense: boastfulness
+      gloss: ["boastfulness"]
+      why: "(LXX, supplied.) Great boasting (μέγας + αὐχέω \"boast\"): φιλαρχίας ... καὶ μεγαλαυχίας (4 Maccabees 2:15)."
+
 - lemma: "μεγαλεῖος"
   senses:
     - sense: magnificent
@@ -2071,6 +2235,36 @@
       gloss: ["magnificence"]
       why: "(LXX, supplied.) Greatness, splendor (μεγαλεῖος): Jeremiah 33:9 (as the table reads it); Luke 9:43; Acts 19:27; 2 Peter 1:16. \"Magnificence\" because μεγαλωσύνη has \"majesty\", μέγεθος \"greatness\" and μεγαλοπρέπεια \"grandeur\"."
 
+- lemma: "μεγαλόδοξος"
+  senses:
+    - sense: great-glorious
+      gloss: ["great-glorious"]
+      why: "μέγας + δόξα: ὁ μεγαλόδοξος καὶ παντοκράτωρ ... θεός (3 Maccabees 6:18). \"great-glorious\"; the adverb μεγαλοδόξως is \"great-gloriously\". (LXX, supplied.)"
+
+- lemma: "μεγαλοδόξως"
+  senses:
+    - sense: great-gloriously
+      gloss: ["great-gloriously"]
+      why: "Adverb of μεγαλόδοξος \"great-glorious\": μεγαλοδόξως ἐπιφάνας τὸ ἔλεος αὐτοῦ (3 Maccabees 6:39). \"great-gloriously\". (LXX, supplied.)"
+
+- lemma: "μεγαλοκράτωρ"
+  senses:
+    - sense: great-mighty
+      gloss: ["great-mighty"]
+      why: "μέγας + -κράτωρ (as παντοκράτωρ \"Almighty\"), one of great might: Βασιλεῦ μεγαλοκράτωρ (3 Maccabees 6:2), beside παντοκράτωρ. \"great-mighty\" keeps the compound beside \"Almighty\". (LXX, supplied.)"
+
+- lemma: "μεγαλομερής"
+  senses:
+    - sense: magnificent
+      gloss: ["magnificent"]
+      why: "(LXX, supplied.) μέγας + μέρος, great in its parts: μετὰ μεγαλομεροῦς ἐπιφανείας (3 Maccabees 5:8)."
+
+- lemma: "μεγαλομερῶς"
+  senses:
+    - sense: magnificently
+      gloss: ["magnificently"]
+      why: "Adverb of μεγαλομερής, on a great scale: ἀνθωμολογεῖτο μεγαλομερῶς (3 Maccabees 6:33). \"magnificently\". (LXX, supplied.)"
+
 - lemma: "μεγαλοπρέπεια"
   senses:
     - sense: grandeur
@@ -2082,6 +2276,12 @@
     - sense: majestic
       gloss: ["majestic"]
       why: "Fit for greatness, majestic (2 Peter 1:17 ὑπὸ τῆς μεγαλοπρεποῦς δόξης); Deuteronomy 33:26 ὁ μεγαλοπρεπὴς τοῦ στερεώματος, \"the majestic [one] of the firmament\". \"Majestic\" keeps it apart from μεγαλεῖος \"magnificent\" and μέγας \"great\". (LXX form supplied.)"
+
+- lemma: "μεγαλοπρεπῶς"
+  senses:
+    - sense: magnificently
+      gloss: ["magnificently"]
+      why: "(LXX, supplied.) In a manner befitting greatness, the adverb of μεγαλοπρεπής: μόνον τὸν ὄντα θεὸν σέβειν μεγαλοπρεπῶς (4 Maccabees 5:24)."
 
 - lemma: "μεγαλοπτέρυγος"
   senses:
@@ -2114,11 +2314,37 @@
       gloss: ["great-fleshed"]
       why: "(LXX, supplied.) Of great flesh (μέγας + σάρξ), gross of body: τοὺς υἱοὺς Αἰγύπτου ... τοὺς μεγαλοσάρκους (Ezekiel 16:26), of Jerusalem's Egyptian lovers. \"Great-fleshed\" keeps both parts and the word σάρξ \"flesh\" visible."
 
+- lemma: "μεγαλοσθενής"
+  senses:
+    - sense: great-mighty
+      gloss: ["great-mighty"]
+      why: "(LXX, supplied.) μέγας + σθένος \"might\": μεγαλοσθενοῦς ἑαυτοῦ χειρὸς κράτος (3 Maccabees 5:13). The compound is kept as one hyphenated word."
+
+- lemma: "μεγαλοφρονέω"
+  senses:
+    - sense: be-high-minded
+      intransitive: true
+      verb: ["be high-minded", "was high-minded", "been high-minded"]
+      gloss: ["be high-minded", "is high-minded", "are high-minded", "was high-minded", "were high-minded", "been high-minded", "being high-minded"]
+      why: "(LXX, supplied.) To be great of mind, high-spirited (μέγας and φρήν), the verb of μεγαλόφρων: πρὸς τὰς ἀνάγκας οὕτως μεγαλοφρονοῦντα αὐτὸν ἰδόντες (4 Maccabees 6:24)."
+
 - lemma: "μεγαλόφρων"
   senses:
     - sense: high-minded
       gloss: ["high-minded"]
       why: "(LXX, supplied.) Of great thoughts of oneself, proud: μεγαλόφρων ἐφ’ ὕβρει θρασυκάρδιος (Proverbs 21:4). From μέγας and φρήν. Kept apart from ὑπερήφανος \"arrogant\"."
+
+- lemma: "μεγαλόψυχος"
+  senses:
+    - sense: great-souled
+      gloss: ["great-souled"]
+      why: "(LXX, supplied.) Great of soul (μέγας \"great\" + ψυχή \"soul\"): ἀνδρεῖοι καὶ μεγαλόψυχοι (4 Maccabees 15:10). Rendered part for part."
+
+- lemma: "μεγαλοψύχως"
+  senses:
+    - sense: magnanimously
+      gloss: ["magnanimously"]
+      why: "Adverb of μεγαλόψυχος, great-souled: μεγαλοψύχως τὴν ἐκτενίαν ἔχουσαν (3 Maccabees 6:41). \"magnanimously\". (LXX, supplied.)"
 
 - lemma: "μεγαλύνω"
   senses:
@@ -2339,6 +2565,27 @@
       gloss: ["Meinabeia"]
       why: "Greek Μειναβειά (1 Chronicles 11:47), transliterated by the #182 scheme: Meinabeia."
 
+- lemma: "μειράκιον"
+  senses:
+    - sense: stripling
+      person: true
+      gloss: ["stripling", "striplings"]
+      why: "(LXX, supplied.) A lad in his teens: Μειράκια, φοβήθητε (4 Maccabees 8:14). \"Stripling\"; νεανίας has \"young man\"."
+
+- lemma: "μειρακίσκος"
+  senses:
+    - sense: youngster
+      person: true
+      gloss: ["youngster", "youngsters"]
+      why: "(LXX, supplied.) Diminutive of μεῖραξ, a boy: καὶ μειρακίσκοι (4 Maccabees 7:24). \"Youngster\"; μειράκιον has \"stripling\"."
+
+- lemma: "μεῖραξ"
+  senses:
+    - sense: youngster
+      person: true
+      gloss: ["youngster", "youngsters"]
+      why: "(LXX, supplied.) A young person (the base of μειράκιον): οἱ ἱεροὶ μείρακες ἐκεῖνοι (4 Maccabees 14:6, 8). \"Youngster\" keeps it apart from μειράκιον \"stripling\"."
+
 - lemma: "Μειρών"
   senses:
     - sense: name
@@ -2357,6 +2604,12 @@
       person: true
       gloss: ["Meisael"]
       why: "Greek Μεισαήλ, transliterated by the #182 scheme: Meisael. It names a man of 1 Chronicles 27:18 and, spelled Μισαήλ (an ει/ι variant, one lemma), Daniel's companion (Daniel 1:6, 1:11)."
+
+- lemma: "Μεισαιάς"
+  senses:
+    - sense: name
+      gloss: ["Meisaias"]
+      why: "(LXX, supplied.) Greek Μεισαιάς (1 Esdras 5:34), transliterated by the #182 scheme: Meisaias."
 
 - lemma: "Μεισουλάμ"
   senses:
@@ -2402,6 +2655,12 @@
       person: true
       gloss: ["Meicha"]
       why: "Greek Μειχά (1 Chronicles 23:20), transliterated by the #182 scheme: Meicha."
+
+- lemma: "Μειχάηλος"
+  senses:
+    - sense: name
+      gloss: ["Meichaelos"]
+      why: "(LXX, supplied.) Greek Μειχάηλος (1 Esdras 8:37; Μειχαήλου, genitive; nominative inferred), transliterated by the #182 scheme: Meichaelos."
 
 - lemma: "Μειχαιά"
   senses:
@@ -2461,6 +2720,12 @@
       dative: ""
       gloss: ["concern", "concerned", "concerns"]
       why: "Impersonal, it is a care to, it matters to, with the dative of the person: τί γὰρ μέλει τῷ κυρίῳ (Job 22:3), what concerns the Lord; Mark 4:38 οὐ μέλει σοι; John 10:13; 1 Peter 5:7. \"Concern\" because πρᾶγμα has \"matter\" and μεριμνάω \"care for\"."
+
+- lemma: "μέλεος"
+  senses:
+    - sense: hapless
+      gloss: ["hapless"]
+      why: "(LXX, supplied.) Unhappy, miserable: Ὦ μελέα ἔγωγε (4 Maccabees 16:6). \"Hapless\", since τάλας has \"miserable\" and ταλαίπωρος \"wretched\"."
 
 - lemma: "μελετάω"
   senses:
@@ -2650,6 +2915,25 @@
       gloss: ["Melchol"]
       why: "Greek Μελχόλ (2 Kingdoms 12:30), transliterated by the #182 scheme: Melchol. One person in the Greek: τὸν στέφανον Μελχὸλ τοῦ βασιλέως (2 Kingdoms 12:30)."
 
+- lemma: "μελῳδέω"
+  senses:
+    - sense: sing-in-melody
+      verb: ["sing in melody", "sang in melody", "sung in melody"]
+      gloss: ["sing in melody", "sang in melody", "sung in melody", "sings in melody", "singing in melody"]
+      why: "(LXX, supplied.) To sing a melody, to chant (μέλος \"tune\" + ᾠδή): τὸν ὑμνογράφον ἐμελῴδει ἡμῖν Δαυείδ (4 Maccabees 18:15). \"Sing in melody\" keeps μέλος apart from ᾄδω \"sing\"."
+
+- lemma: "μελῳδία"
+  senses:
+    - sense: tune
+      gloss: ["tune", "tunes"]
+      why: "(LXX, supplied.) A singing of melody (μέλος \"melody\" + ᾠδή \"song\"): σειρήνιοι μελῳδίαι (4 Maccabees 15:21). \"Tune\", since μέλος has \"melody\"."
+
+- lemma: "μελῳδός"
+  senses:
+    - sense: tuneful
+      gloss: ["tuneful"]
+      why: "(LXX, supplied.) Singing, making melody (μέλος \"tune\" + ᾠδή \"song\"): τὴν ... τῶν θείων ὕμνων μελῳδὸν γλῶτταν (4 Maccabees 10:21). \"Tuneful\" keeps it apart from εὐμελής \"melodious\"."
+
 - lemma: "Μεμβρά"
   senses:
     - sense: name
@@ -2736,6 +3020,12 @@
       person: true
       gloss: ["Meribaal"]
       why: "Greek Μεριβάαλ (1 Chronicles 8:34), transliterated by the #182 scheme: Meribaal."
+
+- lemma: "μεριδαρχία"
+  senses:
+    - sense: division-command
+      gloss: ["division command", "division commands"]
+      why: "(LXX, supplied.) The command of a division (μερίς \"portion\" + ἄρχω \"rule\"), the Levites' courses by fathers: κατὰ τὴν μεριδαρχίαν τὴν πατρικὴν ὑμῶν (1 Esdras 1:5), κατὰ τὰς μεριδαρχίας τῶν πατέρων (1:11)."
 
 - lemma: "μερίζω"
   senses:
@@ -2863,6 +3153,12 @@
       gloss: ["mediator", "mediators"]
       why: "One who stands between: εἴθε ἦν ὁ μεσίτης ἡμῶν (Job 9:33); Galatians 3:19-20, 1 Timothy 2:5 εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων, Hebrews 8:6. Mediator, its usual English."
 
+- lemma: "Μεσολαβών"
+  senses:
+    - sense: name
+      gloss: ["Mesolabon"]
+      why: "(LXX, supplied.) Greek Μεσολαβών (1 Esdras 8:45; indeclinable), transliterated by the #182 scheme: Mesolabon."
+
 - lemma: "Μεσολλάμ"
   senses:
     - sense: name
@@ -2979,6 +3275,13 @@
       gloss: ["replete"]
       why: "Full, filled to the brim: τὸ πρόσωπόν σου χαρίτων μεστόν, your face replete with graces (Esther D.14); John 19:29; 21:11; Romans 1:29; James 3:8, 17. \"Replete\" keeps it apart from πλήρης \"full\" and from the forms of πίμπλημι \"fill\"."
 
+- lemma: "μεστόω"
+  senses:
+    - sense: make-full
+      dative: "with"
+      gloss: ["make full", "made full", "makes full", "making full"]
+      why: "(LXX, supplied.) To make μεστός \"full\": βαρείᾳ μεμεστωμένος ὀργῇ (3 Maccabees 5:1), \"made full with heavy wrath\"; τοῦ λιβάνου μεμεστωμένους (5:10). The dative is what fills, \"with\"."
+
 - lemma: "Μεστράιμ"
   senses:
     - sense: name
@@ -3001,6 +3304,13 @@
       object-case: "A"
       gloss: ["after"]
       why: "With the accusative: \"after\" (Genesis 4:3 μεθ’ ἡμέρας, \"after days\"; Matthew 26:2). The generator picks it for an accusative object."
+
+- lemma: "Μετααδδοῦς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Metaaddous"]
+      why: "Greek Μετααδδοῦς (1 Esdras 1:29), transliterated by the #182 scheme: Metaaddous. A place in the Greek: ἐν τῷ πεδίῳ Μετααδδοῦς (1 Esdras 1:29)."
 
 - lemma: "μεταβαίνω"
   senses:
@@ -3039,6 +3349,13 @@
       gloss: ["trader", "traders"]
       why: "(LXX, supplied.) A dealer who exchanges goods (μεταβάλλω): μεταβόλοι Φοινίκης (Isaiah 23:2, 3). \"Trader\" keeps it apart from ἔμπορος \"merchant\"."
 
+- lemma: "μεταγενέστερος"
+  senses:
+    - sense: later
+      genitive: "than"
+      gloss: ["later"]
+      why: "(LXX, supplied.) The comparative of μεταγενής \"born after\", used as an adjective of its own: later, coming after, with a genitive of what it comes after: Καὶ μεταγενέστερος τούτων ἐστίν (1 Esdras 8:1), \"later than these\". \"Later\", shared with ὕστερος (lemmas may share a gloss)."
+
 - lemma: "μετάγω"
   senses:
     - sense: deport
@@ -3048,6 +3365,15 @@
       verb: ["lead over", "led over", "led over"]
       gloss: ["lead over", "led over", "leads over", "leading over"]
       why: "To carry over from one thing to another, not as captives: of words brought into another tongue, ὅταν μεταχθῇ εἰς ἑτέραν γλῶσσαν (Sirach Prologue 13). \"Lead over\" renders μετά + ἄγω \"lead\"; διακομίζω has \"carry over\" and μετατίθημι \"transfer\"."
+
+- lemma: "μεταδιαιτάω"
+  senses:
+    - sense: change-way-of-life
+      voice: active
+      intransitive: true
+      verb: ["change way of life", "changed way of life", "changed way of life"]
+      gloss: ["change way of life", "changed way of life", "changes way of life", "changing way of life"]
+      why: "(LXX, supplied.) Change (μετά) one's δίαιτα, way of living; the passive used as intransitive: μεταλαβόντες Ἑλληνικοῦ βίου καὶ μεταδιαιτηθέντες (4 Maccabees 8:8). \"Change way of life\"."
 
 - lemma: "μεταδίδωμι"
   senses:
@@ -3095,6 +3421,9 @@
       verb: ["take part", "took part", "taken part"]
       gloss: ["take part", "took part", "takes part", "taking part", "taken part"]
       why: "To receive a share of (λαμβάνω with μετά), with the genitive: τῶν αὐτῶν ... ἀγαθῶν καὶ κινδύνων μεταλήμψεσθαι τοὺς ἁγίους (Wisdom 18:9); Acts 2:46; 2 Timothy 2:6; Hebrews 6:7. \"Take part\" because μετέχω has \"partake\"."
+    - sense: receive
+      gloss: ["receive", "received", "receives", "receiving"]
+      why: "(LXX, supplied.) With an accusative, to receive a thing or a report: Ἃ καὶ μεταλαμβάνων ὁ δυσσεβής (3 Maccabees 3:1), the king receiving the report; ἀντὶ τέρψεως μεταλαβοῦσαι γόους (4:6). \"Receive\", chosen by the form rows, where no genitive of what one shares in follows."
 
 - lemma: "μεταλλάσσω"
   senses:
@@ -3167,6 +3496,19 @@
       gloss: ["between"]
       why: "(LXX, supplied.) In the midst of, among, with the genitive: ζῶν μεταξὺ ἁμαρτωλῶν μετετέθη (Wisdom 4:10); Matthew 18:15, Luke 11:51. \"Between\" (genitive with no \"of\"), as ἀνὰ μέσον is \"between\"."
 
+- lemma: "μεταπαιδεύω"
+  senses:
+    - sense: re-educate
+      gloss: ["re-educate", "re-educated", "re-educates", "re-educating"]
+      why: "(LXX, supplied.) To educate anew, retrain (μετά + παιδεύω \"educate\"): μονοφάγος τις ... μεταπαιδεύεται (4 Maccabees 2:7)."
+
+- lemma: "μεταπείθω"
+  senses:
+    - sense: persuade-otherwise
+      verb: ["persuade otherwise", "persuaded otherwise", "persuaded otherwise"]
+      gloss: ["persuade otherwise", "persuaded otherwise", "persuades otherwise", "persuading otherwise"]
+      why: "(LXX, supplied.) To bring over to another mind (μετά + πείθω \"persuade\"): τὸ γὰρ μὴ δυνηθῆναί σε μεταπεῖσαι τὸν λογισμὸν ἡμῶν (4 Maccabees 11:25)."
+
 - lemma: "μεταπέμπω"
   senses:
     - sense: send-for
@@ -3199,12 +3541,25 @@
       gloss: ["turnabout", "turnabouts"]
       why: "(LXX, supplied.) A turning about, a reversal (μεταστρέφω \"turn about\"): the king did not hear the people, ὅτι ἦν μεταστροφὴ παρὰ Κυρίου (3 Kingdoms 12:15). \"Turnabout\" keeps the verb's English and stays apart from ἀποστροφή and τροπή \"turning\"."
 
+- lemma: "μετασχηματίζω"
+  senses:
+    - sense: transform
+      gloss: ["transform", "transformed", "transforms", "transforming"]
+      why: "(LXX, supplied.) Change (μετά) the σχῆμα, the form: ὥσπερ ἐν πυρὶ μετασχηματιζόμενος εἰς ἀφθαρσίαν (4 Maccabees 9:22). \"Transform\"."
+
 - lemma: "μετατίθημι"
   senses:
     - sense: transfer
       verb: ["transfer", "transferred", "transferred"]
       gloss: ["transfer", "transferred", "transfers", "transferring"]
       why: "To move from one place to another, transfer (Genesis 5:24, God transferred Enoch; Hebrews 11:5 quotes it, μετετέθη ... μετέθηκεν αὐτὸν ὁ θεός; Acts 7:16)."
+
+- lemma: "μετατρέπω"
+  senses:
+    - sense: turn-about
+      verb: ["turn about", "turned about", "turned about"]
+      gloss: ["turn about", "turned about", "turns about", "turning about"]
+      why: "(LXX, supplied.) Turn (τρέπω) to another way (μετά): κατ’ οὐδένα τρόπον μετέτρεψεν τοὺς ... οἴακας (4 Maccabees 7:3), οὐ μετετράπη (7:12). \"Turn about\"."
 
 - lemma: "μεταφέρω"
   senses:
@@ -3218,6 +3573,12 @@
     - sense: upper-back
       gloss: ["upper back", "upper backs"]
       why: "(LXX, supplied.) The back between the shoulders, behind the midriff (φρένες): ἀνέλαβεν αὐτοὺς ἐπὶ τῶν μεταφρένων αὐτοῦ (Deuteronomy 32:11). \"Upper back\" keeps it apart from νῶτος \"back\"."
+
+- lemma: "μεταχέω"
+  senses:
+    - sense: decant
+      gloss: ["decant", "decanted", "decants", "decanting"]
+      why: "(LXX, supplied.) To pour from one vessel into another (μετά + χέω \"pour\"), of a gardener's watering: πάντα τρόπον μεταχέων (4 Maccabees 1:29)."
 
 - lemma: "Μετεβεήλ"
   senses:
@@ -3307,6 +3668,12 @@
       person: true
       gloss: ["deportee", "deportees"]
       why: "(LXX, supplied.) One moved to live elsewhere, beside μετοικία \"deportation\" and μετοικίζω: the name the Lord gives Pashhur, Οὐχὶ Πασχὼρ ἐκάλεσεν Κύριος τὸ ὄνομά σου, ἀλλ’ ἢ Μέτοικον (Jeremiah 20:3), a word set against his name. Rendered as the word, as the Greek means it. \"Sojourner\" is πάροικος's and \"migrant\" περάτης's. For the owner: whether a name-gloss (capital) is wanted."
+
+- lemma: "μετουσία"
+  senses:
+    - sense: participation
+      gloss: ["participation"]
+      why: "(LXX, supplied.) A sharing in (μετά + οὐσία \"being\"): πρὸς τὴν τοῦ κάλλους μετουσίαν (4 Maccabees 2:1)."
 
 - lemma: "μετοχή"
   senses:
@@ -3457,6 +3824,12 @@
       gloss: ["anyone"]
       why: "The masculine after another negative in its clause (Numbers 16:40 ὅπως ἂν μὴ προσέλθῃ μηθεὶς ἀλλογενής, Swete's θ spelling, \"in order that anyone foreign may not approach\"): the Greek doubles the negation, English takes one, as οὐδείς sense anyone, whose English it shares."
 
+- lemma: "μηδέποτε"
+  senses:
+    - sense: never
+      gloss: ["never"]
+      why: "μηδέ + ποτέ, the μή-form of οὐδέποτε \"never\": μηδέποτε εὐσταθήσειν τὰ πράγματα ἡμῶν (3 Maccabees 7:4, 7:11). \"never\", as οὐδέποτε. (LXX, supplied.)"
+
 - lemma: "Μηδία"
   senses:
     - sense: name
@@ -3579,6 +3952,12 @@
       gloss: ["bear rage", "bore rage", "borne rage", "bears rage", "bearing rage"]
       why: "(LXX, supplied.) To keep up anger, bear a grudge: οὐ μηνιεῖς τοῖς υἱοῖς τοῦ λαοῦ σου (Leviticus 19:18). The verb of μῆνις \"rage\", whose English it keeps."
 
+- lemma: "μηνύω"
+  senses:
+    - sense: inform
+      gloss: ["inform", "informed", "informs", "informing"]
+      why: "(LXX, supplied.) To disclose, inform against: μηνύειν δὲ τὸν βουλόμενον (3 Maccabees 3:28). \"Inform\" for the reporting."
+
 - lemma: "μήποτε"
   senses:
     - sense: lest
@@ -3654,6 +4033,12 @@
       gloss: ["mother city", "mother cities"]
       why: "(LXX, supplied.) A mother city, a chief city with towns depending on it (μήτηρ + πόλις): Gibeon ὡσεὶ μία τῶν μητροπόλεων, \"as one of the mother cities\" (Joshua 10:2). The English compound of the same make."
 
+- lemma: "μητρῷος"
+  senses:
+    - sense: maternal
+      gloss: ["maternal"]
+      why: "(LXX, supplied.) Of a mother (μήτηρ): διὰ τῆς μητρῴας ... γαστρός (4 Maccabees 13:19), as πατρῷος of a father."
+
 - lemma: "μηχανάομαι"
   senses:
     - sense: devise
@@ -3672,11 +4057,23 @@
       gloss: ["engine", "engines"]
       why: "(LXX, supplied.) A contrivance, machine, an engine of war: Uzziah made in Jerusalem μηχανάς to shoot arrows and great stones from the towers (2 Chronicles 26:15)."
 
+- lemma: "μηχάνημα"
+  senses:
+    - sense: engine
+      gloss: ["engine", "engines"]
+      why: "(LXX, supplied.) A contrivance (μηχανή), an engine of siege: πολλοῖς καὶ ποικίλοις μηχανήμασιν (4 Maccabees 7:4). \"Engine\"."
+
 - lemma: "μιαίνω"
   senses:
     - sense: defile
       gloss: ["defile", "defiled", "defiles", "defiling"]
       why: "To defile, stain."
+
+- lemma: "μιαιφονία"
+  senses:
+    - sense: murderousness
+      gloss: ["murderousness"]
+      why: "(LXX, supplied.) Blood-guilty murder (μιαίνω \"defile\" + φόνος \"murder\"): διὰ τὴν ἀσέβειαν καὶ μιαιφονίαν (4 Maccabees 10:11)."
 
 - lemma: "Μιαμείμ"
   senses:
@@ -3692,6 +4089,32 @@
       plural: "defilings"
       gloss: ["defiling", "defilings"]
       why: "(LXX, supplied.) The act of defiling, the noun of μιαίνω \"defile\", in the doubled phrase μιάνσει μιανεῖ \"with defiling will defile\" (Leviticus 13:44). It shares \"defiling\" with that verb's participle, unavoidably; μίασμα, the thing that defiles, is \"defilement\"."
+
+- lemma: "μιαρός"
+  senses:
+    - sense: foul
+      gloss: ["foul", "most foul"]
+      why: "(LXX, supplied.) Polluted, abominable (μιαίνω \"defile\"), Swete prints μιερ-, a spelling of μιαρ-: Τύραννε μιερώτατε (4 Maccabees 9:15), ὦ μιεροὶ διάκονοι (9:17). \"Foul\"."
+
+- lemma: "μιαροφαγέω"
+  senses:
+    - sense: eat-foul-food
+      actor: person
+      verb: ["eat foul food", "ate foul food", "eaten foul food"]
+      gloss: ["eat foul food", "ate foul food", "eaten foul food", "eats foul food", "eating foul food"]
+      why: "(LXX, supplied.) Eat (φαγεῖν) what is μιαρός \"foul\", Swete prints μιερ-, a spelling of μιαρ-: γέροντα μιεροφαγῆσαι (4 Maccabees 8:1). \"Eat foul food\": the compound's object is in its stem."
+
+- lemma: "μιαροφαγία"
+  senses:
+    - sense: foul-eating
+      gloss: ["foul eating"]
+      why: "(LXX, supplied.) The eating (φαγεῖν) of the μιαρός \"foul\": ἐκοινώνησας μιεροφαγίᾳ (4 Maccabees 7:6). \"Foul eating\", as μιαροφαγέω \"eat foul food\"."
+
+- lemma: "μιαροφονία"
+  senses:
+    - sense: foul-murder
+      gloss: ["foul murder"]
+      why: "(LXX, supplied.) A μιαρός \"foul\" killing (φόνος): τὴν ἡμῶν μιεροφονίαν (4 Maccabees 9:9). \"Foul murder\"."
 
 - lemma: "μίασμα"
   senses:
@@ -3727,6 +4150,13 @@
       gloss: ["Mithradates"]
       why: "Greek Μιθραδάτης (2 Esdras 1:8), transliterated by the #182 scheme: Mithradates."
 
+- lemma: "Μιθριδάτης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mithridates"]
+      why: "Greek Μιθριδάτης (1 Esdras 2:11), transliterated by the #182 scheme: Mithridates. Its own lemma beside Μιθραδάτης (1 Esdras 2:16; 2 Esdras 1:8), since ι for α is no ει/ι variant. Person: τῷ ἑαυτοῦ γαζοφύλακι, a title in apposition."
+
 - lemma: "μικρός"
   senses:
     - sense: small
@@ -3742,6 +4172,13 @@
     - sense: smallness
       gloss: ["smallness"]
       why: "(LXX, supplied.) Smallness, littleness (μικρός \"small\"): Ἡ μικρότης μου παχυτέρα τῆς ὀσφύος τοῦ πατρός μου (3 Kingdoms 12:10; 12:24r), Rehoboam's boast, my smallness thicker than my father's loin."
+
+- lemma: "Μίληλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Milelos"]
+      why: "Greek Μίληλος (1 Esdras 9:26), transliterated by the #182 scheme: Milelos. One person: a man named in the list of 1 Esdras 9:26."
 
 - lemma: "Μίλητος"
   senses:
@@ -3796,6 +4233,18 @@
     - sense: name
       gloss: ["Misadai"]
       why: "Greek Μισαδαί (Leviticus 10:4), transliterated by the #182 scheme: Misadai."
+
+- lemma: "μισάνθρωπος"
+  senses:
+    - sense: human-hating
+      gloss: ["human-hating"]
+      why: "(LXX, supplied.) Hating humans (μισέω \"hate\" + ἄνθρωπος \"human\"): καὶ μισάνθρωπε (4 Maccabees 11:4). Renders both parts."
+
+- lemma: "μισάρετος"
+  senses:
+    - sense: virtue-hating
+      gloss: ["virtue-hating"]
+      why: "(LXX, supplied.) Hating excellence (μισέω \"hate\" + ἀρετή): ὦ μισάρετε (4 Maccabees 11:4). Renders both parts."
 
 - lemma: "Μισάχ"
   senses:
@@ -3865,6 +4314,12 @@
     - sense: hatred
       gloss: ["hatred", "hatreds"]
       why: "(LXX, supplied.) Hatred, the noun of μισέω \"hate\": 2 Kingdoms 13:15 ἐμίσησεν αὐτὴν Ἀμνὼν μῖσος μέγα σφόδρα."
+
+- lemma: "μισούβρις"
+  senses:
+    - sense: insolence-hating
+      gloss: ["insolence-hating"]
+      why: "μισέω + ὕβρις \"insolence\", the ο and υ written as one: the vocative μισούβρι (3 Maccabees 6:9) addressing God. \"insolence-hating\" keeps ὕβρις's gloss. (LXX, supplied.)"
 
 - lemma: "Μιτάτ"
   senses:
@@ -3986,6 +4441,12 @@
       gloss: ["tongue-tied"]
       why: "(LXX, supplied.) Speaking with difficulty: τρανὴ ἔσται γλῶσσα μογιλάλων (Isaiah 35:6); Mark 7:32 κωφὸν καὶ μογιλάλον, the same word. \"Tongue-tied\" keeps it apart from ψελλίζω \"stammer\" and βραδύγλωσσος."
 
+- lemma: "μόγις"
+  senses:
+    - sense: scarcely
+      gloss: ["scarcely"]
+      why: "Another form of μόλις \"scarcely\": μόγις τὸ ζῇν αὐτοῖς χαριζόμενοι (3 Maccabees 7:6). \"scarcely\", as μόλις. (LXX, supplied.)"
+
 - lemma: "Μοδεδειά"
   senses:
     - sense: name
@@ -4105,6 +4566,13 @@
       gloss: ["Molchol"]
       why: "Greek Μολχόλ (4 Kingdoms 23:13), transliterated by the #182 scheme: Molchol. One person in the Greek: τὸν στέφανον Μολχὸλ βασιλέως αὐτῶν (1 Chronicles 20:2)."
 
+- lemma: "Μομδεῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Momdeios"]
+      why: "Greek Μομδεῖος (1 Esdras 9:34), transliterated by the #182 scheme: Momdeios. One person: a man named in the list of 1 Esdras 9:34."
+
 - lemma: "μονάζω"
   senses:
     - sense: dwell-alone
@@ -4112,6 +4580,13 @@
       verb: ["dwell alone", "dwelt alone", "dwelt alone"]
       gloss: ["dwell alone", "dwelt alone", "dwells alone", "dwelling alone"]
       why: "(LXX, supplied.) To be alone, live solitary (μόνος \"alone\"): ἐγενήθην ὡσεὶ στρουθίον μονάζον ἐπὶ δώματι (Psalm 101:8). \"Dwell alone\" keeps μόνος in it; the participle reads \"dwelling alone\"."
+
+- lemma: "μόναρχος"
+  senses:
+    - sense: monarch
+      person: true
+      gloss: ["monarch"]
+      why: "(LXX, supplied.) Sole ruler (μόνος + ἄρχω), in address to God: μόναρχε, παντοκράτωρ (3 Maccabees 2:2). \"Monarch\" is used by no other lemma."
 
 - lemma: "Μονεί"
   senses:
@@ -4185,6 +4660,18 @@
       gloss: ["solitary"]
       why: "(LXX, supplied.) Of one way of life, living alone (μόνος + τρόπος): ὁ θεὸς κατοικίζει μονοτρόπους ἐν οἴκῳ (Psalm 67:7), God settles the solitary [ones] in a house. \"Solitary\" keeps it apart from μόνος \"alone\". Put to the owner and confirmed (2026-12-07, #86, O57): \"of one mind\" is the other reading of the word."
 
+- lemma: "μονοφαγία"
+  senses:
+    - sense: eating-alone
+      gloss: ["eating alone"]
+      why: "(LXX, supplied.) Eating by oneself, not sharing food (μόνος + φαγεῖν): παντοφαγία καὶ λαιμαργία καὶ μονοφαγία (4 Maccabees 1:27)."
+
+- lemma: "μονοφάγος"
+  senses:
+    - sense: eating-alone
+      gloss: ["eating alone"]
+      why: "(LXX, supplied.) Eating by oneself, the adjective of μονοφαγία: μονοφάγος τις ὢν τὸ ἦθος (4 Maccabees 2:7)."
+
 - lemma: "Μοολάμ"
   senses:
     - sense: name
@@ -4211,6 +4698,13 @@
       gloss: ["Moollei"]
       why: "(LXX, supplied.) Swete's Μοολλεί (1 Chronicles 24:30), spelled otherwise than Μοολεί: a different form of the name, so its own lemma (#197). Greek Μοολλεί, transliterated by the #182 scheme: Moollei."
 
+- lemma: "Μοοσσείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Moosseias"]
+      why: "Greek Μοοσσείας (1 Esdras 9:31), transliterated by the #182 scheme: Moosseias. One person: a man named in the list of 1 Esdras 9:31."
+
 - lemma: "Μοουσεί"
   senses:
     - sense: name
@@ -4222,6 +4716,12 @@
     - sense: name
       gloss: ["Moocha"]
       why: "(LXX, supplied.) Swete's Μοοχά (1 Chronicles 19:6), spelled otherwise than Μωχά: a different form of the name, so its own lemma (#197). Greek Μοοχά, transliterated by the #182 scheme: Moocha."
+
+- lemma: "μόρος"
+  senses:
+    - sense: doom
+      gloss: ["doom", "dooms"]
+      why: "(LXX, supplied.) One's lot, death: πρὸς συνάντησιν τοῦ μόρου τῶν Ἰουδαίων (3 Maccabees 5:2), ἐν ἑτοίμῳ μόρου (5:8)."
 
 - lemma: "μορφή"
   senses:
@@ -4282,6 +4782,13 @@
       person: true
       gloss: ["Mosollam"]
       why: "Greek Μοσολλάμ (1 Chronicles 8:17), transliterated by the #182 scheme: Mosollam."
+
+- lemma: "Μοσόλλαμος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mosollamos"]
+      why: "Greek Μοσόλλαμος (1 Esdras 9:14), transliterated by the #182 scheme: Mosollamos. One person: the subject of a verb with others named (1 Esdras 9:14)."
 
 - lemma: "Μοσολλόαμος"
   senses:
@@ -4431,6 +4938,12 @@
       gloss: ["marrow"]
       why: "Marrow, and so the richest part (Genesis 45:18, you will eat the marrow of the land; Hebrews 4:12)."
 
+- lemma: "μυέω"
+  senses:
+    - sense: initiate
+      gloss: ["initiate", "initiated", "initiates", "initiating"]
+      why: "To initiate into mysteries; the passive participle, the initiated: ἐν τοῖς κατὰ τελετὰς μεμυημένοις (3 Maccabees 2:30); Philippians 4:12. \"Initiate\" is also μύστις's, the noun; the verb and the noun do not meet in one verse."
+
 - lemma: "μυθολόγος"
   senses:
     - sense: storyteller
@@ -4549,6 +5062,12 @@
       gloss: ["ant", "ants"]
       why: "(LXX, supplied.) The ant: Ἴσθι πρὸς τὸν μύρμηκα, ὦ ὀκνηρέ (Proverbs 6:6; 30:25)."
 
+- lemma: "μυροβρεχής"
+  senses:
+    - sense: perfume-drenched
+      gloss: ["perfume-drenched"]
+      why: "(LXX, supplied.) Wet with perfume (μύρον \"perfume\" + βρέχω \"wet\"): τὴν μυροβρεχῆ ... κόμην (3 Maccabees 4:6). \"Perfume-drenched\" with μύρον's English."
+
 - lemma: "μύρον"
   senses:
     - sense: perfume
@@ -4600,6 +5119,12 @@
       gloss: ["mystic", "mystics"]
       why: "(LXX, supplied.) One initiated into secret rites (μυέω \"initiate\"): ἐκ μέσου μύστας θιάσου (Wisdom 12:5). \"Mystic\", the English word from the Greek, keeps it apart from τελεσφόρος \"initiate\"."
 
+- lemma: "μυστικῶς"
+  senses:
+    - sense: covertly
+      gloss: ["covertly"]
+      why: "(LXX, supplied.) Secretly, as in the mysteries (μύστης \"initiate\"): μυστικῶς τινας ἐπισπώμενοι (3 Maccabees 3:10). \"Covertly\" because κρυφῇ has \"secretly\"."
+
 - lemma: "μύστις"
   senses:
     - sense: initiate
@@ -4650,6 +5175,12 @@
     - sense: name
       gloss: ["Modad"]
       why: "Greek Μωδάδ (Numbers 11:26), transliterated by the #182 scheme: Modad."
+
+- lemma: "Μωέθ"
+  senses:
+    - sense: name
+      gloss: ["Moeth"]
+      why: "(LXX, supplied.) Greek Μωέθ (1 Esdras 8:64; indeclinable), transliterated by the #182 scheme: Moeth."
 
 - lemma: "Μωήλ"
   senses:

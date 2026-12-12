@@ -118,11 +118,24 @@
       gloss: ["pleasure", "pleasures"]
       why: "(LXX, supplied.) Pleasure, delight, and of food its pleasant taste: ἦν ἡ ἡδονὴ αὐτοῦ ὡσεὶ γεῦμα ἐνκρὶς ἐξ ἐλαίου (Numbers 11:8); Luke 8:14; Titus 3:3; James 4:1."
 
+- lemma: "Ἠδός"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Edos"]
+      why: "Greek Ἠδός (1 Esdras 9:35), transliterated by the #182 scheme: Edos. One person: a man named in the list of 1 Esdras 9:35."
+
 - lemma: "ἡδύνω"
   senses:
     - sense: gratify
       gloss: ["gratify", "gratified", "gratifies", "gratifying"]
       why: "(LXX, supplied.) To make pleasant, delight (ἡδύς \"pleasant\", ἡδονή \"pleasure\"): ἐπιθυμίαι εὐσεβῶν ἡδύνουσιν ψυχήν (Proverbs 13:19). \"Gratify\" because γλυκαίνω has \"sweeten\" and ἀρέσκω \"please\"."
+
+- lemma: "ἡδυπάθεια"
+  senses:
+    - sense: voluptuousness
+      gloss: ["voluptuousness"]
+      why: "(LXX, supplied.) Pleasant feeling, luxury (ἡδύς \"sweet\" + πάθος): περιεκράτησεν τῆς ἡδυπαθείας (4 Maccabees 2:2, 2:4)."
 
 - lemma: "ἡδύς"
   senses:
@@ -168,6 +181,12 @@
       gentilic: true
       gloss: ["Etherei"]
       why: "Greek Ἠθηρεί (1 Chronicles 11:40), transliterated by the #182 scheme: Etherei."
+
+- lemma: "ἠθολογέω"
+  senses:
+    - sense: characterize
+      gloss: ["characterize", "characterized", "characterizes", "characterizing"]
+      why: "(LXX, supplied.) To depict character (ἦθος \"custom, character\" + λέγω \"say\"): Ὦ τίνα τρόπον ἠθολογήσαιμι φιλότεκνα γονέων πάθη (4 Maccabees 15:4)."
 
 - lemma: "ἦθος"
   senses:
@@ -313,6 +332,13 @@
       gloss: ["lifespan", "lifespans"]
       why: "The time of life, age: εἶπα δέ Ἡ ἡλικία μου γηράσει (Job 29:18); Matthew 6:27; John 9:21 ἡλικίαν ἔχει. \"Lifespan\" because αἰών has \"age\", γενεά \"generation\" and βίος \"lifetime\". The New Testament's \"stature\" (Luke 2:52; 19:3) will be its own sense. (LXX form supplied.)"
 
+- lemma: "ἡλικιώτης"
+  senses:
+    - sense: agemate
+      person: true
+      gloss: ["agemate", "agemates"]
+      why: "(LXX, supplied.) One of the same age (ἡλικία \"age\"; Galatians 1:14 has συνηλικιώτης): τῇ δὲ διανοίᾳ ἡλικιώτης (4 Maccabees 11:14)."
+
 - lemma: "ἥλιος"
   senses:
     - sense: sun
@@ -350,6 +376,12 @@
     - sense: name
       gloss: ["Hema"]
       why: "Greek Ἡμά (Ezekiel 47:15), transliterated by the #182 scheme: Hema."
+
+- lemma: "Ἠμαδαβούν"
+  senses:
+    - sense: name
+      gloss: ["Emadaboun"]
+      why: "(LXX, supplied.) Greek Ἠμαδαβούν (1 Esdras 5:58), transliterated by the #182 scheme: Emadaboun."
 
 - lemma: "Ἧμαθ"
   senses:
@@ -417,6 +449,12 @@
     - sense: half-boiled
       gloss: ["half-boiled"]
       why: "(LXX, supplied.) Half-boiled, half-cooked (ἡμι- + ἑφθός \"boiled\"): ὡς σευτλίον ἡμίεφθον (Isaiah 51:20), of Jerusalem's sons lying limp."
+
+- lemma: "ἡμιθανής"
+  senses:
+    - sense: half-dead
+      gloss: ["half-dead"]
+      why: "(LXX, supplied.) Half-dead (θνῄσκω \"die\" with ἡμι- \"half\"): καταπεσών γέ τοι ἡμιθανὴς ὁ Ἀπολλώνιος (4 Maccabees 4:11). \"Half-dead\" is shared with ἡμίθνητος, the same word in another form; English has no second word for it."
 
 - lemma: "ἡμίθνητος"
   senses:
@@ -641,6 +679,12 @@
       comparative: "less"
       gloss: ["less"]
       why: "(LXX, supplied.) Less, inferior, the comparative used with κακός; Attic ἥττων: ὅτι οὐχ ἧττον ὑμῶν εἰσιν \"that they are not less than you\" (1 Kingdoms 30:24); 2 Corinthians 12:15 ἧσσον. \"Less\" is itself the comparative English."
+
+- lemma: "Ἠσύηλος"
+  senses:
+    - sense: name
+      gloss: ["Esyelos"]
+      why: "Greek Ἠσύηλος (1 Esdras 1:8), transliterated by the #182 scheme: Esyelos."
 
 - lemma: "ἡσυχάζω"
   senses:

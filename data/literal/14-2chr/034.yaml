@@ -10,7 +10,7 @@
     - ["Being", 1]
     - ["of eight", 2]
     - ["years", 3]
-    - ["Iosias", 4]
+    - ["Ioseias", [4, name, "Ἰωσείας"]]
     - ["in", 5]
     - ["his", 8]
     - ["reigning,", [6, infinitive], 7]
@@ -879,7 +879,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosias", 3]
+    - ["Ioseias", [3, name, "Ἰωσείας"]]
     - ["took off", [2, take-off, "περιαιρέω"]]
     - ["all", 5]
     - ["the abominations", 4, [6, abomination, "βδέλυγμα"]]

@@ -97,6 +97,13 @@
       gloss: ["Nabal"]
       why: "Greek Ναβάλ (1 Kingdoms 25:3), transliterated by the #182 scheme: Nabal."
 
+- lemma: "Ναβαρείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nabareias"]
+      why: "Greek Ναβαρείας (1 Esdras 9:44), transliterated by the #182 scheme: Nabareias. One person: a man named in the list of 1 Esdras 9:44."
+
 - lemma: "Ναβάτ"
   senses:
     - sense: name
@@ -318,6 +325,13 @@
       gloss: ["Nathanael"]
       why: "Greek Ναθαναήλ (Numbers 1:8), transliterated by the #182 scheme: Nathanael. One person in the Greek: τῶν Ἰσσαχὰρ Ναθαναὴλ υἱὸς Σωγάρ (Numbers 1:8)."
 
+- lemma: "Ναθανάηλος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nathanaelos"]
+      why: "Greek Ναθανάηλος (1 Esdras 9:22), transliterated by the #182 scheme: Nathanaelos. One person: a man named in the list of 1 Esdras 9:22."
+
 - lemma: "Ναθανιά"
   senses:
     - sense: name
@@ -373,12 +387,25 @@
       gloss: ["Naid"]
       why: "Greek Ναΐδ (Genesis 4:16), transliterated by the #182 scheme: Naid."
 
+- lemma: "Ναῖδος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Naidos"]
+      why: "Greek Ναῖδος (1 Esdras 9:31), transliterated by the #182 scheme: Naidos. One person: a man named in the list of 1 Esdras 9:31."
+
 - lemma: "Ναιμάν"
   senses:
     - sense: name
       person: true
       gloss: ["Naiman"]
       why: "Greek Ναιμάν (4 Kingdoms 5:1), transliterated by the #182 scheme: Naiman."
+
+- lemma: "Ναιμίας"
+  senses:
+    - sense: name
+      gloss: ["Naimias"]
+      why: "(LXX, supplied.) Greek Ναιμίας (1 Esdras 5:40), transliterated by the #182 scheme: Naimias."
 
 - lemma: "ναίω"
   senses:
@@ -501,12 +528,24 @@
       gloss: ["Nasbas", "Nasbas's"]
       why: "Greek Νασβᾶς (Tobit 11:18), transliterated by the #182 scheme: Nasbas. One person in the Greek: Νασβᾶς ὁ ἐξάδελφος αὐτοῦ (Tobit 11:18)."
 
+- lemma: "Νασεί"
+  senses:
+    - sense: name
+      gloss: ["Nasei"]
+      why: "(LXX, supplied.) Greek Νασεί (1 Esdras 5:32), transliterated by the #182 scheme: Nasei."
+
 - lemma: "Νασείβ"
   senses:
     - sense: name
       person: true
       gloss: ["Naseib"]
       why: "Greek Νασείβ (Joshua 15:43), transliterated by the #182 scheme: Naseib. One person in the Greek: ἐν Συρίᾳ νασεὶβ ὁ βασιλεύς (3 Kingdoms 16:28e)."
+
+- lemma: "Νασεῖβος"
+  senses:
+    - sense: name
+      gloss: ["Naseibos"]
+      why: "Greek Νασεῖβος (1 Esdras 9:1), transliterated by the #182 scheme: Naseibos. Genitive after a name, a father or a house; no mark."
 
 - lemma: "νασέφ"
   senses:
@@ -567,6 +606,12 @@
       plural: "Napheisadaioi"
       gloss: ["Napheisadaios", "Napheisadaioi"]
       why: "Greek Ναφεισαδαῖος (1 Chronicles 5:19), transliterated by the #182 scheme: Napheisadaios, plural Napheisadaioi, the Greek plural."
+
+- lemma: "Ναφεισεί"
+  senses:
+    - sense: name
+      gloss: ["Napheisei"]
+      why: "(LXX, supplied.) Greek Ναφεισεί (1 Esdras 5:31), transliterated by the #182 scheme: Napheisei."
 
 - lemma: "Ναφεισών"
   senses:
@@ -649,6 +694,14 @@
       gloss: ["Nachor"]
       why: "Greek Ναχώρ (Genesis 11:22), transliterated by the #182 scheme: Nachor. One person in the Greek: τῇ γυναικὶ Ναχὼρ Μελχά θυγάτηρ (Genesis 11:29)."
 
+- lemma: "νεάζω"
+  senses:
+    - sense: be-young
+      intransitive: true
+      verb: ["be young", "was young", "been young"]
+      gloss: ["be young", "is young", "was young", "being young"]
+      why: "(LXX, supplied.) To be young, keep the vigor of youth (νέος \"young\"): ὥστε μοι διὰ τὴν εὐσέβειαν μὴ νεάζειν τὸν λογισμόν (4 Maccabees 5:31)."
+
 - lemma: "νεανίας"
   senses:
     - sense: young-man
@@ -657,6 +710,12 @@
       plural: "young men"
       gloss: ["young man", "young men"]
       why: "(LXX, supplied.) A young man, of age for war: συνήγαγεν ἔτι Δαυεὶδ πάντα νεανίαν ἐξ Ἰσραήλ (2 Kingdoms 6:1); Acts 7:58, the young man Saul. The masculine beside νεᾶνις \"young woman\"; kept apart from νεανίσκος \"youth\" and ἀνήρ \"man\"."
+
+- lemma: "νεανικός"
+  senses:
+    - sense: youthful
+      gloss: ["youthful"]
+      why: "(LXX, supplied.) Of a young man (νεανίας): ἀκμαίας νεανικῆς ἡλικίας (3 Maccabees 4:8). \"Youthful\" from νεανίας."
 
 - lemma: "νεᾶνις"
   senses:
@@ -748,6 +807,12 @@
       gloss: ["Neiso"]
       why: "Greek Νεισώ (3 Kingdoms 6:37), transliterated by the #182 scheme: Neiso."
 
+- lemma: "Νειφεῖς"
+  senses:
+    - sense: name
+      gloss: ["Neipheis"]
+      why: "(LXX, supplied.) Greek Νειφεῖς (1 Esdras 5:21), transliterated by the #182 scheme: Neipheis."
+
 - lemma: "νεκρός"
   senses:
     - sense: dead
@@ -760,6 +825,12 @@
       person: true
       gloss: ["Nekoda"]
       why: "Greek Νεκωδά (2 Esdras 2:48), transliterated by the #182 scheme: Nekoda."
+
+- lemma: "Νεκωδάν"
+  senses:
+    - sense: name
+      gloss: ["Nekodan"]
+      why: "(LXX, supplied.) Greek Νεκωδάν (1 Esdras 5:37), transliterated by the #182 scheme: Nekodan."
 
 - lemma: "Νεμηρείμ"
   senses:
@@ -778,6 +849,12 @@
     - sense: graze
       gloss: ["graze", "grazed", "grazes", "grazing"]
       why: "(LXX, supplied.) To pasture, graze (a flock), transitive (Genesis 36:24 ὅτε ἔνεμεν τὰ ὑποζύγια, \"when he was grazing the beasts of burden\"). Kept apart from βόσκω \"pasture\" and ποιμαίνω."
+
+- lemma: "νεογνός"
+  senses:
+    - sense: newborn
+      gloss: ["newborn"]
+      why: "(LXX, supplied.) Newborn (νέος + γίγνομαι): τὰ δὲ νεογνὰ τῶν τέκνων (3 Maccabees 1:20). \"Newborn\" is used by no other lemma."
 
 - lemma: "νεόκτιστος"
   senses:
@@ -805,8 +882,14 @@
 - lemma: "νεότης"
   senses:
     - sense: youth
-      gloss: ["youth"]
+      gloss: ["youth", "youths"]
       why: "Youth, the time of being young (Genesis 8:21, ἐκ νεότητος, from youth; Mark 10:20, from my youth). It shares \"youth\" with νεανίσκος (a young man, a person, plural \"youths\"); English has no other plain noun for the age, and the article and context keep them apart."
+
+- lemma: "νεοττός"
+  senses:
+    - sense: nestling
+      gloss: ["nestling", "nestlings"]
+      why: "(LXX, supplied.) A young bird, the ττ spelling of νεοσσός: προασπίζει τῶν νεοττῶν (4 Maccabees 14:15). \"Nestling\", shared with νοσσός, another spelling of the same word."
 
 - lemma: "νεόφυτος"
   senses:
@@ -852,6 +935,12 @@
       person: true
       gloss: ["Nestain"]
       why: "Greek Νεσταίν (Esther 9:7), transliterated by the #182 scheme: Nestain."
+
+- lemma: "Νετέβας"
+  senses:
+    - sense: name
+      gloss: ["Netebas"]
+      why: "(LXX, supplied.) Greek Νετέβας (1 Esdras 5:18), transliterated by the #182 scheme: Netebas."
 
 - lemma: "Νετουφάτ"
   senses:
@@ -989,6 +1078,18 @@
       gloss: ["newly"]
       why: "(LXX, supplied.) Adverb from νέος \"new\": lately, just now (Judith 4:3 νεωστὶ πᾶς ὁ λαὸς συνελέλεκτο). \"Newly\" because προσφάτως, beside it in the verse, has \"recently\" and ἀρτίως \"lately\"."
 
+- lemma: "νεωτερίζω"
+  senses:
+    - sense: innovate
+      gloss: ["innovate", "innovated", "innovates", "innovating"]
+      why: "(LXX, supplied.) To make something new (νεώτερος \"newer\"), and so to stir up change against the order: τινες πρὸς τὴν κοινὴν νεωτερίσαντες ὁμόνοιαν (4 Maccabees 3:21)."
+
+- lemma: "νεωτερικός"
+  senses:
+    - sense: juvenile
+      gloss: ["juvenile"]
+      why: "(LXX, supplied.) Of the young (νεώτερος \"younger\"): νεωτερικῆς ῥᾳθυμίας (3 Maccabees 4:8). \"Juvenile\" beside νεανικός \"youthful\" in the same verse."
+
 - lemma: "νή"
   senses:
     - sense: by
@@ -1093,6 +1194,13 @@
       gloss: ["Niana"]
       why: "Greek Νιανά (2 Esdras 10:28), transliterated by the #182 scheme: Niana."
 
+- lemma: "Νικάνωρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nikanor"]
+      why: "Greek Νικάνωρ (4 Maccabees 3:20), transliterated by the #182 scheme: Nikanor. One person in the Greek: Σέλευκον τὸν Νικάνορα, a king."
+
 - lemma: "νικάω"
   senses:
     - sense: conquer
@@ -1164,6 +1272,12 @@
       gloss: ["Noadias"]
       why: "Greek Νοαδίας (2 Esdras 16:14), transliterated by the #182 scheme: Noadias."
 
+- lemma: "Νοεβά"
+  senses:
+    - sense: name
+      gloss: ["Noeba"]
+      why: "(LXX, supplied.) Greek Νοεβά (1 Esdras 5:31), transliterated by the #182 scheme: Noeba."
+
 - lemma: "Νοεμά"
   senses:
     - sense: name
@@ -1234,6 +1348,12 @@
       gloss: ["bastard"]
       why: "(LXX, supplied.) Born out of wedlock, spurious: ἐκ νόθων μοσχευμάτων (Wisdom 4:3), of the children of adulterers; Hebrews 12:8. \"Bastard\"."
 
+- lemma: "νόθως"
+  senses:
+    - sense: spuriously
+      gloss: ["spuriously"]
+      why: "(LXX, supplied.) Like a bastard, falsely (νόθος \"bastard, spurious\"): τῷ δὲ πράγματι νόθως (3 Maccabees 3:17), welcoming in word, spuriously in deed. \"Spuriously\" from νόθος."
+
 - lemma: "νομάς"
   senses:
     - sense: grazing
@@ -1259,11 +1379,24 @@
       gloss: ["presume", "presumed", "presumes", "presuming"]
       why: "To hold as custom or belief, consider (νόμος): φωστῆρας οὐρανοῦ πρυτάνεις κόσμου θεοὺς ἐνόμισαν (Wisdom 13:2), taking the lights of heaven for gods; Matthew 5:17, Acts 16:13. \"Presume\" keeps it apart from οἴομαι \"suppose\", δοκέω \"deem\" and ὑπολαμβάνω \"think\"."
 
+- lemma: "νομικός"
+  senses:
+    - sense: lawyer
+      person: true
+      gloss: ["lawyer", "lawyers"]
+      why: "One versed in the law, the adjective of νόμος used of a person (Matthew 22:35; Luke 7:30; Titus 3:13): τὴν ἐπιστήμην νομικός (4 Maccabees 5:4), Eleazaros. (LXX form supplied.)"
+
 - lemma: "νόμιμος"
   senses:
     - sense: lawful
       gloss: ["lawful"]
       why: "Lawful, according to law; the neuter plural τὰ νόμιμα, \"the lawful [things]\", statutes, customs (Genesis 26:5, Abraham kept God's νόμιμα; Leviticus passim). (LXX, supplied.) The adjective of νόμος \"law\"; kept apart from δικαίωμα \"statute\" and πρόσταγμα \"ordinance\"."
+
+- lemma: "νομίμως"
+  senses:
+    - sense: legitimately
+      gloss: ["legitimately"]
+      why: "According to law, the adverb of νόμιμος \"lawful\" (1 Timothy 1:8; 2 Timothy 2:5): τὴν ἐπ’ αὐτῶν δόξαν νομίμως φυλάσσοντες (4 Maccabees 6:18). \"Legitimately\" because ἐννόμως has \"lawfully\". (LXX form supplied.)"
 
 - lemma: "νόμισμα"
   senses:
@@ -1282,6 +1415,12 @@
     - sense: name
       gloss: ["Nomma"]
       why: "(LXX, supplied.) Swete's Νόμμα (1 Kingdoms 22:11), spelled otherwise than Νόμβα: a different form of the name, so its own lemma (#197). Greek Νόμμα, transliterated by the #182 scheme: Nomma."
+
+- lemma: "νομοθεσία"
+  senses:
+    - sense: legislation
+      gloss: ["legislation", "legislations"]
+      why: "(LXX, supplied.) Lawgiving, a body of laws given (νόμος + τίθημι): τοὺς τῆς ἀληθείας νομοθεσίας ἀθλητάς (4 Maccabees 17:16)."
 
 - lemma: "νομοθέσμως"
   senses:
@@ -1313,6 +1452,13 @@
     - sense: district
       gloss: ["district", "districts"]
       why: "(LXX, supplied.) A district, an Egyptian province (nome); not νόμος \"law\" (accent on the last syllable): πόλις ἐπὶ πόλιν, καὶ νομὸς ἐπὶ νομόν (Isaiah 19:2)."
+
+- lemma: "νομοφύλαξ"
+  senses:
+    - sense: law-guardian
+      person: true
+      gloss: ["law-guardian", "law-guardians"]
+      why: "(LXX, supplied.) Guardian of the law (νόμος \"law\" + φύλαξ \"guard\"): οὕτως σύ, ἡ νομοφύλαξ (4 Maccabees 15:32)."
 
 - lemma: "Νοό"
   senses:
@@ -1482,6 +1628,12 @@
       plural: "night ravens"
       why: "(LXX, supplied.) The \"night raven\" (νύξ + κόραξ \"raven\"), a night bird, perhaps an owl, among the birds not to be eaten (Leviticus 11:17; Deuteronomy 14:16). The English keeps the Greek compound."
 
+- lemma: "νύκτωρ"
+  senses:
+    - sense: by-night
+      gloss: ["by night"]
+      why: "(LXX, supplied.) By night, an adverb (νύξ): διεκομίσθη νύκτωρ ἐπὶ τὴν ... σκηνήν (3 Maccabees 1:2). \"By night\" keeps νύξ \"night\"."
+
 - lemma: "νυμφαγωγός"
   senses:
     - sense: groomsman
@@ -1606,6 +1758,12 @@
     - sense: sluggish
       gloss: ["sluggish"]
       why: "Slow, sluggish, dull: οὐ ... παρὰ ἀνδράσιν νωθροῖς (Proverbs 22:29); Hebrews 5:11 νωθροὶ γεγόνατε ταῖς ἀκοαῖς, 6:12. Kept apart from ὀκνηρός \"slothful\" and ἀεργός \"workless\"."
+
+- lemma: "νωθρότης"
+  senses:
+    - sense: sluggishness
+      gloss: ["sluggishness"]
+      why: "(LXX, supplied.) Slowness (νωθρός \"sluggish\"): τὴν ἐκ τοῦ γήρως νωθρότητα (3 Maccabees 4:5). \"Sluggishness\" from νωθρός."
 
 - lemma: "νωκήθ"
   senses:

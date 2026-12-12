@@ -1,0 +1,1429 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for 1 Esdras (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# 1 Esdras 4
+- word: "1esd.4.4#10"
+  sense: do
+  why: "ποιοῦσιν with no object of its own: they do what the king says; \"they make\" reads as making a thing."
+- word: "1esd.4.5#16"
+  sense: convey
+  why: "τῷ βασιλεῖ κομίζουσιν πάντα: they bring everything to the king; \"recover\" says they get back what was theirs."
+- word: "1esd.4.7#11"
+  sense: let-go
+  why: "εἶπεν ἀφεῖναι, ἀφίουσιν: set against ἀποκτεῖναι, to let a man go; \"forgive\" is not in the Greek here."
+- word: "1esd.4.7#12"
+  sense: let-go
+  why: "As 4.7#11: the answer to ἀφεῖναι."
+- word: "1esd.4.11#3"
+  tag: "V-PAI-3P"
+  why: "αὐτοὶ δὲ τηροῦσιν: the finite verb of αὐτοί; read as a dative participle it gave \"they to keeping\"."
+- word: "1esd.4.14#2"
+  before: "[is]"
+  why: "οὐ μέγας ὁ βασιλεύς ...; a verbless question; \"not great the king\" does not read."
+- word: "1esd.4.14#7"
+  after: "[are]"
+  why: "καὶ πολλοὶ οἱ ἄνθρωποι: verbless, inside the question."
+- word: "1esd.4.15#1"
+  before: "[Are]"
+  why: "οὐχ αἱ γυναῖκες; a verbless question; \"Not the women?\" does not read."
+- word: "1esd.4.19#4"
+  sense: let-go
+  why: "ταῦτα πάντα ἀφέντες: having let go the gold, silver and fine things of 4:18; \"forgive\" is not in the Greek here."
+- word: "1esd.4.21#5"
+  sense: let-go
+  why: "ἀφίησι τὴν ψυχήν: he lets his soul go, gives up his life with the woman; \"forgives the soul\" is not in the Greek."
+- word: "1esd.4.26#4"
+  helper: "in"
+  why: "ταῖς ἰδίαις διανοίαις: the dative of where the sense was lost, \"in the own minds\"; \"to\" reads as a direction."
+- word: "1esd.4.29#1"
+  tag: "V-IAI-1S"
+  why: "ἐθεώρουν: the speaker of 4:28 (οὐ πιστεύετέ μοι) goes on, \"I was viewing him\"; the third plural names no one in the verse."
+- word: "1esd.4.30#17"
+  helper: "with"
+  why: "τῇ ἀριστερᾷ: the hand she slaps with; \"to the left\" reads as a direction."
+- word: "1esd.4.32#3"
+  after: "[are]"
+  why: "πῶς οὐκ ἰσχυραὶ αἱ γυναῖκες; a verbless question; \"how not strong the women\" does not read."
+- word: "1esd.4.34#2"
+  before: "[are]"
+  why: "οὐκ ἰσχυραὶ αἱ γυναῖκες; a verbless question, as 4:32."
+- word: "1esd.4.34#14"
+  after: "[is]"
+  why: "καὶ ταχὺς τῷ δρόμῳ ὁ ἥλιος: verbless, as the two clauses before it, which take \"[is]\" by rule."
+- word: "1esd.4.34#15"
+  helper: "in"
+  why: "τῷ δρόμῳ: the dative of respect, quick in the race; \"to the race\" reads as a direction."
+- word: "1esd.4.34#23"
+  lemma: "κύκλος"
+  tag: "N-DSM"
+  why: "ἐν τῷ κύκλῳ τοῦ οὐρανοῦ: the noun, the circle of the heaven, with its article and genitive; read as the adverb κύκλῳ it gave \"the [one] round about\"."
+- word: "1esd.4.35#1"
+  sense: not
+  before: "[Is]"
+  why: "οὐχὶ μέγας ὃς ταῦτα ποιεῖ; a verbless οὐ-question: \"No great\" denied the greatness the question asserts."
+- word: "1esd.4.35#3"
+  english: "who"
+  why: "ὃς ταῦτα ποιεῖ: a relative with no antecedent, the one who makes the earth, heaven and sun of 4:34; \"which\" reads as a thing."
+- word: "1esd.4.35#8"
+  after: "[is]"
+  why: "καὶ ἡ ἀλήθεια μεγάλη καὶ ἰσχυροτέρα: verbless."
+- word: "1esd.4.36#18"
+  english: "tremble"
+  why: "τρέμει: joined by καί to σείεται, with the neuter plural τὰ ἔργα for subject; the rule made σείεται plural, \"quake\", but left \"trembles\"."
+- word: "1esd.4.36#21"
+  subject: "[there]"
+  why: "οὐκ ἔστιν μετ’ αὐτοῦ ἄδικον οὐθέν: existential, \"[there] is not ... anything unrighteous\"; \"and is not with him/it\" does not read."
+- word: "1esd.4.37#10"
+  after: "[are]"
+  why: "ἄδικοι πάντες οἱ υἱοὶ τῶν ἀνθρώπων: verbless, as the three clauses before it, which take a linking verb by rule."
+- word: "1esd.4.37#17"
+  after: "[are]"
+  why: "ἄδικα πάντα τὰ ἔργα αὐτῶν: verbless, as 4.37#10."
+- word: "1esd.4.38#17"
+  helper: "of"
+  why: "εἰς τὸν αἰῶνα τοῦ αἰῶνος: the genitive belongs to αἰῶνα, \"the age of the age\"; with no helper it read \"the age the age\"."
+- word: "1esd.4.39#3"
+  subject: "it"
+  why: "οὐκ ἔστιν ... λαμβάνειν: impersonal, it is not [possible] to take, with the infinitive as subject."
+- word: "1esd.4.39#8"
+  sense: nor
+  why: "πρόσωπα οὐδὲ διάφορα: joins a second object under the one negation, \"nor\"."
+- word: "1esd.4.39#13"
+  subject: "he/she/it"
+  why: "ἀλλὰ τὰ δίκαια ποιεῖ: ἡ ἀλήθεια does them; with no pronoun \"rather the righteous do\" made τὰ δίκαια the doers."
+- word: "1esd.4.40#11"
+  after: "[is]"
+  why: "καὶ αὐτῇ ἡ ἰσχὺς καὶ τὸ βασίλειον ...: verbless, the dative of the possessor."
+- word: "1esd.4.40#16"
+  sense: kingship
+  why: "τὸ βασίλειον beside ἡ ἰσχύς and ἡ ἐξουσία: the neuter as a noun, kingship."
+- word: "1esd.4.41#13"
+  tag: "V-2AAI-3P"
+  why: "καὶ τότε εἶπον: πᾶς ὁ λαός cries out and says; the speaker has stopped (ἐσιώπησεν), so \"I said\" is false."
+- word: "1esd.4.43#16"
+  english: "on which"
+  why: "ἐν τῇ ἡμέρᾳ ᾗ: the dative of time, \"on which\"; \"which\" read as the object of παρέλαβες."
+- word: "1esd.4.43#18"
+  sense: kingship
+  why: "τὸ βασίλειόν σου παρέλαβες: the neuter as a noun, the kingship he took over."
+- word: "1esd.4.44#10"
+  tag: "V-AAN"
+  why: "καὶ ἐκπέμψαι: an infinitive after ηὔξω of 4:43, as οἰκοδομῆσαι; read as an optative it gave \"may he/she/it send off\"."
+- word: "1esd.4.49#7"
+  tag: "V-PAP-DPM"
+  why: "τοῖς Ἰουδαίοις τοῖς ἀναβαίνουσιν: the participle with its article; read as a finite verb it gave \"to the they go up\"."
+- word: "1esd.4.50#14"
+  sense: let-go
+  why: "ἀφίουσι τὰς κώμας: the Chaldaioi let go of the villages they hold; \"forgive\" is not in the Greek here."
+- word: "1esd.4.51#6"
+  after: "[place]"
+  why: "τοῦ ἱεροῦ: the neuter adjective as a noun, the sacred [place], as at Daniel 9:27."
+- word: "1esd.4.53#4"
+  english: "stepping up"
+  why: "τοῖς προσβαίνουσιν ἀπὸ τῆς Βαβυλωνίας: no dative of a place follows, so the gloss's \"to\" hangs."
+- word: "1esd.4.53#25"
+  english: "stepping up"
+  why: "As 4.53#4, at the end of the verse."
+- word: "1esd.4.55#11"
+  english: "on which"
+  why: "ἕως τῆς ἡμέρας ᾗ: the dative of time, as 4.43#16."
+- word: "1esd.4.59#3"
+  after: "[is]"
+  why: "Παρὰ σοῦ νίκη: verbless; \"From you victory\" does not read."
+- word: "1esd.4.60#3"
+  english: "who"
+  why: "εὐλογητὸς εἶ, ὃς ἔδωκάς μοι σοφίαν: the relative takes up the one addressed, a person; \"which\" reads as a thing."
+- word: "1esd.4.63#7"
+  after: "[place]"
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.51#6."
+- word: "1esd.4.63#12"
+  english: "his/its"
+  why: "τὸ ὄνομα αὐτοῦ: whose name the Greek does not say (the nearest noun is τὸ ἱερόν, and θεός stands in 4:62); kept open."
+- word: "1esd.4.63#21"
+  tag: "N-APF"
+  why: "ἡμέρας ἑπτά: the accusative of time with its numeral, \"seven days\"; read as genitive singular it gave \"joy of day seven\"."
+# 1 Esdras 9
+- word: "1esd.9.3#10"
+  tag: "A-DPM"
+  why: "πᾶσι τοῖς ἐκ τῆς αἰχμαλωσίας: the proclamation is to persons, all the [ones] out of the captivity; read as neuter it gave \"all the [things]\"."
+- word: "1esd.9.3#11"
+  tag: "T-DPM"
+  why: "As 9.3#10: the masculine article, \"the [ones]\"."
+- word: "1esd.9.5#19"
+  helper: "on"
+  why: "τῇ εἰκάδι τοῦ μηνός: a date, the dative of time, \"on the twentieth of the month\"."
+- word: "1esd.9.6#5"
+  tag: "N-NSN"
+  why: "πᾶν τὸ πλῆθος is the subject of the plural συνεκάθισαν (a collective); read as accusative it stood as the object, \"they sat together all the multitude\"."
+- word: "1esd.9.7#9"
+  tag: "V-AAI-2P"
+  why: "συνοικήσατε as printed, without the augment, joined by καί to the indicative ἠνομήσατε in Esras's charge: the aorist indicative \"you dwelt with\"; the imperative \"dwell with\" would command what he rebukes."
+- word: "1esd.9.10#5"
+  tag: "N-NSN"
+  why: "πᾶν τὸ πλῆθος is the subject of the plural ἐφώνησαν, as 9.6#5."
+- word: "1esd.9.10#9"
+  helper: ""
+  why: "μεγάλῃ τῇ φωνῇ is one dative phrase; its helper \"with\" is on μεγάλῃ, so the article takes none (not \"with great with the voice\")."
+- word: "1esd.9.11#22"
+  tag: "N-GSF"
+  why: "ἡμέρας μιᾶς: genitive singular with its numeral, \"of one day\"; read as accusative plural it gave \"days of one\"."
+- word: "1esd.9.12#17"
+  tag: "A-APF"
+  why: "γυναῖκας ἀλλογενεῖς: the adjective agrees with γυναῖκας, \"alien women\", not a second noun \"aliens\"."
+- word: "1esd.9.17#4"
+  tag: "N-ASN"
+  why: "ἐπὶ πέρας: the accusative after ἐπί, \"upon boundary\"; the subject of ἤχθη is τὰ κατὰ τοὺς ἄνδρας. Read as nominative, \"boundary was brought\", the verse said the wrong thing was brought."
+- word: "1esd.9.17#5"
+  tag: "T-NPN"
+  why: "As 9.17#4: τὰ κατὰ τοὺς ἄνδρας, the subject of ἤχθη."
+- word: "1esd.9.17#12"
+  tag: "A-APF"
+  why: "γυναῖκας ἀλλογενεῖς, as 9.12#17."
+- word: "1esd.9.18#7"
+  tag: "A-APF"
+  why: "ἀλλογενεῖς γυναῖκας: the adjective of γυναῖκας, as 9.12#17."
+- word: "1esd.9.38#13"
+  tag: "A-GSM"
+  why: "τοῦ πρὸς ἀνατολὰς ἱεροῦ πυλῶνος: ἱεροῦ is the adjective of πυλῶνος under the one article, \"the sacred gateway\", not the noun \"of sacred\"."
+- word: "1esd.9.41#7"
+  tag: "A-GSM"
+  why: "τοῦ ἱεροῦ πυλῶνος: the adjective of πυλῶνος, as 9.38#13."
+- word: "1esd.9.41#9"
+  tag: "A-GSM"
+  why: "εὐρυχώρου as printed is genitive and agrees with πυλῶνος, \"of the sacred spacious gateway\"; the article ἐν τῷ then has no noun, \"the [one]\"."
+- word: "1esd.9.47#5"
+  tag: "N-NSN"
+  why: "πᾶν τὸ πλῆθος is the subject of ἐφώνησεν, which then cries Ἀμήν; read as accusative it was the object, \"he/she/it called aloud all the multitude\", a wrong actor."
+- word: "1esd.9.52#10"
+  tag: "V-PAP-DPM"
+  why: "τοῖς μὴ ἔχουσιν: the participle under its article, \"to the [ones] not having\"; the negation between them hid the agreement (a rule fault), and the indicative gave \"to the they do not have\"."
+- word: "1esd.9.54#10"
+  after: "[is]"
+  why: "Ἡ ἡμέρα αὕτη ἁγία, a verbless clause in speech: \"This day holy\" does not read; the same words stand with ἐστίν in 9:51."
+- word: "1esd.9.55#14"
+  tag: "V-PAP-DPM"
+  why: "τοῖς μὴ ἔχουσιν, as 9.52#10."
+- word: "1esd.9.55#19"
+  sense: also
+  why: "ὅτι καὶ ἐνεφυσιώθησαν: καί after ὅτι with no second member is adverbial, \"because also they were inspired\", not \"because and\"."
+# 1 Esdras 1
+- word: "1esd.1.1#8"
+  helper: "to"
+  why: "τῷ κυρίῳ αὐτοῦ is the dative of the one the pascha is kept for, not an apposition to Ἰερουσαλήμ (\"Ierousalem its lord\" said the city was the lord)."
+- word: "1esd.1.2#9"
+  sense: sacred-place
+  why: "τῷ ἱερῷ with its article and no noun: the sacred place of the lord."
+- word: "1esd.1.8#1"
+  tag: "D-NPN"
+  why: "ταῦτα is the subject of ἐδόθη, a neuter plural with its singular verb: these were given."
+- word: "1esd.1.8#4"
+  tag: "A-GPN"
+  after: "[things]"
+  why: "ἐκ τῶν βασιλικῶν: the kingly [things], the king's goods, neuter."
+- word: "1esd.1.8#25"
+  sense: sacred-place
+  why: "τοῦ ἱεροῦ with its article and no noun: the overseers of the sacred place."
+- word: "1esd.1.10#2"
+  after: "[are]"
+  why: "καὶ ταῦτα τὰ γενόμενα· is a verbless clause that does not read without its linking verb."
+- word: "1esd.1.13#4"
+  tag: "T-DPM"
+  why: "πᾶσι τοῖς ἐκ τοῦ λαοῦ: to all the [ones] out of the people, persons."
+- word: "1esd.1.16#3"
+  after: "[were]"
+  why: "οἱ θυρωροὶ ἐφ’ ἑκάστου πυλῶνος is verbless in a narrative of past acts (ἡτοίμασαν): \"[were]\", not the present the rule took from οὐκ ἔστιν."
+- word: "1esd.1.17#3"
+  tag: "T-NPN"
+  why: "τὰ τῆς θυσίας is the subject of συνετελέσθη, a neuter plural with its singular verb."
+- word: "1esd.1.24#2"
+  tag: "T-NPN"
+  why: "τὰ κατ’ αὐτόν is the subject of ἀναγέγραπται, a neuter plural with its singular verb."
+- word: "1esd.1.24#9"
+  tag: "ADV"
+  sense: formerly
+  why: "ἐν τοῖς ἔμπροσθεν χρόνοις: ἔμπροσθεν between article and noun is the adverb of time used as an adjective, the former times; it governs no genitive here, so not \"ahead of\"."
+- word: "1esd.1.25#9"
+  tag: "N-ASM"
+  why: "συνέβη + accusative and infinitive: Φαραώ with βασιλέα and ἐλθόντα in apposition is the accusative subject of ἐγεῖραι, not the subject of συνέβη."
+- word: "1esd.1.27#1"
+  sense: not
+  why: "οὐχὶ πρὸς σέ negates the prepositional phrase in a statement (the sentence ends in ·): not to you; \"No\" left \"to you I have been sent out\" asserting the reverse."
+- word: "1esd.1.31#8"
+  english: "his/its"
+  why: "αὐτοῦ on ἅρμα: the nearest noun is the chariot itself; the open form, not \"its\"."
+- word: "1esd.1.31#16"
+  english: "his/its"
+  why: "τὸν βίον αὐτοῦ: the pronoun took the chariot of the clause before; the open form."
+- word: "1esd.1.33#7"
+  tag: "T-GPN"
+  why: "τῶν ἱστορουμένων: the [things] being narrated, neuter, the book's contents."
+- word: "1esd.1.33#34"
+  tag: "T-NPN"
+  why: "τά τε πραχθέντα ... καὶ τὰ νῦν is the subject of ἱστόρηται, neuter plurals with their singular verb."
+- word: "1esd.1.33#40"
+  tag: "T-NPN"
+  after: "[things]"
+  why: "τὰ νῦν: the article with a time adverb and no noun, the [things] now, joined to τὰ πραχθέντα as the subject of ἱστόρηται."
+- word: "1esd.1.36#7"
+  helper: ""
+  why: "ταλάντοις ἑκατόν: the numeral counts the talanta, it is no genitive of its own."
+- word: "1esd.1.38#11"
+  sense: seize
+  why: "συλλαβών of a man taking his brother: seize, not conceive."
+- word: "1esd.1.39#3"
+  subject: ""
+  why: "Ἰωακείμ, after the predicate, is the subject of ἦν; no pronoun beside it."
+- word: "1esd.1.40#13"
+  sense: bond
+  why: "ἔδησεν αὐτὸν ἐν χαλκείῳ δεσμῷ: a fetter, bond, not a bundle."
+- word: "1esd.1.42#1"
+  tag: "T-NPN"
+  why: "τὰ δὲ ἱστορηθέντα is the subject of ἀναγέγραπται, a neuter plural with its singular verb."
+- word: "1esd.1.49#24"
+  sense: sacred-place
+  why: "τὸ ἱερὸν τοῦ κυρίου with its article and no noun: the sacred place."
+- word: "1esd.1.52#3"
+  sense: be-furious
+  why: "θυμῶντα αὐτόν, the accusative subject of προστάξαι, is in fury; no one is made angry."
+- word: "1esd.1.53#11"
+  sense: sacred-place
+  why: "τοῦ ἁγίου ἱεροῦ: ἱεροῦ is the noun after its adjective, the holy sacred place."
+- word: "1esd.1.54#19"
+  tag: "A-APN"
+  why: "τὰ μεγάλα καὶ τὰ μικρά, in apposition to τὰ ἱερὰ σκεύη, accusative neuter plural."
+- word: "1esd.1.55#10"
+  tag: "N-APN"
+  why: "ἔλυσαν τὰ τείχη: the walls are the object of a plural active verb, not its subject."
+- verse: "1esd.9.38"
+  why: "τὸ εὐρύχωρον τοῦ πρὸς ἀνατολὰς ἱεροῦ πυλῶνος: one article governs the phrase πρὸς ἀνατολάς, the adjective ἱεροῦ and the noun πυλῶνος. The rule that puts the noun after its article and the phrase after the noun does not reach past an adjective between them, and the rules gave \"of the [one] to easts of sacred gateway\" (a \"[one]\" the Greek does not have). Written by the rules otherwise: \"of the sacred gateway to easts\"."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the multitude", 4, 5]
+    - ["was gathered", 2]
+    - ["with one accord", 6]
+    - ["upon", 7]
+    - ["the spacious", 8, [9, spacious, "εὐρύχωρος"]]
+    - ["of the", 10]
+    - ["sacred", 13]
+    - ["gateway", 14]
+    - ["to", [11, to]]
+    - ["easts,", [12, east, "ἀνατολή"]]
+- verse: "1esd.9.45"
+  why: "τὸ βιβλίον τοῦ πλήθους ἐνώπιον: ἐνώπιον stands after the genitive it governs, \"in sight of the multitude\"; the rules took τοῦ πλήθους as the scroll's, \"the scroll of the multitude in sight of\", which says the scroll was the multitude's. A postposed ἐνώπιον is not moved before its genitive as a postposed ἕνεκεν is. Written by the rules otherwise."
+  literal:
+    - ["And", 1]
+    - ["Esras", [3, name, "Ἔσρας"]]
+    - ["having taken up", 2]
+    - ["the scroll", 4, 5]
+    - ["in sight of", 8]
+    - ["the multitude,", 6, 7]
+    - ["for", 10]
+    - ["he/she/it was sitting in front", [9, sit-in-front, "προκάθημαι"]]
+    - ["illustriously", [11, illustriously, "ἐπιδόξως"]]
+    - ["in sight of", 12]
+    - ["all,", 13]
+- word: "1esd.1.1#10"
+  english: "his/its"
+  why: "αὐτοῦ on κυρίῳ: the place Ἰερουσαλήμ is nearest; the open form, not \"its\"."
+- word: "1esd.1.17#2"
+  subject: ""
+  why: "τὰ τῆς θυσίας after it is the subject of συνετελέσθη; no pronoun beside it."
+- word: "1esd.1.42#12"
+  subject: ""
+  why: "τὰ δὲ ἱστορηθέντα before it is the subject of ἀναγέγραπται; no pronoun beside it."
+- verse: "1esd.1.3"
+  why: "ᾧ ᾠκοδόμησεν Σαλωμὼν ὁ τοῦ Δαυεὶδ ὁ βασιλεύς: the rules kept the Greek order (subject-unsure, a name with an apposition), and \"the house which built Salomon\" read as the house building; the subject phrase goes before its verb as the rules move it."
+  literal:
+    - ["And", 1]
+    - ["he/she/it said", 2]
+    - ["to the Leuitai,", 3, [4, name, "Λευίτης"]]
+    - ["to sacred bondmen", [5, sacred-bondman, "ἱερόδουλος"]]
+    - ["of Israel,", [6, unrendered], 7]
+    - ["to sanctify", 8]
+    - ["them", 9]
+    - ["to the lord", 10, 11]
+    - ["in", 12]
+    - ["the placing", 13, [14, placing, "θέσις"]]
+    - ["of the holy", 15, 16]
+    - ["ark", 17]
+    - ["of the lord", 18, 19]
+    - ["in", 20]
+    - ["the house", 21, 22]
+    - ["which", 23]
+    - ["Salomon", [25, name, "Σαλωμών"]]
+    - ["the [one] of Dauid", 26, [27, unrendered], 28]
+    - ["the king", 29, 30]
+    - ["built;", 24]
+- verse: "1esd.1.21"
+  why: "πᾶς Ἰσραὴλ ὁ εὑρεθεὶς ἐν τῇ κατοικήσει αὐτῶν: the rules moved the members of the subject before ἤγαγεν but left their apposition ὁ εὑρεθείς after it, where it read as the object (\"brought the [one] having been found\"); the whole subject goes before the verb."
+  literal:
+    - ["and", 1]
+    - ["all", 2]
+    - ["the kings", 3, 4]
+    - ["of Israel", [5, unrendered], 6]
+    - ["did not bring", 7, [8, bring, "ἄγω"]]
+    - ["pascha", 9]
+    - ["such", 10]
+    - ["such as", 11]
+    - ["Ioseias", [13, name, "Ἰωσείας"]]
+    - ["and", 14]
+    - ["the priests", 15, 16]
+    - ["and", 17]
+    - ["the Leuitai", 18, [19, name, "Λευίτης"]]
+    - ["and", 20]
+    - ["the Ioudaioi", 21, 22]
+    - ["and", 23]
+    - ["all", 24]
+    - ["Israel", 25]
+    - ["the [one] having been found", 26, 27]
+    - ["in", 28]
+    - ["their", 31]
+    - ["residence", [29, absorbed], [30, residence, "κατοίκησις"]]
+    - ["in", 32]
+    - ["Ierousalem", [33, name, "Ἰερουσαλήμ"]]
+    - ["brought.", 12]
+- verse: "1esd.1.26"
+  why: "Τί ἐμοὶ καὶ σοί ἐστιν: the rules put ἐστιν with a pronoun between the two datives (\"What to me and he/she/it is to you\"); the question's verb goes after τί as in a verbless τί question."
+  literal:
+    - ["And", 1]
+    - ["king", 3]
+    - ["of Aigyptos", 4]
+    - ["sent around", [2, send-around, "διαπέμπω"]]
+    - ["to", [5, to]]
+    - ["him", 6]
+    - ["saying,", 7]
+    - ["What", 8]
+    - ["is", 12]
+    - ["to me", 9]
+    - ["and", 10]
+    - ["to you,", 11]
+    - ["king", 13]
+    - ["of Ioudaia?", [14, unrendered], 15]
+- verse: "1esd.1.34"
+  why: "ἀναλαβόντες οἱ ἐκ τοῦ ἔθνους: the article of the subject was left unrendered, so Iechonias read as the one who showed openly; the subject, the [ones] out of the nation, goes before its participle, and εἴκοσι τριῶν is one number, twenty three, with one \"of\"."
+  literal:
+    - ["And", 1]
+    - ["the [ones]", 3]
+    - ["out of", 4]
+    - ["the nation", 5, 6]
+    - ["having taken up", 2]
+    - ["Iechonias", [7, unrendered], 8]
+    - ["son", 9]
+    - ["of Ioseias", [10, name, "Ἰωσείας"]]
+    - ["showed openly", [11, show-openly, "ἀναδείκνυμι"]]
+    - ["king", 12]
+    - ["in place of", 13]
+    - ["Ioseias", [14, name, "Ἰωσείας"]]
+    - ["his", 17]
+    - ["father,", [15, absorbed], 16]
+    - ["being", 18]
+    - ["of years", 19]
+    - ["twenty", 20]
+    - ["three.", 21]
+- verse: "1esd.1.35"
+  why: "ἐβασίλευσεν ἐν Ἰσραὴλ καὶ Ἰερουσαλήμ: the rules read καί as \"also\" and made Ierousalem the one who reigned; the two places stand under ἐν and the verb keeps its pronoun."
+  literal:
+    - ["And", 1]
+    - ["he/she/it reigned", 2]
+    - ["in", 3]
+    - ["Israel", 4]
+    - ["and", 5]
+    - ["Ierousalem", [6, name, "Ἰερουσαλήμ"]]
+    - ["three", 8]
+    - ["months;", [7, month, "μήν"]]
+    - ["and", 9]
+    - ["king", 12]
+    - ["of Aigyptos", 13]
+    - ["restored", [10, restore, "ἀποκαθίστημι"]]
+    - ["him", 11]
+    - ["to reign", 14]
+    - ["in", 15]
+    - ["Ierousalem,", [16, name, "Ἰερουσαλήμ"]]
+# 1 Esdras 6
+- verse: "1esd.6.1"
+  why: "τῆς Δαρείου βασιλείας: the article + genitive + noun rule did not fire after ἔτει (\"of of Dareios of kingdom\", a doubled word); written by the rules as for τῇ Ἀρταξέρξου βασιλείᾳ, \"of the kingdom of Dareios\"."
+  literal:
+    - ["But", 2]
+    - ["in", 1]
+    - ["the second", 3, 4]
+    - ["year", 5]
+    - ["of the kingdom", 6, 8]
+    - ["of Dareios", [7, name, "Δαρεῖος"]]
+    - ["Hangaios", [10, name, "Ἁγγαῖος"]]
+    - ["and", 11]
+    - ["Zacharias", 12]
+    - ["the [one] of Eddein", 13, [14, unrendered], [15, name, "Ἐδδείν"]]
+    - ["the prophets", 16, 17]
+    - ["prophesied", 9]
+    - ["upon", 18]
+    - ["the Ioudaioi", 19, 20]
+    - ["in", [21, attributive], 22]
+    - ["Ioudaia", [23, unrendered], 24]
+    - ["and", 25]
+    - ["Ierousalem,", [26, name, "Ἰερουσαλήμ"]]
+    - ["upon", 27]
+    - ["the name", 28, 29]
+    - ["of [the] lord God", 30, 31]
+    - ["of Israel", 32]
+    - ["upon", 33]
+    - ["them.", 34]
+- word: "1esd.6.3#4"
+  helper: "of"
+  why: "τῶν προφητῶν τοῦ κυρίου: the prophets of the lord, a genitive on the genitive absolute's subject; with no helper it read \"the prophets the lord\"."
+- word: "1esd.6.4#4"
+  english: "Who"
+  helper: ""
+  why: "Τίνος ὑμῖν συντάξαντος: a genitive absolute whose subject is the interrogative, \"Who having directed you\"; with the helpers it read \"Of whom to you of having directed\"."
+- word: "1esd.6.4#5"
+  helper: ""
+  why: "ὑμῖν is the object of συντάξαντος (συντάσσω takes a dative object), inside the genitive absolute."
+- word: "1esd.6.4#6"
+  helper: ""
+  why: "συντάξαντος is the participle of the genitive absolute Τίνος ... συντάξαντος, no \"of\"."
+- word: "1esd.6.4#16"
+  english: "[the] others"
+  why: "τἄλλα is the crasis of τὰ ἄλλα, \"the others\"; the article inside the crasis is supplied in brackets, as the form row takes the lemma ἄλλος."
+- word: "1esd.6.4#24"
+  english: "the [ones]"
+  why: "οἱ ταῦτα τελοῦντες: the article goes with the participle, ταῦτα its fronted object, \"the [ones] finishing these\", not an attributive \"the these\" (a rule fault: the participle's fronted demonstrative object)."
+- word: "1esd.6.8#9"
+  sense: that
+  why: "πάντα γνωστὰ ἔστω τῷ κυρίῳ ... ὅτι: the ὅτι clause says what is to be known, a content clause after γνωστὸν ἔστω, past the stop."
+- word: "1esd.6.18#24"
+  english: "his/its"
+  why: "ἐν τῷ αὐτοῦ ναῷ: the nearest noun is the house, but Nabouchodonosor is named in the clause; the open form, not \"its\"."
+- word: "1esd.6.18#40"
+  helper: "to"
+  why: "παρεδόθη Ζοροβαβὲλ καὶ Σαβανασσάρῳ τῷ ἐπάρχῳ: the indeclinable name is joined by καί to a dative, so it is the dative too, \"was handed over to Zorobabel\", not the one handed over."
+- word: "1esd.6.19#3"
+  helper: "to"
+  why: "ἐπετάγη αὐτῷ: a passive whose dative is the one enjoined, \"was enjoined to him\"; ἐπιτάσσω's empty dative helper made it read as an object."
+- word: "1esd.6.20#22"
+  subject: "he/it"
+  why: "οἰκοδομούμενος οὐκ ἔλαβεν συντέλειαν: the masculine participle may be the house (ὁ οἶκος, being built) or Sanabassaros; the open form, since \"he\" alone made the man the one being built."
+- word: "1esd.6.21#5"
+  sense: inspect
+  why: "ἐπισκεπήτω ἐν τοῖς ... βιβλιοφυλακίοις: let a search be made in the archives, \"inspect\", not the form row's \"miss\"."
+- word: "1esd.6.21#12"
+  helper: ""
+  why: "τοῦ κυρίου βασιλέως: βασιλέως is in apposition to κυρίου, \"of the lord king\", one genitive, not \"of the lord of king\"."
+- word: "1esd.6.21#13"
+  helper: ""
+  why: "τοῖς ἐν Βαβυλῶνι is attributive to the archives (τοῖς βασιλικοῖς βιβλιοφυλακίοις), \"the [ones] in Babylon\", not a new dative \"to the [ones]\"."
+- word: "1esd.6.22#22"
+  helper: ""
+  why: "τῷ κυρίῳ βασιλεῖ ἡμῶν: βασιλεῖ is in apposition to κυρίῳ, one dative, not a second person \"to our king\"."
+- word: "1esd.6.23#6"
+  sense: inspect
+  why: "ἐπισκέψασθαι ἐν τοῖς βιβλιοφυλακίοις: to search in the archives, as ἐπισκεπήτω in 6:21, \"inspect\"."
+- word: "1esd.6.25#16"
+  tag: "A-GSM"
+  why: "ξυλίνου agrees with δόμου, masculine genitive singular."
+- word: "1esd.6.25#18"
+  tag: "A-GSM"
+  why: "καινοῦ agrees with δόμου, masculine genitive singular."
+- word: "1esd.6.25#19"
+  tag: "A-GSM"
+  why: "ἑνός agrees with δόμου, masculine genitive singular."
+- word: "1esd.6.26#33"
+  subject: "they"
+  why: "οὗ ἦν κείμενα: the neuter plural participle gives the subject, the articles (τὰ ἱερὰ σκεύη), \"they were lying\"; the singular verb with a neuter plural subject."
+- word: "1esd.6.27#30"
+  helper: ""
+  why: "τὸν παῖδα Κυρίου Ζοροβαβέλ: the name is in apposition to τὸν παῖδα, \"the servant of [the] lord, Zorobabel\", not \"of Zorobabel\", which made a lord of Zorobabel."
+- word: "1esd.6.28#1"
+  sense: i-also
+  why: "κἀγὼ δέ: with δέ the crasis is \"I also\", not \"and I\" (\"But and I\")."
+- word: "1esd.6.29#5"
+  helper: "of"
+  why: "τῆς φορολογίας κοίλης Συρίας: the genitive of the land after φορολογίας, \"of hollow Syria\"."
+- word: "1esd.6.29#19"
+  helper: "to"
+  why: "Ζοροβαβὲλ ἐπάρχῳ: the indeclinable name before a dative in apposition is that dative, \"to Zorobabel governor\", in apposition to τούτοις τοῖς ἀνθρώποις."
+- word: "1esd.6.29#20"
+  helper: ""
+  why: "ἐπάρχῳ is in apposition to Ζοροβαβέλ, which takes the helper."
+- word: "1esd.6.29#21"
+  sense: for
+  why: "εἰς ταύρους: the purpose of the quota, \"for bulls\", as εἰς θυσίαν before it."
+- word: "1esd.6.30#3"
+  sense: also
+  why: "ὁμοίως δὲ καὶ πυρὸν καὶ ἅλα ...: the first καί is adverbial \"also\" after δέ; the list's own καί follow."
+- word: "1esd.6.31#15"
+  subject: "they"
+  why: "καὶ προσεύχωνται: the plural verb's subject is not σπονδαί, the libations of the clause before, but the priests; the pronoun of its ending."
+- word: "1esd.6.32#6"
+  subject: ""
+  why: "ὅσοι ἐὰν παραβῶσιν: ὅσοι is the subject, \"as many as ever may transgress\"; no second pronoun."
+- word: "1esd.6.32#17"
+  english: "his/its"
+  why: "ἐκ τῶν ἰδίων αὐτοῦ: the transgressor's own, not the beam (ξύλον) nearest; the open form."
+- word: "1esd.6.32#25"
+  english: "him/it"
+  why: "τὰ ὑπάρχοντα αὐτοῦ: the transgressor's belongings, not the beam nearest; the open form."
+- word: "1esd.6.33#6"
+  tag: "R-GSM"
+  why: "οὗ τὸ ὄνομα αὐτοῦ: the relative takes up ὁ κύριος, masculine, \"of whom\", not a neuter \"of which\"."
+- word: "1esd.6.33#10"
+  english: "has been called upon"
+  why: "ἐπικέκληται with τὸ ὄνομα αὐτοῦ as subject: the perfect passive, \"his name has been called upon\", not the middle sense rendered active."
+- word: "1esd.6.33#12"
+  tag: "V-AAO-3S"
+  why: "ὁ κύριος ... ἀφανίσαι: with a nominative subject and no other verb, the optative of wish, \"may obliterate\", not the infinitive."
+# 1 Esdras 2
+- word: "1esd.2.1#3"
+  helper: "of"
+  why: "Βασιλεύοντος Κύρου Περσῶν: Περσῶν is Kyros's people, \"Kyros of Persai reigning\"; the genitive absolute dropped its \"of\", which read \"Kyros Persai\" as two names."
+- word: "1esd.2.2#9"
+  subject: "he/she/it"
+  why: "καὶ ἐκήρυξεν: with no pronoun the lord, the subject of ἤγειρεν, read as the one proclaiming; the Greek leaves it open (Κύρου is near), so the open pronoun."
+- word: "1esd.2.4#3"
+  helper: "to"
+  why: "ἐσήμηνέν μοι: the dative of the one shown, \"signified to me\"; σημαίνω's empty dative field gave \"signified me\"."
+- word: "1esd.2.5#2"
+  lemma: "τὶς"
+  tag: "X-NSM"
+  why: "εἴ τίς ἐστιν: the enclitic indefinite τις, accented before the enclitic ἐστιν, \"if one is\", not the interrogative \"who\" (as Job 5:1)."
+- word: "1esd.2.6#6"
+  tag: "V-PAI-3P"
+  why: "ὅσοι ... οἰκοῦσιν: the finite verb of the relative clause, \"as many as dwell\", not the participle \"to dwelling\"."
+- word: "1esd.2.7#10"
+  english: "others"
+  why: "σὺν τοῖς ἄλλοις: plural and standing as a noun, \"with the others\", not \"another\"."
+- word: "1esd.2.7#17"
+  after: "[place]"
+  why: "τὸ ἱερόν: the neuter adjective as a noun, the sacred [place], as 1 Esdras 4:51, 4:63."
+- word: "1esd.2.8#8"
+  helper: ""
+  why: "τῆς Ἰούδα καὶ Βενιαμεὶν φυλῆς: the article already gives the phrase its \"of\"; a second one on the name gave \"of of Ioudas\"."
+- word: "1esd.2.8#20"
+  english: "of whom"
+  why: "πάντων ὧν ἤγειρεν Κύριος τὸ πνεῦμα: the relative takes up πάντων, persons whose spirit the lord woke, \"of whom\", not \"which\"."
+- word: "1esd.2.9#13"
+  helper: ""
+  why: "εὐχαῖς ὡς πλείσταις: the superlative goes with εὐχαῖς, \"vows as most\"; it takes no helper of its own."
+- word: "1esd.2.9#15"
+  english: "of whom"
+  why: "πολλῶν ὧν ὁ νοῦς ἠγέρθη: the relative takes up πολλῶν, persons whose intellect was roused, \"of whom\", not \"which\"."
+- word: "1esd.2.17#6"
+  english: "the [one] [over]"
+  why: "Ῥάθυμος ὁ τὰ προσπίπτοντα: the article stands for Rhathymos's office over the things occurring, with no word of its own; \"the the [things] occurring\" does not read (1 Esdras 2:25 calls him τῷ γράφοντι τὰ προσπίπτοντα)."
+- word: "1esd.2.18#7"
+  helper: ""
+  why: "τῷ κυρίῳ βασιλεῖ: βασιλεῖ is in apposition to κυρίῳ, \"to the lord king\", one helper for the phrase."
+- word: "1esd.2.18#24"
+  tag: "V-PAI-3P"
+  why: "Ἰουδαῖοι ... τὴν πόλιν ... οἰκοῦσιν: the finite verb of the ὅτι clause, \"they dwell\", not the participle \"to dwelling\"."
+- word: "1esd.2.18#28"
+  english: "her/its"
+  why: "τὰς ἀγορὰς αὐτῆς: of the city (τὴν πόλιν τὴν ἀποστάτιν), a thing; the rules took ἀποστάτιν for a person, \"her\"; kept open."
+- word: "1esd.2.19#14"
+  sense: brave
+  why: "φορολογίαν οὐ μὴ ὑπομείνωσιν δοῦναι: to bear up to, dare to give, not to wait."
+- word: "1esd.2.19#17"
+  sense: also
+  why: "ἀλλὰ καί: \"rather also\", the adverbial καί."
+- verse: "1esd.2.21"
+  why: "ἐν τοῖς ἀπὸ τῶν πατέρων σου βιβλίοις: the article's noun is βιβλίοις, \"in the scrolls from your fathers\"; the rules gave \"the [ones] from your fathers to scrolls\" (rule fault: article + prepositional phrase + noun when the phrase's noun has a possessive). τῷ κυρίῳ βασιλεῖ: one helper, as 2:18. ἂν φαίνηταί σοι, set off by commas, is \"if\" (ἄν for ἐάν); ἐπισκεφθῇ after ὅπως is \"may be inspected\", the records looked into, not \"visited\"."
+  literal:
+    - ["rather", 1]
+    - ["to call to", [2, call-to, "προσφωνέω"]]
+    - ["the lord", 3, 4]
+    - ["king", 5]
+    - ["in order that,", 6]
+    - ["if", [7, if]]
+    - ["he/she/it appear", [8, appear, "φαίνω"]]
+    - ["to you,", 9]
+    - ["he/she/it may be inspected", [10, inspect, "ἐπισκέπτομαι"]]
+    - ["in", 11]
+    - ["the", 12]
+    - ["scrolls", 17]
+    - ["from", 13]
+    - ["your", 16]
+    - ["fathers.", [14, absorbed], 15]
+- word: "1esd.2.23#3"
+  tag: "N-NPM"
+  after: "[were]"
+  why: "καὶ οἱ Ἰουδαῖοι ἀποστάται: οἱ Ἰουδαῖοι is the subject of a verbless clause going on from ἦν in 2:22, ἀποστάται its predicate; read as an adjective it gave \"the Ioudaios apostates\", which does not read."
+- word: "1esd.2.23#9"
+  english: "her/it"
+  why: "ἐν αὐτῇ: in the city (2:22), a thing; kept open."
+- word: "1esd.2.26#10"
+  sense: inspect
+  why: "ἐπέταξα ἐπισκέψασθαι: the king had the records looked into (2:21), \"to inspect\", not \"to visit\"."
+- word: "1esd.2.28#9"
+  english: "from building"
+  why: "ἀποκωλῦσαι ... τοῦ οἰκοδομῆσαι: the genitive infinitive after a verb of hindering says what they are held off from; the rule's purpose \"to build\" read as the reverse."
+- verse: "1esd.2.29"
+  why: "τὰ τῆς κακίας is the subject of προβῇ (a neuter plural, plural English), \"lest the [things] of the wickedness advance\", not a second subject after \"he/she/it advance\"; εἰς τὸ βασιλεῖς ἐνοχλῆσαι: βασιλεῖς is the object of a transitive infinitive with no other accusative, \"into pestering kings\", not \"kings' pestering\", which made the kings the pesterers (rule fault: an accusative noun before an articular infinitive taken as its subject)."
+  literal:
+    - ["and", 1]
+    - ["lest", [2, lest]]
+    - ["the [things] of the wickedness", 6, 7, 8]
+    - ["advance", [3, advance, "προβαίνω"]]
+    - ["upon", 4]
+    - ["more", [5, more]]
+    - ["into", 9]
+    - ["pestering", [10, infinitive], [12, pester, "ἐνοχλέω"]]
+    - ["kings.", 11]
+- verse: "1esd.2.16"
+  why: "τοῦ Περσῶν βασιλέως: the article's noun is βασιλέως past the genitive, \"the king of Persai\" (rule fault: article + declined genitive + noun after a name in apposition, and the check's article-disagrees). The subject, Belemos ... οἱ τούτοις συντασσόμενοι, moves whole before κατέγραψεν, with οἱ τούτοις συντασσόμενοι \"the [ones] being ranged with these\"; ἐν τοῖς ἐπὶ Ἀρταξέρξου ... χρόνοις: the article's noun is χρόνοις, \"in the times upon Artaxerxes\", not \"in the [ones] ... to times\"."
+  literal:
+    - ["But", 2]
+    - ["in", 1]
+    - ["the", 3]
+    - ["times", 9]
+    - ["upon", 4]
+    - ["Artaxerxes", [5, name, "Ἀρταξέρξης"]]
+    - ["the king", 6, 8]
+    - ["of Persai,", [7, name, "Πέρσης"]]
+    - ["Belemos", [20, name, "Βήλεμος"]]
+    - ["and", 21]
+    - ["Mithradates", [22, name, "Μιθραδάτης"]]
+    - ["and", 23]
+    - ["Tabellios", [24, name, "Ταβέλλιος"]]
+    - ["and", 25]
+    - ["Rhathymos", [26, name, "Ῥάθυμος"]]
+    - ["and", 27]
+    - ["Beeltethmos", [28, name, "Βεέλτεθμος"]]
+    - ["and", 29]
+    - ["Samellios", [30, name, "Σαμέλλιος"]]
+    - ["the scribe", 31, 32]
+    - ["and", 33]
+    - ["the remaining", 34, 35]
+    - ["the [ones] being ranged", 36, [38, range, "συντάσσω"]]
+    - ["with these,", 37]
+    - ["but", 40]
+    - ["dwelling", [39, dwell, "οἰκέω"]]
+    - ["in", 41]
+    - ["Samareia", 42]
+    - ["and", 43]
+    - ["the another", 44, 45]
+    - ["places,", 46]
+    - ["wrote down", [10, write-down, "καταγράφω"]]
+    - ["of them", 11]
+    - ["against", [12, against]]
+    - ["the [ones] residing", 13, 14]
+    - ["in", 15]
+    - ["Ioudaia", [16, unrendered], 17]
+    - ["and", 18]
+    - ["Ierousalem", [19, name, "Ἰερουσαλήμ"]]
+    - ["the", 47]
+    - ["epistle", 49]
+    - ["written below,", [48, write-below, "ὑπογράφω"]]
+    - ["To king", 50]
+    - ["Artaxerxes", [51, name, "Ἀρταξέρξης"]]
+- verse: "1esd.2.30"
+  why: "The genitive absolute ἀναγνωσθέντων τῶν παρὰ τοῦ βασιλέως Ἀρταξέρξου γραφέντων: its subject is the article's phrase, \"the [things] having been written from the king Artaxerxes having been read\"; the rules gave two participles with \"of\" and no subject. οἱ τούτοις συντασσόμενοι \"the [ones] being ranged with these\", as 2:16."
+  literal:
+    - ["At that time", 1]
+    - ["the [things]", 3]
+    - ["having been written", [8, write, "γράφω"]]
+    - ["from", [4, from]]
+    - ["the king", 5, 6]
+    - ["Artaxerxes", [7, name, "Ἀρταξέρξης"]]
+    - ["having been read,", [2, read, "ἀναγινώσκω"]]
+    - ["Rhathymos", [9, unrendered], [10, name, "Ῥάθυμος"]]
+    - ["and", 11]
+    - ["Samellios", [12, name, "Σαμέλλιος"]]
+    - ["the scribe", 13, 14]
+    - ["and", 15]
+    - ["the [ones] being ranged", 16, [18, range, "συντάσσω"]]
+    - ["with these,", 17]
+    - ["having broken camp", [19, break-camp, "ἀναζεύγνυμι"]]
+    - ["according to", 20]
+    - ["haste", 21]
+    - ["into", 22]
+    - ["Ierousalem", [23, name, "Ἰερουσαλήμ"]]
+    - ["with", 24]
+    - ["horse", 25]
+    - ["and", 26]
+    - ["crowd", 27]
+    - ["of array,", [28, array, "παράταξις"]]
+- verse: "1esd.2.31"
+  why: "τοῦ Περσῶν βασιλέως: \"the king of Persai\", as 2:16. τοῦ ἱεροῦ τοῦ ἐν Ἰερουσαλήμ: the attributive phrase stays with the sacred [place] (as 2:7), and the construction is what stood idle."
+  literal:
+    - ["they began", [1, begin]]
+    - ["to keep back", 2]
+    - ["the [ones] building;", 3, [4, build, "οἰκοδομέω"]]
+    - ["and", 5]
+    - ["the construction", 7, 8]
+    - ["of the sacred [place]", 9, 10]
+    - ["in", [11, attributive], 12]
+    - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
+    - ["was standing idle", [6, stand-idle, "ἀργέω"]]
+    - ["up to", 14]
+    - ["the second", 15, 16]
+    - ["year", [17, year, "ἔτος"]]
+    - ["of the kingdom", 18, 19]
+    - ["of Dareios", [20, name, "Δαρεῖος"]]
+    - ["the king", 21, 23]
+    - ["of Persai.", [22, name, "Πέρσης"]]
+- verse: "1esd.6.7"
+  why: "ἧς ἔγραψεν Δαρείῳ καὶ ἀπέστειλαν Σισίννης ... καὶ οἱ συνέταιροι οἱ ἐν Συρίᾳ καὶ Φοινίκῃ ἡγεμόνες: the subject after the second verb, with an attributive phrase and its noun after it (οἱ ἐν Συρίᾳ καὶ Φοινίκῃ ἡγεμόνες), was split, \"in Syria sent and Phoinike chiefs\"; written by the rules with the subject moved whole before both verbs of the relative clause and the phrase's noun after its article."
+  literal:
+    - ["Copy", [1, copy, "ἀντίγραφον"]]
+    - ["of epistle", 2]
+    - ["which", 3]
+    - ["Sisinnes", [8, name, "Σισίννης"]]
+    - ["the governor", 9, [10, governor, "ἔπαρχος"]]
+    - ["of Syria", 11]
+    - ["and", 12]
+    - ["of Phoinike", 13]
+    - ["and", 14]
+    - ["Sathrabourzanes", [15, name, "Σαθραβουρζάνης"]]
+    - ["and", 16]
+    - ["the companions", 17, [18, companion, "συνέταιρος"]]
+    - ["the chiefs", [19, attributive], [24, chief, "ἡγεμών"]]
+    - ["in", 20]
+    - ["Syria", [21, name, "Συρία"]]
+    - ["and", 22]
+    - ["Phoinike", [23, name, "Φοινίκη"]]
+    - ["wrote", 4]
+    - ["to Dareios", [5, name, "Δαρεῖος"]]
+    - ["and", 6]
+    - ["sent,", 7]
+    - ["To king", 25]
+    - ["Dareios", [26, name, "Δαρεῖος"]]
+    - ["to rejoice.", 27]
+# 1 Esdras 7
+- word: "1esd.7.1#14"
+  english: "the [things]"
+  why: "τοῖς ὑπὸ τοῦ βασιλέως Δαρείου προσταγεῖσιν: the article goes with the neuter participle, the [things] ordered, not persons."
+- word: "1esd.7.1#19"
+  helper: ""
+  why: "προσταγεῖσιν is the participle of τοῖς ... προσταγεῖσιν, which already takes the dative's \"to\"; no second helper."
+- word: "1esd.7.2#5"
+  english: "more diligently"
+  why: "ἐπιμελέστερον is the comparative neuter of ἐπιμελής as adverb (ADV-C), \"more diligently\", its gloss; an adverb's comparative is not inflected by rule."
+- verse: "1esd.7.3"
+  why: "προφητευόντων Ἁγγαίου καὶ Ζαχαρίου τῶν προφητῶν: a genitive absolute whose subject is two names joined by καί with an apposition; the rule moves only a single subject (\"of prophesying of Hangaios and of Zacharias\"). Written by the genitive absolute rule: subject first, no \"of\"."
+  literal:
+    - ["And", 1]
+    - ["the sacred", 4, 5]
+    - ["works", 6]
+    - ["were coming to be", 3]
+    - ["prosperous,", [2, prosperous, "εὔοδος"]]
+    - ["Hangaios", [8, name, "Ἁγγαῖος"]]
+    - ["and", 9]
+    - ["Zacharias", 10]
+    - ["the prophets", 11, 12]
+    - ["prophesying.", [7, prophesy, "προφητεύω"]]
+- verse: "1esd.7.6"
+  why: "The subject, members joined by καί with an attributive prepositional phrase and an articular participle after the last (οἱ λοιποὶ οἱ ἐκ τῆς αἰχμαλωσίας οἱ προστεθέντες), was split around the verb, \"the remaining did out of the captivity\"; written with the whole subject before the verb, and τοῖς ἐν ... βίβλῳ \"the [things]\" (neuter, what is written)."
+  literal:
+    - ["And", 1]
+    - ["the sons", 3, 4]
+    - ["of Israel", 5]
+    - ["and", 6]
+    - ["the priests", 7, 8]
+    - ["and", 9]
+    - ["the Leuitai", 10, [11, name, "Λευίτης"]]
+    - ["and", 12]
+    - ["the remaining", 13, 14]
+    - ["out of", [15, attributive], 16]
+    - ["the captivity", 17, [18, captivity, "αἰχμαλωσία"]]
+    - ["the [ones] having been added", 19, [20, add, "προστίθημι"]]
+    - ["did", [2, do]]
+    - ["in accordance", [21, in-accordance, "ἀκολούθως"]]
+    - ["with the [things] in", 22, 23]
+    - ["the book", 24, 26]
+    - ["of Moyses.", 25]
+- verse: "1esd.7.10"
+  why: "οἱ υἱοὶ Ἰσραὴλ τῶν ἐκ τῆς αἰχμαλωσίας: the subject's genitive article with its prepositional phrase was split from the phrase by the verb, \"of the [ones] brought out of the captivity\", which made the sons bring something out of the captivity; written with the whole subject before the verb."
+  literal:
+    - ["And", 1]
+    - ["the sons", 3, 4]
+    - ["of Israel", 5]
+    - ["of the [ones]", 6]
+    - ["out of", 7]
+    - ["the captivity", 8, [9, captivity, "αἰχμαλωσία"]]
+    - ["brought", [2, bring, "ἄγω"]]
+    - ["the pascha", 10, 11]
+    - ["in", 12]
+    - ["the fourteenth", 13, 14]
+    - ["of the first", 15, 16]
+    - ["month,", [17, month, "μήν"]]
+    - ["when", 18]
+    - ["the priests", 20, 21]
+    - ["and", 22]
+    - ["the Leuitai", 23, [24, name, "Λευίτης"]]
+    - ["were purified", [19, purify, "ἁγνίζω"]]
+    - ["together", 25]
+- verse: "1esd.7.13"
+  why: "οἱ υἱοὶ Ἰσραὴλ οἱ ἐκ τῆς αἰχμαλωσίας: the subject's attributive prepositional phrase was left after the verb, \"ate the [ones] out of the captivity\", making them what was eaten; written with the whole subject before the verb."
+  literal:
+    - ["And", 1]
+    - ["the sons", 3, 4]
+    - ["of Israel", 5]
+    - ["the [ones] out of", 6, 7]
+    - ["the captivity", 8, [9, captivity, "αἰχμαλωσία"]]
+    - ["ate,", [2, eat, "ἐσθίω"]]
+    - ["all", 10]
+    - ["the [ones] having been detached", 11, [12, detach, "χωρίζω"]]
+    - ["from", 13]
+    - ["the abominations", 14, 15]
+    - ["of the nations", 16, 17]
+    - ["of the earth,", 18, 19]
+    - ["seeking", 20]
+    - ["the lord.", 21, 22]
+# 1 Esdras 5
+- word: "1esd.5.1#4"
+  subject: ""
+  why: "ἐξελέγησαν ἀναβῆναι ἀρχηγοί: the leaders are the subject, after the infinitive; \"they were chosen ... leaders\" doubled the subject."
+- verse: "1esd.5.2"
+  why: "ἕως τοῦ ἀποκαταστῆσαι αὐτούς: the horsemen restore the returning, so αὐτούς is the infinitive's object, \"until restoring them\", not its subject \"their restoring\" (inf-subject-by-rule); μετὰ μουσικῶν, τυμπάνων καὶ αὐλῶν: a list under μετά, so no \"of\" on the drums, and αὐλῶν is αὐλός \"pipes\", not αὐλών \"vale\"; χιλίους before its noun as the numeral rule writes it."
+  literal:
+    - ["And", 1]
+    - ["Dareios", [2, name, "Δαρεῖος"]]
+    - ["sent along", [3, send-along, "συναποστέλλω"]]
+    - ["with", 4]
+    - ["them", 5]
+    - ["thousand", [7, thousand, "χίλιοι"]]
+    - ["horsemen", 6]
+    - ["until", 8]
+    - ["restoring", [9, infinitive], [10, restore, "ἀποκαθίστημι"]]
+    - ["them", 11]
+    - ["into", 12]
+    - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
+    - ["with", 14]
+    - ["peace", 15]
+    - ["and", 16]
+    - ["with", 17]
+    - ["musicians,", 18]
+    - ["drums", [19, drum, "τύμπανον"]]
+    - ["and", 20]
+    - ["pipes.", [21, pipe, "αὐλός"]]
+- word: "1esd.5.3#8"
+  sense: make
+  why: "ἐποίησεν αὐτοῖς συναναβῆναι: made them go up together, causing, not a deed done."
+- word: "1esd.5.3#4"
+  after: "[were]"
+  why: "πάντες οἱ ἀδελφοὶ αὐτῶν παίζοντες: a verbless clause; \"And all their brothers playing\" does not read."
+- word: "1esd.5.6#1"
+  english: "who"
+  why: "ὃς ἐλάλησεν ... λόγους σοφούς: the relative takes up a man of the list before (Zorobabel or Ioakeim), a person; \"which\" reads as the tribe."
+- word: "1esd.5.7#23"
+  subject: "he/she/it"
+  why: "καὶ ἐπέστρεψεν: the one returning is ἕκαστος of 5:8, not Nabouchodonosor of the relative clause; with no pronoun the king turned back."
+- word: "1esd.5.8#15"
+  helper: ""
+  why: "μετὰ Ζοροβαβὲλ καὶ Ἰησοῦ, Νεεμίου, ...: a list of names under μετά; \"of Iesous, of Neemias\" reads as their people, not the men with whom they came."
+- word: "1esd.5.8#16"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#17"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#18"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#19"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#20"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#21"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#22"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#23"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#24"
+  helper: ""
+  why: "In the list under μετά, as 5.8#15."
+- word: "1esd.5.8#26"
+  helper: ""
+  why: "τῶν προηγουμένων αὐτῶν: in apposition to the list under μετά, \"the [ones] going on ahead of them\", not their genitive."
+- word: "1esd.5.13#7"
+  lemma: "Ἀργαί"
+  tag: "N-PRI"
+  why: "υἱοὶ Ἀργαί: a name in the list of houses, not the adjective ἀργός \"unwrought\"."
+- word: "1esd.5.18#8"
+  lemma: "Ἔνατος"
+  tag: "N-GSM"
+  why: "οἱ ἐξ Ἐνάτου: a place in the list (οἱ ἐκ Νετέβας, οἱ ἐκ Βαιτασμῶν), not the ordinal \"ninth\"."
+- verse: "1esd.5.39"
+  why: "τούτων ζητηθείσης τῆς γενικῆς γραφῆς ... καὶ μὴ εὑρεθείσης: a genitive absolute, the writing of these having been sought and not found; the rules gave \"of these of having been sought of the genealogical writing\". ἐχωρίσθησαν τοῦ ἱερατεύειν: separated from serving as priest; \"were detached to serve as priest\" said the reverse."
+  literal:
+    - ["and", 1]
+    - ["he/she/it was called", 2]
+    - ["upon", 3]
+    - ["his/its", 6]
+    - ["name.", [4, absorbed], 5]
+    - ["And", 7]
+    - ["the genealogical", 10, [11, genealogical, "γενικός"]]
+    - ["writing", 12]
+    - ["of these", 8]
+    - ["having been sought", [9, seek, "ζητέω"]]
+    - ["in", 13]
+    - ["the enrollment", 14, [15, enrollment, "καταλοχισμός"]]
+    - ["and", 16]
+    - ["not", 17]
+    - ["having been found,", [18, find, "εὑρίσκω"]]
+    - ["they were detached", [19, detach, "χωρίζω"]]
+    - ["from serving as priest.", [20, infinitive], 21]
+- verse: "1esd.5.40"
+  why: "ἕως ἀναστῇ ἱερεὺς ἐνδεδυμένος τὴν δήλωσιν καὶ τὴν ἀλήθειαν: both objects are the participle's; the subject move left \"and the truth\" after the verb, as if a second one standing up."
+  literal:
+    - ["And", 1]
+    - ["Naimias", [4, name, "Ναιμίας"]]
+    - ["and", 5]
+    - ["Hattharias", [6, name, "Ἁτθαρίας"]]
+    - ["said", 2]
+    - ["to them", 3]
+    - ["not", 7]
+    - ["to partake", 8]
+    - ["of the holy", 9, 10]
+    - ["until", 11]
+    - ["priest", 13]
+    - ["having clothed", 14]
+    - ["the disclosure", 15, [16, disclosure, "δήλωσις"]]
+    - ["and", 17]
+    - ["the truth", 18, 19]
+    - ["stand up.", 12]
+- verse: "1esd.5.43"
+  why: "ἡμίονοι διακόσιοι τεσσεράκοντα πέντε: the compound numeral moves whole, \"two hundred forty five mules\", as the other three in the verse; the rules moved only διακόσιοι, \"two hundred mules forty five\"."
+  literal:
+    - ["Four hundred", [2, four-hundred, "τετρακόσιοι"]]
+    - ["thirty", 3]
+    - ["five", 4]
+    - ["camels,", [1, camel, "κάμηλος"]]
+    - ["and", 5]
+    - ["seven thousand", [7, seven-thousand, "ἑπτακισχίλιοι"]]
+    - ["thirty", 8]
+    - ["six", 9]
+    - ["horses,", [6, horse, "ἵππος"]]
+    - ["two hundred", [11, two-hundred, "διακόσιοι"]]
+    - ["forty", 12]
+    - ["five", 13]
+    - ["mules,", [10, mule, "ἡμίονος"]]
+    - ["five thousand", [15, five-thousand, "πεντακισχίλιοι"]]
+    - ["five hundred", 16]
+    - ["twenty", 17]
+    - ["five", 18]
+    - ["beasts of burden.", [14, beast-of-burden, "ὑποζύγιον"]]
+- word: "1esd.5.44#14"
+  after: "[place]"
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7."
+- word: "1esd.5.47#11"
+  helper: ""
+  why: "ὄντων τῶν υἱῶν Ἰσραὴλ ἑκάστου: ἑκάστου is in the genitive absolute with the sons, \"each\", not their genitive \"of each\"."
+- verse: "1esd.5.48"
+  why: "καὶ καταστὰς Ἰησοῦς ...: the participle goes with Iesous, who stands first in the Greek; the subject move put it after Zorobabel. οἱ τούτου ἀδελφοί: article + genitive demonstrative + noun, \"the brothers of this [one]\", as the rule writes τῆς τούτου ψυχῆς; the rules gave \"the of this brothers\"."
+  literal:
+    - ["And", 1]
+    - ["having taken stand", [2, take-stand, "καθίστημι"]]
+    - ["Iesous", 3]
+    - ["the [one] of Iosedek", 4, [5, unrendered], [6, name, "Ἰωσεδέκ"]]
+    - ["and", 7]
+    - ["his", 10]
+    - ["brothers", [8, absorbed], 9]
+    - ["the priests", 11, 12]
+    - ["and", 13]
+    - ["Zorobabel", 14]
+    - ["the [one] of Salathiel", 15, [16, unrendered], 17]
+    - ["and", 18]
+    - ["the brothers", 19, 21]
+    - ["of this [one]", 20]
+    - ["prepared", 22]
+    - ["the altar", 23, 24]
+    - ["of God", [25, unrendered], 26]
+    - ["of Israel,", 27]
+- verse: "1esd.5.49"
+  why: "τοῖς ἐν τῇ Μωσέως βίβλῳ τοῦ ἀνθρώπου τοῦ θεοῦ διηγορευμένοις: article + prepositional phrase + its participle, \"the [things] prescribed in the book of Moyses\", with ὁ ἄνθρωπος τοῦ θεοῦ in apposition to Moyses; the rules gave \"the [ones] in ... to prescribed\"."
+  literal:
+    - ["to offer", 1]
+    - ["upon", 2]
+    - ["him/it", 3]
+    - ["whole burnings", [4, whole-burning, "ὁλοκαύτωσις"]]
+    - ["in accordance", [5, in-accordance, "ἀκολούθως"]]
+    - ["with the [things]", 6]
+    - ["prescribed", [15, prescribe, "διαγορεύω"]]
+    - ["in", 7]
+    - ["the book", 8, 10]
+    - ["of Moyses", 9]
+    - ["the human", 11, 12]
+    - ["of God.", [13, unrendered], 14]
+- word: "1esd.5.54#11"
+  after: "[things]"
+  why: "ποτὰ καὶ βρωτά: the neuter adjective as a noun; \"and eatable\" does not read."
+- verse: "1esd.5.55"
+  why: "εἰς τὸ παράγειν αὐτοὺς ... ξύλα κέδρινα: the Sidonioi and Tyrioi bring the timbers along, so αὐτούς is the subject (\"their bringing along\"), ξύλα the object, and παράγω is \"bring along\", not \"lead past\"; διαφέρειν σχεδίας, carrying rafts across, not \"differ\"; τοῦ Περσῶν βασιλέως, article + genitive + noun, \"the king of Persai\" (article-disagrees error)."
+  literal:
+    - ["and", 1]
+    - ["joy", 2]
+    - ["to the Sidonioi", 3, [4, name, "Σιδώνιος"]]
+    - ["and", 5]
+    - ["to Tyrioi", 6]
+    - ["for", [7, for]]
+    - ["their", 10]
+    - ["bringing along", [8, infinitive], [9, bring-along, "παράγω"]]
+    - ["out of", 11]
+    - ["Libanos", [12, unrendered], [13, name, "Λίβανος"]]
+    - ["cedar", [15, cedar, "κέδρινος"]]
+    - ["trees,", 14]
+    - ["to carry about", [16, carry-about, "διαφέρω"]]
+    - ["rafts", [17, raft, "σχεδία"]]
+    - ["into", 18]
+    - ["the harbor", 19, 21]
+    - ["of Ioppe,", 20]
+    - ["and", 22]
+    - ["the ordinance", 23, [24, ordinance, "πρόσταγμα"]]
+    - ["having been written", [25, attributive], [26, write, "γράφω"]]
+    - ["to them", 27]
+    - ["from", [28, from]]
+    - ["Kyros", [29, name, "Κῦρος"]]
+    - ["the king", 30, 32]
+    - ["of Persai.", [31, name, "Πέρσης"]]
+- word: "1esd.5.56#8"
+  after: "[place]"
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7."
+- word: "1esd.5.56#22"
+  lemma: "ὁ"
+  tag: "T-NSM"
+  why: "Ἰησοῦς ὃ τοῦ Ἰωσεδέκ: Swete prints ὃ, a misprint for the article ὁ, as Ἰησοῦς ὁ τοῦ Ἰωσεδέκ in 5:48; \"Iesous which of Iosedek\" does not read."
+- word: "1esd.5.61#14"
+  after: "[are]"
+  why: "ὅτι ἡ χρηστότης αὐτοῦ καὶ ἡ δόξα εἰς τοὺς αἰῶνας: a verbless clause; \"because his kindliness and the glory into the ages\" does not read."
+- verse: "1esd.5.63"
+  why: "τὸν πρὸ τοῦ οἶκον: πρὸ τοῦ \"before\", the earlier house, with τοῦ the article of the elided phrase (as πρὸ τοῦ σέ, exod.17.6); the rules read τοῦ with οἶκον (article-disagrees error) and gave \"the [one] before the house\"."
+  literal:
+    - ["And", 1]
+    - ["they came", [2, come, "ἔρχομαι"]]
+    - ["out of", 3]
+    - ["the priests", 4, 5]
+    - ["of the Leuitai", 6, [7, name, "Λευίτης"]]
+    - ["and", 8]
+    - ["the [ones] sitting in front", 9, [10, sit-in-front, "προκάθημαι"]]
+    - ["according to", 11]
+    - ["their", 14]
+    - ["families", [12, absorbed], 13]
+    - ["the elders", 15, [16, elder]]
+    - ["having seen", 17]
+    - ["the house", 18, 21]
+    - ["before", 19, [20, unrendered]]
+- word: "1esd.5.64#15"
+  tag: "N-DSF"
+  helper: "with"
+  why: "χαρὰ μεγάλῃ τῇ φωνῇ: Swete prints χαρὰ without the iota subscript; it agrees with the dative μεγάλῃ, \"with great joy\" (the dative of manner, as μετὰ κραυγῆς before it), not a nominative \"joy\"."
+- word: "1esd.5.66#5"
+  helper: "of"
+  why: "οἱ ἐχθροὶ τῆς φυλῆς Ἰούδα: the genitive is the enemies', not the object of ἀκούσαντες; \"having heard the tribe\" was false."
+- word: "1esd.5.66#12"
+  after: "[was]"
+  why: "ἐπιγνῶναι τίς ἡ φωνὴ τῶν σαλπίγγων: a verbless indirect question; \"to recognize what the voice of the trumpets\" does not read."
+- word: "1esd.5.68#6"
+  tag: "N-DSM"
+  why: "προσελθόντες τῷ Ζοροβαβὲλ καὶ Ἰησοῦ καὶ τοῖς ἡγουμένοις: Ἰησοῦ is dative between two datives, \"to Iesous\", not \"of Iesous\"."
+- verse: "1esd.5.69"
+  why: "ὁμοίως γὰρ ὑμῖν ἀκούομεν τοῦ κυρίου ὑμῶν: ὑμῖν goes with ὁμοίως, \"similarly to you\", like you; after the verb it read as the hearer's object, \"we hear to you\"."
+  literal:
+    - ["for", 2]
+    - ["similarly", 1]
+    - ["to you", 3]
+    - ["we hear", 4]
+    - ["your", 7]
+    - ["lord,", [5, absorbed], 6]
+    - ["and", 8]
+    - ["we will offer sacrifice", [10, offer-sacrifice, "ἐπιθύω"]]
+    - ["to him", 9]
+    - ["from", 11]
+    - ["days", 12]
+    - ["of Asbakaphath", [13, name, "Ἀσβακαφάθ"]]
+    - ["king", 14]
+    - ["of Assyrioi,", [15, name, "Ἀσσύριος"]]
+    - ["who", 16]
+    - ["deported", [17, deport, "μετάγω"]]
+    - ["us", 18]
+    - ["here.", [19, here, "ἐνταῦθα"]]
+- word: "1esd.5.72#13"
+  subject: ""
+  why: "τὰ ἔθνη ... ἐπικοιμώμενα ... καὶ πολιορκοῦντες εἶργον: the nations are the subject; \"they were barring\" doubled it."
+- verse: "1esd.5.73"
+  why: "ἀπεκώλυσαν τοῦ ἀποτελεσθῆναι τὴν οἰκοδομήν: held the building off from being completed, the genitive of hindering; \"held off of the construction's being consummated\" does not read. ἕως τῆς Δαρείου βασιλείας: article + genitive + noun, \"until the kingdom of Dareios\", not \"until of Dareios of kingdom\"."
+  literal:
+    - ["and", 1]
+    - ["counsels", 2]
+    - ["and", 3]
+    - ["demagoguing", [4, demagogue, "δημαγωγέω"]]
+    - ["and", 5]
+    - ["leagues", [6, league, "σύστασις"]]
+    - ["making", 7]
+    - ["they held off", [8, hold-off, "ἀποκωλύω"]]
+    - ["the construction", 11, 12]
+    - ["from being consummated", [9, infinitive], [10, consummate, "ἀποτελέω"]]
+    - ["all", 13]
+    - ["the time", 14, 15]
+    - ["of the life", 16, 17]
+    - ["of the king", 18, 19]
+    - ["Kyros;", [20, name, "Κῦρος"]]
+    - ["and", 21]
+    - ["they were barred", [22, bar, "εἴργω"]]
+    - ["from the construction", 23, 24]
+    - ["two", 26]
+    - ["years", 25]
+    - ["until", 27]
+    - ["the kingdom", 28, 30]
+    - ["of Dareios.", [29, name, "Δαρεῖος"]]
+- word: "1esd.5.44#21"
+  sense: raise
+  why: "ἐγεῖραι τὸν οἶκον: to raise the house, building it up again; \"wake\" is said of sleepers."
+- word: "1esd.2.5#3"
+  subject: ""
+  why: "εἴ τίς ἐστιν: τις is the subject, \"if one is\"; no second pronoun."
+- word: "1esd.2.7#14"
+  helper: ""
+  why: "τοῖς ἄλλοις τοῖς κατ’ εὐχὰς προστεθειμένοις: the participle is attributive to τοῖς ἄλλοις, already governed by σύν, \"the others added\"; its own \"to\" read as a second dative."
+# 1 Esdras 3
+- word: "1esd.3.3#21"
+  subject: "he/she/it"
+  why: "ἔξυπνος ἐγένετο: the one who slept came to be awake, a person; the impersonal \"it came to be\" made ἔξυπνος no one's. ἔξυπνος has one form for both genders, so the open pronoun."
+- word: "1esd.3.5#9"
+  lemma: "ὅς"
+  tag: "R-GSM"
+  english: "of whom"
+  why: "οὗ ἂν φανῇ τὸ ῥῆμα αὐτοῦ σοφώτερον: the relative, whose utterance appears wiser (αὐτῷ after it takes it up), not the adverb \"where\"."
+- word: "1esd.3.9#23"
+  sense: that
+  why: "κρίνῃ ... ὅτι: what the judges decide, a content clause, \"that\", not a reason."
+- word: "1esd.3.9#24"
+  lemma: "ὅς"
+  tag: "R-GSM"
+  english: "of whom"
+  why: "ὅτι οὗ ὁ λόγος αὐτοῦ σοφώτερος: the relative of the one judged (ὃν before it), whose word is wiser, masculine."
+- word: "1esd.3.9#26"
+  after: "[is]"
+  why: "οὗ ὁ λόγος αὐτοῦ σοφώτερος: a verbless clause; \"his word wiser\" does not read."
+- word: "1esd.3.21#16"
+  sense: make
+  why: "πάντα ... ποιεῖ λαλεῖν: causative ποιέω with an infinitive, wine makes one speak all things; not a deed done."
+- word: "1esd.3.22#7"
+  english: "friends"
+  why: "φιλιάζειν φίλοις: φίλοις is plural and a noun, the friends befriended; the adjective reading gave \"to friend\"."
+- word: "1esd.3.22#9"
+  helper: ""
+  why: "φίλοις καὶ ἀδελφοῖς: the objects of φιλιάζειν, as φίλοις, \"befriend friends and brothers\"."
+- word: "1esd.3.22#15"
+  tag: "N-APF"
+  why: "σπῶνται μαχαίρας: the knives drawn, accusative plural, not the genitive singular \"of knife\"."
+# 1 Esdras 8
+- word: "1esd.8.4#7"
+  helper: ""
+  why: "εὑρόντος χάριν, a genitive absolute with its subject unstated (he having found grace): no \"of\"."
+- word: "1esd.8.4#14"
+  sense: plea
+  why: "ἐπὶ πάντα τὰ ἀξιώματα αὐτοῦ: what Esras asked of the king, his requests."
+- word: "1esd.8.6#14"
+  helper: ""
+  why: "ἐξελθόντος γὰρ ἐκ Βαβυλῶνος, a genitive absolute with its subject unstated: no \"of\"."
+- word: "1esd.8.13#2"
+  sense: inspect
+  why: "ἐπισκέψωνται κατὰ τὴν Ἰουδαίαν: the king sends them to look into the land's keeping of the law, to inspect."
+- word: "1esd.8.14#22"
+  subject: ""
+  why: "ὃ ἐὰν εὑρεθῇ: the relative ὃ is the subject; no pronoun."
+- word: "1esd.8.19#6"
+  subject: ""
+  why: "ὅσα ἂν ὑποπίπτῃ: the relative ὅσα is the subject; no pronoun."
+- word: "1esd.8.27#5"
+  subject: ""
+  why: "πάντες ὅσοι ἐὰν παραβαίνωσι: the relative ὅσοι is the subject; no pronoun."
+- word: "1esd.8.28#1"
+  after: "[is]"
+  why: "εὐλογητὸς μόνος ὁ κύριος, a verbless blessing: \"Blessed [is] alone the lord\"; μόνος between keeps the rule from supplying it."
+- word: "1esd.8.29#10"
+  tag: "N-GPM"
+  why: "πάντων τῶν φίλων καὶ μεγιστάνων αὐτοῦ: φίλων is the noun \"friends\", joined by καί to μεγιστάνων, not an adjective of it."
+- word: "1esd.8.56#2"
+  sense: weigh
+  why: "ἔστησα αὐτοῖς τὸ ἀργύριον καὶ τὸ χρυσίον: silver and gold weighed out to the priests (στήσας τάλαντα, 8:57; ἡ ὁλκή, 8:64-65)."
+- word: "1esd.8.57#4"
+  sense: weigh
+  why: "στήσας τάλαντα ἀργυρίου: having weighed talents of silver."
+- word: "1esd.8.58#8"
+  sense: excellent
+  why: "ἀπὸ χαλκοῦ χρηστοῦ: bronze of good quality, not a kindly person."
+- word: "1esd.8.59#21"
+  before: "[are]"
+  why: "τὰ σκεύη ... καὶ τὸ χρυσίον εὐχὴ τῷ κυρίῳ, a verbless clause after a comma: \"the holy articles and the silver and the gold [are] vow to the lord\"."
+- word: "1esd.8.62#7"
+  helper: "on"
+  why: "τῇ δωδεκάτῃ τοῦ πρώτου μηνός, a date: \"on the twelfth\"."
+- word: "1esd.8.62#34"
+  helper: ""
+  why: "ἀπὸ παντὸς ἐχθροῦ: \"from every enemy\"; ἐχθροῦ agrees with παντός."
+- word: "1esd.8.71#2"
+  sense: certain
+  why: "συνῴκισάν τινας τῶν θυγατέρων αὐτῶν: the plural τινας is \"certain\" of their daughters, not \"one\"."
+- word: "1esd.8.72#7"
+  sense: tear
+  why: "ἔρρηξα τὰ ἱμάτια: tore the garments in grief."
+- word: "1esd.8.72#14"
+  tag: "V-IAI-1S"
+  sense: pull-at
+  why: "κατέτεινον τοῦ τριχώματος: Esras goes on in the first person (ἔρρηξα, ἐκάθισα): \"I was pulling at the head of hair\"."
+- word: "1esd.8.74#24"
+  tag: "V-IAI-1S"
+  why: "ἔλεγον: Esras speaks in the first person (8:73 ἐκαθήμην, the prayer that follows): \"I was saying\"."
+- word: "1esd.8.78#39"
+  tag: "N-GSF"
+  helper: ""
+  why: "μέχρι τῆς σήμερον ἡμέρας: ἡμέρας is the genitive singular with τῆς, not the plural, and agrees with the article: \"the today day\", no \"of\"."
+- word: "1esd.8.27#16"
+  subject: ""
+  why: "πάντες ὅσοι ... κολασθήσονται: πάντες, stated before the relative clause, is the subject; no second pronoun."
+- verse: "1esd.8.9"
+  why: "οὗ ἐστιν ἀντίγραφον τὸ ὑποκείμενον: τὸ ὑποκείμενον is the subject and ἀντίγραφον the predicate; the rules read ἀντίγραφον as the subject of an existential \"[there] is\" and drop the article's phrase (rule fault: an articular participle subject after an anarthrous predicate noun of εἰμί)."
+  literal:
+    - ["Having fallen forward", [1, fall-forward, "προσπίπτω"]]
+    - ["from", [2, from]]
+    - ["Artaxerxes", [3, name, "Ἀρταξέρξης"]]
+    - ["king", 4]
+    - ["to", [5, to]]
+    - ["Esras", [6, name, "Ἔσρας"]]
+    - ["the priest", 7, 8]
+    - ["and", 9]
+    - ["reader", [10, reader, "ἀναγνώστης"]]
+    - ["of the law", 11, 12]
+    - ["of [the] lord,", 13]
+    - ["of which", 14]
+    - ["the [thing] lying under", 17, [18, lie-under, "ὑπόκειμαι"]]
+    - ["is", 15]
+    - ["copy", [16, copy, "ἀντίγραφον"]]
+- verse: "1esd.8.40"
+  why: "ἐκ τῶν Βαιήρ: \"the [ones] of Baier\", as ἐκ τῶν Μααθμωάβ (8:34); the rules make a place name after a plural article a plural people (\"the Baiers\"), which is no gloss of Βαιήρ (rule fault: a place's name after a plural article)."
+  literal:
+    - ["out of", 1]
+    - ["the [ones]", 2]
+    - ["of Baier,", [3, name, "Βαιήρ"]]
+    - ["Zachariai", [4, name, "Ζαχαριαί"]]
+    - ["Bemai,", [5, name, "Βημαί"]]
+    - ["and", 6]
+    - ["with", 7]
+    - ["him", 8]
+    - ["twenty", 10]
+    - ["eight", 11]
+    - ["men;", 9]
+- verse: "1esd.8.43"
+  why: "ἐπὶ τὸν λεγόμενον Ποταμόν: the place called River; the rules open speech at the capital after a participle of saying (\"the being said, River\"), which makes a place's name a quotation (rule fault: a capital name after an articular participle of saying is its object or name, not speech)."
+  literal:
+    - ["And", 1]
+    - ["having gathered", 2]
+    - ["them", 3]
+    - ["upon", 4]
+    - ["the", 5]
+    - ["River", 7]
+    - ["being said,", 6]
+    - ["and", 8]
+    - ["we pitched camp", [9, pitch-camp, "παρεμβάλλω"]]
+    - ["right there", [10, right-there, "αὐτόθι"]]
+    - ["three", 12]
+    - ["days,", 11]
+    - ["and", 13]
+    - ["I observed", [14, observe, "καταμανθάνω"]]
+    - ["them.", 15]
+- verse: "1esd.8.50"
+  why: "ὧν ἔδωκεν Δαυεὶδ καὶ οἱ ἡγούμενοι: Dauid and the leaders gave the bondmen; in Greek order \"which gave Dauid\" makes the bondmen the givers (subject-unsure: an indeclinable name joined by καί to an articular participle after the verb is its subject)."
+  literal:
+    - ["and", 1]
+    - ["out of", 2]
+    - ["the sacred bondmen", 3, [4, sacred-bondman, "ἱερόδουλος"]]
+    - ["which", 5]
+    - ["Dauid", 7]
+    - ["and", 8]
+    - ["the [ones] governing", 9, 10]
+    - ["gave", 6]
+    - ["into", 11]
+    - ["the labor", 12, 13]
+    - ["of the Leuitai", 14, [15, name, "Λευίτης"]]
+    - ["sacred bondmen,", [16, sacred-bondman, "ἱερόδουλος"]]
+    - ["two hundred", [17, two-hundred, "διακόσιοι"]]
+    - ["twenty;", 18]
+    - ["of all", 19]
+    - ["name list", [21, name-list, "ὀνοματογραφία"]]
+    - ["was signified.", [20, signify, "σημαίνω"]]
+- verse: "1esd.8.60"
+  why: "ἕως τοῦ παραδοῦναι αὐτὰ ὑμᾶς: the hearers hand the vessels over, ὑμᾶς the subject and αὐτά the object; the rules take the first pronoun as the gerund's subject (\"their handing you over\"), a wrong actor (rule fault: a first or second person pronoun after a third person one, both after a transitive articular infinitive, is the subject)."
+  literal:
+    - ["Keep awake", 1]
+    - ["and", 2]
+    - ["guard", [3, guard, "φυλάσσω"]]
+    - ["until", 4]
+    - ["your", 8]
+    - ["handing", [5, infinitive], 6]
+    - ["them", 7]
+    - ["over", {cont: 6}]
+    - ["to the tribe rulers", 9, [10, tribe-ruler, "φύλαρχος"]]
+    - ["of the priests", 11, 12]
+    - ["and", 13]
+    - ["the Leuitai", 14, [15, name, "Λευίτης"]]
+    - ["and", 16]
+    - ["to the [ones] governing", 17, 18]
+    - ["the families", 19, [20, family, "πατριά"]]
+    - ["of Israel", [21, unrendered], 22]
+    - ["in", 23]
+    - ["Ierousalem", [24, name, "Ἰερουσαλήμ"]]
+    - ["in", 25]
+    - ["the chambers", 26, [27, chamber, "παστοφόριον"]]
+    - ["of the house", 28, 29]
+    - ["of our", 32]
+    - ["lord.", [30, absorbed], 31]
+- verse: "1esd.8.63"
+  why: "γενομένης αὐτόθι ἡμέρας τρίτης, σταθὲν τὸ ἀργύριον ... παρεδόθη ... Μαρμωθὶ Οὐρείᾳ ἱερεῖ: a genitive absolute, then the weighed silver and gold handed over to the priest Marmothi; the rules make the indeclinable Οὐρεία the subject of παρεδόθη and Marmothi a genitive, a wrong actor (rule fault: indeclinable names before a dative noun take its case)."
+  literal:
+    - ["And", 1]
+    - ["third", 5]
+    - ["day", 4]
+    - ["having come to be", 2]
+    - ["right there,", [3, right-there, "αὐτόθι"]]
+    - ["the silver", 7, 8]
+    - ["and", 9]
+    - ["the gold", 10, 11]
+    - ["having been weighed", [6, weigh, "ἵστημι"]]
+    - ["was handed over", 12]
+    - ["in", 13]
+    - ["the house", 14, 15]
+    - ["of [the] lord", 16]
+    - ["to Marmothi", [17, name, "Μαρμωθί"]]
+    - ["Oureia", [18, name, "Οὐρεία"]]
+    - ["priest,", 19]
+- verse: "1esd.8.73"
+  why: "ἐμοῦ πενθοῦντος ἐπὶ τῇ ἀνομίᾳ, a genitive absolute (\"I mourning\"); the rules make ἐμοῦ a possessive of Ἰσραήλ before it (\"of my Israel\"), which is false (rule fault: a genitive pronoun right before an anarthrous genitive participle is a genitive absolute's subject even after a noun)."
+  literal:
+    - ["And", 1]
+    - ["they were gathered together", [2, gather-together, "ἐπισυνάγω"]]
+    - ["to", [3, to]]
+    - ["me", 4]
+    - ["as many as", 5]
+    - ["ever", 6]
+    - ["were being stirred up", [7, stir-up, "ἐπικινέω"]]
+    - ["at the utterance", 8, 9]
+    - ["of [the] lord", 10]
+    - ["of Israel,", [11, unrendered], 12]
+    - ["I", 13]
+    - ["mourning", [14, mourn, "πενθέω"]]
+    - ["upon", 15]
+    - ["the lawlessness,", 16, 17]
+    - ["and", 18]
+    - ["I was seated", [19, be-seated, "κάθημαι"]]
+    - ["deeply grieved", 20]
+    - ["until", 21]
+    - ["the afternoon", 22, [23, afternoon, "δειλινός"]]
+    - ["sacrifice.", 24]
+- word: "1esd.8.80#3"
+  tag: "V-AAN"
+  why: "τοῦ ἀνακαλύψαι, an articular aorist infinitive, not the optative of the same spelling."
+- word: "1esd.8.84#12"
+  helper: "with"
+  why: "γῆ μεμολυσμένη μολυσμῷ: stained with contamination, the dative of means."
+- word: "1esd.8.93#5"
+  helper: "of"
+  why: "Ἰεχονίας Ἰεήλου τῶν υἱῶν Ἰσραήλ: one of the sons of Israel, a partitive genitive."
