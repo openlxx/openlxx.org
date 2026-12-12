@@ -4424,6 +4424,31 @@ function subjectAfter(
           // (the verse's first verb: καὶ ἦν σφυροκόπος after ἔτεκεν may be Thobel's)
           T(u(x, "first-verb")));
   if (there) return [lsc(orig, i, uPlus(x, { subj: "", before: "[there]" })), i + 1];
+  // ἔστιν ὀλισθάνων, καὶ ἔστιν σιωπῶν: a present ἔστιν, not negated, opening
+  // its clause (the verse's first verb or after καί), then an anarthrous
+  // masculine singular present participle: existential, "[there] is [one]
+  // slipping", not a periphrastic "he is slipping" (#66, Sirach)
+  const y1 = at(i + 1);
+  if (
+    thereBase &&
+    !T(u(x, "neg")) &&
+    lemmaIn(x, "εἰμί") &&
+    number === "S" &&
+    mood(x) === "I" &&
+    tagField(tp(x), "tense") === "P" &&
+    (T(u(x, "first-verb")) || lemmaIn(at(i - 1), "καί")) &&
+    noPost(x) &&
+    inCl(y1) &&
+    isParticiple(y1) &&
+    caseOf(y1) === "N" &&
+    numOf(y1) === "S" &&
+    genOf(y1) === "M" &&
+    tagField(tp(y1), "tense") === "P" &&
+    u(y1, "before") === false
+  ) {
+    const xs = lsc(orig, i, uPlus(x, { subj: "", before: "[there]" }));
+    return [lsc(xs, i + 1, uPlus(y1 as Unit, { before: "[one]" })), i + 1];
+  }
   const impersonal = number === "S" ? field(unitSense(env, x), "subject") : false;
   const v: string | F =
     nominativeAfter && lemmaIn(x, "γίνομαι")

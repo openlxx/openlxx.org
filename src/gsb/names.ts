@@ -119,7 +119,9 @@ const THIRD_DECLENSION: Readonly<Record<string, string>> = {
   Λίβυς: "Λίβυες",
   Μακεδών: "Μακεδόνες",
   Τιτάν: "Τιτᾶνες",
+  Θρᾷξ: "Θρᾷκες",
   Φοῖνιξ: "Φοίνικες",
+  Φρύξ: "Φρύγες",
 };
 
 // The regular endings, matched on the lemma without accents.

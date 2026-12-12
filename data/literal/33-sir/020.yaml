@@ -52,7 +52,8 @@
 - verse: 5
   status: draft
   literal:
-    - ["[There] is", 1]
+    - ["[There]"]
+    - ["is", 1]
     - ["[one]"]
     - ["being silent", 2]
     - ["being found", [3, find, "εὑρίσκω"]]
@@ -68,14 +69,16 @@
 - verse: 6
   status: draft
   literal:
-    - ["[There] is", 1]
+    - ["[There]"]
+    - ["is", 1]
     - ["[one]"]
     - ["being silent,", 2]
     - ["for", 4]
     - ["he/she/it does not have", 3, 5]
     - ["response,", 6]
     - ["and", 7]
-    - ["[there] is", 8]
+    - ["[there]"]
+    - ["is", 8]
     - ["[one]"]
     - ["being silent,", 9]
     - ["knowing", 10]
@@ -157,7 +160,8 @@
 - verse: 12
   status: draft
   literal:
-    - ["[There] is", 1]
+    - ["[There]"]
+    - ["is", 1]
     - ["[one]"]
     - ["buying", [2, buy, "ἀγοράζω"]]
     - ["many", 3]
@@ -298,7 +302,8 @@
 - verse: 21
   status: draft
   literal:
-    - ["[There] is", 1]
+    - ["[There]"]
+    - ["is", 1]
     - ["[one]"]
     - ["being kept back", [2, keep-back, "κωλύω"]]
     - ["to sin", 3]
@@ -313,7 +318,8 @@
 - verse: 22
   status: draft
   literal:
-    - ["[There] is", 1]
+    - ["[There]"]
+    - ["is", 1]
     - ["[one]"]
     - ["destroying", [2, destroy, "ἀπόλλυμι"]]
     - ["his", 5]

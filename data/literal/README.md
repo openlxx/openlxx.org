@@ -1318,8 +1318,14 @@ verbless, and always in brackets.
   [there] came to be man", γίνομαι as the verse's first verb with a person
   noun after it, or the first verb of a later sentence that opens with a
   capital Καί (... ἐν Ἰσραήλ. Καὶ ἐγένετο ἀνὴρ Λευείτης "And [there] came to
-  be man Leuites", Judg 19:1, #224). Not with a pronoun subject after it
-  (οὐκ ἔστιν βασιλεὺς Ἰσραὴλ οὗτος). A negated singular εἰμί, then one
+  be man Leuites", Judg 19:1, #224). A present ἔστιν, not negated, opening
+  its clause (the verse's first verb or after καί), then an anarthrous
+  masculine singular present participle is existential too, the participle
+  "[one]": ἔστιν πονηρευόμενος "[There] is [one] doing evil", καὶ ἔστιν
+  σιωπῶν "and [there] is [one] being silent" (Sirach's sayings, #66); not
+  in a question. Not with a pronoun subject after it (οὐκ ἔστιν βασιλεὺς
+  Ἰσραὴλ οὗτος; καὶ ἔστιν σιωπῶν καὶ οὗτος φρόνιμος). A negated singular
+  εἰμί, then one
   prepositional phrase, then an anarthrous present participle or adjective
   that ends its stretch, or goes on with οὐδέ, ἤ or (an adjective) a
   comparison, is existential too, also past a καί-join (#224): καὶ οὐκ ἦν ἐν
@@ -1962,7 +1968,14 @@ test file's lines after "#224: article + adjective + possessive + noun"):
   Ῥαεμμαὲρ Ἁδράζαρ βασιλέα), nor a noun the phrase's own head agrees with,
   nor a genitive after a genitive phrase (τῶν ἀφ’ ἡλίου ἀνατολῶν), and the
   article of an attributive phrase after its noun stays as it was (τοῦ
-  θυσιαστηρίου τοῦ ἀπέναντι Κυρίου). `ppAttribute` in `literal-analyze.ts`.
+  θυσιαστηρίου τοῦ ἀπέναντι Κυρίου). The phrase's head may be an articular
+  infinitive (διὰ τὴν πρὸς τὸ ζῆν φιλοστοργίαν "because of the fond affection
+  toward living"), and two phrases may stand between (τὴν ἐκ τῶν παλαιῶν
+  χρόνων πρὸς τὸν ἄνδρα γνῶσιν "the knowledge out of the old times toward the
+  man"); a genitive after a genitive object with its own article that does
+  not agree with it is the article's noun (τῶν ἀπὸ τῆς θυσίας κρεῶν "of the
+  meats from the sacrifice", 2 Macc 6:20-21, #66). `ppAttribute` in
+  `literal-analyze.ts`.
 - *Article + adjective + a nominative adjective with no noun after it* is one
   phrase, the last adjective its head, and moves as the subject: καὶ εἶπεν ὁ
   ἕτερος ἅγιος "and the other holy said" (Dan 8:13), οἱ τρεῖς δυνατοί "the
