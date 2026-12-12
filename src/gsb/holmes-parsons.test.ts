@@ -114,6 +114,9 @@ describe("locate", () => {
     expect(sixtineRefs("3kgdms", "20:3")).toEqual(["21:3"]);
     expect(sixtineRefs("3kgdms", "3:1")?.[0]).toBe("2:35a");
     expect(sixtineRefs("1kgdms", "20:3")).toBeUndefined();
+    expect(sixtineRefs("lam", "4:17")).toEqual(["4:17", "4:18"]);
+    expect(sixtineRefs("lam", "4:18")).toEqual(["4:18", "4:19"]);
+    expect(sixtineRefs("lam", "4:19")).toBeUndefined();
     const three = new Map([
       ["20:3", ["καὶ", "εἶπεν", "Ἀχαάβ"]],
       ["21:3", ["καὶ", "εἶπεν", "Ναβουθαί"]],

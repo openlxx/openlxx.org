@@ -241,9 +241,12 @@ export const sameVerse = (ours: string, ref: string): boolean => {
  * Our verses for a Sixtine verse we number otherwise, by book (undefined:
  * the same number). 3 Kingdoms: Holmes–Parsons' 3:1 (the Sixtine's "Καὶ
  * ἐπληθύνθη ἡ φρόνησις") is our 2:35a–o, and its chapters 20 (Naboth) and
- * 21 (the Aramean war) are our 21 and 20.
+ * 21 (the Aramean war) are our 21 and 20. Lamentations: its 4:17 ends
+ * with our 4:18's first word, its 4:18 with our 4:19's first clauses.
  */
 export function sixtineRefs(book: string, ref: string): readonly string[] | undefined {
+  if (book === "lam" && (ref === "4:17" || ref === "4:18"))
+    return [ref, `4:${Number(ref.slice(2)) + 1}`];
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
