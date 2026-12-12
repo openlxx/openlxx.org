@@ -1,0 +1,382 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Baruch (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# Baruch 1
+- word: "bar.1.5#6"
+  sense: petition
+  why: "ηὔχοντο beside weeping and fasting before the lord is prayer, not a vow."
+- verse: "bar.1.9"
+  why: "μετὰ τὸ ἀποικίσαι Ναβουχοδονοσὸρ βασιλέα Βαβυλῶνος τὸν Ἰεχονίαν: the indeclinable name with its title is the infinitive's subject and the articular accusative τὸν Ἰεχονίαν its object; the rules made Iechonias the possessive subject (\"Nabouchodonosor king of Babylon Iechonias's exiling\"), a wrong actor. Rule fault: an indeclinable name + an anarthrous title in apposition, then an articular declined accusative. αὐτόν open: Iechonias or the people, both masculine."
+  literal:
+    - ["after", [1, after]]
+    - ["Nabouchodonosor", [4, name, "Ναβουχοδονοσόρ"]]
+    - ["king", 5]
+    - ["of Babylon's", 6]
+    - ["exiling", [2, infinitive], [3, exile, "ἀποικίζω"]]
+    - ["Iechonias", [7, unrendered], 8]
+    - ["and", 9]
+    - ["the rulers", 10, 11]
+    - ["and", 12]
+    - ["the prisoners", 13, 14]
+    - ["and", 15]
+    - ["the mighty", 16, [17, mighty, "δυνατός"]]
+    - ["and", 18]
+    - ["the people", 19, 20]
+    - ["of the earth", 21, 22]
+    - ["from", 23]
+    - ["Ierousalem,", [24, name, "Ἰερουσαλήμ"]]
+    - ["and", 25]
+    - ["he/she/it brought", 26]
+    - ["him/it", 27]
+    - ["into", 28]
+    - ["Babylon.", [29, name, "Βαβυλών"]]
+- word: "bar.1.18#13"
+  helper: "in"
+  why: "πορεύεσθαι τοῖς προστάγμασιν: a dative of the rule walked by, not of a goal; \"to go to the ordinances\" says motion toward them."
+- word: "bar.1.18#16"
+  tag: "R-DPN"
+  english: "which"
+  why: "οἷς is attracted into the case of τοῖς προστάγμασιν (for ἅ, the object of ἔδωκεν): neuter, and no \"to\"."
+- word: "bar.1.21#16"
+  tag: "R-GPM"
+  english: "whom"
+  why: "ὧν is attracted to τῶν προφητῶν (for οὕς, the object of ἀπέστειλεν): the prophets sent, persons."
+
+# Baruch 2
+- word: "bar.2.1#2"
+  sense: establish
+  why: "ἔστησεν τὸν λόγον αὐτοῦ: transitive, a word made to stand, established; \"stood his word\" reads as intransitive."
+- word: "bar.2.7#10"
+  tag: "R-NPN"
+  why: "ἃ ἦλθεν ἐφ’ ἡμᾶς: the neuter plural relative is the subject of ἦλθεν (the bad things came), not its object."
+- word: "bar.2.7#11"
+  subject: ""
+  why: "Its subject is the relative ἅ; \"which he/she/it came\" made another actor."
+- word: "bar.2.10#8"
+  helper: "in"
+  why: "πορεύεσθαι τοῖς προστάγμασιν: a dative of the rule walked by, as Bar 1:18; \"to go to the ordinances\" says motion toward them."
+- word: "bar.2.10#11"
+  tag: "R-DPN"
+  english: "which"
+  why: "οἷς is attracted into the case of τοῖς προστάγμασιν (for ἅ, the object of ἔδωκεν): neuter, and no \"to\", as Bar 1:18."
+- word: "bar.2.17#13"
+  tag: "R-GPM"
+  english: "of whom"
+  why: "ὧν takes up οἱ τεθνηκότες, persons, with αὐτῶν after it: \"of whom\", not \"of which\"."
+- word: "bar.2.17#22"
+  subject: ""
+  why: "The subject of δώσουσιν is οἱ τεθνηκότες before the relative clause; \"they\" doubled it."
+- word: "bar.2.18#10"
+  tag: "R-NSN"
+  why: "ὃ βαδίζει κύπτον καὶ ἀσθενοῦν: the neuter relative is the subject of βαδίζει, the neuter participles agreeing with it."
+- word: "bar.2.18#11"
+  subject: ""
+  why: "Its subject is the relative ὅ; \"which he/she/it proceeds\" made another actor."
+- word: "bar.2.18#12"
+  tag: "V-PAP-NSN"
+  why: "κύπτον agrees with the nominative relative ὅ."
+- word: "bar.2.18#14"
+  tag: "V-PAP-NSN"
+  why: "ἀσθενοῦν agrees with the nominative relative ὅ."
+- word: "bar.2.23#27"
+  before: "[ones]"
+  why: "ἀπὸ ἐνοικούντων: an anarthrous participle as noun, persons dwelling in it; \"from indwelling\" reads as a noun of the act."
+- verse: "bar.2.24"
+  why: "τοῦ ἐξενεχθῆναι after τῶν προφητῶν is the purpose of ἔστησας τοὺς λόγους, its subject the two members τὰ ὀστᾶ ... καὶ τὰ ὀστᾶ; the rules made a gerund \"of\" on the prophets' noun (\"the prophets of the bones of our kings' being brought forth and the bones ...\") and split the subject. Rule fault: τοῦ + passive infinitive with an accusative subject of members joined by καί after a person noun. ἔστησας is \"established\" as 2:1."
+  literal:
+    - ["And", 1]
+    - ["we did not hear", 2, 3]
+    - ["your", 6]
+    - ["voice", [4, absorbed], 5]
+    - ["to work", [7, work, "ἐργάζομαι"]]
+    - ["to the king", 8, 9]
+    - ["of Babylon,", 10]
+    - ["and", 11]
+    - ["you established", [12, establish, "ἵστημι"]]
+    - ["your", 15]
+    - ["words", [13, absorbed], 14]
+    - ["which", 16]
+    - ["you spoke", [17, speak, "λαλέω"]]
+    - ["in", 18]
+    - ["hands", 19]
+    - ["of your", 22]
+    - ["servants", [20, absorbed], 21]
+    - ["the prophets", 23, 24]
+    - ["the bones", 27, [28, bone, "ὀστέον"]]
+    - ["of our", 30]
+    - ["kings", 29]
+    - ["and", 31]
+    - ["the bones", 32, [33, bone, "ὀστέον"]]
+    - ["of our", 36]
+    - ["fathers", [34, absorbed], 35]
+    - ["to be brought forth", [25, infinitive], [26, bring-forth, "ἐκφέρω"]]
+    - ["out of", 37]
+    - ["their", 40]
+    - ["place.", [38, absorbed], 39]
+- word: "bar.2.25#3"
+  subject: "they"
+  why: "ἔστιν ἐξεριμμένα: a neuter plural participle (the bones of 2:24) with the singular verb Greek gives a neuter plural; \"he/she/it is thrown out\" lost the plural."
+- verse: "bar.2.30"
+  why: "ὅτι λαὸς σκληροτράχηλός ἐστιν: an anarthrous noun and its adjective before εἰμί with no other subject are the predicate; the rules kept the Greek order, \"because stiff-necked people is\", which does not read. Rule fault: the predicate rule for an anarthrous noun before εἰμί does not reach past its adjective after it."
+  literal:
+    - ["Because", [1, because]]
+    - ["I knew", 2]
+    - ["that", 3]
+    - ["they will not hear at all", 4, 5, 6]
+    - ["me,", 7]
+    - ["because", [8, because]]
+    - ["he/she/it is", 11]
+    - ["stiff-necked", [10, stiff-necked, "σκληροτράχηλος"]]
+    - ["people;", 9]
+    - ["and", 12]
+    - ["they will turn again", [13, turn-again, "ἐπιστρέφω"]]
+    - ["upon", 14]
+    - ["their", 16]
+    - ["heart", 15]
+    - ["in", 17]
+    - ["earth", 18]
+    - ["of their", 20]
+    - ["banishment,", [19, banishment, "ἀποικισμός"]]
+
+# Baruch 3
+- word: "bar.3.1#10"
+  tag: "N-NSN"
+  why: "ψυχὴ ... καὶ πνεῦμα ἀκηδιῶν κέκραγεν: πνεῦμα is the nominative subject with ψυχή, its participle ἀκηδιῶν nominative; read as accusative it left the verb a doubled \"it\"."
+- word: "bar.3.3#8"
+  sense: perish
+  why: "ἡμεῖς ἀπολλύμενοι: the middle of ἀπόλλυμι, \"perishing\", set against σὺ καθήμενος; not \"destroying\"."
+- word: "bar.3.4#8"
+  helper: ""
+  why: "ἄκουσον δὴ τῆς προσευχῆς: the genitive is the object of ἀκούω; δή between kept the helper \"of\"."
+- word: "bar.3.4#10"
+  tag: "T-GPM"
+  why: "τῶν τεθνηκότων Ἰσραήλ: the dead of Israel, persons; the neuter reading gave \"the [things] having died\"."
+- word: "bar.3.4#11"
+  tag: "V-RAP-GPM"
+  why: "Masculine with its article: the dead, persons."
+- word: "bar.3.10#4"
+  sense: why
+  after: "[is it]"
+  why: "τί ὅτι: \"What that in land of the enemies you are?\" does not read; \"Why [is it] that\" (as Gen 3:1, Jer 12:1)."
+- word: "bar.3.13#1"
+  helper: "in"
+  why: "τῇ ὁδῷ τοῦ θεοῦ εἰ ἐπορεύθης: a dative of the way walked, not a goal; \"To the way of God if you went\" says motion toward it."
+- verse: "bar.3.16"
+  why: "ποῦ εἰσιν οἱ ἄρχοντες ... καὶ οἱ κυριεύοντες τῶν θηρίων τῶν ἐπὶ τῆς γῆς: the question's mark comes only at 3:17, so the rules moved the subject before εἰσιν and set \"are\" before the attributive τῶν ἐπὶ τῆς γῆς, stating where the rulers are (\"... of the beasts are upon the earth\"); the phrase is the beasts'. Rule fault: a ποῦ question whose question mark is in a later verse does not invert, and the subject move strands an attributive article phrase after the verb."
+  literal:
+    - ["Where", 1]
+    - ["are", 2]
+    - ["the rulers", 3, 4]
+    - ["of the nations", 5, 6]
+    - ["and", 7]
+    - ["the [ones] being lord", 8, [9, be-lord, "κυριεύω"]]
+    - ["of the beasts", 10, 11]
+    - ["upon", [12, attributive], 13]
+    - ["the earth,", 14, 15]
+- word: "bar.3.17#20"
+  subject: "[there]"
+  why: "καὶ οὐκ ἔστιν τέλος τῆς κτήσεως αὐτῶν: existential, τέλος the subject, as the same clause in 3:18 gets by rule."
+- word: "bar.3.18#5"
+  sense: craft
+  why: "οἱ τὸ ἀργύριον τεκταίνοντες: silver worked by the smith, not a plot hatched."
+- word: "bar.3.19#7"
+  english: "others"
+  why: "ἄλλοι, plural, the subject of ἀντανέστησαν: \"another\" lost the plural."
+- word: "bar.3.24#3"
+  sense: how
+  why: "ὡς μέγας ὁ οἶκος τοῦ θεοῦ: an exclamation, \"how great\", not a comparison."
+- word: "bar.3.24#4"
+  after: "[is]"
+  why: "ὡς μέγας ὁ οἶκος: a verbless exclamation; \"how great the house of God\" does not read without the linking verb."
+- word: "bar.3.28#3"
+  sense: owing-to
+  why: "παρὰ τὸ μὴ ἔχειν φρόνησιν: παρά + accusative articular infinitive gives the cause, set beside διὰ τὴν ἀβουλίαν αὐτῶν; \"beside not having\" says place."
+- word: "bar.3.30#12"
+  helper: "for"
+  why: "οἴσει αὐτὴν χρυσίου ἐκλεκτοῦ: a genitive of price, wisdom bought for gold; \"carry it of gold\" does not read."
+- word: "bar.3.30#13"
+  tag: "A-GSN"
+  why: "ἐκλεκτοῦ agrees with the neuter χρυσίου."
+- word: "bar.3.32#10"
+  helper: "with"
+  why: "ἐξεῦρεν αὐτὴν τῇ συνέσει αὐτοῦ: the dative of means; \"found out to his intelligence\" does not read."
+- word: "bar.3.33#10"
+  subject: "he/she/it"
+  why: "ὑπήκουσεν αὐτῷ τρόμῳ: the light sent and called obeys the one calling it; with no pronoun the caller of the clause before seemed to obey. The open pronoun."
+- word: "bar.3.33#12"
+  helper: "with"
+  why: "τρόμῳ: the dative of manner, \"with trembling\"."
+- word: "bar.3.35#4"
+  tag: "V-2AAI-3P"
+  why: "εἶπον Πάρεσμεν: the stars called (αὐτούς) answer, third plural; no speaker says \"I\" here."
+- word: "bar.3.36#1"
+  after: "[is]"
+  why: "οὗτος ὁ θεὸς ἡμῶν: a verbless clause, demonstrative subject and predicate; \"This our God\" does not read as a clause before the next."
+- word: "bar.3.37#8"
+  helper: "to"
+  why: "ἔδωκεν αὐτὴν Ἰακὼβ τῷ παιδὶ αὐτοῦ: the indeclinable name is the dative of its apposition τῷ παιδί; \"gave it Iakob to his servant\" made Iakob the thing given."
+- word: "bar.3.37#9"
+  helper: ""
+  why: "The apposition shares the name's \"to\"."
+- word: "bar.3.37#13"
+  helper: "to"
+  why: "Ἰσραὴλ τῷ ἠγαπημένῳ: the name is the dative of its apposition, as Ἰακώβ before it."
+- word: "bar.3.37#14"
+  helper: ""
+  why: "The apposition shares the name's \"to\"."
+
+# Baruch 4
+- word: "bar.4.8#9"
+  sense: also
+  why: "ἐλυπήσατε δὴ καὶ τὴν ἐκθρέψασαν ὑμᾶς Ἰερουσαλήμ: καί after the verb and δή is \"also\", adding Ierousalem to God of the clause before; there is no second verb for \"and\"."
+- word: "bar.4.9#14"
+  tag: "N-NPF"
+  why: "αἱ πάροικοι Σειών: the sojourners, persons addressed, a noun with its genitive Σειών, as 4:14."
+- word: "bar.4.10#1"
+  tag: "V-2AAI-1S"
+  why: "Ierousalem's speech, opened in 4:9 (καὶ εἶπεν Ἀκούσατε), goes on: \"my sons\", so \"I saw\"."
+- word: "bar.4.12#4"
+  helper: ""
+  why: "μοι τῇ χήρᾳ καὶ καταλειφθείσῃ: the widow in apposition to μοι, sharing its \"over\"; \"over me to the widow\" doubled the helper."
+- word: "bar.4.12#7"
+  helper: ""
+  before: "[one]"
+  why: "καταλειφθείσῃ goes with τῇ χήρᾳ in apposition to μοι: \"[one] having been left\"; \"to having been left\" does not read."
+- word: "bar.4.13#8"
+  helper: "in"
+  why: "ἐπορεύθησαν ὁδοῖς ἐντολῶν θεοῦ: the dative of the way walked, as πορεύεσθαι τοῖς προστάγμασιν (Bar 1:18)."
+- word: "bar.4.14#3"
+  tag: "N-NPF"
+  why: "αἱ πάροικοι Σειών: the sojourners, persons, called to come; a noun with its genitive Σειών, the subject of ἐλθάτωσαν. Read as an adjective it was neither subject nor head of Σειών (\"Let them come the sojourners Seion\")."
+- word: "bar.4.19#7"
+  sense: desolate
+  why: "κατελείφθην ἔρημος: a predicate adjective of the speaker, \"left desolate\", not the noun \"wilderness\"."
+- word: "bar.4.24#1"
+  sense: just-as
+  why: "ὥσπερ ... οὕτως: a real comparison of the seeing now and the seeing soon, not an unreal \"as if\"."
+- word: "bar.4.24#6"
+  tag: "N-NPF"
+  why: "αἱ πάροικοι Σειών: the sojourners, the subject of ἑωράκασιν, as 4:14."
+- word: "bar.4.26#6"
+  tag: "A-APF"
+  why: "ὁδοὺς τραχείας: the adjective agrees with ὁδούς, \"rough ways\"; the genitive reading gave \"ways of rough\"."
+- verse: "bar.4.27"
+  why: "ἔσται γὰρ ὑμῶν ὑπὸ τοῦ ἐπάγοντος μνεία: μνεία, last, is the subject of ἔσται and ὑμῶν its genitive; the rules kept the Greek order with no subject (\"for will be of you by the [one] bringing on remembrance\"). Rule fault: a nominative subject after a prepositional phrase and a genitive pronoun is not moved before εἰμί."
+  literal:
+    - ["Be confident,", [1, be-confident, "θαρρέω"]]
+    - ["children,", 2]
+    - ["and", 3]
+    - ["cry out", [4, cry-out, "βοάω"]]
+    - ["to", [5, to]]
+    - ["God,", [6, unrendered], 7]
+    - ["for", 9]
+    - ["remembrance", 14]
+    - ["of you", 10]
+    - ["will be", 8]
+    - ["by", [11, by]]
+    - ["the [one] bringing on.", 12, [13, bring-on, "ἐπάγω"]]
+- word: "bar.4.28#1"
+  sense: just-as
+  why: "ὥσπερ ... (οὕτως implied): the comparison of the wandering then and the seeking now, real, not \"as if\"."
+- word: "bar.4.32#7"
+  tag: "N-NPN"
+  why: "αἷς ἐδούλευσαν τὰ τέκνα σου: τὰ τέκνα is the subject of the relative clause (the children served the cities); read as accusative, \"they slaved your children\" made the cities' people the actors."
+- word: "bar.4.32#9"
+  after: "[is]"
+  why: "δειλαία ἡ δεξαμένη τοὺς υἱούς σου: a verbless clause, predicate first, as δείλαιαι αἱ πόλεις before it."
+- word: "bar.4.32#10"
+  english: "the [one]"
+  why: "ἡ δεξαμένη: the article with a participle and no noun is \"the [one]\"; read as attributive to δειλαία it had no English (\"pitiable having received\")."
+- word: "bar.4.33#1"
+  sense: just-as
+  why: "ὥσπερ ... οὕτως: a real comparison, as 4:24."
+- word: "bar.4.35#12"
+  subject: "he/she/it"
+  why: "καὶ κατοικηθήσεται ὑπὸ δαιμονίων: the city (αὐτῇ) will be inhabited, not the fire of the clause before; the open pronoun."
+- word: "bar.4.37#14"
+  helper: "by"
+  why: "συνηγμένοι ... τῷ ῥήματι τοῦ ἁγίου: the dative of the agent's means, gathered by the utterance; \"to the utterance\" says motion."
+
+# Baruch 5
+- verse: "bar.5.1"
+  why: "τὴν εὐπρέπειαν τῆς παρὰ τοῦ θεοῦ δόξης: article + prepositional phrase + the article's noun, \"the glory from God\"; the rules left the noun after the phrase (\"of the [one] from God of glory\"). Rule fault: the article + prepositional phrase + noun rule (ppAttribute) does not take a genitive noun after a genitive phrase."
+  literal:
+    - ["Strip,", [1, strip, "ἐκδύω"]]
+    - ["Ierousalem,", [2, name, "Ἰερουσαλήμ"]]
+    - ["the robe", 3, 4]
+    - ["of the mourning", 5, [6, mourning, "πένθος"]]
+    - ["and", 7]
+    - ["of your", 10]
+    - ["mistreatment,", [8, absorbed], [9, mistreatment, "κάκωσις"]]
+    - ["and", 11]
+    - ["put on", [12, put-on, "ἐνδύω"]]
+    - ["the seemliness", 13, [14, seemliness, "εὐπρέπεια"]]
+    - ["of the glory", 15, 19]
+    - ["from", [16, from]]
+    - ["God", [17, unrendered], 18]
+    - ["into", 20]
+    - ["the age.", 21, 22]
+- verse: "bar.5.2"
+  why: "τὴν διπλοίδα τῆς παρὰ τοῦ θεοῦ δικαιοσύνης: \"the righteousness from God\", the same rule fault as 5:1."
+  literal:
+    - ["Throw around", 1]
+    - ["the doublet", 2, [3, doublet, "διπλοΐς"]]
+    - ["of the righteousness", 4, 8]
+    - ["from", [5, from]]
+    - ["God,", [6, unrendered], 7]
+    - ["lay on", [9, lay-on, "ἐπιτίθημι"]]
+    - ["the miter", 10, [11, miter, "μίτρα"]]
+    - ["upon", 12]
+    - ["your", 15]
+    - ["head", [13, absorbed], 14]
+    - ["of the glory", 16, 17]
+    - ["of the everlasting.", 18, 19]
+- verse: "bar.5.3"
+  why: "τῇ ὑπ’ οὐρανὸν πάσῃ: πάσῃ is the head of the article's phrase, \"to all the [one] under heaven\"; the rules gave \"to the [one] under heaven to all\", two recipients. Rule fault: article + prepositional phrase + πᾶς with no noun."
+  literal:
+    - ["For", 2]
+    - ["God", [1, unrendered], 3]
+    - ["will show", 4]
+    - ["to all", 8]
+    - ["the [one] under", 5, 6]
+    - ["heaven", 7]
+    - ["your", [9, absorbed], 10]
+    - ["brilliance.", 11]
+- verse: "bar.5.5"
+  why: "ἴδε σου συνηγμένα τὰ τέκνα: σου is the possessive of τὰ τέκνα, the participle a predicate (\"see your children gathered\"); the rules made it \"see of you gathered the children\". ἀπὸ ἡλίου δυσμῶν: the genitive before its noun after ἀπό, \"from settings of sun\" (the rule for ἐν, εἰς, πρός, σύν does not reach ἀπό). τῷ ῥήματι: gathered by the utterance, as 4:37. Rule faults: an enclitic possessive before a participle and its articular noun; a genitive before its noun after ἀπό."
+  literal:
+    - ["Stand up,", 1]
+    - ["Ierousalem,", [2, name, "Ἰερουσαλήμ"]]
+    - ["and", 3]
+    - ["stand", 4]
+    - ["upon", 5]
+    - ["the high,", 6, 7]
+    - ["and", 8]
+    - ["look around", [9, look-around, "περιβλέπω"]]
+    - ["to", [10, to]]
+    - ["easts", [11, east, "ἀνατολή"]]
+    - ["and", 12]
+    - ["see", 13]
+    - ["your", 14]
+    - ["children", [16, absorbed], 17]
+    - ["gathered", 15]
+    - ["from", 18]
+    - ["settings", 20]
+    - ["of sun", 19]
+    - ["until", 21]
+    - ["easts", 22]
+    - ["by the utterance", 23, 24]
+    - ["of the holy,", 25, 26]
+    - ["rejoicing", [27, rejoice, "χαίρω"]]
+    - ["with the remembrance", 28, 31]
+    - ["of God.", [29, unrendered], 30]
+- word: "bar.5.7#26"
+  lemma: "δόξα"
+  tag: "N-DSF"
+  why: "τῇ τοῦ θεοῦ δόξῃ: the noun, with its article τῇ and genitive τοῦ θεοῦ; after ἵνα the subjunctive of δοκέω was chosen (\"he/she/it may seem\")."
+- word: "bar.5.8#12"
+  helper: "by"
+  why: "προστάγματι τοῦ θεοῦ: the dative of cause, the trees shading Israel at God's ordinance; \"to Israel to ordinance\" doubled the \"to\"."

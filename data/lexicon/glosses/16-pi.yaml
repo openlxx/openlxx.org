@@ -336,6 +336,14 @@
       gloss: ["by all means"]
       why: "(LXX form supplied.) In every way, certainly: Naaman, Πρὸς μὲ πάντως ἐξελεύσεται (4 Kingdoms 5:11); Luke 4:23; Acts 21:22; 1 Corinthians 9:22. \"By all means\" keeps it apart from μήν \"surely\"."
 
+- lemma: "πάππος"
+  senses:
+    - sense: grandfather
+      person: true
+      owner: person
+      gloss: ["grandfather", "grandfathers"]
+      why: "(LXX, supplied.) A grandfather, a father's or mother's father: ὁ πάππος μου Ἰησοῦς (Sirach Prologue 6), the translator's grandfather, the book's author. Evidence of a person: the name Ἰησοῦς in apposition."
+
 - lemma: "πάπυρος"
   senses:
     - sense: papyrus
@@ -626,6 +634,14 @@
       dative: "to"
       gloss: ["commit", "committed", "commits", "committing"]
       why: "(LXX, supplied.) Middle, to deposit with someone, give into his keeping (παρακαταθήκη \"deposit\"): ὅτι παρεκατέθεντο αὐτῷ ἄνδρας (Jeremiah 40:7; 41:10), the king of Babylon entrusting people to Gedaliah. \"Commit\" (into keeping); \"entrust\" is ἐγχειρέω's, and παρατίθημι has \"set before\"."
+
+- lemma: "παράκειμαι"
+  senses:
+    - sense: lie-beside
+      dative: ""
+      verb: ["lie beside", "lay beside", "lain beside"]
+      gloss: ["lie beside", "lay beside", "lain beside", "lies beside", "lying beside"]
+      why: "(LXX, supplied.) To lie beside, be laid out before (παρά + κεῖμαι \"lie\"), of food set out: πάντα τὰ παρακείμενα τῷ Βήλ (Bel and the Dragon 1:15-17); Romans 7:18, 21 παράκειταί μοι. The dative is the one beside whom it lies."
 
 - lemma: "παρακελεύομαι"
   senses:
@@ -1908,6 +1924,12 @@
       gloss: ["take off", "took off", "taken off", "takes off", "taking off"]
       why: "To take away from around, take off (Genesis 41:42 περιελόμενος Φαραὼ τὸν δακτύλιον ἀπὸ τῆς χειρὸς αὐτοῦ; Acts 27:20, 40; 2 Corinthians 3:16)."
 
+- lemma: "περιάργυρος"
+  senses:
+    - sense: silver-covered
+      gloss: ["silver-covered"]
+      why: "(LXX, supplied.) Overlaid with silver all around (περί + ἄργυρος), of idols, beside περίχρυσος: αὐτά τε περίχρυσα καὶ περιάργυρα (Epistle of Jeremiah 1:7, 38, 50, 54, 56, 69, 70). \"Silver-covered\" keeps it apart from the verb περιαργυρόω \"silver around\"."
+
 - lemma: "περιαργυρόω"
   senses:
     - sense: silver-around
@@ -1973,6 +1995,12 @@
       gloss: ["give funeral meal to", "gave funeral meal to", "given funeral meal to", "gives funeral meal to", "giving funeral meal to"]
       why: "(LXX, supplied.) To hold the funeral meal (περίδειπνον) for a mourner, to feed him after a burial: ἦλθεν πᾶς ὁ λαὸς περιδειπνῆσαι τὸν Δαυεὶδ ἄρτοις, \"to give funeral meal to David with breads\" (2 Kingdoms 3:35). The dative is the food, \"with\"."
 
+- lemma: "περίδειπνον"
+  senses:
+    - sense: funeral-meal
+      gloss: ["funeral meal", "funeral meals"]
+      why: "(LXX, supplied.) The meal after a burial (περί + δεῖπνον \"meal\"), the noun of περιδειπνέω \"give funeral meal to\": ὥσπερ τινὲς ἐν περιδείπνῳ νεκροῦ (Epistle of Jeremiah 1:31)."
+
 - lemma: "περιδέξιον"
   senses:
     - sense: armlet
@@ -2037,6 +2065,10 @@
       verb: ["station around", "stationed around", "stationed around"]
       gloss: ["station around", "stationed around", "stations around", "stationing around"]
       why: "(LXX, supplied.) Transitive (first aorist): to set people around a place: σὺ δὲ περίστησον αὐτῇ τοὺς μαχίμους κύκλῳ (Joshua 6:3), the fighters set round Jericho. \"Station\" for the causative, kept apart from the intransitive \"stand around\". Chosen by form row."
+    - sense: bring-around
+      verb: ["bring around", "brought around", "brought around"]
+      gloss: ["bring around", "brought around", "brings around", "bringing around"]
+      why: "(LXX, supplied.) Transitive, to bring someone round into another state: ἄνθρωπον τυφλὸν εἰς ὅρασιν οὐ μὴ περιστήσωσιν (Epistle of Jeremiah 1:36), a blind man brought round to sight. \"Station around\" would set him in a place. Chosen by word override."
 
 - lemma: "περικαθαίρω"
   senses:
@@ -2077,6 +2109,18 @@
     - sense: cover-around
       gloss: ["cover around", "covered around", "covers around", "covering around"]
       why: "To cover all around (Mark 14:64-65; Luke 22:64; Hebrews 9:4, the ark περικεκαλυμμένην πάντοθεν χρυσίῳ): the oracle's stones περικεκαλυμμένα χρυσίῳ \"covered around with gold\" (Exodus 28:20). \"Cover around\" keeps it apart from καλύπτω \"cover\"."
+
+- lemma: "περίκειμαι"
+  senses:
+    - sense: lie-around
+      dative: ""
+      verb: ["lie around", "lay around", "lain around"]
+      gloss: ["lie around", "lay around", "lain around", "lies around", "lying around"]
+      why: "(LXX, supplied.) To lie around, be put around (περί + κεῖμαι), with the dative of what it surrounds: τὸν ἱματισμὸν τὸν περικείμενον αὐτοῖς (Epistle of Jeremiah 1:57); Hebrews 12:1; Acts 28:20."
+    - sense: have-around
+      verb: ["have around", "had around", "had around"]
+      gloss: ["have around", "had around", "has around", "having around"]
+      why: "(LXX, supplied.) With an accusative of the thing, to have it lying around oneself, to wear: Τὸ γὰρ χρυσίον ὃ περίκεινται εἰς κάλλος (Epistle of Jeremiah 1:23); Hebrews 5:2 περίκειται ἀσθένειαν. A sense of its own because \"lie around\" would make the gold the one surrounded."
 
 - lemma: "περικείρω"
   senses:
@@ -2519,6 +2563,12 @@
       gloss: ["pour around", "poured around", "pours around", "pouring around"]
       why: "(LXX, supplied.) To pour around, encompass: περιεχύθη ὕδωρ μοι ἕως ψυχῆς (Jonah 2:5)."
 
+- lemma: "περίχρυσος"
+  senses:
+    - sense: gold-covered
+      gloss: ["gold-covered"]
+      why: "(LXX, supplied.) Overlaid with gold all around (περί + χρυσός), of idols, beside περιάργυρος: αὐτά τε περίχρυσα καὶ περιάργυρα (Epistle of Jeremiah 1:7, 38, 50, 54, 56, 69, 70). \"Gold-covered\" keeps it apart from the verb περιχρυσόω \"gild around\"."
+
 - lemma: "περιχρυσόω"
   senses:
     - sense: gild-around
@@ -2832,6 +2882,9 @@
       dative: ""
       gloss: ["believe", "believed", "believes", "believing"]
       why: "To believe, trust (Genesis 15:6 ἐπίστευσεν Ἀβρὰμ τῷ θεῷ, quoted in Romans 4:3; John 3:16). With the dative of a person, \"believe\" him, with no \"to\"."
+    - sense: entrust
+      gloss: ["entrust", "entrusted", "entrusts", "entrusting"]
+      why: "(LXX sense.) Passive with an infinitive or a thing, to be trusted with, entrusted: πιστευθεὶς ἀκούειν καὶ κρίνειν κρίσεις, \"having been entrusted to hear and to judge judgments\" (Susanna 53); 1 Thessalonians 2:4 πιστευθῆναι τὸ εὐαγγέλιον. \"Having been believed\" would say others believed him. Shares \"entrust\" with the compounds that have it."
 
 - lemma: "πίστις"
   senses:
@@ -2860,6 +2913,13 @@
     - sense: faithfully
       gloss: ["faithfully"]
       why: "(LXX, supplied.) The adverb of πιστός \"faithful\": Ahaz did not do τὸ εὐθὲς ... πιστῶς ὡς Δαυείδ (4 Kingdoms 16:2)."
+
+- lemma: "πίτυρον"
+  senses:
+    - sense: bran
+      plural: "bran"
+      gloss: ["bran"]
+      why: "(LXX, supplied.) Bran, the husks of grain, in the plural: the women sit by the roads θυμιῶσαι τὰ πίτυρα, burning bran as incense (Epistle of Jeremiah 1:42). English \"bran\" has no plural."
 
 - lemma: "πίτυς"
   senses:
@@ -3889,6 +3949,12 @@
       gloss: ["river", "rivers"]
       why: "A river (Genesis 2:10-14; Revelation 22:1)."
 
+- lemma: "ποταπός"
+  senses:
+    - sense: what-manner-of
+      gloss: ["what manner of"]
+      why: "(LXX, supplied.) Of what kind, a question about quality, the later form beside ποῖος: ποταπῷ τοῦ παραδείσου τόπῳ, \"in what manner of place of the garden\" (Susanna 54). \"What manner of\" keeps it apart from ποῖος \"what sort of\", which stands in the matching question of Susanna 58."
+
 - lemma: "ποτέ"
   senses:
     - sense: ever
@@ -4110,6 +4176,12 @@
       gloss: ["before"]
       why: "Before, sooner than, with an infinitive, often πρὶν ἤ (Genesis 29:26 δοῦναι τὴν νεωτέραν πρὶν ἢ τὴν πρεσβυτέραν; Matthew 26:34; John 8:58). The English \"before\" is shared with the preposition πρό: no other plain English word fits, and the Greek shows which stands."
 
+- lemma: "πρῖνος"
+  senses:
+    - sense: holm-oak
+      gloss: ["holm oak", "holm oaks"]
+      why: "(LXX, supplied.) The evergreen holm oak, a tree named by the second elder: Ὑπὸ πρῖνον, \"Under holm oak\" (Susanna 58). Daniel's answer plays on it with πρίζω \"saw\" (καταπρίσῃ, Susanna 59), as σχῖνος with σχίζω in Susanna 54-55. \"Holm oak\" names the tree and keeps it apart from δρῦς and the other oaks."
+
 - lemma: "πριστηροειδής"
   senses:
     - sense: saw-toothed
@@ -4186,6 +4258,12 @@
       verb: ["put forth", "put forth", "put forth"]
       gloss: ["put forth", "puts forth", "putting forth"]
       why: "To throw before, put forth (Luke 21:30 of trees putting forth leaves; Acts 19:33); middle, to put forth a riddle, propound: Πρόβλημα ὑμῖν προβάλλομαι (Judges 14:12), Προβαλοῦ τὸ πρόβλημα (14:13). The verb of πρόβλημα \"puzzle\"."
+
+- lemma: "προβασκάνιον"
+  senses:
+    - sense: scarecrow
+      gloss: ["scarecrow", "scarecrows"]
+      why: "(LXX, supplied.) A thing set up before (πρό) to ward off βασκανία, the evil eye; set in a cucumber bed it guards nothing: Ὥσπερ γὰρ ἐν σικυηράτῳ προβασκάνιον οὐδὲν φυλάσσον (Epistle of Jeremiah 1:69). \"Scarecrow\" names a figure set up in a field to keep off harm; unsure whether the owner prefers \"charm\" or \"amulet\"."
 
 - lemma: "προβατικός"
   senses:
@@ -4331,6 +4409,13 @@
       verb: ["overtake first", "overtook first", "overtaken first"]
       gloss: ["overtake first", "overtook first", "overtaken first", "overtakes first", "overtaking first"]
       why: "(LXX, supplied.) To seize beforehand, be first to take (πρό + καταλαμβάνω \"overtake\"), of a city: Ὃς ἐὰν πατάξῃ τὴν πόλιν ... καὶ προκαταλάβηται αὐτήν (Judges 1:12-13). The gloss keeps the simple verb's \"overtake\" and adds the πρό."
+
+- lemma: "προκατασκευάζω"
+  senses:
+    - sense: furnish-beforehand
+      verb: ["furnish beforehand", "furnished beforehand", "furnished beforehand"]
+      gloss: ["furnish beforehand", "furnished beforehand", "furnishes beforehand", "furnishing beforehand"]
+      why: "(LXX, supplied.) To prepare in advance (πρό + κατασκευάζω \"furnish\"); middle, to prepare for oneself: προκατασκευαζομένους τὰ ἤθη ἐν νόμῳ βιωτεύειν (Sirach Prologue 22). The gloss keeps the simple verb's \"furnish\" and adds the πρό; προετοιμάζω has \"prepare beforehand\"."
 
 - lemma: "πρόκειμαι"
   senses:
@@ -4857,6 +4942,12 @@
       gloss: ["close", "closed", "closes", "closing"]
       why: "(LXX, supplied.) To shut to, close (Genesis 19:6 τὴν θύραν προσέῳξεν ὀπίσω αὐτοῦ). Kept apart from κλείω \"shut\" and ἀποκλείω \"shut off\"."
 
+- lemma: "προσοχή"
+  senses:
+    - sense: heedfulness
+      gloss: ["heedfulness"]
+      why: "(LXX, supplied.) Attention, care, the noun of προσέχω \"give heed\": μετ’ εὐνοίας καὶ προσοχῆς τὴν ἀνάγνωσιν ποιεῖσθαι (Sirach Prologue 11). \"Heedfulness\" follows the verb and keeps it apart from ἀκρόασις \"attention\"."
+
 - lemma: "προσοχθίζω"
   senses:
     - sense: be-vexed
@@ -4906,6 +4997,9 @@
     - sense: adopt
       gloss: ["adopt", "adopted", "adopts", "adopting"]
       why: "(LXX sense.) Middle with a personal object, to take someone to oneself, own as one's own: οὐ προσεποιήσαντό με οἱ ἐγγύτατοί μου (Job 19:14), my nearest did not take me as theirs. \"Adopt\" because \"acknowledge\" is ἐξομολογέω's, \"claim\" φάσκω's and \"recognize\" ἐπιγινώσκω's; not \"pretend\" (the sense without an object)."
+    - sense: profess
+      gloss: ["profess", "professed", "professes", "professing"]
+      why: "(LXX sense.) Middle with a thing for object, to own to it, let it be known as one's own: ἕτερος τῷ ἑτέρῳ οὐ προσεποιεῖτο τὸ κακὸν τὸ ἔχον αὐτούς, \"one was not professing to the other the bad having them\" (Susanna 10). Shares \"profess\" with ὁμολογέω; they do not meet in a verse."
 
 - lemma: "προσπορεύομαι"
   senses:

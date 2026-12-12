@@ -88,6 +88,18 @@
       gloss: ["false"]
       why: "False."
 
+- lemma: "ψευδοθύριον"
+  senses:
+    - sense: false-doorway
+      gloss: ["false doorway", "false doorways"]
+      why: "(LXX, supplied.) A false, that is hidden, doorway (ψευδής \"false\" + θύριον, a small θύρα): Daniel showed the king τὰ ψευδοθύρια, δι’ ὧν εἰσπορευόμενοι οἱ ἱερεῖς (Bel and the Dragon 1:21). \"Doorway\" keeps it apart from ψευδοθυρίς \"false door\"."
+
+- lemma: "ψευδοθυρίς"
+  senses:
+    - sense: false-door
+      gloss: ["false door", "false doors"]
+      why: "(LXX, supplied.) A false, that is hidden, door or opening (ψευδής \"false\" + θυρίς): the priests of Bel came in διὰ ψευδοθυρίδων (Bel and the Dragon 1:15-17). \"Door\", not θυρίς's \"window\", because men go in through it; ψευδοθύριον, its other form, is \"false doorway\"."
+
 - lemma: "ψευδολογέω"
   senses:
     - sense: tell-lies
@@ -107,6 +119,13 @@
     - sense: bear-false-witness
       gloss: ["bear false witness", "bore false witness", "bears false witness", "bearing false witness"]
       why: "To bear false witness (Exodus 20:16; Matthew 19:18)."
+
+- lemma: "ψευδομάρτυς"
+  senses:
+    - sense: false-witness
+      person: true
+      gloss: ["false witness", "false witnesses"]
+      why: "One who bears false witness (ψευδής + μάρτυς), the person behind ψευδομαρτυρέω: κατέστησεν ἀμφοτέρους ψευδομάρτυρας, \"established both false witnesses\" (Susanna 60-62); Matthew 26:60."
 
 - lemma: "ψευδοπροφήτης"
   senses:

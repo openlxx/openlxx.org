@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Sirach (Prologue) (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+# Sirach (Prologue) 1
+- word: "sir-prol.1.1#1"
+  helper: ""
+  why: "Πολλῶν καὶ μεγάλων ... δεδομένων (1-2) is a genitive absolute whose participle stands in the next verse, out of the rule's sight: its subject takes no \"of\"."
+- word: "sir-prol.1.1#3"
+  helper: ""
+  after: "[things]"
+  why: "μεγάλων, with Πολλῶν the subject of the genitive absolute δεδομένων (verse 2): no \"of\"; neuter with no noun, \"[things]\"."
+- word: "sir-prol.1.2#1"
+  helper: ""
+  why: "τῶν ἄλλων goes on the list of the genitive absolute's agents begun in verse 1 (διὰ τοῦ νόμου καὶ τῶν προφητῶν καὶ τῶν ἄλλων): no second \"of\"."
+- word: "sir-prol.1.2#6"
+  helper: ""
+  why: "ἠκολουθηκότων is attributive to τῶν ἄλλων (τῶν κατ’ αὐτοὺς ἠκολουθηκότων): no \"of\" of its own."
+- word: "sir-prol.1.4#7"
+  sense: also
+  why: "ἀλλὰ καί after οὐ μόνον (verse 3): \"but also\"."
+- word: "sir-prol.1.7#1"
+  helper: ""
+  why: "τῶν προφητῶν: its article ends verse 6 and already took \"of\"."
+- word: "sir-prol.1.9#2"
+  helper: ""
+  why: "ἀνηκόντων is the participle of τῶν (verse 8), τῶν εἰς παιδείαν καὶ σοφίαν ἀνηκόντων, which already took \"of\"."
+- word: "sir-prol.1.9#6"
+  sense: also
+  why: "οἱ φιλομαθεῖς καὶ τούτων ἔνοχοι γενόμενοι: καί stands inside the subject phrase before the participle, adverbial \"also\"."
+- word: "sir-prol.1.9#10"
+  helper: "by"
+  why: "πολλῷ μᾶλλον: the dative of the measure of difference, \"by much more\"."
+- word: "sir-prol.1.10#2"
+  english: "may add further"
+  subject: ""
+  why: "ἐπιπροσθῶσιν is the subjunctive of the ὅπως clause in verse 9, with οἱ φιλομαθεῖς its subject there: \"may\", and no second pronoun."
+- word: "sir-prol.1.11#2"
+  helper: ""
+  why: "μετ’ εὐνοίας καὶ προσοχῆς: μετά governs both genitives; no \"of\"."
+- word: "sir-prol.1.12#7"
+  helper: ""
+  why: "πεφιλοπονημένων is the participle of τῶν κατὰ τὴν ἑρμηνείαν, which already took \"of\"."
+- word: "sir-prol.1.13#4"
+  tag: "P-NPN"
+  why: "αὐτὰ ... λεγόμενα is the subject of ἰσοδυναμεῖ (a neuter plural with a singular verb), not its object: the words themselves said in their own tongue do not have equal force."
+- word: "sir-prol.1.13#8"
+  tag: "V-PPP-NPN"
+  why: "λεγόμενα agrees with αὐτά, the subject of ἰσοδυναμεῖ."
+- word: "sir-prol.1.15#11"
+  subject: ""
+  english: "have"
+  why: "ἔχει has its subject before it, αὐτὸς ὁ νόμος καὶ αἱ προφητεῖαι καὶ τὰ λοιπὰ τῶν βιβλίων (verses 14-15), members joined by καί: no pronoun, and the plural English verb the rules give such a subject in one verse."
+- word: "sir-prol.1.17#1"
+  helper: ""
+  why: "ἐπὶ τοῦ Εὐεργέτου: the article ends verse 16 and the preposition governs the name; no \"of\"."
+- word: "sir-prol.1.17#8"
+  tag: "V-2AAI-1S"
+  why: "εὗρον has the singular participles παραγενηθεὶς ... καὶ συνχρονίσας, and the writer speaks of himself in the next sentence (ἐθέμην αὐτός): \"I found\"."
+- word: "sir-prol.1.22#1"
+  helper: ""
+  why: "βουλομένοις is the participle of τοῖς ἐν τῇ παροικίᾳ (verse 21), which already took \"to\"."
+- verse: "sir-prol.1.14"
+  why: "αὐτὸς ὁ νόμος is the intensive, \"the law itself\", the first subject of ἔχει in verse 15, and καί after ἀλλά is \"also\". As generated, \"rather and he [is] the law\": the verbless-clause rule supplied \"[is]\" because the verb stands in the next verse. Rule fault: the intensive αὐτός before article + noun is found only with its verb in the same verse."
+  literal:
+    - ["he/she/it be led over", [1, lead-over, "μετάγω"]]
+    - ["into", 2]
+    - ["other", 3]
+    - ["tongue;", 4]
+    - ["but", 7]
+    - ["not", 5]
+    - ["only", [6, only]]
+    - ["these,", 8]
+    - ["rather", 9]
+    - ["also", [10, also]]
+    - ["the law", 12, 13]
+    - ["itself", [11, intensive]]

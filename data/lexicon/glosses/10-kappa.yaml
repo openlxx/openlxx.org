@@ -278,6 +278,12 @@
       gloss: ["sweating"]
       why: "(LXX, supplied.) Covered with sweat (κατά + ἱδρώς \"sweat\"): ὡς ἵππος κάθιδρος ἐν χρεμετισμῷ αὐτοῦ (Jeremiah 8:6), a horse running hard. \"Sweating\" keeps the adjective apart from the noun ἱδρώς \"sweat\"."
 
+- lemma: "καθιδρύω"
+  senses:
+    - sense: install
+      gloss: ["install", "installed", "installs", "installing"]
+      why: "(LXX, supplied.) To set firmly in place, to seat (κατά + ἱδρύω \"set, found\"), of images set up in a house: καθιδρυμένων αὐτῶν ἐν τοῖς οἴκοις (Epistle of Jeremiah 1:16). Shares \"install\" with καθίστημι; the two do not meet in one verse."
+
 - lemma: "καθιζάνω"
   senses:
     - sense: set-down
@@ -2137,6 +2143,12 @@
       gloss: ["deserved"]
       why: "(LXX, supplied.) Fully worthy, well deserved: τὴν καταξίαν ... κρίσιν (Esther E:18), the judgment Haman deserved. \"Deserved\" because \"worthy\" is ἄξιος's."
 
+- lemma: "καταξύω"
+  senses:
+    - sense: plane
+      gloss: ["plane", "planed", "planes", "planing"]
+      why: "(LXX, supplied.) To scrape down, to smooth with a tool (κατά + ξύω \"scrape\"): Γλῶσσα γὰρ αὐτῶν ἐστὶν κατεξυσμένη ὑπὸ τέκτονος (Epistle of Jeremiah 1:7), an idol's tongue smoothed by an artisan. \"Plane\" names the artisan's smoothing of wood."
+
 - lemma: "καταπαίζω"
   senses:
     - sense: jeer
@@ -2311,6 +2323,13 @@
       gloss: ["calm down", "calmed down", "calms down", "calming down"]
       why: "(LXX, supplied.) To soothe completely, appease (κατά + πρᾳΰνω \"soothe\"): μακρόθυμος δὲ καὶ τὴν μέλλουσαν καταπρᾳΰνει (Proverbs 15:18)."
 
+- lemma: "καταπρίζω"
+  senses:
+    - sense: saw-through
+      verb: ["saw through", "sawed through", "sawn through"]
+      gloss: ["saw through", "sawed through", "sawn through", "saws through", "sawing through"]
+      why: "(LXX, supplied.) To saw down or through (κατά + πρίζω \"saw\"): the angel with the broadsword ἵνα καταπρίσῃ σε, \"so that he/she/it may saw through you\" (Susanna 59), answering the elder's πρῖνος \"holm oak\" (Susanna 58)."
+
 - lemma: "καταπρονομεύω"
   senses:
     - sense: loot
@@ -2442,6 +2461,13 @@
     - sense: name
       gloss: ["Katasem"]
       why: "Greek Κατασέμ (Joshua 19:13), transliterated by the #182 scheme: Katasem."
+
+- lemma: "κατασήθω"
+  senses:
+    - sense: sift-over
+      verb: ["sift over", "sifted over", "sifted over"]
+      gloss: ["sift over", "sifted over", "sifts over", "sifting over"]
+      why: "(LXX, supplied.) To sift down over (κατά + σήθω \"sift\"): Daniel had the whole temple κατασῆσαι ... σποδῷ, sifted over with ash (Bel and the Dragon 1:14), where footprints then show (1:19)."
 
 - lemma: "κατασιωπάω"
   senses:
@@ -2883,6 +2909,13 @@
       genitive: "upon"
       gloss: ["pour down", "poured down", "pours down", "pouring down"]
       why: "To pour down over, with the genitive of the one poured on (Genesis 39:21 κατέχεεν αὐτοῦ ἔλεος, the Lord poured down mercy upon Joseph; Mark 14:3 κατέχεεν αὐτοῦ τῆς κεφαλῆς; Matthew 26:7). Kept apart from ἐκχέω \"pour out\" and ἐπιχέω \"pour on\"."
+
+- lemma: "καταχράομαι"
+  senses:
+    - sense: use-up
+      verb: ["use up", "used up", "used up"]
+      gloss: ["use up", "used up", "uses up", "using up"]
+      why: "(LXX, supplied.) To use to the full, use up, use for oneself (κατά + χράομαι \"use\"): the priests sell the sacrifices καὶ καταχρῶνται (Epistle of Jeremiah 1:27). \"Use up\" keeps it apart from χράομαι \"use\"."
 
 - lemma: "καταχρίω"
   senses:
@@ -3508,6 +3541,12 @@
       plural: "words of command"
       gloss: ["word of command", "words of command"]
       why: "A command shouted, a signal (κελεύω \"command\"): στρατεύει ἀφ’ ἑνὸς κελεύσματος (Proverbs 30:27); 1 Thessalonians 4:16 ἐν κελεύσματι. \"Word of command\" because ἐντολή has \"command\"-words and κελεύω \"order\". (LXX, supplied.)"
+
+- lemma: "κελεύω"
+  senses:
+    - sense: order
+      gloss: ["order", "ordered", "orders", "ordering"]
+      why: "(LXX, supplied.) To order, bid, with an infinitive of what is to be done (Matthew 14:9; Acts 12:19; Bel and the Dragon 1:14 ἐκέλευσε ... κατασῆσαι, ἐκέλευσε σφραγίσαι). Shares \"order\" with προστάσσω (O1: lemmas may share a gloss); \"bid\" and \"command\" are παρακελεύομαι's and ἐντέλλομαι's, and κέλευσμα already names κελεύω \"order\"."
 
 - lemma: "Κελμωναῖος"
   senses:
@@ -4159,6 +4198,12 @@
     - sense: calling
       gloss: ["calling", "callings"]
       why: "(LXX, supplied.) A calling, summons (καλέω \"call\"): ἡμέρα κλήσεως (Jeremiah 31:6, as the table reads it); Romans 11:29; Ephesians 4:1."
+
+- lemma: "κλητέος"
+  senses:
+    - sense: to-be-called
+      gloss: ["to be called"]
+      why: "(LXX, supplied.) The verbal adjective of καλέω, what must or may be called; the neuter, impersonal, beside νομιστέον: πῶς οὖν νομιστέον ἢ κλητέον αὐτοὺς ὑπάρχειν θεούς; (Epistle of Jeremiah 1:39, 44, 63). Read as a neuter adjective, as ἡγητέον \"to be regarded\" (Proverbs 26:23); kept apart from κλητός \"called\"."
 
 - lemma: "κλητός"
   senses:

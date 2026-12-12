@@ -1084,6 +1084,13 @@
       gloss: ["cornice", "cornices"]
       why: "(LXX, supplied.) The projecting edge of a roof or wall, cornice, coping: the precious stones of Solomon's buildings ἐκ τοῦ θεμελίου ἕως τῶν γεισῶν, \"from the foundation until the cornices\" (3 Kingdoms 7:9)."
 
+- lemma: "γειτνιάω"
+  senses:
+    - sense: neighbor
+      dative: ""
+      gloss: ["neighbor", "neighbored", "neighbors", "neighboring"]
+      why: "(LXX, supplied.) To be a neighbor to, lie next to, the verb of γείτων \"neighbor\", with a dative of what it lies beside: παράδεισος γειτνιῶν τῷ οἴκῳ αὐτοῦ, \"garden neighboring his house\" (Susanna 4). The English verb from the same noun keeps the link to γείτων."
+
 - lemma: "γείτων"
   senses:
     - sense: neighbor
@@ -1773,6 +1780,9 @@
       person: true
       gloss: ["acquaintance", "acquaintances"]
       why: "(LXX, supplied.) Known, well known (γνωρίζω); as a noun, an acquaintance, a familiar friend: Abner's ἐποίησα ἔλεος ... περὶ ἀδελφῶν καὶ γνωρίμων, \"concerning brothers and acquaintances\" (2 Kingdoms 3:8). Kept apart from γνωστός \"known\"."
+    - sense: well-known
+      gloss: ["well-known"]
+      why: "(LXX, supplied.) The adjective, predicate with εἰμί, plain to know, evident: ὅθεν γνώριμοί εἰσιν οὐκ ὄντες θεοί (Epistle of Jeremiah 1:14), of idols, where no acquaintance is meant. \"Well-known\" keeps it apart from γνωστός \"known\". Chosen by word override."
 
 - lemma: "γνωριστής"
   senses:
@@ -1786,6 +1796,12 @@
     - sense: knowledge
       gloss: ["knowledge"]
       why: "Knowledge, the noun of γινώσκω \"know\": θεὸς γνώσεως Κύριος, \"God of knowledge [is the] Lord\" (1 Kingdoms 2:3); Luke 1:77; Romans 11:33; 1 Corinthians 8:1. (LXX form supplied.)"
+
+- lemma: "γνωστέος"
+  senses:
+    - sense: to-be-known
+      gloss: ["to be known"]
+      why: "(LXX, supplied.) The verbal adjective of γινώσκω, what must or may be known; the neuter with εἰμί, impersonal: Τίνι οὖν γνωστέον ἐστὶν ὅτι οὐκ εἰσὶν θεοί; (Epistle of Jeremiah 1:51). Read as a neuter adjective, as ἡγητέον \"to be regarded\" (Proverbs 26:23); kept apart from γνωστός \"known\"."
 
 - lemma: "γνώστης"
   senses:

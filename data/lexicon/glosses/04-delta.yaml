@@ -341,6 +341,13 @@
       gloss: ["Dano"]
       why: "(LXX, supplied.) Swete's Δανώ (2 Chronicles 16:4), an indeclinable form of the name beside the declined Δάν: a different form of the name, so its own lemma (#197). Greek Δανώ, transliterated by the #182 scheme: Dano."
 
+- lemma: "δαπανάω"
+  senses:
+    - sense: spend
+      verb: ["spend", "spent", "spent"]
+      gloss: ["spend", "spent", "spends", "spending"]
+      why: "(LXX, supplied.) To spend, use up, of goods and food (Mark 5:26 δαπανήσασα τὰ παρ’ αὐτῆς πάντα; Luke 15:14): what is spent on Bel each day (Bel and the Dragon 1:6), the food set before him spent (1:18, 1:21). The verb of δαπάνη \"expense\"; kept apart from ἀναλίσκω \"consume\"."
+
 - lemma: "δαπάνη"
   senses:
     - sense: expense
@@ -629,6 +636,13 @@
     - sense: ten-cubit
       gloss: ["ten-cubit"]
       why: "(LXX, supplied.) Of ten cubits (δέκα + πῆχυς): λίθοις δεκαπήχεσιν, the great foundation stones of the court (3 Kingdoms 7:10). Beside ὀκτάπηχυς \"eight-cubit\"."
+
+- lemma: "δεκαπλασιάζω"
+  senses:
+    - sense: multiply-tenfold
+      verb: ["multiply tenfold", "multiplied tenfold", "multiplied tenfold"]
+      gloss: ["multiply tenfold", "multiplied tenfold", "multiplies tenfold", "multiplying tenfold"]
+      why: "(LXX, supplied.) To make tenfold, increase ten times over (the verb of δεκαπλασίων \"tenfold\", as διπλασιάζω \"redouble\" of διπλάσιος): ὥσπερ γὰρ ἐγένετο ἡ διάνοια ὑμῶν εἰς τὸ πλανηθῆναι ἀπὸ τοῦ θεοῦ, δεκαπλασιάσατε ἐπιστραφέντες ζητῆσαι αὐτόν (Baruch 4:28), the seeking ten times the wandering."
 
 - lemma: "δεκαπλασίως"
   senses:
@@ -1126,6 +1140,12 @@
       intransitive: true
       gloss: ["grumble", "grumbled", "grumbles", "grumbling"]
       why: "To murmur through a crowd, grumble (Exodus 15:24; 16:2, 7-8, against Moses and Aaron; Luke 15:2; 19:7). \"Grumble\" keeps it apart from γογγύζω \"murmur\"; the noun γογγυσμός is \"murmuring\"."
+
+- lemma: "διαγορεύω"
+  senses:
+    - sense: prescribe
+      gloss: ["prescribe", "prescribed", "prescribes", "prescribing"]
+      why: "(LXX, supplied.) To state expressly, lay down (διά + ἀγορεύω \"speak\"), of what a law says: ὡς ὁ νόμος διαγορεύει, \"as the law prescribes\" (Susanna 60-62)."
 
 - lemma: "διαγραφή"
   senses:
@@ -2119,6 +2139,12 @@
       gloss: ["burn through", "burned through", "burns through", "burning through"]
       why: "(LXX, supplied.) To burn through, set ablaze throughout (διά + φλέγω): ὡσεὶ πῦρ ὃ διαφλέξει δρυμόν (Psalm 82:15). \"Through\" renders the διά and keeps it apart from φλέγω \"flare\", καίω \"burn\" and κατακαίω \"burn up\"."
 
+- lemma: "διαφορά"
+  senses:
+    - sense: difference
+      gloss: ["difference", "differences"]
+      why: "(LXX, supplied.) A difference, distinction, the noun of διαφέρω, to carry apart, differ: οὐ μικρὰν ἔχει τὴν διαφορὰν ἐν ἑαυτοῖς λεγόμενα (Sirach Prologue 15), the books have no small difference when said in their own tongue."
+
 - lemma: "διαφορέω"
   senses:
     - sense: ransack
@@ -2733,6 +2759,13 @@
     - sense: double-bearing
       gloss: ["double-bearing"]
       why: "(LXX, supplied.) Bearing twice, bearing two crops or two kinds: οὐ κατασπερεῖς τὸν ἀμπελῶνά σου δίφορον, the vineyard sown so as to bear a second crop beside the vine (Deuteronomy 22:9). \"Double-bearing\" from δι- \"twice\" and φέρω \"bear\"; kept apart from διπλοῦς \"double\"."
+
+- lemma: "διφρεύω"
+  senses:
+    - sense: sit-on-chairs
+      verb: ["sit on chairs", "sat on chairs", "sat on chairs"]
+      gloss: ["sit on chairs", "sat on chairs", "sits on chairs", "sitting on chairs"]
+      why: "(LXX, supplied.) The verb of δίφρος \"chair\", to sit on a seat: καὶ ἐν τοῖς οἴκοις αὐτῶν οἱ ἱερεῖς διφρεύουσιν (Epistle of Jeremiah 1:30). \"Sit on chairs\" keeps the English of δίφρος and leaves κάθημαι \"sit\" its own; the plural because the subject is plural. The verb can also mean to drive a chariot (δίφρος a chariot's seat); \"in their houses\" shows a seat here."
 
 - lemma: "δίφρος"
   senses:
