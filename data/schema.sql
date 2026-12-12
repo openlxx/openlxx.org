@@ -473,6 +473,25 @@ CREATE TABLE witness_leaves (
   PRIMARY KEY (source, book, leaf)
 );
 
+-- Each manuscript's running text from Swete's apparatus (#217), verse by
+-- verse, for every manuscript his margin collates on all of the verse's
+-- leaves (witness_leaves): he notes only differences, so its text is ours
+-- with its first-hand readings applied, our words accented and its own
+-- unaccented as he prints them, abbreviations completed (#272). Where that
+-- can't be done text is NULL and status says why, so a fragment never stands
+-- for the manuscript's text. Correctors are left out; the text we print
+-- does not change.
+CREATE TABLE witness_texts (
+  source     TEXT NOT NULL,     -- 'swete'
+  manuscript TEXT NOT NULL,     -- 'A', 'ℵ', 'C', ... (witness_readings.manuscript)
+  ref        TEXT NOT NULL,     -- verses.ref
+  text       TEXT,              -- the verse in that manuscript; NULL unless status is 'complete'
+  status     TEXT NOT NULL,     -- 'complete'; or why not: 'abbreviated' (a reading our words don't
+                                -- complete), 'unplaced' (a note on the verse not matched to our
+                                -- words), 'spans' (a note running across verses)
+  PRIMARY KEY (source, manuscript, ref)
+);
+
 -- Build reports.
 CREATE TABLE lxx_coverage (        -- lemma and Strong's coverage per LXX book
   book TEXT PRIMARY KEY, status TEXT, tokens INTEGER, with_lemma INTEGER, lemma_pct REAL,

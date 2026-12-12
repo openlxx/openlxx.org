@@ -437,3 +437,101 @@ export function bAloneReport(): string {
   );
   return [B_ALONE_HEADER, ...lines].map((l) => l.join("\t") + "\n").join("");
 }
+
+// ---- Running texts (#217) -------------------------------------------------------
+
+/** A verse for `runningTexts`: its ref, Swete's number for it, our words (no punctuation) and its leaves. */
+export interface TextVerse {
+  readonly ref: string;
+  readonly sweteRef: string;
+  readonly words: readonly string[];
+  readonly leaves: readonly number[];
+}
+
+/**
+ * Each manuscript's running text from Swete's apparatus, verse by verse:
+ * `[source, manuscript, ref, text, status]` for every manuscript his margin
+ * collates on all of the verse's leaves (he notes only differences, so its
+ * text is ours with its first-hand readings applied). `status` is
+ * `complete`, or why TEXT is null instead: `abbreviated` (a reading our
+ * words don't complete, #272), `unplaced` (a note of its on the verse not
+ * matched to our words), `spans` (a note of its running across verses).
+ * A verse with a leaf whose margin isn't written is left out.
+ * (ponytail: one manuscript's overlapping readings apply in note order, the
+ * later winning, as in web/src/compare.ts.)
+ */
+export function runningTexts(
+  verses: readonly TextVerse[],
+  rows: readonly ApparatusRow[],
+  collated: ReadonlyMap<string, string | null>
+): [string, string, string, string | null, string][] {
+  const ref = (book: string, cv: string) => `${book}.${cv.replace(":", ".")}`;
+  const mine = rows.filter((r) => r.witness && r.status !== "misprint" && firstHand(r.witness));
+  const placed = groupRows(
+    mine.filter((r) => r.status === "ok" && r.common),
+    (r) => ref(r.book, r.common)
+  );
+  const unplaced = groupRows(
+    mine.filter((r) => r.status !== "ok" && DIFFERS.has(r.kind)),
+    (r) => ref(r.book, r.ref)
+  );
+  // the verses a note running across verses touches, by manuscript
+  const spans = new Set(
+    mine.flatMap((r) => {
+      const s = r.status === "ok" && r.common ? wordSpan(r.words) : null;
+      const m = manuscript(r.witness);
+      return s?.[1] ? [`${m} ${ref(r.book, r.common)}`, `${m} ${ref(r.book, s[1])}`] : [];
+    })
+  );
+  return verses.flatMap((v) => {
+    const book = v.ref.split(".")[0];
+    const margins = v.leaves.map((l) => collated.get(`${book}:${l}`) ?? null);
+    if (!margins.length || margins.includes(null)) return [];
+    const [first, ...rest] = margins.map((m) => collatedManuscripts(m!));
+    const text = textManuscript(book, v.sweteRef);
+    const mss = first.filter((m) => m !== text && rest.every((ms) => ms.includes(m)));
+    const unplacedHere = unplaced.get(ref(book, v.sweteRef)) ?? [];
+    return mss.map((m): [string, string, string, string | null, string] => {
+      const notes = (placed.get(v.ref) ?? []).filter(
+        (r) => manuscript(r.witness) === m && DIFFERS.has(r.kind)
+      );
+      const why = spans.has(`${m} ${v.ref}`)
+        ? "spans"
+        : unplacedHere.some((r) => manuscript(r.witness) === m)
+          ? "unplaced"
+          : notes.some((r) => r.op !== "om" && resolveReading(r.reading, r.matched) === null)
+            ? "abbreviated"
+            : null;
+      if (why) return ["swete", m, v.ref, null, why];
+      const slots = v.words.map((w) => ({ pre: [] as string[], word: [w], post: [] as string[] }));
+      for (const r of notes) {
+        const [first, , last] = wordSpan(r.words)!;
+        const [a, b] = [first - 1, Math.min(last, slots.length) - 1];
+        if (r.op === "om") {
+          for (let i = a; i <= b; i++) slots[i].word = [];
+          continue;
+        }
+        const read = resolveReading(r.reading, r.matched)!
+          .replaceAll("|", "")
+          .split(/\s+/u)
+          .filter(Boolean);
+        if (r.op === "pr") slots[a].pre = read;
+        else if (r.op === "+") slots[b].post = read;
+        else for (let i = a; i <= b; i++) slots[i].word = i === a ? read : [];
+      }
+      return [
+        "swete",
+        m,
+        v.ref,
+        slots.flatMap((s) => [...s.pre, ...s.word, ...s.post]).join(" "),
+        "complete",
+      ];
+    });
+  });
+}
+
+const groupRows = <T>(rows: readonly T[], key: (r: T) => string): Map<string, T[]> => {
+  const m = new Map<string, T[]>();
+  for (const r of rows) m.set(key(r), [...(m.get(key(r)) ?? []), r]);
+  return m;
+};

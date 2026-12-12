@@ -87,6 +87,7 @@ import {
   inScope,
   readApparatusRows,
   readCollated,
+  runningTexts,
   WITNESS_COLUMNS,
   witnessValues,
 } from "./witnesses.js";
@@ -982,17 +983,45 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     // Other manuscripts' readings (#217), from Swete's apparatus: the Old
     // Testament outside the deuterocanon.
     if (ot && bookField(book, "deuterocanonical") !== "yes") {
+      const sweteRows = readApparatusRows(`${APPARATUS}/${bookFileStem(book)}.tsv`).filter(inScope);
       yield* insert(
         "witness_readings",
         WITNESS_COLUMNS,
-        readApparatusRows(`${APPARATUS}/${bookFileStem(book)}.tsv`)
-          .filter(inScope)
-          .map((r) => witnessValues(r))
+        sweteRows.map((r) => witnessValues(r))
       );
+      const collated = readCollated(APPARATUS, id);
       yield* insert(
         "witness_leaves",
         ["source", "book", "leaf", "collated"],
-        [...readCollated(APPARATUS, id)].map(([k, c]) => ["swete", id, Number(k.split(":")[1]), c])
+        [...collated].map(([k, c]) => ["swete", id, Number(k.split(":")[1]), c])
+      );
+      // Each collated manuscript's running text, verse by verse (#217).
+      yield* insert(
+        "witness_texts",
+        ["source", "manuscript", "ref", "text", "status"],
+        runningTexts(
+          verses.flatMap(([ref, ws]) => {
+            const [sweteRef, leafFirst, , leafLast] =
+              where.get(ref.split(".").slice(1).join(".")) ?? [];
+            return typeof sweteRef === "string" &&
+              typeof leafFirst === "number" &&
+              typeof leafLast === "number"
+              ? [
+                  {
+                    ref,
+                    sweteRef,
+                    words: ws.map((w) => w.text),
+                    leaves: Array.from(
+                      { length: leafLast - leafFirst + 1 },
+                      (_, i) => leafFirst + i
+                    ),
+                  },
+                ]
+              : [];
+          }),
+          sweteRows,
+          collated
+        )
       );
       // The other editions' Greek manuscripts, in the same row format:
       // Brooke–McLean (#219; `collated` is the leaf's `# witnesses` line)
