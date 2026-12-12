@@ -271,6 +271,13 @@
       gloss: ["Gaddei"]
       why: "Greek Γαδδεί (4 Kingdoms 15:14), transliterated by the #182 scheme: Gaddei. One person in the Greek: Μαναὴμ υἱὸς Γαδδεὶ ἐκ Θαρσειλὰ (4 Kingdoms 15:14)."
 
+- lemma: "Γαδδίς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gaddis"]
+      why: "(LXX, supplied.) Greek Γαδδίς (1 Maccabees 2:2), transliterated by the #182 scheme: Gaddis. One person in the Greek: Ἰωάννης ὁ ἐπικαλούμενος Γαδδίς, the surname of Mattathias's son."
+
 - lemma: "Γάδερ"
   senses:
     - sense: name
@@ -330,6 +337,7 @@
   senses:
     - sense: name
       place: true
+      plural: "Gazara"
       gloss: ["Gazara"]
       why: "Greek Γαζαρά (Joshua 16:5), transliterated by the #182 scheme: Gazara. A place in the Greek: Γαβαὼν ἕως Γάζαρα (1 Chronicles 14:16)."
 
@@ -339,6 +347,15 @@
       person: true
       gloss: ["gazarene", "gazarenes"]
       why: "(LXX, supplied.) A class of Babylonian diviners, listed with the wise men, sorcerers, enchanters and Chaldeans (Daniel 2:27 σοφῶν καὶ φαρμακῶν καὶ ἐπαοιδῶν καὶ γαζαρηνῶν; 4:7; 5:7, 8, 11, 15): a foreign word given Greek endings, with no Greek stem. Kept transliterated as the Greek keeps it, lowercase, a class and not a people. For the owner."
+
+- lemma: "Γαζαρηνός"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Gazarenoi"
+      gloss: ["Gazarenos", "Gazarenoi"]
+      why: "Greek Γαζαρηνός (1 Maccabees 15:28), the people of Γάζαρα, transliterated by the #182 scheme: Gazarenos, plural Gazarenoi, the Greek plural. Its own lemma beside the lowercase γαζαρηνός, a class of diviners: κατακρατεῖτε τῆς Ἰόππης καὶ Γαζαρηνῶν (15:28, 35)."
 
 - lemma: "Γαζάωθ"
   senses:
@@ -905,6 +922,14 @@
       gloss: ["Gasein"]
       why: "Greek Γασείν (Joshua 18:15), transliterated by the #182 scheme: Gasein. A place in the Greek: ὅρια εἰς Γασείν ἐπὶ πηγὴν (Joshua 18:15)."
 
+- lemma: "Γάσηρα"
+  senses:
+    - sense: name
+      place: true
+      plural: "Gasera"
+      gloss: ["Gasera"]
+      why: "(LXX, supplied.) Swete's Γασήρων (1 Maccabees 4:15), a neuter plural spelled otherwise than Γαζηρά and Γάζαρα: its own lemma, the nominative Γάσηρα formed from the genitive. Transliterated by the #182 scheme: Gasera. A place in the Greek: ἐδίωξαν αὐτοὺς ἕως Γασήρων (1 Maccabees 4:15)."
+
 - lemma: "Γασιών"
   senses:
     - sense: name
@@ -1469,6 +1494,13 @@
       plural: "Gennera"
       gloss: ["Gennera"]
       why: "Greek τῶν Γεννήρων (2 Maccabees 13:24), read as a place in the plural, τὰ Γέννηρα, transliterated by the #182 scheme: Gennera. ἀπὸ Πτολεμαίδος ἕως τῶν Γεννήρων, a range of land; the nominative is not attested in our text."
+
+- lemma: "Γεννησάρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gennesar"]
+      why: "Greek Γεννησάρ (1 Maccabees 11:67), transliterated by the #182 scheme: Gennesar. A place in the Greek: ἐπὶ τὸ ὕδωρ τοῦ Γεννησάρ, a water named by it (11:67). (LXX, supplied.)"
 
 - lemma: "γέννησις"
   senses:
@@ -2290,6 +2322,12 @@
       person: true
       gloss: ["Gorgias"]
       why: "Greek Γοργίας (2 Maccabees 8:9, Γοργίαν), transliterated by the #182 scheme: Gorgias. One person in the Greek: Γοργίαν ἄνδρα στρατηγόν (8:9). (LXX, supplied.)"
+
+- lemma: "Γόρτυνα"
+  senses:
+    - sense: name
+      gloss: ["Gortyna"]
+      why: "Greek Γόρτυνα (1 Maccabees 15:23), transliterated by the #182 scheme: Gortyna. The accusative Γόρτυναν gives the first-declension nominative. A place in the Greek: in the list after εἰς τὴν Φασήλιδα (15:23)."
 
 - lemma: "Γόσομ"
   senses:

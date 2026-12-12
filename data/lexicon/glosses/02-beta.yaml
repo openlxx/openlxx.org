@@ -740,6 +740,12 @@
       gloss: ["walk", "walked", "walks", "walking"]
       why: "(LXX, supplied.) To step, walk, go on foot, the simple verb behind ἀναβαίνω, καταβαίνω, διαβαίνω: the delicate woman ἧς οὐχὶ πεῖραν ἔλαβεν ὁ ποὺς αὐτῆς βαίνειν ἐπὶ τῆς γῆς (Deuteronomy 28:56). \"Walk\" since βαδίζω has \"proceed\" and πατέω \"tread\"."
 
+- lemma: "βάις"
+  senses:
+    - sense: palm-branch
+      gloss: ["palm branch", "palm branches"]
+      why: "(LXX, supplied.) A palm branch, sent with a golden crown as a gift to a king: τὸν στέφανον τὸν χρυσοῦν, καὶ τὴν βάιν ἣν ἀπεστείλατε (1 Maccabees 13:37). \"Palm branch\" because φοῖνιξ has \"palm\" (the tree) and θαλλός \"frond\"."
+
 - lemma: "Βαισαφούτ"
   senses:
     - sense: name
@@ -1820,6 +1826,12 @@
       gloss: ["begrudge", "begrudged", "begrudges", "begrudging"]
       why: "(LXX, supplied.) To look on with an evil eye, grudge, envy; in the siege the tender man βασκανεῖ τῷ ὀφθαλμῷ his brother and wife and children, grudging them the flesh he eats (Deuteronomy 28:54, 56). Galatians 3:1 τίς ὑμᾶς ἐβάσκανεν, \"bewitched\", is the same verb in the sense of the evil eye's spell; that will need its own sense."
 
+- lemma: "Βασκαμά"
+  senses:
+    - sense: name
+      gloss: ["Baskama"]
+      why: "Greek Βασκαμά (1 Maccabees 13:23), transliterated by the #182 scheme: Baskama. Named once: ὡς δὲ ἤγγισεν τῆς Βασκαμά."
+
 - lemma: "βασκανία"
   senses:
     - sense: bewitchment
@@ -2135,11 +2147,32 @@
       gloss: ["Beerotha"]
       why: "(LXX, supplied.) Swete's Βεηρωθά (Joshua 18:25), spelled otherwise than Βειρών: a different form of the name, so its own lemma (#197). Greek Βεηρωθά, transliterated by the #182 scheme: Beerotha."
 
+- lemma: "Βεθβασί"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethbasi"]
+      why: "(LXX, supplied.) Greek Βεθβασί (1 Maccabees 9:62, 64), transliterated by the #182 scheme: Bethbasi. A place in the Greek: εἰς Βεθβασὶ τὴν ἐν τῇ ἐρήμῳ, καὶ ᾠκοδόμησεν τὰ καθῃρημένα αὐτῆς (9:62)."
+
 - lemma: "Βεθεγαιώ"
   senses:
     - sense: name
       gloss: ["Bethegaio"]
       why: "Greek Βεθεγαιώ (Joshua 18:21), transliterated by the #182 scheme: Bethegaio."
+
+- lemma: "Βεθζαχαριά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethzacharia"]
+      why: "(LXX, supplied.) Greek Βεθζαχαριά (1 Maccabees 6:32), transliterated by the #182 scheme: Bethzacharia. A place in the Greek: παρενέβαλεν εἰς Βεθζαχαριά (6:32), κατὰ τὴν ὁδὸν Βεθζαχαριά (6:33)."
+
+- lemma: "Βεθήλ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethel"]
+      why: "(LXX, supplied.) Greek Βεθήλ (1 Maccabees 9:50), transliterated by the #182 scheme: Bethel. Spelled with ε, not the αι of Βαιθήλ: a different form of the name, so its own lemma (#197). A place in the Greek: one of the πόλεις ὀχυράς built, καὶ τὴν Βεθήλ (9:50)."
 
 - lemma: "Βεθλέεμ"
   senses:
@@ -2147,12 +2180,34 @@
       gloss: ["Bethleem"]
       why: "Greek Βεθλέεμ (Genesis 48:7), transliterated by the #182 scheme: Bethleem."
 
+- lemma: "Βεθσά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethsa"]
+      why: "Greek Βεθσά (1 Maccabees 12:40), transliterated by the #182 scheme: Bethsa. A place in the Greek: ἀπάρας ἦλθεν εἰς Βεθσά (1 Maccabees 12:40, 41)."
+
+- lemma: "Βεθσουρά"
+  senses:
+    - sense: name
+      place: true
+      plural: "Bethsoura"
+      gloss: ["Bethsoura"]
+      why: "(LXX, supplied.) Swete's Βεθσουρά (1 Maccabees 4:61), spelled otherwise than Βαιθσουρά: a different form of the name, so its own lemma (#197). Declined both as a feminine (τὴν Βεθσουρά) and as a plural (ἐν Βεθσούροις, 4:29), so the plural keeps the one form. Greek Βεθσουρά, transliterated by the #182 scheme: Bethsoura. A place in the Greek: παρενέβαλον ἐν Βεθσούροις (1 Maccabees 4:29)."
+
 - lemma: "Βεθσουρών"
   senses:
     - sense: name
       place: true
       gloss: ["Bethsouron"]
       why: "(LXX, supplied.) Greek Βεθσουρών (2 Maccabees 11:5), transliterated by the #182 scheme: Bethsouron. A place in the Greek: συνεγγίσας Βεθσουρών, ὄντι μὲν ἐρυμνῷ χωρίῳ (11:5). A form of its own beside Βαιθσουρά."
+
+- lemma: "Βεθωρών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethoron"]
+      why: "(LXX, supplied.) Greek Βεθωρών (1 Maccabees 7:39), transliterated by the #182 scheme: Bethoron. Spelled with ε, not the αι of Βαιθωρών: a different form of the name, so its own lemma (#197). A place in the Greek: παρενέβαλον ἐν Βεθωρών (7:39)."
 
 - lemma: "βειρά"
   senses:
@@ -2199,6 +2254,12 @@
       dative: "with"
       gloss: ["shaft", "shafts"]
       why: "A missile, an arrow or dart: τὰ βέλη μου (Deuteronomy 32:23, 42); Ephesians 6:16 τὰ βέλη τοῦ πονηροῦ. \"Shaft\" keeps it apart from τόξευμα \"arrow\" and βολίς \"dart\". (LXX form supplied.)"
+
+- lemma: "βελοστασία"
+  senses:
+    - sense: battery
+      gloss: ["battery", "batteries"]
+      why: "(LXX, supplied.) A station for missiles (βέλος \"dart\" + στάσις), a place where engines for hurling are set up against a wall: ἐποίησεν ἐπ’ αὐτοὺς βελοστασίας καὶ μηχανάς (1 Maccabees 6:20), with μηχανή \"engine\" beside it. \"Battery\" keeps it apart from βελόστασις \"siege engine\" and μηχανή \"engine\"."
 
 - lemma: "βελόστασις"
   senses:
@@ -2251,6 +2312,13 @@
       person: true
       gloss: ["Bennaias"]
       why: "Greek Βενναίας (1 Chronicles 11:34), transliterated by the #182 scheme: Bennaias."
+
+- lemma: "Βερέα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Berea"]
+      why: "(LXX, supplied.) Greek Βερέα, accusative Βερέαν (1 Maccabees 9:4), transliterated by the #182 scheme: Berea. A place in the Greek: ἐπορεύθησαν εἰς Βερέαν (9:4)."
 
 - lemma: "βερεχθάν"
   senses:
@@ -2401,6 +2469,13 @@
       gloss: ["Bezaith"]
       why: "Greek Βηζαίθ (1 Chronicles 7:31), transliterated by the #182 scheme: Bezaith."
 
+- lemma: "Βηζέθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bezeth"]
+      why: "(LXX, supplied.) Greek Βηζέθ (1 Maccabees 7:19), transliterated by the #182 scheme: Bezeth. A place in the Greek: παρενέβαλεν ἐν Βηζέθ (7:19)."
+
 - lemma: "Βηθαβαρείμ"
   senses:
     - sense: name
@@ -2438,6 +2513,13 @@
     - sense: name
       gloss: ["Bethacham"]
       why: "Greek Βηθαχάμ (2 Esdras 13:14), transliterated by the #182 scheme: Bethacham."
+
+- lemma: "Βηθδαγών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bethdagon"]
+      why: "(LXX, supplied.) Greek Βηθδαγών (1 Maccabees 10:83), transliterated by the #182 scheme: Bethdagon. A place in the Greek: εἰσῆλθον εἰς Βηθδαγὼν τὸ εἰδώλιον αὐτῶν (10:83)."
 
 - lemma: "Βηθελισούβ"
   senses:
@@ -3026,6 +3108,20 @@
     - sense: name
       gloss: ["Bosorra"]
       why: "Greek Βοσόρρα (Genesis 36:33), transliterated by the #182 scheme: Bosorra."
+
+- lemma: "Βοσσόρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bossor"]
+      why: "(LXX, supplied.) Swete's Βοσσόρ (1 Maccabees 5:26), spelled with σσ, otherwise than Βοσόρ: its own lemma. Transliterated by the #182 scheme: Bossor. A town: εἰς Βοσσορὰ καὶ Βοσσόρ ... πᾶσαι αἱ πόλεις αὗται (5:26)."
+
+- lemma: "Βοσσορά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Bossora"]
+      why: "(LXX, supplied.) Swete's Βοσσορά (1 Maccabees 5:26), spelled otherwise than Βοσόρρα: its own lemma. Transliterated by the #182 scheme: Bossora. A town: εἰς Βοσσορὰ ... πᾶσαι αἱ πόλεις αὗται (5:26)."
 
 - lemma: "βόστρυχος"
   senses:

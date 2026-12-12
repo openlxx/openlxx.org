@@ -71,6 +71,17 @@
       gloss: ["living abroad"]
       why: "(LXX, supplied.) Life as a stranger (ξένος) in a foreign land (ξενιτεύω \"live abroad\"): ἥλιον δὲ ἀβλαβῆ φιλοτίμου ξενιτείας (Wisdom 18:3). \"Living abroad\" keeps it apart from the παροικ- words, \"sojourn\"."
 
+- lemma: "ξενολογέω"
+  senses:
+    - sense: recruit-foreigners
+      intransitive: true
+      verb: ["recruit foreigners", "recruited foreigners", "recruited foreigners"]
+      gloss: ["recruit foreigners", "recruited foreigners", "recruits foreigners", "recruiting foreigners"]
+      why: "(LXX, supplied.) To gather (λέγω \"collect\") foreigners (ξένος), hired soldiers: ἀπῆρεν εἰς Ἀντιοχίαν· καὶ ἐξενολόγει (1 Maccabees 4:35), Lysias raising a new army."
+    - sense: recruit
+      gloss: ["recruit", "recruited", "recruits", "recruiting"]
+      why: "(LXX, supplied.) The same verb with its object stated, the foreign troops themselves: τῶν ξένων δυνάμεων ὧν ἐξενολόγησεν (1 Maccabees 11:38), where \"recruited foreigners\" would name the foreigners twice beside ξένων. Chosen by word override."
+
 - lemma: "ξένος"
   senses:
     - sense: guest

@@ -1286,6 +1286,13 @@
       gloss: ["Karithiareim"]
       why: "(LXX, supplied.) Swete's Καριθιαρείμ (2 Esdras 17:29), spelled otherwise than Καριαθιαρείμ: a different form of the name, so its own lemma (#197). Greek Καριθιαρείμ, transliterated by the #182 scheme: Karithiareim."
 
+- lemma: "Καρίς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Karis"]
+      why: "Greek Καρίς (1 Maccabees 15:23), transliterated by the #182 scheme: Karis. The nominative is not in our text; the accusative Καρίδα gives it (as Φασηλίς, Φασήλιδα). A place in the Greek: εἰς τὴν Καρίδα (15:23)."
+
 - lemma: "Καριώθ"
   senses:
     - sense: name
@@ -1336,6 +1343,13 @@
     - sense: name
       gloss: ["Karnain"]
       why: "Greek Καρνάιν (Genesis 14:5), transliterated by the #182 scheme: Karnain."
+
+- lemma: "Καρνέιν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Karnein"]
+      why: "(LXX, supplied.) Swete's Καρνέιν (1 Maccabees 5:26), spelled otherwise than Καρνάιν (5:43): its own lemma. Transliterated by the #182 scheme: Karnein. A town: καὶ Καρνέιν· πᾶσαι αἱ πόλεις αὗται (5:26)."
 
 - lemma: "Κάρνιον"
   senses:
@@ -1558,6 +1572,13 @@
       gloss: ["tin"]
       why: "(LXX, supplied.) Tin, among the metals that must pass through fire (Numbers 31:22 καὶ μολίβου καὶ κασσιτέρου, \"and of lead and of tin\")."
 
+- lemma: "Κασφώρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kasphor"]
+      why: "(LXX, supplied.) Greek Κασφώρ (1 Maccabees 5:26), transliterated by the #182 scheme: Kasphor. A town: one of the list closed by πᾶσαι αἱ πόλεις αὗται (5:26)."
+
 - lemma: "κατά"
   senses:
     - sense: according-to
@@ -1776,6 +1797,12 @@
     - sense: condemnation
       gloss: ["condemnation", "condemnations"]
       why: "(LXX, supplied.) A finding against, the noun of καταγινώσκω \"condemn\": κατάγνωσις πονηρὰ ἐπὶ διγλώσσου (Sirach 5:14). \"Condemnation\" follows καταγινώσκω; καταδίκη has it too, and the two lemmas do not meet in one verse."
+
+- lemma: "καταγογγύζω"
+  senses:
+    - sense: murmur
+      gloss: ["murmur", "murmured", "murmurs", "murmuring"]
+      why: "(LXX, supplied.) To murmur against (κατά + γογγύζω \"murmur\"): πᾶσαι αἱ δυνάμεις καταγογγύζουσιν κατὰ τοῦ Δημητρίου (1 Maccabees 11:39). \"Murmur\", sharing γογγύζω's English; the κατά that follows gives \"against\", so the gloss does not repeat it."
 
 - lemma: "καταγράφω"
   senses:
@@ -2450,6 +2477,12 @@
       gloss: ["scoff", "scoffed", "scoffs", "scoffing"]
       why: "(LXX, supplied.) To mock at, jeer (μῶκος \"mockery\"): of the couriers, ἐγένοντο ὡς καταγελῶντες αὐτῶν καὶ καταμωκώμενοι (2 Chronicles 30:10). \"Scoff\" keeps it apart from καταγελάω \"laugh at\", ἐμπαίζω \"mock\" and μυκτηρίζω \"deride\". Deponent, rendered active."
 
+- lemma: "καταναγκάζω"
+  senses:
+    - sense: enforce
+      gloss: ["enforce", "enforced", "enforces", "enforcing"]
+      why: "(LXX, supplied.) To compel, press a thing upon people by force (κατά + ἀναγκάζω): οἱ παρὰ τοῦ βασιλέως οἱ καταναγκάζοντες τὴν ἀποστασίαν (1 Maccabees 2:15), the king's men pressing the apostasy on the town. \"Enforce\" because ἀναγκάζω has \"coerce\", καταβιάζομαι \"compel\", βιάζομαι \"force\" and παραβιάζομαι \"constrain\"."
+
 - lemma: "Κατανάθ"
   senses:
     - sense: name
@@ -2949,6 +2982,13 @@
       gloss: ["extinguish", "extinguished", "extinguishes", "extinguishing"]
       why: "(LXX, supplied.) To put out, quench completely (κατά + σβέννυμι \"quench\"): μακρόθυμος ἀνὴρ κατασβέσει κρίσεις (Proverbs 15:18a), ἀνὴρ δὲ πανοῦργος κατασβέσει αὐτάς (28:2)."
 
+- lemma: "κατασείω"
+  senses:
+    - sense: shake-down
+      verb: ["shake down", "shook down", "shaken down"]
+      gloss: ["shake down", "shook down", "shaken down", "shakes down", "shaking down"]
+      why: "(LXX, supplied.) To shake down (κατά + σείω \"shake\"), and so to wave or brandish: of horsemen on both flanks, κατασείοντες καὶ καταφρασσόμενοι ἐν ταῖς φάλαγξιν (1 Maccabees 6:38). \"Shake down\" renders both halves."
+
 - lemma: "Κατασέμ"
   senses:
     - sense: name
@@ -3225,6 +3265,13 @@
       gloss: ["possession", "possessions"]
       why: "A holding, possession (Genesis 17:8 εἰς κατάσχεσιν αἰώνιον \"for everlasting possession\"; Acts 7:5, 45, which recall it)."
 
+- lemma: "κατασχίζω"
+  senses:
+    - sense: split-up
+      verb: ["split up", "split up", "split up"]
+      gloss: ["split up", "splits up", "splitting up"]
+      why: "(LXX, supplied.) To split down, tear to pieces (κατά + σχίζω \"split\"): τὰ βιβλία τοῦ νόμου ... ἐνεπύρισαν πυρὶ κατασχίσαντες (1 Maccabees 1:56), the books of the law torn up and burned. \"Split up\" keeps it with σχίζω \"split\" and apart from διασχίζω \"sever\"."
+
 - lemma: "κατατάσσω"
   senses:
     - sense: consign
@@ -3405,6 +3452,12 @@
     - sense: torpor
       gloss: ["torpor", "torpors"]
       why: "(LXX, supplied.) A bearing down (κατά + φέρω), a heavy sinking into sleep: παρὰ μικρὸν ὠλίσθησα ἐν καταφορᾷ ὕπνου (Psalms of Solomon 16:1). \"Torpor\" because \"drowsiness\" is taken and the -ing of the verb sink is another lemma's."
+
+- lemma: "καταφράσσω"
+  senses:
+    - sense: barricade
+      gloss: ["barricade", "barricaded", "barricades", "barricading"]
+      why: "(LXX, supplied.) To fence in, cover over, protect on every side (κατά + φράσσω \"fence\"): κατασείοντες καὶ καταφρασσόμενοι ἐν ταῖς φάλαγξιν (1 Maccabees 6:38), the cavalry covered in the phalanxes. \"Barricade\" keeps it apart from ὀχυρόω \"secure\" and the verbs \"fortify\" and \"fence\"."
 
 - lemma: "καταφρονέω"
   senses:
@@ -4261,6 +4314,13 @@
       gloss: ["Kenaios", "Kenaioi"]
       why: "Greek Κεναῖος (Genesis 15:19), transliterated by the #182 scheme: Kenaios, plural Kenaioi, the Greek plural."
 
+- lemma: "Κενδεβαῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Kendebaios"]
+      why: "Greek Κενδεβαῖος (1 Maccabees 15:38), transliterated by the #182 scheme: Kendebaios. One person in the Greek: τὸν Κενδεβαῖον ἐπιστράτηγον τῆς παραλίας (15:38), ἐτροπώθη Κενδεβαῖος καὶ ἡ παρεμβολὴ αὐτοῦ (16:8)."
+
 - lemma: "Κενέζ"
   senses:
     - sense: name
@@ -4551,6 +4611,13 @@
       person: true
       gloss: ["guardian", "guardians"]
       why: "(LXX, supplied.) One who cares for (κήδομαι \"care\"; κηδεμονία \"solicitude\"): τὸν κηδεμόνα τῶν ὁμοεθνῶν (2 Maccabees 4:2), the guardian of the compatriots."
+
+- lemma: "Κῆδες"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Kedes"]
+      why: "Greek Κῆδες (1 Maccabees 11:63), transliterated by the #182 scheme: Kedes; spelled with η, so its own lemma beside Κέδες, with the same English. A place in the Greek: εἰς Κῆδες τὴν ἐν τῇ Γαλιλαίᾳ (11:63). (LXX, supplied.)"
 
 - lemma: "κηλιδόω"
   senses:
@@ -5029,7 +5096,7 @@
 - lemma: "κλίμαξ"
   senses:
     - sense: ladder
-      gloss: ["ladder"]
+      gloss: ["ladder", "ladders"]
       why: "(LXX, supplied.) A ladder, staircase (Genesis 28:12, Jacob's ladder; John 1:51 alludes to it without the word)."
     - sense: staircase
       gloss: ["staircase", "staircases"]
@@ -5138,6 +5205,12 @@
     - sense: nettle
       gloss: ["nettle", "nettles"]
       why: "(LXX, supplied.) A nettle: ἀντὶ πυροῦ ἄρα ἐξέλθοι μοι κνίδη (Job 31:40)."
+
+- lemma: "Κνίδος"
+  senses:
+    - sense: name
+      gloss: ["Knidos"]
+      why: "Greek Κνίδος (1 Maccabees 15:23), transliterated by the #182 scheme: Knidos. In the list of places written to: καὶ Γόρτυναν καὶ Κνίδον (15:23)."
 
 - lemma: "κνίζω"
   senses:
@@ -5263,6 +5336,14 @@
       verb: ["lay to rest", "laid to rest", "laid to rest"]
       gloss: ["lay to rest", "laid to rest", "lays to rest", "laying to rest"]
       why: "(LXX sense, supplied.) Of the dead, to lay to rest: ἐκοίμισαν αὐτὸν ἐπὶ τῆς κλίνης (2 Chronicles 16:14), Asa laid on his bier, as κοιμάομαι \"lie down\" is said of dying. \"Lulled him\" would be wrong of a corpse. Chosen by form row."
+
+- lemma: "κοινολογέομαι"
+  senses:
+    - sense: talk-together
+      intransitive: true
+      verb: ["talk together", "talked together", "talked together"]
+      gloss: ["talk together", "talked together", "talks together", "talking together"]
+      why: "(LXX, supplied.) Deponent, κοινός \"common\" + λόγος: to speak in common, confer. πάντες περὶ ἀγαθῶν ἐκοινολόγουν (1 Maccabees 14:9), the old men sitting in the squares. \"Talk together\" renders both halves and keeps it apart from ἀνακοινόω \"confer\"; the noun κοινολογία is \"conference\"."
 
 - lemma: "κοινολογία"
   senses:
@@ -5505,6 +5586,12 @@
       gloss: ["convey", "conveyed", "conveys", "conveying"]
       why: "The active, to carry or bring something to someone: Esras was told κομίσαι τὸν νόμον, and ἐκόμισεν τὸν νόμον παντὶ τῷ πλήθει (1 Esdras 9:39-40). \"Convey\" keeps it apart from φέρω and its compounds; the middle keeps \"recover\" and \"get\"."
 
+- lemma: "κόμμα"
+  senses:
+    - sense: stamp
+      gloss: ["stamp", "stamps"]
+      why: "(LXX, supplied.) From κόπτω \"strike\": what is struck, the stamp of a coin: ποιῆσαι κόμμα ἴδιον νόμισμα τῆς χώρας σου (1 Maccabees 15:6), the right to strike coin. \"Stamp\" keeps the striking; νόμισμα is \"coin\"."
+
 - lemma: "κόμπος"
   senses:
     - sense: vaunt
@@ -5653,6 +5740,10 @@
       verb: ["cut to pieces", "cut to pieces", "cut to pieces"]
       gloss: ["cut to pieces", "cuts to pieces", "cutting to pieces"]
       why: "(LXX.) In battle, with persons as object: to cut down, slaughter (Judges 1:4 ἔκοψαν αὐτοὺς ἐν Βέζεκ, \"they cut them to pieces in Bezek\"; 1:5, 17). Its noun is κοπή \"slaughter\" (Genesis 14:17). \"Cut to pieces\" keeps it apart from κατακόπτω \"cut down\" and πατάσσω \"strike\"."
+    - sense: tire-out
+      verb: ["tire out", "tired out", "tired out"]
+      gloss: ["tire out", "tired out", "tires out", "tiring out"]
+      why: "To wear out, tire, as by toil (κόπος \"toil\"): Ἵνα τί ἔκοψας πάντα τὸν λαὸν τοῦτον πολέμου μὴ ἐνεστηκότος ἡμῖν; (1 Maccabees 12:44), a whole people led out with no war at hand. Kept apart from \"beat\", \"chop\" and the middle \"bewail\"; κοπιάω has \"weary\". Chosen by form row."
 
 - lemma: "κόπωσις"
   senses:
@@ -6303,6 +6394,12 @@
       gloss: ["secret"]
       why: "(LXX, supplied.) Hidden, secret; in Ruth 4:1 the vocative κρύφιε, Boaz calling the kinsman without naming him: κάθισον ὧδε, κρύφιε \"sit here, secret [one]\". It shares \"secret\" with κρυφαῖος, a near twin of the same stem; κρυπτός has \"hidden\"."
 
+- lemma: "κρυφός"
+  senses:
+    - sense: hiding-place
+      gloss: ["hiding place", "hiding places"]
+      why: "(LXX, supplied.) A hidden place, a place to hide in (the stem of κρύπτω \"hide\", κρυφῇ \"secretly\"); masculine, as the article shows: κατέβησαν ... εἰς τοὺς κρυφοὺς ἐν τῇ ἐρήμῳ (1 Maccabees 2:31), οὐδὲ ἐνέφραξαν τοὺς κρυφούς (2:36), ἐν τοῖς κρυφοῖς (2:41). The nominative is not in our text; κρυφός is the lemma the accent of κρυφούς gives. \"Hiding place\" keeps it apart from κρυπτός \"hidden\" and κρύφιος \"secret\"."
+
 - lemma: "κτάομαι"
   senses:
     - sense: acquire
@@ -6676,6 +6773,12 @@
       gloss: ["Kyrenaios", "Kyrenaioi"]
       why: "(LXX, supplied.) Greek Κυρηναῖος (2 Maccabees 2:23), one of Κυρήνη, transliterated by the #182 scheme: Kyrenaios, plural Kyrenaioi, the Greek plural. One person in the Greek: Ἰάσωνος τοῦ Κυρηναίου (2 Maccabees 2:23)."
 
+- lemma: "Κυρήνη"
+  senses:
+    - sense: name
+      gloss: ["Kyrene"]
+      why: "Greek Κυρήνη (1 Maccabees 15:23), transliterated by the #182 scheme: Kyrene. The last in the list of places written to: καὶ Κύπρον καὶ Κυρήνην (15:23); its people are Κυρηναῖοι."
+
 - lemma: "κυρία"
   senses:
     - sense: mistress
@@ -6711,6 +6814,9 @@
       anarthrous: "[the]"
       gloss: ["lord", "lords"]
       why: "Lord, whether God or a human lord (a slave's master, an owner, a husband, a courteous \"lord\" to a man), in any case or number, with or without the article and whatever Swete's capital: always the lower-case gloss \"lord\", and context makes clear who is meant (owner, 2026-12-02, #130: \"just make them ALWAYS 'lord', and context will clarify\"). This replaces the earlier \"Lord\" for God against a `master` sense \"lord\" for a human. The article follows the Greek: ὁ κύριος \"the lord\", anarthrous κύριος \"[the] lord\", the vocative κύριε \"lord\"; Κύριος ὁ θεός is \"the lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (data/literal/README.md \"κύριος\")."
+    - sense: valid
+      gloss: ["valid"]
+      why: "(LXX, supplied.) The adjective: having authority, in force, valid, of terms agreed: ὃ ἐὰν προσθῶσιν ἢ ἀφέλωσιν ἔσται κύρια (1 Maccabees 8:30), what they add or take away will be valid. The opposite of ἄκυρος \"invalid\". Not the person \"lord\": the neuter plural is said of things written."
 
 - lemma: "Κῦρος"
   senses:

@@ -1027,6 +1027,13 @@
       gloss: ["habit", "habits"]
       why: "(LXX, supplied.) A custom, habitual way (Genesis 31:35 τὰ κατ’ ἐθισμὸν τῶν γυναικίων, Rachel's period). \"Habit\" leaves \"custom\" for ἔθος (Luke 1:9)."
 
+- lemma: "ἐθνάρχης"
+  senses:
+    - sense: nation-ruler
+      person: true
+      gloss: ["nation ruler", "nation rulers"]
+      why: "(LXX, supplied.) ἔθνος \"nation\" + ἄρχω \"rule\": a ruler of a nation. εἶναι στρατηγὸς καὶ ἐθνάρχης τῶν Ἰουδαίων (1 Maccabees 14:47), a title given to Simon beside high priest and general. \"Nation ruler\" renders both halves, as τοπάρχης is \"local ruler\"; 2 Corinthians 11:32."
+
 - lemma: "ἐθνηδόν"
   senses:
     - sense: nation-by-nation
@@ -1671,6 +1678,11 @@
       verb: ["step out", "stepped out", "stepped out"]
       gloss: ["step out", "stepped out", "steps out", "stepping out"]
       why: "(LXX, supplied.) To step out, go out of (ἐκ + βαίνω \"step\"): the priests bearing the ark ἐκβῆναι ἐκ τοῦ Ἰορδάνου, Ἔκβητε, ἐξέβησαν (Joshua 4:16-18); Hebrews 11:15 ἐξέβησαν. \"Step out\" keeps it apart from ἐξέρχομαι \"go forth\" and ἐκπορεύομαι \"go out\", and matches διαβαίνω \"go across\" only in its root."
+    - sense: turn-out
+      intransitive: true
+      verb: ["turn out", "turned out", "turned out"]
+      gloss: ["turn out", "turned out", "turns out", "turning out"]
+      why: "(LXX, supplied.) Of events, to come out, turn out (a thing steps out into being): οὐχ οἷα ἐνετείλατο αὐτῷ ὁ βασιλεὺς ἐξέβη (1 Maccabees 4:27), of what the king commanded. Chosen by word override. \"Turn out\" is shared with ἀποβαίνω's sense of the same meaning."
 
 - lemma: "ἐκβάλλω"
   senses:
@@ -3715,6 +3727,12 @@
       gloss: ["mercy", "mercies"]
       why: "Mercy."
 
+- lemma: "ἑλέπολις"
+  senses:
+    - sense: city-taker
+      gloss: ["city-taker", "city-takers"]
+      why: "(LXX, supplied.) A siege engine, named from its work (ἑλεῖν \"take\" + πόλις \"city\"): ἐποίησεν ἑλέπολιν καὶ προσήγαγεν τῇ πόλει, and men leap from it into the city (1 Maccabees 13:43-44). \"City-taker\" renders the two parts; \"engine\" is μηχάνημα's and \"tower\" πύργος's, in the same verse."
+
 - lemma: "ἐλευθερία"
   senses:
     - sense: freedom
@@ -3726,6 +3744,13 @@
     - sense: free
       gloss: ["free"]
       why: "Free, not a slave (Exodus 21:2, the Ἐβραῖος servant ἀπελεύσεται ἐλεύθερος δωρεάν in the seventh year; 21:26-27; John 8:36; Galatians 4:22-31). (LXX form supplied.)"
+
+- lemma: "Ἐλεύθερος"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Eleutheros"]
+      why: "Greek Ἐλεύθερος (1 Maccabees 12:30), transliterated by the #182 scheme: Eleutheros; the river's name, kept apart from the common adjective ἐλεύθερος \"free\". A place in the Greek, with ποταμός beside it: διέβησαν γὰρ τὸν Ἐλεύθερον ποταμόν (1 Maccabees 12:30)."
 
 - lemma: "ἐλευθερόω"
   senses:
@@ -4222,6 +4247,12 @@
       gloss: ["marsh", "marshes"]
       why: "(LXX, supplied.) A marsh, a reed bed by a river (Exodus 2:3 εἰς τὸ ἕλος παρὰ τὸν ποταμόν; 2:5 ἐν τῷ ἕλει)."
 
+- lemma: "Ἐλούλ"
+  senses:
+    - sense: name
+      gloss: ["Eloul"]
+      why: "(LXX, supplied.) Greek Ἐλούλ (1 Maccabees 14:27), transliterated by the #182 scheme: Eloul. A month's name in the Greek: Ὀκτωκαιδεκάτῃ Ἐλούλ, ἔτους δευτέρου ἑβδομηκοστοῦ καὶ ἑκατοστοῦ (14:27), a date."
+
 - lemma: "ἐλπίζω"
   senses:
     - sense: hope
@@ -4482,6 +4513,13 @@
       gloss: ["Emmanouel"]
       why: "Greek Ἐμμανουήλ (Isaiah 7:14), transliterated by the #182 scheme: Emmanouel."
 
+- lemma: "Ἐμμαούμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Emmaoum"]
+      why: "(LXX, supplied.) Greek Ἐμμαούμ (1 Maccabees 4:3), spelled otherwise than Ἀμμαούμ (3:57): its own lemma. Transliterated by the #182 scheme: Emmaoum. A place in the Greek: τὴν δύναμιν τοῦ βασιλέως τὴν ἐν Ἐμμαούμ (1 Maccabees 4:3)."
+
 - lemma: "ἐμμελέτημα"
   senses:
     - sense: exercise
@@ -4617,6 +4655,14 @@
       verb: ["fix in", "fixed in", "fixed in"]
       gloss: ["fix in", "fixed in", "fixes in", "fixing in"]
       why: "(LXX, supplied.) To fix, plant or stick in (ἐν + πήγνυμι \"pitch\"): Ehud ἐνέπηξεν αὐτὴν ἐν τῇ κοιλίᾳ αὐτοῦ, the sword in Eglon's belly (Judges 3:21). \"Fix in\" keeps it apart from πήγνυμι \"pitch\" (the tent peg of Judges 4:21 ἔπηξεν)."
+
+- lemma: "ἐμπηδάω"
+  senses:
+    - sense: leap
+      intransitive: true
+      verb: ["leap", "leapt", "leapt"]
+      gloss: ["leap", "leapt", "leaps", "leaping"]
+      why: "(LXX, supplied.) ἐν + πηδάω \"leap\": to leap in or upon. With εἰς after it the preposition already says \"into\" (ἐνεπήδησεν Ἰωναθὰν ... εἰς τὸν Ἰορδάνην, 1 Maccabees 9:48), so the gloss is \"leap\", not \"leap in\" (εἰσπηδάω's), which would say \"in into\"."
 
 - lemma: "ἐμπίμπρημι"
   senses:
@@ -4778,6 +4824,13 @@
       person: true
       gloss: ["merchant", "merchants"]
       why: "A merchant, trader (Genesis 23:16, silver approved ἐμπόροις, Swete's ἐνπόροις; Matthew 13:45; Revelation 18:3)."
+
+- lemma: "ἐμπορπόω"
+  senses:
+    - sense: buckle-on
+      verb: ["buckle on", "buckled on", "buckled on"]
+      gloss: ["buckle on", "buckled on", "buckles on", "buckling on"]
+      why: "(LXX, supplied.) To fasten on with a brooch or buckle, the verb of πόρπη \"buckle\": περιβαλέσθαι πορφύραν καὶ ἐνπορποῦσθαι πόρπην χρυσῆν (1 Maccabees 14:44, Swete's ἐν- spelling), a golden buckle worn with the purple. \"Buckle on\" keeps the verb beside its noun."
 
 - lemma: "ἔμπροσθεν"
   senses:
@@ -6455,6 +6508,13 @@
       gloss: ["extraordinary"]
       why: "(LXX, supplied.) Out of the ordinary, distinguished (ἐξ + ἄλλος): ὁ Δαυεὶδ ἐνδεδυκὼς στολὴν ἔξαλλον (2 Kingdoms 6:14). \"Extraordinary\" is the word's own sense."
 
+- lemma: "ἐξαλλοτριόω"
+  senses:
+    - sense: estrange-utterly
+      verb: ["estrange utterly", "estranged utterly", "estranged utterly"]
+      gloss: ["estrange utterly", "estranged utterly", "estranges utterly", "estranging utterly"]
+      why: "(LXX, supplied.) To make wholly other, estrange utterly (ἐκ + ἀλλοτριόω \"estrange\"): πρὸς τὸ μὴ ἐξαλλοτριωθῆναι ὑμῶν (1 Maccabees 12:10), of a friendship not to lapse. \"Estrange utterly\" keeps it beside ἀλλοτριόω \"estrange\", the ἐκ- compound complete."
+
 - lemma: "ἐξαμαρτάνω"
   senses:
     - sense: miss
@@ -6641,6 +6701,10 @@
       verb: ["strike up", "struck up", "struck up"]
       gloss: ["strike up", "struck up", "strikes up", "striking up"]
       why: "(LXX, supplied.) To begin, lead off, strike up a song for others to take up (Exodus 15:21 ἐξῆρχεν δὲ αὐτῶν Μαριάμ, \"but Miriam was striking up for them\"), with the genitive of those led. \"Strike up\" is the musical phrase; πατάσσω has \"strike\"."
+    - sense: begin
+      verb: ["begin", "began", "begun"]
+      gloss: ["begin", "began", "begun", "begins", "beginning"]
+      why: "The middle ἐξάρχομαι with an infinitive, to begin doing: ἐξήρξατο τύπτειν καὶ ἀναβαίνειν (1 Maccabees 9:66), no song struck up. \"Begin\", shared with ἄρχω (lemmas may share a gloss)."
 
 - lemma: "ἐξασθενέω"
   senses:
@@ -7233,6 +7297,12 @@
       gloss: ["scorn", "scorned", "scorns", "scorning"]
       why: "To count as nothing, treat with contempt, scorn (ἐκ + οὐθέν \"nothing\"): ὅτι οὐ σὲ ἐξουθενήκασιν \"that they have not scorned you\" (1 Kingdoms 8:7); Luke 18:9; Romans 14:3, 10. \"Scorn\" keeps it apart from καταφρονέω \"despise\" and from ἐξουδενόω \"set at naught\"."
 
+- lemma: "ἐξουθένωσις"
+  senses:
+    - sense: scorn
+      gloss: ["scorn"]
+      why: "(LXX, supplied.) A counting as nothing, scorn, the noun of ἐξουθενέω \"scorn\" (ἐκ + οὐθέν \"nothing\"): τιμὴ αὐτῆς εἰς ἐξουθένωσιν (1 Maccabees 1:39), her honor turned into scorn. It shares \"scorn\" with its verb, as ἀτιμία shares \"dishonor\" with ἀτιμάζω, and stays apart from ἐξουδένωσις \"contempt\"."
+
 - lemma: "ἐξουσία"
   senses:
     - sense: authority
@@ -7686,6 +7756,12 @@
       gloss: ["aid", "aided", "aids", "aiding"]
       why: "(LXX, supplied.) ἐπί + ἀρήγω \"help\": διὰ τὴν ἐπαρήγουσαν αὐτῷ τοῦ κυρίου σκέπην (2 Maccabees 13:17)."
 
+- lemma: "ἐπαρκέω"
+  senses:
+    - sense: furnish
+      gloss: ["furnish", "furnished", "furnishes", "furnishing"]
+      why: "(LXX, supplied.) To be enough for, so to furnish what is needed (ἐπί + ἀρκέω \"suffice\"): τοῖς πολεμοῦσιν οὐ δώσουσιν οὐδὲ ἐπαρκέσουσιν σῖτον (1 Maccabees 8:26), grain, arms and ships not furnished to the enemy. \"Furnish\" is shared with κατασκευάζω; they do not meet in one verse."
+
 - lemma: "ἔπαρμα"
   senses:
     - sense: raising
@@ -7819,6 +7895,14 @@
       verb: ["come on", "came on", "come on"]
       gloss: ["come on", "came on", "comes on", "coming on"]
       why: "ἔπειμι from εἶμι \"go\": to come on, approach; the participle of time coming next, εἰς τὸν ἐπιόντα χρόνον, \"into the coming on time\" (Deuteronomy 32:29); Acts 7:26 τῇ ἐπιούσῃ ἡμέρᾳ, \"on the coming on day\". A homograph of ἔπειμι \"be on\", kept under one lemma as its why foresaw; the form decides (ἐπι- + ἰ- for εἶμι)."
+
+- lemma: "ἐπεισέρχομαι"
+  senses:
+    - sense: come-in-upon
+      dative: ""
+      verb: ["come in upon", "came in upon", "come in upon"]
+      gloss: ["come in upon", "came in upon", "comes in upon", "coming in upon"]
+      why: "(LXX, supplied.) ἐπί + εἰς + ἔρχομαι: to come in upon someone, burst in on: ἐπεισήλθοσαν τῷ Σίμωνι εἰς τὸ συμπόσιον (1 Maccabees 16:16), the dative the one come upon. Deponent, rendered active."
 
 - lemma: "ἐπεισφέρω"
   senses:
@@ -8134,6 +8218,12 @@
       gloss: ["recognize", "recognized", "recognizes", "recognizing"]
       why: "To know fully, recognize (Genesis 27:23, Isaac did not recognize Jacob; Luke 24:16, 31). \"Recognize\" keeps it apart from γινώσκω \"know\". (LXX form supplied.)"
 
+- lemma: "ἐπιγλύφω"
+  senses:
+    - sense: sculpt
+      gloss: ["sculpt", "sculpted", "sculpts", "sculpting"]
+      why: "(LXX, supplied.) To carve upon a surface (ἐπί + γλύφω \"carve\"): πλοῖα ἐπιγεγλυμμένα, ships cut on the monument beside the panoplies (1 Maccabees 13:29). \"Sculpt\", one word, so the participle reads before its noun (\"sculpted ships\"); γλύφω has \"carve\", διαγλύφω \"engrave\", λαξεύω \"chisel\" and ἐκκολαπτός \"incised\"."
+
 - lemma: "ἐπιγνωμοσύνη"
   senses:
     - sense: perceptiveness
@@ -8417,6 +8507,13 @@
       verb: ["seat", "seated", "seated"]
       gloss: ["seat", "seated", "seats", "seating"]
       why: "(LXX sense.) Transitive, with an accusative of the person: to set someone on a mount, ἐπεκάθισαν τὸν Σαλωμὼν ἐπὶ τὴν ἡμίονον (3 Kingdoms 1:38, 44), \"seated Solomon upon the mule\". \"Sat upon Solomon\" would reverse the actor; \"seat\" (the verb; ἕδρα is the noun \"seat\") because ἐγκαθίζω has \"make sit\" and ἐπί follows as its own word. Chosen by word override."
+
+- lemma: "ἐπικαινίζω"
+  senses:
+    - sense: renovate-anew
+      verb: ["renovate anew", "renovated anew", "renovated anew"]
+      gloss: ["renovate anew", "renovated anew", "renovates anew", "renovating anew"]
+      why: "(LXX, supplied.) To make new again (ἐπί + καινίζω \"renovate\"): τοῦ ἐπικαινισθῆναι τὰ ἔργα τῶν ἁγίων (1 Maccabees 10:44). \"Renovate anew\" keeps the link with καινίζω."
 
 - lemma: "ἐπίκαιρος"
   senses:
@@ -8762,6 +8859,14 @@
       gloss: ["mixed company"]
       why: "(LXX, supplied.) Mixed, mingled; as a noun, a mixed company of people of other races who went out with Israel (Exodus 12:38 ἐπίμικτος πολὺς συνανέβη αὐτοῖς). \"Mixed company\" keeps it apart from μίγνυμι \"mix\"."
 
+- lemma: "ἐπιμιμνῄσκομαι"
+  senses:
+    - sense: recall
+      voice: active
+      genitive: ""
+      gloss: ["recall", "recalled", "recalls", "recalling"]
+      why: "(LXX, supplied.) To call to mind (ἐπί + μιμνῄσκω \"remember\"), with the genitive of the thing: ἐπεμνήσθησαν τῆς κακίας τῆς μεγάλης (1 Maccabees 10:46); passive in form, active in sense. \"Recall\", apart from μιμνῄσκω \"remember\"."
+
 - lemma: "ἐπιμίξ"
   senses:
     - sense: confusedly
@@ -8815,6 +8920,13 @@
     - sense: notion
       gloss: ["notion", "notions"]
       why: "(LXX form supplied.) A thought, design, what one has in mind: τηρήσατε τὴν ἐπίνοιαν αὐτοῦ (Jeremiah 20:10); Acts 8:22 ἡ ἐπίνοια τῆς καρδίας σου. \"Intent\" is ἐνθύμημα's and \"design\" διανόησις's, so \"notion\"."
+
+- lemma: "ἐπινύσσω"
+  senses:
+    - sense: egg-on
+      verb: ["egg on", "egged on", "egged on"]
+      gloss: ["egg on", "egged on", "eggs on", "egging on"]
+      why: "(LXX, supplied.) To prick on, urge (ἐπί + νύσσω \"jab\"), in the passive to be urged: κατέσπευδον καὶ ἐπενύσσοντο τοῦ ἀπελθεῖν (1 Maccabees 6:57), the king's men pressing to go away. \"Egg on\" keeps it apart from νύσσω \"jab\", ὑπονύσσω \"prod\", κατανύσσω \"pierce\" and ἐγκεντρίζω \"spur\"."
 
 - lemma: "ἐπινυστάζω"
   senses:
@@ -9224,6 +9336,13 @@
       verb: ["campaign against", "campaigned against", "campaigned against"]
       gloss: ["campaign against", "campaigned against", "campaigns against", "campaigning against"]
       why: "(LXX, supplied.) To march out against, make an expedition against: ὅσοι ἐπεστράτευσαν ἐπὶ Ἰερουσαλήμ (Isaiah 29:7-8); 31:4. στρατεύομαι \"campaign\" with ἐπί."
+
+- lemma: "ἐπιστράτηγος"
+  senses:
+    - sense: chief-general
+      person: true
+      gloss: ["chief general", "chief generals"]
+      why: "(LXX, supplied.) ἐπί + στρατηγός \"general\": a general set over a region and its generals: κατέστησεν ὁ βασιλεὺς τὸν Κενδεβαῖον ἐπιστράτηγον τῆς παραλίας (1 Maccabees 15:38). Kept apart from ἀρχιστράτηγος \"commander-in-chief\"."
 
 - lemma: "ἐπιστρατοπεδεύω"
   senses:
@@ -10754,6 +10873,14 @@
       gloss: ["hearth cake", "hearth cakes"]
       why: "(LXX, supplied.) Bread baked on the hearth (ἐσχάρα \"grate, hearth\"): David gave each one κολλυρίδα ἄρτου καὶ ἐσχαρίτην καὶ λάγανον ἀπὸ τηγάνου (2 Kingdoms 6:19). \"Hearth cake\" keeps it apart from κολλυρίς \"cake\" and λάγανον \"wafer\"."
 
+- lemma: "ἐσχατίζω"
+  senses:
+    - sense: be-hindmost
+      intransitive: true
+      verb: ["be hindmost", "was hindmost", "been hindmost"]
+      gloss: ["be hindmost", "is hindmost", "are hindmost", "was hindmost", "were hindmost", "been hindmost", "being hindmost"]
+      why: "(LXX, supplied.) From ἔσχατος \"last\": to be last, at the rear. ἦν Ἰούδας ἐπισυνάγων τοὺς ἐσχατίζοντας (1 Maccabees 5:53), gathering the stragglers on the march. \"Be hindmost\", since ὑστερέω has \"lag behind\"."
+
 - lemma: "ἐσχατόγηρως"
   senses:
     - sense: extremely-old
@@ -11415,6 +11542,13 @@
       gloss: ["easy"]
       why: "(LXX, supplied.) Easy, done with little toil (εὖ + κόπος \"toil\"): ἄμμον καὶ ἅλα ... εὔκοπον ὑπενεγκεῖν ἢ ἄνθρωπον ἀσύνετον (Sirach 22:15), easy to bear rather than a senseless man."
 
+- lemma: "εὐκοσμέω"
+  senses:
+    - sense: keep-in-good-order
+      verb: ["keep in good order", "kept in good order", "kept in good order"]
+      gloss: ["keep in good order", "kept in good order", "keeps in good order", "keeping in good order"]
+      why: "(LXX, supplied.) To keep good order (εὖ + κοσμέω, the verb of εὐκοσμία \"comeliness\"): the council deliberating περὶ τοῦ πλήθους, τοῦ εὐκοσμεῖν ἑαυτούς (1 Maccabees 8:15), to keep themselves orderly."
+
 - lemma: "εὐκοσμία"
   senses:
     - sense: comeliness
@@ -11524,6 +11658,13 @@
       gloss: ["well-disposed"]
       why: "(LXX, supplied.) εὖ + μένος, kindly in mind: εὐμενεῖς εἶναι (2 Maccabees 12:31), εὐμενεῖς ἐποίησεν (13:26)."
 
+- lemma: "Εὐμένης"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eumenes"]
+      why: "Greek Εὐμένης (1 Maccabees 8:8, Εὐμενεῖ τῷ βασιλεῖ), transliterated by the #182 scheme: Eumenes. One person: the king in apposition. (LXX, supplied.)"
+
 - lemma: "εὐμενῶς"
   senses:
     - sense: graciously
@@ -11566,7 +11707,7 @@
 - lemma: "εὔνοια"
   senses:
     - sense: benevolence
-      gloss: ["benevolence"]
+      gloss: ["benevolence", "benevolences"]
       why: "Good will, kindly devotion (εὖ + νοῦς; Ephesians 6:7 μετ’ εὐνοίας): ὑπὲρ τῆς εὐνοίας Μαρδοχαίου (Esther 2:23), Mordecai's loyal goodwill to the king; B:3. \"Goodwill\" is εὐδοκία's, so \"benevolence\"."
 
 - lemma: "εὐνομία"
@@ -11988,6 +12129,13 @@
       gloss: ["good fortune"]
       why: "(LXX, supplied.) Good fortune, success (τύχη \"fortune\" with εὖ): ὑπ’ αὐτῶν τῶν βασανιζόντων ἐθαυμάζετο ἐπὶ τῇ εὐτυχίᾳ (4 Maccabees 6:11)."
 
+- lemma: "εὐφημέω"
+  senses:
+    - sense: cheer
+      intransitive: true
+      gloss: ["cheer", "cheered", "cheers", "cheering"]
+      why: "(LXX, supplied.) εὖ + φημί: to speak words of good omen, to shout approval. ἐπισυνήγοντο πρὸς αὐτοὺς εὐφημοῦντες (1 Maccabees 5:64), the crowds gathering to Ioudas and his brothers. \"Cheer\", the shout of good words; \"acclaim\" is ἀναγορεύω's."
+
 - lemma: "εὔφθαρτος"
   senses:
     - sense: perishable
@@ -12328,6 +12476,9 @@
     - sense: onslaught
       gloss: ["onslaught", "onslaughts"]
       why: "(LXX, supplied.) A going at, attack, ἐπί + ὁδός: μὴ δειλιᾷν τὴν τῶν ἐθνῶν ἔφοδον (2 Maccabees 15:8). \"Onslaught\" because ἐπαγωγή has \"onset\" and προσβολή \"attack\"."
+    - sense: approach
+      gloss: ["approach", "approaches"]
+      why: "(LXX, supplied.) The going-to itself, a coming, approach, ἐπί + ὁδός without hostility: ηὐφράνθη ὁ βασιλεὺς ἐπὶ τῇ ἐφόδῳ αὐτῶν (1 Maccabees 11:44), the king gladdened at the coming of the allies he had asked for (11:43). Chosen by word override where no attack is meant."
 
 - lemma: "ἐφοράω"
   senses:

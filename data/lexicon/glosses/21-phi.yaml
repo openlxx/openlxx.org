@@ -234,6 +234,12 @@
       gloss: ["Phalabmoab"]
       why: "Greek Φαλαβμωάβ (2 Esdras 2:6), transliterated by the #182 scheme: Phalabmoab."
 
+- lemma: "φάλαγξ"
+  senses:
+    - sense: phalanx
+      gloss: ["phalanx", "phalanxes"]
+      why: "(LXX, supplied.) A body of troops drawn up in close order: συνῆψεν πρὸς τὴν φάλαγγα (1 Maccabees 10:82), the foot that stood after the horse broke. \"Phalanx\", the English word for that formation."
+
 - lemma: "Φαλαδαιά"
   senses:
     - sense: name
@@ -663,6 +669,19 @@
       person: true
       gloss: ["Phasek"]
       why: "Greek Φασέκ (2 Esdras 13:6), transliterated by the #182 scheme: Phasek."
+
+- lemma: "Φασηλίς"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Phaselis"]
+      why: "Greek Φασηλίς (1 Maccabees 15:23), transliterated by the #182 scheme: Phaselis. A place in the Greek: εἰς τὴν Φασήλιδα (15:23)."
+
+- lemma: "Φασιρών"
+  senses:
+    - sense: name
+      gloss: ["Phasiron"]
+      why: "(LXX, supplied.) Greek Φασιρών (1 Maccabees 9:66), transliterated by the #182 scheme: Phasiron. Named in the Greek only as a father of a clan: τοὺς υἱοὺς Φασιρών (9:66)."
 
 - lemma: "φάσκω"
   senses:
@@ -1477,6 +1496,13 @@
       gloss: ["Phines"]
       why: "Greek Φινές (Genesis 36:41), transliterated by the #182 scheme: Phines."
 
+- lemma: "Φινεώς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phineos"]
+      why: "(LXX, supplied.) Greek Φινεώς (1 Maccabees 2:26), transliterated by the #182 scheme: Phineos. Swete prints this form, not Φινεές, so it is its own lemma (#197). One person in the Greek: καθὼς ἐποίησεν Φινεὼς τῷ Ζαμβρὶ υἱῷ Σαλώμ (1 Maccabees 2:26)."
+
 - lemma: "Φινόε"
   senses:
     - sense: name
@@ -1687,6 +1713,12 @@
       verb: ["pollute with killing", "polluted with killing", "polluted with killing"]
       gloss: ["pollute with killing", "polluted with killing", "pollutes with killing", "polluting with killing"]
       why: "(LXX, supplied.) To defile with bloodshed (φόνος \"killing\" + κτείνω \"kill\"): οὐ μὴ φονοκτονήσητε τὴν γῆν ... τὸ γὰρ αἷμα τοῦτο φονοκτονεῖ τὴν γῆν (Numbers 35:33), blood shed and not answered for pollutes the land. \"Killing\" keeps the link with φόνος; \"pollute\" keeps it apart from μιαίνω \"defile\", which follows in 35:34."
+
+- lemma: "φονοκτονία"
+  senses:
+    - sense: bloodshed
+      gloss: ["bloodshed"]
+      why: "(LXX, supplied.) Murderous killing (φόνος \"killing\" + κτείνω \"kill\"), the noun of φονοκτονέω \"pollute with killing\": καὶ ἐποίησαν φονοκτονίαν (1 Maccabees 1:24), of the king's men in Ierousalem. \"Bloodshed\" is used by no other lemma."
 
 - lemma: "φόνος"
   senses:

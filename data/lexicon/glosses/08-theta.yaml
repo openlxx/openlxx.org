@@ -119,6 +119,12 @@
       gloss: ["sea", "seas"]
       why: "The sea (Genesis 1:10, 22, 26). Some forms are supplied by hand where the table has no lemma."
 
+- lemma: "θαλάσσιος"
+  senses:
+    - sense: maritime
+      gloss: ["maritime"]
+      why: "(LXX, supplied.) Of the sea (θάλασσα), here a dye or cloth from the sea named beside the dyes ὑάκινθος and πορφύρα: ὑάκινθον καὶ πορφύραν καὶ θαλασσίαν (1 Maccabees 4:23). \"Maritime\" because ἐπιβάτης has \"marine\"."
+
 - lemma: "Θαλγά"
   senses:
     - sense: name
@@ -597,6 +603,13 @@
     - sense: name
       gloss: ["Thasoban"]
       why: "Greek Θασοβάν (Genesis 46:16), transliterated by the #182 scheme: Thasoban."
+
+- lemma: "Θασσίς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thassis"]
+      why: "(LXX, supplied.) Greek Θασσίς (1 Maccabees 2:3), transliterated by the #182 scheme: Thassis. One person in the Greek: Σίμων ὁ καλούμενος Θασσίς, the surname of Mattathias's son."
 
 - lemma: "θαῦμα"
   senses:
@@ -1917,6 +1930,13 @@
       gloss: ["window", "windows"]
       why: "A small opening, window (Genesis 8:6, Noah opened the window of the ark; Acts 20:9; 2 Corinthians 11:33). Kept apart from θύρα \"door\"."
 
+- lemma: "θυρόω"
+  senses:
+    - sense: fit-with-doors
+      verb: ["fit with doors", "fitted with doors", "fitted with doors"]
+      gloss: ["fit with doors", "fitted with doors", "fits with doors", "fitting with doors"]
+      why: "(LXX, supplied.) To furnish with doors (θύρα): ἐνεκαίνισεν τὰς πύλας καὶ τὰ παστοφόρια, καὶ ἐθύρωσαν αὐτά (1 Maccabees 4:57)."
+
 - lemma: "θύρσος"
   senses:
     - sense: wand
@@ -1994,6 +2014,17 @@
     - sense: tholatha
       gloss: ["tholatha"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, beside \"songs\": ποιῆσαι ἐνκαίνια καὶ εὐφροσύνην ἐν θωλαθὰ καὶ ἐν ᾠδαῖς (2 Esdras 22:27). The Greek does not translate it, so the literal layer transliterates it. Indeclinable."
+
+- lemma: "θωρακίζω"
+  senses:
+    - sense: arm-with-breastplate
+      verb: ["arm with breastplate", "armed with breastplate", "armed with breastplate"]
+      gloss: ["arm with breastplate", "armed with breastplate", "arms with breastplate", "arming with breastplate"]
+      why: "(LXX, supplied.) To arm with a breastplate (θώραξ): παρεμβολὴν ἐθνῶν ἰσχυρὰν τεθωρακισμένην (1 Maccabees 4:7), the camp in its armor."
+    - sense: armor
+      verb: ["armor", "armored", "armored"]
+      gloss: ["armor", "armored", "armors", "armoring"]
+      why: "(LXX, supplied.) The same verb where θώραξ \"breastplate\" stands beside it: ἓν τῶν θηρίων τεθωρακισμένον θώραξιν βασιλικοῖς (1 Maccabees 6:43), which \"armed with breastplate with royal breastplates\" would double. \"Armor\" there keeps the two words apart."
 
 - lemma: "θωρακισμός"
   senses:
