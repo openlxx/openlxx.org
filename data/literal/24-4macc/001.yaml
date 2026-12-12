@@ -16,7 +16,7 @@
     - ["is", 7]
     - ["of the passions", 8, [9, passion, "πάθος"]]
     - ["the godly", 10, 11]
-    - ["calculation,", [12, calculation, "λογισμός"]]
+    - ["reason,", [12, reason, "λογισμός"]]
     - ["I would advise", [13, advise, "συμβουλεύω"]]
     - ["to you", [14, unrendered], 15]
     - ["rightly", 16]
@@ -51,7 +51,7 @@
   literal:
     - ["If", 1]
     - ["then", 2]
-    - ["the calculation", 7, [8, calculation, "λογισμός"]]
+    - ["the reason", 7, [8, reason, "λογισμός"]]
     - ["appears", [9, appear]]
     - ["to prevail", [10, prevail, "ἐπικρατέω"]]
     - ["over the passions", 3, [6, passion, "πάθος"]]
@@ -91,12 +91,13 @@
     - ["Therefore", 2]
     - ["how,", 1]
     - ["perhaps", 3]
-    - ["one", 6]
+    - ["certain", [6, certain]]
+    - ["[ones]"]
     - ["would say,", [4, say, "λέγω"], [5, unrendered]]
     - ["if", 7]
     - ["of the passions", 8, [9, passion, "πάθος"]]
-    - ["the calculation", 10, [11, calculation, "λογισμός"]]
-    - ["holds,", [12, hold, "κρατέω"]]
+    - ["the reason", 10, [11, reason, "λογισμός"]]
+    - ["dominates,", [12, dominate, "κρατέω"]]
     - ["of forgetfulness", [13, forgetfulness, "λήθη"]]
     - ["and", 14]
     - ["ignorance", 15]
@@ -112,8 +113,8 @@
     - ["not", 1]
     - ["of the passions", 3, [5, passion, "πάθος"]]
     - ["of itself", 4]
-    - ["the calculation", 6, [7, calculation, "λογισμός"]]
-    - ["holds,", [8, hold, "κρατέω"]]
+    - ["the reason", 6, [7, reason, "λογισμός"]]
+    - ["dominates,", [8, dominate, "κρατέω"]]
     - ["rather", 9]
     - ["of the opposite", 10, 19]
     - ["[ones]"]
@@ -152,7 +153,7 @@
     - ["is", 12]
     - ["of the passions", 13, [14, passion, "πάθος"]]
     - ["the godly", 15, 16]
-    - ["calculation.", [17, calculation, "λογισμός"]]
+    - ["reason.", [17, reason, "λογισμός"]]
 
 - verse: 8
   status: draft
@@ -188,7 +189,7 @@
     - ["death,", 6]
     - ["exhibited", [9, exhibit, "ἐπιδείκνυμι"]]
     - ["that", [10, that]]
-    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["the reason", 14, [15, reason, "λογισμός"]]
     - ["masters", [11, master, "περικρατέω"]]
     - ["the passions.", 12, [13, passion, "πάθος"]]
 
@@ -288,7 +289,7 @@
     - ["autocrat", [5, autocrat, "αὐτοκράτωρ"]]
     - ["is", 6]
     - ["of the passions", 7, [8, passion, "πάθος"]]
-    - ["the calculation.", 9, [10, calculation, "λογισμός"]]
+    - ["the reason.", 9, [10, reason, "λογισμός"]]
 
 - verse: 14
   status: draft
@@ -298,7 +299,7 @@
     - ["what", 3]
     - ["ever", 4]
     - ["is", 5]
-    - ["calculation,", [6, calculation, "λογισμός"]]
+    - ["reason,", [6, reason, "λογισμός"]]
     - ["and", 7]
     - ["what", 8]
     - ["passion,", [9, passion]]
@@ -311,13 +312,13 @@
     - ["of all", 16]
     - ["prevails", [17, prevail, "ἐπικρατέω"]]
     - ["over these", 18]
-    - ["the calculation.", 19, [20, calculation, "λογισμός"]]
+    - ["the reason.", 19, [20, reason, "λογισμός"]]
 
 - verse: 15
   status: draft
   literal:
     - ["On one hand", 2]
-    - ["calculation", [1, calculation, "λογισμός"]]
+    - ["reason", [1, reason, "λογισμός"]]
     - ["indeed", 3]
     - ["accordingly", 4]
     - ["is", 5]
@@ -382,7 +383,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["most lord", [1, lord, "κύριος"]]
+    - ["most authoritative", [1, authoritative, "κύριος"]]
     - ["of all", 3]
     - ["[is]"]
     - ["the prudence,", 4, [5, prudence, "φρόνησις"]]
@@ -390,7 +391,7 @@
     - ["which", 7]
     - ["indeed", 8]
     - ["of the passions", 9, [10, passion, "πάθος"]]
-    - ["the calculation", 11, [12, calculation, "λογισμός"]]
+    - ["the reason", 11, [12, reason, "λογισμός"]]
     - ["prevails.", [13, prevail, "ἐπικρατέω"]]
 
 - verse: 20
@@ -546,7 +547,7 @@
     - ["of which", 1]
     - ["each", 2]
     - ["the all-cultivating", 3, [4, all-cultivating, "πανγέωργος"]]
-    - ["calculation", [5, calculation, "λογισμός"]]
+    - ["reason", [5, reason, "λογισμός"]]
     - ["both", 7]
     - ["purging around", [6, purge-around, "περικαθαίρω"]]
     - ["and", 8]
@@ -569,7 +570,7 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["the calculation", 1, [3, calculation, "λογισμός"]]
+    - ["the reason", 1, [3, reason, "λογισμός"]]
     - ["on one hand", 5]
     - ["of the excellences", 4, [6, excellence, "ἀρετή"]]
     - ["is", 7]
@@ -586,7 +587,7 @@
     - ["preventive", [19, preventive, "κωλυτικός"]]
     - ["of the sobriety,", 20, 21]
     - ["that", [23, that]]
-    - ["the calculation", 28, [29, calculation, "λογισμός"]]
+    - ["the reason", 28, [29, reason, "λογισμός"]]
     - ["is", 25]
     - ["self-master", [24, self-master, "αὐτοδέσποτος"]]
     - ["of the passions.", 26, [27, passion, "πάθος"]]
@@ -614,7 +615,7 @@
     - ["the [ones]", [8, the]]
     - ["bodily;", [10, bodily, "σωματικός"]]
     - ["and", 11]
-    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["the reason", 14, [15, reason, "λογισμός"]]
     - ["appears", [17, appear]]
     - ["to prevail", [16, prevail, "ἐπικρατέω"]]
     - ["over these", 12]
@@ -638,7 +639,7 @@
     - ["is able", 15]
     - ["of the appetites", 16, [17, appetite, "ὄρεξις"]]
     - ["to prevail", [18, prevail, "ἐπικρατέω"]]
-    - ["the calculation?", 19, [20, calculation, "λογισμός"]]
+    - ["the reason?", 19, [20, reason, "λογισμός"]]
     - ["On one hand", 22]
     - ["I", 21]
     - ["suppose.", 23]
@@ -662,7 +663,7 @@
     - ["we keep away", [16, keep-away, "ἀπέχω"]]
     - ["because of", [17, because-of]]
     - ["the sway", 18, [21, sway, "ἐπικράτεια"]]
-    - ["of the calculation.", 19, [20, calculation, "λογισμός"]]
+    - ["of the reason.", 19, [20, reason, "λογισμός"]]
 
 - verse: 35
   status: draft
@@ -681,4 +682,4 @@
     - ["the motions", 15, [18, motion, "κίνημα"]]
     - ["of the body", 16, 17]
     - ["by", [19, by]]
-    - ["the calculation.", 20, [21, calculation, "λογισμός"]]
+    - ["the reason.", 20, [21, reason, "λογισμός"]]

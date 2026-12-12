@@ -118,8 +118,8 @@
   sense: let-go
   why: "ἀφίουσι τὰς κώμας: the Chaldaioi let go of the villages they hold; \"forgive\" is not in the Greek here."
 - word: "1esd.4.51#6"
-  after: "[place]"
-  why: "τοῦ ἱεροῦ: the neuter adjective as a noun, the sacred [place], as at Daniel 9:27."
+  sense: sacred-place
+  why: "τοῦ ἱεροῦ: the neuter adjective as a noun, the sacred [place], as at Daniel 9:27. τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
 - word: "1esd.4.53#4"
   english: "stepping up"
   why: "τοῖς προσβαίνουσιν ἀπὸ τῆς Βαβυλωνίας: no dative of a place follows, so the gloss's \"to\" hangs."
@@ -136,8 +136,8 @@
   english: "who"
   why: "εὐλογητὸς εἶ, ὃς ἔδωκάς μοι σοφίαν: the relative takes up the one addressed, a person; \"which\" reads as a thing."
 - word: "1esd.4.63#7"
-  after: "[place]"
-  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.51#6."
+  sense: sacred-place
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.51#6. τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
 - word: "1esd.4.63#12"
   english: "his/its"
   why: "τὸ ὄνομα αὐτοῦ: whose name the Greek does not say (the nearest noun is τὸ ἱερόν, and θεός stands in 4:62); kept open."
@@ -368,7 +368,7 @@
     - ["pascha", 9]
     - ["such", 10]
     - ["such as", 11]
-    - ["Ioseias", [13, name, "Ἰωσείας"]]
+    - ["Iosias", [13, name, "Ἰωσίας"]]
     - ["and", 14]
     - ["the priests", 15, 16]
     - ["and", 17]
@@ -412,11 +412,11 @@
     - ["having taken up", 2]
     - ["Iechonias", [7, unrendered], 8]
     - ["son", 9]
-    - ["of Ioseias", [10, name, "Ἰωσείας"]]
+    - ["of Iosias", [10, name, "Ἰωσίας"]]
     - ["showed openly", [11, show-openly, "ἀναδείκνυμι"]]
     - ["king", 12]
     - ["in place of", 13]
-    - ["Ioseias", [14, name, "Ἰωσείας"]]
+    - ["Iosias", [14, name, "Ἰωσίας"]]
     - ["his", 17]
     - ["father,", [15, absorbed], 16]
     - ["being", 18]
@@ -594,8 +594,8 @@
   english: "others"
   why: "σὺν τοῖς ἄλλοις: plural and standing as a noun, \"with the others\", not \"another\"."
 - word: "1esd.2.7#17"
-  after: "[place]"
-  why: "τὸ ἱερόν: the neuter adjective as a noun, the sacred [place], as 1 Esdras 4:51, 4:63."
+  sense: sacred-place
+  why: "τὸ ἱερόν: the neuter adjective as a noun, the sacred [place], as 1 Esdras 4:51, 4:63. τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
 - word: "1esd.2.8#8"
   helper: ""
   why: "τῆς Ἰούδα καὶ Βενιαμεὶν φυλῆς: the article already gives the phrase its \"of\"; a second one on the name gave \"of of Ioudas\"."
@@ -751,7 +751,7 @@
     - ["the [ones] building;", 3, [4, build, "οἰκοδομέω"]]
     - ["and", 5]
     - ["the construction", 7, 8]
-    - ["of the sacred [place]", 9, 10]
+    - ["of the sacred [place]", 9, [10, sacred-place]]
     - ["in", [11, attributive], 12]
     - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
     - ["was standing idle", [6, stand-idle, "ἀργέω"]]
@@ -1011,8 +1011,8 @@
     - ["five", 18]
     - ["beasts of burden.", [14, beast-of-burden, "ὑποζύγιον"]]
 - word: "1esd.5.44#14"
-  after: "[place]"
-  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7."
+  sense: sacred-place
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7. τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
 - word: "1esd.5.47#11"
   helper: ""
   why: "ὄντων τῶν υἱῶν Ἰσραὴλ ἑκάστου: ἑκάστου is in the genitive absolute with the sons, \"each\", not their genitive \"of each\"."
@@ -1084,8 +1084,8 @@
     - ["the king", 30, 32]
     - ["of Persai.", [31, name, "Πέρσης"]]
 - word: "1esd.5.56#8"
-  after: "[place]"
-  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7."
+  sense: sacred-place
+  why: "τὸ ἱερόν: the neuter adjective as a noun, as 4.63#7. τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
 - word: "1esd.5.56#22"
   lemma: "ὁ"
   tag: "T-NSM"
@@ -1427,3 +1427,41 @@
 - word: "1esd.8.93#5"
   helper: "of"
   why: "Ἰεχονίας Ἰεήλου τῶν υἱῶν Ἰσραήλ: one of the sons of Israel, a partitive genitive."
+
+# #86: coordinator's gloss calls (owner delegated)
+- word: "1esd.9.54#6"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1esd.7.7#7"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.15#9"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.18#13"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.19#12"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.24#21"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.61#23"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.68#22"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.82#4"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.8.92#10"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.9.1#8"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."
+- word: "1esd.9.6#10"
+  sense: sacred-place
+  why: "τὸ ἱερόν with no noun of its own is the sacred place (#86, as in 1-4 Maccabees)."

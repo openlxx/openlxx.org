@@ -6075,6 +6075,10 @@
       dative: "with"
       gloss: ["hold", "held", "holds", "holding"]
       why: "To grasp, take hold of, hold (Genesis 21:18 κράτησον τῇ χειρί σου αὐτό; Matthew 9:25; Mark 1:31). κατέχω is \"hold fast\"."
+    - sense: dominate
+      genitive: ""
+      gloss: ["dominate", "dominated", "dominates", "dominating"]
+      why: "To have power (κράτος) over, prevail over, with the genitive of a passion or desire: εἰ τῶν παθῶν ὁ λογισμὸς κρατεῖ (4 Maccabees 1:5), τῶν ἐπιθυμιῶν κρατεῖν δύναται ὁ λογισμός (2:6), ὁ δὲ κρατῶν ὀργῆς (Proverbs 16:32). Nothing is grasped there, so \"hold\" misleads. Not \"master\": δεσπόζω \"be master\" stands beside it in 4 Maccabees 1:5 (λήθης καὶ ἀγνοίας οὐ δεσπόζει) and the compound περικρατέω has \"master\"; \"dominate\" is used by no other lemma. Set by word override (coordinator, 2026-12-12, #86)."
 
 - lemma: "κρατήρ"
   senses:
@@ -6814,9 +6818,9 @@
       anarthrous: "[the]"
       gloss: ["lord", "lords"]
       why: "Lord, whether God or a human lord (a slave's master, an owner, a husband, a courteous \"lord\" to a man), in any case or number, with or without the article and whatever Swete's capital: always the lower-case gloss \"lord\", and context makes clear who is meant (owner, 2026-12-02, #130: \"just make them ALWAYS 'lord', and context will clarify\"). This replaces the earlier \"Lord\" for God against a `master` sense \"lord\" for a human. The article follows the Greek: ὁ κύριος \"the lord\", anarthrous κύριος \"[the] lord\", the vocative κύριε \"lord\"; Κύριος ὁ θεός is \"the lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (data/literal/README.md \"κύριος\")."
-    - sense: valid
-      gloss: ["valid"]
-      why: "(LXX, supplied.) The adjective: having authority, in force, valid, of terms agreed: ὃ ἐὰν προσθῶσιν ἢ ἀφέλωσιν ἔσται κύρια (1 Maccabees 8:30), what they add or take away will be valid. The opposite of ἄκυρος \"invalid\". Not the person \"lord\": the neuter plural is said of things written."
+    - sense: authoritative
+      gloss: ["authoritative"]
+      why: "(LXX, supplied.) The adjective: having authority, in force, of terms agreed: ὃ ἐὰν προσθῶσιν ἢ ἀφέλωσιν ἔσται κύρια (1 Maccabees 8:30), what they add or take away will be authoritative; its superlative κυριωτάτη δὲ πάντων ἡ φρόνησις (4 Maccabees 1:19), \"most authoritative of all [is] the prudence\". The adjective, not the noun the #130 ruling makes \"lord\" (coordinator, 2026-12-12, #86: \"authoritative\" in place of \"valid\" so that the one gloss serves the superlative too). The opposite of ἄκυρος \"invalid\". Not the person \"lord\": the neuter plural is said of things written."
 
 - lemma: "Κῦρος"
   senses:

@@ -17,7 +17,7 @@
     - ["them", 10]
     - ["forward,", {cont: 9}]
     - ["on one hand", 12]
-    - ["the sacred place", 11, [13, sacred-place]]
+    - ["the sacred [place]", 11, [13, sacred-place]]
     - ["they recovered", 14]
     - ["and", 15]
     - ["the city;", 16, 17]
@@ -41,7 +41,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the temple", 2, [3, temple, "νεώς"]]
+    - ["the temple", 2, [3, temple, "ναός"]]
     - ["having cleansed,", [4, cleanse, "καθαρίζω"]]
     - ["other", 5]
     - ["altar", 6]
@@ -106,7 +106,7 @@
     - ["in", 1]
     - ["which", 2]
     - ["day", 4]
-    - ["the temple", 5, [6, temple, "νεώς"]]
+    - ["the temple", 5, [6, temple, "ναός"]]
     - ["by", [7, by]]
     - ["foreigners", [8, foreigner, "ἀλλόφυλος"]]
     - ["was profaned,", [9, profane, "βεβηλόω"]]

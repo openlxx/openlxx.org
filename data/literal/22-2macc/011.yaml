@@ -50,7 +50,7 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["the sacred place", 1, [3, sacred-place]]
+    - ["the sacred [place]", 1, [3, sacred-place]]
     - ["silver-levied,", [4, silver-levied, "ἀργυρολόγητος"]]
     - ["just as", 5]
     - ["the remaining", 6, 7]
@@ -488,7 +488,7 @@
     - ["to be,", 9]
     - ["we judge", [10, judge, "κρίνω"]]
     - ["both", 12]
-    - ["the sacred place", 11, [13, sacred-place]]
+    - ["the sacred [place]", 11, [13, sacred-place]]
     - ["to be restored", [14, restore, "ἀποκαθίστημι"]]
     - ["to them,", 15]
     - ["and", 16]
@@ -643,7 +643,7 @@
     - ["Manios,", [14, name, "Μάνιος"]]
     - ["old men", [15, old-man, "πρεσβύτης"]]
     - ["of Rhomaioi,", 16]
-    - ["to the clan", 17, 18]
+    - ["to the populace", 17, [18, populace]]
     - ["of the Ioudaioi", 19, 20]
     - ["to rejoice.", 21]
 

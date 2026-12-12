@@ -6358,12 +6358,11 @@
 
 - lemma: "ἐξάδελφος"
   senses:
-    - sense: first-cousin
+    - sense: nephew
       person: true
       owner: person
-      plural: "first cousins"
-      gloss: ["first cousin", "first cousins"]
-      why: "(LXX, supplied.) ἐξ + ἀδελφός, one sprung from a brother or sister: Νασβᾶς ὁ ἐξάδελφος αὐτοῦ (Tobit 11:18). \"First cousin\" keeps it apart from ἀνεψιός \"cousin\"."
+      gloss: ["nephew", "nephews"]
+      why: "(LXX, supplied.) ἐξ + ἀδελφός, one sprung from a brother: the Greek of Tobit names the relation itself, Ἀχιάχαρον τὸν Ἀναὴλ υἱὸν τοῦ ἀδελφοῦ μου (Tobit 1:21), then ἦν δὲ ἐξάδελφός μου (1:22), so the ἐξάδελφος is the brother's son; Νασβᾶς ὁ ἐξάδελφος αὐτοῦ (11:18). \"Nephew\" (coordinator, 2026-12-12, #86; it was \"first cousin\"); ἀνεψιός is \"cousin\"."
 
 - lemma: "ἔξαιμος"
   senses:
@@ -10322,6 +10321,9 @@
     - sense: translation
       gloss: ["translation", "translations"]
       why: "Interpretation, translation, the noun of ἑρμηνεύω \"translate\": ἔστι δὲ ἡ ἑρμηνεία αὐτῶν (Daniel 5:1, Old Greek), the meaning of the three words on the wall; 1 Corinthians 12:10 ἑρμηνεία γλωσσῶν; 14:26. \"Translation\" keeps it with its verb; σύγκρισις, Daniel's usual word, has \"interpretation\"."
+    - sense: interpretation
+      gloss: ["interpretation", "interpretations"]
+      why: "The putting of a thing into words, an expounding: of Salomon's sayings, ἐν ᾠδαῖς καὶ παροιμίαις καὶ παραβολαῖς καὶ ἐν ἑρμηνείᾳ (Sirach 47:17), set among songs, proverbs and parables, where nothing is turned from one tongue into another; \"translation\" is kept for the prologue's ἑρμηνεία of the book. Shares \"interpretation\" with σύγκρισις, which O1 allows; they do not meet in one verse. Set by word override (coordinator, 2026-12-12, #86)."
 
 - lemma: "ἑρμηνευτής"
   senses:
@@ -12412,18 +12414,15 @@
       gloss: ["fly upon", "flew upon", "flown upon", "flies upon", "flying upon"]
       why: "(LXX, supplied.) To fly upon, settle on (ἐπί + πέτομαι \"fly\"): ἐπὶ τὸ σῶμα αὐτῶν καὶ ἐπὶ τὴν κεφαλὴν ἐφίπτανται νυκτερίδες (Epistle of Jeremiah 1:21)."
 
-- lemma: "ἔφισον"
-  senses:
-    - sense: on-par
-      genitive: "with"
-      gloss: ["on par"]
-      why: "(LXX, supplied.) ἐφ’ ἴσον, \"on an equal footing\", printed by Swete as one word, with the genitive of what it is equal to: ἔφισον ζωῆς οἶνος ἀνθρώπῳ (Sirach 34:27), wine is on a par with life. \"On par\" with \"with\" for the genitive keeps it apart from ἴσος \"equal\"."
-
 - lemma: "ἔφισος"
   senses:
     - sense: equal
       gloss: ["equal"]
       why: "(LXX, supplied.) On a level with (ἐπί + ἴσος \"equal\"), with the dative: ὁ γὰρ πρόσφατος οὐκ ἔστιν ἔφισος αὐτῷ (Sirach 9:10). Same English as ἴσος, its root; they do not meet in one verse."
+    - sense: on-par
+      genitive: "with"
+      gloss: ["on par"]
+      why: "(LXX, supplied.) The neuter ἔφισον used as an adverb, ἐφ’ ἴσον printed by Swete as one word, with the genitive of what it is equal to: ἔφισον ζωῆς οἶνος ἀνθρώπῳ (Sirach 34:27), wine is on a par with life. It was a lemma of its own; it is the neuter of ἔφισος, so it is a sense of it (coordinator, 2026-12-12, #86). Chosen by the form row."
 
 - lemma: "ἐφίστημι"
   senses:

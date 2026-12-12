@@ -1206,6 +1206,9 @@
     - sense: clan
       gloss: ["clan", "clans"]
       why: "(LXX, supplied.) A people, a district and its people; in Numbers the clan, a family group within a tribe, counted κατὰ δήμους αὐτῶν, κατ’ οἴκους πατριῶν αὐτῶν (Numbers 1:20; 3:15-39; 4:2). \"Clan\" keeps it apart from λαός \"people\", φυλή \"tribe\" and πατριά. The New Testament's δῆμος, the assembled populace of a city (Acts 12:22; 17:5; 19:30, 33), will be its own sense."
+    - sense: populace
+      gloss: ["populace", "populaces"]
+      why: "The people of a city or nation as one body, its citizens: the Romans write τῷ δήμῳ τῶν Ἰουδαίων (1 Maccabees 8:29; 15:17; 2 Maccabees 11:34) and the Spartans' δῆμος receives envoys and decides, ἤρεσεν τῷ δήμῳ (1 Maccabees 14:20-23); ὁ δῆμός σου (Daniel 9:16); εὐσταθία δήμου (Wisdom 6:24). That is no clan within a tribe, so its own sense; \"people\" is λαός's. Where δῆμος stands in a list of a tribe's parts (οὔτε φυλὴ οὔτε πατριὰ οὔτε δῆμος, Judith 8:18; κατὰ δήμους, 2 Esdras 14:13) it stays \"clan\". Set by word override (coordinator, 2026-12-12, #86)."
 
 - lemma: "δημόσιος"
   senses:
@@ -3206,6 +3209,9 @@
     - sense: statute
       gloss: ["statute", "statutes"]
       why: "What is laid down as right, a righteous requirement, statute (Genesis 26:5, Abraham kept God's statutes; Luke 1:6; Romans 1:32; Hebrews 9:1). \"Statute\" keeps it apart from πρόσταγμα \"ordinance\" and ἐντολή \"commandment\" in the lists where all three stand together."
+    - sense: vindication
+      gloss: ["vindication"]
+      why: "The -μα noun of δικαιόω \"justify, declare right\": what declares one in the right. Beside δόξα as what the living give the lord and the dead do not, δώσουσιν δόξαν καὶ δικαίωμα τῷ κυρίῳ (Baruch 2:17), where \"statute\" gives nothing a person can give. \"Vindication\" is used by no other lemma; δικαίωσις is \"justification\". Set by word override (coordinator, 2026-12-12, #86)."
 
 - lemma: "δικαίως"
   senses:

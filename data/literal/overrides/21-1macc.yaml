@@ -676,7 +676,7 @@
     - ["so", 5]
     - ["Rhomaioi", 7]
     - ["established", [6, establish]]
-    - ["to the clan", 8, 9]
+    - ["to the populace", 8, [9, populace]]
     - ["of the Ioudaioi.", 10, 11]
 - word: "1macc.8.30#24"
   subject: ""
@@ -2254,7 +2254,7 @@
     - ["to the priests", 23, [24, priest, "ἱερεύς"]]
     - ["and", 25]
     - ["to the remaining", 26, [27, remaining, "λοιπός"]]
-    - ["clan", 28]
+    - ["populace", [28, populace]]
     - ["of the Ioudaioi", 29, 30]
     - ["to brothers", 31]
     - ["to rejoice.", 32]
@@ -2266,7 +2266,7 @@
   literal:
     - ["and", 1]
     - ["it pleased", 2]
-    - ["the clan", 3, 4]
+    - ["the populace", 3, [4, populace]]
     - ["to take on", [5, take-on, "ἐπιδέχομαι"]]
     - ["the men", 6, 7]
     - ["gloriously,", [8, gloriously, "ἐνδόξως"]]
@@ -2279,8 +2279,8 @@
     - ["the", 18]
     - ["scrolls", 22]
     - ["designated", [19, designate, "ἀποδείκνυμι"]]
-    - ["to the clan,", 20, 21]
-    - ["the clan", 26, 27]
+    - ["to the populace,", 20, [21, populace]]
+    - ["the populace", 26, [27, populace]]
     - ["of the Spartiatai", 28, [29, name, "Σπαρτιάτης"]]
     - ["to have", [23, infinitive], 25]
     - ["memorial;", 24]
@@ -2866,3 +2866,35 @@
 - word: "1macc.16.22#6"
   sense: seize
   why: "συνέλαβεν τοὺς ἄνδρας: he seized the men sent to destroy him, then killed them; not \"conceived\"."
+
+# #86: coordinator's gloss calls (owner delegated)
+- word: "1macc.12.6#14"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1macc.14.21#7"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1macc.14.22#11"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1macc.14.25#5"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1macc.15.17#26"
+  sense: populace
+  why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+- word: "1macc.4.12#4"
+  sense: foreigner
+  why: "ἀλλόφυλοι here are gentiles in general (an army of the king, the peoples among whom the exiles live), not the one people of Azotus, Gath and the five cities that the name sense is for (#86)."
+- word: "1macc.4.26#4"
+  sense: foreigner
+  why: "ἀλλόφυλοι here are gentiles in general (an army of the king, the peoples among whom the exiles live), not the one people of Azotus, Gath and the five cities that the name sense is for (#86)."
+- word: "1macc.11.68#4"
+  sense: foreigner
+  why: "ἀλλόφυλοι here are gentiles in general (an army of the king, the peoples among whom the exiles live), not the one people of Azotus, Gath and the five cities that the name sense is for (#86)."
+- word: "1macc.11.74#5"
+  sense: foreigner
+  why: "ἀλλόφυλοι here are gentiles in general (an army of the king, the peoples among whom the exiles live), not the one people of Azotus, Gath and the five cities that the name sense is for (#86)."
+- word: "1macc.2.21#3"
+  english: "[from] leaving"
+  why: "ἵλεως ἡμῖν + infinitive, the Greek formula of aversion (\\\"[God be] gracious to us\\\" so as to keep us from the act): as with τοῦ + infinitive, a genitive of separation, in 2 Kgdms 23:17 and 1 Chr 11:19, the act is what mercy keeps them from; \\\"Gracious to us to leave law\\\" read as approval of leaving it (#86)."

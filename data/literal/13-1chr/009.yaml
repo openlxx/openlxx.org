@@ -512,7 +512,7 @@
     - ["morning", 12]
     - ["to open", 13]
     - ["the doors", 14, 15]
-    - ["of the sacred.", 16, 17]
+    - ["of the sacred [place].", 16, [17, sacred-place]]
 
 - verse: 28
   status: draft
