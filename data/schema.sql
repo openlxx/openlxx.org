@@ -492,6 +492,20 @@ CREATE TABLE witness_texts (
   PRIMARY KEY (source, manuscript, ref)
 );
 
+-- Each witness's family (#217, rule 21), from data/witness-families.tsv and,
+-- for B's kaige stretches, data/reports/kaige/revised.tsv: by its source's
+-- siglum, over a book or a stretch of it. Greek-internal evidence only
+-- (basis); a family never makes the text prefer the Hebrew.
+CREATE TABLE witness_families (
+  source     TEXT NOT NULL,     -- 'swete', 'brooke-mclean', 'holmes-parsons'
+  manuscript TEXT NOT NULL,     -- as witness_readings.manuscript: 'B', 'c₂', '82', '87'
+  book       TEXT NOT NULL,
+  first      TEXT,              -- the stretch, 'c:v' in our numbering; NULL for the whole book
+  last       TEXT,
+  family     TEXT NOT NULL,     -- 'kaige', 'Lucianic', 'Hexaplaric'
+  basis      TEXT NOT NULL      -- why, and where it was decided
+);
+
 -- Build reports.
 CREATE TABLE lxx_coverage (        -- lemma and Strong's coverage per LXX book
   book TEXT PRIMARY KEY, status TEXT, tokens INTEGER, with_lemma INTEGER, lemma_pct REAL,

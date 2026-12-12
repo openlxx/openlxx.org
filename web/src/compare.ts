@@ -64,6 +64,9 @@ const PREFIX: Record<Source, string> = {
   "holmes-parsons": "hp:",
 };
 
+/** A witness's id in the compare view: MS in Swete's notes, else prefixed by its edition (`bm:o`, `hp:19`). */
+export const witnessId = (source: Source, ms: string) => PREFIX[source] + ms;
+
 /** Brooke–McLean's `rell` (the rest of the page's manuscripts) and `omn` (all). */
 const BM_ALL = new Set(["rell", "omn"]);
 
@@ -112,7 +115,7 @@ function reads(verse: StudyVerse, w: Witness, ws: readonly string[], note: Varia
  */
 export function witnessesOf(verse: StudyVerse): Witness[] {
   const of = (source: Source, mss: readonly string[], full: (ms: string) => boolean) =>
-    [...new Set(mss)].map((ms) => ({ id: PREFIX[source] + ms, source, ms, full: full(ms) }));
+    [...new Set(mss)].map((ms) => ({ id: witnessId(source, ms), source, ms, full: full(ms) }));
   const cited = (source: Source) =>
     notesOf(verse, source).flatMap((v) =>
       v.readings.flatMap(([, ws]) => ws.flatMap((s) => manuscriptIn(source, s) ?? []))

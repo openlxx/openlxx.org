@@ -196,6 +196,8 @@ export interface StudyVerse {
    * printed. Absent where none of its notes falls on the verse.
    */
   brookeMcLeanExtant?: string[];
+  /** Each witness's family on this verse (#217, rule 21), by its compare-view id (`B`, `bm:o`, `hp:19`). */
+  families?: Record<string, string>;
   /** Holmes–Parsons's Greek manuscripts and Fathers on this verse (#220), the same way. */
   holmesParsons?: Variant[] | null;
 }

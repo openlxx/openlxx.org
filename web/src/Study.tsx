@@ -631,12 +631,17 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
   const places = shown.length > 1 ? compare(verse, shown) : [];
   const name = (id: string) => (id === SWETE ? "Swete's text" : byId.get(id)!.ms);
   const edition = (id: string) => (id === SWETE ? null : EDITOR[byId.get(id)!.source]);
+  // Its family (#217, rule 21): Swete's text is his manuscript's.
+  const family = (id: string) => verse.families?.[id === SWETE ? c.text : id];
+  const about = (id: string) => [edition(id), family(id)].filter(Boolean).join(", ") || null;
   const toggle = (id: string) =>
     setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
   const box = (id: string) => (
     <label key={id}>
       <input type="checkbox" checked={picked.includes(id)} onChange={() => toggle(id)} />
       {name(id)}
+      {id === SWETE && family(id) && ` (${c.text}, ${family(id)})`}
+      {id !== SWETE && family(id) && ` (${family(id)})`}
       {id === c.text && " (Swete prints it)"}
       {id !== SWETE && !byId.get(id)!.full && " (noted places only)"}
     </label>
@@ -686,7 +691,7 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
                   {shown.map((id) => (
                     <th key={id} scope="col">
                       {name(id)}
-                      {edition(id) && <span className="edition">{edition(id)}</span>}
+                      {about(id) && <span className="edition">{about(id)}</span>}
                     </th>
                   ))}
                 </tr>
