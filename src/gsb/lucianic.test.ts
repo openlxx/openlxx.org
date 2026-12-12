@@ -24,6 +24,13 @@ const greek =
     .map((w, i) => `2kgdms.10.2\t${i + 1}\t\t${w.replace(".", "")}\t${w.endsWith(".") ? "." : ""}`)
     .join("\n") +
   "\n" +
+  ["σκεύη", "κενά·", "μὴ", "ὀλιγώσῃς."]
+    .map(
+      (w, i) =>
+        `2kgdms.10.3\t${i + 1}\t\t${w.replace(/[·.]/u, "")}\t${w.match(/[·.]$/u)?.[0] ?? ""}`
+    )
+    .join("\n") +
+  "\n" +
   "2kgdms.9.1\t1\t\tἔλεος\t.\n";
 
 const leaves = new Map<number, BmLeafFacts>([
@@ -115,6 +122,23 @@ describe("rule 4", () => {
       ["b", "o"].map((w) => bm(w, "ναας|10:2|6|Ναάς|W|substitution||αυτου||ok"))
     );
     expect(text).toContain("10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ Αυτου.\n");
+  });
+
+  it("keeps a closing point before words put in ahead of the next word (4 Kgdms 4:3)", () => {
+    const at = (rest: string) =>
+      ["b", "o"].map((w) => `2kgdms|10:3|150|1|2|${rest.replace("W", w)}`);
+    // `pr και` on μη: the καί opens the next clause
+    const pr = run(at("μη|10:3|3|μὴ|W|addition|pr|και||ok"));
+    expect(pr.text).toContain("10\t3\tσκεύη κενά· καί μὴ ὀλιγώσῃς.\n");
+    // words put in for κενα take its point; the καί put in ahead of μη does not
+    const both = run([
+      ...at("κενα|10:3|2|κενά|W|substitution||ἀγγεῖα καινα||ok"),
+      ...at("μη|10:3|3|μὴ|W|addition|pr|και||ok"),
+    ]);
+    expect(both.text).toContain("10\t3\tσκεύη ἀγγεῖα καινα· καί μὴ ὀλιγώσῃς.\n");
+    // `+ και` after κενα: words put in after the word take its point
+    const plus = run(at("κενα|10:3|2|κενά|W|addition|+|και||ok"));
+    expect(plus.text).toContain("10\t3\tσκεύη κενά καί· μὴ ὀλιγώσῃς.\n");
   });
 
   it("does not apply a divided group, a parenthesis naming a witness, or a verse outside the stretch", () => {

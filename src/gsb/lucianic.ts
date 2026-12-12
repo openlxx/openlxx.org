@@ -170,6 +170,8 @@ interface Cite {
   readonly s: number;
   readonly e: number;
   readonly seq: readonly string[] | null;
+  /** The one word an addition puts ahead of its lemma (`pr και`), or "". */
+  readonly lead: string;
   readonly why: string;
   readonly place: string;
   readonly siglum: string;
@@ -412,6 +414,8 @@ export function cites(
         s,
         e,
         seq: unclear ? null : seq,
+        // (a longer `pr` is a phrase, which may end the clause before as well as begin the next)
+        lead: r.op === "pr" && seq && seq.length - (e - s + 1) === 1 ? seq[0] : "",
         why: unclear,
         place: placeOf(r),
         siglum,
@@ -573,6 +577,8 @@ export interface Unit {
   readonly lo: number;
   readonly hi: number;
   readonly adopted: ReadonlyMap<number, string> | null;
+  /** By gap, the word put in there ahead of the next one (`pr και`): a closing point stays before it. */
+  readonly leads: ReadonlyMap<number, string>;
   readonly result: string;
   readonly why: string;
   readonly reading: string;
@@ -692,6 +698,11 @@ export function decide(
       : undefined;
     const rep = pick ? vectors.get(pick) : undefined;
     const reading = rep ? textOf(rep, lo, hi, ours).join(" ") : "";
+    // in each gap, the word the reading puts in ahead of a lemma (`pr και`)
+    const leads = new Map<number, string>();
+    for (const c of all)
+      if (c.ms === pick && c.seq !== null && c.lead && c.lo >= lo && c.lo <= hi)
+        leads.set(c.lo, c.lead);
     const others = [...groups]
       .filter(([k]) => k !== bKey && k !== show?.[0])
       .map(
@@ -736,6 +747,7 @@ export function decide(
       lo,
       hi,
       adopted: result === "adopted" ? (rep ?? null) : null,
+      leads,
       result,
       why,
       reading: reading || "(nothing)",
@@ -808,9 +820,14 @@ export function applyUnits(
         const items = ins.split(" ");
         const capital = items.length === 1 && deleted.length === 1 && /^\p{Lu}/u.test(deleted[0]);
         // a sentence's closing point after the word before goes to the last word put in
+        // that does not lead the next word (`pr και`); if every one does, it stays
         const prev = out.at(-1);
+        const ahead = spelling(items.at(-1) ?? "") === spelling(u.leads.get(k) ?? "-");
+        const last = items.length - 1 - (ahead ? 1 : 0);
         const moved =
-          prev && k > 0 && (u.adopted?.get(k - 1) !== "-" || prev.passed) ? prev.post : "";
+          prev && k > 0 && last >= 0 && (u.adopted?.get(k - 1) !== "-" || prev.passed)
+            ? prev.post
+            : "";
         if (prev && moved) {
           prev.post = "";
           prev.passed = false;
@@ -821,7 +838,7 @@ export function applyUnits(
           out.push({
             pre: j === 0 ? pendingPre : "",
             word: f,
-            post: j === items.length - 1 ? moved : "",
+            post: j === last ? moved : "",
           });
           if (j === 0) pendingPre = "";
           plines.push(
