@@ -129,7 +129,7 @@ describe("locate", () => {
 });
 
 describe("the committed rows", () => {
-  it.each(["ruth", "1kgdms", "2kgdms", "3kgdms", "4kgdms"])(
+  it.each(["judg", "ruth", "1kgdms", "2kgdms", "3kgdms", "4kgdms"])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
       const r = main(["check", book]);

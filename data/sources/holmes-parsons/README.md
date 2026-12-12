@@ -10,12 +10,13 @@ Greek manuscripts' and Greek Fathers' readings, matched to our text (#220,
 part of #217). No digital text of the edition is used: archive.org's OCR
 layers are not read, and no other digital Septuagint text is consulted.
 
-Status: Ruth (the pilot) and 1–4 Kingdoms (#220). The owner ruled on
+Status: Ruth (the pilot), 1–4 Kingdoms and Judges (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
 Theophylact, the Sixtine-only notes) are still open; Kingdoms keeps the
-pilot's choices.
+pilot's choices. Judges followed for #222 (rule 4 in Judges, whose B text is
+revised throughout), with Judges' own Lucianic manuscripts, 54, 59, 75 and 82.
 
 ## Files
 
@@ -444,3 +445,71 @@ errors in 4,002 rows (1.2%)**, **6 in the 1,271 Lucianic rows**. 41 of the
 Without it, 8 in 4,002 (0.2%), none Lucianic and no wrong witness number.
 All are fixed. The 215 "sic, nisi" lines and the 186 `sic infra` lines
 were checked again and were all right.
+
+## Judges
+
+Done 2026-12-11 (method `hp-judg-1`): copy A leaves 145–274, the whole book
+(21 chapters), from copy B (`03-Judges.pdf`, 142 pages: half-title and
+preface on pages 2–4, text on 5–142). Copy B's page is L − 140 for leaves
+145–195 and L − 132 for 196–274; its pages 56–63 are later shots of pages
+already in it and are not read. Copy B has a reader's pen marks (strokes,
+carets, corrected letters, underlined numbers); every doubtful place was
+read on copy A, and the files follow the print. Neither copy has an
+appendix to Judges.
+
+| | |
+|---|---|
+| Leaves | 130 |
+| Note lines | 16,200 |
+| Rows | 56,867; 53,009 `ok` |
+| Witnesses | 45 manuscripts (II, III, IV, X, XI and 40 minuscules) and 9 Greek Fathers |
+| Lucianic rows | 54: 2,261; 59: 1,483; 75: 2,929; 82: 1,802 (and, not of the group in Judges, 19: 1,441; 108: 2,039) |
+| Lemmas not our text | 1,990: 1,432 matched by spelling, 19 in a neighboring verse, 468 unmatched, 71 ambiguous |
+| Doubtful print | 130 `ambiguous:` marks |
+
+**The preface** (copy B pages 3–4) gives what each manuscript has: 54,
+75, 82 and 108 are complete; 59 ends at 21:7 ("hîc definit Codex MS. 59");
+19 lacks 3:11–13 and 11:29–13:12; IV (the Colbertine fragments) has
+16:29–21:12 without 18:16–19:25, yet the notes cite it at 18:16 and 19:25
+(kept as printed); 30 lacks 20:18–21:8; no collation of 74 for Judges was
+found, yet "74, 75" is printed at 4:2 in both copies (kept, `ambiguous:`).
+62 (8:14) and 78 (10:10) are each cited once and are not in the preface's
+list (kept, `ambiguous:`).
+
+**Left out besides those of Kingdoms:** 85's margin remark at 1:9 on the
+four manuscripts that agree (`ουδεις των τεσσαρων`), Gelasius (cited in
+Latin only), and Jacob of Nisibis (7:4–5). A manuscript's reading given
+only as "cætera cum Alex." (an edition) is not spelled out.
+
+**Conventions added** (all in the notes' marks as well):
+
+- `(X. al. …)`: X's reading in another collation (Alter's or Griesbach's,
+  preface) is on X's own line, marked `al.`.
+- A margin printed inside another reading's list (`(X. marg. βωμῷ.)`,
+  `(85. marg. την οικιαν …)`) is a line of its own marked `marg.`; where
+  the manuscript's text is the list's reading, that is a line too.
+- A lemma the print gives without its occurrence where our verse has the
+  word twice takes the occurrence its place shows, marked `not printed`.
+
+### Measurements
+
+- **Time.** 22 agents of 6–7 leaves each, about 16 at a time: 20–150
+  minutes an agent (several were compacted mid-run), about **15
+  agent-minutes a leaf**.
+- **Accuracy.** 14 leaves (one in nine: 149, 158, 167, 176, 185, 194, 203,
+  212, 221, 230, 239, 248, 257, 266) were transcribed again from the image
+  by other agents and compared witness by witness: **9 errors in 6,151 rows
+  (1,772 note lines)**, and **2 readings wrong in the 890 rows of 54, 59, 75
+  and 82** (6:13 `ταυτα τα κακα` for `παντα τα κακα`, a line of 33
+  witnesses with 75 and 82; 18:17 82's `εισηλθον` for `εισηλθεν`). The
+  others: 3 readings, 1 Father left off, 2 text lines missing beside their
+  margin, 1 `pr` written as a reading. No witness number was wrong. All are
+  fixed. Then, book-wide:
+  - the 663 "sic, nisi" lines were checked again on the images (1 unapplied)
+    and the 242 `sic infra` lines (7 wrong: a parenthesized witness taken
+    for a witness here, one of them a false 59 at 9:1);
+  - the 588 margin lines (3 text lines missing, one of them 75 at 8:7);
+  - the notes at every leaf's top and foot (1 line twice, 1 reading);
+  - every line citing a rarely cited number (62, 74, 78, 107, 120; one
+    note of 120 and 144 at 5:16 was missing).
+
