@@ -58,6 +58,7 @@ import {
   normalizeElision,
   percent,
   readLines,
+  readText,
   readTranscription,
   type SpellingTable,
   spellingKey,
@@ -90,6 +91,7 @@ import { lucianicBuildOutputs } from "./lucianic.js";
 import { ourTextOutputs } from "./our-text.js";
 import { B_ALONE, bAloneReport, UNRESOLVED, unresolvedReport } from "./witnesses.js";
 import { BM_B_ALONE, bmBAloneReport } from "./brooke-mclean.js";
+import { B_ALONE_COUNTS, B_ALONE_REVIEW, bAloneReview } from "./b-alone-review.js";
 
 const PROGRAM = "gsb-build";
 
@@ -1079,6 +1081,10 @@ function main(args: string[], io: Io): void {
   for (const [path, text] of ourTextOutputs((p) => greek.get(p) ?? "")) output(path, text);
   // Our text of Kingdoms: the Lucianic reading in the revised stretches (#222 rule 4, ./lucianic.ts).
   for (const [path, text] of lucianicBuildOutputs((p) => greek.get(p) ?? "")) output(path, text);
+  // The B-alone rows outside the revised stretches, classed for the owner (#222 rule 5, ./b-alone-review.ts).
+  const [review, reviewCounts] = bAloneReview((p) => greek.get(p) ?? readText(p));
+  output(B_ALONE_REVIEW, review);
+  output(B_ALONE_COUNTS, reviewCounts);
   writeOutputs(outputs, options.check, io);
 }
 
