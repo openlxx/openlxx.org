@@ -2431,6 +2431,8 @@ function ppEnd(env: Env, at: (i: number) => U, k: number): [number, U] | F {
   if (!(is(at(k), "PREP") && noPost(at(k)))) return false;
   let j = k + 1;
   if (is(at(j), "T") && noPost(at(j))) j++;
+  // (an articular infinitive as the head: διὰ τὴν πρὸς τὸ ζῆν φιλοστοργίαν)
+  if (j === k + 2 && isInfinitive(at(j)) && noPost(at(j - 1))) return [j + 1, at(j)];
   const a0 = j;
   while (is(at(j), "A") && !isParticiple(at(j)) && noPost(at(j))) j++;
   // (the last adjective as the head: ὑπὸ τοῦ τρισαλιτηρίου)
@@ -2478,7 +2480,11 @@ export function ppAttribute(env: Env, at: (i: number) => U, i: number): [number 
   const pp = ppEnd(env, at, i + 1);
   if (pp === false) return false;
   let [j] = pp;
-  const objHead = pp[1];
+  // (a second phrase: τὴν ἐκ τῶν παλαιῶν χρόνων πρὸς τὸν ἄνδρα γνῶσιν)
+  const second = noPost(at(j - 1)) ? ppEnd(env, at, j) : false;
+  if (second !== false) j = second[0];
+  const heads = second !== false ? [pp[1], second[1]] : [pp[1]];
+  const objHead = heads[heads.length - 1];
   let part: number | F = false;
   if (isParticiple(at(j)) && agree(x, at(j)) && noPost(at(j - 1))) {
     part = j;
@@ -2508,10 +2514,14 @@ export function ppAttribute(env: Env, at: (i: number) => U, i: number): [number 
     ) ||
     T(u(n, "speech")) ||
     !agree(x, n) ||
-    (caseOf(objHead) !== false && agree(objHead, n)) ||
+    heads.some((h) => caseOf(h) !== false && agree(h, n)) ||
     // (a genitive after a genitive object may be the object's: τῶν ἀφ’ ἡλίου
-    // ἀνατολῶν)
-    (caseOf(n) === "G" && caseOf(objHead) === "G" && part === false)
+    // ἀνατολῶν; not past an object with its own article that the noun does
+    // not agree with: τῶν ἀπὸ τῆς θυσίας κρεῶν)
+    (caseOf(n) === "G" &&
+      caseOf(objHead) === "G" &&
+      part === false &&
+      !(second === false && is(at(i + 2), "T") && !agree(at(i + 2), n)))
   )
     return false;
   return [part, j];
@@ -3889,10 +3899,9 @@ function assignVerseContext(env: Env, units: Unit[]): Unit[] {
             )) {
               return false;
             }
-            // ((cadr (member p prev)) fails in Guile when p is the first word)
+            // the word before p (none when p opens the verse: no article)
             const pi = prev.indexOf(p);
-            if (pi + 1 >= prev.length) throw new TypeError("cadr: p is the verse's first word");
-            const t = prev[pi + 1];
+            const t = pi + 1 < prev.length ? prev[pi + 1] : false;
             // (not an attributive one: τοὺς λόγους τοὺς ὄντας ... οὕς)
             const before = pi + 2 < prev.length ? prev[pi + 2] : false;
             return (

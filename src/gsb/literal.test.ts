@@ -271,6 +271,8 @@ const genVerses: TableVerse[] = [
   "50-lam",
   "52-ezek",
   "55-dan",
+  "22-2macc",
+  "33-sir",
 ].flatMap((b) => readGreekTable(`data/greek/${b}.tsv`));
 const verseMap = new Map<string, WordRow[]>();
 for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
@@ -1430,6 +1432,14 @@ has(
   "2kgdms.15.14",
   "and may [not] thrust out upon us the wickedness and may [not] strike the city"
 );
+// #66: article + a prepositional phrase whose head is an articular
+// infinitive, or + two phrases, + the article's noun
+has("2macc.6.20", "because of the fond affection to living");
+has("2macc.6.21", "because of the knowledge out of the old times to the man");
+has("2macc.6.21", "of the meats from the sacrifice"); // not the τῆς θυσίας genitive
+// #66: ἔστιν, not negated, opening its clause + an anarthrous participle
+has("sir.19.26", "[There] is [one] doing evil");
+has("sir.20.6", "[There] is [one] being silent", "and [there] is [one] being silent");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {
@@ -1450,6 +1460,13 @@ describe("real verses (data/, no overrides or pins)", () => {
     const e = makeEnv(real.forms, real.nt, senses, real.phrases, new Map(), new Map());
     const [, words] = readGreekTable("data/greek/30-job.tsv").find(([r]) => r === "job.15.12")!;
     expect(english(e, "job.15.12", words)).toContain("your heart {ἐτόλμησεν}?");
+  });
+  it("renders a relative whose antecedent participle opens the verse (2macc.6.20 threw)", () => {
+    const verses = readGreekTable("data/greek/22-2macc.tsv");
+    const i = verses.findIndex(([r]) => r === "2macc.6.20");
+    expect(english(realEnv, "2macc.6.20", verses[i][1], verses[i - 1][1])).toContain("which");
+    // 6:21 reads 6:20 as its verse before
+    expect(english(realEnv, "2macc.6.21", verses[i + 1][1], verses[i][1])).toContain("which");
   });
 });
 

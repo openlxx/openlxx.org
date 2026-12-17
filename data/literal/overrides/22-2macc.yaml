@@ -1214,28 +1214,6 @@
     - ["every glory.", [30, "every"], 31]
 # (end of 2 Maccabees 4-5)
 # 2 Maccabees 6
-- verse: "2macc.6.20"
-  why: "Pinned because the generator stops on this verse (literal-analyze.ts, assignVerseContext: \"cadr: p is the verse's first word\"): the relative ὃν finds the participle προπτύσας, the verse's first word, as its antecedent and looks past it. Rule fault, not data. καθ’ ὃν ... τρόπον \"according to which manner\"; ὑπομένοντας \"braving\", those who stand firm; ὧν οὐ θέμις γεύσασθαι \"which [is] not lawful to taste\", the verbless clause given its [is]."
-  literal:
-    - ["But", 2]
-    - ["having spat forth,", [1, spit-forth, "προπτύω"]]
-    - ["according to", 3]
-    - ["which", 4]
-    - ["manner", 6]
-    - ["it was needful", 5]
-    - ["the [ones]", 8]
-    - ["braving", [9, brave]]
-    - ["to approach", 7]
-    - ["to ward off", [10, ward-off, "ἀμύνω"]]
-    - ["which", 11]
-    - ["[is]"]
-    - ["not", 12]
-    - ["lawful", [13, lawful, "θέμις"]]
-    - ["to taste", 14]
-    - ["because of", [15, because-of]]
-    - ["the fond affection", 16, [20, fond-affection, "φιλοστοργία"]]
-    - ["toward", [17, toward]]
-    - ["the living.", 18, [19, live]]
 # 2 Maccabees 8
 - word: "2macc.8.1#3"
   after: "[one]"
@@ -4619,49 +4597,6 @@
     - ["the laws", 31, [34, law, "νόμος"]]
     - ["ordered", [33, order, "προστάσσω"]]
     - ["of himself.", 32]
-- verse: "2macc.6.21"
-  why: "Pinned because the generator stops on the verse before (6:20, pinned: \"cadr: p is the verse's first word\") when it reads it as this verse's context; with this verse pinned too, it is not read. Rule fault, not data. ἐνεκάλουν with an infinitive is ἐγκαλέω `urge`, not \"accuse\"; κατ’ ἰδίαν \"according to privately\"; ἐνεγκόντα agrees with αὐτόν, \"having carried meats\"; οἷς καθῆκον αὐτῷ χρᾶσθαι \"which being fitting to him to use\"; τὰ ὑπὸ τοῦ βασιλέως τεταγμένα τῶν ἀπὸ τῆς θυσίας κρεῶν \"the [things] appointed by the king of the meats from the sacrifice\"."
-  literal:
-    - ["But", 2]
-    - ["the [ones]", 1]
-    - ["appointed", [7, appoint]]
-    - ["at", [3, at]]
-    - ["the", 4]
-    - ["lawbreaking", [5, lawbreaking, "παράνομος"]]
-    - ["entrail feast,", [6, entrail-feast, "σπλαγχνισμός"]]
-    - ["because of", [8, because-of]]
-    - ["the", 9]
-    - ["knowledge", 17]
-    - ["out of", 10]
-    - ["the old", 11, [12, old, "παλαιός"]]
-    - ["times", 13]
-    - ["toward", [14, toward]]
-    - ["the man,", 15, 16]
-    - ["taking aside", [18, take-aside]]
-    - ["him", 19]
-    - ["according to", 20]
-    - ["privately", [21, privately]]
-    - ["were urging,", [22, urge]]
-    - ["having carried", [23, carry, "φέρω"]]
-    - ["meats", 24]
-    - ["which", 25]
-    - ["being fitting", [26, be-fitting]]
-    - ["to him", 27]
-    - ["to use,", [28, use, "χράομαι"]]
-    - ["having been made ready", [31, make-ready, "παρασκευάζω"]]
-    - ["through", [29, through]]
-    - ["him,", 30]
-    - ["but", 33]
-    - ["to dissemble", [32, dissemble, "ὑποκρίνομαι"]]
-    - ["as", 34]
-    - ["eating", 35]
-    - ["the [things]", 36]
-    - ["appointed", [40, appoint, "τάσσω"]]
-    - ["by", [37, by]]
-    - ["the king", 38, 39]
-    - ["of the meats", 41, [45, meat, "κρέας"]]
-    - ["from", 42]
-    - ["the sacrifice,", 43, 44]
 # 2 Maccabees 9
 - word: "2macc.9.7#9"
   sense: also
@@ -4759,6 +4694,40 @@
 - word: "2macc.6.19#12"
   sense: lifetime
   why: "τὸν μετὰ μύσους βίον against θάνατον: a life lived, not a livelihood."
+- word: "2macc.6.20#9"
+  sense: brave
+  why: "τοὺς ὑπομένοντας ἀμύνασθαι: those who stand firm to ward off what is unlawful, \"braving\", not \"waiting\"."
+- word: "2macc.6.20#10"
+  lemma: "ἀμύνω"
+  sense: ward-off
+  why: "ἀμύνασθαι with ὧν οὐ θέμις γεύσασθαι: to ward off the unlawful foods, not to requite anyone."
+- word: "2macc.6.20#11"
+  helper: ""
+  after: "[is]"
+  why: "ὧν οὐ θέμις γεύσασθαι: ὧν is the genitive γεύομαι takes, \"which [is] not lawful to taste\", the verbless clause given its [is]; \"of which\" does not read."
+- word: "2macc.6.20#17"
+  sense: toward
+  why: "τὴν πρὸς τὸ ζῆν φιλοστοργίαν: fond affection toward living."
+- word: "2macc.6.21#1"
+  sense: the
+  english: "the"
+  after: "[ones]"
+  why: "οἱ δὲ πρὸς τῷ παρανόμῳ σπλαγχνισμῷ τεταγμένοι: the article goes with τεταγμένοι past its phrase, \"the [ones] ... appointed\", the subject of ἐνεκάλουν; \"they\" cut it off."
+- word: "2macc.6.21#14"
+  sense: toward
+  why: "τὴν ... πρὸς τὸν ἄνδρα γνῶσιν: their knowledge toward the man, acquaintance with him."
+- word: "2macc.6.21#18"
+  sense: take-aside
+  why: "ἀπολαμβάνοντες αὐτὸν κατ’ ἰδίαν: taking him aside privately, not receiving him."
+- word: "2macc.6.21#21"
+  sense: privately
+  why: "κατ’ ἰδίαν, the fixed phrase \"privately\"; \"according to own\" does not read."
+- word: "2macc.6.21#22"
+  sense: urge
+  why: "ἐνεκάλουν with the infinitive ὑποκρῖναι: they were urging him, not accusing him."
+- word: "2macc.6.21#25"
+  helper: ""
+  why: "οἷς καθῆκον αὐτῷ χρᾶσθαι: οἷς is the dative χράομαι takes, \"which ... to use\"; \"to which\" does not read."
 - word: "2macc.6.23#1"
   sense: pronoun
   english: "he"

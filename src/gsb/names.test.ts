@@ -55,5 +55,7 @@ describe("greekPlural", () => {
     expect(namePlurals("Χαναναῖος")).toEqual(["Chananaioi", "Chananaios"]);
     expect(namePlurals("Φυλιστιείμ")).toEqual(["Phylistieim"]);
     expect(namePlurals("Ἕλλην")).toEqual(["Hellenes", "Hellen"]);
+    expect(namePlurals("Θρᾷξ")).toEqual(["Thrakes", "Thrax"]);
+    expect(namePlurals("Φρύξ")).toEqual(["Phryges", "Phryx"]);
   });
 });
