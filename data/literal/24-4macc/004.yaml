@@ -68,7 +68,7 @@
     - ["the treasuries", 14, [16, treasury, "γαζοφυλάκιον"]]
     - ["of Hierosolyma", 15]
     - ["to have been treasured up", [17, treasure-up, "θησαυρίζω"]]
-    - ["to the sacred place", 18, [19, sacred-place]]
+    - ["to the sacred [place]", 18, [19, sacred-place]]
     - ["not", 20]
     - ["sharing in,", [21, share-in, "ἐπικοινωνέω"]]
     - ["rather", 22]
@@ -165,7 +165,7 @@
     - ["Apollonios", [4, unrendered], [5, name, "Ἀπολλώνιος"]]
     - ["was moving away", [6, move-away, "ἄπειμι (II)"]]
     - ["into", 7]
-    - ["the sacred place.", 8, [9, sacred-place]]
+    - ["the sacred [place].", 8, [9, sacred-place]]
 
 - verse: 9
   status: draft
@@ -177,7 +177,7 @@
     - ["and", 6]
     - ["little children", 7]
     - ["in", 8]
-    - ["the sacred place", 9, [10, sacred-place]]
+    - ["the sacred [place]", 9, [10, sacred-place]]
     - ["of having supplicated", [11, supplicate, "ἱκετεύω"]]
     - ["God", [12, unrendered], 13]
     - ["to shield", [14, shield, "ὑπερασπίζω"]]
@@ -221,7 +221,7 @@
     - ["Apollonios", [5, unrendered], [6, name, "Ἀπολλώνιος"]]
     - ["upon", 7]
     - ["the all-tribal", 8, [9, all-tribal, "πάμφυλος"]]
-    - ["of the sacred place", 10, [11, sacred-place]]
+    - ["of the sacred [place]", 10, [11, sacred-place]]
     - ["surrounding wall,", [12, surrounding-wall, "περίβολος"]]
     - ["the hands", 13, 14]
     - ["he/she/it stretched out", 15]
@@ -390,7 +390,7 @@
     - ["also", [14, also]]
     - ["to dissolve", [15, dissolve]]
     - ["the solicitude", 16, [19, solicitude, "κηδεμονία"]]
-    - ["of the sacred place.", 17, [18, sacred-place]]
+    - ["of the sacred [place].", 17, [18, sacred-place]]
 
 - verse: 21
   status: draft
@@ -444,7 +444,7 @@
     - ["he/she/it put", 6]
     - ["in order that", 7]
     - ["if", 8]
-    - ["one", 9]
+    - ["certain", [9, certain]]
     - ["of them", 10]
     - ["may appear", [11, appear, "φαίνω"]]
     - ["to the hereditary", 12, [13, hereditary, "πάτριος"]]

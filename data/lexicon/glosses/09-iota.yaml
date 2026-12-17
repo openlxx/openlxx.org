@@ -1834,8 +1834,9 @@
       gloss: ["sacred"]
       why: "Sacred, belonging to the gods or God, of things set apart for worship (Joshua 6:8 ἑπτὰ σάλπιγγας ἱεράς, the priests' trumpets; 1 Corinthians 9:13 τὰ ἱερά; 2 Timothy 3:15 ἱερὰ γράμματα). \"Sacred\" keeps it apart from ἅγιος \"holy\"."
     - sense: sacred-place
-      gloss: ["sacred place", "sacred places"]
-      why: "(LXX, supplied.) The neuter τὸ ἱερόν with its article and no noun, the sacred place where God is served: στήσας τοὺς ἱερεῖς ... ἐν τῷ ἱερῷ τοῦ κυρίου (1 Esdras 1:2), ἐμίαναν τὸ ἱερὸν τοῦ κυρίου τὸ ἁγιαζόμενον (1:49), περικύκλῳ τοῦ ἁγίου ἱεροῦ (1:53). \"Sacred place\" joins the adjective's gloss to what it names and keeps it apart from ναός."
+      plural: "sacred [places]"
+      gloss: ["sacred [place]", "sacred [places]"]
+      why: "(LXX, supplied.) The neuter τὸ ἱερόν with its article and no noun, the sacred place where God is served: στήσας τοὺς ἱερεῖς ... ἐν τῷ ἱερῷ τοῦ κυρίου (1 Esdras 1:2), ἐμίαναν τὸ ἱερὸν τοῦ κυρίου τὸ ἁγιαζόμενον (1:49), περικύκλῳ τοῦ ἁγίου ἱεροῦ (1:53). The adjective's gloss with \"[place]\" supplied, as the owner ruled (2026-12-07, #86, O55: \"the sacred [place]\", no \"temple\"), which keeps it apart from ναός; every substantive τὸ ἱερόν takes this sense (coordinator, 2026-12-12, #86)."
 
 - lemma: "Ἱεροσόλυμα"
   senses:
@@ -3926,25 +3927,6 @@
       person: true
       gloss: ["Ioseia"]
       why: "(LXX, supplied.) Swete's Ἰωσειά (1 Chronicles 3:14), an indeclinable form of the name beside the declined Ἰωσείας: a different form of the name, so its own lemma (#197). Greek Ἰωσειά, transliterated by the #182 scheme: Ioseia."
-
-- lemma: "Ἰωσείας"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Ioseias"]
-      why: "Greek Ἰωσείας (4 Kingdoms 22:3), transliterated by the #182 scheme: Ioseias."
-    - sense: joshah
-      person: true
-      gloss: ["Ioseias"]
-      why: "Greek Ἰωσείας (1 Chronicles 4:34), transliterated by the #182 scheme: Ioseias."
-    - sense: joshaviah
-      person: true
-      gloss: ["Ioseias"]
-      why: "Greek Ἰωσείας (1 Chronicles 11:46), transliterated by the #182 scheme: Ioseias."
-    - sense: jeshaiah
-      person: true
-      gloss: ["Ioseias"]
-      why: "Greek Ἰωσείας (1 Chronicles 25:15), transliterated by the #182 scheme: Ioseias."
 
 - lemma: "Ἰωσεφειά"
   senses:

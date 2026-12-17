@@ -32,7 +32,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the sacred place", 2, [3, sacred-place]]
+    - ["the sacred [place]", 2, [3, sacred-place]]
     - ["in", [4, attributive], 5]
     - ["her/it", 6]
     - ["[is]"]

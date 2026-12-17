@@ -285,7 +285,7 @@
     - ["by", [4, by]]
     - ["the nation", 5, 6]
     - ["into", 7]
-    - ["the sacred", 8, 9]
+    - ["the sacred [place]", 8, [9, sacred-place]]
     - ["of their", 12]
     - ["lord", [10, absorbed], 11]
     - ["the [thing] in", 13, 14]
@@ -350,7 +350,7 @@
     - ["being given", [7, attributive], [8, give, "δίδωμι"]]
     - ["into", 9]
     - ["the need", 10, 11]
-    - ["of the sacred", 12, 13]
+    - ["of the sacred [place]", 12, [13, sacred-place]]
     - ["of your", 16]
     - ["God", [14, absorbed], 15]
     - ["in", [17, attributive], 18]
@@ -367,7 +367,7 @@
     - ["to you", 7]
     - ["into", 8]
     - ["the need", 9, 10]
-    - ["of the sacred", 11, 12]
+    - ["of the sacred [place]", 11, [12, sacred-place]]
     - ["of your", 15]
     - ["God", [13, absorbed], 14]
     - ["you will give", 16]
@@ -462,7 +462,7 @@
     - ["and", 18]
     - ["to functionaries", [19, functionary, "πραγματικός"]]
     - ["of this", 22]
-    - ["sacred", [20, absorbed], 21]
+    - ["sacred [place]", [20, absorbed], [21, sacred-place]]
 
 - verse: 25
   status: draft
@@ -1165,7 +1165,7 @@
     - ["Ierousalem", [19, name, "Ἰερουσαλήμ"]]
     - ["they carried", 20]
     - ["into", 21]
-    - ["the sacred", 22, 23]
+    - ["the sacred [place]", 22, [23, sacred-place]]
     - ["of the lord.", 24, 25]
 
 - verse: 62
@@ -1304,7 +1304,7 @@
     - ["glorified", 17]
     - ["the nation", 18, 19]
     - ["and", 20]
-    - ["the sacred", 21, 22]
+    - ["the sacred [place]", 21, [22, sacred-place]]
     - ["of the lord.", 23, 24]
 
 - verse: 69
@@ -1599,7 +1599,7 @@
     - ["and", 1]
     - ["to glorify", 2]
     - ["our", 5]
-    - ["sacred", [3, absorbed], 4]
+    - ["sacred [place]", [3, absorbed], [4, sacred-place]]
     - ["and", 6]
     - ["to wake", 7]
     - ["the wilderness", 8, 9]
@@ -1795,7 +1795,7 @@
     - ["weeping", 6]
     - ["ground-fallen", [7, ground-fallen, "χαμαιπετής"]]
     - ["ahead of", 8]
-    - ["the sacred,", 9, 10]
+    - ["the sacred [place],", 9, [10, sacred-place]]
     - ["many", 17]
     - ["crowd", 16]
     - ["were gathered together", [11, gather-together, "ἐπισυνάγω"]]

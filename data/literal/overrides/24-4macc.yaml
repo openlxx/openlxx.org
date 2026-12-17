@@ -747,8 +747,9 @@
   sense: also
   why: "καὶ τῆς πρὸς γονεῖς εὐνοίας: the law masters also the goodwill to parents; καί \"also\"."
 - word: "4macc.2.10#9"
+  sense: dominate
   subject: ""
-  why: "The subject ὁ νόμος is stated at the head of the verse."
+  why: "The subject ὁ νόμος is stated at the head of the verse. κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
 - word: "4macc.2.13#7"
   sense: also
   why: "ὅπου καὶ ἔχθραν: \"where also enmity\"."
@@ -768,8 +769,9 @@
   subject: ""
   why: "The subject Μωσῆς is stated in the verse with its participle θυμούμενος."
 - word: "4macc.2.17#16"
+  sense: reason
   helper: "by"
-  why: "λογισμῷ is the dative of means: by reason he arbitrated the fury."
+  why: "λογισμῷ is the dative of means: by reason he arbitrated the fury. λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
 - word: "4macc.2.17#19"
   subject: ""
   why: "The subject Μωσῆς is stated in the verse; the two verbs share it."
@@ -787,8 +789,9 @@
   subject: ""
   why: "The subject ὁ πάνσοφος ἡμῶν πατὴρ Ἰακώβ is stated before the verb."
 - word: "4macc.2.19#16"
+  sense: reason
   helper: "by"
-  why: "μὴ λογισμῷ, dative of means: having massacred not by reason."
+  why: "μὴ λογισμῷ, dative of means: having massacred not by reason. λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
 - word: "4macc.2.19#22"
   after: "[is]"
   why: "Ἐπικατάρατος ὁ θυμὸς αὐτῶν: a verbless curse inside the question, \"Cursed [is] their fury\"."
@@ -1422,7 +1425,7 @@
     - ["the sorenesses,", 10, [11, soreness, "ἀλγηδών"]]
     - ["rather", 14]
     - ["also", [15, also]]
-    - ["to hold", 21]
+    - ["to dominate", [21, dominate]]
     - ["passions", [20, passion, "πάθος"]]
     - ["of the brotherly love", 16, 19]
     - ["of the brothers.", 17, 18]
@@ -1430,7 +1433,7 @@
   why: "βασιλέως ... βασιλικώτεροι, ἐλευθέρων ἐλευθερώτεροι: genitives of comparison before their comparatives, with the noun between; the rules gave \"of king more kingly calculations\" (rule fault: a genitive before its comparative takes \"than\" only right before it)."
   literal:
     - ["O", 1]
-    - ["calculations", [3, calculation, "λογισμός"]]
+    - ["reasons", [3, reason, "λογισμός"]]
     - ["more kingly", [4, kingly, "βασιλικός"]]
     - ["than king", 2]
     - ["and", 5]
@@ -1502,7 +1505,7 @@
     - ["do not account", 2, [4, account]]
     - ["wonderful", 3]
     - ["if", 5]
-    - ["the calculation", 6, [7, calculation, "λογισμός"]]
+    - ["the reason", 6, [7, reason, "λογισμός"]]
     - ["mastered", [8, master, "περικρατέω"]]
     - ["those", 11]
     - ["men", [9, absorbed], 10]
@@ -1584,7 +1587,7 @@
   why: "λογισμὲ τέκνων παθῶν τύραννε: the vocative noun and its apposition around genitives; μητρὶ τέκνων ποθεινοτέρα: τέκνων is the genitive of comparison (\"than children\"), split from its comparative. Rule fault: a genitive before its comparative past a dative."
   literal:
     - ["O", 1]
-    - ["calculation", [2, calculation, "λογισμός"]]
+    - ["reason", [2, reason, "λογισμός"]]
     - ["of children", 3]
     - ["tyrant", [5, tyrant, "τύραννος"]]
     - ["of passions,", [4, passion, "πάθος"]]
@@ -1701,7 +1704,7 @@
     - ["of them", 16]
     - ["to turn about", [24, turn-about, "μετατρέπω"]]
     - ["her", 19]
-    - ["calculation.", [17, absorbed], [18, calculation, "λογισμός"]]
+    - ["reason.", [17, absorbed], [18, reason, "λογισμός"]]
 - verse: "4macc.15.12"
   why: "ἐπὶ τὸν τῆς εὐσεβείας προετρέπετο θάνατον: article + genitive + verb + noun (\"upon the of the godliness was impeling death\"); the generator also spells \"impeling\" (impel is not in its doubling list; reported). παῖδα is the mother's child, καί after ἀλλά \"also\"."
   literal:
@@ -1801,7 +1804,7 @@
   literal:
     - ["Rather", 1]
     - ["the godly", 5, 6]
-    - ["calculation", [7, calculation, "λογισμός"]]
+    - ["reason", [7, reason, "λογισμός"]]
     - ["having emboldened", [12, embolden, "ἀνδρειόω"]]
     - ["her", 4]
     - ["inward parts", [2, absorbed], 3]
@@ -1892,7 +1895,7 @@
   why: "κατέσβεσε ... πάθη ἡ μήτηρ: the subject after the neuter plural object; the rules gave \"he/she/it extinguished ... passions the mother\", reading the mother as the object (a wrong actor). The dative τῷ λογισμῷ is the means, \"with\"."
   literal:
     - ["Rather", 1]
-    - ["with the calculation", 2, [3, calculation, "λογισμός"]]
+    - ["with the reason", 2, [3, reason, "λογισμός"]]
     - ["of the godliness", 4, 5]
     - ["the mother", 11, 12]
     - ["extinguished", [6, extinguish, "κατασβέννυμι"]]
@@ -2151,7 +2154,7 @@
   literal:
     - ["If", 1]
     - ["then", 2]
-    - ["the calculation", 7, [8, calculation, "λογισμός"]]
+    - ["the reason", 7, [8, reason, "λογισμός"]]
     - ["appears", [9, appear]]
     - ["to prevail", [10, prevail, "ἐπικρατέω"]]
     - ["over the passions", 3, [6, passion, "πάθος"]]
@@ -2195,7 +2198,7 @@
     - ["death,", 6]
     - ["exhibited", [9, exhibit, "ἐπιδείκνυμι"]]
     - ["that", [10, that]]
-    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["the reason", 14, [15, reason, "λογισμός"]]
     - ["masters", [11, master, "περικρατέω"]]
     - ["the passions.", 12, [13, passion, "πάθος"]]
 - verse: "4macc.1.10"
@@ -2277,7 +2280,7 @@
   why: "Rule fault as 1:3: διὰ τῶν κωλυτικῶν τῆς σωφροσύνης ἔργων, through the works preventive of sobriety, came out \"through the preventive of the sobriety of works\". ὅτι after ἐπιθεώρει \"contemplate\" is \"that\", and its subject ὁ λογισμός is stated, so no \"he\"."
   literal:
     - ["For", 2]
-    - ["the calculation", 1, [3, calculation, "λογισμός"]]
+    - ["the reason", 1, [3, reason, "λογισμός"]]
     - ["on one hand", 5]
     - ["of the excellences", 4, [6, excellence, "ἀρετή"]]
     - ["is", 7]
@@ -2294,7 +2297,7 @@
     - ["preventive", [19, preventive, "κωλυτικός"]]
     - ["of the sobriety,", 20, 21]
     - ["that", [23, that]]
-    - ["the calculation", 28, [29, calculation, "λογισμός"]]
+    - ["the reason", 28, [29, reason, "λογισμός"]]
     - ["is", 25]
     - ["self-master", [24, self-master, "αὐτοδέσποτος"]]
     - ["of the passions.", 26, [27, passion, "πάθος"]]
@@ -2311,7 +2314,7 @@
     - ["the [ones]", [8, the]]
     - ["bodily;", [10, bodily, "σωματικός"]]
     - ["and", 11]
-    - ["the calculation", 14, [15, calculation, "λογισμός"]]
+    - ["the reason", 14, [15, reason, "λογισμός"]]
     - ["appears", [17, appear]]
     - ["to prevail", [16, prevail, "ἐπικρατέω"]]
     - ["over these", 12]
@@ -2331,9 +2334,9 @@
     - ["I would persuade", [11, persuade, "πείθω"], [12, unrendered]]
     - ["you", 13]
     - ["that", [14, that]]
-    - ["the calculation", 19, [20, calculation, "λογισμός"]]
+    - ["the reason", 19, [20, reason, "λογισμός"]]
     - ["is able", 18]
-    - ["to hold", 17]
+    - ["to dominate", [17, dominate]]
     - ["the desires,", 15, 16]
     - ["as if", 21]
     - ["also", [22, also]]
@@ -2803,7 +2806,7 @@
     - ["For", 2]
     - ["if", 1]
     - ["the passions", 3, [4, passion]]
-    - ["had held", [7, hold, "κρατέω"]]
+    - ["had dominated", [7, dominate, "κρατέω"]]
     - ["the reason,", 5, [6, reason, "λογισμός"]]
     - ["with these", 8]
     - ["I would have repaid", [9, unrendered], [10, repay, "ἀποδίδωμι"]]
@@ -2820,12 +2823,149 @@
     - ["only", [6, only]]
     - ["I exhibit", [9, exhibit, "ἐπιδείκνυμι"]]
     - ["the reason", 11, [12, reason, "λογισμός"]]
-    - ["to have held", 10]
+    - ["to have dominated", [10, dominate]]
     - ["the sorenesses,", 7, [8, soreness, "ἀλγηδών"]]
     - ["rather", 13]
     - ["also", [14, also]]
-    - ["to hold", 17]
+    - ["to dominate", [17, dominate]]
     - ["the pleasures,", 15, 16]
     - ["nor", 18]
     - ["to them", 19]
     - ["to submit.", [20, submit, "ὑπείκω"]]
+
+# #86: coordinator's gloss calls (owner delegated)
+- word: "4macc.1.1#12"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.5#11"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.6#7"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.7#17"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.13#10"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.14#6"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.14#20"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.15#1"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.19#12"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.29#5"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.33#20"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.34#20"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.35#21"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.2#9"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.3#10"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.4#10"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.7#23"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.9#11"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.9#33"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.13#10"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.15#9"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.20#8"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.2.24#10"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.1#6"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.1#13"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.2#15"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.4#15"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.5#7"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.16#6"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.18#14"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.3.19#15"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.16.1#27"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.18.2#9"
+  sense: reason
+  why: "λογισμός here is the faculty of reason, set against the passions or the senses, not a reckoning (#86: every λογισμός in 4 Maccabees is the faculty)."
+- word: "4macc.1.5#12"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.1.6#8"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.9#8"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.9#34"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.15#7"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.20#9"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.24#11"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.2.24#16"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.5.23#12"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.7.18#12"
+  sense: dominate
+  why: "κρατέω with the genitive of a passion, desire or pain: prevailing over it, not grasping it (#86)."
+- word: "4macc.1.5#6"
+  after: "[ones]"
+  why: "plural τινες/τινων standing alone, with no noun or partitive genitive: \\\"certain [ones]\\\" (#86)."
+- word: "4macc.5.3#3"
+  after: "[ones]"
+  why: "plural τινες/τινων standing alone, with no noun or partitive genitive: \\\"certain [ones]\\\" (#86)."

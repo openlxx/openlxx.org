@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["O", 1]
-    - ["calculation", [2, calculation, "λογισμός"]]
+    - ["reason", [2, reason, "λογισμός"]]
     - ["of children", 3]
     - ["tyrant", [5, tyrant, "τύραννος"]]
     - ["of passions,", [4, passion, "πάθος"]]
@@ -209,7 +209,7 @@
     - ["of them", 16]
     - ["to turn about", [24, turn-about, "μετατρέπω"]]
     - ["her", 19]
-    - ["calculation.", [17, absorbed], [18, calculation, "λογισμός"]]
+    - ["reason.", [17, absorbed], [18, reason, "λογισμός"]]
 
 - verse: 12
   status: draft
@@ -432,7 +432,7 @@
   literal:
     - ["Rather", 1]
     - ["the godly", 5, 6]
-    - ["calculation", [7, calculation, "λογισμός"]]
+    - ["reason", [7, reason, "λογισμός"]]
     - ["having emboldened", [12, embolden, "ἀνδρειόω"]]
     - ["her", 4]
     - ["inward parts", [2, absorbed], 3]

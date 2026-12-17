@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Ioseias", [3, name, "Ἰωσείας"]]
+    - ["Iosias", 3]
     - ["brought", 2]
     - ["the pascha", 4, 5]
     - ["in", 6]
@@ -32,7 +32,7 @@
     - ["shifts", 5]
     - ["robed", [6, robe, "στολίζω"]]
     - ["in", 7]
-    - ["the sacred place", 8, [9, sacred-place]]
+    - ["the sacred [place]", 8, [9, sacred-place]]
     - ["of the lord.", 10, 11]
 
 - verse: 3
@@ -141,7 +141,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Ioseias", [3, name, "Ἰωσείας"]]
+    - ["Iosias", 3]
     - ["bestowed", 2]
     - ["to the people", 4, 5]
     - ["having been found", [6, attributive], [7, find, "εὑρίσκω"]]
@@ -175,7 +175,7 @@
     - ["and", 20]
     - ["Esyelos", [21, name, "Ἠσύηλος"]]
     - ["the overseers", 22, [23, overseer, "ἐπιστάτης"]]
-    - ["of the sacred place", 24, [25, sacred-place]]
+    - ["of the sacred [place]", 24, [25, sacred-place]]
     - ["gave", 16]
     - ["to the priests", 26, 27]
     - ["into", 28]
@@ -380,7 +380,7 @@
     - ["according to", 17]
     - ["the behest", 18, 19]
     - ["of the king", 20, 21]
-    - ["Ioseias.", [22, name, "Ἰωσείας"]]
+    - ["Iosias.", [22, name, "Ἰωσίας"]]
 
 - verse: 19
   status: draft
@@ -425,7 +425,7 @@
     - ["pascha", 9]
     - ["such", 10]
     - ["such as", 11]
-    - ["Ioseias", [13, name, "Ἰωσείας"]]
+    - ["Iosias", [13, name, "Ἰωσίας"]]
     - ["and", 14]
     - ["the priests", 15, 16]
     - ["and", 17]
@@ -448,7 +448,7 @@
   literal:
     - ["In eighteenth", [1, eighteenth, "ὀκτωκαιδέκατος"]]
     - ["year", 2]
-    - ["Ioseias", [4, name, "Ἰωσείας"]]
+    - ["Iosias", [4, name, "Ἰωσίας"]]
     - ["reigning", [3, reign, "βασιλεύω"]]
     - ["this", 8]
     - ["pascha", [6, absorbed], 7]
@@ -459,7 +459,7 @@
   literal:
     - ["And", 1]
     - ["the works", 3, 4]
-    - ["of Ioseias", [5, name, "Ἰωσείας"]]
+    - ["of Iosias", [5, name, "Ἰωσίας"]]
     - ["were set upright", [2, set-upright, "ὀρθόω"]]
     - ["in sight of", 6]
     - ["his", 9]
@@ -511,7 +511,7 @@
     - ["all", 3]
     - ["this", 6]
     - ["deed", [4, absorbed], 5]
-    - ["of Ioseias", [7, name, "Ἰωσείας"]]
+    - ["of Iosias", [7, name, "Ἰωσίας"]]
     - ["it befell", 8]
     - ["Pharao", 9]
     - ["king", 10]
@@ -524,7 +524,7 @@
     - ["upon", 17]
     - ["Euphrates;", [18, unrendered], [19, name, "Εὐφράτης"]]
     - ["and", 20]
-    - ["Ioseias", [25, name, "Ἰωσείας"]]
+    - ["Iosias", 25]
     - ["went forth", 21]
     - ["for", [22, for]]
     - ["encounter", 23]
@@ -586,7 +586,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Ioseias", [5, name, "Ἰωσείας"]]
+    - ["Iosias", 5]
     - ["did not turn", 2, 3]
     - ["himself", 4]
     - ["back", {cont: 3}]
@@ -622,7 +622,7 @@
     - ["went down", 11]
     - ["to", [14, to]]
     - ["king", 15]
-    - ["Ioseias.", [16, name, "Ἰωσείας"]]
+    - ["Iosias.", 16]
 
 - verse: 30
   status: draft
@@ -679,13 +679,13 @@
     - ["whole", [4, unrendered], 3]
     - ["Ioudaia", 5]
     - ["they mourned", [6, mourn, "πενθέω"]]
-    - ["Ioseias;", [7, unrendered], [8, name, "Ἰωσείας"]]
+    - ["Iosias;", [7, unrendered], 8]
     - ["and", 9]
     - ["Ieremias", [11, name, "Ἰερεμίας"]]
     - ["the prophet", 12, 13]
     - ["wailed", [10, wail, "θρηνέω"]]
     - ["on behalf of", [14, on-behalf-of]]
-    - ["Ioseias,", [15, name, "Ἰωσείας"]]
+    - ["Iosias,", [15, name, "Ἰωσίας"]]
     - ["and", 16]
     - ["the [ones] sitting in front", 17, [18, sit-in-front, "προκάθημαι"]]
     - ["with", 19]
@@ -722,7 +722,7 @@
     - ["one", 17]
     - ["having been acted", [18, act, "πράσσω"]]
     - ["of the deed", 19, [20, deed, "πρᾶξις"]]
-    - ["of Ioseias", [21, name, "Ἰωσείας"]]
+    - ["of Iosias", [21, name, "Ἰωσίας"]]
     - ["and", 22]
     - ["of his", 25]
     - ["glory", [23, absorbed], 24]
@@ -757,11 +757,11 @@
     - ["having taken up", 2]
     - ["Iechonias", [7, unrendered], 8]
     - ["son", 9]
-    - ["of Ioseias", [10, name, "Ἰωσείας"]]
+    - ["of Iosias", [10, name, "Ἰωσίας"]]
     - ["showed openly", [11, show-openly, "ἀναδείκνυμι"]]
     - ["king", 12]
     - ["in place of", 13]
-    - ["Ioseias", [14, name, "Ἰωσείας"]]
+    - ["Iosias", [14, name, "Ἰωσίας"]]
     - ["his", 17]
     - ["father,", [15, absorbed], 16]
     - ["being", 18]
@@ -1052,7 +1052,7 @@
     - ["the nations,", 19, 20]
     - ["and", 21]
     - ["defiled", [22, defile, "μιαίνω"]]
-    - ["the sacred place", 23, [24, sacred-place]]
+    - ["the sacred [place]", 23, [24, sacred-place]]
     - ["of the lord", 25, 26]
     - ["the [thing] being sanctified", 27, [28, sanctify, "ἁγιάζω"]]
     - ["in", 29]
@@ -1129,7 +1129,7 @@
     - ["sword", 7]
     - ["all around", [8, all-around, "περικύκλῳ"]]
     - ["the holy", 9, 10]
-    - ["sacred place,", [11, sacred-place]]
+    - ["sacred [place],", [11, sacred-place]]
     - ["and", 12]
     - ["did not spare", 13, [14, spare, "φείδομαι"]]
     - ["youth", [15, youth, "νεανίσκος"]]
