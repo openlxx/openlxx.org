@@ -10,13 +10,14 @@ Greek manuscripts' and Greek Fathers' readings, matched to our text (#220,
 part of #217). No digital text of the edition is used: archive.org's OCR
 layers are not read, and no other digital Septuagint text is consulted.
 
-Status: Ruth (the pilot), 1–4 Kingdoms and Judges (#220). The owner ruled on
+Status: Ruth (the pilot), 1–4 Kingdoms, Judges and Lamentations (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
 Theophylact, the Sixtine-only notes) are still open; Kingdoms keeps the
 pilot's choices. Judges followed for #222 (rule 4 in Judges, whose B text is
 revised throughout), with Judges' own Lucianic manuscripts, 54, 59, 75 and 82.
+Lamentations (vol. IV) is the first of the books after Kingdoms and Judges.
 
 ## Files
 
@@ -31,6 +32,7 @@ revised throughout), with Judges' own Lucianic manuscripts, 54, 59, 75 and 82.
 |---|---|---|
 | A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
+| A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
 | C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set. |
 
 Every note is cited by **copy A's leaf** (the archive.org leafNum, 1-based;
@@ -76,6 +78,21 @@ Rights, as found on 2026-12-07 (rule 1):
 - Not checked: HathiTrust (its catalog refused automated requests, HTTP
   403) and Google Books itself (its API was over quota). Neither is needed
   while archive.org has the volumes.
+- Vol. IV, as found on 2026-12-12: archive.org's record
+  <https://archive.org/metadata/bim_eighteenth-century_vetus-testamentum-graecu_1827_4>
+  has no `rights`, `licenseurl` or `possible-copyright-status` field, so
+  there is no statement to quote. The basis is the date:
+
+  > title: Vetus testamentum graecum cum variis lectionibus. Editit Robertus Holmes.  1827: Vol 4
+  >
+  > date: 1827
+
+  Vol. IV appeared in 1827; Holmes died in 1805 and Parsons in 1847. It is in
+  the public domain in the United States by date and everywhere by the
+  authors' deaths; the microfilm scan is a mechanical reproduction and adds no
+  copyright. Copy B is the same Google Books upload as before
+  (`VetusTestamentumGraecumCumVariisLecVol101Genesis`, whose record has no
+  rights field either); the note on it under "Scans" applies unchanged.
 
 Downloads go in `~/.cache/gsb-holmes-parsons/<identifier>/` (outside the
 repo; the OCR models used for the measurement in
@@ -513,3 +530,76 @@ only as "cætera cum Alex." (an edition) is not spelled out.
   - every line citing a rarely cited number (62, 74, 78, 107, 120; one
     note of 120 and 144 at 5:16 was missing).
 
+## Lamentations
+
+Done 2026-12-12 (method `hp-lam-1`): copy A leaves 301–313 of vol. IV, the
+whole book (5 chapters), all from copy B (`vol4-03-Lamentation.pdf`, 18
+pages: half-title, preface on page 3, text on pages 5–17, page = leaf − 296).
+Neither copy lacks or repeats a page. The book's notes leaf 301 was the
+pilot; three agents did 302–313.
+
+**Vol. IV** is copy A `bim_eighteenth-century_vetus-testamentum-graecu_1827_4`
+(the Internet Archive's microfilm, 800 ppi, 654 leaves; preface to
+Lamentations on leaf 299).
+
+**The preface** (copy B page 3) lists the manuscripts: III, XII, 22, 23,
+26, 33, 36, 48, 49, 51, 62, 86, 87, 88, 90, 91, 96, 106, 144, 147, 198
+("Incipit a com. 14. cap. ii."), 228, 229 (from Ισραηλ at 2:1 the rest is
+lacking, except ημαυρωθη for αμαυρωθησεται at 4:1), 231, 233, 239. II is
+not collated. The notes agree: no 198 before 2:14, and 229 only up to 2:1
+and at 4:1.
+
+| | |
+|---|---|
+| Leaves | 13 |
+| Note lines | 1,281 |
+| Rows | 4,448; 4,192 `ok` |
+| Witnesses | 26 manuscripts (III, XII and 24 minuscules) and 14 Greek Fathers |
+| Most cited group | 22: 294, 36: 317, 48: 292, 51: 315, 62: 332, 96: 293, 231: 313 rows |
+| Lemmas not our text | 156: 107 matched by spelling, 9 in a neighboring verse, 40 unmatched |
+| Doubtful print | 7 `ambiguous:` marks |
+
+The unmatched lemmas are Sixtine words our text lacks or divides otherwise
+(ἀναμέσον for our ἀνὰ μέσον, 3:22–24, which our text lacks, 5:4's clause,
+τοῦ before an infinitive), each re-read on the image.
+
+**Numbering.** Holmes–Parsons numbers as we do, except at 4:17–19: its 4:17
+ends with Ἀπεσκοπεύσαμεν (our 4:18's first word) and its 4:18 with Ἤγγικεν
+… πάρεστιν ὁ καιρὸς ἡμῶν (our 4:19's first clauses). The notes keep its
+numbers, and `sixtineRefs` matches a note on its 4:17 or 4:18 in that verse
+or the next. The prologue (Καὶ ἐγένετο μετὰ τὸ αἰχμαλωτισθῆναι … καὶ εἶπε),
+printed before verse 1, is our 1:1; its notes are marked `hp-ref:`.
+
+**Left out besides those of Kingdoms and Judges:** notes on the Hebrew
+letter headings (ΑΛΕΦ, ΒΗΘ …) printed in the Sixtine text, which are not
+text (rule 21); in fact no note's lemma is a letter heading. The Codices
+Sergii (Slavonic), `Vet. Lat.`, Hieron., Chromat. Aquil., Cassiod. and
+Ambr. are left out as versions and Latin Fathers. An author cited in the
+catena (`Procop. in Cat. Nic.`) is `Cat. Nic.` with the author in marks.
+
+**No appendix.** Holmes–Parsons prints none for Lamentations: its closing
+paragraph (leaf 313) says that 86 and 88, rich in Hexaplaric margins in
+Jeremiah, have almost none here. **Addenda:** the vol. III–V "Addenda et
+emendanda" (`Vol5-11` PDF) has no entry for Lamentations (vol. IV's run
+goes Isaiah, Jeremiah, Ezekiel; the Emendanda likewise), so none were
+applied.
+
+**Conventions used** (as before): a span over several verses (`&c. usque
+ad fin. cap.`, 1:18 and 5:21, and "Com. 22, 23, 24. desunt", 3:22–24) is
+filed under the verse where it starts, or as one `Tot. com.` line per
+verse, the span in marks; a verse moved elsewhere ("ponunt post …") is a
+remark with the lemma's words as reading.
+
+### Measurements
+
+- **Time.** 3 agents of 4 leaves each, in parallel: 40–50 minutes an agent,
+  about **11 agent-minutes a leaf** (roughly 230,000–280,000 tokens an
+  agent, about 65,000 a leaf). About 1¼ hours of wall-clock time with the
+  checks.
+- **Accuracy.** 2 leaves (304, 310) were transcribed again from the image by
+  another agent and compared witness by witness: **no error in 820 rows**
+  (234 note lines), none in the group above. Then, book-wide: the 22 "sic,
+  nisi" lines and 3 `sic infra` lines (all right); the 41 margin lines (2 XII
+  text lines missing beside their margin, 3:18 and 3:63, now added); every
+  leaf's top and foot (all right); every line citing III, 229, 23 or 86 (177
+  lines, all right).
