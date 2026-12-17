@@ -443,7 +443,8 @@ Kingdoms is Swete's throughout (no `text/` file).
   a name's (Ἅνναν, Hannah, is no accent for Ανναν, Hanun). A nomen sacrum
   (κ̅ς̅) is written out from our words. A word left out passes its
   closing point to the word before it; words put in after a closing point
-  take it.
+  take it, but a single word put in ahead of the next (`pr και`) leaves it
+  before itself (4 Kgdms 4:3 `κενά· καὶ μὴ`).
 
 Files: `text/NN-<id>.tsv` as for Daniel; `text/NN-<id>.words.tsv` with a
 `form` column: every word of Swete's (`kept`, `omitted`) and every word put
