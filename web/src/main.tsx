@@ -3,6 +3,7 @@ import { App } from "./App";
 import { play, type Stop } from "./audio";
 import { enhanceCouncil } from "./council";
 import type { Page } from "./page";
+import { nextTheme, themeOf, writeTheme } from "./theme";
 import "./styles.css";
 
 declare global {
@@ -54,6 +55,7 @@ async function start(): Promise<void> {
 }
 
 wireMenu();
+wireTheme();
 wireCopy();
 void start();
 
@@ -97,6 +99,18 @@ function wireMenu(): void {
         e.clientY > rect.bottom;
       if (outside) target.close();
     }
+  });
+}
+
+/** The theme buttons (Layout.tsx): light, dark, system; CSS shows the state. */
+function wireTheme(): void {
+  document.addEventListener("click", (e) => {
+    if (!(e.target as Element | null)?.closest("[data-theme-toggle]")) return;
+    const root = document.documentElement;
+    const theme = nextTheme(themeOf(root.dataset.theme));
+    writeTheme(localStorage, theme);
+    if (theme === "system") delete root.dataset.theme;
+    else root.dataset.theme = theme;
   });
 }
 

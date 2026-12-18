@@ -83,6 +83,14 @@
   --space-5: 4rem;
 }
 
+/* A reader's own choice (#398; web/src/theme.ts); no attribute follows the OS. */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
 @media (prefers-contrast: more) {
   :root {
     --text: light-dark(#000000, #ffffff);
@@ -252,6 +260,10 @@ button[hidden] {
   }
 }
 
+/* The nav sits right, beside the theme button. */
+.masthead nav {
+  margin-inline-start: auto;
+}
 .masthead nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -344,6 +356,10 @@ button[hidden] {
   background: var(--raised);
   border-bottom: 1px solid var(--hairline);
 }
+.site-menu-actions {
+  display: flex;
+  gap: var(--space-1);
+}
 .site-menu-title {
   font-family: var(--serif);
   font-size: 1.25rem;
@@ -410,7 +426,8 @@ button[hidden] {
     padding: var(--space-1) var(--space-2);
     border-bottom: 1px solid var(--hairline);
   }
-  .masthead nav {
+  .masthead nav,
+  .masthead > .theme-toggle {
     display: none;
   }
   .masthead-mobile-actions {
@@ -478,7 +495,8 @@ main {
 }
 
 .play,
-.close {
+.close,
+.theme-toggle {
   display: inline-flex;
   flex: none;
   align-items: center;
@@ -515,6 +533,19 @@ main {
   color: var(--accent);
 }
 
+/* The theme button shows the current state's icon and name (Layout.tsx). */
+.theme-toggle {
+  position: relative;
+}
+.theme-state {
+  display: none;
+}
+:root:not([data-theme]) .theme-state[data-show="system"],
+:root[data-theme="light"] .theme-state[data-show="light"],
+:root[data-theme="dark"] .theme-state[data-show="dark"] {
+  display: flex;
+}
+
 /* Active audio playback cue */
 .play[aria-pressed="true"],
 .text-button[aria-pressed="true"],
@@ -534,6 +565,7 @@ button[data-audio][aria-pressed="true"] svg {
 .text-button,
 .play,
 .close,
+.theme-toggle,
 .menu-toggle,
 .review-tab {
   -webkit-tap-highlight-color: transparent;
@@ -543,6 +575,7 @@ button[data-audio][aria-pressed="true"] svg {
   .text-button,
   .play,
   .close,
+  .theme-toggle,
   .menu-toggle,
   .review-tab {
     transition: transform 120ms ease-out;
@@ -551,6 +584,7 @@ button[data-audio][aria-pressed="true"] svg {
   .text-button:not(:disabled):not([aria-disabled="true"]):active,
   .play:not(:disabled):not([aria-disabled="true"]):active,
   .close:not(:disabled):not([aria-disabled="true"]):active,
+  .theme-toggle:active,
   .menu-toggle:not(:disabled):not([aria-disabled="true"]):active,
   .review-tab:not(:disabled):not([aria-disabled="true"]):active {
     transform: scale(0.97);
@@ -602,6 +636,7 @@ form[aria-busy="true"] button[type="submit"] {
   }
   .play:not(:disabled):not([aria-disabled="true"]):hover,
   .close:not(:disabled):not([aria-disabled="true"]):hover,
+  .theme-toggle:hover,
   .text-button:not(:disabled):not([aria-disabled="true"]):hover {
     border-color: var(--accent);
   }
@@ -778,6 +813,22 @@ dl.terms dd {
   display: block;
   height: 2.75rem;
   width: auto;
+}
+/* The badge for the scheme in use, the OS's or the reader's (#398). */
+.badge img.badge-dark,
+:root[data-theme="dark"] .badge img.badge-light {
+  display: none;
+}
+:root[data-theme="dark"] .badge img.badge-dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .badge img.badge-light {
+    display: none;
+  }
+  :root:not([data-theme="light"]) .badge img.badge-dark {
+    display: block;
+  }
 }
 
 .steps {
@@ -3468,7 +3519,8 @@ a.open-verse {
 /* ---- Print Stylesheet ----------------------------------------------- */
 
 @media print {
-  :root {
+  :root,
+  :root[data-theme] {
     color-scheme: light;
     --page: #ffffff;
     --surface: #ffffff;
