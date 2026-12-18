@@ -15,6 +15,7 @@ import {
   type Viewer,
 } from "./page";
 import { Seal } from "./Seal";
+import { themeLabel, type Theme } from "./theme";
 
 export const LINKS = {
   read: READ,
@@ -146,23 +147,27 @@ export function Layout({
             ) : null}
           </ul>
         </nav>
+        <ThemeToggle />
         <dialog id="site-menu" className="site-menu" aria-label="Site navigation">
           <div className="site-menu-inner">
             <div className="site-menu-head">
               <span className="site-menu-title">
                 Open<span>LXX</span>
               </span>
-              <button type="button" className="close" data-menu-close aria-label="Close menu">
-                <svg
-                  viewBox="0 0 16 16"
-                  width="16"
-                  height="16"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" />
-                </svg>
-              </button>
+              <div className="site-menu-actions">
+                <ThemeToggle />
+                <button type="button" className="close" data-menu-close aria-label="Close menu">
+                  <svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" />
+                  </svg>
+                </button>
+              </div>
             </div>
             <div className="site-menu-groups">
               <section className="site-menu-group" aria-labelledby="menu-scripture">
@@ -276,5 +281,53 @@ export function Layout({
         </p>
       </footer>
     </>
+  );
+}
+
+const THEME_ICONS: Readonly<Record<Theme, ReactNode>> = {
+  light: (
+    <>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+    </>
+  ),
+  dark: <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />,
+  system: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+    </>
+  ),
+};
+
+/**
+ * The theme button (#398), in the masthead and the menu. It holds every
+ * state's icon and name; styles.css shows the one <html data-theme> calls
+ * for, so every copy stays in step with no script and no hydration mismatch.
+ * main.tsx (wireTheme) cycles the theme on a press.
+ */
+function ThemeToggle() {
+  return (
+    <button type="button" className="theme-toggle" data-theme-toggle>
+      {(["light", "dark", "system"] as const).map((theme) => (
+        <span key={theme} className="theme-state" data-show={theme}>
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            {THEME_ICONS[theme]}
+          </svg>
+          <span className="visually-hidden">{themeLabel(theme)}</span>
+        </span>
+      ))}
+    </button>
   );
 }

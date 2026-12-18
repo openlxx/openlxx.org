@@ -298,18 +298,21 @@ export function Home({ stats }: { stats: Stats }) {
         </dl>
         <p className="badge">
           <a href={LINKS.copyChurch}>
-            <picture>
-              <source
-                srcSet="https://copy.church/badges/sj_alt_pde.svg"
-                media="(prefers-color-scheme: dark)"
-              />
-              <img
-                src="https://copy.church/badges/sj_standard_pde.svg"
-                alt="copy.church badge"
-                height="44"
-                loading="lazy"
-              />
-            </picture>
+            {/* One per scheme; styles.css shows the one in use (#398). */}
+            <img
+              className="badge-light"
+              src="https://copy.church/badges/sj_standard_pde.svg"
+              alt="copy.church badge"
+              height="44"
+              loading="lazy"
+            />
+            <img
+              className="badge-dark"
+              src="https://copy.church/badges/sj_alt_pde.svg"
+              alt="copy.church badge"
+              height="44"
+              loading="lazy"
+            />
           </a>
           <span>
             Free to copy: the translation, the data and the software. See{" "}
