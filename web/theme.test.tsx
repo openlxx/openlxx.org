@@ -3,7 +3,16 @@ import { join } from "node:path";
 import { renderToString } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { App } from "./src/App.js";
-import { THEME_KEY, nextTheme, themeLabel, themeOf, writeTheme } from "./src/theme.js";
+import {
+  THEME_KEY,
+  applyTheme,
+  nextTheme,
+  storedThemeChange,
+  themeColor,
+  themeLabel,
+  themeOf,
+  writeTheme,
+} from "./src/theme.js";
 
 /** A Storage stand-in; `broken` throws as Safari's private mode can. */
 function storage(initial: Record<string, string> = {}, broken = false) {
@@ -40,6 +49,57 @@ describe("the theme cycle", () => {
   });
 });
 
+describe("the browser bar color", () => {
+  const light = "(prefers-color-scheme: light)";
+  const dark = "(prefers-color-scheme: dark)";
+
+  it("follows a light or dark choice whatever the OS", () => {
+    expect(themeColor("dark", light)).toBe("#111317");
+    expect(themeColor("dark", dark)).toBe("#111317");
+    expect(themeColor("light", dark)).toBe("#f9fafb");
+  });
+
+  it("goes back to each tag's own scheme for system", () => {
+    expect(themeColor("system", light)).toBe("#f9fafb");
+    expect(themeColor("system", dark)).toBe("#111317");
+  });
+});
+
+describe("applying a theme to the page", () => {
+  const page = () => ({
+    documentElement: { dataset: {} as Record<string, string> },
+    metas: [
+      { content: "#f9fafb", media: "(prefers-color-scheme: light)" },
+      { content: "#111317", media: "(prefers-color-scheme: dark)" },
+    ],
+  });
+
+  it("sets data-theme and the bar color for light or dark, and clears both for system", () => {
+    const p = page();
+    applyTheme(p.documentElement, p.metas, "dark");
+    expect(p.documentElement.dataset.theme).toBe("dark");
+    expect(p.metas.map((m) => m.content)).toEqual(["#111317", "#111317"]);
+    applyTheme(p.documentElement, p.metas, "system");
+    expect(p.documentElement.dataset.theme).toBeUndefined();
+    expect(p.metas.map((m) => m.content)).toEqual(["#f9fafb", "#111317"]);
+  });
+});
+
+describe("a choice made in another tab", () => {
+  it("is the theme stored under THEME_KEY, or system once it is removed", () => {
+    expect(storedThemeChange({ key: THEME_KEY, newValue: "dark" })).toBe("dark");
+    expect(storedThemeChange({ key: THEME_KEY, newValue: null })).toBe("system");
+  });
+
+  it("is system when the whole storage is cleared", () => {
+    expect(storedThemeChange({ key: null, newValue: null })).toBe("system");
+  });
+
+  it("is nothing for another key", () => {
+    expect(storedThemeChange({ key: "other", newValue: "dark" })).toBeNull();
+  });
+});
+
 describe("storing the theme", () => {
   it("stores light and dark, and forgets the choice for system", () => {
     const s = storage();
@@ -59,12 +119,21 @@ describe("the head script (web/index.html)", () => {
   const head = html.slice(0, html.indexOf("</head>"));
   const source = /<script>([\s\S]*?)<\/script>/.exec(head)?.[1];
 
-  /** Runs the script against a stand-in document; returns data-theme. */
-  const run = (s: ReturnType<typeof storage>) => {
+  /** The theme-color tags as index.html has them, for the script to find. */
+  const metas = () =>
+    [...head.matchAll(/<meta name="theme-color" content="([^"]+)" media="([^"]+)"/g)].map(
+      ([, content, media]) => ({ content, media })
+    );
+
+  /** Runs the script against a stand-in document; returns data-theme and the bar colors. */
+  const runAll = (s: ReturnType<typeof storage>) => {
     const documentElement = { dataset: {} as Record<string, string> };
-    new Function("document", "localStorage", source!)({ documentElement }, s);
-    return documentElement.dataset.theme;
+    const tags = metas();
+    const querySelectorAll = (q: string) => (q === 'meta[name="theme-color"]' ? tags : []);
+    new Function("document", "localStorage", source!)({ documentElement, querySelectorAll }, s);
+    return { theme: documentElement.dataset.theme, colors: tags.map((m) => m.content) };
   };
+  const run = (s: ReturnType<typeof storage>) => runAll(s).theme;
 
   it("is inline in <head>, so it runs before first paint", () => {
     expect(source).toContain(THEME_KEY);
@@ -73,6 +142,14 @@ describe("the head script (web/index.html)", () => {
   it("applies a stored light or dark choice", () => {
     expect(run(storage({ [THEME_KEY]: "dark" }))).toBe("dark");
     expect(run(storage({ [THEME_KEY]: "light" }))).toBe("light");
+  });
+
+  it("sets the browser bar color for a stored choice, after the theme-color tags", () => {
+    expect(metas()).toHaveLength(2);
+    expect(head.indexOf("<script>")).toBeGreaterThan(head.lastIndexOf('<meta name="theme-color"'));
+    expect(runAll(storage({ [THEME_KEY]: "dark" })).colors).toEqual(["#111317", "#111317"]);
+    expect(runAll(storage({ [THEME_KEY]: "light" })).colors).toEqual(["#f9fafb", "#f9fafb"]);
+    expect(runAll(storage()).colors).toEqual(["#f9fafb", "#111317"]);
   });
 
   it("leaves system, missing and bad values to the OS, and survives broken storage", () => {
