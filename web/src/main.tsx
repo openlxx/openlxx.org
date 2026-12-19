@@ -3,7 +3,7 @@ import { App } from "./App";
 import { play, type Stop } from "./audio";
 import { enhanceCouncil } from "./council";
 import type { Page } from "./page";
-import { nextTheme, themeOf, writeTheme } from "./theme";
+import { nextTheme, themeColor, themeOf, writeTheme } from "./theme";
 import "./styles.css";
 
 declare global {
@@ -111,6 +111,9 @@ function wireTheme(): void {
     writeTheme(localStorage, theme);
     if (theme === "system") delete root.dataset.theme;
     else root.dataset.theme = theme;
+    for (const meta of document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')) {
+      meta.content = themeColor(theme, meta.media);
+    }
   });
 }
 

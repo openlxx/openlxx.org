@@ -2,8 +2,9 @@
  * The reader's color scheme (#398): light, dark, or system (the OS's, the
  * default). A choice is kept in localStorage under THEME_KEY and applied as
  * <html data-theme>, which styles.css turns into color-scheme; system is no
- * attribute and no stored value. The inline script in web/index.html applies
- * the stored choice before first paint.
+ * attribute and no stored value. The browser bar color (the theme-color tags
+ * in web/index.html) follows the choice too. The inline script in
+ * web/index.html applies the stored choice before first paint.
  */
 export type Theme = "light" | "dark" | "system";
 
@@ -30,3 +31,10 @@ export function writeTheme(storage: Pick<Storage, "setItem" | "removeItem">, the
     // The choice still holds for this page.
   }
 }
+
+/** The theme-color values in web/index.html, one per scheme. */
+const BAR = { light: "#f9fafb", dark: "#111317" } as const;
+
+/** A theme-color tag's value: the chosen scheme's, or for system its own media's. */
+export const themeColor = (theme: Theme, media: string): string =>
+  BAR[theme === "system" ? (media.includes("dark") ? "dark" : "light") : theme];
