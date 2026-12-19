@@ -3,7 +3,7 @@ import { App } from "./App";
 import { play, type Stop } from "./audio";
 import { enhanceCouncil } from "./council";
 import type { Page } from "./page";
-import { nextTheme, themeColor, themeOf, writeTheme } from "./theme";
+import { type Theme, applyTheme, nextTheme, storedThemeChange, themeOf, writeTheme } from "./theme";
 import "./styles.css";
 
 declare global {
@@ -102,18 +102,26 @@ function wireMenu(): void {
   });
 }
 
-/** The theme buttons (Layout.tsx): light, dark, system; CSS shows the state. */
+/**
+ * The theme buttons (Layout.tsx): light, dark, system; CSS shows the state.
+ * A choice made in another tab is applied here too.
+ */
 function wireTheme(): void {
+  const show = (theme: Theme) =>
+    applyTheme(
+      document.documentElement,
+      document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]'),
+      theme
+    );
   document.addEventListener("click", (e) => {
     if (!(e.target as Element | null)?.closest("[data-theme-toggle]")) return;
-    const root = document.documentElement;
-    const theme = nextTheme(themeOf(root.dataset.theme));
+    const theme = nextTheme(themeOf(document.documentElement.dataset.theme));
     writeTheme(localStorage, theme);
-    if (theme === "system") delete root.dataset.theme;
-    else root.dataset.theme = theme;
-    for (const meta of document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')) {
-      meta.content = themeColor(theme, meta.media);
-    }
+    show(theme);
+  });
+  window.addEventListener("storage", (e) => {
+    const theme = storedThemeChange(e);
+    if (theme) show(theme);
   });
 }
 

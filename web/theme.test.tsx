@@ -3,7 +3,16 @@ import { join } from "node:path";
 import { renderToString } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { App } from "./src/App.js";
-import { THEME_KEY, nextTheme, themeColor, themeLabel, themeOf, writeTheme } from "./src/theme.js";
+import {
+  THEME_KEY,
+  applyTheme,
+  nextTheme,
+  storedThemeChange,
+  themeColor,
+  themeLabel,
+  themeOf,
+  writeTheme,
+} from "./src/theme.js";
 
 /** A Storage stand-in; `broken` throws as Safari's private mode can. */
 function storage(initial: Record<string, string> = {}, broken = false) {
@@ -53,6 +62,41 @@ describe("the browser bar color", () => {
   it("goes back to each tag's own scheme for system", () => {
     expect(themeColor("system", light)).toBe("#f9fafb");
     expect(themeColor("system", dark)).toBe("#111317");
+  });
+});
+
+describe("applying a theme to the page", () => {
+  const page = () => ({
+    documentElement: { dataset: {} as Record<string, string> },
+    metas: [
+      { content: "#f9fafb", media: "(prefers-color-scheme: light)" },
+      { content: "#111317", media: "(prefers-color-scheme: dark)" },
+    ],
+  });
+
+  it("sets data-theme and the bar color for light or dark, and clears both for system", () => {
+    const p = page();
+    applyTheme(p.documentElement, p.metas, "dark");
+    expect(p.documentElement.dataset.theme).toBe("dark");
+    expect(p.metas.map((m) => m.content)).toEqual(["#111317", "#111317"]);
+    applyTheme(p.documentElement, p.metas, "system");
+    expect(p.documentElement.dataset.theme).toBeUndefined();
+    expect(p.metas.map((m) => m.content)).toEqual(["#f9fafb", "#111317"]);
+  });
+});
+
+describe("a choice made in another tab", () => {
+  it("is the theme stored under THEME_KEY, or system once it is removed", () => {
+    expect(storedThemeChange({ key: THEME_KEY, newValue: "dark" })).toBe("dark");
+    expect(storedThemeChange({ key: THEME_KEY, newValue: null })).toBe("system");
+  });
+
+  it("is system when the whole storage is cleared", () => {
+    expect(storedThemeChange({ key: null, newValue: null })).toBe("system");
+  });
+
+  it("is nothing for another key", () => {
+    expect(storedThemeChange({ key: "other", newValue: "dark" })).toBeNull();
   });
 });
 

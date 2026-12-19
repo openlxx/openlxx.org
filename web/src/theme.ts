@@ -4,7 +4,8 @@
  * <html data-theme>, which styles.css turns into color-scheme; system is no
  * attribute and no stored value. The browser bar color (the theme-color tags
  * in web/index.html) follows the choice too. The inline script in
- * web/index.html applies the stored choice before first paint.
+ * web/index.html applies the stored choice before first paint, and a choice
+ * made in one tab reaches the others through the storage event.
  */
 export type Theme = "light" | "dark" | "system";
 
@@ -38,3 +39,22 @@ const BAR = { light: "#f9fafb", dark: "#111317" } as const;
 /** A theme-color tag's value: the chosen scheme's, or for system its own media's. */
 export const themeColor = (theme: Theme, media: string): string =>
   BAR[theme === "system" ? (media.includes("dark") ? "dark" : "light") : theme];
+
+/** Shows a theme: <html data-theme> (none for system) and the theme-color tags. */
+export function applyTheme(
+  root: { readonly dataset: DOMStringMap },
+  metas: Iterable<{ content: string; readonly media: string }>,
+  theme: Theme
+): void {
+  if (theme === "system") delete root.dataset.theme;
+  else root.dataset.theme = theme;
+  for (const meta of metas) meta.content = themeColor(theme, meta.media);
+}
+
+/**
+ * The theme another tab chose, from a storage event: the new value under
+ * THEME_KEY, system once it is removed or storage is cleared (key null), and
+ * null for any other key.
+ */
+export const storedThemeChange = (e: Pick<StorageEvent, "key" | "newValue">): Theme | null =>
+  e.key === THEME_KEY || e.key === null ? themeOf(e.newValue) : null;
