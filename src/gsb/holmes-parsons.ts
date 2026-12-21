@@ -60,6 +60,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Ignat.",
   "Epiphan.",
   "Clem. Alex.",
+  "Clem. Rom.", // 1 Clement (Wisdom 12:12, printed Clem. Rom. Ep. ad Corinth. i.)
   "Iren.",
   "Hesych.",
   "Justin.",
@@ -82,6 +83,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Procl.",
   "Antioch.",
   "Macar.",
+  "Barnab.", // the Epistle of Barnabas (Wisdom 2:12, printed S. Barnab. Ep. Cath.)
   "Philo Carp.", // Philo of Carpasia, Greek commentary on the Song (its appendix)
 ]);
 
@@ -275,7 +277,58 @@ const EPISTLE: Readonly<Record<number, readonly number[]>> = {
   54: [53, 54],
   56: [55, 56],
 };
+/**
+ * Tobit 6:11–7:18: its 6:11 is the middle of our 6:12, its 6:12 the end of
+ * 6:12 with 6:13, its 6:13–16 our 6:14–17, its 6:17 our 6:18 with 7:1's
+ * first clause (Καὶ ἦλθεν εἰς Ἐκβάτανα); its 7:8 runs on through our 7:9,
+ * its 7:9 is our 7:10's first half, its 7:12 our 7:11's end, its 7:13–18 our
+ * 7:12–17.
+ */
+const TOBIT_6_7: Readonly<Record<string, readonly string[]>> = {
+  "6:11": ["6:12"],
+  "6:12": ["6:12", "6:13"],
+  "6:13": ["6:14"],
+  "6:14": ["6:15"],
+  "6:15": ["6:16"],
+  "6:16": ["6:17"],
+  "6:17": ["6:18", "7:1"],
+  "7:8": ["7:8", "7:9"],
+  "7:9": ["7:10"],
+  "7:12": ["7:11"],
+  "7:13": ["7:12"],
+  "7:14": ["7:13"],
+  "7:15": ["7:14"],
+  "7:16": ["7:15"],
+  "7:17": ["7:16"],
+  "7:18": ["7:17"],
+};
 export function sixtineRefs(book: string, ref: string): readonly string[] | undefined {
+  // Tobit: its 1:6, 1:16 and 2:11 run on through the first clause of our
+  // next verse; its 13:15 begins with the end of our 13:14 (Ἡ ψυχή μου).
+  if (book === "tob" && ref === "13:15") return ["13:14", "13:15"];
+  // Tobit 10–11: its 10:8 is our 10:7's end (Ἐξαπόστειλόν με), its 10:9–13
+  // our 10:8–12; its 11:18 begins with our 11:17's end (καὶ ἐγένετο χαρά).
+  if (book === "tob" && ref === "10:8") return ["10:7"];
+  if (book === "tob" && /^10:(9|1[0-3])$/u.test(ref)) return [`10:${Number(ref.slice(3)) - 1}`];
+  if (book === "tob" && ref === "11:18") return ["11:17", "11:18"];
+  // Tobit 5–6: its 5:5 begins with our 5:4's end (Καὶ οὐκ ᾔδει), its 5:8
+  // runs on through our 5:9, its 5:9–15 are our 5:10–16, its 5:16–17 our
+  // 5:17, its 5:23 our 6:1, its 6:1–9 our 6:2–10, and its 6:10 our 6:11 with
+  // 6:12's first clause.
+  if (book === "tob" && /^[56]:/u.test(ref)) {
+    const [c, v] = ref.split(":").map(Number);
+    if (ref === "5:5") return ["5:4", "5:5"];
+    if (ref === "5:8") return ["5:8", "5:9"];
+    if (ref === "6:10") return ["6:11", "6:12"];
+    if (ref === "5:16") return ["5:17"];
+    if (ref === "5:23") return ["6:1"];
+    if ((c === 5 && v >= 9 && v <= 15) || (c === 6 && v <= 9)) return [`${c}:${v + 1}`];
+  }
+  if (book === "tob" && TOBIT_6_7[ref]) return TOBIT_6_7[ref];
+  if (book === "tob")
+    return ["1:6", "1:16", "2:11"].includes(ref)
+      ? [ref, `${ref.split(":")[0]}:${Number(ref.split(":")[1]) + 1}`]
+      : undefined;
   if (book === "lam" && (ref === "4:17" || ref === "4:18"))
     return [ref, `4:${Number(ref.slice(2)) + 1}`];
   if (book === "song") {
@@ -286,7 +339,35 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     if (ref === "7:1") return ["6:13", "7:1"];
     return c === 6 ? [`6:${v + 1}`] : undefined;
   }
+  if (book === "eccl") {
+    // Its 1:6 begins with our 1:5's last word (Ἐκεῖ); its 4:17 is our 5:1
+    // (ch. 5 one ahead); its 7:1 is the end of our 6:11 and 6:12, its 7:30
+    // our 7:29 and 8:1's first clause (ch. 7 one behind).
+    const [c, v] = ref.split(":").map(Number);
+    if (ref === "1:6") return ["1:5", "1:6"];
+    // Its 1:16 ends with καὶ ἔδωκα … γνῶσιν, which our text has in 1:17,
+    // and its 1:17 begins with Καὶ καρδία μου … γνῶσιν, our 1:16's end.
+    if (ref === "1:16" || ref === "1:17") return ["1:16", "1:17"];
+    if (ref === "4:17") return ["5:1"];
+    if (ref === "7:1") return ["6:11", "6:12"];
+    if (ref === "7:30") return ["7:29", "8:1"];
+    // Its 8:17 runs on through ὅτι σύμπαν … εἶδε τοῦτο, the start of our 9:1.
+    if (ref === "8:17") return ["8:17", "9:1"];
+    return c === 5 ? [`5:${v + 1}`] : c === 7 ? [`7:${v - 1}`] : undefined;
+  }
   if (book === "bar") return BARUCH_3[ref];
+  // Wisdom: each of these begins inside the verse before ours (3:13 with
+  // Ἐπικατάρατος, 17:17 runs on through μιᾷ γὰρ ἁλύσει ... ἐδέθησαν, ...).
+  if (book === "wis") {
+    const prev = ["3:13", "4:15", "7:2", "12:6", "13:18", "14:26"];
+    const next = ["4:18", "10:13", "12:3", "17:17"];
+    const [c, v] = ref.split(":").map(Number);
+    return prev.includes(ref)
+      ? [`${c}:${v - 1}`, ref]
+      : next.includes(ref)
+        ? [ref, `${c}:${v + 1}`]
+        : undefined;
+  }
   if (book === "epjer") {
     const v = Number(ref.split(":")[1]);
     return (EPISTLE[v] ?? [v - 1]).map((n) => `1:${n}`);

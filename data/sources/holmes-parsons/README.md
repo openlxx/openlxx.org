@@ -11,7 +11,8 @@ part of #217). No digital text of the edition is used: archive.org's OCR
 layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
-Baruch, the Epistle of Jeremiah and 3 Maccabees (#220). The owner ruled on
+Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes and Wisdom
+(#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -20,7 +21,8 @@ pilot's choices. Judges followed for #222 (rule 4 in Judges, whose B text is
 revised throughout), with Judges' own Lucianic manuscripts, 54, 59, 75 and 82.
 Lamentations (vol. IV) is the first of the books after Kingdoms and Judges
 (owner, 2026-12-12: all of them, shortest first); Song of Songs (vol. III),
-Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed.
+Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
+Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III).
 
 ## Files
 
@@ -36,8 +38,8 @@ Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed.
 | A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
-| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
-| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. Baruch is leaves 111–119, the Epistle of Jeremiah 120–124, 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
+| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
+| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. Tobit is leaves 45–68 (preface 47, text and notes 49–68), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
 | C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set. |
 
 Every note is cited by **copy A's leaf** (the archive.org leafNum, 1-based;
@@ -640,13 +642,14 @@ beside Song's own vol. III leaves: in a rows file, a leaf whose marks say
 with no lemma, so each line's lemma is the Sixtine words it replaces, read
 from Holmes–Parsons' own text of the book, and its marks say `Addenda;
 lemma not printed`. The Emendanda (leaf 364) have no correction to a Greek
-manuscript's or Father's reading in the four books done so far.
+manuscript's or Father's reading in the vol. V books done so far. Vol. III
+has its own Corrigenda (after the Song of Songs, leaf 494): its entry for
+Ecclesiastes is applied there; one for Proverbs (a lemma at 15:18) waits.
 
 Blocks still to do, with their books: Psalms 1–20 (the "Bonon." specimen),
-Proverbs 1 and 9 (132, 125, 234), Ecclesiastes 1 (125, 234); Isaiah 1, 2,
-13, 14 (132, 234), Jeremiah 11–12 (132), Ezekiel 1–3 and 44 (132);
-1 Esdras 1 (125), Tobit 1 and Judith 1 (125, 234), Wisdom 1 and 3 (234,
-125, 132, 37), the Sirach prologue (234), 1 and 2 Maccabees 1 (125, 234).
+Proverbs 1 and 9 (132, 125, 234); Isaiah 1, 2, 13, 14 (132, 234), Jeremiah
+11–12 (132), Ezekiel 1–3 and 44 (132); 1 Esdras 1 (125), Judith 1 (125,
+234), the Sirach prologue (234), 1 and 2 Maccabees 1 (125, 234).
 The "Cantic. trium puer." block (132) belongs to Theodotion's Daniel and is
 out (rule 6).
 
@@ -667,8 +670,8 @@ agree with every limit.
 | | |
 |---|---|
 | Leaves | 11 (8 of notes, 2 of appendix, 1 of Addenda) |
-| Note lines | 761 |
-| Rows | 1,545; 1,420 `ok` |
+| Note lines | 757 |
+| Rows | 1,541; 1,416 `ok` |
 | Witnesses | 21 manuscripts (III and 20 minuscules, 125 and 234 from the Addenda) and 10 Greek Fathers |
 | Lemmas not our text | 157: 62 matched by spelling, 65 in a verse we number otherwise, 29 unmatched, 1 ambiguous |
 | Doubtful print | 17 `ambiguous:` marks |
@@ -683,7 +686,11 @@ notes keep its numbers. Its 2:14 Σὺ περιστερά μου straddles our 2
 the versions, left out): the readings of Philo of Carpasia's Greek
 commentary (`Philo Carp.`, added to `GREEK_FATHERS`), and one scholium of
 248 credited to no one (8:4; rule 21's Q4). 248's other unnamed scholia are
-credited to the Three by 252, the Hexapla or Montfaucon and are out.
+credited to the Three by 252, the Hexapla or Montfaucon and are out. So are
+four margin readings the notes print with no name but the appendix credits
+to one of the Three or to ἄλλος (161 at 7:5 and 8:6, 252 at 8:9 and 8:11;
+found in the Ecclesiastes check and taken out, each named in its leaf's
+header).
 
 **Conventions used:** Origen is taken where his words are printed in Greek
 (`Orig.`), not his Latin; where he is cited bare in a Greek list (3:4) he
@@ -814,3 +821,195 @@ whose movable ν also differs is left unmatched (6:3, 6:15, 6:18, 6:23);
   προκατεσκειρωμενης for 44, 74 at 4:1. Checked: every leaf's first and
   last notes, about 45 `sic`, `scr.` and corrector lines, 71's omissions,
   and the pen-marked places on copy A.
+
+## Tobit
+
+Done 2026-12-21 (method `hp-tob-1`): copy A leaves 49–68 of vol. V, the
+whole book (14 chapters), with the Addenda (leaf 361, read from copy A:
+copy B's page is cut at the gutter). Copy B is `Vol5-02-Tobit.pdf` (24
+pages: preface on page 3, text on 5–24; leaf = page + 44). Neither copy
+lacks or repeats a page; there is no appendix and no closing remark. Copy
+B's pen marks were read on copy A, and the files follow the print. The
+notes belong to `tob` (Swete's B text; II is collated here), not to the
+Sinaiticus text `tob-s`.
+
+**The preface** (leaf 47) lists II, III, 23, 44, 52 (to 3:15), 55, 58
+(lacking 13:7–14), 64, 71, 74, 76, 106, 107 ("collated only as for
+1 Esdras"), 108 (to ὡς ὤμοσε, 10:7), 236, 243, 248, 249. The notes keep
+every limit but 107's: it is cited at 6:8, 6:10, 8:1 (twice), 9:1, 9:2,
+10:1, 12:22 and 13:1, each kept as printed, `ambiguous:`. 56 at 7:1 is not
+in the list (kept, `ambiguous:`). 71 and 44 leave out whole verses (14
+`Tot. com.` lines).
+
+| | |
+|---|---|
+| Leaves | 21 (20 and the Addenda) |
+| Note lines | 1,846 |
+| Rows | 3,729; 3,320 `ok` |
+| Witnesses | 21 manuscripts (II, III, 17 minuscules, and 125 and 234 from the Addenda) and 7 Greek Fathers |
+| Lemmas not our text | 569: 256 matched by spelling, 196 in a verse we number otherwise, 116 unmatched, 1 ambiguous |
+| Doubtful print | 31 `ambiguous:` marks |
+
+**Numbering.** Holmes–Parsons divides the verses otherwise in many places:
+its 1:6, 1:16 and 2:11 run on into our next verse; from 5:5 to 7:18 its
+numbers are mostly one behind or ahead of ours (its 5:23 is our 6:1, its
+6:17 our 6:18 with 7:1's first clause); its 10:8–13 are our 10:7–12; its
+11:18 and 13:15 begin with the end of our verse before. `sixtineRefs` holds
+each, checked against the page. A lemma that straddles two of our verses
+(3:16–17, 6:10, 7:13, 8:9, 8:14, 12:18) stays unmatched.
+
+**Conventions used:** as in 3 Maccabees. Where the first hand's reading is
+not printed ("αγαθω (ex corr.) II", 13:10), the corrected reading is the
+line, with the remark in marks. Long readings of 44 and 106 given as "sic,
+nisi …" are written out applied.
+
+**Faults of the matching, not of the notes:** lemmas ending "&c." whose
+first words are spelled otherwise than ours stay unmatched (about 25); 3:6
+ἐνώπιόν σου is matched to the end of our 3:5 (our 3:6, with II, lacks the
+words) and 6:6 ἡ καρδία καὶ τὸ ἧπαρ to our 6:8, not 6:7.
+
+### Measurements
+
+- **Time.** About 12 minutes a leaf: the lead (4 leaves and the Addenda)
+  and four agents of 4 leaves each.
+- **Accuracy.** Leaves 51, 58 and 63 were transcribed again from the image
+  and compared witness by witness: **1 wrong note in 499 rows** (2:8, the ου
+  ligature read as α: αυτος for ουτος, 10 rows). Book-wide, 3 more were
+  fixed: the 6:10 note entered on both leaves 56 and 57, and two corrector
+  lines (7:4, 13:10). Checked: all 19 page breaks, about 47 `sic, nisi`
+  lines, the `Tot. com.` and margin lines, and every manuscript's limits.
+  The `Tot. com.` and margin scan was not exhaustive (some columns were
+  seen only in part).
+
+## Ecclesiastes
+
+Done 2026-12-21 (method `hp-eccl-1`): copy A leaves 462–478 of vol. III, the
+whole book (12 chapters), with the appendix (480–481) and the Addenda
+(vol. V leaf 360). Copy B is `vol3-07-Ecclesiastes.pdf` (24 pages: preface
+on page 3, text on 5–21, appendix 23–24; leaf = page + 457). Copy B is
+pen-marked by a later reader from page 13 on and its page 21 is blotted:
+leaf 478 was read from copy A, and every pen-touched place was checked
+there.
+
+**The preface** (leaf 460) lists III, 23, 68, 70 (1:1–11 only), 106, 147,
+155, 157, 159, 161, 248, 252, 253, 254, 261, 296, 298 and 299 (from 1:7 to
+the end of chapter 7), with gaps stated for 155 (from 5:7 to 8:12) and 157
+(5:6–16 and 8:16–9:5). II is not collated. Against it, kept as printed and
+`ambiguous:`: 155 at 8:12 and 157 at 8:16 (the edges of their gaps), and
+259 (3:21), 149 (9:11) and 153 (11:4), which are not in the list (probably
+159, 147 and 253).
+
+**The Corrigenda** of vol. III (leaf 494): "for 154 read 155, from 2:17 to
+3:11", applied to 27 lines on leaves 464–465.
+
+| | |
+|---|---|
+| Leaves | 20 (17 of notes, 2 of appendix, 1 of Addenda) |
+| Note lines | 1,823 |
+| Rows | 4,304; 4,035 `ok` |
+| Witnesses | 23 manuscripts (III and 22 minuscules, 125 and 234 from the Addenda) and 14 Greek Fathers |
+| Lemmas not our text | 441: 270 in a verse we number otherwise, 108 matched by spelling, 61 unmatched, 2 ambiguous |
+| Doubtful print | 40 `ambiguous:` marks |
+
+**Numbering.** Holmes–Parsons' 1:6 begins with our 1:5's last word; its
+1:16–17 hold our 1:16–17 with the clauses in another order; its 4:17 is our
+5:1, so its chapter 5 is one behind ours; its 7:1 is the end of our 6:11
+and 6:12, so its chapter 7 is one ahead, and its 7:30 is our 7:29 with
+8:1's first clause; its 8:17 runs on into our 9:1; its 12:10 begins with
+our 12:9's last word (πολλά: that lemma stays unmatched). `sixtineRefs`
+holds the rest.
+
+**Margins and the appendix.** 252, 248 and 161 carry Hexaplaric margins.
+A margin reading is taken only where no one credits it to Aquila,
+Symmachus, Theodotion, ἄλλος or οἱ λοιποί: not the manuscript, not the
+note, not the appendix, not the editor ("Symmachi lectio esse videtur").
+Every `marg.` line of the book was checked against the appendix, and each
+reading left out is named in a `# left out:` line of its leaf's header.
+From the appendix's 54 notes two lines are kept, both `ambiguous:` for the
+owner: 252's margin at 1:8 credited to the Seventy (οἱ ο′), and 248's
+scholium at 2:3, which 161 has after a reading of Theodotion's.
+
+**Conventions used:** as in Song. Origen is taken where his Greek is
+printed; cited bare in a Greek list (4:2, 5:4, 9:8, 12:11, 12:14) he is
+kept, `ambiguous:`. A later hand's correction whose first hand is not
+printed ("161. ex corr.") is the line, with the remark in marks.
+
+**Faults of the matching, not of the notes:** 3:17 ἐκεῖ (our text has
+none) is matched to ἐπὶ; 7:1 `τῷ ἀνθρώπῳ 1° — 2°` spans our 6:11–12 and is
+placed in 6:12 alone; 8:8 `καὶ οὐκ 2° — πολέμου` is matched from the first
+καὶ οὐκ; a `Tot. com.` at 1:16–17 cannot be placed.
+
+### Measurements
+
+- **Time.** About 12–15 minutes a leaf: the lead (4 leaves and the Addenda)
+  and four agents (4, 3, 3 and 3 leaves, the last with the appendix).
+- **Accuracy.** Leaves 464, 471 and 476 were transcribed again from the
+  image and compared witness by witness: **4 wrong rows in 908** (two
+  readings on leaf 476 where the στ ligature was read as σ; no wrong
+  witness). Book-wide: every page break, the 29 `sic` and corrector lines
+  and the manuscripts' limits were right; three margin readings credited
+  to the Three or ἄλλος by the appendix were taken out (1:17, 3:18, 8:6).
+
+## Wisdom of Solomon
+
+Done 2026-12-21 (method `hp-wis-1`): copy A leaves 147–166 of vol. V, the
+whole book (19 chapters), with the Addenda (leaf 361). Copy B is
+`Vol5-06-Wisdom_of_Solomon.pdf` (24 pages: preface on page 3, text on 5–24;
+page = leaf − 142). Neither copy lacks or repeats a page; there is no
+appendix and no closing remark. Copy B has many pen marks of a later
+reader; the doubtful places were read on copy A, and the files follow the
+print.
+
+**The preface** (leaf 145) lists III, 23, 55, 68, 106, 155, 157, 248, 253,
+254, 261, 296; 155 lacks 6:22–16:19, and 106 and 261 break off at 19:18.
+II is not collated. The notes keep every limit. 153 (1:11) and 262 (3:1)
+are not in the list: kept as printed, `ambiguous:`.
+
+| | |
+|---|---|
+| Leaves | 21 (20 and the Addenda) |
+| Note lines | 1,499 |
+| Rows | 2,618; 2,526 `ok` |
+| Witnesses | 18 manuscripts (III, 11 minuscules, 153 and 262, and 37, 125, 132 and 234 from the Addenda) and 12 Greek Fathers |
+| Lemmas not our text | 198: 164 matched by spelling, 8 in a neighboring verse, 26 unmatched |
+| Doubtful print | 17 `ambiguous:` marks |
+
+**Numbering.** Ours, but that its 3:13, 4:15, 7:2, 12:6, 13:18 and 14:26
+begin inside our verse before, and its 4:18, 10:13, 12:3 and 17:17 run on
+into our next (`sixtineRefs`; all 19 chapters' verse divisions compared).
+
+**Fathers.** The Epistle of Barnabas (`Barnab.`, 2:12) and 1 Clement
+(`Clem. Rom.`, 12:12) are cited in Greek and were added to `GREEK_FATHERS`.
+Origen cited bare in a Greek list (10:4, 11:26) is kept, `ambiguous:`.
+
+**Conventions used:** as in Baruch. 106's margins "ab al. m." are `marg.`
+lines; where another hand supplies words in 106's margin in Latin only
+(10:14, 11:10, 11:14, 11:23, 18:24), the omission is the line and the
+Latin is not taken. A Father's citation or a transposition that spans
+verses (2:1, 4:4, 8:10) is one line under the verse where it starts.
+
+**Faults of the matching, not of the notes:** 13:13 συνέσεως is matched by
+spelling to our ἀνέσεως; 18:7 `δὲ 1°` (the Sixtine's Προσεδέχθη δὲ, which
+our text lacks) to our only δὲ; 5:14 `ὡς φερόμ. χοῦς` stays unmatched.
+
+### Measurements
+
+- **Time.** About 10–12 minutes a leaf: the lead (4 leaves and the Addenda)
+  and four agents of 4 leaves each.
+- **Accuracy.** Leaves 149, 156 and 164 were transcribed again from the
+  image and compared witness by witness: **no error in 450 rows**.
+  Book-wide, 4 things were fixed: three 6:16 lines filed on the wrong leaf,
+  two later-hand margins left in marks (5:10, 16:23), and the Addenda's
+  1:4 (στοματι, read as σωματι). Checked: all 19 page breaks, the
+  manuscripts' limits, the new Fathers' citations, and most `sic`, `scr.`
+  and margin lines.
+
+## A check for misread ligatures
+
+The old type's ϛ (στ) and ȣ (ου) are the readers' commonest slips (σ and α
+for them). After the 2026-12-21 books, every reading and lemma of Song,
+Baruch, the Epistle, 3 Maccabees, Tobit, Ecclesiastes and Wisdom that is no
+word of our text, but becomes one with στ for σ or ου for α, was read again
+on the image: 7 places, 4 of them slips, now fixed (Tobit Addenda 1:13
+αγοραστης, Baruch 2:33 προσταγμάτων and 5:8 προστάγματι, 3 Maccabees 5:4
+προσταγεν). Run the same check on each new book.
