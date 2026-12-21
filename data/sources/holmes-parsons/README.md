@@ -11,8 +11,8 @@ part of #217). No digital text of the edition is used: archive.org's OCR
 layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
-Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes and Wisdom
-(#220). The owner ruled on
+Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
+Esther and Judith (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -22,7 +22,8 @@ revised throughout), with Judges' own Lucianic manuscripts, 54, 59, 75 and 82.
 Lamentations (vol. IV) is the first of the books after Kingdoms and Judges
 (owner, 2026-12-12: all of them, shortest first); Song of Songs (vol. III),
 Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
-Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III).
+Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
+and Judith (vol. V).
 
 ## Files
 
@@ -38,9 +39,9 @@ Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III).
 | A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
-| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
-| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. Tobit is leaves 45–68 (preface 47, text and notes 49–68), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
-| C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set. |
+| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
+| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
+| C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set (vol. III's identifier is `1823-oxford-septuagint-edited-by-holmes-and-parsons-volume-3`). Also a Google scan; its Esther pages show the same blots as copy B's, so it is no second witness to the print. |
 
 Every note is cited by **copy A's leaf** (the archive.org leafNum, 1-based;
 its image is `https://archive.org/download/<id>/page/n<leaf-1>.jpg`). The
@@ -648,8 +649,7 @@ Ecclesiastes is applied there; one for Proverbs (a lemma at 15:18) waits.
 
 Blocks still to do, with their books: Psalms 1–20 (the "Bonon." specimen),
 Proverbs 1 and 9 (132, 125, 234); Isaiah 1, 2, 13, 14 (132, 234), Jeremiah
-11–12 (132), Ezekiel 1–3 and 44 (132); 1 Esdras 1 (125), Judith 1 (125,
-234), the Sirach prologue (234), 1 and 2 Maccabees 1 (125, 234).
+11–12 (132), Ezekiel 1–3 and 44 (132); 1 Esdras 1 (125), the Sirach prologue (234), 1 and 2 Maccabees 1 (125, 234).
 The "Cantic. trium puer." block (132) belongs to Theodotion's Daniel and is
 out (rule 6).
 
@@ -1003,6 +1003,138 @@ our text lacks) to our only δὲ; 5:14 `ὡς φερόμ. χοῦς` stays unma
   1:4 (στοματι, read as σωματι). Checked: all 19 page breaks, the
   manuscripts' limits, the new Fathers' citations, and most `sic`, `scr.`
   and margin lines.
+
+## Esther
+
+Done 2026-12-22 (method `hp-esth-1`): copy A leaves 87–116 of vol. III, the
+whole book with its six additions. Copy B is `vol3-03-Esther.pdf` (38
+pages: preface on pages 3–4, text on 5–36; the appendix on page 37 holds
+nothing for Esther). There is no Addenda block, and the Corrigenda only
+mend a word of the preface. The last leaf ends with the colophon's notes
+and a rule: no closing remark, no manuscript's subscription.
+
+**Two pages the microfilm lacks.** Copy A runs from leaf 95 (text to the
+middle of 3:12) straight to leaf 96 (text from the end of 4:1): the two
+pages between, copy B's 14 and 15 (3:13 with addition B, 3:14–4:1), were
+never filmed. They are read from copy B alone, in
+`notes/esth/v3-0095-b14.tsv` and `v3-0095-b15.tsv`: a file named
+`v<vol>-<leaf>-b<page>.tsv` is joined to that leaf's notes, after them, so
+its rows carry leaf 95. Copy C has both pages, but it is a Google scan
+with the same blots, so nothing stands behind these two pages but the
+`ambiguous:` marks on what is not clear (coordinator's call; a question
+for the owner on #220).
+
+**The preface** (leaves 85–86) lists II, III, XI, 19, 44, 52, 55, 64, 68,
+71, 74, 76, 93, 106, 107, 108, 120, 236, 243, 248, 249. 19 lacks 2:10–15,
+2:19–23, 4:3, 4:5–8, 8:1–12, 8:14, 9:1–2, 9:14–19 and the end of chapter 9
+from 9:21; 120 ends at 9:12, where 68 begins; 106 lacks 9:7–9, 14, 18, 28,
+31, 32; 107 was collated in a few verses only (cited at 1:1 and
+8:14–9:1). The notes keep every limit.
+
+**93 and 108 hold two texts each**, a shorter and a longer (93's longer
+one with Origen's asterisks and obeli), printed "93. a.", "93. b.", "108.
+a.", "108. b.": written `93a`, `93b`, `108a`, `108b`, each a witness of its
+own. Where the print gives 93 or 108 with no letter, it is kept bare,
+`ambiguous:` (a question for the owner). "habet sub ÷" and "sub ※" are
+kept in marks.
+
+| | |
+|---|---|
+| Leaves | 32 (30 and the two pages copy A lacks) |
+| Note lines | 3,290 |
+| Rows | 5,637; 5,250 `ok` |
+| Witnesses | 25 manuscripts (II, III, XI, 18 minuscules, with 93 and 108 in two texts each) and 3 Greek Fathers (Origen, Athanasius, Chrysostom) |
+| Lemmas not our text | 123 unmatched of 2,199: the Sixtine's wording or word order, and spans over several of our lettered verses |
+| Doubtful print | 97 `ambiguous:` marks, most of them a bare 93 or 108 |
+
+**Numbering.** Where Esther has a Hebrew counterpart Holmes–Parsons'
+numbers are ours. The additions (rule 7) are printed so: A, B, C and F
+unnumbered inside 1:1, 3:13, 4:17 and 10:3 (their notes keep that ref,
+with the mark `hp-ref: A`, `B`, `C` or `F`; the colophon's are `F` too); D
+is its 5:1–2 (our 5:1a–k and 5:1l–p); E is inside its 8:13 (our 8:12a–x
+and 8:13). `sixtineRefs` gives each ref its lettered verses, and for
+Esther alone a lemma found in several of them takes the place nearest the
+note before it.
+
+**Conventions used:** as in Ecclesiastes. The Greek that Holmes–Parsons
+print for the Codices Sergii is a retroversion of the Slavonic: a version,
+left out, and named in each leaf's `# left out:` line. Origen is taken
+where his Greek is printed; at 4:17 (iv. 65), cited only for where Κύριε
+stands, he is kept `ambiguous:`. A lemma running "ad fin. cap." or to the
+end of a later verse is cut to its own verse with the span in marks (8:13,
+9:1), so the verses after it have no row.
+
+**Faults of the matching, not of the notes:** 7:3 `καὶ ὁ λαός μου` (our
+7:3 has λόγος, with II) lands on the same words in 7:4; 10:3 `Τὸ δὲ ἔθνος
+— τοῖς ἔθνεσι 2°` runs from our 10:3f into 10:3g and is placed in 10:3f
+alone; 4:17 `Κύριε 6°` (our 4:17j lacks it, with II) stays unmatched; a
+lemma spelled ἐστι or Ἀμὰν does not find our ἐστιν or Ἁμάν.
+
+### Measurements
+
+- **Time.** About 12–15 minutes a leaf: the lead (4 leaves) and seven
+  agents of 4 leaves each.
+- **Accuracy.** Leaves 98 and 111 and the unfilmed page 14 were
+  transcribed again from the image and compared witness by witness: **no
+  error in 323 lines**; one blotted letter (3:13, 108b) became
+  `ambiguous:`. Book-wide: every page break, the 13 corrector and margin
+  lines, the manuscripts' limits, the `hp-ref:` marks and the ligature
+  check (12 hits, none a slip) were right. Most of the 217 `sic` lines
+  were checked in the files only.
+
+## Judith
+
+Done 2026-12-22 (method `hp-jdt-1`): copy A leaves 73–105 of vol. V, the
+whole book (16 chapters), with the Addenda (leaf 361: 125 and 234 in
+chapter 1). Copy B is `Vol5-03-Judith.pdf` (38 pages: preface on page 3,
+text on 5–37; page = leaf − 68). Neither copy lacks or repeats a page;
+there is no appendix and no closing remark. Copy B's pen marks are a later
+reader's; page 18 was read from copy A throughout, the other doubtful
+places on it.
+
+**The preface** (leaf 71) lists II, III, 19, 23, 44, 52, 55, 58, 64, 71,
+74, 76, 106, 107, 108, 236, 243, 248, 249. Every witness cited is in the
+list; 107 is cited at 6:1 only.
+
+| | |
+|---|---|
+| Leaves | 34 (33 and the Addenda) |
+| Note lines | 3,992 |
+| Rows | 7,899; 7,183 `ok` |
+| Witnesses | 21 manuscripts (II, III, 17 minuscules, 125 and 234 from the Addenda) and 2 Greek Fathers (Origen, Basil) |
+| Lemmas not our text | 182 of 2,692: the Sixtine's wording, lemmas abbreviated or ending "&c. ad fin. com.", spans into the next verse, and the Addenda's |
+| Doubtful print | 45 `ambiguous:` marks |
+
+**Numbering.** Holmes–Parsons' 4:11 runs on through our 4:12's first
+clause; its 6:1 through the first words of our 6:2, and its 6:3 begins
+inside our 6:2; its 9:7 holds our 9:8's first words; its 16:1 is our
+15:14, so its 16:2–7 are our 16:1–6, and its 16:8 is our 16:7 and 16:8.
+`sixtineRefs` holds them; the rest agree.
+
+**Conventions used:** as in Tobit. A whole verse lacking ("Desunt com. 22,
+23, 24, 25") is a `Tot. com.` line for each verse, on the leaf where the
+note is printed; 58's at 16:8, which is two of our verses, is written as
+the first and last words of each. A witness printed twice in one note
+(236 at 4:4, 243 at 4:6 and 5:22, 71 at 4:4, "∧ μη 243, 249" at 12:12) is
+kept twice, `ambiguous:`.
+
+**Faults of the matching, not of the notes:** 13:17 `καὶ εἶπεν &c. ad fin.
+com.` (58, 71 lack the end of the verse; the text there has εἶπαν) is
+printed with εἶπεν and lands on our 13:18's first words; 4:11 `Ἰσραὴλ 1°`
+is ambiguous, since the range now holds our 4:12 too.
+
+### Measurements
+
+- **Time.** About 10–15 minutes a leaf: the lead (4 leaves and the
+  Addenda) and seven agents (six of 4 leaves, one of 5).
+- **Accuracy.** Leaves 82, 90 and 98 were transcribed again from the image
+  and compared witness by witness: **no error in 357 lines**. Book-wide, 3
+  things were fixed: the 13:17 lemma, changed from the print by its
+  transcriber, was put back; 58's 16:8 omission was made placeable; 7:23
+  (58, no ∧ printed) became `ambiguous:`. Checked: all 32 page breaks, the
+  99 `sic`, `scr.`, corrector, margin and "ut videtur" lines (in the
+  files; six on the image), the witnesses against the preface, the verse
+  mapping, and the ligature check (3 hits, none a slip).
 
 ## A check for misread ligatures
 
