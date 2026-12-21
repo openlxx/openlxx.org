@@ -85,6 +85,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Macar.",
   "Barnab.", // the Epistle of Barnabas (Wisdom 2:12, printed S. Barnab. Ep. Cath.)
   "Philo Carp.", // Philo of Carpasia, Greek commentary on the Song (its appendix)
+  "Clem. Epitom.", // the Clementine Epitome (Proverbs 1:7, printed Clem. Epitom. §. 97.)
 ]);
 
 /**
@@ -550,6 +551,36 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "13:22": ["13:22", "13:23"],
     };
     return maccabees[ref];
+  }
+  if (book === "prov") {
+    // Proverbs: the notes on 24:22a–e and the start of our 30:1 (Λόγον
+    // φυλασσόμενος … μετανόει), which HP numbers XXIX. 27 after 24:22, are
+    // filed at 24:22. Its 31:24 runs on through our 31:26 (Στόμα αὐτῆς
+    // διήνοιξε), its 31:26 is our 31:27's Τὸ στόμα δὲ ἀνοίγει, and its 31:28
+    // begins with our 31:27's end (Ἡ δὲ ἐλεημοσύνη αὐτῆς).
+    const proverbs: Readonly<Record<string, readonly string[]>> = {
+      "7:2": ["7:1a", "7:2"], // its 7:2 begins Υἱὲ τίμα τὸν Κύριον (our 7:1a)
+      "8:32": ["8:32", "8:34"], // runs on through μακάριος ἀνὴρ … φυλάξει
+      "11:10": ["11:10", "11:11"], // runs on through στόμασι δὲ ἀσεβῶν κατεσκάφη
+      "15:5": ["15:5", "15:6"], // runs on through ἐν πλεοναζούσῃ … ἐκ γῆς ἀπολοῦνται
+      "15:27": ["15:27", "16:6"], // runs on through ἐλεημοσύναις … ἀπὸ κακοῦ
+      "15:28": ["15:28", "16:7"], // runs on through δεκταὶ παρὰ Κυρίῳ … φίλοι γίνονται
+      "15:29": ["15:29", "16:8", "16:9"], // with κρείσσων ὀλίγη … and its notes on Καρδία ἀνδρὸς
+      "16:5": ["16:5", "16:4"], // runs on through Πάντα τὰ ἔργα τοῦ Κυρίου … κακήν
+      "16:27": ["16:26", "16:27"], // begins Ὁ μέντοι σκολιὸς (our 16:26's end)
+      "17:16": ["17:16", "17:19a", "17:20a"], // runs on through ἐμπεσεῖται εἰς κακά
+      "17:19": ["17:19b"], // Φιλαμαρτήμων χαίρει μάχαις
+      "17:20": ["17:20b"], // Ὁ δὲ σκληροκάρδιος … ἐμπεσεῖται εἰς κακά
+      "23:7": ["23:7", "23:8"], // runs on through καὶ φάγῃς (our 23:8's start)
+      "23:30": ["23:30", "23:31"], // runs on through μὴ μεθύσκεσθε … ἐν περιπάτοις
+      "24:7": ["24:7", "24:8"], // HP prints no 24:8: its 24:7 runs on through our 24:8
+      "24:22": ["24:22", ...[..."abcde"].map((x) => `24:22${x}`), "30:1"],
+      "31:3": ["31:3", "31:4"], // runs on through μετὰ βουλῆς πάντα ποίει … οἰνοπότει
+      "31:24": ["31:24", "31:26"],
+      "31:26": ["31:27"],
+      "31:28": ["31:27", "31:28"],
+    };
+    return proverbs[ref];
   }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
