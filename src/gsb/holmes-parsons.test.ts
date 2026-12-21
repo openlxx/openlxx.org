@@ -4,6 +4,7 @@
 import { describe, expect, it } from "vitest";
 import {
   hpRows,
+  joinNotesFiles,
   kindOf,
   locate,
   main,
@@ -49,9 +50,31 @@ describe("parseNotes", () => {
         /not a Greek manuscript/
       );
   });
+  it("takes Esther's two texts of 93 and 108 as 93a, 93b, 108a, 108b", () => {
+    expect(parseNotes(file("1:1\tλιμὸς\t\tλοιμος\t93a, 108b"))[0]?.witnesses).toEqual([
+      "93a",
+      "108b",
+    ]);
+    expect(() => parseNotes(file("1:1\tλιμὸς\t\tλοιμος\t93c"))).toThrow(/not a Greek manuscript/);
+  });
   it("refuses a malformed line", () => {
     expect(() => parseNotes(file("1:1\tλιμὸς\tadd\tλοιμος\t75"))).toThrow(/op add/);
     expect(() => parseNotes(file("i\tλιμὸς\t\tλοιμος\t75"))).toThrow(/c:v/);
+  });
+});
+
+describe("joinNotesFiles", () => {
+  it("orders leaves and joins a page the cited copy lacks to the leaf before it", () => {
+    const f = (ref: string) => file(`${ref}\tλιμὸς\t\tλοιμος\t75`);
+    const joined = joinNotesFiles([
+      { name: "v3-0096.tsv", text: f("4:1") },
+      { name: "v3-0095-b15.tsv", text: f("3:15") },
+      { name: "v3-0095.tsv", text: f("3:12") },
+      { name: "v3-0095-b14.tsv", text: f("3:13") },
+      { name: "README.md", text: "" },
+    ]);
+    expect(joined.map((j) => j.leaf)).toEqual([95, 96]);
+    expect(parseNotes(joined[0].text).map((n) => n.ref)).toEqual(["3:12", "3:13", "3:15"]);
   });
 });
 
@@ -117,6 +140,13 @@ describe("locate", () => {
     expect(sixtineRefs("lam", "4:17")).toEqual(["4:17", "4:18"]);
     expect(sixtineRefs("lam", "4:18")).toEqual(["4:18", "4:19"]);
     expect(sixtineRefs("lam", "4:19")).toBeUndefined();
+    expect(sixtineRefs("jdt", "6:3")).toEqual(["6:2", "6:3"]);
+    expect(sixtineRefs("jdt", "4:11")).toEqual(["4:11", "4:12"]);
+    expect(sixtineRefs("jdt", "9:7")).toEqual(["9:7", "9:8"]);
+    expect(sixtineRefs("jdt", "16:1")).toEqual(["15:14"]);
+    expect(sixtineRefs("jdt", "16:7")).toEqual(["16:6"]);
+    expect(sixtineRefs("jdt", "16:8")).toEqual(["16:7", "16:8"]);
+    expect(sixtineRefs("jdt", "16:9")).toBeUndefined();
     expect(sixtineRefs("tob", "1:6")).toEqual(["1:6", "1:7"]);
     expect(sixtineRefs("tob", "13:15")).toEqual(["13:14", "13:15"]);
     expect(sixtineRefs("tob", "10:13")).toEqual(["10:12"]);
@@ -165,6 +195,40 @@ describe("locate", () => {
       span: [2, 3],
     });
   });
+  it("maps Esther's numbered additions D and E to our lettered verses", () => {
+    const d1 = sixtineRefs("esth", "5:1");
+    expect([d1?.[0], d1?.at(-1), d1?.length]).toEqual(["5:1a", "5:1k", 11]);
+    expect(sixtineRefs("esth", "5:2")).toEqual(["5:1l", "5:1m", "5:1n", "5:1o", "5:1p"]);
+    const e = sixtineRefs("esth", "8:13");
+    expect([e?.[0], e?.at(-2), e?.at(-1), e?.length]).toEqual(["8:12a", "8:12x", "8:13", 25]);
+    expect(sixtineRefs("esth", "1:1")).toBeUndefined();
+    const esth = new Map([
+      ["8:12", ["καὶ", "ἔδωκεν"]],
+      ["8:12a", ["καὶ", "ἔδωκεν", "ἀντίγραφον"]],
+    ]);
+    // 8:12 is our 8:12 alone, not its lettered parts.
+    expect(locate("ἔδωκεν", "8:12", esth, sixtineRefs("esth", "8:12"))).toEqual({
+      ref: "8:12",
+      span: [2, 2],
+    });
+  });
+  it("in an ordered book, takes the verse nearest the previous note", () => {
+    const a = new Map([
+      ["1:1a", ["καὶ", "εἶδεν"]],
+      ["1:1b", ["ἰδοὺ", "καὶ", "φωνή"]],
+      ["1:1c", ["καὶ", "ἦν"]],
+    ]);
+    expect(locate("καὶ", "1:1", a)).toEqual({ fail: "ambiguous" });
+    expect(locate("καὶ", "1:1", a, undefined, "start")).toEqual({ ref: "1:1a", span: [1, 1] });
+    expect(locate("καὶ", "1:1", a, undefined, { ref: "1:1b", span: [1, 1] })).toEqual({
+      ref: "1:1b",
+      span: [2, 2],
+    });
+    expect(locate("καὶ", "1:1", a, undefined, { ref: "1:1c", span: [2, 2] })).toEqual({
+      ref: "1:1c",
+      span: [1, 1],
+    });
+  });
   it("takes `Tot. com.` as the whole verse", () => {
     expect(locate("Tot. com.", "2:9", verses)).toEqual({ ref: "2:9", span: [1, 4] });
   });
@@ -186,6 +250,8 @@ describe("the committed rows", () => {
     "tob",
     "eccl",
     "wis",
+    "esth",
+    "jdt",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {

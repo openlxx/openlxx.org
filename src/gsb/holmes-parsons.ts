@@ -87,8 +87,12 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Philo Carp.", // Philo of Carpasia, Greek commentary on the Song (its appendix)
 ]);
 
-/** A Holmes–Parsons manuscript: a Roman uncial number (II, III, X) or an Arabic one (15-311). */
-const MS = /^(?:[IVX]+|[0-9]{1,3})$/u;
+/**
+ * A Holmes–Parsons manuscript: a Roman uncial number (II, III, X) or an
+ * Arabic one (15-311); in Esther 93 and 108 each hold two texts of the
+ * book, printed "93. a." and "93. b." and written 93a, 93b (preface).
+ */
+const MS = /^(?:[IVX]+|[0-9]{1,3}[ab]?)$/u;
 
 /** Whether W is a witness the notes may name (a manuscript or a Greek Father). */
 export const allowedWitness = (w: string): boolean => MS.test(w) || GREEK_FATHERS.has(w);
@@ -185,16 +189,45 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
  * neighbor shows in the report as `verse c:v`.)
  */
 const EDGE = 8;
+/** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
+const ORDERED: ReadonlySet<string> = new Set(["esth"]);
+/** A place in our text: a verse and the span of its words (1-based). */
+export interface Place {
+  readonly ref: string;
+  readonly span: [number, number];
+}
+/**
+ * AFTER (books in ORDERED only): the previous note's place in the same
+ * Holmes–Parsons verse, or "start" for its first note. Where the lemma is
+ * found in more than one of our verses, the place nearest it (in words) is
+ * taken: Esther prints its additions unnumbered inside one verse's notes,
+ * which run in the order of the text.
+ */
 export function locate(
   lemma: string,
   ref: string,
   verses: ReadonlyMap<string, readonly string[]>,
-  ours?: readonly string[]
-): { ref: string; span: [number, number] } | { fail: "unmatched" | "ambiguous" } {
-  // Our verse REF (or OURS, where we number otherwise than the Sixtine) and
-  // its lettered or joined parts (1 Kgdms 2:10a, 2:10b; 3 Kgdms 6:17-19).
+  ours?: readonly string[],
+  after?: Place | "start"
+): Place | { fail: "unmatched" | "ambiguous" } {
+  // Our verse REF and its lettered or joined parts (1 Kgdms 2:10a, 2:10b;
+  // 3 Kgdms 6:17-19); or OURS, where we number otherwise than the Sixtine:
+  // each that is one of our verses exactly (Esth 8:12 is not 8:12a-x),
+  // else its parts.
   const refs = [...verses.keys()];
-  const owns = (ours ?? [ref]).flatMap((o) => refs.filter((r) => sameVerse(r, o)));
+  const owns = (ours ?? [ref]).flatMap((o) =>
+    ours && verses.has(o) ? [o] : refs.filter((r) => sameVerse(r, o))
+  );
+  const nearest = (ps: readonly Place[]): Place | undefined => {
+    if (ps.length < 2 || after === undefined) return ps.length === 1 ? ps[0] : undefined;
+    const offset = new Map<string, number>();
+    refs.reduce((n, r) => (offset.set(r, n), n + (verses.get(r)?.length ?? 0)), 0);
+    const at = (p: Place) => (offset.get(p.ref) ?? 0) + p.span[0];
+    const from = after === "start" ? (offset.get(owns[0]) ?? 0) : at(after);
+    const d = ps.map((p) => Math.abs(at(p) - from));
+    const min = Math.min(...d);
+    return d.filter((x) => x === min).length === 1 ? ps[d.indexOf(min)] : undefined;
+  };
   const words = lemma.split(/\s+/u);
   // `∧ Tot. com.`: the whole verse.
   if (lemma === "Tot. com.")
@@ -205,12 +238,13 @@ export function locate(
     const m = matchLemma(words, verses.get(r) ?? []);
     return "fail" in m ? [] : m.spans.map((span) => ({ ref: r, span }));
   });
-  if (found.length > 0) return found.length === 1 ? found[0] : { fail: "ambiguous" };
+  if (found.length > 0) return nearest(found) ?? { fail: "ambiguous" };
   const spelled = owns.flatMap((r) => {
     const s = matchBySpelling(lemma, verses.get(r) ?? []);
     return s ? [{ ref: r, span: s }] : [];
   });
-  if (spelled.length === 1) return spelled[0];
+  const one = nearest(spelled);
+  if (one) return one;
   const ambiguous = owns.some((r) => {
     const m = matchLemma(words, verses.get(r) ?? []);
     return "fail" in m && m.fail === "ambiguous";
@@ -372,6 +406,36 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     const v = Number(ref.split(":")[1]);
     return (EPISTLE[v] ?? [v - 1]).map((n) => `1:${n}`);
   }
+  if (book === "esth") {
+    // Esther: HP numbers addition D as 5:1 (our 5:1a–k, to Πρόσελθε) and
+    // 5:2 (our 5:1l–p), and prints E inside its 8:13 (Ὧν ἐστιν ἀντίγραφον:
+    // our 8:12a–x and 8:13), so its 8:12 is our 8:12 alone. A, B, C and F
+    // are unnumbered inside 1:1, 3:13, 4:17 and 10:3: the default covers them.
+    const l = [..."abcdefghijklmnopqrstuvwx"];
+    if (ref === "5:1") return l.slice(0, 11).map((x) => `5:1${x}`);
+    if (ref === "5:2") return l.slice(11, 16).map((x) => `5:1${x}`);
+    if (ref === "8:12") return ["8:12"];
+    if (ref === "8:13") return [...l.map((x) => `8:12${x}`), "8:13"];
+    return undefined;
+  }
+  if (book === "jdt") {
+    // Judith: its 6:1 runs on through καὶ πρὸς πάντας υἱοὺς Μωάβ (in our
+    // 6:2), and its 6:3 begins with Οὗτος ἀποστελεῖ, our 6:2's end.
+    // Its 4:11 runs on through καὶ τὸ θυσιαστήριον σάκκῳ περιέβαλλον (our 4:12).
+    const judith: Readonly<Record<string, readonly string[]>> = {
+      "4:11": ["4:11", "4:12"],
+      "6:1": ["6:1", "6:2"],
+      "6:3": ["6:2", "6:3"],
+      // Its 9:7 runs on through Κύριος ὄνομά σοι (our 9:8's first words).
+      "9:7": ["9:7", "9:8"],
+      // Its 16:1 is our 15:14 (Καὶ ἐξῆρχεν Ἰουδίθ), so 16:2–7 are our
+      // 16:1–6, and its 16:8 is our 16:7–8; from 16:9 the numbers agree.
+      "16:1": ["15:14"],
+      ...Object.fromEntries([2, 3, 4, 5, 6, 7].map((v) => [`16:${v}`, [`16:${v - 1}`]])),
+      "16:8": ["16:7", "16:8"],
+    };
+    return judith[ref];
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
@@ -422,6 +486,9 @@ export function hpRows(
 ): { rows: string[][]; mismatches: Mismatch[] } {
   const rows: string[][] = [];
   const mismatches: Mismatch[] = [];
+  // The previous note's place in the same Holmes–Parsons verse, across
+  // leaves (`locate`'s AFTER), for the books in ORDERED.
+  let placed: { ref: string; at: Place | "start" } = { ref: "", at: "start" };
   for (const { leaf, text } of files) {
     let line = 0;
     let note = 0;
@@ -432,7 +499,15 @@ export function hpRows(
     for (const n of parseNotes(text, `${book} leaf ${leaf}`)) {
       if (prev?.ref !== n.ref) [line, note] = [line + 1, 0];
       if (prev?.ref !== n.ref || prev.lemma !== n.lemma) {
-        const l = locate(n.lemma, n.ref, verses, sixtineRefs(book, n.ref));
+        if (placed.ref !== n.ref) placed = { ref: n.ref, at: "start" };
+        const l = locate(
+          n.lemma,
+          n.ref,
+          verses,
+          sixtineRefs(book, n.ref),
+          ORDERED.has(book) ? placed.at : undefined
+        );
+        if (!("fail" in l)) placed = { ref: n.ref, at: l };
         [lemmaSpan, common, status] = "fail" in l ? [null, "", l.fail] : [l.span, l.ref, "ok"];
         const ws = verses.get(common) ?? [];
         const ours = lemmaSpan ? ws.slice(lemmaSpan[0] - 1, lemmaSpan[1]).join(" ") : "";
@@ -498,16 +573,38 @@ export function hpRows(
   return { rows, mismatches };
 }
 
+/**
+ * Notes FILES (`v<vol>-<leaf>.tsv`) by leaf, in leaf order. A page the cited
+ * copy lacks, read from copy B (`v3-0095-b14.tsv`: copy B page 14, after
+ * leaf 95), is joined to the leaf before it, after the leaf's own notes.
+ */
+export function joinNotesFiles(
+  files: readonly { name: string; text: string }[]
+): { leaf: number; text: string }[] {
+  const parts = files
+    .flatMap(({ name, text }) => {
+      const m = /^v[0-9]+-([0-9]+)(?:-b([0-9]+))?\.tsv$/u.exec(name);
+      return m ? [{ leaf: Number(m[1]), page: Number(m[2] ?? 0), text }] : [];
+    })
+    .sort((a, b) => a.leaf - b.leaf || a.page - b.page);
+  return parts
+    .filter((p, i) => parts[i - 1]?.leaf !== p.leaf)
+    .map(({ leaf }) => ({
+      leaf,
+      text: parts
+        .filter((p) => p.leaf === leaf)
+        .map((p, i) => (i === 0 ? p.text : p.text.replace(`${NOTES_HEADER}\n`, "")))
+        .join("\n"),
+    }));
+}
+
 /** A book's notes files, in leaf order. */
 export function notesFiles(id: string): { leaf: number; text: string }[] {
   const dir = `${HP}/notes/${id}`;
   if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .flatMap((f) => {
-      const leaf = /^v[0-9]+-([0-9]+)\.tsv$/u.exec(f)?.[1];
-      return leaf === undefined ? [] : [{ leaf: Number(leaf), text: readText(`${dir}/${f}`) }];
-    })
-    .sort((a, b) => a.leaf - b.leaf);
+  return joinNotesFiles(
+    readdirSync(dir).map((name) => ({ name, text: readText(`${dir}/${name}`) }))
+  );
 }
 
 /** The rows file's path for BOOK. */
