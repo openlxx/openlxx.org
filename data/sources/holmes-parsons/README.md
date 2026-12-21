@@ -12,7 +12,7 @@ layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
 Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
-Esther, Judith, 1 Esdras, 2 Maccabees and Proverbs (#220). The owner ruled on
+Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs and 2 Esdras (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -23,7 +23,8 @@ Lamentations (vol. IV) is the first of the books after Kingdoms and Judges
 (owner, 2026-12-12: all of them, shortest first); Song of Songs (vol. III),
 Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
 Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
-and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III).
+and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III), then 2 Esdras
+(vol. III's Ezra and Nehemiah).
 
 ## Files
 
@@ -39,7 +40,7 @@ and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. I
 | A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
-| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
+| A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. 2 Esdras is leaves 15–82, printed as two books (Ezra: preface 17, text and notes 19–43; Nehemiah: preface 47, text and notes 49–82), with an appendix to Ezra 2 on leaf 117; Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
 | A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. 1 Esdras is leaves 3–43 (preface 5, text and notes 7–43), Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), 2 Maccabees 299–340 (text and notes 301–340; the preface to 1–3 Maccabees stands before 1 Maccabees), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
 | C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set (vol. III's identifier is `1823-oxford-septuagint-edited-by-holmes-and-parsons-volume-3`). Also a Google scan; its Esther pages show the same blots as copy B's, so it is no second witness to the print. |
 
@@ -1341,6 +1342,108 @@ occurrences fall in two of our verses cannot be placed (18:22 `γυναῖκα
   every entry of the verse mapping against the page, six split spans, and
   the ligature check (3 hits, none a slip). The 73 `sic` lines and the
   Addenda leaf were not checked one by one.
+
+## 2 Esdras
+
+Done 2026-12-21 (methods `hp-2esd-1`, `hp-2esd-2`): copy A leaves 19–43
+and 49–82 of vol. III, the whole book, with the appendix on leaf 117.
+Holmes–Parsons print it as two books, Ezra and Nehemiah, each with its
+own half-title and preface. Copy B is `vol3-01-Ezdra.pdf` (text on pages
+7–31; leaf = page + 12) and `vol3-02-Nehemiah.pdf` (text on pages 5–38;
+leaf = page + 44). The first line of every page was compared in both
+copies: neither lacks or repeats a page. Neither book ends with a closing
+remark. The Addenda (vol. V leaves 360–364) and vol. III's two Corrigenda
+pages (leaves 404 and 494) have nothing for either book.
+
+**The prefaces.** Ezra (leaf 17) lists II, III, XI, 19, 44, 52, 55, 58,
+64, 68, 71, 74, 93, 106, 107, 108, 119, 120, 121, 134, 236, 243 and 248.
+XI lacks the book to 5:10 (it is cited once at 5:10: kept,
+`ambiguous:`), 44 lacks 2:36–38, 58 lacks 5:2 to the end of chapter 6, 71
+lacks 8:1–14 and 10:26–43, and 107 is collated in a few verses of
+chapters 1–2 only. Nehemiah (leaf 47) has the same list without 19,
+whose collation was lost; in its own chapters, II lacks 12:14–21, XI
+7:3 to the end, 44 9:29–31, 58 3:6–12, 3:31–32 and 11:3 to the end of
+chapter 12, 71 7:46–59, 9:17–20, 9:28–31, 9:33–35, 10:4–27 and 12:13–21,
+74 4:1–5; 107 has 1:1 and a few verses of chapter 7; 121 ends at 11:25.
+The notes keep every limit: a manuscript is cited inside its gap only
+where the note itself prints the omission. 68 is listed and never cited.
+41 (17:71) is in neither list, printed so: kept, `ambiguous:`. At 20:28
+copy B's "198" is 108 in copy A, and is filed as 108 with a mark.
+
+| | |
+|---|---|
+| Leaves | 60 (25 of Ezra, 34 of Nehemiah, 1 of appendix) |
+| Note lines | 9,812 |
+| Rows | 18,091; 14,263 `ok` |
+| Witnesses | 24 manuscripts (II, III, XI, 19 minuscules, 41 and the appendix's `19b`) and 6 Greek Fathers |
+| Lemmas not our text | 962 of 5,907 (952 unmatched, 10 ambiguous): mostly the Sixtine's names and numbers, see below |
+| Doubtful print | 416 lines with an `ambiguous:` mark |
+
+**Numbering.** The notes write our chapter: Ezra 1–10 is our 1–10, and
+Nehemiah 1–13 is written as our 11–23 (Neh 1:1 is `11:1`), with
+Holmes–Parsons' own numbers in each file's header. `hpRows` refuses an
+Ezra chapter on a Nehemiah leaf (45–82) and the reverse. Their verses are
+ours nearly everywhere; `sixtineRefs` maps 1:9, 4:22, 14:4–5 (their Neh 4
+has no verse 6), 17:72, 18:1, 19:24 and 21:27. They print verses our text
+does not have (2:39, 8:5, 17:26–27, 20:11, 22:15–21 and others), and
+their Neh 11 goes from verse 27 to 30 and from 31 to 36 as ours does:
+those notes are kept under their numbers and stay unmatched.
+
+**Why so many lemmas are not our text.** The Sixtine prints the names and
+numbers of the lists (Ezra 2, 8 and 10; Nehemiah 3, 7 and 10–12) in forms
+our text (Swete's, from B) does not have, and words B lacks; in most of
+these notes II's own line gives our reading. 124 of the unmatched lemmas
+were read again on the image: one was a slip (17:24), and two are the
+print's own (12:19 ὑμᾶς, 17:24 Ἀσὶν; `ambiguous:`).
+
+**The appendix** (leaf 117) gives readings of the second of two copies of
+Ezra in the Codex Chisianus (19) for Ezra 2, where it differs from the
+other copy, from 108 and from the Complutensian. The print gives it no
+number: it is `19b` here (ours). It prints the wording by verse with no
+lemma, so, as with the Addenda, each lemma is the Sixtine words it
+replaces, read from Holmes–Parsons' own text, with the marks `Appendix;
+lemma not printed`. Its remarks on what the copy lacks in chapters 1, 3
+and 4 are in the file's header.
+
+**Conventions used:** as in 1 Esdras. A span over several verses is split
+at each verse (`ambiguous: split here by verse`), with a `Tot. com.` line
+for each verse wholly lacking. "∧ alterutr. cum intermed." (one of two
+like phrases left out with the words between, the print not saying
+which) is kept, `ambiguous:`. An overlined numeral is written as printed
+with its value in marks. A manuscript named only in parentheses with
+"sic infra" (it reads so later) gets no line here (2:24, 17:46, 22:22).
+"(108. marg. ut Ed.)" is a line for 108's text with the reading and a
+`marg.` line with the lemma. A lemma word that stands twice in the verse
+is given its number, with `not printed` in marks. A Father cited only for
+leaving words out is kept, `ambiguous:`. No margin on these pages is
+credited to the Three.
+
+**Faults of the matching, not of the notes:** a lemma whose words our
+verse lacks can land on like words in the next verse (5:16 ἐν
+Ἰερουσαλὴμ, 8:22 τοῦ Θεοῦ ἡμῶν, 13:15 καὶ μοχλοὺς, 13:31 ἀναβάσεως,
+17:33 ἑκατὸν, 21:13 Καὶ ἀδελφοὶ αὐτοῦ, 22:8 αὐτῶν, 22:22 τῶν πατριῶν,
+22:36 τοῦ αἰνεῖν) or on another name by spelling (4:9 Ἀρχυαῖοι and
+Δαυαῖοι, 12:10 and 12:19 Ἀμμωνὶ); Ἀττοὺθ does not find our Ἁτοὺθ. 44's
+span at 22:37 is filed whole, not split.
+
+### Measurements
+
+- **Time.** About 4 minutes a leaf for the twelve transcribers (4 or 5
+  leaves each, 12–19 minutes an agent); the lead took 31 minutes for the
+  survey of both books and 4 leaves.
+- **Accuracy.** Leaves 36, 63 and 76 were transcribed again from the
+  image and compared line by line: **2 errors in 534 lines** (8:24, 248's
+  αδεφλων, printed so; 17:39, 58's Ιουδαε, its ȣ read as ε), both fixed.
+  Book-wide, 11 more were fixed: a note filed on both sides of a page
+  break (9:7), two "marg. ut Ed." lines, two "sic infra" lines that
+  stated a reading the print does not give (2:24, 17:46), a numeral's
+  value (17:69), a lemma (17:24), a στ ligature (14:22) and a name in the
+  appendix (2:5). Checked: all 58 page breaks from the files and 14 page
+  tops on the image, the manuscripts' limits by script, about 120
+  corrector, `sic` and margin lines, the numerals, 124 unmatched lemmas,
+  the appendix whole against both copies, and the ligature check (51
+  hits, 10 read again, 1 slip). Most "sic, nisi" lines, the other 41
+  ligature hits and the other page tops were not read again.
 
 ## A check for misread ligatures
 
