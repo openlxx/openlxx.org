@@ -147,6 +147,49 @@ describe("locate", () => {
     expect(sixtineRefs("jdt", "16:7")).toEqual(["16:6"]);
     expect(sixtineRefs("jdt", "16:8")).toEqual(["16:7", "16:8"]);
     expect(sixtineRefs("jdt", "16:9")).toBeUndefined();
+    expect(sixtineRefs("1esd", "1:6")).toEqual(["1:5", "1:6"]);
+    expect(sixtineRefs("1esd", "1:7")).toEqual(["1:7", "1:8"]);
+    expect(sixtineRefs("1esd", "1:17")).toEqual(["1:17", "1:18"]);
+    expect(sixtineRefs("1esd", "1:18")).toBeUndefined();
+    expect(sixtineRefs("1esd", "1:53")).toEqual(["1:53", "1:54"]);
+    expect(sixtineRefs("1esd", "2:17")).toEqual(["2:16", "2:17"]);
+    expect(sixtineRefs("1esd", "2:30")).toEqual(["2:30", "2:31"]);
+    expect(sixtineRefs("1esd", "4:14")).toEqual(["4:14", "4:15"]);
+    expect(sixtineRefs("1esd", "5:22")).toEqual(["5:22", "5:23"]);
+    expect(sixtineRefs("1esd", "5:27")).toEqual(["5:28"]);
+    expect(sixtineRefs("1esd", "5:24")).toBeUndefined();
+    expect(sixtineRefs("1esd", "5:29")).toEqual(["5:30"]);
+    expect(sixtineRefs("1esd", "5:30")).toEqual(["5:30"]);
+    expect(sixtineRefs("1esd", "5:31")).toBeUndefined();
+    expect(sixtineRefs("1esd", "5:38")).toEqual(["5:38", "5:39"]);
+    expect(sixtineRefs("1esd", "6:9")).toEqual(["6:8", "6:9"]);
+    expect(
+      [..."7:11 8:7 8:16 8:20 8:23 8:40".split(" ")].map((r) => sixtineRefs("1esd", r))
+    ).toEqual([["7:10", "7:11"], ["8:8"], ["8:17,20"], ["8:21", "8:22"], ["8:26"], ["8:42"]]);
+    expect([..."44 48 74 82 92".split(" ")].map((v) => sixtineRefs("1esd", `8:${v}`))).toEqual([
+      ["8:45"],
+      ["8:48", "8:49"],
+      ["8:74", "8:75"],
+      ["8:83", "8:84"],
+      ["8:93", "8:94"],
+    ]);
+    expect(sixtineRefs("1esd", "8:95")).toEqual(["8:95", "8:96"]);
+    expect(sixtineRefs("1esd", "8:96")).toEqual(["8:97"]);
+    expect(sixtineRefs("1esd", "9:12")).toEqual(["9:12", "9:13"]);
+    expect(
+      [..."38 39 41 42 43 93 94".split(" ")].map((v) => sixtineRefs("1esd", `8:${v}`))
+    ).toEqual([["8:41"], ["8:42"], ["8:43"], ["8:44"], ["8:45"], ["8:94"], ["8:95"]]);
+    expect(sixtineRefs("1esd", "9:48")).toEqual(["9:48", "9:49"]);
+    expect(sixtineRefs("1esd", "9:49")).toEqual(["9:50"]);
+    expect(sixtineRefs("1esd", "9:54")).toEqual(["9:55"]);
+    expect(sixtineRefs("1esd", "9:55")).toBeUndefined();
+    expect(sixtineRefs("2macc", "1:20")).toEqual(["1:20", "1:21"]);
+    expect(sixtineRefs("2macc", "1:21")).toBeUndefined();
+    expect(sixtineRefs("2macc", "4:27")).toEqual(["4:27", "4:28"]);
+    expect(sixtineRefs("2macc", "6:19")).toEqual(["6:19", "6:20"]);
+    expect(sixtineRefs("2macc", "13:7")).toEqual(["13:7", "13:8"]);
+    expect(sixtineRefs("2macc", "13:10")).toEqual(["13:10", "13:11"]);
+    expect(sixtineRefs("2macc", "13:22")).toEqual(["13:22", "13:23"]);
     expect(sixtineRefs("tob", "1:6")).toEqual(["1:6", "1:7"]);
     expect(sixtineRefs("tob", "13:15")).toEqual(["13:14", "13:15"]);
     expect(sixtineRefs("tob", "10:13")).toEqual(["10:12"]);
@@ -252,6 +295,8 @@ describe("the committed rows", () => {
     "wis",
     "esth",
     "jdt",
+    "1esd",
+    "2macc",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {

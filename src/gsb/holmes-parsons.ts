@@ -436,6 +436,121 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     };
     return judith[ref];
   }
+  if (book === "1esd") {
+    // 1 Esdras: its 1:6 begins with Ἐν τάξει (our 1:5's end); its 1:7 runs
+    // on through ταῦτα … Λευίταις (our 1:8's start), its 1:17 through ἐν
+    // ἐκείνῃ … ἀχθῆναι τὸ πάσχα (our 1:18's start).
+    const esdras: Readonly<Record<string, readonly string[]>> = {
+      "1:6": ["1:5", "1:6"],
+      "1:7": ["1:7", "1:8"],
+      "1:17": ["1:17", "1:18"],
+      // Its 1:53 runs on through ἀλλὰ πάντας … χεῖρας αὐτῶν (our 1:54's
+      // start); its 2:3 begins with Λέγων (our 2:2's end), its 2:9 with Καὶ
+      // οἱ περικύκλῳ αὐτῶν (our 2:8's end), its 2:17 with Βασιλεῖ Ἀρταξέρξῃ
+      // (our 2:16's end); its 2:30 runs on through our 2:31.
+      "1:53": ["1:53", "1:54"],
+      "2:3": ["2:2", "2:3"],
+      "2:9": ["2:8", "2:9"],
+      "2:17": ["2:16", "2:17"],
+      "2:30": ["2:30", "2:31"],
+      // Its 3:19 begins with Τὴν διάνοιαν (our 3:18's end); its 4:14 runs on
+      // through αὐτῶν; οὐχ αἱ γυναῖκες (our 4:15's start).
+      "3:19": ["3:18", "3:19"],
+      "4:14": ["4:14", "4:15"],
+      // Its 5:8 begins with Καὶ ἐπέστρεψαν εἰς Ἱερουσαλὴμ (our 5:7's end),
+      // its 5:22 runs on through υἱοὶ Ἱεριχοῦ … τεσσαρακονταπέντε (our 5:23's
+      // start); its 5:24 begins with Οἱ ἱερεῖς (our 5:23's end), left to the
+      // verse-before match, since a 5:23–24 range makes its διακόσιοι
+      // ambiguous. We have no 5:27, so its 5:27 (Οἱ ἱεροψάλται) is our 5:28.
+      "5:8": ["5:7", "5:8"],
+      "5:22": ["5:22", "5:23"],
+      "5:27": ["5:28"],
+      // Its 5:28 (Οἱ θυρωροὶ) is our 5:29; its 5:29 (Οἱ ἱερόδουλοι … υἱοὶ
+      // Ἀγραβὰ) and 5:30 (Υἱοὶ Ἀκοὺδ … Γεδδοὺρ) are our 5:30. Its 5:38 runs on
+      // through καὶ ἐκλήθη … αὐτοῦ (our 5:39's start), its 5:63 through πρὸς
+      // τὴν τούτου οἰκοδομὴν … μεγάλης (our 5:64's start).
+      "5:28": ["5:29"],
+      "5:29": ["5:30"],
+      "5:30": ["5:30"],
+      "5:38": ["5:38", "5:39"],
+      "5:63": ["5:63", "5:64"],
+      // Its 5:70 runs on through Οὐχ ἡμῖν … Θεῷ ἡμῶν (our 5:71's start); its
+      // 6:2 through συνόντων … βοηθούντων αὐτοῖς (our 6:3's start), its 6:3
+      // through καὶ εἶπαν αὐτοῖς (our 6:4's start); its 6:9 begins with
+      // Οἰκοδομοῦντας … καινόν (our 6:8's end).
+      "5:70": ["5:70", "5:71"],
+      "6:2": ["6:2", "6:3"],
+      "6:3": ["6:3", "6:4"],
+      "6:9": ["6:8", "6:9"],
+      // Its 7:11 begins with Ἅμα (our 7:10's last word); its 8:6 runs on
+      // through our 8:7, and its 8:7-8:15 are our 8:8-8:16. Its 8:16 is our
+      // 8:17,20, its 8:17 our 8:18, its 8:18 (Δώσεις) our 8:19's end; its 8:19
+      // and 8:20 are our 8:21 (8:20 running on into our 8:22), its 8:21 our
+      // 8:23, its 8:22 our 8:24-25; its 8:23-8:38 are three ahead of ours
+      // (34 and 35 printed as one line), its 8:39 and 8:40 are our 8:42, its
+      // 8:41-8:43 our 8:43-8:45.
+      "7:11": ["7:10", "7:11"],
+      "8:6": ["8:6", "8:7"],
+      ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`8:${i + 7}`, [`8:${i + 8}`]])),
+      "8:16": ["8:17,20"],
+      "8:17": ["8:18"],
+      "8:18": ["8:19"],
+      "8:19": ["8:21"],
+      "8:20": ["8:21", "8:22"],
+      "8:21": ["8:23"],
+      "8:22": ["8:24", "8:25"],
+      ...Object.fromEntries(Array.from({ length: 16 }, (_, i) => [`8:${i + 23}`, [`8:${i + 26}`]])),
+      "8:39": ["8:42"],
+      "8:40": ["8:42"],
+      "8:41": ["8:43"],
+      "8:42": ["8:44"],
+      "8:43": ["8:45"],
+      // From its 8:44 (Καὶ Ἀλναθὰν … ἐπιστήμονας, in our 8:45) to 8:92 it is
+      // one behind ours; its 8:48 runs on through our 8:49, its 8:69 begins
+      // with Οὐκ ἐχώρισαν (our 8:69's end), its 8:74 with Ἔλεγον (our 8:74's
+      // last word), and its 8:82 runs on through λέγων (our 8:84's first word).
+      ...Object.fromEntries(Array.from({ length: 49 }, (_, i) => [`8:${i + 44}`, [`8:${i + 45}`]])),
+      "8:48": ["8:48", "8:49"],
+      "8:69": ["8:69", "8:70"],
+      "8:74": ["8:74", "8:75"],
+      "8:82": ["8:83", "8:84"],
+      // Its 8:92 runs on through καὶ νῦν … πᾶς Ἰσραήλ (our 8:94's start), so
+      // its 8:93 is the rest of our 8:94; its 8:94 is our 8:95 to Κυρίου, its
+      // 8:95 begins with Ἀναστὰς ἐπιτέλει (our 8:95's end) and runs through
+      // our 8:96, and its 8:96 is our 8:97. Its 9:12 runs on through
+      // παραγενηθήτωσαν λαβόντες χρόνον (our 9:13's start).
+      "8:92": ["8:93", "8:94"],
+      "8:93": ["8:94"],
+      "8:94": ["8:95"],
+      "8:95": ["8:95", "8:96"],
+      "8:96": ["8:97"],
+      "9:12": ["9:12", "9:13"],
+      // Its 9:48 runs on through ἅμα τὴν ἀνάγνωσιν (our 9:49), so its 9:49-53
+      // are our 9:50-54; its 9:54 (Καὶ ᾤχοντο) and 9:55 (Ὅτι γὰρ) are our 9:55.
+      "9:48": ["9:48", "9:49"],
+      ...Object.fromEntries(Array.from({ length: 6 }, (_, i) => [`9:${i + 49}`, [`9:${i + 50}`]])),
+    };
+    return esdras[ref];
+  }
+  if (book === "2macc") {
+    // 2 Maccabees: its 1:20 runs on through ὡς δὲ διεσάφησαν … ὕδωρ παχύ (the
+    // start of our 1:21), and its 1:21 begins with Ἐκέλευσεν.
+    const maccabees: Readonly<Record<string, readonly string[]>> = {
+      "1:20": ["1:20", "1:21"],
+      // Its 4:27 runs on through ποιουμένου … ἐπάρχου (our 4:28's start).
+      "4:27": ["4:27", "4:28"],
+      // Its 6:19 runs on through προπτύσας δὲ (our 6:20's first words).
+      "6:19": ["6:19", "6:20"],
+      // Its 13:7 runs on through πάνυ δικαίως (our 13:8's first words); its 13:8
+      // begins with Ἐπεὶ γὰρ.
+      "13:7": ["13:7", "13:8"],
+      // Its 13:10 runs on through τοῖς τοῦ νόμου … μέλλουσι (our 13:11's start).
+      "13:10": ["13:10", "13:11"],
+      // Its 13:22 runs on through προσέβαλε … ἥττων ἐγένετο (our 13:23's start).
+      "13:22": ["13:22", "13:23"],
+    };
+    return maccabees[ref];
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
