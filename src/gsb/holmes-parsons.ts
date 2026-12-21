@@ -82,6 +82,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Procl.",
   "Antioch.",
   "Macar.",
+  "Philo Carp.", // Philo of Carpasia, Greek commentary on the Song (its appendix)
 ]);
 
 /** A Holmes–Parsons manuscript: a Roman uncial number (II, III, X) or an Arabic one (15-311). */
@@ -242,11 +243,54 @@ export const sameVerse = (ours: string, ref: string): boolean => {
  * the same number). 3 Kingdoms: Holmes–Parsons' 3:1 (the Sixtine's "Καὶ
  * ἐπληθύνθη ἡ φρόνησις") is our 2:35a–o, and its chapters 20 (Naboth) and
  * 21 (the Aramean war) are our 21 and 20. Lamentations: its 4:17 ends
- * with our 4:18's first word, its 4:18 with our 4:19's first clauses.
+ * with our 4:18's first word, its 4:18 with our 4:19's first clauses. Song:
+ * its 5:1 begins with the end of our 4:16, its 5:17 is our 6:1, so chapter
+ * 6 is one behind ours, and its 7:1 begins with our 6:13. Baruch: its 3:34 runs on through
+ * our 3:35, so the chapter's last verses are one behind ours. The Epistle
+ * of Jeremiah: 73 verses with no chapter (written `1:<verse>`), mostly one
+ * ahead of our 1:1-72.
  */
+const BARUCH_3: Readonly<Record<string, readonly string[]>> = {
+  "3:34": ["3:34", "3:35"],
+  "3:35": ["3:36"],
+  "3:36": ["3:37"],
+  "3:37": ["3:38"],
+};
+/** The Epistle's verses that are not ours less one: its verse, then ours. */
+const EPISTLE: Readonly<Record<number, readonly number[]>> = {
+  1: [1],
+  5: [4, 5],
+  16: [14],
+  17: [15, 16],
+  27: [25, 26],
+  40: [39, 40],
+  43: [42, 43],
+  44: [44],
+  45: [45],
+  46: [46, 47],
+  47: [47],
+  48: [48],
+  49: [49],
+  50: [50],
+  54: [53, 54],
+  56: [55, 56],
+};
 export function sixtineRefs(book: string, ref: string): readonly string[] | undefined {
   if (book === "lam" && (ref === "4:17" || ref === "4:18"))
     return [ref, `4:${Number(ref.slice(2)) + 1}`];
+  if (book === "song") {
+    const [c, v] = ref.split(":").map(Number);
+    if (ref === "5:1") return ["4:16", "5:1"];
+    if (ref === "5:17") return ["6:1"];
+    if (ref === "6:11") return ["6:11", "6:12"];
+    if (ref === "7:1") return ["6:13", "7:1"];
+    return c === 6 ? [`6:${v + 1}`] : undefined;
+  }
+  if (book === "bar") return BARUCH_3[ref];
+  if (book === "epjer") {
+    const v = Number(ref.split(":")[1]);
+    return (EPISTLE[v] ?? [v - 1]).map((n) => `1:${n}`);
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");

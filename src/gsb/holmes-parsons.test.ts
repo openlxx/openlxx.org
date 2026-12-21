@@ -117,6 +117,21 @@ describe("locate", () => {
     expect(sixtineRefs("lam", "4:17")).toEqual(["4:17", "4:18"]);
     expect(sixtineRefs("lam", "4:18")).toEqual(["4:18", "4:19"]);
     expect(sixtineRefs("lam", "4:19")).toBeUndefined();
+    expect(sixtineRefs("song", "5:1")).toEqual(["4:16", "5:1"]);
+    expect(sixtineRefs("song", "5:2")).toBeUndefined();
+    expect(sixtineRefs("song", "5:17")).toEqual(["6:1"]);
+    expect(sixtineRefs("song", "6:3")).toEqual(["6:4"]);
+    expect(sixtineRefs("song", "6:11")).toEqual(["6:11", "6:12"]);
+    expect(sixtineRefs("song", "7:1")).toEqual(["6:13", "7:1"]);
+    expect(sixtineRefs("song", "7:2")).toBeUndefined();
+    expect(sixtineRefs("bar", "3:34")).toEqual(["3:34", "3:35"]);
+    expect(sixtineRefs("bar", "3:37")).toEqual(["3:38"]);
+    expect(sixtineRefs("bar", "4:1")).toBeUndefined();
+    expect(sixtineRefs("epjer", "1:2")).toEqual(["1:1"]);
+    expect(sixtineRefs("epjer", "1:5")).toEqual(["1:4", "1:5"]);
+    expect(sixtineRefs("epjer", "1:17")).toEqual(["1:15", "1:16"]);
+    expect(sixtineRefs("epjer", "1:46")).toEqual(["1:46", "1:47"]);
+    expect(sixtineRefs("epjer", "1:73")).toEqual(["1:72"]);
     const three = new Map([
       ["20:3", ["καὶ", "εἶπεν", "Ἀχαάβ"]],
       ["21:3", ["καὶ", "εἶπεν", "Ναβουθαί"]],
@@ -132,7 +147,19 @@ describe("locate", () => {
 });
 
 describe("the committed rows", () => {
-  it.each(["judg", "ruth", "1kgdms", "2kgdms", "3kgdms", "4kgdms"])(
+  it.each([
+    "judg",
+    "ruth",
+    "1kgdms",
+    "2kgdms",
+    "3kgdms",
+    "4kgdms",
+    "lam",
+    "3macc",
+    "song",
+    "bar",
+    "epjer",
+  ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
       const r = main(["check", book]);
