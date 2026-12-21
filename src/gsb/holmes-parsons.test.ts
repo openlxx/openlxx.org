@@ -190,6 +190,31 @@ describe("locate", () => {
     expect(sixtineRefs("2macc", "13:7")).toEqual(["13:7", "13:8"]);
     expect(sixtineRefs("2macc", "13:10")).toEqual(["13:10", "13:11"]);
     expect(sixtineRefs("2macc", "13:22")).toEqual(["13:22", "13:23"]);
+    expect(sixtineRefs("prov", "24:22")).toEqual([
+      "24:22",
+      "24:22a",
+      "24:22b",
+      "24:22c",
+      "24:22d",
+      "24:22e",
+      "30:1",
+    ]);
+    expect(sixtineRefs("prov", "7:2")).toEqual(["7:1a", "7:2"]);
+    expect(sixtineRefs("prov", "8:32")).toEqual(["8:32", "8:34"]);
+    expect(sixtineRefs("prov", "11:10")).toEqual(["11:10", "11:11"]);
+    expect(sixtineRefs("prov", "15:29")).toEqual(["15:29", "16:8", "16:9"]);
+    expect(sixtineRefs("prov", "16:27")).toEqual(["16:26", "16:27"]);
+    expect(sixtineRefs("prov", "17:16")).toEqual(["17:16", "17:19a", "17:20a"]);
+    expect(sixtineRefs("prov", "17:19")).toEqual(["17:19b"]);
+    expect(sixtineRefs("prov", "23:7")).toEqual(["23:7", "23:8"]);
+    expect(sixtineRefs("prov", "23:30")).toEqual(["23:30", "23:31"]);
+    expect(sixtineRefs("prov", "24:7")).toEqual(["24:7", "24:8"]);
+    expect(sixtineRefs("prov", "31:3")).toEqual(["31:3", "31:4"]);
+    expect(sixtineRefs("prov", "31:24")).toEqual(["31:24", "31:26"]);
+    expect(sixtineRefs("prov", "31:26")).toEqual(["31:27"]);
+    expect(sixtineRefs("prov", "31:28")).toEqual(["31:27", "31:28"]);
+    expect(sixtineRefs("prov", "29:27")).toBeUndefined();
+    expect(sixtineRefs("prov", "30:1")).toBeUndefined();
     expect(sixtineRefs("tob", "1:6")).toEqual(["1:6", "1:7"]);
     expect(sixtineRefs("tob", "13:15")).toEqual(["13:14", "13:15"]);
     expect(sixtineRefs("tob", "10:13")).toEqual(["10:12"]);
@@ -297,6 +322,7 @@ describe("the committed rows", () => {
     "jdt",
     "1esd",
     "2macc",
+    "prov",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
