@@ -117,9 +117,27 @@ describe("locate", () => {
     expect(sixtineRefs("lam", "4:17")).toEqual(["4:17", "4:18"]);
     expect(sixtineRefs("lam", "4:18")).toEqual(["4:18", "4:19"]);
     expect(sixtineRefs("lam", "4:19")).toBeUndefined();
+    expect(sixtineRefs("tob", "1:6")).toEqual(["1:6", "1:7"]);
+    expect(sixtineRefs("tob", "13:15")).toEqual(["13:14", "13:15"]);
+    expect(sixtineRefs("tob", "10:13")).toEqual(["10:12"]);
+    expect(sixtineRefs("tob", "5:10")).toEqual(["5:11"]);
+    expect(sixtineRefs("tob", "6:17")).toEqual(["6:18", "7:1"]);
     expect(sixtineRefs("song", "5:1")).toEqual(["4:16", "5:1"]);
     expect(sixtineRefs("song", "5:2")).toBeUndefined();
     expect(sixtineRefs("song", "5:17")).toEqual(["6:1"]);
+    expect(
+      ["1:6", "1:17", "4:17", "5:3", "7:1", "7:5", "7:30", "8:1"].map((r) => sixtineRefs("eccl", r))
+    ).toEqual([
+      ["1:5", "1:6"],
+      ["1:16", "1:17"],
+      ["5:1"],
+      ["5:4"],
+      ["6:11", "6:12"],
+      ["7:4"],
+      ["7:29", "8:1"],
+      undefined,
+    ]);
+    expect(sixtineRefs("eccl", "8:17")).toEqual(["8:17", "9:1"]);
     expect(sixtineRefs("song", "6:3")).toEqual(["6:4"]);
     expect(sixtineRefs("song", "6:11")).toEqual(["6:11", "6:12"]);
     expect(sixtineRefs("song", "7:1")).toEqual(["6:13", "7:1"]);
@@ -127,6 +145,12 @@ describe("locate", () => {
     expect(sixtineRefs("bar", "3:34")).toEqual(["3:34", "3:35"]);
     expect(sixtineRefs("bar", "3:37")).toEqual(["3:38"]);
     expect(sixtineRefs("bar", "4:1")).toBeUndefined();
+    expect(["3:13", "17:17", "5:1"].map((r) => sixtineRefs("wis", r))).toEqual([
+      ["3:12", "3:13"],
+      ["17:17", "17:18"],
+      undefined,
+    ]);
+    expect(sixtineRefs("wis", "7:2")).toEqual(["7:1", "7:2"]);
     expect(sixtineRefs("epjer", "1:2")).toEqual(["1:1"]);
     expect(sixtineRefs("epjer", "1:5")).toEqual(["1:4", "1:5"]);
     expect(sixtineRefs("epjer", "1:17")).toEqual(["1:15", "1:16"]);
@@ -159,6 +183,9 @@ describe("the committed rows", () => {
     "song",
     "bar",
     "epjer",
+    "tob",
+    "eccl",
+    "wis",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
