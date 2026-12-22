@@ -455,6 +455,12 @@ CREATE TABLE witness_readings (
                                 -- (a siglum the source misprinted: no manuscript's reading, manuscript NULL)
 );
 CREATE INDEX witness_readings_ref ON witness_readings(ref);
+-- Swete's notes by their printed verse and by the verse they run on to: the
+-- study pages look both up for each chapter (web/study.ts).
+CREATE INDEX witness_readings_swete_source_ref ON witness_readings(book, source_ref)
+  WHERE source = 'swete';
+CREATE INDEX witness_readings_swete_last_ref ON witness_readings(last_ref)
+  WHERE source = 'swete';
 
 -- Which manuscripts a source collates where (#217), one row per leaf of its
 -- notes, so a verse with no note can say whether a manuscript was there to

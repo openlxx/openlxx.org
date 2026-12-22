@@ -184,6 +184,18 @@ describe("locate", () => {
     expect(sixtineRefs("ezek", "33:27")).toEqual(["33:25", "33:27"]);
     expect(sixtineRefs("ezek", "40:30")).toEqual(["40:29"]);
     expect(sixtineRefs("ezek", "40:31")).toBeUndefined();
+    expect(sixtineRefs("num", "1:23")).toBeUndefined();
+    expect(sixtineRefs("num", "1:24")).toEqual(["1:26"]);
+    expect(sixtineRefs("num", "1:36")).toEqual(["1:24"]);
+    expect(sixtineRefs("num", "2:31")).toEqual(["2:31"]);
+    expect(sixtineRefs("num", "22:32")).toEqual(["22:32", "22:33"]);
+    expect(sixtineRefs("num", "10:36")).toEqual(["10:34"]);
+    expect(sixtineRefs("num", "13:34")).toEqual(["13:33"]);
+    expect(sixtineRefs("num", "26:24")).toEqual(["26:15"]);
+    expect(sixtineRefs("num", "26:31")).toEqual(["26:47"]);
+    expect(sixtineRefs("num", "26:47")).toEqual(["26:43"]);
+    expect(sixtineRefs("num", "26:48")).toBeUndefined();
+    expect(sixtineRefs("num", "30:17")).toEqual(["30:16"]);
     expect(sixtineRefs("jer", "25:13")).toBeUndefined();
     expect(sixtineRefs("jer", "25:35")).toEqual(["49:35"]);
     expect(sixtineRefs("jer", "29:7")).toEqual(["47:7", "49:7"]);
@@ -501,6 +513,7 @@ describe("the committed rows", () => {
     "josh",
     "isa",
     "jer",
+    "num",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
