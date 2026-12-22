@@ -258,6 +258,29 @@ describe("locate", () => {
     expect(sixtineRefs("sir", "19:5")).toEqual(["19:5", "19:6"]);
     expect(sixtineRefs("sir", "41:3")).toEqual(["41:3", "41:4"]);
     expect(sixtineRefs("sir", "46:6")).toEqual(["46:5", "46:6"]);
+    expect(sixtineRefs("job", "16:4")).toBeUndefined();
+    expect(sixtineRefs("job", "16:5")).toEqual(["16:4"]);
+    expect(sixtineRefs("job", "16:6")).toEqual(["16:5"]);
+    expect(sixtineRefs("job", "16:23")).toEqual(["16:22"]);
+    expect(sixtineRefs("job", "39:27")).toEqual(["39:27", "39:28"]);
+    expect(sixtineRefs("job", "39:30")).toBeUndefined();
+    expect(sixtineRefs("job", "39:31")).toEqual(["40:1"]);
+    expect(sixtineRefs("job", "39:35")).toEqual(["40:5"]);
+    expect(sixtineRefs("job", "40:1")).toEqual(["40:6"]);
+    expect(sixtineRefs("job", "40:19")).toEqual(["40:24"]);
+    expect(sixtineRefs("job", "40:20")).toEqual(["41:1"]);
+    expect(sixtineRefs("job", "40:27")).toEqual(["41:8"]);
+    expect(sixtineRefs("job", "41:1")).toEqual(["41:9", "41:10", "41:11"]);
+    expect(sixtineRefs("job", "23:14")).toEqual(["23:15"]);
+    expect(sixtineRefs("job", "23:15")).toEqual(["23:14"]);
+    expect(sixtineRefs("job", "35:3")).toEqual(["35:4"]);
+    expect(sixtineRefs("job", "35:6")).toBeUndefined();
+    expect(sixtineRefs("job", "36:28")).toEqual(["36:28", "36:28a", "36:28b"]);
+    expect(sixtineRefs("job", "19:2")).toEqual(["19:2", "19:3"]);
+    expect(sixtineRefs("job", "41:2")).toEqual(["41:11"]);
+    expect(sixtineRefs("job", "41:25")).toEqual(["41:34"]);
+    expect(sixtineRefs("job", "2:9")).toBeUndefined();
+    expect(sixtineRefs("job", "42:17")).toBeUndefined();
     expect(sixtineRefs("sir", "30:16")).toBeUndefined();
     expect(sixtineRefs("sir", "31:21")).toEqual(["31:25"]);
     expect(sixtineRefs("sir", "31:26")).toEqual(["31:31"]);
@@ -376,6 +399,7 @@ describe("the committed rows", () => {
     "2esd",
     "sir-prol",
     "sir",
+    "job",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
