@@ -12,7 +12,7 @@ layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
 Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
-Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles and 1 Maccabees (#220). The owner ruled on
+Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles, 1 Maccabees and 1 Chronicles (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -25,7 +25,7 @@ Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
 Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
 and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III), then 2 Esdras
 (vol. III's Ezra and Nehemiah) and Sirach with its prologue (vol. V), then Job (vol. III),
-2 Chronicles (vol. II) and 1 Maccabees (vol. V).
+2 Chronicles (vol. II), 1 Maccabees (vol. V) and 1 Chronicles (vol. II).
 
 ## Files
 
@@ -38,7 +38,7 @@ and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. I
 
 | Copy | archive.org identifier | What |
 |---|---|---|
-| A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). 2 Chronicles is leaves 863–945 (text and notes 865–943, appendix 945; its preface is 1 Chronicles'), and the vol. II *Addenda et emendanda* are leaves 946–950. |
+| A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). 1 Chronicles is leaves 775–861 (preface to both books of Chronicles 775, text and notes 777–860, appendix and the corrigenda to 4 Kingdoms 861). 2 Chronicles is leaves 863–945 (text and notes 865–943, appendix 945; its preface is 1 Chronicles'), and the vol. II *Addenda et emendanda* are leaves 946–950. |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
 | A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. 2 Esdras is leaves 15–82, printed as two books (Ezra: preface 17, text and notes 19–43; Nehemiah: preface 47, text and notes 49–82), with an appendix to Ezra 2 on leaf 117; Job is leaves 119–194 (preface 119–121, text and notes 125–189, appendix 190–194); Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
@@ -682,7 +682,7 @@ against the page found 2 in 610 (Judges 1:27 αυταις, 1 Kingdoms 1:6
 εξουδενουσα). All fixed.
 
 Still to do, with their books: Joshua 1 (125, 126, 127), 3:15–17 (61) and
-24:6–33 (108); 1 Chronicles 1:5–50 (125, 127). The Meermann codex's
+24:6–33 (108). 1 Chronicles 1:5–50 (125, 127) is done with its book. The Meermann codex's
 readings (4 Kingdoms 21:1–16, about 57 notes; 2 Chronicles 33:11–22, 17
 notes) and Ephrem's (2 Kingdoms 24, 60 notes; 3 Kingdoms 17:1) wait for
 the owner.
@@ -1837,6 +1837,116 @@ otherwise than ours stay unmatched.
   no slip), all 12 margin lines. Not checked: the corrector and "sic"
   lines one by one on copy A, and whether every `# left out:` header
   names every version on its page.
+
+## 1 Chronicles
+
+Done 2026-12-22 (methods `hp-1chr-1`, `hp-1chr-2`): copy A leaves 777–861
+of vol. II, the whole book (1:1–29:30) and its one-page appendix, with
+the Addenda (leaf 950: 125 and 127 at 1:5–1:50, 31 lines). Copy B is
+`vol2-09-1Chronicles.pdf` (89 pages); its page is leaf − 772 throughout,
+and neither copy lacks or repeats a page. The book ends at 29:30 with no
+subscription. The Emendanda have nothing for it. Leaf 861 ends with two
+corrigenda to 4 Kingdoms: the one that touches a note (21:12, Cyril's
+ἰδὼ to be read ἰδοῦ) is applied in `notes/4kgdms/v2-0748.tsv` with a
+mark; the other corrects Hebrew in that book's appendix.
+
+**The preface** (leaf 775, to both books of Chronicles) gives II, III,
+XI, 19, 44, 52, 55, 56, 60, 64, 68, 71, 74, 93, 106, 107, 108, 119, 120,
+121, 134, 144, 158, 236 and 243. In this book 60 lacks 12:31–21:16, 71
+lacks 25:9 to the end of the chapter, 26:1–11 and 26:20–25, 93 lacks
+1:45–2:29 and 121 has 25:7–24 erased. III is cited only from chapter 6
+on (80 lines), 107 in 55 lines and 68 never. Four numbers are not in the
+list: 234 at 2:18, 109 at 15:16, 136 at 24:4 and 131 at 24:25, each kept
+`ambiguous:` as printed. Inside a gap stand 60 at 12:31 (its first
+verse) and 121 at 25:7 and 25:24, kept `ambiguous:` too. The Fathers:
+Theodoret (189 lines), Origen (19), Athanasius (7), Justin (6), Basil
+(4) and Clement of Alexandria (1). The Catena Nicephori is a witness
+once (21:1, cited with Theodoret's question on 2 Kingdoms); "Cf. eund.
+in Cat. Nic." after a citation of Theodoret (15:15, 15:27) is only a
+remark in the marks.
+
+| | |
+|---|---|
+| Leaves | 86 (84 of notes, the appendix and the Addenda block) |
+| Note lines | 15,474 |
+| Rows | 37,002; 28,856 `ok` |
+| Witnesses | 30 manuscripts (II, III, XI, 21 minuscules of the list, 125 and 127 from the Addenda, and the doubtful 109, 131, 136 and 234), six Fathers and the catena |
+| Lemmas not our text | 2,809 lemmas (1,146 unmatched, 1,608 by spelling, 34 found in a neighboring verse, 21 ambiguous): above all the Sixtine's names, where ours are Vaticanus's |
+| Doubtful print | 682 lines with an `ambiguous:` mark |
+
+**Numbering.** The notes carry Holmes–Parsons' printed chapter and verse.
+All 29 chapters begin where ours do, and the margin numbers were compared
+with our text through every chapter. `sixtineRefs` maps two verses that
+begin a few words earlier than ours: 4:37 (Καὶ Ζουζὰ υἱὸς Σαφαΐ, the end
+of our 4:36) and 6:46 (Υἱοῦ Ἀμεσσία, the end of our 6:45). Seven more
+divide otherwise and are not mapped, since a mapping gained no lemma and
+made others ambiguous: 5:5 and 5:6 (each begins at Υἱὸς αὐτοῦ, which
+closes our verse before), 16:8 (begins at ᾠδή, the end of our 16:7),
+18:11 (begins at Καὶ πάντα τὰ σκεύη, the end of our 18:10), 21:9 (runs
+on through λέγων), 27:4 (through ἄρχοντες δυνάμεως) and 28:12 (through
+καὶ τῶν καταλυμάτων). The print has verses our text lacks, whose lemmas
+stay unmatched: 1:11–16, 1:18–23, 1:48, 6:73 and 16:24. In 24:14–18 the
+Sixtine has a name more (Βελγά), so its names stand one place off from
+ours. Our 29:30 runs on into what the print counts as 2 Chronicles 1:1.
+
+**The names.** Half the book is lists of names, and the Sixtine's forms
+are often far from ours (Ἀπφαίν against Ἐφράιμ, Σικελάγ against Ὠκλά).
+Each manuscript's form is written letter by letter as printed. Two
+things in the print cannot always be settled and are marked: the italic
+κ, shaped like an x and standing where only α makes a word too (115
+lines, `ambiguous: the letter after … is the x-shaped κ or an α`;
+from leaf 837 on few are marked, so some may be missed there), and the
+"]"-shaped stroke read as τ (marked `ambiguous:` only in a name).
+
+**Margins and the appendix.** 82 margin readings are kept as `marg.`
+lines (93 has 45, 108 has 25), none of them credited to anyone. The
+appendix (leaf 861) credits six readings of 108's margin to the Three
+(5:26, 9:1, 11:5, 15:27, 21:10, 29:25): they are left out, and no
+`marg.` line carries them. Its 11 kept lines, all `Appendix; …
+ambiguous: … for the owner`, are 108's unsigned scholia (9:2, 12:21,
+21:1, 23:29, 28:17), 108's text at 23:29 and 29:25, 106's margin at
+28:17, 120's doublets at 25:2 and 29:12, and Theodoret at 29:23.
+
+**Conventions used:** as in 2 Chronicles. The Codices Sergii (cited on
+most pages of the genealogies), the Vulgate, the Armenian and the Latin
+Fathers (Jerome, Augustine, Ambrose, Hilary, Origen's Latin) are left
+out, the editions with them. A whole verse lacking is a `Tot. com.` line
+(142 in the book); a span over several verses is split at each verse.
+"Theod. l. cit." is taken as Theodoret, `ambiguous:`. A manuscript
+printed twice in one note with two readings has both lines, marked. The
+Addenda's omission by 127 from 1:47 to 1:50 is split by verse.
+
+**Faults of the matching, not of the notes:** the print's 1:17 καὶ
+Ἀρφαξὰδ lands on our 1:24 (ours lacks 1:17–23); 2:30 Καὶ υἱοὶ, 13:2 τοῦ
+Θεοῦ ἡμῶν, 15:9 αὐτοῦ, 16:29 Κυρίῳ 2°, 19:2 πρὸς Ἀνὰν, 19:3 υἱῶν Ἀμμὼν,
+24:31 καὶ οἱ ἄρχοντες, 27:26 Καὶ ἐπὶ τῶν and 28:20 καὶ ἰδοὺ land in a
+neighboring verse, ours lacking the words in their own; 8:21 Ἀδαΐα,
+8:27 Ἰαρασία and 9:19 υἱὸς Κορέ are matched to another name of the
+verse.
+
+### Measurements
+
+- **Time.** 10 to 23 minutes an agent for the twenty transcribers (4
+  leaves each; the last had the appendix too), so about 4 minutes a
+  leaf.
+- **Accuracy.** Leaves 786, 806 and 831 were transcribed again from the
+  image and compared line by line, and the Addenda block was read against
+  the page: **one misread reading and one accent in 629 lines** (2:55
+  Κειναιθιοι of 55; the lemma Φασὲκ at 7:33), and two Addenda lemmas
+  that named fewer words than 127 leaves out. Book-wide: two more misread
+  readings (2:43 Θαφφους of 55, the ligature ȣ; the appendix's 29:12),
+  136 at 24:4 given its own line, a Latin letter in a Greek reading
+  (leaf 779), and the wording of some 220 marks brought to one form.
+  Eight leaves lacked the empty last column on most lines, and two verse
+  mappings were kept of eight proposed. Checked: all 83 page joins and
+  every witness against the list and limits by script, all 34 "verse"
+  and 21 ambiguous lemmas against our text, 25 unmatched lemmas on the
+  image (none wrong), the appendix page against the margins. Not
+  checked: most of the 174 hits of the ligature check (about 10 looked
+  at, no slip; nearly all are genitives of names), 109 at 15:16 and 131
+  at 24:25 a second time, most doubtful letters in copy A (its film is
+  too dark for the italic on many leaves), and whether every
+  `# left out:` header names every version on its page.
 
 ## A check for misread ligatures
 
