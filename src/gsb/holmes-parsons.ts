@@ -707,6 +707,17 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     if (c === 40) return v <= 19 ? [`40:${v + 5}`] : [`41:${v - 19}`];
     return c === 41 ? [`41:${v + 9}`] : undefined;
   }
+  if (book === "1macc") {
+    // 1 Maccabees: its 9:13 begins at Καὶ ἐσάλπισαν οἱ παρὰ Ἰούδα (our 9:12's
+    // end), its 9:67 at Καὶ ἐξήρξατο τύπτειν (our 9:66's end) and its 14:27
+    // at Καὶ κατέγραψαν ἐν δέλτοις χαλκαῖς (inside our 14:26).
+    const macc: Readonly<Record<string, readonly string[]>> = {
+      "9:13": ["9:12", "9:13"],
+      "9:67": ["9:66", "9:67"],
+      "14:27": ["14:26", "14:27"],
+    };
+    return macc[ref];
+  }
   if (book === "2chr") {
     // 2 Chronicles: its 4:22 runs on through Καὶ συνετελέσθη πᾶσα ἡ ἐργασία
     // (our 5:1's start) and its 11:22 through διενοεῖτο αὐτόν (our 11:23's
