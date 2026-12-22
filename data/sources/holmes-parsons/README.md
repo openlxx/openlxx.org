@@ -698,8 +698,7 @@ done too, and so is the block for Exodus (leaves 833–834: 125 and 126 in
 chapter 1; 44 and 46 through the book; 37, 47, 133 and Psalters of the Song).
 Still to do, with their books: Genesis (46, 53, 54, 118, 44, 52) and
 Deuteronomy (125, 126, 127, 44, 46). Copy B's
-Addenda page 9 (Genesis 13–16) was not found among the copy A leaves
-looked at; to be settled with Genesis.
+Addenda page 9 is copy A's leaf 837, the end of Deuteronomy's block.
 
 ## Song of Songs
 
