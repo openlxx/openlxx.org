@@ -2,7 +2,7 @@
 # done 2026-12-21 hp-1chr-2
 # the page opens with "μαὶν 44. Σαμμαὶν 106.", the end of the 2:28 Σαμαΐ 2° note filed on leaf 0783; the last note (2:41 καὶ Ἐλισαμὰ &c. ad fin. com.) ends on this page
 # text: H-P's 2:41 ends "καὶ Ἐλισαμὰ ἐγέννησε τὸν Ἰσμαήλ." (top of page 13, in parentheses), which our 2:41 lacks
-# left out: 2:31 the Codex unus Sergii (Ὠσά at Σωσὰν 2°; Οὐααλί at Δαδαί); 2:32 the Codex unus Sergii (καὶ υἱοὶ Ἀλλιά, καὶ υἱοὶ Οὐαὰλ ἀδελφοῦ Σεμή, Ἰεθέρ) and the 12 Codices Sergii (καὶ υἱοὶ Ἀλαϊά, Ἀχισαμά, καὶ Ἰεθέρ); 2:34 Ald. (Ιεραα, with its sic infra list); Armenian
+# left out: 2:31 the Codex unus Sergii (Ὠσά at Σωσὰν 2°; Οὐααλί at Δαδαί); 2:32 the Codex unus Sergii (καὶ υἱοὶ Ἀλλιά, καὶ υἱοὶ Οὐαὰλ ἀδελφοῦ Σεμή, Ἰεθέρ) and the 12 Codices Sergii (καὶ υἱοὶ Ἀλαϊά, Ἀχισαμά, καὶ Ἰεθέρ); Armenian
 ref	lemma	op	reading	witnesses	marks
 2:28	Ναδὰβ		Αβαβ	44	
 2:28	Ναδὰβ		Ναβαβ	74, 106, 134, 144, 236, 243	
@@ -65,9 +65,9 @@ ref	lemma	op	reading	witnesses	marks
 2:31	Ἀπφαὶν		Ωφθειμ	93	
 2:31	Ἀπφαὶν		Ωφειμ	108, 121	
 2:31	Ἰσεμιήλ 1°		Ιεσει	XI, 56, 64, 158	(sic infra)
-2:31	Ἰσεμιήλ 1°		Ιεσσουει	19	(93, 108. Compl. sic postea.)
+2:31	Ἰσεμιήλ 1°		Ιεσσουει	19, 93, 108	printed (93, 108. Compl. sic postea.)
 2:31	Ἰσεμιήλ 1°		Ιεσι	44, 52, 71, 120, 134, 144, 236, 243	(sic infra)
-2:31	Ἰσεμιήλ 1°		Ιεσσι	106	(sic infra 55, 74. Ald.)
+2:31	Ἰσεμιήλ 1°		Ιεσσι	55, 74, 106	printed (sic infra 55, 74. Ald.)
 2:31	Ἰσεμιήλ 1°		Ιεση	60	
 2:31	Ἰσεμιήλ 1°		Ιεσσει	119	(sic infra)
 2:31	Ἰσεμιήλ 1°		Ιεσσουι	121	(sic infra)
@@ -141,6 +141,7 @@ ref	lemma	op	reading	witnesses	marks
 2:34	παῖς		δουλος	19, 93, 108, 121	
 2:34	παῖς		παις ἦν	74, 134, 144	printed with accents
 2:34	Ἰωχήλ		Ιερεε	19, 93, 108, 121	(sic infra)
+2:34	Ἰωχήλ		Ιεραα	44, 74, 106, 120, 134, 144, 236, 243	printed (sic infra 44, 74, 106, 120, 134, 144, 236, 243.) Ald.
 2:35	Σωσὰν		Σισα	19, 108	
 2:35	Σωσὰν		Ησαν	93	
 2:35	τὴν θυγατέρα αὐτοῦ	om	αυτου	93	

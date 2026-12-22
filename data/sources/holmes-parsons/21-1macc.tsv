@@ -873,6 +873,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1macc	2:15	243	9	1	ἦλθον — θυσιάσωσι	2:15	2-16	ἦλθον οἱ παρὰ τοῦ βασιλέως οἱ καταναγκάζοντες τὴν ἀποστασίαν εἰς Μωδεεὶν τὴν πόλιν ἵνα θυσιάσωσιν	93	omission	om	ἦλθον — θυσιάσωσι	cum intermed.; printed ἦλθον—Ἰσραὴλ in com. seq.; ambiguous: split here by verse	ok
 1macc	2:15	243	9	2	εἰς Μωδεῒν	2:15	11-12	εἰς Μωδεεὶν	23	substitution		εις Μωδιμ		ok
 1macc	2:15	243	9	2	εἰς Μωδεῒν	2:15	11-12	εἰς Μωδεεὶν	56	substitution		εις Μωδεειμ	printed εις Μωδεειμ 56, (62. sic infra) 64	ok
+1macc	2:15	243	9	2	εἰς Μωδεῒν	2:15	11-12	εἰς Μωδεεὶν	62	substitution		εις Μωδεειμ	printed εις Μωδεειμ 56, (62. sic infra) 64	ok
 1macc	2:15	243	9	2	εἰς Μωδεῒν	2:15	11-12	εἰς Μωδεεὶν	64	substitution		εις Μωδεειμ	printed εις Μωδεειμ 56, (62. sic infra) 64	ok
 1macc	2:15	243	9	2	εἰς Μωδεῒν	2:15	11-12	εἰς Μωδεεὶν	71	substitution		εις Μωδιν		ok
 1macc	2:15	243	9	3	ἵνα θυσιάσωσι	2:15	15-16	ἵνα θυσιάσωσιν	64	substitution		ινα θυσωσι		ok
@@ -6693,7 +6694,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1macc	10:36	274	8	2	εἰς τριάκοντα &c. ad fin. com.	10:36	10-11	εἰς τριάκοντα	52	omission	om	εἰς τριάκοντα &c. ad fin. com.		ok
 1macc	10:36	274	8	3	αὐτοῖς ξένια	10:36	16-17	αὐτοῖς ξένια	19	substitution		αυτοις ξενιον		ok
 1macc	10:37	274	9	1	Tot. com.	10:37	1-46	καὶ κατασταθήσεται ἐξ αὐτῶν ἐν τοῖς ὀχυρώμασιν τοῦ βασιλέως τοῖς μεγάλοις καὶ ἐκ τούτων κατασταθήσεται ἐπὶ χρειῶν τῆς βασιλείας τῶν οὐσῶν εἰς πίστιν καὶ οἱ ἐπ’ αὐτῶν καὶ οἱ ἄρχοντες ἐξ αὐτῶν ἔστωσαν καὶ πορευέσθωσαν τοῖς νόμοις αὐτῶν καθὰ καὶ προσέταξεν ὁ βασιλεὺς ἐν γῇ Ἰούδα	71	omission	om	Tot. com.	Desunt 37 et 38 commata integr. in Codice 71	ok
-1macc	10:37	274	9	2	Καὶ κατασταθήσεται	10:37	1-2	καὶ κατασταθήσεται	19	substitution		και κατασταθησονται	(64. sic infra.)	ok
+1macc	10:37	274	9	2	Καὶ κατασταθήσεται	10:37	1-2	καὶ κατασταθήσεται	19	substitution		και κατασταθησονται	printed (64. sic infra.)	ok
+1macc	10:37	274	9	2	Καὶ κατασταθήσεται	10:37	1-2	καὶ κατασταθήσεται	64	substitution		και κατασταθησονται	printed (64. sic infra.)	ok
 1macc	10:37	274	9	3	ἐξ αὐτῶν 1°	10:37	3-4	ἐξ αὐτῶν	19	omission	om	ἐξ αὐτῶν	N° not printed	ok
 1macc	10:37	274	9	4	τοῖς μεγάλοις	10:37	10-11	τοῖς μεγάλοις	93	substitution		της μεγαλης		ok
 1macc	10:37	274	9	5	κατασταθήσεται 2°	10:37	15	κατασταθήσεται	19	substitution		καθισονται		ok
@@ -8530,7 +8532,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1macc	12:40	285	3	10	καὶ ἀπάρας ἦλθεν	12:40	23-25	καὶ ἀπάρας ἦλθεν	23	substitution		και παρεισηλθεν		ok
 1macc	12:40	285	3	10	καὶ ἀπάρας ἦλθεν	12:40	23-25	καὶ ἀπάρας ἦλθεν	106	substitution		και απηλθεν		ok
 1macc	12:40	285	3	11	εἰς Βαιθσάν				44	substitution		εις Βηθσαν		unmatched
+1macc	12:40	285	3	11	εἰς Βαιθσάν				62	substitution		εις Βαιθσα	printed εις Βαιθσα (62, 106. sic infra) 93	unmatched
 1macc	12:40	285	3	11	εἰς Βαιθσάν				93	substitution		εις Βαιθσα	printed εις Βαιθσα (62, 106. sic infra) 93	unmatched
+1macc	12:40	285	3	11	εἰς Βαιθσάν				106	substitution		εις Βαιθσα	printed εις Βαιθσα (62, 106. sic infra) 93	unmatched
 1macc	12:40	285	3	11	εἰς Βαιθσάν				64	substitution		εις Βεθσαν		unmatched
 1macc	12:41	285	4	1	εἰς ἀπάντησιν αὐτῷ	12:41	4-6	εἰς ἀπάντησιν αὐτῷ	23	substitution		εις απαντησιν αυτου		ok
 1macc	12:41	285	4	1	εἰς ἀπάντησιν αὐτῷ	12:41	4-6	εἰς ἀπάντησιν αὐτῷ	134	substitution		εις απαντησιν αυτου		ok
@@ -9831,9 +9835,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1macc	14:42	292	5	2	καὶ ὅπως μέλοι				55	substitution		και οπως μελη		unmatched
 1macc	14:42	292	5	2	καὶ ὅπως μέλοι				93	substitution		και οπως μελη		unmatched
 1macc	14:42	292	5	2	καὶ ὅπως μέλοι				134	substitution		και οπως μελη		unmatched
-1macc	14:42	292	5	2	καὶ ὅπως μέλοι				23	substitution		και οπως μελλη		unmatched
-1macc	14:42	292	5	2	καὶ ὅπως μέλοι				62	substitution		και οπως μελλη		unmatched
-1macc	14:42	292	5	2	καὶ ὅπως μέλοι				71	substitution		και οπως μελει	printed (74, 106. sic infra.) after 23, 62: no line for 74, 106	unmatched
+1macc	14:42	292	5	2	καὶ ὅπως μέλοι				23	substitution		και οπως μελλη	printed 23, 62. (74, 106. sic infra.)	unmatched
+1macc	14:42	292	5	2	καὶ ὅπως μέλοι				62	substitution		και οπως μελλη	printed 23, 62. (74, 106. sic infra.)	unmatched
+1macc	14:42	292	5	2	καὶ ὅπως μέλοι				74	substitution		και οπως μελλη	printed 23, 62. (74, 106. sic infra.)	unmatched
+1macc	14:42	292	5	2	καὶ ὅπως μέλοι				106	substitution		και οπως μελλη	printed 23, 62. (74, 106. sic infra.)	unmatched
+1macc	14:42	292	5	2	καὶ ὅπως μέλοι				71	substitution		και οπως μελει		unmatched
 1macc	14:42	292	5	3	αὐτῷ περὶ τῶν ἁγίων	14:42	10-13	αὐτῷ περὶ τῶν ἁγίων	55	substitution		αυτων περι των αγιων		ok
 1macc	14:42	292	5	4	καθιστάναι αὐτοὺς				III	substitution		καθισταναι δι' αυτου		unmatched
 1macc	14:42	292	5	4	καθιστάναι αὐτοὺς				23	substitution		καθισταναι δι' αυτου		unmatched

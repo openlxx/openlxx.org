@@ -56,6 +56,14 @@ const msOf = (base: string, book: string): readonly string[] => {
   return g.sigla[base] ?? (g.mss.includes(base) && /^[0-9]+$/u.test(base) ? [base] : []);
 };
 
+/**
+ * Places (`book verse our words`) where the owner ruled that the group's
+ * reading in Brooke–McLean stands though the editions disagree. Judges 19:8
+ * (#423): both give 54, 75 and 82 ἀπελθεῖν for πορευθῆναι; Holmes–Parsons'
+ * note takes in the τοῦ before it, which would then be left out.
+ */
+const OWNER_RULED: ReadonlySet<string> = new Set(["judg 19:8 τοῦ πορευθῆναι"]);
+
 // ---- Revised stretches --------------------------------------------------------
 
 export interface Stretch {
@@ -738,10 +746,11 @@ export function decide(
               ? [null, "fewer than two manuscripts agree"]
               : [v.top[0], ""];
     const [chosen, because] = outcome({ groups, top, tie });
+    const ruled = OWNER_RULED.has(`${book} ${verse} ${mine.join(" ")}`);
     const differ = other !== null && outcome(other)[0] !== chosen;
-    const result = chosen !== null && !differ ? "adopted" : "not applied";
+    const result = chosen !== null && (!differ || ruled) ? "adopted" : "not applied";
     const why = differ
-      ? `the two editions disagree on ${disagree.join(" ")}`
+      ? `the two editions disagree on ${disagree.join(" ")}${ruled ? "; the owner ruled that it stands (#423)" : ""}`
       : chosen !== null && disagree.length > 0
         ? `the editions differ on ${disagree.join(" ")}, but not in the outcome`
         : because;

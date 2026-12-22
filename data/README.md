@@ -423,7 +423,9 @@ Kingdoms is Swete's throughout (no `text/` file).
   B's, has two or more manuscripts, and no other group (B's included) is as
   large. Where the outcome is different with Holmes–Parsons' reading of a
   manuscript in place of Brooke–McLean's, nothing is applied ("the two
-  editions disagree").
+  editions disagree"). The owner made one exception (#423): at Judges 19:8
+  ἀπελθεῖν stands for πορευθῆναι, since both editions give it and differ
+  only on the τοῦ before it.
 - **Not applied, and reported:** readings that change only spelling; a
   group divided evenly or mostly with B; a reading the editions disagree on;
   a manuscript's reading the edition qualifies (a parenthesis or `⟦ ⟧`
