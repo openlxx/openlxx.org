@@ -195,6 +195,20 @@ describe("locate", () => {
     expect(sixtineRefs("deut", "25:3")).toEqual(["25:2", "25:3"]);
     expect(sixtineRefs("deut", "32:1")).toEqual(["31:30", "32:1"]);
     expect(sixtineRefs("deut", "32:2")).toEqual(["32:2"]);
+    expect(sixtineRefs("gen", "2:24")).toEqual(["2:24"]);
+    expect(sixtineRefs("gen", "3:1")).toEqual(["2:25"]);
+    expect(sixtineRefs("gen", "3:25")).toEqual(["3:24"]);
+    expect(sixtineRefs("gen", "4:1")).toEqual(["4:1"]);
+    expect(sixtineRefs("gen", "6:1")).toEqual(["5:32"]);
+    expect(sixtineRefs("gen", "6:23")).toEqual(["6:22"]);
+    expect(sixtineRefs("gen", "22:3")).toEqual(["22:3", "22:4"]);
+    expect(sixtineRefs("gen", "31:48")).toEqual(["31:51", "31:52a", "31:48b"]);
+    expect(sixtineRefs("gen", "31:51")).toEqual([]);
+    expect(sixtineRefs("gen", "35:16")).toEqual(["35:21", "35:16"]);
+    expect(sixtineRefs("gen", "36:44")).toEqual(["37:1", "37:2"]);
+    expect(sixtineRefs("gen", "37:35")).toEqual(["37:36"]);
+    expect(sixtineRefs("gen", "37:36")).toEqual(["37:36"]);
+    expect(sixtineRefs("gen", "47:4")).toEqual(["47:4", "47:5", "47:6"]);
     expect(sixtineRefs("exod", "19:18")).toEqual(["19:18"]);
     expect(sixtineRefs("exod", "20:12")).toEqual(["20:12"]);
     expect(sixtineRefs("exod", "20:13")).toEqual(["20:14"]);
@@ -547,6 +561,7 @@ describe("the committed rows", () => {
     "num",
     "exod",
     "deut",
+    "gen",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {

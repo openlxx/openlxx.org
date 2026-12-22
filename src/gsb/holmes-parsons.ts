@@ -98,6 +98,20 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Syncell.", // George Syncellus's chronicle (Exodus 12:40)
   "Gregent.", // Gregentius of Taphar (Exodus 15:23)
   "Zonar.", // John Zonaras (Exodus 32:32)
+  "Georg. Nicomed.", // George of Nicomedia (Genesis 4:4)
+  "Aster.", // Asterius (Genesis 2:23)
+  "Polycarp.", // the text under Polycarp's name (Genesis 2:24, printed Polycarp. qui dicitur)
+  "Auct. de Virgin.", // On Virginity, among Basil's works (Genesis 2:24, printed Auctor de Virgin.)
+  "Nicet.", // Nicetas, in Possinus's catena (Genesis 3:6)
+  "Athenagor.", // Athenagoras, the Embassy (Genesis 6:3)
+  "Eulog.", // Eulogius of Alexandria, in Photius (Genesis 6:4)
+  "Cedren.", // George Cedrenus (Genesis 49:10)
+  "Philopon.", // John Philoponus (Genesis 2:2, printed Philop.)
+  "Andr. Cret.", // Andrew of Crete (Genesis 3:17)
+  "Canon. Ap.", // the Apostolic Canons (Genesis 9:4)
+  "Leo Aug.", // the emperor Leo, in Combefis's Auctarium (Genesis 11:7)
+  "Greg. Thessalon.", // Gregory of Thessalonica (Genesis 12:1)
+  "Mich. Syncell.", // Michael Syncellus (Genesis 48:15)
 ]);
 
 /**
@@ -203,7 +217,7 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
  */
 const EDGE = 8;
 /** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
-const ORDERED: ReadonlySet<string> = new Set(["esth", "josh", "num", "deut"]);
+const ORDERED: ReadonlySet<string> = new Set(["esth", "josh", "num", "deut", "gen"]);
 /**
  * 2 Esdras: Holmes–Parsons print Ezra and Nehemiah as two books, in vol. III's
  * leaves 15–44 and 45–82. The notes write our chapter (Nehemiah 1–13 is our
@@ -929,6 +943,47 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "gen") {
+    // Genesis (every note's numeral compared): whole verses differ in chapters
+    // 3 and 6 (one ahead of ours) and from 36:44 to 37:35 (one behind). Its
+    // 31:46-52 and 35:16, 21 stand in another order, our text lacks its 31:51,
+    // and the rest below begin or end elsewhere. Where the margin of the text
+    // and the notes disagree (30:39-42, 37:28-32), the notes are followed.
+    // Every other verse is held to itself: the search next door hid errors.
+    const [c, v] = ref.split(":").map(Number);
+    if ((c === 3 || c === 6) && v >= 2) return [`${c}:${v - 1}`];
+    if (c === 37 && v <= 35) return [`37:${v + 1}`];
+    const verses: Readonly<Record<string, readonly string[]>> = {
+      "3:1": ["2:25"],
+      "6:1": ["5:32"],
+      "8:3": ["8:3", "8:4"],
+      "8:4": ["8:5"],
+      "8:5": ["8:5"],
+      "22:3": ["22:3", "22:4"],
+      "23:5": ["23:5", "23:6"],
+      "23:15": ["23:14", "23:15"],
+      "24:18": ["24:18", "24:19"],
+      "24:26": ["24:25"],
+      "24:27": ["24:26", "24:27"],
+      "27:44": ["27:44", "27:45"],
+      "30:9": ["30:9", "30:10"],
+      "31:46": ["31:46", "31:48a"],
+      "31:48": ["31:51", "31:52a", "31:48b"],
+      "31:50": ["31:50a"],
+      "31:51": [],
+      "31:52": ["31:52b"],
+      "35:16": ["35:21", "35:16"],
+      "35:21": ["35:22"],
+      "36:44": ["37:1", "37:2"],
+      "44:5": ["44:4", "44:5"],
+      "47:4": ["47:4", "47:5", "47:6"],
+      "47:5": ["47:6"],
+      "47:6": ["47:6"],
+      "49:24": ["49:24", "49:25"],
+      "49:25": ["49:25"],
+    };
+    return verses[ref] ?? [ref];
   }
   if (book === "deut") {
     // Deuteronomy (every page's margins compared): the numbers differ only in
