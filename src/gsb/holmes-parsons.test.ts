@@ -159,6 +159,15 @@ describe("locate", () => {
     expect(sixtineRefs("1chr", "4:37")).toEqual(["4:36", "4:37"]);
     expect(sixtineRefs("1chr", "6:46")).toEqual(["6:45", "6:46"]);
     expect(sixtineRefs("1chr", "27:4")).toBeUndefined();
+    expect(sixtineRefs("lev", "8:11")).toEqual(["8:11", "8:10b"]);
+    expect(sixtineRefs("lev", "2:9")).toBeUndefined();
+    expect(sixtineRefs("lev", "1:11")).toBeUndefined();
+    expect(sixtineRefs("lev", "6:31")).toEqual(["7:1"]);
+    expect(sixtineRefs("lev", "6:40")).toEqual(["7:10"]);
+    expect(sixtineRefs("lev", "7:1")).toEqual(["7:11"]);
+    expect(sixtineRefs("lev", "7:28")).toEqual(["7:38"]);
+    expect(sixtineRefs("lev", "6:30")).toBeUndefined();
+    expect(sixtineRefs("lev", "8:1")).toBeUndefined();
     expect(sixtineRefs("1macc", "14:27")).toEqual(["14:26", "14:27"]);
     expect(sixtineRefs("1macc", "14:28")).toBeUndefined();
     expect(sixtineRefs("2chr", "4:22")).toEqual(["4:22", "5:1"]);
@@ -414,6 +423,7 @@ describe("the committed rows", () => {
     "2chr",
     "1macc",
     "1chr",
+    "lev",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
