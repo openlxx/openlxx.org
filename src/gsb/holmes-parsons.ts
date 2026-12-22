@@ -106,6 +106,12 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Athenagor.", // Athenagoras, the Embassy (Genesis 6:3)
   "Eulog.", // Eulogius of Alexandria, in Photius (Genesis 6:4)
   "Cedren.", // George Cedrenus (Genesis 49:10)
+  "Philopon.", // John Philoponus (Genesis 2:2, printed Philop.)
+  "Andr. Cret.", // Andrew of Crete (Genesis 3:17)
+  "Canon. Ap.", // the Apostolic Canons (Genesis 9:4)
+  "Leo Aug.", // the emperor Leo, in Combefis's Auctarium (Genesis 11:7)
+  "Greg. Thessalon.", // Gregory of Thessalonica (Genesis 12:1)
+  "Mich. Syncell.", // Michael Syncellus (Genesis 48:15)
 ]);
 
 /**

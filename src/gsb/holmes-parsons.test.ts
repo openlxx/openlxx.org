@@ -561,6 +561,7 @@ describe("the committed rows", () => {
     "num",
     "exod",
     "deut",
+    "gen",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
