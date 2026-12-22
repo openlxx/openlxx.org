@@ -88,6 +88,8 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Barnab.", // the Epistle of Barnabas (Wisdom 2:12, printed S. Barnab. Ep. Cath.)
   "Philo Carp.", // Philo of Carpasia, Greek commentary on the Song (its appendix)
   "Clem. Epitom.", // the Clementine Epitome (Proverbs 1:7, printed Clem. Epitom. §. 97.)
+  "Martyr. Clem.", // the Martyrdom of Clement (Isaiah 7:14, printed Martyr. Clem. §. 2)
+  "Clem. Homil.", // the Clementine Homilies (Isaiah 44:6, printed Clem. Homil. 16. §. 7)
 ]);
 
 /**
@@ -810,6 +812,25 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "isa") {
+    // Isaiah (margins of every page compared). It prints no 3:22-23 and no
+    // 40:7: its 3:21 runs from our 3:20 to 3:23 and its 40:8 holds our 40:7.
+    // Its 23:17 and 41:14 begin at our last verse's end. Its 45:23 is the
+    // start of ours, so its 45:24-26 are our 45:23-25. Its 1:12, 1:26, 3:9,
+    // 8:2, 9:15, 10:17, 10:23, 14:1, 14:20, 17:3, 24:16, 32:14, 44:9, 45:9,
+    // 46:1, 51:10 and 53:11 divide otherwise than ours too, but mapping them
+    // gains no lemma.
+    const isa: Readonly<Record<string, readonly string[]>> = {
+      "3:21": ["3:20", "3:21", "3:22", "3:23"],
+      "23:17": ["23:16", "23:17"],
+      "40:8": ["40:7", "40:8"],
+      "41:14": ["41:13", "41:14"],
+      "45:24": ["45:23"],
+      "45:25": ["45:24"],
+      "45:26": ["45:25"],
+    };
+    return isa[ref];
   }
   if (book === "ezek") {
     // Ezekiel (margins of every page compared): its 2:1 begins at Αὕτη ἡ
