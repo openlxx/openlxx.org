@@ -347,6 +347,33 @@ describe("locate", () => {
     expect(sixtineRefs("epjer", "1:17")).toEqual(["1:15", "1:16"]);
     expect(sixtineRefs("epjer", "1:46")).toEqual(["1:46", "1:47"]);
     expect(sixtineRefs("epjer", "1:73")).toEqual(["1:72"]);
+    expect(sixtineRefs("hos", "6:1")).toBeUndefined();
+    expect(sixtineRefs("hos", "6:2")).toEqual(["6:1"]);
+    expect(sixtineRefs("hos", "6:3")).toEqual(["6:2"]);
+    expect(sixtineRefs("hos", "6:12")).toEqual(["6:11"]);
+    expect(sixtineRefs("hos", "7:1")).toBeUndefined();
+    expect(sixtineRefs("hos", "13:15")).toBeUndefined();
+    expect(sixtineRefs("hos", "14:1")).toEqual(["13:16"]);
+    expect(sixtineRefs("hos", "14:2")).toEqual(["14:1"]);
+    expect(sixtineRefs("hos", "14:10")).toEqual(["14:9"]);
+    expect(sixtineRefs("amos", "6:9")).toBeUndefined();
+    expect(sixtineRefs("amos", "6:10")).toEqual(["6:9", "6:10"]);
+    expect(sixtineRefs("amos", "6:11")).toEqual(["6:10"]);
+    expect(sixtineRefs("amos", "6:15")).toEqual(["6:14"]);
+    expect(sixtineRefs("amos", "7:1")).toBeUndefined();
+    expect(sixtineRefs("jonah", "1:16")).toBeUndefined();
+    expect(sixtineRefs("jonah", "2:1")).toEqual(["1:17"]);
+    expect(sixtineRefs("jonah", "2:11")).toEqual(["2:10"]);
+    expect(sixtineRefs("jonah", "3:1")).toBeUndefined();
+    expect(sixtineRefs("hag", "1:14")).toBeUndefined();
+    expect(sixtineRefs("hag", "2:1")).toEqual(["1:15"]);
+    expect(sixtineRefs("hag", "2:2")).toEqual(["2:1"]);
+    expect(sixtineRefs("hag", "2:24")).toEqual(["2:23"]);
+    expect(sixtineRefs("zech", "3:2")).toBeUndefined();
+    expect(sixtineRefs("zech", "3:3")).toEqual(["3:2"]);
+    expect(sixtineRefs("zech", "3:11")).toEqual(["3:10"]);
+    expect(sixtineRefs("zech", "4:1")).toBeUndefined();
+    expect(sixtineRefs("mal", "4:4")).toBeUndefined();
     const three = new Map([
       ["20:3", ["καὶ", "εἶπεν", "Ἀχαάβ"]],
       ["21:3", ["καὶ", "εἶπεν", "Ναβουθαί"]],
@@ -424,6 +451,18 @@ describe("the committed rows", () => {
     "1macc",
     "1chr",
     "lev",
+    "hos",
+    "amos",
+    "mic",
+    "joel",
+    "obad",
+    "jonah",
+    "nah",
+    "hab",
+    "zeph",
+    "hag",
+    "zech",
+    "mal",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
