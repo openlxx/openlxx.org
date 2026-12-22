@@ -91,6 +91,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Martyr. Clem.", // the Martyrdom of Clement (Isaiah 7:14, printed Martyr. Clem. §. 2)
   "Clem. Homil.", // the Clementine Homilies (Isaiah 44:6, printed Clem. Homil. 16. §. 7)
   "Mar. Cass.", // the letter of Mary of Cassobola to Ignatius (Jeremiah 1:7, printed Mar. Cass.)
+  "Cosm.", // Cosmas, probably Indicopleustes (Numbers 15:37, printed Cosm. pag. 159)
 ]);
 
 /**
@@ -196,7 +197,7 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
  */
 const EDGE = 8;
 /** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
-const ORDERED: ReadonlySet<string> = new Set(["esth", "josh"]);
+const ORDERED: ReadonlySet<string> = new Set(["esth", "josh", "num"]);
 /**
  * 2 Esdras: Holmes–Parsons print Ezra and Nehemiah as two books, in vol. III's
  * leaves 15–44 and 45–82. The notes write our chapter (Nehemiah 1–13 is our
@@ -813,6 +814,59 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "num") {
+    // Numbers (every page's margins compared): the same order as ours, but its
+    // numbers run straight on where ours keep the common ones: Gad in chapter
+    // 1, the ark's verses in 10, the tribes in 26. Its 12 ends a verse before
+    // ours and its 29 a verse before ours. Its 3:28, 14:3, 15:14, 15:19,
+    // 21:8, 21:17, 22:32, 23:4 and 35:15 begin at our last verse's end or run
+    // on into our next. Its 15:10, 16:14 and 16:37 divide otherwise than ours
+    // too, but mapping them gains no lemma. The verses mapped to themselves
+    // have words of ours that stand only in the next or last verse.
+    const verses: Readonly<Record<string, readonly string[]>> = {
+      "1:36": ["1:24"],
+      "1:37": ["1:25"],
+      "2:31": ["2:31"],
+      "3:28": ["3:27", "3:28"],
+      "5:10": ["5:10"],
+      "6:18": ["6:18"],
+      "10:34": ["10:35"],
+      "10:35": ["10:36"],
+      "10:36": ["10:34"],
+      "13:1": ["12:16"],
+      "14:3": ["14:2", "14:3"],
+      "15:14": ["15:14", "15:15"],
+      "15:19": ["15:19", "15:20"],
+      "17:8": ["17:8"],
+      "21:8": ["21:7", "21:8"],
+      "21:17": ["21:17", "21:18"],
+      "21:19": ["21:19", "21:20"],
+      "21:20": ["21:21"],
+      "21:21": ["21:22"],
+      "21:22": ["21:22"],
+      "22:23": ["22:23"],
+      "22:32": ["22:32", "22:33"],
+      "23:4": ["23:3", "23:4"],
+      "26:51": ["26:51"],
+      "30:1": ["29:40"],
+      "31:11": ["31:11"],
+      "31:18": ["31:18"],
+      "31:33": ["31:33"],
+      "31:44": ["31:44"],
+      "33:20": ["33:20"],
+      "34:7": ["34:7"],
+      "35:15": ["35:14", "35:15"],
+      "36:1": ["36:1"],
+    };
+    if (verses[ref] !== undefined) return verses[ref];
+    const [c, v] = ref.split(":").map(Number);
+    if (c === 13 || c === 30) return [`${c}:${v - 1}`];
+    if (c === 1) return v > 23 && v < 36 ? [`1:${v + 2}`] : undefined;
+    if (c !== 26 || v < 15 || v > 47) return undefined;
+    if (v < 24) return [`26:${v + 4}`];
+    if (v < 28) return [`26:${v - 9}`];
+    return [`26:${v < 32 ? v + 16 : v - 4}`];
   }
   if (book === "jer") {
     // Jeremiah: it prints the chapters in our order (the Greek one) but from
