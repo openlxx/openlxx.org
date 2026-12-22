@@ -92,6 +92,8 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Clem. Homil.", // the Clementine Homilies (Isaiah 44:6, printed Clem. Homil. 16. §. 7)
   "Mar. Cass.", // the letter of Mary of Cassobola to Ignatius (Jeremiah 1:7, printed Mar. Cass.)
   "Cosm.", // Cosmas, probably Indicopleustes (Numbers 15:37, printed Cosm. pag. 159)
+  "Theophil.", // Theophilus of Antioch, To Autolycus (Exodus 20)
+  "Adamant.", // the dialogue of Adamantius (Exodus 21)
 ]);
 
 /**
@@ -326,6 +328,113 @@ const EPISTLE: Readonly<Record<number, readonly number[]>> = {
   50: [50],
   54: [53, 54],
   56: [55, 56],
+};
+/** Exodus: runs of its verses that are ours by one shift: [chapter, first, last, our chapter, shift]. */
+const EXODUS_RUNS: readonly (readonly [number, number, number, number, number])[] = [
+  [20, 13, 14, 20, 1],
+  [25, 6, 24, 25, 1],
+  [25, 26, 32, 25, 1],
+  [25, 35, 39, 25, 1],
+  [28, 27, 39, 28, 4],
+  [35, 8, 11, 35, 1],
+  [36, 9, 22, 39, -7],
+  [36, 27, 37, 39, -8],
+  [37, 7, 10, 38, 2],
+  [37, 14, 17, 38, 2],
+  [37, 19, 21, 38, 2],
+  [38, 5, 9, 37, 1],
+  [40, 10, 25, 40, 2],
+  [40, 27, 32, 40, 6],
+];
+/** Exodus: its other verses that are not ours by number. */
+const EXODUS: Readonly<Record<string, readonly string[]>> = {
+  "20:15": ["20:13"],
+  "21:16": ["21:17"],
+  "21:17": ["21:16"],
+  "25:25": ["25:26", "25:27"],
+  "25:33": ["25:34a"],
+  "25:34": ["25:35", "25:34b"],
+  "27:20": ["27:20", "27:21"],
+  "28:23": ["28:29"],
+  "28:26": ["28:30"],
+  "30:2": ["30:1", "30:2"],
+  "32:9": ["32:8"],
+  "35:12": ["35:17"],
+  "35:13": ["35:17"],
+  "35:14": ["35:17"],
+  "35:15": ["35:13"],
+  "35:16": ["35:14"],
+  "35:17": ["35:16"],
+  "35:18": ["35:19"],
+  "35:19": ["35:19", "35:15"],
+  "36:8": ["36:7", "39:1a"],
+  "36:23": ["39:16"],
+  "36:24": ["39:16"],
+  "36:25": ["39:17", "39:18"],
+  "36:26": ["39:18"],
+  "36:38": ["39:30"],
+  "36:39": ["39:30"],
+  "36:40": ["39:31"],
+  "37:1": ["36:8"],
+  "37:2": ["36:9"],
+  "37:3": ["36:35"],
+  "37:4": ["36:36a"],
+  "37:5": ["36:37"],
+  "37:6": ["36:38"],
+  "37:11": ["38:13"],
+  "37:12": ["38:13", "38:14"],
+  "37:13": ["38:15"],
+  "37:18": ["38:20a"],
+  "38:1": ["37:1"],
+  "38:2": ["37:2"],
+  "38:3": ["37:3"],
+  "38:4": ["37:4-5"],
+  "38:10": ["37:13"],
+  "38:11": ["37:14-15"],
+  "38:12": ["37:16"],
+  "38:13": ["37:17"],
+  "38:14": ["37:17", "37:18"],
+  "38:15": ["37:18"],
+  "38:16": ["37:19-22"],
+  "38:17": ["37:23-24"],
+  "38:18": ["36:34,36b"],
+  "38:19": ["36:34,36b"],
+  "38:20": ["36:34,36b"],
+  "38:21": ["38:20b"],
+  "38:22": ["38:1-2"],
+  "38:23": ["38:3"],
+  "38:24": ["38:4", "38:5-6", "38:7"],
+  "38:25": ["37:29"],
+  "38:26": ["38:8"],
+  "38:27": ["40:30-31", "40:32"],
+  "39:1": ["38:24"],
+  "39:2": ["38:25", "38:26"],
+  "39:3": ["38:26"],
+  "39:4": ["38:27"],
+  "39:5": ["38:27"],
+  "39:6": ["38:28"],
+  "39:7": ["38:29"],
+  "39:8": ["38:30"],
+  "39:9": ["38:30", "38:31"],
+  "39:10": ["38:31"],
+  "39:11": ["39:32"],
+  "39:12": ["39:32"],
+  "39:13": ["39:1b"],
+  "39:14": ["39:33"],
+  "39:15": ["39:35", "39:38"],
+  "39:16": ["39:38", "39:37"],
+  "39:17": ["39:37"],
+  "39:18": ["39:36"],
+  "39:19": ["39:41"],
+  "39:20": ["39:40a"],
+  "39:21": ["39:40a", "39:34", "39:40b"],
+  "39:22": ["39:42"],
+  "39:23": ["39:43"],
+  "40:6": ["40:6", "40:8"],
+  "40:7": ["40:9"],
+  "40:8": ["40:10"],
+  "40:9": ["40:10"],
+  "40:26": ["40:29"],
 };
 /**
  * Tobit 6:11–7:18: its 6:11 is the middle of our 6:12, its 6:12 the end of
@@ -814,6 +923,16 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "exod") {
+    // Exodus (every page's margins compared): the same order as ours, but its
+    // numbers run straight on where ours keep the common ones, in chapters 20,
+    // 21, 25, 28 and 35-40. Every other verse is held to itself: a neighbor
+    // had the lemma's word three times in the trial (19:18, 30:8, 31:18), and
+    // was wrong each time.
+    const [c, v] = ref.split(":").map(Number);
+    const run = EXODUS_RUNS.find(([rc, first, last]) => c === rc && v >= first && v <= last);
+    return run ? [`${run[3]}:${v + run[4]}`] : (EXODUS[ref] ?? [ref]);
   }
   if (book === "num") {
     // Numbers (every page's margins compared): the same order as ours, but its
