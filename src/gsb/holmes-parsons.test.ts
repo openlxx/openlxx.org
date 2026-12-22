@@ -242,6 +242,29 @@ describe("locate", () => {
     expect(sixtineRefs("prov", "31:28")).toEqual(["31:27", "31:28"]);
     expect(sixtineRefs("prov", "29:27")).toBeUndefined();
     expect(sixtineRefs("prov", "30:1")).toBeUndefined();
+    expect(sixtineRefs("sir", "1:18")).toEqual(["1:18", "1:19"]);
+    expect(sixtineRefs("sir", "1:27")).toEqual(["1:28"]);
+    expect(sixtineRefs("sir", "1:29")).toBeUndefined();
+    expect(sixtineRefs("sir", "19:31")).toEqual(["20:1"]);
+    expect(sixtineRefs("sir", "20:1")).toEqual(["20:2"]);
+    expect(sixtineRefs("sir", "31:13")).toEqual(["31:14", "31:15"]);
+    expect(sixtineRefs("sir", "32:17")).toEqual(["32:21", "32:22"]);
+    expect(sixtineRefs("sir", "32:1")).toEqual(["32:1", "32:2"]);
+    expect(sixtineRefs("sir", "32:11")).toEqual(["32:13"]);
+    expect(sixtineRefs("sir", "32:14")).toEqual(["32:17"]);
+    expect(sixtineRefs("sir", "33:10")).toEqual(["33:12"]);
+    expect(sixtineRefs("sir", "33:11")).toEqual(["33:13a"]);
+    expect(sixtineRefs("sir", "33:13")).toBeUndefined();
+    expect(sixtineRefs("sir", "19:5")).toEqual(["19:5", "19:6"]);
+    expect(sixtineRefs("sir", "41:3")).toEqual(["41:3", "41:4"]);
+    expect(sixtineRefs("sir", "46:6")).toEqual(["46:5", "46:6"]);
+    expect(sixtineRefs("sir", "30:16")).toBeUndefined();
+    expect(sixtineRefs("sir", "31:21")).toEqual(["31:25"]);
+    expect(sixtineRefs("sir", "31:26")).toEqual(["31:31"]);
+    expect(sixtineRefs("sir", "32:12")).toEqual(["32:14", "32:15"]);
+    expect(sixtineRefs("sir", "32:20")).toEqual(["32:26"]);
+    expect(sixtineRefs("sir", "36:16")).toBeUndefined();
+    expect(sixtineRefs("sir", "44:24")).toEqual(["44:23"]);
     expect(sixtineRefs("tob", "1:6")).toEqual(["1:6", "1:7"]);
     expect(sixtineRefs("tob", "13:15")).toEqual(["13:14", "13:15"]);
     expect(sixtineRefs("tob", "10:13")).toEqual(["10:12"]);
@@ -351,6 +374,8 @@ describe("the committed rows", () => {
     "2macc",
     "prov",
     "2esd",
+    "sir-prol",
+    "sir",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {

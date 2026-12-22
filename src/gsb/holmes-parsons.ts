@@ -610,6 +610,60 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     };
     return proverbs[ref];
   }
+  if (book === "sir") {
+    // Sirach: HP prints Sixtine numbers in the Latin chapter order, with its
+    // own verse division in places. Its 1:18 runs on through our 1:19's start
+    // (καὶ εἶδε καὶ ἐξηρίθμησεν αὐτήν), its 1:21-27 are our 1:22-28, its
+    // 19:5 holds our 19:5-6, its 19:31 is our 20:1 and its 20:1 our 20:2;
+    // chapters 31-33 divide otherwise throughout, its 41:3 runs into our
+    // 41:4, its 44:24 is our 44:23's end and its 46:6 begins in our 46:5. Where it numbers a second run
+    // again (XXX 16-31 for our 30:25-40; XXXVI 12-26 after Κἀγὼ ἔσχατος for
+    // our 36:17-31) the notes carry our ref and an hp-ref: mark.
+    const shift = (c: number, from: number, to: number, by: number) =>
+      Array.from({ length: to - from + 1 }, (_, i) => [
+        `${c}:${from + i}`,
+        [`${c}:${from + i + by}`],
+      ]);
+    const sirach: Readonly<Record<string, readonly string[]>> = {
+      "1:18": ["1:18", "1:19"],
+      ...Object.fromEntries(shift(1, 21, 27, 1)),
+      "19:5": ["19:5", "19:6"],
+      "19:31": ["20:1"],
+      "20:1": ["20:2"],
+      "31:10": ["31:10", "31:11"],
+      "31:11": ["31:12"],
+      "31:12": ["31:13"],
+      "31:13": ["31:14", "31:15"],
+      "31:14": ["31:16"],
+      "31:15": ["31:17", "31:18"],
+      "31:16": ["31:19"],
+      "31:17": ["31:20"],
+      "31:18": ["31:21", "31:22"],
+      ...Object.fromEntries(shift(31, 19, 21, 4)),
+      "31:22": ["31:26", "31:27"],
+      ...Object.fromEntries(shift(31, 23, 26, 5)),
+      "32:1": ["32:1", "32:2"],
+      "32:2": ["32:3", "32:4"],
+      ...Object.fromEntries(shift(32, 3, 11, 2)),
+      "32:12": ["32:14", "32:15"],
+      ...Object.fromEntries(shift(32, 13, 14, 3)),
+      "32:15": ["32:18", "32:19"],
+      "32:16": ["32:20"],
+      "32:17": ["32:21", "32:22"],
+      "32:18": ["32:22", "32:23"],
+      "32:19": ["32:24", "32:25"],
+      "32:20": ["32:26"],
+      "33:1": ["33:1", "33:2"],
+      "33:6": ["33:6", "33:7"],
+      "33:7": ["33:8", "33:9"],
+      ...Object.fromEntries(shift(33, 8, 10, 2)),
+      "33:11": ["33:13a"],
+      "41:3": ["41:3", "41:4"],
+      "44:24": ["44:23"],
+      "46:6": ["46:5", "46:6"],
+    };
+    return sirach[ref];
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
