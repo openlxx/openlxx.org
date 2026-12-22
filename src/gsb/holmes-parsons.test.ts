@@ -155,6 +155,11 @@ describe("locate", () => {
     expect(sixtineRefs("3kgdms", "20:3")).toEqual(["21:3"]);
     expect(sixtineRefs("3kgdms", "3:1")?.[0]).toBe("2:35a");
     expect(sixtineRefs("1kgdms", "20:3")).toBeUndefined();
+    expect(sixtineRefs("2chr", "4:22")).toEqual(["4:22", "5:1"]);
+    expect(sixtineRefs("2chr", "11:22")).toEqual(["11:22", "11:23"]);
+    expect(sixtineRefs("2chr", "28:3")).toEqual(["28:2", "28:3"]);
+    expect(sixtineRefs("2chr", "33:19")).toEqual(["33:18", "33:19"]);
+    expect(sixtineRefs("2chr", "35:19")).toBeUndefined();
     expect(sixtineRefs("lam", "4:17")).toEqual(["4:17", "4:18"]);
     expect(sixtineRefs("lam", "4:18")).toEqual(["4:18", "4:19"]);
     expect(sixtineRefs("lam", "4:19")).toBeUndefined();
@@ -400,6 +405,7 @@ describe("the committed rows", () => {
     "sir-prol",
     "sir",
     "job",
+    "2chr",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
