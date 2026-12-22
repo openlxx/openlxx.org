@@ -12,7 +12,7 @@ layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
 Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
-Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job and 2 Chronicles (#220). The owner ruled on
+Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles and 1 Maccabees (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -24,8 +24,8 @@ Lamentations (vol. IV) is the first of the books after Kingdoms and Judges
 Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
 Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
 and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III), then 2 Esdras
-(vol. III's Ezra and Nehemiah) and Sirach with its prologue (vol. V), then Job (vol. III)
-and 2 Chronicles (vol. II).
+(vol. III's Ezra and Nehemiah) and Sirach with its prologue (vol. V), then Job (vol. III),
+2 Chronicles (vol. II) and 1 Maccabees (vol. V).
 
 ## Files
 
@@ -42,7 +42,7 @@ and 2 Chronicles (vol. II).
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
 | A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. 2 Esdras is leaves 15–82, printed as two books (Ezra: preface 17, text and notes 19–43; Nehemiah: preface 47, text and notes 49–82), with an appendix to Ezra 2 on leaf 117; Job is leaves 119–194 (preface 119–121, text and notes 125–189, appendix 190–194); Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
-| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. 1 Esdras is leaves 3–43 (preface 5, text and notes 7–43), Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), Sirach 167–231 (preface 169, prologue 171, text and notes 172–231), 2 Maccabees 299–340 (text and notes 301–340; the preface to 1–3 Maccabees stands before 1 Maccabees), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
+| A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. 1 Esdras is leaves 3–43 (preface 5, text and notes 7–43), Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), Sirach 167–231 (preface 169, prologue 171, text and notes 172–231), 1 Maccabees 235–297 (preface to 1–3 Maccabees 237, text and notes 239–297), 2 Maccabees 299–340 (text and notes 301–340; the preface to 1–3 Maccabees stands before 1 Maccabees), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
 | C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set (vol. III's identifier is `1823-oxford-septuagint-edited-by-holmes-and-parsons-volume-3`). Also a Google scan; its Esther pages show the same blots as copy B's, so it is no second witness to the print. |
 
 Every note is cited by **copy A's leaf** (the archive.org leafNum, 1-based;
@@ -652,7 +652,7 @@ note at 15:18 that cites only the Armenian, so it gives no line.
 
 Blocks still to do, with their books: Psalms 1–20 (the "Bonon." specimen),
 Isaiah 1, 2, 13, 14 (132, 234), Jeremiah
-11–12 (132), Ezekiel 1–3 and 44 (132); 1 Maccabees 1 (125, 234).
+11–12 (132), Ezekiel 1–3 and 44 (132).
 The "Cantic. trium puer." block (132) belongs to Theodotion's Daniel and is
 out (rule 6).
 
@@ -1762,6 +1762,81 @@ in the next verse (ours lack the καί), 32:16 τὸν Κύριον Θεὸν i
   wrong), the ligature check (48 hits, no slip), every margin line
   against the appendix. Not checked: the corrector lines on the page, and
   118, 258 and 138 a third time (copy A is smudged there).
+
+## 1 Maccabees
+
+Done 2026-12-21 (methods `hp-1macc-1`, `hp-1macc-2`): copy A leaves
+239–297 of vol. V, the whole book (1:1–16:24), with the Addenda (leaf
+362: 125 and 234 in chapter 1, 107 lines, their lemmas supplied from
+Holmes–Parsons' own text). Copy B is `Vol5-08-1Maccabees.pdf` (88 pages).
+It has four misplaced pages of Sirach (4–7) and shoots some pages two or
+three times, so its page is leaf − 226 for leaves 239–247, leaf − 218 for
+248–252 and leaf − 210 for 253–297. The first line of every page was
+compared in both copies: neither lacks a page. The book ends at 16:24
+with no subscription; there is no appendix, and the Emendanda have
+nothing for it.
+
+**The preface** (leaf 237, to 1–3 Maccabees) gives for this book III, 19,
+23, 44, 52, 55, 62, 64, 71, 74, 93 and 106 whole; 56 to 10:15 (it lacks
+10:16 to 2 Maccabees 5:10); 134 from 11:33; 243 without 9:63–15:4; 107
+is not collated (it agrees with 106). The notes keep every limit. One
+number is not in the list: 109 at 12:26 ("23, 109", so in both copies),
+kept `ambiguous:`. The only Father is Theodoret, in chapter 1.
+
+| | |
+|---|---|
+| Leaves | 60 (59 of notes and the Addenda block) |
+| Note lines | 6,674 |
+| Rows | 11,000; 8,695 `ok` |
+| Witnesses | 18 manuscripts (III, 14 minuscules of the list, 125 and 234 from the Addenda, and the doubtful 109) and Theodoret |
+| Lemmas not our text | 520 of 4,838 (517 unmatched, 3 ambiguous): the Sixtine's wording where ours differs, and lemmas cut short with "&c." |
+| Doubtful print | 147 lines with an `ambiguous:` mark |
+
+**Numbering.** The notes carry Holmes–Parsons' printed chapter and verse.
+Chapters begin and end where ours do, and the margin numbers were
+compared with our text through every chapter. Three verses of theirs
+begin a few words earlier than ours, and `sixtineRefs` maps them: 9:13
+(Καὶ ἐσάλπισαν οἱ παρὰ Ἰούδα, the end of our 9:12), 9:67 (Καὶ ἐξήρξατο
+τύπτειν, the end of our 9:66) and 14:27 (Καὶ κατέγραψαν ἐν δέλτοις
+χαλκαῖς, inside our 14:26).
+
+**Conventions used:** as in 2 Maccabees. The Old Latin ("Vet. Lat. ex MS.
+S. Germ."), the Vulgate and the Codices Sergii are left out as versions,
+the editions with them. 71 lacks many passages: a span over several
+verses is split at each verse, a whole verse inside it being a `Tot.
+com.` line (52 such lines in the book). "Initium hujus com. deest 19"
+(four times) is the line `Initium commatis`, `ambiguous:`, since the
+print does not say how much is lacking. A corrected reading whose first
+hand is printed with "olim" is two lines. A misprinted lemma stays as
+printed with "sic" (4:27, 10:44, 14:27, 14:28, 15:2, 16:14 and
+others). The 12 margin readings (56, 64, 106, 134) are credited to no
+one. At 13:30 the two copies differ in one letter of 52's reading (copy
+B εποιητε, copy A εποιησε): filed as copy A has it, with a mark.
+
+**Faults of the matching, not of the notes:** 1:2 τῆς γῆς, 1:61
+ἐθανάτωσαν, 5:61 Ἰσραὴλ, 14:10 τῆς γῆς and 14:40 οἱ Ἰουδαῖοι land in a
+neighboring verse (ours lack the word in its own verse); 6:20 ἐπ' αὐτοὺς
+1° is matched to our only one, which is their second; 12:45 τὰς λοιπὰς
+is matched by spelling to τὰ λοιπὰ and 13:17 μήποτε ἔχθραν to ποτε
+ἔχθραν; lemmas ending "&c. ad fin. com." whose first word is spelled
+otherwise than ours stay unmatched.
+
+### Measurements
+
+- **Time.** About 3 minutes a leaf for the eleven transcribers (5 leaves
+  each, 12–18 minutes an agent); the lead took 29 minutes for the survey,
+  4 leaves and the Addenda block.
+- **Accuracy.** Leaves 254, 270 and 289 were transcribed again from the
+  image and compared line by line, and the Addenda block was read against
+  the page: **no error in 456 lines**. Book-wide: one half of a split
+  span filed on two leaves (7:9), one corrector line that lacked its
+  second line (7:40), the reading at 13:30, and the forms of the
+  "Initium" lines and of eight split spans brought to one. Checked: all
+  58 page joins, every witness against the list and limits by script, 54
+  unmatched lemmas on the image (none wrong), the ligature check (7 hits,
+  no slip), all 12 margin lines. Not checked: the corrector and "sic"
+  lines one by one on copy A, and whether every `# left out:` header
+  names every version on its page.
 
 ## A check for misread ligatures
 
