@@ -193,7 +193,7 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
  */
 const EDGE = 8;
 /** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
-const ORDERED: ReadonlySet<string> = new Set(["esth"]);
+const ORDERED: ReadonlySet<string> = new Set(["esth", "josh"]);
 /**
  * 2 Esdras: Holmes–Parsons print Ezra and Nehemiah as two books, in vol. III's
  * leaves 15–44 and 45–82. The notes write our chapter (Nehemiah 1–13 is our
@@ -765,6 +765,51 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     const [c, v] = ref.split(":").map(Number);
     if (c === 6 && v > 30) return [`7:${v - 30}`];
     return c === 7 ? [`7:${v + 10}`] : undefined;
+  }
+  if (book === "josh") {
+    // Joshua (margins of every page compared). Its 5:5 runs on through τῇ
+    // Μαβδαρίτιδι (our 5:6), its 5:15 is in our 5:14 and its 5:16 is our 5:15.
+    // Its 6:6 runs on through ἐναντίον Κυρίου (our 6:7) and its 6:7 is our 6:8.
+    // Its 7:18, 19:20 and 24:6 begin at our last verse's end and its 18:18
+    // holds the end of our 18:17 and the start of our 18:19. Its 12:15 has no
+    // more numbers until 23. Its 15:60 begins at Θεκώ (our 15:59a) and its
+    // 15:62 inside our 15:61. From 21:36 it numbers on without our verses:
+    // its 21:43 is our 21:45. Its 8:30-35 stand after 9:2, as ours do.
+    // Its 2:21, 5:12, 6:14, 8:19, 11:3, 11:16, 13:7-8 (it prints 8 twice),
+    // 14:2, 15:11, 18:5 and 21:21 divide otherwise than ours too, but with the
+    // notes placed in text order (`ORDERED`) mapping them gains no lemma. Its
+    // 24:4 begins in our 24:3. Its 6:23, 7:12, 12:7, 13:31 and 21:28 have
+    // words of ours that stand only in the next or last verse, so they are
+    // held to their own verse.
+    const josh: Readonly<Record<string, readonly string[]>> = {
+      "5:5": ["5:5", "5:6"],
+      "5:15": ["5:14"],
+      "5:16": ["5:15"],
+      "6:6": ["6:6", "6:7"],
+      "6:7": ["6:8"],
+      "6:23": ["6:23"],
+      "7:12": ["7:12"],
+      "7:18": ["7:17", "7:18"],
+      "12:7": ["12:7"],
+      "12:15": ["12:15", "12:16", "12:17", "12:18", "12:19", "12:20", "12:21-22"],
+      "13:31": ["13:31"],
+      "15:60": ["15:59a", "15:60"],
+      "15:62": ["15:61", "15:62"],
+      "18:18": ["18:17", "18:18", "18:19"],
+      "19:20": ["19:19", "19:20"],
+      "21:28": ["21:28"],
+      "21:36": ["21:36", "21:37"],
+      "21:37": ["21:38", "21:39"],
+      "21:38": ["21:40"],
+      "21:39": ["21:41"],
+      "21:40": ["21:41", "21:42", "21:42a", "21:42b", "21:42c", "21:42d"],
+      "21:41": ["21:43"],
+      "21:42": ["21:44"],
+      "21:43": ["21:45"],
+      "24:4": ["24:3", "24:4"],
+      "24:6": ["24:5", "24:6"],
+    };
+    return josh[ref];
   }
   if (book === "ezek") {
     // Ezekiel (margins of every page compared): its 2:1 begins at Αὕτη ἡ
