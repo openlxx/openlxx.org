@@ -260,6 +260,8 @@ export function locate(
     return "fail" in m && m.fail === "ambiguous";
   });
   if (ambiguous || spelled.length > 1) return { fail: "ambiguous" };
+  // Mapped to itself: the words stand in a neighbor, but the note is not on them.
+  if (ours?.length === 1 && ours[0] === ref) return { fail: "unmatched" };
   const [i, j] = [refs.indexOf(owns[0]), refs.indexOf(owns.at(-1) ?? "")];
   const near = [refs[i - 1], refs[j + 1]].flatMap((r, k) => {
     if (owns.length === 0 || r === undefined) return [];
@@ -685,7 +687,6 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "19:2": ["19:2", "19:3"],
       "23:14": ["23:15"],
       "23:15": ["23:14"],
-      "24:13": ["24:12", "24:13"],
       "24:18": ["24:18", "24:19"],
       "30:13": ["30:13", "30:14"],
       "34:16": ["34:16", "34:17"],
@@ -764,6 +765,35 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     const [c, v] = ref.split(":").map(Number);
     if (c === 6 && v > 30) return [`7:${v - 30}`];
     return c === 7 ? [`7:${v + 10}`] : undefined;
+  }
+  if (book === "ezek") {
+    // Ezekiel (margins of every page compared): its 2:1 begins at Αὕτη ἡ
+    // ὅρασις (our 1:28's end). Its chapter 7 runs 1, 2, 3, 7, 8, 9, 3, 4, 5,
+    // 10, in our order of verses; the first 3 is our 7:6 (filed there with
+    // `hp-ref:`), and its 7:5 is our 7:10's start (Ἰδοὺ τὸ πέρας ἥκει). Its
+    // 12:1 holds our 12:2 (it numbers no 2), its 27:18 runs on through ἔδωκαν
+    // (our 27:19) and its 46:2 through ἕως ἑσπέρας (our 46:3). Its 32:19
+    // begins at our 32:20, its 32:20 at τίνος κρείττων εἶ, and its 32:23 at
+    // καὶ ἡ ταφὴ αὐτῶν (our 32:22). It prints no 33:25-26: its 33:27 begins at
+    // our 33:25. Its 40:29 and 40:30 are both our 40:29. Its 14:22 and 27:9
+    // have words of ours that stand only in the next or last verse, so they
+    // are held to their own verse. Its 12:4, 21:19, 24:13, 27:32, 41:23, 46:22
+    // and 47:4 divide otherwise than ours too, but mapping them gains no lemma.
+    const ezek: Readonly<Record<string, readonly string[]>> = {
+      "2:1": ["1:28", "2:1"],
+      "7:5": ["7:10"],
+      "12:1": ["12:1", "12:2"],
+      "14:22": ["14:22"],
+      "27:9": ["27:9"],
+      "27:18": ["27:18", "27:19"],
+      "32:19": ["32:20", "32:21"],
+      "32:20": ["32:21"],
+      "32:23": ["32:22", "32:23"],
+      "33:27": ["33:25", "33:27"],
+      "40:30": ["40:29"],
+      "46:2": ["46:2", "46:3"],
+    };
+    return ezek[ref];
   }
   // The Twelve (margins of every page compared): in each chapter below one
   // verse of ours is two of H-P's, or one of H-P's starts the next chapter,

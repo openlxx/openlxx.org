@@ -145,6 +145,10 @@ describe("locate", () => {
     ["2:10b", ["Κύριος", "ἀνέβη", "εἰς", "οὐρανοὺς"]],
     ["2:11", ["καὶ", "κατέλιπον"]],
   ]);
+  it("looks at the next verse's edge, unless the verse is mapped to itself", () => {
+    expect(locate("ἰσχύι", "2:10", verses)).toEqual({ ref: "2:9", span: [4, 4] });
+    expect(locate("ἰσχύι", "2:10", verses, ["2:10"])).toEqual({ fail: "unmatched" });
+  });
   it("finds the Sixtine's verse in our lettered parts (1 Kgdms 2:10a, 2:10b)", () => {
     expect(locate("ἀνέβη", "2:10", verses)).toEqual({ ref: "2:10b", span: [2, 2] });
     expect(locate("Κύριος", "2:10", verses)).toEqual({ fail: "ambiguous" });
@@ -168,6 +172,18 @@ describe("locate", () => {
     expect(sixtineRefs("lev", "7:28")).toEqual(["7:38"]);
     expect(sixtineRefs("lev", "6:30")).toBeUndefined();
     expect(sixtineRefs("lev", "8:1")).toBeUndefined();
+    expect(sixtineRefs("ezek", "2:1")).toEqual(["1:28", "2:1"]);
+    expect(sixtineRefs("ezek", "7:5")).toEqual(["7:10"]);
+    expect(sixtineRefs("ezek", "7:3")).toBeUndefined();
+    expect(sixtineRefs("ezek", "12:1")).toEqual(["12:1", "12:2"]);
+    expect(sixtineRefs("ezek", "27:18")).toEqual(["27:18", "27:19"]);
+    expect(sixtineRefs("ezek", "46:2")).toEqual(["46:2", "46:3"]);
+    expect(sixtineRefs("ezek", "32:19")).toEqual(["32:20", "32:21"]);
+    expect(sixtineRefs("ezek", "32:20")).toEqual(["32:21"]);
+    expect(sixtineRefs("ezek", "32:23")).toEqual(["32:22", "32:23"]);
+    expect(sixtineRefs("ezek", "33:27")).toEqual(["33:25", "33:27"]);
+    expect(sixtineRefs("ezek", "40:30")).toEqual(["40:29"]);
+    expect(sixtineRefs("ezek", "40:31")).toBeUndefined();
     expect(sixtineRefs("1macc", "14:27")).toEqual(["14:26", "14:27"]);
     expect(sixtineRefs("1macc", "14:28")).toBeUndefined();
     expect(sixtineRefs("2chr", "4:22")).toEqual(["4:22", "5:1"]);
@@ -463,6 +479,7 @@ describe("the committed rows", () => {
     "hag",
     "zech",
     "mal",
+    "ezek",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
