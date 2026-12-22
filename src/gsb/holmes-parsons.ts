@@ -90,6 +90,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Clem. Epitom.", // the Clementine Epitome (Proverbs 1:7, printed Clem. Epitom. §. 97.)
   "Martyr. Clem.", // the Martyrdom of Clement (Isaiah 7:14, printed Martyr. Clem. §. 2)
   "Clem. Homil.", // the Clementine Homilies (Isaiah 44:6, printed Clem. Homil. 16. §. 7)
+  "Mar. Cass.", // the letter of Mary of Cassobola to Ignatius (Jeremiah 1:7, printed Mar. Cass.)
 ]);
 
 /**
@@ -812,6 +813,49 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "jer") {
+    // Jeremiah: it prints the chapters in our order (the Greek one) but from
+    // 25:34 to the end of 51 numbers them as the Greek does, where we give
+    // the Hebrew numbers; the verses in them are mostly the Hebrew ones. A
+    // second LI. 1-5 (our 45:1-5) is filed as 51:31-35, and 29:7 holds two
+    // notes VII (our 47:7 and 49:7). VERSES are where a verse's bounds or
+    // number differ too.
+    const verses: Readonly<Record<string, readonly string[]>> = {
+      "2:1": ["2:2"],
+      "2:17": ["2:16", "2:17"],
+      "2:37": ["2:36"],
+      "5:17": ["5:16", "5:17"],
+      "7:1": ["7:2"],
+      "7:27": ["7:28"],
+      "8:10": ["8:10", "8:13"],
+      "10:5": ["10:4", "10:5a", "10:5b"],
+      "23:6": ["23:6", "23:9"],
+      "23:28": ["23:28", "23:29"],
+      "25:34": ["49:34a"],
+      "26:1": ["49:34b"],
+      "26:22": ["46:22", "46:23"],
+      "27:21": ["50:20", "50:21"],
+      "29:6": ["47:5", "47:6"],
+      "29:7": ["47:7", "49:7"],
+      "32:19": ["25:19", "25:20"],
+      "34:14": ["27:14", "27:15"],
+      "34:18": ["27:18", "27:19"],
+      "37:7": ["30:7", "30:8"],
+      "37:15": ["30:16"],
+      "39:21": ["32:21", "32:22"],
+      "51:11": ["44:11", "44:12"],
+    };
+    if (verses[ref] !== undefined) return verses[ref];
+    const [c, v] = ref.split(":").map(Number);
+    if (c === 25) return v > 34 ? [`49:${v}`] : undefined; // Elam
+    if (c === 26) return [`46:${v}`]; // Egypt
+    if (c === 27 || c === 28) return [`${c + 23}:${v}`]; // Babylon
+    if (c === 29) return [`${v > 7 ? 49 : 47}:${v}`]; // Edom, the Philistines
+    if (c === 30) return [`49:${v}`]; // Ammon, Kedar, Damascus
+    if (c === 31) return [`48:${v}`]; // Moab
+    if (c === 51 && v > 30) return [`45:${v - 30}`]; // Baruch
+    return c >= 32 && c <= 51 ? [`${c - 7}:${v}`] : undefined;
   }
   if (book === "isa") {
     // Isaiah (margins of every page compared). It prints no 3:22-23 and no
