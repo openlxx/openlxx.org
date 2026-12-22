@@ -203,7 +203,7 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
  */
 const EDGE = 8;
 /** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
-const ORDERED: ReadonlySet<string> = new Set(["esth", "josh", "num"]);
+const ORDERED: ReadonlySet<string> = new Set(["esth", "josh", "num", "deut"]);
 /**
  * 2 Esdras: Holmes–Parsons print Ezra and Nehemiah as two books, in vol. III's
  * leaves 15–44 and 45–82. The notes write our chapter (Nehemiah 1–13 is our
@@ -929,6 +929,29 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "24:6": ["24:5", "24:6"],
     };
     return josh[ref];
+  }
+  if (book === "deut") {
+    // Deuteronomy (every page's margins compared): the numbers differ only in
+    // 14:14-28 (ours are one ahead), chapter 24 (its 24:1-2 are our 23:25 and
+    // 23:24, its 24:3-24 our 24:1-22) and 32:1; eight verses begin or end
+    // elsewhere. Every other verse is held to itself, as in Exodus.
+    const [c, v] = ref.split(":").map(Number);
+    if (c === 14 && v >= 14) return [`14:${v + 1}`];
+    if (c === 24 && v >= 3) return [`24:${v - 2}`];
+    const verses: Readonly<Record<string, readonly string[]>> = {
+      "2:24": ["2:24", "2:25"],
+      "4:29": ["4:29", "4:30"],
+      "4:34": ["4:34", "4:35"],
+      "6:3": ["6:3", "6:4"],
+      "18:11": ["18:10", "18:11"],
+      "20:15": ["20:15", "20:16"],
+      "24:1": ["23:25"],
+      "24:2": ["23:24"],
+      "25:3": ["25:2", "25:3"],
+      "29:8": ["29:7", "29:8"],
+      "32:1": ["31:30", "32:1"],
+    };
+    return verses[ref] ?? [ref];
   }
   if (book === "exod") {
     // Exodus (every page's margins compared): the same order as ours, but its
