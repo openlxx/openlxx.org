@@ -707,6 +707,26 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     if (c === 40) return v <= 19 ? [`40:${v + 5}`] : [`41:${v - 19}`];
     return c === 41 ? [`41:${v + 9}`] : undefined;
   }
+  if (book === "2chr") {
+    // 2 Chronicles: its 4:22 runs on through Καὶ συνετελέσθη πᾶσα ἡ ἐργασία
+    // (our 5:1's start) and its 11:22 through διενοεῖτο αὐτόν (our 11:23's
+    // start). Its 28:3 begins at Καὶ τοῖς εἰδώλοις αὐτῶν (our 28:2's end),
+    // its 28:16 runs on through καὶ ἐν τούτῳ and its 30:11 through καὶ εἰς
+    // Ἰούδα (our next verses' starts), and its 33:19 begins at Ἰδοὺ ἐπὶ λόγων
+    // (our 33:18's end). Its 31:5 also holds our 31:6's start (ἤνεγκαν οἱ
+    // υἱοὶ Ἰσραὴλ καὶ Ἰούδα), but mapping that makes more lemmas ambiguous
+    // than it places. Its 35:19, 36:2, 36:4 and 36:5 (our lettered verses)
+    // are found by sameVerse.
+    const chr: Readonly<Record<string, readonly string[]>> = {
+      "4:22": ["4:22", "5:1"],
+      "11:22": ["11:22", "11:23"],
+      "28:3": ["28:2", "28:3"],
+      "28:16": ["28:16", "28:17"],
+      "30:11": ["30:11", "30:12"],
+      "33:19": ["33:18", "33:19"],
+    };
+    return chr[ref];
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
