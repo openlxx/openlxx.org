@@ -94,6 +94,10 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Cosm.", // Cosmas, probably Indicopleustes (Numbers 15:37, printed Cosm. pag. 159)
   "Theophil.", // Theophilus of Antioch, To Autolycus (Exodus 20)
   "Adamant.", // the dialogue of Adamantius (Exodus 21)
+  "Chron. Pasch.", // the Paschal Chronicle (Exodus 12:40; 2:16, printed Chronic. Alexandrinum)
+  "Syncell.", // George Syncellus's chronicle (Exodus 12:40)
+  "Gregent.", // Gregentius of Taphar (Exodus 15:23)
+  "Zonar.", // John Zonaras (Exodus 32:32)
 ]);
 
 /**
@@ -358,6 +362,7 @@ const EXODUS: Readonly<Record<string, readonly string[]>> = {
   "28:23": ["28:29"],
   "28:26": ["28:30"],
   "30:2": ["30:1", "30:2"],
+  "31:3": ["31:3", "31:4"],
   "32:9": ["32:8"],
   "35:12": ["35:17"],
   "35:13": ["35:17"],
@@ -367,6 +372,7 @@ const EXODUS: Readonly<Record<string, readonly string[]>> = {
   "35:17": ["35:16"],
   "35:18": ["35:19"],
   "35:19": ["35:19", "35:15"],
+  "35:23": ["35:22", "35:23"],
   "36:8": ["36:7", "39:1a"],
   "36:23": ["39:16"],
   "36:24": ["39:16"],

@@ -12,7 +12,7 @@ layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
 Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
-Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles, 1 Maccabees, 1 Chronicles, Leviticus, the Twelve Prophets, Ezekiel, Joshua, Isaiah, Jeremiah and Numbers (#220). The owner ruled on
+Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles, 1 Maccabees, 1 Chronicles, Leviticus, the Twelve Prophets, Ezekiel, Joshua, Isaiah, Jeremiah, Numbers and Exodus (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -26,7 +26,7 @@ Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
 and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III), then 2 Esdras
 (vol. III's Ezra and Nehemiah) and Sirach with its prologue (vol. V), then Job (vol. III),
 2 Chronicles (vol. II), 1 Maccabees (vol. V), 1 Chronicles (vol. II),
-Leviticus (vol. I), the Twelve Prophets and Ezekiel (vol. IV), Joshua (vol. II), Isaiah and Jeremiah (vol. IV), Numbers (vol. I).
+Leviticus (vol. I), the Twelve Prophets and Ezekiel (vol. IV), Joshua (vol. II), Isaiah and Jeremiah (vol. IV), Numbers and Exodus (vol. I).
 
 ## Files
 
@@ -44,7 +44,7 @@ Leviticus (vol. I), the Twelve Prophets and Ezekiel (vol. IV), Joshua (vol. II),
 | A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Isaiah is leaves 3–145 (preface 3–5, text and notes 9–129, appendices 131–145). Jeremiah is leaves 147–296 (half-title 147, preface 149–150, text and notes 151–286, appendix 287–296). Lamentations is leaves 299–313 (preface 299, text and notes 301–313). Ezekiel is leaves 314–447 (half-title 314, preface 317, text and notes 319–438, appendix 439–447). The Twelve Prophets are leaves 533–654 (half-titles 533 and 535, preface 537–538, text and notes 539–650, appendix 651–654); the film shot leaves 622–623 twice, as 624–625. |
 | A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. 2 Esdras is leaves 15–82, printed as two books (Ezra: preface 17, text and notes 19–43; Nehemiah: preface 47, text and notes 49–82), with an appendix to Ezra 2 on leaf 117; Job is leaves 119–194 (preface 119–121, text and notes 125–189, appendix 190–194); Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
 | A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. 1 Esdras is leaves 3–43 (preface 5, text and notes 7–43), Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), Sirach 167–231 (preface 169, prologue 171, text and notes 172–231), 1 Maccabees 235–297 (preface to 1–3 Maccabees 237, text and notes 239–297), 2 Maccabees 299–340 (text and notes 301–340; the preface to 1–3 Maccabees stands before 1 Maccabees), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
-| A (cited), vol. I | `bim_eighteenth-century_vetus-testamentum-graecu_1798_1` | Vol. I (1798, the Pentateuch), the Internet Archive's microfilm, 838 leaves; its title page reads *Tomus primus*, 1798. Leviticus is leaves 401–518 (half-title 401, preface 403–404, text and notes 405–516, appendix 517–518). Numbers is leaves 519–672 (half-title 519, preface 521–522, text and notes 523–669, appendix 671–672), and the vol. I *Addenda et emendanda* end the volume (Leviticus on leaf 834, Numbers on 834–836). The image file `n<N>.jpg` is leaf N+1. |
+| A (cited), vol. I | `bim_eighteenth-century_vetus-testamentum-graecu_1798_1` | Vol. I (1798, the Pentateuch), the Internet Archive's microfilm, 838 leaves; its title page reads *Tomus primus*, 1798. Exodus is leaves 241–399 (half-title 241, preface 243–244, text and notes 245–396, appendix 397–399). Leviticus is leaves 401–518 (half-title 401, preface 403–404, text and notes 405–516, appendix 517–518). Numbers is leaves 519–672 (half-title 519, preface 521–522, text and notes 523–669, appendix 671–672), and the vol. I *Addenda et emendanda* end the volume (Exodus on leaves 833–834, Leviticus on leaf 834, Numbers on 834–836). The image file `n<N>.jpg` is leaf N+1. |
 | C (not used) | `1818-oxford-septuagint-edited-by-holmes-and-parsons-volume-2` (and `-volume-1`, `-3`, `-4-5`) | Another upload of the set (vol. III's identifier is `1823-oxford-septuagint-edited-by-holmes-and-parsons-volume-3`). Also a Google scan; its Esther pages show the same blots as copy B's, so it is no second witness to the print. |
 
 Every note is cited by **copy A's leaf** (the archive.org leafNum, 1-based;
@@ -694,9 +694,10 @@ and 44, 46 and others through the books. The block for Leviticus (leaf
 Fathers at 19:27 and 19:33–34; 198 lines) is done with its book, as are
 the Emendanda that touch its notes; the block for Numbers (leaves 834–836:
 125, 126 and 127 in chapter 1; 44 in chapters 1–7; 46 through the book) is
-done too. Still to do, with their books:
-Genesis (46, 53, 54, 118, 44, 52), Exodus (125 and 126 in chapter 1; 44,
-46, 133, 37) and Deuteronomy (125, 126, 127, 44, 46). Copy B's
+done too, and so is the block for Exodus (leaves 833–834: 125 and 126 in
+chapter 1; 44 and 46 through the book; 37, 47, 133 and Psalters of the Song).
+Still to do, with their books: Genesis (46, 53, 54, 118, 44, 52) and
+Deuteronomy (125, 126, 127, 44, 46). Copy B's
 Addenda page 9 (Genesis 13–16) was not found among the copy A leaves
 looked at; to be settled with Genesis.
 
@@ -2250,7 +2251,7 @@ pages 5–27 and leaf − 316 for pages 28–131. It lacks leaves 342–343
 | | |
 |---|---|
 | Leaves | 129 files: 120 leaves of notes, 8 from the appendix (leaf 442 has no Greek evidence to take) and the Addenda |
-| Note lines | 14,614 (55 from the appendix, 20 from the Addenda) |
+| Note lines | 14,485 (55 from the appendix, 20 from the Addenda) |
 | Rows | 44,708; 41,925 `ok` |
 | Witnesses | 35 manuscript numbers (III, XII, 24 minuscules of the list, 37, 132 and 234 from the appendix and Addenda, and six numbers outside the list), 14 Fathers and the catena |
 | Lemmas not our text | 1,296 (853 by spelling, 362 unmatched, 57 in another verse, 24 ambiguous) |
@@ -2351,7 +2352,7 @@ leaf − 6 up to page 93 and leaf − 4 from page 96; pages 94–95 repeat
 | | |
 |---|---|
 | Leaves | 129 files: 122 leaves of notes, 6 from the appendix and the Addenda |
-| Note lines | 18,160 (235 from the appendix, 102 from the Addenda) |
+| Note lines | 18,031 (235 from the appendix, 102 from the Addenda) |
 | Rows | 57,949; 53,268 `ok` |
 | Witnesses | 54 manuscript numbers (45 of the preface's 47, four from the Addenda and five outside the list), 14 Fathers and the catena |
 | Lemmas not our text | 2,343 (1,546 by spelling, 531 unmatched, 229 in another verse, 37 ambiguous) |
@@ -2446,7 +2447,7 @@ which were read from copy A alone. Neither copy repeats a page.
 | | |
 |---|---|
 | Leaves | 138 files: 121 leaves of notes, 15 from the appendices and two from the Addenda |
-| Note lines | 15,709 (56 from the first appendix, 679 from the second, 38 from the Addenda) |
+| Note lines | 15,571 (56 from the first appendix, 679 from the second, 38 from the Addenda) |
 | Rows | 46,336; 42,444 `ok` |
 | Witnesses | 53 manuscript numbers (the preface's 40; 37, 88, 132 and 234 from the appendices and Addenda; nine outside the list), 20 Fathers and the catena |
 | Lemmas not our text | 1,638 (1,078 by spelling, 428 unmatched, 75 ambiguous, 57 in another verse) |
@@ -2546,7 +2547,7 @@ or repeated.
 | | |
 |---|---|
 | Leaves | 147 files: 136 leaves of notes, ten from the appendix (293 has nothing to file) and one from the Addenda |
-| Note lines | 16,511 (40 from the appendix, 10 from the Addenda) |
+| Note lines | 16,365 (40 from the appendix, 10 from the Addenda) |
 | Rows | 49,595; 46,623 `ok` |
 | Witnesses | 37 manuscript numbers (the preface's 27; 37, 132 and 341 from the appendix and Addenda; seven outside the list), 17 Fathers and the catena |
 | Lemmas not our text | 953 (485 by spelling, 389 unmatched, 79 ambiguous); the 4,138 in another verse are nearly all the numbering below |
@@ -2652,7 +2653,7 @@ throughout, so those places are read from copy A.
 | | |
 |---|---|
 | Leaves | 152 files: 147 leaves of notes, two from the appendix and three from the Addenda |
-| Note lines | 16,402 (12 from the appendix, 282 from the Addenda) |
+| Note lines | 16,250 (12 from the appendix, 282 from the Addenda) |
 | Rows | 46,471; 40,925 `ok` |
 | Witnesses | 55 manuscript numbers (48 of the preface's 49, four from the Addenda and three outside the list), 22 Fathers and the catena |
 | Lemmas not our text | 4,196 (3,374 by spelling, 667 unmatched, 155 ambiguous); the 668 in another verse are nearly all the numbering below |
@@ -2741,6 +2742,115 @@ cited inside a span it is said to leave out is filed as printed.
   checked: about 55 leaves were read the second time mainly in copy B (523–571,
   597, 610–613, 633–637), with copy A for doubtful places, and most second
   states rest on the words quoted in the marks.
+
+## Exodus
+
+Done 2026-12-22 (methods `hp-exod-1`, `hp-exod-2`): copy A leaves 245–396 of
+vol. I, the whole book (40 chapters), its appendix (leaves 397–399) and its
+Addenda (leaves 833–834). Copy B is `vol1-02-Exodus.pdf` (160 pages; page =
+leaf − 240), with no page missing or repeated. It is faded in the lower part
+of about 40 leaves and a reader's pen has marked it throughout, so the notes
+are read from copy A.
+
+| | |
+|---|---|
+| Leaves | 157 files: 152 leaves of notes, three from the appendix and two from the Addenda |
+| Note lines | 17,078 (12 from the appendix, 260 from the Addenda) |
+| Rows | 58,316; 53,761 `ok` |
+| Witnesses | 99 manuscript numbers (40 of them Psalters, for the Song only), 34 Fathers and the catena |
+| Lemmas not our text | 505 unmatched, 123 ambiguous; the 1,102 in another verse are nearly all the numbering below |
+| Doubtful print | 1,418 lines with an `ambiguous:` mark, 488 of them a Father cited only for leaving words out and 325 "alterutrum" omissions (one of two words, the print not saying which) |
+
+**The preface** (leaves 243–244) gives the manuscripts and their limits. V
+is in fragments, from 36:13 on. VII lacks 8:19–12:31, and has 30:29–31:18 and
+36:3–37:10 in later hands. 14 ends at 40:22, 107 at 18:27 and 135 at 13:4; 54
+lacks 19:9–21:22 and 27:6–8, 57 lacks 37:7–38:19, 72 lacks 37:7–16 and
+40:10–31, 84 lacks 13:17–15:21, and 118 lacks 23:17–24:9. 37, 61, 105, 132
+and 136 have a few passages each. The preface says that 83 "Deficit per ii cap.
+totum", but 11:1 prints "Totum caput ∧ 83" and 83 is cited all through
+chapters 1 and 2: **"ii" is a misprint for "xi"**. "xxvii, 6" for 57 is one for
+xxxvii, 6. 68, 120 and 121 agree with 29 and are left out by the editors.
+
+**The Song** (15:1–19, leaves 297–299) adds Psalters, 43 to 208 in the notes
+and more in the Addenda. The printed Greek and Latin Psalters are left out.
+
+**Numbering.** The order is ours, but the print's numbers run straight on
+where ours keep the common ones. `sixtineRefs` turns them into ours:
+
+| Print | Ours |
+|---|---|
+| 20:13, 14, 15 | 20:14, 15, 13 |
+| 21:16, 17 | 21:17, 16 |
+| 25:6–39 | 25:7–40 |
+| 28:23, 26, 27–39 | 28:29, 30, 31–43 |
+| 35:8–19 | 35:9–19, in another order |
+| 36:8–40 | 36:7 (end), 39:1–31 |
+| 37:1–6, 7–21 | 36:8, 9, 35–38; 38:9–23 |
+| 38:1–17, 18–20, 21–27 | 37:1–24; 36:34; 38:20, 1–8 with 37:29 and 40:30–32 |
+| 39:1–10, 11–23 | 38:24–31; 39:1b, 32–43 |
+| 40:6–32 | 40:6–38 |
+
+27:20, 30:2, 31:3 and 35:23 begin or end elsewhere and are mapped to two of
+ours. Every other verse is held to itself: the search in the neighboring
+verses found nothing right here and three wrong places. We have no 4:26, so its
+lemmas stay unmatched.
+
+**The comparisons with the Complutensian** (28:22, 37:2, 38:18, 38:19, 39:19
+and the supplement on leaf 396). Here the editors print the Complutensian text
+and give the manuscripts' variants from it. The Complutensian is out, but what
+the note says of the manuscripts is in: one `+` line for each, built from that
+text with its own variants put in, and `ambiguous:`. There are 35. Each was
+built a second time from the image by another reader.
+
+**Margins and the Three:** the rule of Leviticus. 783 lines have a margin in
+their marks (85 in 175, X in 157, 130 in 127). 38 lines stand under an asterisk
+and eight under an obelus, 29 of them V's.
+
+**The Fathers,** by lines: Cyril (most), John of Damascus, Eusebius, Origen,
+Theodoret, Chrysostom, Basil, Athanasius, Justin, Clement of Alexandria and
+Gregory of Nyssa, and 23 more. New in `GREEK_FATHERS`: Theophilus of Antioch,
+Adamantius, the Paschal Chronicle (printed "Chronic. Alexandrinum" at 2:16),
+George Syncellus, Gregentius and Zonaras. Older writers whom the print quotes
+from Eusebius (Aristobulus at 3:20, Demetrius at 6:16–20 and 15:27) are `Euseb.`
+and `ambiguous:`. Philo is left out.
+
+**Conventions used:** as in Numbers. Where the print says that a second state of
+a manuscript reads "ut Vat.", that state has a line with the lemma's words.
+Pen marks in copy A (a caret and "III" at 9:8 and 9:10, "III." at 5:3, a line
+of handwriting on leaf 349) are not print.
+
+**For the owner:**
+
+- 107, cited 20 times in chapter 21 although the preface ends it at 18:27:
+  each number was read again in both copies;
+- numbers outside the preface's list, printed so: 31 (7:7), 51 (35:23), 47
+  (33:11) and 167 (15:9);
+- manuscripts cited where the preface gives them no text: 37 (34:1–3), 61
+  (1:10, 12:2–3, 24:12), 132 (13:20–14:3, 24:15–16, 37:13), 135
+  (14:17), 136 (21:21–22, 22:19) and V (36:12);
+- omissions of 54 (27:6–8) and 72 (37:7–16, 40:10–31) which the preface gives as
+  gaps;
+- the lines built from the Complutensian text;
+- the readings the appendix credits to the Seventy or to no one, and the
+  unnamed readings of the notes that it credits to the Three;
+- the Fathers who quote older writers, and "Auctor. in Spicileg. Grab." (6:18),
+  left out.
+
+### Measurements
+
+- **Accuracy.** Every text leaf was read twice. Leaves 247, 262, 276, 293, 307,
+  319, 326, 338, 353, 368, 382 and 394 were transcribed again from the image
+  and compared line by line: **no witness number and no reading misread in
+  about 1,370 lines**, and one lemma with an iota subscript too many. Four
+  passes read all the other leaves whole against the image (about 15,400 lines)
+  and found **no wrong number and no wrong word**. The Addenda were read twice
+  in both copies.
+- What they mended: one more lemma, four readings of Demetrius left in a header
+  and a few marks. A last pass gave 40 second states their own line.
+- Checked by script: every witness against the list and the gaps, and the
+  ligature check. Checked on every leaf: the joins with the next page. Not
+  checked: copy B was used only for doubtful places, so most of the text rests
+  on copy A.
 
 ## A check for misread ligatures
 
