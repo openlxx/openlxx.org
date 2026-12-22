@@ -707,6 +707,17 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     if (c === 40) return v <= 19 ? [`40:${v + 5}`] : [`41:${v - 19}`];
     return c === 41 ? [`41:${v + 9}`] : undefined;
   }
+  if (book === "1chr") {
+    // 1 Chronicles: its 4:37 begins at Καὶ Ζουζὰ υἱὸς Σαφαΐ (our 4:36's end)
+    // and its 6:46 at Υἱοῦ Ἀμεσσία (our 6:45's end). Its 5:5, 5:6, 18:11,
+    // 21:9, 27:4 and 28:12 divide otherwise than ours too, but mapping them
+    // gains no lemma and makes others ambiguous, so they are left alone.
+    const chr: Readonly<Record<string, readonly string[]>> = {
+      "4:37": ["4:36", "4:37"],
+      "6:46": ["6:45", "6:46"],
+    };
+    return chr[ref];
+  }
   if (book === "1macc") {
     // 1 Maccabees: its 9:13 begins at Καὶ ἐσάλπισαν οἱ παρὰ Ἰούδα (our 9:12's
     // end), its 9:67 at Καὶ ἐξήρξατο τύπτειν (our 9:66's end) and its 14:27
