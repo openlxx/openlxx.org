@@ -120,6 +120,24 @@ describe("matching", () => {
   });
 });
 
+describe("2 Esdras", () => {
+  it("refuses an Ezra chapter on a Nehemiah leaf and a Nehemiah chapter on an Ezra leaf", () => {
+    const verses = new Map([
+      ["1:1", ["λόγοι"]],
+      ["11:1", ["λόγοι"]],
+    ]);
+    const at = (leaf: number, ref: string) =>
+      hpRows("2esd", [{ leaf, text: file(`${ref}\tλόγοι\t\tλογος\t19`) }], verses);
+    expect(() => at(19, "1:1")).not.toThrow();
+    expect(() => at(49, "11:1")).not.toThrow();
+    expect(() => at(49, "1:1")).toThrow(/Nehemiah/);
+    expect(() => at(19, "11:1")).toThrow(/Ezra/);
+    expect(() => at(1, "1:1")).not.toThrow();
+    expect(() => at(117, "1:1")).not.toThrow();
+    expect(() => at(361, "11:1")).not.toThrow();
+  });
+});
+
 describe("locate", () => {
   const verses = new Map([
     ["2:9", ["ὅτι", "οὐκ", "ἐν", "ἰσχύι"]],
@@ -183,6 +201,15 @@ describe("locate", () => {
     expect(sixtineRefs("1esd", "9:49")).toEqual(["9:50"]);
     expect(sixtineRefs("1esd", "9:54")).toEqual(["9:55"]);
     expect(sixtineRefs("1esd", "9:55")).toBeUndefined();
+    expect(sixtineRefs("2esd", "1:9")).toEqual(["1:9", "1:10"]);
+    expect(sixtineRefs("2esd", "1:10")).toBeUndefined();
+    expect(sixtineRefs("2esd", "18:1")).toEqual(["17:73", "18:1"]);
+    expect(sixtineRefs("2esd", "4:22")).toEqual(["4:21", "4:22"]);
+    expect(sixtineRefs("2esd", "14:4")).toEqual(["14:4", "14:5"]);
+    expect(sixtineRefs("2esd", "14:5")).toEqual(["14:6"]);
+    expect(sixtineRefs("2esd", "17:72")).toEqual(["17:71", "17:72"]);
+    expect(sixtineRefs("2esd", "19:24")).toEqual(["19:23", "19:24"]);
+    expect(sixtineRefs("2esd", "21:27")).toEqual(["21:27", "21:30"]);
     expect(sixtineRefs("2macc", "1:20")).toEqual(["1:20", "1:21"]);
     expect(sixtineRefs("2macc", "1:21")).toBeUndefined();
     expect(sixtineRefs("2macc", "4:27")).toEqual(["4:27", "4:28"]);
@@ -323,6 +350,7 @@ describe("the committed rows", () => {
     "1esd",
     "2macc",
     "prov",
+    "2esd",
   ])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {

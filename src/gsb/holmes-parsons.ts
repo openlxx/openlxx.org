@@ -192,6 +192,13 @@ export function matchBySpelling(lemma: string, words: readonly string[]): [numbe
 const EDGE = 8;
 /** The books whose notes `hpRows` places in text order (`locate`'s AFTER). */
 const ORDERED: ReadonlySet<string> = new Set(["esth"]);
+/**
+ * 2 Esdras: Holmes–Parsons print Ezra and Nehemiah as two books, in vol. III's
+ * leaves 15–44 and 45–82. The notes write our chapter (Nehemiah 1–13 is our
+ * 11–23), so a Nehemiah leaf with an Ezra chapter (or the reverse) is a slip.
+ * Leaves past 82 (the appendix, the Addenda, the Corrigenda) may hold either.
+ */
+const [NEHEMIAH_LEAF, LAST_NEHEMIAH_LEAF] = [45, 82];
 /** A place in our text: a verse and the span of its words (1-based). */
 export interface Place {
   readonly ref: string;
@@ -533,6 +540,27 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     };
     return esdras[ref];
   }
+  // 2 Esdras: its 1:9 runs on through κεφουρῆς χρυσοῖ τριάκοντα (our 1:10's
+  // start); its Neh 8:1 (our 18:1) begins with our 17:73's end (Καὶ ἔφθασεν ὁ
+  // μὴν ὁ ἕβδομος ... ἐν πόλεσιν αὐτῶν).
+  // Its 4:22 begins with our 4:21's last words (ἀπὸ τῆς γνώμης). Its Neh 4 has
+  // no verse 6: its 4:4 holds our 14:4 and 14:5, and its 4:5 is our 14:6. Its
+  // Neh 7:72 begins in our 17:71, its 9:24 with our 19:23's end (Καὶ
+  // ἐκληρονόμησαν αὐτήν), and its 11:27 runs on with καὶ ἐπαύλεις αὐτῶν (the
+  // start of our 21:30).
+  if (book === "2esd") {
+    const esdras: Readonly<Record<string, readonly string[]>> = {
+      "1:9": ["1:9", "1:10"],
+      "4:22": ["4:21", "4:22"],
+      "14:4": ["14:4", "14:5"],
+      "14:5": ["14:6"],
+      "17:72": ["17:71", "17:72"],
+      "18:1": ["17:73", "18:1"],
+      "19:24": ["19:23", "19:24"],
+      "21:27": ["21:27", "21:30"],
+    };
+    return esdras[ref];
+  }
   if (book === "2macc") {
     // 2 Maccabees: its 1:20 runs on through ὡς δὲ διεσάφησαν … ὕδωρ παχύ (the
     // start of our 1:21), and its 1:21 begins with Ἐκέλευσεν.
@@ -643,6 +671,14 @@ export function hpRows(
     let common = "";
     let status = "ok";
     for (const n of parseNotes(text, `${book} leaf ${leaf}`)) {
+      if (
+        book === "2esd" &&
+        leaf <= LAST_NEHEMIAH_LEAF &&
+        leaf >= NEHEMIAH_LEAF !== Number(n.ref.split(":")[0]) > 10
+      )
+        throw new Error(
+          `2esd leaf ${leaf}: ref ${n.ref} on ${leaf >= NEHEMIAH_LEAF ? "a Nehemiah leaf: write our chapter, Nehemiah's plus 10" : "an Ezra leaf: Ezra's chapters are 1-10"}`
+        );
       if (prev?.ref !== n.ref) [line, note] = [line + 1, 0];
       if (prev?.ref !== n.ref || prev.lemma !== n.lemma) {
         if (placed.ref !== n.ref) placed = { ref: n.ref, at: "start" };
