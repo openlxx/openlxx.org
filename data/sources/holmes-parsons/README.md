@@ -12,7 +12,7 @@ layers are not read, and no other digital Septuagint text is consulted.
 
 Status: Ruth (the pilot), 1–4 Kingdoms, Judges, Lamentations, Song of Songs,
 Baruch, the Epistle of Jeremiah, 3 Maccabees, Tobit, Ecclesiastes, Wisdom,
-Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles, 1 Maccabees, 1 Chronicles and Leviticus (#220). The owner ruled on
+Esther, Judith, 1 Esdras, 2 Maccabees, Proverbs, 2 Esdras, Sirach, Job, 2 Chronicles, 1 Maccabees, 1 Chronicles, Leviticus and the Twelve Prophets (#220). The owner ruled on
 2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
 (19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
 The pilot's other questions for the owner (copy B, the printed editions,
@@ -25,8 +25,8 @@ Baruch with the Epistle of Jeremiah, and 3 Maccabees (vol. V) followed, then
 Tobit and Wisdom (vol. V) and Ecclesiastes (vol. III), then Esther (vol. III)
 and Judith (vol. V), then 1 Esdras and 2 Maccabees (vol. V) and Proverbs (vol. III), then 2 Esdras
 (vol. III's Ezra and Nehemiah) and Sirach with its prologue (vol. V), then Job (vol. III),
-2 Chronicles (vol. II), 1 Maccabees (vol. V), 1 Chronicles (vol. II) and
-Leviticus (vol. I).
+2 Chronicles (vol. II), 1 Maccabees (vol. V), 1 Chronicles (vol. II),
+Leviticus (vol. I) and the Twelve Prophets (vol. IV).
 
 ## Files
 
@@ -41,7 +41,7 @@ Leviticus (vol. I).
 |---|---|---|
 | A (cited) | `bim_eighteenth-century_vetus-testamentum-graecu_1818_2` | Vol. II (1818, Joshua – 2 Chronicles), the Internet Archive's own microfilm scan, 800 ppi, 950 leaves. Ruth is leaves 277–295 (preface 277–278, text and notes 279–292, appendix 295). 1 Chronicles is leaves 775–861 (preface to both books of Chronicles 775, text and notes 777–860, appendix and the corrigenda to 4 Kingdoms 861). 2 Chronicles is leaves 863–945 (text and notes 865–943, appendix 945; its preface is 1 Chronicles'), and the vol. II *Addenda et emendanda* are leaves 946–950. |
 | B (read) | `VetusTestamentumGraecumCumVariisLecVol101Genesis` | All five volumes, cut into one PDF per book (`Vetus_Testamentum_Graecum_cum_variis_lec-vol2-04-Ruth.pdf`, 24 pages), 600 ppi bitonal. Its PDF metadata says "Google Books PDF Converter"; every page carries "Digitized by Google". It repeats two pages (12–13 again as 14–15) and lacks the last page of Ruth (leaf 292 of A). |
-| A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). |
+| A (cited), vol. IV | `bim_eighteenth-century_vetus-testamentum-graecu_1827_4` | Vol. IV (1827, the Prophets), the Internet Archive's microfilm, 800 ppi, 654 leaves. Lamentations is leaves 299–313 (preface 299, text and notes 301–313). The Twelve Prophets are leaves 533–654 (half-titles 533 and 535, preface 537–538, text and notes 539–650, appendix 651–654); the film shot leaves 622–623 twice, as 624–625. |
 | A (cited), vol. III | `bim_eighteenth-century_vetus-testamentum-graecu_1823_3` | Vol. III (1823, Esdras – Song of Songs), the Internet Archive's microfilm, 494 leaves. 2 Esdras is leaves 15–82, printed as two books (Ezra: preface 17, text and notes 19–43; Nehemiah: preface 47, text and notes 49–82), with an appendix to Ezra 2 on leaf 117; Job is leaves 119–194 (preface 119–121, text and notes 125–189, appendix 190–194); Esther is leaves 85–116 (preface 85–86, text and notes 87–116; the microfilm lacks the two pages between leaves 95 and 96, see Esther); Proverbs is leaves 405–456 (preface 407–408, text and notes 409–454, appendix 455–456); Ecclesiastes is leaves 458–481 (preface 460, text and notes 462–478, appendix 480–481); Song of Songs is leaves 482–494 (preface 483, text and notes 485–492, appendix 493–494). The image file `n<N>.jpg` is leaf N+1. |
 | A (cited), vol. V | `bim_eighteenth-century_vetus-testamentum-graecu_1827_5` | Vol. V (1827, the Apocrypha), the Internet Archive's microfilm, 364 leaves. 1 Esdras is leaves 3–43 (preface 5, text and notes 7–43), Tobit is leaves 45–68 (preface 47, text and notes 49–68), Judith 69–105 (preface 71, text and notes 73–105), Baruch 111–119, the Epistle of Jeremiah 120–124, Wisdom 143–166 (preface 145, text and notes 147–166), Sirach 167–231 (preface 169, prologue 171, text and notes 172–231), 1 Maccabees 235–297 (preface to 1–3 Maccabees 237, text and notes 239–297), 2 Maccabees 299–340 (text and notes 301–340; the preface to 1–3 Maccabees stands before 1 Maccabees), 3 Maccabees 343–359, and the vol. III–V *Addenda et emendanda* 360–364. |
 | A (cited), vol. I | `bim_eighteenth-century_vetus-testamentum-graecu_1798_1` | Vol. I (1798, the Pentateuch), the Internet Archive's microfilm, 838 leaves; its title page reads *Tomus primus*, 1798. Leviticus is leaves 401–518 (half-title 401, preface 403–404, text and notes 405–516, appendix 517–518), and the vol. I *Addenda et emendanda* end the volume (Leviticus on leaf 834). The image file `n<N>.jpg` is leaf N+1. |
@@ -2089,6 +2089,153 @@ our Swete text itself looks wrong came up and are filed apart: 5:18
   checked: most page joins on the image, the grounds of many margin
   decisions beyond the transcribers' marks, two hits of the ligature
   check (25:11, 26:30), and whether every `# left out:` header names
+  every version on its page.
+
+## The Twelve Prophets
+
+Done 2026-12-22 (methods `hp-twelve-1`, `hp-twelve-2`): copy A leaves
+539–654 of vol. IV, all twelve books and their four-page appendix, each
+book's notes in its own directory (`notes/hos/` … `notes/mal/`) under the
+leaf's number. Holmes–Parsons prints the books in our order and starts
+each on a new page, so no leaf holds two books:
+
+| Book | Leaves | Note lines | Rows (`ok`) |
+|---|---|---|---|
+| Hosea | 539–557 | 2,218 | 6,541 (6,139) |
+| Amos | 558–572 | 1,774 | 5,315 (4,831) |
+| Micah | 573–584, appendix 651–652 | 1,708 | 4,723 (4,351) |
+| Joel | 585–591, appendix 652 | 756 | 2,145 (1,928) |
+| Obadiah | 592–594, appendix 653 | 282 | 938 (806) |
+| Jonah | 595–599 | 552 | 1,919 (1,621) |
+| Nahum | 600–604 | 488 | 1,504 (1,464) |
+| Habakkuk | 605–610, appendix 653 | 762 | 2,160 (2,052) |
+| Zephaniah | 611–616, appendix 653 | 534 | 1,753 (1,614) |
+| Haggai | 617–620 | 384 | 1,215 (1,108) |
+| Zechariah | 621–623, 626–643, appendix 653–654 | 2,280 | 6,958 (6,330) |
+| Malachi | 644–650 | 743 | 1,959 (1,829) |
+
+Copy B is `vol4-06-MinorProphets.pdf` (128 pages). Its page is leaf − 534
+for pages 5–21, leaf − 524 for pages 32–99 and leaf − 526 for pages
+100–124; it repeats pages 12–21 as pages 22–31. Copy A shot leaves
+622–623 twice (624–625 have no file) and has a half-title of Hosea (leaf
+533) that copy B lacks. The vol. III–V Addenda have no block for any of
+the Twelve, and vol. IV has no corrigenda after them.
+
+| | |
+|---|---|
+| Leaves | 118 files: 110 leaves of notes and 8 files from the 4 appendix leaves |
+| Note lines | 12,481 |
+| Rows | 37,130; 34,073 `ok` |
+| Witnesses | 50 manuscript numbers (III, VII, XII, 36 minuscules of the list, 37 from the appendix and eleven numbers outside the list), 18 Fathers and the catena |
+| Lemmas not our text | 1,621 lemmas (290 unmatched, 894 by spelling, 375 in another verse, nearly all by the numbering below, 62 ambiguous) |
+| Doubtful print | 823 lines with an `ambiguous:` mark |
+
+**The preface** (leaves 537–538) gives III, VII, XII, 22, 23, 26, 36, 40,
+42, 45, 49, 51, 61, 62, 68, 70, 86, 87, 91, 95, 97, 105, 106, 114, 130,
+132, 147, 153, 185, 198, 228, 231, 233, 238, 239, 240, 310 and 311. VII
+has only Malachi 1:10–2:15; 45 is a lectionary, cited in Micah, Joel,
+Jonah and Zechariah; 61 has few readings; 70 was collated for Habakkuk
+only; 105 begins at Hosea 9:4 and has lost leaves at 9:7–10 and 10:6–9;
+153 lacks Zechariah; 198 lacks Malachi from 2:12; 228 has Hosea 6:6–12
+in its margin and lacks the rest to 7:10; 231 begins at Zechariah 12:13;
+240 is a catena that passes over verses, and lacks the end of Zechariah
+14. No manuscript is cited inside its gap. Eleven numbers are outside
+the list, each printed so and kept on a line of its own, `ambiguous: <n>
+is not in the preface's list for the Twelve; for the owner`: 44 (Hosea
+1:9), 53 (2:23), 21 (11:1), 340 (12:10), 24 (13:2), 93 (Amos 4:4), 138
+(Micah 7:1), 230 (Obadiah 1:13), 439 (Zephaniah 1:5), 333 (Zechariah
+6:7) and 60 (Malachi 1:8). Some are surely misprints (439 is no
+manuscript's number); none is guessed at. At Malachi 3:1 a number
+printed "9-" in both copies is filed as 97, marked.
+
+The Fathers, by rows: Cyril, Chrysostom, Theophylact (cited in Hosea,
+Jonah, Nahum and Habakkuk, and in the appendix for Micah), Eusebius,
+Justin, Theodoret, Basil, Origen (only where the note prints his Greek),
+Athanasius, Didymus, the Apostolic Constitutions, Clement of Alexandria,
+Gregory of Nyssa, Isidore of Pelusium, Ignatius, Barnabas, Clement of
+Rome and Irenaeus. The Catena Nicephori is a witness in 54 lines, each
+naming its Father in the marks (Procopius most often, also Gennadius,
+Apollinaris, Nilus, Theodore of Mopsuestia). Left out with the versions
+and editions: the Codices Sergii, Jacob of Nisibis, Philo, the
+Euchologion, "Bredencamp" (cited with the Armenian edition), and the
+Latin Fathers.
+
+**Numbering.** The notes carry Holmes–Parsons' printed chapter and
+verse. `sixtineRefs` maps the chapters where its count runs one ahead of
+ours: Hosea 6:2–12 (our 6:1–11), Hosea 14 (its 14:1 is our 13:16), Amos
+6:10–15 (our 6:9–14), Jonah 2 (its 2:1 is our 1:17), Haggai 2 (its 2:1
+is our 1:15) and Zechariah 3:3–11 (our 3:2–10). Malachi 4 is printed in
+the order 1, 2, 3, 5, 6, 4, which is ours. Nine more verses begin or end
+a few words off and are not mapped, since a mapping gained no lemma (six
+were tried): Amos 3:13 (begins at Ἱερεῖς, the end of our 3:12), Amos
+7:17 (runs on through οὕτως ἔδειξέ μοι Κύριος, the opening of our 8:1)
+and 8:2 (begins inside our 8:1), Nahum 2:1 (begins at ἐξῆρται, the end
+of our 1:15), Habakkuk 1:15 (runs on into our 1:16) and 3:11 (begins at
+Ἐπήρθη, the end of our 3:10), Zephaniah 1:15 (begins at Δυνατή, the end
+of our 1:14) and 3:19 (runs on through καὶ καταισχυνθήσονται), and
+Malachi 3:10 (begins at Τὸ ἔτος συνετελέσθη, the end of our 3:9).
+
+**Gaps and whole verses.** A loss the print gives a cause for (a lost
+leaf, the end of a codex, a gap the preface describes) is a header
+remark on its leaf with no lines. A plain "desunt" or "∧" over whole
+verses is one `Tot. com.` line a verse (115 in the Twelve), and so are
+the verses the catena 240 passes over: whether a catena's silence is a
+reading is for the owner.
+
+**Margins, signs and the appendix.** 387 lines are margin readings (86
+has the most, then XII and 228); none in the notes is credited to the
+Three, so all are plain `marg.` lines. A reading under an asterisk or
+obelus has marks beginning `sub ※;` or `sub ÷;` (22, 23, 238, 130, 114;
+22 lines); 22's wavy sign at Amos 7:16–17 is kept `ambiguous:`. The
+appendix (leaves 651–654) is mostly Aquila, Symmachus, Theodotion and
+the Quinta from 86's margins, all left out. Its Greek evidence is kept
+(coordinator's call, #220), 243 lines with marks beginning `Appendix;`:
+Theophylact's excerpts on Micah (157 lines), the readings of 37 (Moscow
+31: Joel 2:23–31, Zephaniah 3:14–19, Zechariah 9:9–15 and 14:4–11), the
+second collation of 70 for Habakkuk (40 lines; where it contradicts what
+the notes cite for 70, at 1:13, 2:5 and 2:14, both stand, marked for the
+owner), and eight margins of XII credited to the Seventy, `ambiguous:`
+for the owner. Where the appendix prints no lemma, the lemma is the
+words of Holmes–Parsons' own text, marked `lemma not printed`.
+
+**Conventions used:** as in Leviticus. Words written above the line by
+another hand ("supra script.") are filed as printed with one
+`ambiguous:` wording, the print not saying whether they replace or add.
+"Marg. ut in Ed." is read as the text having the reading and the margin
+agreeing with the edition. A gloss the note gives only in Latin (106 at
+Amos 6:1 and 8:7, Jonah 3:4) has no line. The two long free renderings
+of Habakkuk 3 in 23, 62, 86 and 147 (3:5–7 and 3:9–19) are split at the
+verses by their sense, every line marked. The title notes of Nahum and
+Habakkuk are filed at 1:1 with `hp-ref: title of the book`.
+
+**Faults of the matching, not of the notes:** the Sixtine's words
+written as one (Διατοῦτο, ἱνατί, ἀναμέσον, τοπρωΐ, ἐπιτοαυτό) and its
+numbers written out against our numerals stay unmatched; a lemma ending
+"&c. ad fin. com." sometimes fails where its first words match; the
+title lines of Nahum and Habakkuk match the prophet's name in 1:1; at
+Obadiah 1:14 αὐτοῦ 2° lands on the third αὐτοῦ of our verse, the Sixtine
+having two.
+
+### Measurements
+
+- **Time.** About 2½ hours for the lead (the page map, the numbering of
+  all twelve books, 4 pilot leaves and the brief) and 9 to 14 minutes an
+  agent for 26 transcribers of 4 leaves each, so about 3 minutes a leaf,
+  half of Leviticus's: the pages hold fewer notes. The appendix took one
+  agent 25 minutes.
+- **Accuracy.** Six leaves (549, 565, 581, 609, 638, 646) were
+  transcribed again from the image and compared line by line: **one
+  misread reading and one note lost at a page join in about 750 lines**
+  (Amos 5:18 ουαι read as και, the ligature ȣ; Habakkuk 3:3 πλήρης ἡ
+  γῆ). All 243 appendix lines were read against the page with no error.
+  Book-wide, two passes re-read some 170 notes on 18 other leaves and
+  about 60 unmatched lemmas on the image: two more ligature slips (Amos
+  1:11 τους αδελφους, Zechariah 9:14 σαλπιγγιει), one misfiled lemma
+  (Micah 5:2) and one reading filed as a remark (Haggai 1:6). Checked:
+  every page join on the image, every witness against the list and
+  limits by script, the eleven outside numbers on copy B (six in copy A
+  too). Not checked: most leaves against copy A, the appendix's supplied
+  lemmas after Micah 2:1, and whether every `# left out:` header names
   every version on its page.
 
 ## A check for misread ligatures

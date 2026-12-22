@@ -765,6 +765,31 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     if (c === 6 && v > 30) return [`7:${v - 30}`];
     return c === 7 ? [`7:${v + 10}`] : undefined;
   }
+  // The Twelve (margins of every page compared): in each chapter below one
+  // verse of ours is two of H-P's, or one of H-P's starts the next chapter,
+  // so from the joined verse on H-P's number is ours + 1. Hos 6:2 begins
+  // Ὅτι αὐτὸς ἥρπακε (our 6:1's end), 6:3 Ὑγιάσει; Hos 14:1 Ἀφανισθήσεται
+  // Σαμάρεια is our 13:16; Amos 6:10 begins Καὶ ὑπολειφθήσονται οἱ
+  // κατάλοιποι (our 6:9's end), 6:11 Καὶ ἐρεῖ, Οὐκ ἔτι (inside our 6:10, so
+  // our 6:10 alone); Jonah 2:1 Καὶ προσέταξε Κύριος κήτει is our 1:17; Hag
+  // 2:1 Τῇ τετράδι καὶ εἰκάδι is our 1:15; Zech 3:3 begins Ἐπιτιμήσαι Κύριος
+  // ἐν σοί (inside our 3:2). Malachi 4 prints 1, 2, 3, 5, 6, 4 as we do.
+  const twelve: Readonly<Record<string, readonly [string, readonly string[]]>> = {
+    "hos 6": ["6:2", ["6:1"]],
+    "hos 14": ["14:1", ["13:16"]],
+    "amos 6": ["6:10", ["6:9", "6:10"]],
+    "jonah 2": ["2:1", ["1:17"]],
+    "hag 2": ["2:1", ["1:15"]],
+    "zech 3": ["3:3", ["3:2"]],
+  };
+  const [tc, tv] = ref.split(":").map(Number);
+  const shift = twelve[`${book} ${tc}`];
+  if (shift) {
+    const [first, joined] = shift;
+    const fv = Number(first.split(":")[1]);
+    if (tv < fv) return undefined;
+    return tv === fv ? joined : [`${tc}:${tv - 1}`];
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
