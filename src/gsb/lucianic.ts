@@ -363,6 +363,10 @@ export function cites(
       mss = msOf(r.witness, book);
       if (mss.length === 0) continue;
       if (/marg|manus|m\. ?rec|emend/iu.test(r.marks)) continue; // not the first hand's text
+      // The vol. II Addenda's chapter 1 specimens of 127 were collated against
+      // Grabe's edition, not the Sixtine, so 127's silence there is not the
+      // lemma's reading: kept out of the rule until the owner rules (#220).
+      if (r.marks.startsWith("Addenda")) continue;
     } else {
       const base = bmManuscript(r.witness);
       const facts = leaves.get(Number(r.leaf));

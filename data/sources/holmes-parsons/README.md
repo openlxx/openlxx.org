@@ -308,7 +308,7 @@ Hexaplaric margins and remarks on the Three) is left out, as in Ruth.
 | Note lines | 14,057 |
 | Rows | 36,410; 30,033 `ok` |
 | Witnesses | 37 manuscripts (II, III, X, XI and 33 minuscules) and 21 Greek Fathers |
-| Lucianic rows | 19: 1,355; 82: 2,197; 93: 2,703; 108: 2,411 (127 is not cited in 1 Kingdoms) |
+| Lucianic rows | 19: 1,355; 82: 2,197; 93: 2,703; 108: 2,411 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 2,693: 1,377 matched by spelling, 68 in a neighboring verse, 1,186 unmatched, 62 ambiguous |
 | Doubtful print | 110 `ambiguous:` marks |
 
@@ -385,7 +385,7 @@ out, as before. From 10:1 this is one of B's *kaige* stretches (#222).
 | Note lines | 12,444 |
 | Rows | 35,954; 32,553 `ok` |
 | Witnesses | 33 manuscripts (II, III, X, XI and 29 minuscules) and 13 Greek Fathers |
-| Lucianic rows | 19: 1,693; 82: 2,460; 93: 2,966; 108: 2,708 (127 is not cited) |
+| Lucianic rows | 19: 1,693; 82: 2,460; 93: 2,966; 108: 2,708 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 1,920: 1,338 matched by spelling, 8 in a neighboring verse, 497 unmatched (spread through the book), 77 ambiguous |
 | Doubtful print | 95 `ambiguous:` marks |
 
@@ -420,7 +420,7 @@ B's second *kaige* stretch (#222).
 | Note lines | 12,401 |
 | Rows | 32,356; 27,041 `ok` |
 | Witnesses | 36 manuscripts (II, III, XI and 33 minuscules; X is not cited) and 14 Greek Fathers |
-| Lucianic rows | 19: 1,441; 82: 1,715; 93: 2,450; 108: 2,000 (127 is not cited) |
+| Lucianic rows | 19: 1,441; 82: 1,715; 93: 2,450; 108: 2,000 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 2,997: 1,135 matched by spelling, 633 in another verse (most by the numbering below), 1,053 unmatched, 176 ambiguous |
 | Doubtful print | 96 `ambiguous:` marks |
 
@@ -473,7 +473,7 @@ where they stopped, and three of the leaves they finished then (731, 744,
 | Note lines | 11,505 |
 | Rows | 31,798; 28,391 `ok` |
 | Witnesses | 38 manuscripts (II, III, XI and 35 minuscules) and 9 Greek Fathers |
-| Lucianic rows | 19: 1,916; 82: 2,134; 93: 2,927; 108: 2,669 (127 is not cited) |
+| Lucianic rows | 19: 1,916; 82: 2,134; 93: 2,927; 108: 2,669 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 1,878: 1,296 matched by spelling, 12 in a neighboring verse, 479 unmatched (spread through the book), 91 ambiguous |
 | Doubtful print | 93 `ambiguous:` marks |
 
@@ -658,14 +658,34 @@ out (rule 6).
 
 Vol. II has *Addenda et emendanda* of its own (copy A leaves 946–950):
 specimens of the Moscow manuscripts 125, 126 and 127, of 61, of Ephrem's
-Greek works and of a "Codex Meermani" that has no number. Only the block
-for 2 Chronicles 1 (125, 127) is done, with that book. Still to do: Joshua
-1 (125, 126, 127), 3:15–17 (61) and 24:6–33 (108); Judges 1 (125, 126,
-127) and 6:37–39 (61); Ruth 1 (125, 127); 1 Kingdoms 1, 2 Kingdoms 1,
-3 Kingdoms 1 and 4 Kingdoms 1 (125, 127); 3 Kingdoms 17 and 18:32–37 and
-4 Kingdoms 2:6–22, 4:15 and 5:10–14 (61); 1 Chronicles 1:5–50 (125, 127).
-The Meermann codex's readings (4 Kingdoms 21:1–16, 2 Chronicles 33:11–22)
-and Ephrem's (2 Kingdoms 24, 3 Kingdoms 17:1) wait for the owner.
+Greek works and of a "Codex Meermani" that has no number. The blocks
+for the books done are transcribed (2 Chronicles 1 with that book; the
+others on 2026-12-21, method `hp-addenda2-1`, 820 note lines on leaves
+946–949): Judges 1 (125, 126, 127) and 6:37–39 (61); Ruth 1 (125, 127, and
+126 once, at 1:16); 1 Kingdoms 1, 2 Kingdoms 1, 3 Kingdoms 1 and
+4 Kingdoms 1 (125, 127); 3 Kingdoms 17 and 18:32–37 and 4 Kingdoms 2:6–22,
+4:15 and 5:10–14 (61). Each is filed with its book as
+`notes/<book>/v2-094N.tsv`, a note on the leaf where its lemma is printed,
+with marks beginning `Addenda`. The books' own notes never cite these four
+manuscripts, so nothing is said twice. The introduction says Matthaei
+collated the Moscow three against Grabe's edition ("cum Ed. Alexandr."),
+but the lemmas are printed in the Sixtine's wording like every other note;
+a manuscript's silence here may still mean it goes with Grabe, not with
+the Sixtine. For that reason #222's rule 4 does not read these lines for
+127 (`src/gsb/lucianic.ts` skips `Addenda` rows); with them the built
+text of 3 Kingdoms 1:51 and 4 Kingdoms 1:6 would change. The owner decides. A reading that runs into the next verse is split at the verse
+where the print shows the place, and else filed whole under its first
+verse with the span in marks. The blind second reading (Ruth 1, 2 Kingdoms
+1:17–27, 4 Kingdoms 1) found 2 errors in 213 lines, both in one note that
+runs over a column break (4 Kingdoms 1:11); reading the other blocks
+against the page found 2 in 610 (Judges 1:27 αυταις, 1 Kingdoms 1:6
+εξουδενουσα). All fixed.
+
+Still to do, with their books: Joshua 1 (125, 126, 127), 3:15–17 (61) and
+24:6–33 (108); 1 Chronicles 1:5–50 (125, 127). The Meermann codex's
+readings (4 Kingdoms 21:1–16, about 57 notes; 2 Chronicles 33:11–22, 17
+notes) and Ephrem's (2 Kingdoms 24, 60 notes; 3 Kingdoms 17:1) wait for
+the owner.
 
 ## Song of Songs
 
