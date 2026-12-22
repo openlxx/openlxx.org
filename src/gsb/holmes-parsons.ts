@@ -664,6 +664,49 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
     };
     return sirach[ref];
   }
+  if (book === "job") {
+    // Job: its 16:5 is our 16:4's end (Εἶτ' ἐναλοῦμαι ὑμῖν ῥήμασι), so its
+    // 16:6-23 are our 16:5-22; its 39:27 runs on through καθεσθεὶς αὐλίζεται
+    // (our 39:28's start). Chapters 39-41 follow the Latin division: its
+    // 39:31-35 are our 40:1-5, its 40:1-19 our 40:6-24, its 40:20-27 our
+    // 41:1-8, its 41:1 our 41:9-11's start and its 41:2-25 our 41:11-34. Its 2:9
+    // (our 2:9a-b) and 42:17 (our 42:17, 17a-e) are found by sameVerse.
+    // Elsewhere a verse of theirs begins or ends a few words off ours (the
+    // table), their 23:14 and 23:15 are ours in the other order, and their
+    // 35:3-5 are our 35:4-6.
+    const job: Readonly<Record<string, readonly string[]>> = {
+      "11:2": ["11:2", "11:3"],
+      "12:5": ["12:5", "12:6"],
+      "15:32": ["15:31", "15:32"],
+      "18:12": ["18:11", "18:12"],
+      "18:20": ["18:19", "18:20"],
+      "19:2": ["19:2", "19:3"],
+      "23:14": ["23:15"],
+      "23:15": ["23:14"],
+      "24:13": ["24:12", "24:13"],
+      "24:18": ["24:18", "24:19"],
+      "30:13": ["30:13", "30:14"],
+      "34:16": ["34:16", "34:17"],
+      "34:24": ["34:23", "34:24"],
+      "34:31": ["34:31", "34:32"],
+      "35:3": ["35:4"],
+      "35:4": ["35:5"],
+      "35:5": ["35:6"],
+      "35:14": ["35:13", "35:14", "35:15"],
+      "36:4": ["36:3", "36:4"],
+      "36:5": ["36:4", "36:5"],
+      "36:28": ["36:28", "36:28a", "36:28b"],
+      "37:13": ["37:12", "37:13"],
+      "39:27": ["39:27", "39:28"],
+      "41:1": ["41:9", "41:10", "41:11"],
+    };
+    if (job[ref]) return job[ref];
+    const [c, v] = ref.split(":").map(Number);
+    if (c === 16 && v >= 5) return [`16:${v - 1}`];
+    if (c === 39 && v >= 31) return [`40:${v - 30}`];
+    if (c === 40) return v <= 19 ? [`40:${v + 5}`] : [`41:${v - 19}`];
+    return c === 41 ? [`41:${v + 9}`] : undefined;
+  }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
   const [c, v] = ref.split(":");
