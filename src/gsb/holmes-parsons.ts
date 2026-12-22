@@ -66,6 +66,8 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Justin.",
   "Hippol.",
   "Method.",
+  "Maxim.",
+  "Euthym.",
   "Greg. Thaum.",
   "Basil. Sel.",
   "Eustath.",
@@ -748,6 +750,20 @@ export function sixtineRefs(book: string, ref: string): readonly string[] | unde
       "33:19": ["33:18", "33:19"],
     };
     return chr[ref];
+  }
+  if (book === "lev") {
+    // Leviticus: its chapter 6 runs on to 6:40: its 6:31–40 are our 7:1–10,
+    // and its 7:1–28 our 7:11–38 (the margins of every page compared). Its
+    // 1:11 begins at Καὶ ἐπιθήσει τὴν χεῖρα (our 1:10's end), which sameVerse
+    // finds; joining 1:10 to it would count αὐτοῦ 2° in the wrong verse.
+    // Its 8:11 runs on through καὶ ἡγίασεν αὐτήν, which our text numbers
+    // 8:10b after 8:11. Its 2:9, 2:11, 3:17, 11:10, 25:53 and 26:1 divide
+    // otherwise than ours too; mapping them gained no lemma and made others
+    // ambiguous, so they are left to sameVerse.
+    if (ref === "8:11") return ["8:11", "8:10b"];
+    const [c, v] = ref.split(":").map(Number);
+    if (c === 6 && v > 30) return [`7:${v - 30}`];
+    return c === 7 ? [`7:${v + 10}`] : undefined;
   }
   if (book !== "3kgdms") return undefined;
   if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
