@@ -112,6 +112,7 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Leo Aug.", // the emperor Leo, in Combefis's Auctarium (Genesis 11:7)
   "Greg. Thessalon.", // Gregory of Thessalonica (Genesis 12:1)
   "Mich. Syncell.", // Michael Syncellus (Genesis 48:15)
+  "Ephr. de Mirac. Clem.", // Ephraim of Cherson on the miracle of Clement (Psalms 67:35)
 ]);
 
 /**
