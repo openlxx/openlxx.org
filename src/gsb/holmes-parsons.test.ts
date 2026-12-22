@@ -474,6 +474,23 @@ describe("locate", () => {
       span: [2, 3],
     });
   });
+  it("maps the Psalms, whose titles Holmes-Parsons leave without a number", () => {
+    expect(sixtineRefs("ps", "1:0")).toEqual(["1:1"]);
+    expect(sixtineRefs("ps", "1:1")).toEqual(["1:1"]);
+    expect(sixtineRefs("ps", "3:0")).toEqual(["3:1"]);
+    expect(sixtineRefs("ps", "3:8")).toEqual(["3:9"]);
+    expect(sixtineRefs("ps", "17:0")).toEqual(["17:1", "17:2"]);
+    expect(sixtineRefs("ps", "50:0")).toEqual(["50:1", "50:2"]);
+    expect(sixtineRefs("ps", "50:1")).toEqual(["50:3"]);
+    expect(sixtineRefs("ps", "10:1")).toEqual(["10:1"]);
+    expect(sixtineRefs("ps", "10:2")).toEqual(["10:1"]);
+    expect(sixtineRefs("ps", "12:6")).toEqual(["12:6"]);
+    expect(sixtineRefs("ps", "113:9")).toEqual(["113:9"]);
+    expect(sixtineRefs("ps", "115:10")).toEqual(["115:1"]);
+    expect(sixtineRefs("ps", "115:14")).toEqual(["115:4"]);
+    expect(sixtineRefs("ps", "147:20")).toEqual(["147:9"]);
+    expect(sixtineRefs("ps", "118:95")).toEqual(["118:94", "118:95"]);
+  });
   it("maps Esther's numbered additions D and E to our lettered verses", () => {
     const d1 = sixtineRefs("esth", "5:1");
     expect([d1?.[0], d1?.at(-1), d1?.length]).toEqual(["5:1a", "5:1k", 11]);
