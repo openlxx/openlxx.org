@@ -127,8 +127,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	1:1	303	1	16	Νασὶβ	1:1	20	Νασεὶβ	144	substitution		Νασιμ		ok
 1kgdms	1:1	303	1	16	Νασὶβ	1:1	20	Νασεὶβ	Cat. Nic.	substitution		Ναοεὶβ	sic	ok
 1kgdms	1:2	303	2	1	Καὶ τούτῳ	1:2	1-2	καὶ τούτῳ	106	substitution		καὶ τοῦτο	sic	ok
-1kgdms	1:2	303	2	2	Φεννάνα				242	substitution		Φεναννα	sic postea, 44, 246.	ambiguous
-1kgdms	1:2	303	2	2	Φεννάνα				121	substitution		Φενανα	245. sic infra.	ambiguous
+1kgdms	1:2	303	2	2	Φεννάνα				44	substitution		Φεναννα	printed (sic postea, 44, 246.)	ambiguous
+1kgdms	1:2	303	2	2	Φεννάνα				242	substitution		Φεναννα	printed (sic postea, 44, 246.)	ambiguous
+1kgdms	1:2	303	2	2	Φεννάνα				246	substitution		Φεναννα	printed (sic postea, 44, 246.)	ambiguous
+1kgdms	1:2	303	2	2	Φεννάνα				121	substitution		Φενανα	printed (245. sic infra.)	ambiguous
+1kgdms	1:2	303	2	2	Φεννάνα				245	substitution		Φενανα	printed (245. sic infra.)	ambiguous
 1kgdms	1:2	303	2	2	Φεννάνα				158	substitution		Φενναναν		ambiguous
 1kgdms	1:2	303	2	2	Φεννάνα				244	substitution		Φαιναννα	sic infra	ambiguous
 1kgdms	1:2	303	2	3	καὶ ἦν	1:2	14-15	καὶ ἦν	XI	substitution		και γε ην		ok
@@ -2050,9 +2053,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	2:14	310	1	4	Κυρίῳ	2:14	36	Κυρίῳ	236	substitution		τω Κυριω		ok
 1kgdms	2:14	310	1	4	Κυρίῳ	2:14	36	Κυρίῳ	242	substitution		τω Κυριω		ok
 1kgdms	2:14	310	1	4	Κυρίῳ	2:14	36	Κυρίῳ	Cat. Nic.	substitution		τω Κυριω		ok
-1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	74	substitution		πρινὴ	(245. sic infra.)	ok
-1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	106	substitution		πρινὴ	(245. sic infra.)	ok
-1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	134	substitution		πρινὴ	(245. sic infra.)	ok
+1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	74	substitution		πρινὴ	printed (245. sic infra.)	ok
+1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	106	substitution		πρινὴ	printed (245. sic infra.)	ok
+1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	134	substitution		πρινὴ	printed (245. sic infra.)	ok
+1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	245	substitution		πρινὴ	printed (245. sic infra.)	ok
 1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	120	substitution		πρὶν ἢ		ok
 1kgdms	2:15	310	2	1	πρὶν	2:15	2	πρὶν	244	substitution		πρὶν ἢ		ok
 1kgdms	2:15	310	2	2	θυμιαθῆναι	2:15	3	θυμιαθῆναι	71	substitution		θυμιασθηναι		ok
@@ -2965,9 +2969,13 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	2:34	313	2	3	υἱούς σου	2:34	11-12	υἱούς σου	246	addition	+	τουτους		ok
 1kgdms	2:34	313	2	3	υἱούς σου	2:34	11-12	υἱούς σου	247	addition	+	τουτους		ok
 1kgdms	2:34	313	2	3	υἱούς σου	2:34	11-12	υἱούς σου	Cat. Nic.	addition	+	τουτους		ok
-1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	121	agrees		Οφνει	sic infra (II, 64, 93. Cat. Nic.)	ok
-1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	158	agrees		Οφνει	sic infra (II, 64, 93. Cat. Nic.)	ok
-1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	246	agrees		Οφνει	sic infra (II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	II	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	64	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	93	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	121	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	158	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	246	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
+1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	Cat. Nic.	agrees		Οφνει	printed (sic infra II, 64, 93. Cat. Nic.)	ok
 1kgdms	2:34	313	2	4	Ὀφνὶ	2:34	14	Ὁφνεὶ	247	addition	pr	προς		ok
 1kgdms	2:34	313	2	5	ἐν μιᾷ ἡμέρᾳ				236	substitution		ἡμέρα μιᾶι	sic	unmatched
 1kgdms	2:34	313	2	6	μιᾷ ἡμέρᾳ				II	substitution		ημερα μια	Tr.	unmatched
@@ -3833,7 +3841,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	3:20	316	3	1	ἔγνωσαν	3:20	2	ἔγνωσαν	246	substitution		εγνω		ok
 1kgdms	3:20	316	3	2	καὶ ἕως	3:20	7	καὶ	236	omission	om	και		ok
 1kgdms	3:20	316	3	2	καὶ ἕως	3:20	7	καὶ	Cat. Nic.	omission	om	και		ok
-1kgdms	3:20	316	3	3	Βηρσαβεὲ	3:20	9	Βηρσάβεε	III	substitution		Βηρσαβεαι	(93, 108. sic infra.)	ok
+1kgdms	3:20	316	3	3	Βηρσαβεὲ	3:20	9	Βηρσάβεε	III	substitution		Βηρσαβεαι	printed (93, 108. sic infra.)	ok
+1kgdms	3:20	316	3	3	Βηρσαβεὲ	3:20	9	Βηρσάβεε	93	substitution		Βηρσαβεαι	printed (93, 108. sic infra.)	ok
+1kgdms	3:20	316	3	3	Βηρσαβεὲ	3:20	9	Βηρσάβεε	108	substitution		Βηρσαβεαι	printed (93, 108. sic infra.)	ok
 1kgdms	3:20	316	3	4	ὅτι πιστὸς	3:20	10-11	ὅτι πιστὸς	245	substitution		οτι πιστως		ok
 1kgdms	3:20	316	3	5	τῷ Κυρίῳ	3:20	15-16	τῷ κυρίῳ	44	substitution		τω Θεω		ok
 1kgdms	3:20	316	3	5	τῷ Κυρίῳ	3:20	15-16	τῷ κυρίῳ	74	substitution		τω Θεω		ok
@@ -4180,7 +4190,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	X	substitution		χερουβειν		ok
 1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	64	substitution		χερουβειν		ok
 1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	158	substitution		χερουβημ		ok
-1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	Cat. Nic.	agrees		χερουβειμ	(244. sic infra)	ok
+1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	244	agrees		χερουβειμ	printed (244. sic infra)	ok
+1kgdms	4:4	317	2	10	χερουβίμ	4:4	14	χερουβείμ	Cat. Nic.	agrees		χερουβειμ	printed (244. sic infra)	ok
 1kgdms	4:4	317	2	11	οἱ υἱοὶ Ἠλὶ	4:4	17-19	οἱ υἱοὶ Ἠλεὶ	74	substitution		οἱ υἱοὶ Ἰηλ	Ἰηλ with a bar (quod effertur Ἰσραὴλ)	ok
 1kgdms	4:4	317	2	11	οἱ υἱοὶ Ἠλὶ	4:4	17-19	οἱ υἱοὶ Ἠλεὶ	236	substitution		οι υιοι εισι		ok
 1kgdms	4:4	317	2	12	κιβωτοῦ	4:4	22	κιβωτοῦ	X	addition	+	του Θεου		ok
@@ -4201,7 +4212,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:4	317	2	12	κιβωτοῦ	4:4	22	κιβωτοῦ	120	addition	+	της διαθηκης του Θεου		ok
 1kgdms	4:4	317	2	12	κιβωτοῦ	4:4	22	κιβωτοῦ	134	addition	+	της διαθηκης του Θεου		ok
 1kgdms	4:4	317	2	12	κιβωτοῦ	4:4	22	κιβωτοῦ	245	addition	+	Θεου		ok
-1kgdms	4:4	317	2	13	Ὀφνὶ	4:4	23	Ὁφνεὶ	245	agrees		Οφνει	(236. ita semper.)	ok
+1kgdms	4:4	317	2	13	Ὀφνὶ	4:4	23	Ὁφνεὶ	236	agrees		Οφνει	printed (236. ita semper.)	ok
+1kgdms	4:4	317	2	13	Ὀφνὶ	4:4	23	Ὁφνεὶ	245	agrees		Οφνει	printed (236. ita semper.)	ok
 1kgdms	4:5	317	3	1	Καὶ ἐγενήθη	4:5	1-2	καὶ ἐγενήθη	19	substitution		και εγενετο		ok
 1kgdms	4:5	317	3	1	Καὶ ἐγενήθη	4:5	1-2	καὶ ἐγενήθη	82	substitution		και εγενετο		ok
 1kgdms	4:5	317	3	1	Καὶ ἐγενήθη	4:5	1-2	καὶ ἐγενήθη	93	substitution		και εγενετο		ok
@@ -5048,13 +5060,18 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:22	320	2	7	Κυρίου	4:22	11	Κυρίου	93	substitution		του Θεου		ok
 1kgdms	4:22	320	2	7	Κυρίου	4:22	11	Κυρίου	108	substitution		του Θεου		ok
 1kgdms	4:22	320	2	7	Κυρίου	4:22	11	Κυρίου	246	substitution		του Θεου		ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	82	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	93	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	108	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	236	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	242	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	245	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
-1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	247	substitution		οι αλλοφυλοι	ita com. seq. 64, 119, 121, 134, 144	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	64	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	82	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	93	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	108	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	119	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	121	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	134	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	144	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	236	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	242	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	245	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
+1kgdms	5:1	320	3	1	ἀλλόφυλοι	5:1	2	ἀλλόφυλοι	247	substitution		οι αλλοφυλοι	printed (ita com. seq. 64, 119, 121, 134, 144)	ok
 1kgdms	5:1	320	3	2	τοῦ Θεοῦ	5:1	6-7	τοῦ θεοῦ	247	substitution		του Κυριου		ok
 1kgdms	5:1	320	3	3	Θεοῦ — κιβωτὸν				242	omission	om		in com. seq.; cum intermed.	unmatched
 1kgdms	5:1	320	3	4	καὶ εἰσήνεγκαν — Κυρίου				106	omission	om		in com. seq.; cum intermed.	unmatched
@@ -5494,15 +5511,26 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	5:8	321	5	7	καὶ λέγουσιν				158	substitution		και ειπαν		ambiguous
 1kgdms	5:8	321	5	7	καὶ λέγουσιν				245	substitution		και ειπαν		ambiguous
 1kgdms	5:8	321	5	7	καὶ λέγουσιν				44	substitution		και ειπον		ambiguous
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	II	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	XI	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	64	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	71	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	74	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	108	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	245	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	246	agrees		Γεθθαιοι	sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244	ok
-1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	144	substitution		Γετθαιοι	92. sic in seq.; ambiguous: 92 in parentheses with sic in seq., taken as reading so in the next verse, not here	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	II	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	XI	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	29	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	44	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	64	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	71	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	74	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	106	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	108	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	119	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	120	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	121	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	123	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	134	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	158	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	244	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	245	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	246	agrees		Γεθθαιοι	printed (sic infra 29, 44, 106, 119, 120, 121, 123, 134, 158, 244)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	92	substitution		Γετθαιοι	printed (92. sic in seq.)	ok
+1kgdms	5:8	321	5	8	Γεθαῖοι	5:8	21	Γεθθαῖοι	144	substitution		Γετθαιοι	printed (92. sic in seq.)	ok
 1kgdms	5:8	322	1	1	Μετελθέτω	5:8	22	Μετελθέτω	82	substitution		μετελθετω δη		ok
 1kgdms	5:8	322	1	1	Μετελθέτω	5:8	22	Μετελθέτω	93	substitution		μετελθετω δη		ok
 1kgdms	5:8	322	1	1	Μετελθέτω	5:8	22	Μετελθέτω	108	substitution		μετελθετω δη		ok
@@ -6532,10 +6560,23 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:11	325	2	5	καὶ τὸ θέμα — χρυσοῦς	6:11	8-16	καὶ τὸ θέμα ἐργὰβ καὶ τοὺς μῦς τοὺς χρυσοῦς	82	substitution		και τους μυας τους χρυσους και τας εδρας τας χρυσας εθηκαν εν θεματι βαεργαζ εκ πλαγιων αυτης	sic, nisi βαεργαζ εκ πλαγιων	ok
 1kgdms	6:11	325	2	5	καὶ τὸ θέμα — χρυσοῦς	6:11	8-16	καὶ τὸ θέμα ἐργὰβ καὶ τοὺς μῦς τοὺς χρυσοῦς	108	substitution		και τους μυας τους χρυσους και τας εδρας τας χρυσας εθηκαν εν θερματι βαεργαζ εκ πλαγιων αυτης	sic, nisi εν θερματι βαεργαζ εκ πλαγιων	ok
 1kgdms	6:11	325	2	6	καὶ τὸ θέμα ἐργὰβ	6:11	8-11	καὶ τὸ θέμα ἐργὰβ	93	omission	om	καὶ τὸ θέμα ἐργὰβ		ok
-1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	144	substitution		θεμαεργὰζ	sic infra (64, 71. Ald.)	ok
+1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	64	substitution		θεμαεργὰζ	printed (sic infra 64, 71. Ald.)	ok
+1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	71	substitution		θεμαεργὰζ	printed (sic infra 64, 71. Ald.)	ok
+1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	144	substitution		θεμαεργὰζ	printed (sic infra 64, 71. Ald.)	ok
 1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	106	substitution		θεμαεργὰβ	sic infra	ok
 1kgdms	6:11	325	2	7	θέμα ἐργὰβ	6:11	10-11	θέμα ἐργὰβ	134	substitution		θεμαεργὰβ	sic infra	ok
-1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	236	substitution		εργαζ	sic infra (XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	XI	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	29	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	52	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	55	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	56	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	119	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	123	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	236	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	242	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	245	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	246	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
+1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	Cat. Nic.	substitution		εργαζ	printed (sic infra XI, 29, 52, 55, 56, 119, 123, 242, 245, 246, Cat. Nic.)	ok
 1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	158	substitution		εργοζ	sic infra	ok
 1kgdms	6:11	325	2	8	ἐργὰβ	6:11	11	ἐργὰβ	247	substitution		αργωξ	sic ver. 15.	ok
 1kgdms	6:11	325	2	9	καὶ τοὺς μῦς	6:11	12-14	καὶ τοὺς μῦς	29	substitution		και τα ομοιωματα των εδρων αυτων και τους μυας		ok
@@ -7397,7 +7438,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	246	substitution		Μασσηφα	sic postea	ok
 1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	144	substitution		Μασηφα	corr. Μασσηφα	ok
 1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	247	substitution		Μασηφα		ok
-1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	158	substitution		Μασιφαθ	(242. sic infra.)	ok
+1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	158	substitution		Μασιφαθ	printed (242. sic infra.)	ok
+1kgdms	7:5	327	7	3	Μασσηφὰθ	7:5	8	Μασσηφάθ	242	substitution		Μασιφαθ	printed (242. sic infra.)	ok
 1kgdms	7:5	327	7	4	προσεύξομαι	7:5	10	προσεύξομαι	19	substitution		προσευξον		ok
 1kgdms	7:5	327	7	5	περὶ ὑμῶν	7:5	11-12	περὶ ὑμῶν	123	substitution		υπερ υμων		ok
 1kgdms	7:5	327	7	6	περὶ ὑμῶν πρὸς Κύριον	7:5	11-14	περὶ ὑμῶν πρὸς Κύριον	19	substitution		προς Κυριον υπερ υμων		ok
@@ -7426,7 +7468,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	7:6	327	8	1	Καὶ συνήχθησαν	7:6	1-2	καὶ συνήχθησαν	Cat. Nic.	substitution		και συνηχθη ο λαος		ok
 1kgdms	7:6	327	8	2	συνήχθησαν	7:6	2	συνήχθησαν	144	addition	+	ο λαος		ok
 1kgdms	7:6	327	8	2	συνήχθησαν	7:6	2	συνήχθησαν	244	substitution		συνηχθη		ok
-1kgdms	7:6	327	8	3	Μασσηφὰθ 1°	7:6	4	Μασσηφάθ	19	substitution		Μασσηφα	(144. sic infra.)	ok
+1kgdms	7:6	327	8	3	Μασσηφὰθ 1°	7:6	4	Μασσηφάθ	19	substitution		Μασσηφα	printed (144. sic infra.)	ok
+1kgdms	7:6	327	8	3	Μασσηφὰθ 1°	7:6	4	Μασσηφάθ	144	substitution		Μασσηφα	printed (144. sic infra.)	ok
 1kgdms	7:6	327	8	3	Μασσηφὰθ 1°	7:6	4	Μασσηφάθ	245	substitution		Μασιφαθ		ok
 1kgdms	7:6	327	8	3	Μασσηφὰθ 1°	7:6	4	Μασσηφάθ	247	substitution		Μασηφα	sic infra	ok
 1kgdms	7:6	327	8	4	ὑδρεύονται	7:6	6	ὑδρεύονται	55	substitution		υδρευοντο		ok
@@ -7649,13 +7692,14 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	7:12	328	7	3	Μασσηφὰθ καὶ ἀναμέσον				121	omission	om	Μασσηφαθ και αναμεσον	habet in marg.	unmatched
 1kgdms	7:12	328	7	4	καὶ ἀναμέσον τῆς παλαιᾶς				44	substitution		και παλαιας		unmatched
 1kgdms	7:12	328	7	5	τὸ ὄνομα αὐτοῦ	7:12	19-21	τὸ ὄνομα αὐτοῦ	29	substitution		αυτον		ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	29	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	55	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	64	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	93	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	121	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	144	substitution		Αβεννεζερ	(108. sic infra.)	ok
-1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	236	substitution		Αβεννεζερ	(108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	29	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	55	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	64	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	93	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	108	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	121	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	144	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
+1kgdms	7:12	328	7	6	Ἀβενέζερ	7:12	22	Ἀβενέζερ	236	substitution		Αβεννεζερ	printed (108. sic infra.)	ok
 1kgdms	7:12	329	1	1	Ἀβενέζερ	7:12	22	Ἀβενέζερ	74	substitution		Αβινεζερ		ok
 1kgdms	7:12	329	1	1	Ἀβενέζερ	7:12	22	Ἀβενέζερ	236	substitution		λίθος τοῦ βοητοῦ Ἀβεννέζερ	lemma printed Ἀβενέζερ &c. ad fin. com.; sic	ok
 1kgdms	7:12	329	1	2	Ἀβενέζερ, λίθος	7:12	22-23	Ἀβενέζερ Λίθος	121	substitution		Αβεννεζερ, λιθος	in marg. ὃ σημαίνει	ok
@@ -8083,13 +8127,16 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	8:7	330	4	9	ὅτι οὐ	8:7	15-16	ὅτι οὐ	93	substitution		διοτι ου		ok
 1kgdms	8:7	330	4	9	ὅτι οὐ	8:7	15-16	ὅτι οὐ	108	substitution		διοτι ου		ok
 1kgdms	8:7	330	4	9	ὅτι οὐ	8:7	15-16	ὅτι οὐ	Theodoret.	substitution		διοτι ου	Theodoret. Q. 14. in 1 Reg.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	II	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	19	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	71	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	108	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	119	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	Cat. Nic.	substitution		εξουδενωκασι	sic infra 29, 123, 245.	ok
-1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	Cat. Nic.	substitution		εξουδενωκασι	Sever. in Cat. Nic.; sic infra 29, 123, 245.	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	II	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	19	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	29	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	71	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	108	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	119	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	123	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	245	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	Cat. Nic.	substitution		εξουδενωκασι	printed (sic infra 29, 123, 245.)	ok
+1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	Cat. Nic.	substitution		εξουδενωκασι	Sever. in Cat. Nic.	ok
 1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	82	substitution		εξουθενωκασι		ok
 1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	236	substitution		εξουθενωκασι		ok
 1kgdms	8:7	330	4	10	ἐξουθενήκασιν	8:7	18	ἐξουθενήκασιν	Ignat.	substitution		παρελογίσαντο	Ignat. Ep. interpol. ad Magnes.	ok
@@ -13216,7 +13263,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	121	agrees		Μαχεμας	sic infra	ok
 1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	242	agrees		Μαχεμας	sic infra	ok
 1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	Cat. Nic.	agrees		Μαχεμας	sic infra	ok
-1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	XI	substitution		Μαχαιμας	244. sic infra.	ok
+1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	XI	substitution		Μαχαιμας	printed (244. sic infra.)	ok
+1kgdms	13:2	347	5	12	Μαχμὰς	13:2	18	Μαχεμὰς	244	substitution		Μαχαιμας	printed (244. sic infra.)	ok
 1kgdms	13:2	347	5	13	καὶ ἐν τῷ	13:2	19	καὶ	108	omission	om	και		ok
 1kgdms	13:2	347	5	14	ἐν τῷ ὄρει	13:2	21	τῷ	44	omission	om	τω		ok
 1kgdms	13:2	347	5	15	Βαιθὴλ	13:2	23	Βαιθήλ	106	substitution		Βεθηλ		ok
@@ -13265,7 +13313,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:2	347	5	24	ἕκαστον	13:2	38	ἕκαστον	134	substitution		εκαστος		ok
 1kgdms	13:2	347	5	24	ἕκαστον	13:2	38	ἕκαστον	242	substitution		εκαστος		ok
 1kgdms	13:3	347	6	1	ἐπάταξεν	13:3	2	ἐπάταξεν	242	substitution		επαταξαν	corr. επαταξεν m. rec.	ok
-1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	Theodoret.	substitution		το υποστημα	19. sic infra.; Theodoret. Q. 27. in 1 Reg.	ok
+1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	19	substitution		το υποστημα	printed (19. sic infra.); Theodoret. Q. 27. in 1 Reg.	ok
+1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	Theodoret.	substitution		το υποστημα	printed (19. sic infra.); Theodoret. Q. 27. in 1 Reg.	ok
 1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	44	substitution		Νασηβ	sic infra	ok
 1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	82	substitution		το ὑποστεμμα	sic postea	ok
 1kgdms	13:3	347	6	2	τὸν Νασὶβ	13:3	4-5	τὸν Νασεὶβ	93	substitution		το ὑποστεμμα	sic postea	ok
@@ -13283,7 +13332,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:3	347	6	3	Νασὶβ	13:3	5	Νασεὶβ	242	substitution		Ασειμ		ok
 1kgdms	13:3	347	6	3	Νασὶβ	13:3	5	Νασεὶβ	247	substitution		Ασηβ	sic infra	ok
 1kgdms	13:3	347	6	3	Νασὶβ	13:3	5	Νασεὶβ	Cat. Nic.	substitution		Νασειμ	sic infra	ok
-1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	92	substitution		των αλλοφυλων	marg.; sic in com. seq. 19, 82, 93, 108	ok
+1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	19	substitution		των αλλοφυλων	printed (sic in com. seq. 19, 82, 93, 108. Compl.)	ok
+1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	82	substitution		των αλλοφυλων	printed (sic in com. seq. 19, 82, 93, 108. Compl.)	ok
+1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	93	substitution		των αλλοφυλων	printed (sic in com. seq. 19, 82, 93, 108. Compl.)	ok
+1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	108	substitution		των αλλοφυλων	printed (sic in com. seq. 19, 82, 93, 108. Compl.)	ok
+1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	92	substitution		των αλλοφυλων	marg.	ok
 1kgdms	13:3	347	6	4	τὸν ἀλλόφυλον	13:3	6-7	τὸν ἀλλόφυλον	Theodoret.	substitution		των αλλοφυλων	Theodoret. l. cit.	ok
 1kgdms	13:3	347	6	5	τὸν ἐν τῷ βουνῷ	13:3	8	τὸν	19	omission	om	τον		ok
 1kgdms	13:3	347	6	5	τὸν ἐν τῷ βουνῷ	13:3	8	τὸν	144	omission	om	τον		ok
@@ -13889,13 +13942,14 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	71	agrees		Γαβεε		ok
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	74	agrees		Γαβεε	ita com. 5. cap. xiv.	ok
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	106	agrees		Γαβεε	ita com. 5. cap. xiv.	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	120	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	123	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	134	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	144	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	236	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	242	agrees		Γαβεε	(246. sic infra.)	ok
-1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	245	agrees		Γαβεε	(246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	120	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	123	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	134	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	144	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	236	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	242	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	245	agrees		Γαβεε	printed (246. sic infra.)	ok
+1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	246	agrees		Γαβεε	printed (246. sic infra.)	ok
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	247	agrees		Γαβεε		ok
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	Cat. Nic.	agrees		Γαβεε		ok
 1kgdms	13:18	350	4	8	Γαβαὲ	13:18	15	Γαβεὲ	121	substitution		Ιαβειν		ok
@@ -14120,8 +14174,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	14:1	351	4	10	εἰς Μεσσὰβ	14:1	19-20	εἰς Μεσσὰβ	19	substitution		την υποστασιν		ok
 1kgdms	14:1	351	4	10	εἰς Μεσσὰβ	14:1	19-20	εἰς Μεσσὰβ	144	substitution		εις την Μεσσαβ		ok
 1kgdms	14:1	351	4	10	εἰς Μεσσὰβ	14:1	19-20	εἰς Μεσσὰβ	247	substitution		εις μεσον		ok
-1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	56	substitution		Μεσαβ	sic infra 44, 106, 121, 242.	ok
-1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	246	substitution		Μεσαβ	sic infra 44, 106, 121, 242.	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	44	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	56	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	106	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	121	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	242	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
+1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	246	substitution		Μεσαβ	printed (sic infra 44, 106, 121, 242.)	ok
 1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	71	substitution		Μασεβ	a ∧-like mark before Μασεβ on copy B only, not on copy A: taken as a blemish	ok
 1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	82	substitution		την υποστασιν	sic infra	ok
 1kgdms	14:1	351	4	11	Μεσσὰβ	14:1	20	Μεσσὰβ	93	substitution		την υποστασιν	sic infra	ok
@@ -14257,9 +14315,13 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	14:4	351	7	13	καὶ ὀδοὺς πέτρας ἐκ τούτου 1°	14:4	21-25	καὶ ὀδοὺς πέτρας ἐκ τούτου	93	substitution		και ακρωτηριον πετρας εντευθεν	sic, præmisso και	ok
 1kgdms	14:4	351	7	13	καὶ ὀδοὺς πέτρας ἐκ τούτου 1°	14:4	21-25	καὶ ὀδοὺς πέτρας ἐκ τούτου	108	substitution		ακροτηριον πετρας εντευθεν	sic, nisi ακροτηριον	ok
 1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	X	substitution		ακρωτηριου εξοχας	marg.	ok
-1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	119	substitution		ὀδὸς	sic infra, 64, 92, 121, 236. Ald.	ok
-1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	144	substitution		ὀδὸς	sic infra, 64, 92, 121, 236. Ald.	ok
-1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	242	substitution		ὀδὸς	sic infra, 64, 92, 121, 236. Ald.	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	64	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	92	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	119	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	121	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	144	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	236	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
+1kgdms	14:4	352	1	1	ὀδοὺς 1°	14:4	22	ὀδοὺς	242	substitution		ὀδὸς	printed (sic infra, 64, 92, 121, 236. Ald.)	ok
 1kgdms	14:4	352	1	2	ὀδοὺς 1° — ὀδοὺς 2°				52	substitution		ὀδὸς πέτρας ἦν ἐκ τούτου· καὶ ὀδὸς		unmatched
 1kgdms	14:4	352	1	2	ὀδοὺς 1° — ὀδοὺς 2°				123	substitution		ὀδὸς πέτρας ἦν ἐκ τούτου· καὶ ὀδὸς		unmatched
 1kgdms	14:4	352	1	2	ὀδοὺς 1° — ὀδοὺς 2°				144	substitution		ὀδὸς πέτρας ἦν ἐκ τούτου· καὶ ὀδὸς		unmatched
@@ -14348,7 +14410,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	14:5	352	2	4	ἀπὸ Βορρᾶ	14:5	5-6	ἀπὸ βορρᾶ	74	substitution		απο Βορα		ok
 1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	X	substitution		ερχομενον		ok
 1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	29	substitution		ερχομενων		ok
-1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	121	substitution		ερχομενη	(123, 242. Cat. Nic. sic infra.); ambiguous: read as 123, 242, Cat. Nic. reading ερχομενη only at ἐρχομένῳ 2°, so not witnesses here	ok
+1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	121	substitution		ερχομενη	printed (123, 242. Cat. Nic. sic infra.)	ok
+1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	123	substitution		ερχομενη	printed (123, 242. Cat. Nic. sic infra.)	ok
+1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	242	substitution		ερχομενη	printed (123, 242. Cat. Nic. sic infra.)	ok
+1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	Cat. Nic.	substitution		ερχομενη	printed (123, 242. Cat. Nic. sic infra.)	ok
 1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	XI	substitution		ερχομενων	printed ἐρχομένῳ bis	ok
 1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	55	substitution		ερχομενων	printed ἐρχομένῳ bis	ok
 1kgdms	14:5	352	2	5	ἐρχομένῳ 1°	14:5	7	ἐρχομένῳ	56	substitution		ερχομενων	printed ἐρχομένῳ bis	ok
@@ -14630,7 +14695,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	14:10	353	1	5	εἰς χεῖρας				242	substitution		εις τας χειρας		unmatched
 1kgdms	14:10	353	1	5	εἰς χεῖρας				244	substitution		εις τας χειρας		unmatched
 1kgdms	14:10	353	1	5	εἰς χεῖρας				Cat. Nic.	substitution		εις τας χειρας		unmatched
-1kgdms	14:11	353	2	1	Μεσσὰβ	14:11	5	Μεσσὰφ	Cat. Nic.	substitution		Μεσαβ	(III. sic infra.)	ok
+1kgdms	14:11	353	2	1	Μεσσὰβ	14:11	5	Μεσσὰφ	III	substitution		Μεσαβ	printed (III. sic infra.)	ok
+1kgdms	14:11	353	2	1	Μεσσὰβ	14:11	5	Μεσσὰφ	Cat. Nic.	substitution		Μεσαβ	printed (III. sic infra.)	ok
 1kgdms	14:11	353	2	1	Μεσσὰβ	14:11	5	Μεσσὰφ	119	agrees		Μεσσαφ	sic infra	ok
 1kgdms	14:11	353	2	1	Μεσσὰβ	14:11	5	Μεσσὰφ	247	substitution		Βασαμ		ok
 1kgdms	14:11	353	2	2	καὶ λέγουσιν	14:11	8-9	καὶ λέγουσιν	19	substitution		και ειπον		ok
@@ -16432,15 +16498,16 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	15:3	360	1	3	καὶ Ἱερὶμ	15:3	8-9	καὶ Ἰερεὶμ	108	omission	om	και Ιεριμ		ok
 1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	II	agrees		Ιερειμ		ok
 1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	52	substitution		Ἰαρέμ	sic infra: interdum Ἰαρεῖμ	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	55	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	56	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	64	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	71	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	158	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	242	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	243	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	244	substitution		Ιαρειμ	(123. sic infra.)	ok
-1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	246	substitution		Ιαρειμ	(123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	55	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	56	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	64	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	71	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	123	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	158	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	242	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	243	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	244	substitution		Ιαρειμ	printed (123. sic infra.)	ok
+1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	246	substitution		Ιαρειμ	printed (123. sic infra.)	ok
 1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	92	substitution		Ιαριμ		ok
 1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	144	substitution		Ιαριμ		ok
 1kgdms	15:3	360	1	4	Ἱερὶμ	15:3	9	Ἰερεὶμ	236	substitution		Ιαριμ		ok
@@ -18749,7 +18816,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	17:1	368	4	6	εἰς Σοκχὼθ	17:1	11-12	εἰς Σοκχὼθ	236	substitution		εκ Σακχωθ		ok
 1kgdms	17:1	368	4	6	εἰς Σοκχὼθ	17:1	11-12	εἰς Σοκχὼθ	242	substitution		εκ Σοκχωθ		ok
 1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	III	substitution		Σογχω	sic infra	ok
-1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	44	substitution		Σοκχω	sic infra 106, 120, 134	ok
+1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	44	substitution		Σοκχω	printed (sic infra 106, 120, 134)	ok
+1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	106	substitution		Σοκχω	printed (sic infra 106, 120, 134)	ok
+1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	120	substitution		Σοκχω	printed (sic infra 106, 120, 134)	ok
+1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	134	substitution		Σοκχω	printed (sic infra 106, 120, 134)	ok
 1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	71	substitution		Σοχωθ	sic postea	ok
 1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	74	substitution		Σωκχω	sic postea	ok
 1kgdms	17:1	368	4	7	Σοκχὼθ 1°	17:1	12	Σοκχὼθ	82	substitution		Σοκωχ		ok
@@ -18760,7 +18830,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	17:1	368	4	8	τῆς Ἰουδαίας	17:1	13-14	τῆς Ἰδουμαίας	121	agrees		της Ιδουμαιας		ok
 1kgdms	17:1	368	4	8	τῆς Ἰουδαίας	17:1	13-14	τῆς Ἰδουμαίας	158	omission	om	της Ιουδαιας		ok
 1kgdms	17:1	368	4	9	καὶ παρεμβάλλουσιν	17:1	15-16	καὶ παρεμβάλλουσιν	158	omission	om	και παρεμβαλλουσιν		ok
-1kgdms	17:1	368	4	10	παρεμβάλλουσιν	17:1	16	παρεμβάλλουσιν	242	substitution		παρεμβαλουσιν	106. sic in com. seq.	ok
+1kgdms	17:1	368	4	10	παρεμβάλλουσιν	17:1	16	παρεμβάλλουσιν	106	substitution		παρεμβαλουσιν	printed (106. sic in com. seq.)	ok
+1kgdms	17:1	368	4	10	παρεμβάλλουσιν	17:1	16	παρεμβάλλουσιν	242	substitution		παρεμβαλουσιν	printed (106. sic in com. seq.)	ok
 1kgdms	17:1	368	4	11	παρεμβάλλουσιν — Ἐφερμέν	17:1	16-24	παρεμβάλλουσιν ἀνὰ μέσον Σοκχὼθ καὶ ἀνὰ μέσον Ἀζηκὰ Ἐφερμέμ	44	substitution		παρεμβ. εις Αζηκα εν Αφεσδομιμ		ok
 1kgdms	17:1	368	4	12	ἀναμέσον 1°				108	substitution		ανα		unmatched
 1kgdms	17:1	368	4	13	ἀναμέσον Σοκχὼθ, καὶ				158	omission	om	αναμεσον Σοκχωθ, και		unmatched
@@ -18855,7 +18926,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	17:3	368	6	1	Καὶ οἱ ἀλλόφυλοι				93	addition	+	παρατασσονται και		unmatched
 1kgdms	17:3	368	6	1	Καὶ οἱ ἀλλόφυλοι				108	addition	+	παρατασσονται και		unmatched
 1kgdms	17:3	368	6	2	ἵστανται	17:3	3	ἵστανται	XI	substitution		ισταντο		ok
-1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	29	substitution		εντευθεν	44, 82, 93, 108. sic infra	ok
+1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	29	substitution		εντευθεν	printed (44, 82, 93, 108. sic infra)	ok
+1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	44	substitution		εντευθεν	printed (44, 82, 93, 108. sic infra)	ok
+1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	82	substitution		εντευθεν	printed (44, 82, 93, 108. sic infra)	ok
+1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	93	substitution		εντευθεν	printed (44, 82, 93, 108. sic infra)	ok
+1kgdms	17:3	368	6	3	ἐνταῦθα 1°	17:3	7	ἐνταῦθα	108	substitution		εντευθεν	printed (44, 82, 93, 108. sic infra)	ok
 1kgdms	17:3	368	6	4	καὶ Ἰσραὴλ	17:3	8-9	καὶ Ἰσραὴλ	247	substitution		και ο Ισραηλ		ok
 1kgdms	17:3	368	6	5	καὶ Ἰσραὴλ — ἐνταῦθα 2°	17:3	8-14	καὶ Ἰσραὴλ ἵσταται ἐπὶ τοῦ ὄρους ἐνταῦθα	242	omission	om	και Ισραηλ — ενταυθα 2°	cum intermed.	ok
 1kgdms	17:3	368	6	5	καὶ Ἰσραὴλ — ἐνταῦθα 2°	17:3	8-14	καὶ Ἰσραὴλ ἵσταται ἐπὶ τοῦ ὄρους ἐνταῦθα	243	omission	om	και Ισραηλ — ενταυθα 2°	cum intermed.	ok
@@ -20467,8 +20542,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	17:35	372	7	3	Καὶ ἐξεπορ. ὀπ. αὐτοῦ	17:35	1-4	καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ	93	substitution		και εξηρχομην κατοπισθεν αυτου		ok
 1kgdms	17:35	372	7	3	Καὶ ἐξεπορ. ὀπ. αὐτοῦ	17:35	1-4	καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ	108	substitution		και εξηρχομην κατοπισθεν αυτου		ok
 1kgdms	17:35	372	7	3	Καὶ ἐξεπορ. ὀπ. αὐτοῦ	17:35	1-4	καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ	158	substitution		και εξηρχομην κατοπισθεν αυτου		ok
-1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	82	substitution		επατασσον	158. sic infra	ok
-1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	93	substitution		επατασσον	158. sic infra	ok
+1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	82	substitution		επατασσον	printed (158. sic infra)	ok
+1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	93	substitution		επατασσον	printed (158. sic infra)	ok
+1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	158	substitution		επατασσον	printed (158. sic infra)	ok
 1kgdms	17:35	372	7	4	ἐπάταξα 1°	17:35	6	ἐπάταξα	108	substitution		επατασσαν	ut videtur	ok
 1kgdms	17:35	372	7	5	αὐτὸν				108	omission	om	αυτον		ambiguous
 1kgdms	17:35	372	7	6	ἐξέσπασα	17:35	9	ἐξέσπασα	82	substitution		εξεσπων		ok
@@ -22063,7 +22139,16 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	18:17	378	9	1	μείζων				93	substitution		μειζον		unmatched
 1kgdms	18:17	378	9	2	Μερὼβ				19	substitution		Μελχολ	sic infra	unmatched
 1kgdms	18:17	378	9	2	Μερὼβ				108	substitution		Μελχολ	sic infra	unmatched
-1kgdms	18:17	378	9	2	Μερὼβ				243	substitution		Μεροβ	sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				52	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				74	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				82	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				93	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				106	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				120	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				134	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				236	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				243	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
+1kgdms	18:17	378	9	2	Μερὼβ				Cat. Nic.	substitution		Μεροβ	printed (sic postea, 52, 74, 82, 93, 106, 120, 134, 236. Ald. Cat. Nic.)	unmatched
 1kgdms	18:17	378	9	2	Μερὼβ				242	substitution		Βεροβ	sic infra	unmatched
 1kgdms	18:17	378	9	3	αὐτὴν δώσω σοι				19	substitution		και δωσω σοι αυτην		unmatched
 1kgdms	18:17	378	9	3	αὐτὴν δώσω σοι				82	substitution		και δωσω σοι αυτην		unmatched
@@ -27792,6 +27877,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	23:14	400	5	8	ἐν τῇ ἐρήμῳ ἐν τῷ ὄρει Ζὶφ	23:14	13-19	ἐν τῇ ἐρήμῳ ἐν τῷ ὄρει Ζείφ	82	substitution		εν τω ορει, εν τη ερημω Ζηφ	printed: sic, nisi Ζηφ	ok
 1kgdms	23:14	400	5	8	ἐν τῇ ἐρήμῳ ἐν τῷ ὄρει Ζὶφ	23:14	13-19	ἐν τῇ ἐρήμῳ ἐν τῷ ὄρει Ζείφ	93	transposition		εν τω ορει, εν τη ερημω Ζειφ	printed: sic, nisi Ζειφ	ok
 1kgdms	23:14	400	5	9	Ζὶφ	23:14	19	Ζείφ	II	agrees		Ζειφ	printed after II: (29. sic infra.)	ok
+1kgdms	23:14	400	5	9	Ζὶφ	23:14	19	Ζείφ	29	agrees		Ζειφ	printed after II: (29. sic infra.)	ok
 1kgdms	23:14	400	5	9	Ζὶφ	23:14	19	Ζείφ	56	agrees		Ζειφ	printed after II: (29. sic infra.)	ok
 1kgdms	23:14	400	5	9	Ζὶφ	23:14	19	Ζείφ	64	agrees		Ζειφ	printed after II: (29. sic infra.)	ok
 1kgdms	23:14	400	5	9	Ζὶφ	23:14	19	Ζείφ	121	agrees		Ζειφ	printed after II: (29. sic infra.)	ok
@@ -27985,7 +28071,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	23:18	401	4	7	εἰς οἶκον αὐτοῦ	23:18	15-17	εἰς οἶκον αὐτοῦ	134	substitution		εις τον οικον αυτου		ok
 1kgdms	23:18	401	4	7	εἰς οἶκον αὐτοῦ	23:18	15-17	εἰς οἶκον αὐτοῦ	144	substitution		εις τον οικον αυτου		ok
 1kgdms	23:18	401	4	7	εἰς οἶκον αὐτοῦ	23:18	15-17	εἰς οἶκον αὐτοῦ	158	substitution		εις τον οικον αυτου		ok
-1kgdms	23:19	401	5	1	Ζιφαῖοι	23:19	4	Ζειφαῖοι	121	agrees		Ζειφαιοι	printed: (II. sic infra.) before 121	ok
+1kgdms	23:19	401	5	1	Ζιφαῖοι	23:19	4	Ζειφαῖοι	II	agrees		Ζειφαιοι	printed (II. sic infra.) before 121	ok
+1kgdms	23:19	401	5	1	Ζιφαῖοι	23:19	4	Ζειφαῖοι	121	agrees		Ζειφαιοι	printed (II. sic infra.) before 121	ok
 1kgdms	23:19	401	5	1	Ζιφαῖοι	23:19	4	Ζειφαῖοι	106	substitution		Ζηφαιοι	sic infra	ok
 1kgdms	23:19	401	5	2	Ζιφαῖοι — λέγοντες	23:19	4-13	Ζειφαῖοι ἐκ τῆς αὐχμώδους πρὸς Σαοὺλ ἐπὶ τὸν βουνὸν λέγοντες	44	substitution		Ζηφαιοι προς Σαουλ λεγοντες		ok
 1kgdms	23:19	401	5	3	ἐπὶ τὸν	23:19	10-11	ἐπὶ τὸν	82	substitution		εις τον		ok
@@ -28035,10 +28122,18 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	23:19	401	5	16	τοῦ ἐκ δεξιῶν	23:19	33-35	τοῦ ἐκ δεξιῶν	82	substitution		τω εκ δεξιων		ok
 1kgdms	23:19	401	5	16	τοῦ ἐκ δεξιῶν	23:19	33-35	τοῦ ἐκ δεξιῶν	108	substitution		τω εκ δεξιων		ok
 1kgdms	23:19	401	5	16	τοῦ ἐκ δεξιῶν	23:19	33-35	τοῦ ἐκ δεξιῶν	93	omission	om	του εκ δεξιων		ok
-1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	44	substitution		του Ιεσσεμουν	printed: (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
-1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	74	substitution		του Ιεσσεμουν	printed: (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
-1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	82	substitution		του Ιεσσεμουν	printed: (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
-1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	108	substitution		του Ιεσσεμουν	printed: (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	XI	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	44	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	56	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	64	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	74	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	82	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	106	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	108	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	120	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	134	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	144	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
+1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	242	substitution		του Ιεσσεμουν	printed (XI, 56, 64, 106, 120, 134, 144, 242. Compl. sic infra.)	ok
 1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	29	substitution		του Ιεσσαιμουν	sic infra	ok
 1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	71	substitution		του Ιεσσαιμουν	sic infra	ok
 1kgdms	23:19	401	5	17	τοῦ Ἰεσσαιμοῦ	23:19	36-37	τοῦ Ἰεσσαιμού	119	substitution		του Ιεσσαιμουν	sic infra	ok
@@ -28413,12 +28508,17 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	24:1	403	2	2	Καὶ ἀνέση				93	substitution		και ανεβη		unmatched
 1kgdms	24:1	403	2	2	Καὶ ἀνέση				108	substitution		και ανεβη		unmatched
 1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	II	agrees		Ενγαδδει		ok
-1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	44	substitution		Γαδδι	(108. sic infra)	ok
-1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	121	substitution		Γαδδι	(108. sic infra)	ok
-1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	242	substitution		εν Γαδδει	sic in com. seq. 56, 119.	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	44	substitution		Γαδδι	printed (108. sic infra)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	108	substitution		Γαδδι	printed (108. sic infra)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	121	substitution		Γαδδι	printed (108. sic infra)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	56	substitution		εν Γαδδει	printed (sic in com. seq. 56, 119.)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	119	substitution		εν Γαδδει	printed (sic in com. seq. 56, 119.)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	242	substitution		εν Γαδδει	printed (sic in com. seq. 56, 119.)	ok
 1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	82	substitution		Γαδδει	sic infra	ok
 1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	93	substitution		Γαδδει	sic infra	ok
-1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	Cat. Nic.	substitution		ἐν Γαδδί	sic postea, 123, 243. Compl.	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	123	substitution		ἐν Γαδδί	printed (sic postea, 123, 243. Compl.)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	243	substitution		ἐν Γαδδί	printed (sic postea, 123, 243. Compl.)	ok
+1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	Cat. Nic.	substitution		ἐν Γαδδί	printed (sic postea, 123, 243. Compl.)	ok
 1kgdms	24:1	403	2	3	Ἐνγαδδί	24:1	19	Ἐνγάδδει	247	substitution		ἐνγαδδίοις		ok
 1kgdms	24:2	403	3	1	Tot. com.	24:2	1-23	καὶ ἔλαβεν μεθ’ ἑαυτοῦ τρεῖς χιλιάδας ἀνδρῶν ἐκλεκτοὺς ἐκ παντὸς Ἰσραήλ καὶ ἐπορεύθη ζητεῖν τὸν Δαυεὶδ καὶ τοὺς ἄνδρας αὐτοῦ ἐπὶ πρόσωπον Ἐδδαιέμ	144	omission	om	Tot. com.		ok
 1kgdms	24:2	403	3	2	Καὶ ἐγενήθη				19	substitution		και εγενετο		unmatched
@@ -29086,11 +29186,15 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	24:13	405	2	8	καὶ ἡ χείρ μου	24:13	11-14	καὶ ἡ χείρ μου	246	substitution		η δε χειρ μου	Theodoret. l. cit.	ok
 1kgdms	24:13	405	2	8	καὶ ἡ χείρ μου	24:13	11-14	καὶ ἡ χείρ μου	247	substitution		η δε χειρ μου	Theodoret. l. cit.	ok
 1kgdms	24:13	405	2	8	καὶ ἡ χείρ μου	24:13	11-14	καὶ ἡ χείρ μου	Theodoret.	substitution		η δε χειρ μου	Theodoret. l. cit.	ok
-1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	29	substitution		ουκ εστιν	(245, 246. sic com. seq.)	ok
-1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	56	substitution		ουκ εστιν	(245, 246. sic com. seq.)	ok
-1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	119	substitution		ουκ εστιν	(245, 246. sic com. seq.)	ok
-1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	244	substitution		ουκ εστιν	(245, 246. sic com. seq.)	ok
-1kgdms	24:13	405	2	10	ἐπὶ σὲ	24:13	17-18	ἐπὶ σέ	II	substitution		επι σοι	(121, 247. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	29	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	56	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	119	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	244	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	245	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	9	οὐκ ἔσται	24:13	15-16	οὐκ ἔσται	246	substitution		ουκ εστιν	printed (245, 246. sic com. seq.)	ok
+1kgdms	24:13	405	2	10	ἐπὶ σὲ	24:13	17-18	ἐπὶ σέ	II	substitution		επι σοι	printed (121, 247. sic com. seq.)	ok
+1kgdms	24:13	405	2	10	ἐπὶ σὲ	24:13	17-18	ἐπὶ σέ	121	substitution		επι σοι	printed (121, 247. sic com. seq.)	ok
+1kgdms	24:13	405	2	10	ἐπὶ σὲ	24:13	17-18	ἐπὶ σέ	247	substitution		επι σοι	printed (121, 247. sic com. seq.)	ok
 1kgdms	24:14	405	3	1	Καθὼς λέγεται				92	substitution		καθως λεγει		unmatched
 1kgdms	24:14	405	3	1	Καθὼς λέγεται				123	substitution		καθως λεγει		unmatched
 1kgdms	24:14	405	3	1	Καθὼς λέγεται				144	substitution		καθως λεγει		unmatched
@@ -29432,13 +29536,21 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	25:1	406	6	7	ἐν Ἀρμαθαίμ	25:1	17-18	ἐν Ἁρμαθάιμ	246	substitution		εις Αρμαθαιμ		ok
 1kgdms	25:1	406	6	7	ἐν Ἀρμαθαίμ	25:1	17-18	ἐν Ἁρμαθάιμ	247	substitution		ἐν Ῥαμᾶ εἰ Ἀρμαθαὶμ	sic	ok
 1kgdms	25:1	406	6	8	καὶ ἀνέστη Δαυίδ, καὶ κατέβη	25:1	19-23	καὶ ἀνέστη Δαυεὶδ καὶ κατέβη	247	substitution		και κατεβη Δαυιδ		ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	44	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	106	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	120	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	134	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	236	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	245	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
-1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	Cat. Nic.	agrees		Μααν	sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	XI	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	44	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	64	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	71	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	106	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	119	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	120	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	134	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	144	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	236	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	242	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	243	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	244	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	245	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
+1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	Cat. Nic.	agrees		Μααν	printed (sic infra XI, 64, 71, 119, 144, 242, 243, 244. Ald.)	ok
 1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	19	substitution		την επηκοον		ok
 1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	82	substitution		την επηκοον		ok
 1kgdms	25:1	406	6	9	Μαών	25:1	27	Μαάν	93	substitution		την επηκοον		ok
@@ -31275,11 +31387,24 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	26:1	413	4	11	κατὰ πρόσωπον	26:1	26-27	κατὰ πρόσωπον	134	addition	pr	τω		ok
 1kgdms	26:1	413	4	11	κατὰ πρόσωπον	26:1	26-27	κατὰ πρόσωπον	246	addition	pr	τω		ok
 1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	II	agrees		του Ιεσσαιμου		ok
-1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	56	substitution		Ιεσεμουν	44. sic infra.	ok
+1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	44	substitution		Ιεσεμουν	printed (44. sic infra.)	ok
+1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	56	substitution		Ιεσεμουν	printed (44. sic infra.)	ok
 1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	108	substitution		Ιεσσεμουν		ok
 1kgdms	26:1	413	4	12	τοῦ Ἰεσσεμοῦ	26:1	28-29	τοῦ Ἰεσσαιμού	236	substitution		Ιεσσεμουν		ok
-1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	158	substitution		Ιεσσεμουν	sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.	ok
-1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	55	substitution		Ιεσσαιμουν	sic infra 29, 243.	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	XI	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	64	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	74	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	82	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	93	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	119	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	120	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	134	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	144	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	158	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	242	substitution		Ιεσσεμουν	printed (sic postea XI, 64, 74, 82, 93, 119, 120, 134, 144, 242. Compl.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	29	substitution		Ιεσσαιμουν	printed (sic infra 29, 243.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	55	substitution		Ιεσσαιμουν	printed (sic infra 29, 243.)	ok
+1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	243	substitution		Ιεσσαιμουν	printed (sic infra 29, 243.)	ok
 1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	71	substitution		Ιεσσαμουν		ok
 1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	92	substitution		Γεσεμουν	in seq. Ιεσσεμουν	ok
 1kgdms	26:1	413	4	13	Ἰεσσεμοῦ	26:1	29	Ἰεσσαιμού	121	agrees		Ιεσσαιμου	sic infra	ok
@@ -31469,7 +31594,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	26:5	414	1	10	ἐκάθευδεν 2°	26:5	23	ἐκάθευδεν	144	substitution		καθευδεν		ok
 1kgdms	26:5	414	1	10	ἐκάθευδεν 2°	26:5	23	ἐκάθευδεν	247	substitution		εκαθητο		ok
 1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	56	substitution		εν τη λαπινη		ok
-1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	Cat. Nic.	substitution		εν λαμπινη	74. sic infra.	ok
+1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	74	substitution		εν λαμπινη	printed (74. sic infra.)	ok
+1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	Cat. Nic.	substitution		εν λαμπινη	printed (74. sic infra.)	ok
 1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	108	substitution		εν λαπηνη	sic infra	ok
 1kgdms	26:5	414	1	11	ἐν λαμπήνῃ	26:5	24-25	ἐν λαμπήνῃ	246	substitution		εν τη λαμπηνη		ok
 1kgdms	26:5	414	1	12	λαμπήνῃ	26:5	25	λαμπήνῃ	121	substitution		λαμπ.νη	lit. eras. et inserta ι ab al. m. et sic infra.	ok
@@ -31485,7 +31611,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	26:6	414	2	2	καὶ εἶπε				158	omission	om	καὶ εἶπε		unmatched
 1kgdms	26:6	414	2	3	πρὸς Ἀβιμέλ. τ. Χετ. καὶ				144	omission	om	πρὸς Ἀβιμέλ. τ. Χετ. καὶ		unmatched
 1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	106	substitution		Αμεσσα		ok
-1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	Theodoret.	substitution		Αβεσα	l. cit.; 158. Slav. Ostrog. sic infra.	ok
+1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	158	substitution		Αβεσα	l. cit.; printed (158. Slav. Ostrog. sic infra.)	ok
+1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	Theodoret.	substitution		Αβεσα	l. cit.; printed (158. Slav. Ostrog. sic infra.)	ok
 1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	244	substitution		Αβισσα	sic infra	ok
 1kgdms	26:6	414	2	4	Ἀβεσσὰ 1°	26:6	12	Ἀβεσσὰ	247	substitution		Αβεσσαϊ	sic postea	ok
 1kgdms	26:6	414	2	5	Σαρουΐας	26:6	14	Σαρουίας	XI	substitution		Σαρουι		ok
@@ -32617,7 +32744,15 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	27:6	418	5	1	Καὶ ἔδωκεν αὐτῷ	27:6	1-3	καὶ ἔδωκεν αὐτῷ	247	addition	+	Αχους		ok
 1kgdms	27:6	418	5	2	αὐτῷ &c. ad fin. com.	27:6	3	αὐτῷ	44	substitution		αὐτῷ την Σικελατ εως της ημερας ταυτης		ok
 1kgdms	27:6	418	5	3	ἐν τῇ ἡμέρᾳ	27:6	4	ἐν	74	omission	om	εν		ok
-1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	71	substitution		Σικελαγ	sic infra (29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	29	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	71	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	74	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	106	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	119	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	134	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	242	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	243	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
+1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	247	substitution		Σικελαγ	printed (sic infra 29, 74, 106, 119, 134, 242, 243, 247)	ok
 1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	55	substitution		Σεκελαγ	ita in seq.	ok
 1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	64	substitution		Σεκελαγ	ita in seq.	ok
 1kgdms	27:6	418	5	4	Σεκελὰκ 1°	27:6	9	Σεκελάκ	92	substitution		Σεκελαγ	ita in seq.	ok
@@ -36315,9 +36450,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	243	substitution		Βαιθσαν		ok
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	244	substitution		Βαιθσαν		ok
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	29	substitution		Βαιθσαν	infra ut in Ed.	ok
-1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	74	substitution		Βεθσαμ	sic infra 44, 120	ok
-1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	106	substitution		Βεθσαμ	sic infra 44, 120	ok
-1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	134	substitution		Βεθσαμ	sic infra 44, 120	ok
+1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	44	substitution		Βεθσαμ	printed (sic infra 44, 120)	ok
+1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	74	substitution		Βεθσαμ	printed (sic infra 44, 120)	ok
+1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	106	substitution		Βεθσαμ	printed (sic infra 44, 120)	ok
+1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	120	substitution		Βεθσαμ	printed (sic infra 44, 120)	ok
+1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	134	substitution		Βεθσαμ	printed (sic infra 44, 120)	ok
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	82	substitution		Βαιθσαμαν		ok
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	119	substitution		Βαιθσαμυς	sic postea	ok
 1kgdms	31:10	431	3	8	Βαιθσάμ	31:10	17	Βαιθέμ	121	substitution		Βαιθηλ		ok

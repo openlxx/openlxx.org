@@ -7,6 +7,8 @@ import { ROWS_HEADER } from "./swete-apparatus.js";
 import {
   type BmLeafFacts,
   LUCIANIC,
+  cites,
+  decide,
   dictionary,
   groupOf,
   lucianicOutputs,
@@ -63,6 +65,47 @@ const bm = (witness: string, rest: string) => `2kgdms|10:2|150|1|1|${rest.replac
 const sub = (w: string) => bm(w, "ελεος|10:2|2|ἔλεος|W|substitution||ελεον||ok");
 
 describe("rule 4", () => {
+  it("keeps a reading the owner ruled to stand where the editions disagree (#423)", () => {
+    const words = (verse: string) =>
+      ["τοῦ", "πορευθῆναι"].map((word, i) => ({
+        ref: `judg.${verse.replace(":", ".")}`,
+        n: i + 1,
+        pre: "",
+        word,
+        post: "",
+      }));
+    // Brooke–McLean: πορευθηναι] απελθειν; Holmes–Parsons: τοῦ πορευθῆναι] απελθειν
+    const unit = (verse: string) => {
+      const rows = (hp: boolean) =>
+        (hp ? ["54", "75"] : ["g", "n"]).map((w) =>
+          row(
+            hp
+              ? `judg|${verse}|1|1|1|τοῦ πορευθῆναι|${verse}|1-2|τοῦ πορευθῆναι|${w}|substitution||απελθειν||ok`
+              : `judg|${verse}|1|1|1|πορευθηναι|${verse}|2|πορευθῆναι|${w}|substitution||απελθειν||ok`
+          )
+        );
+      const read = (edition: "brooke-mclean" | "holmes-parsons") =>
+        cites(
+          edition,
+          "judg",
+          rows(edition === "holmes-parsons"),
+          new Map([[verse, words(verse)]]),
+          [{ book: "judg", from: "1:1", to: "21:25" }],
+          dictionary([])
+        ).cites;
+      return decide(
+        "judg",
+        verse,
+        words(verse),
+        [...read("brooke-mclean"), ...read("holmes-parsons")],
+        () => false
+      )[0];
+    };
+    expect(unit("19:7").result).toBe("not applied");
+    expect(unit("19:8").result).toBe("adopted");
+    expect(unit("19:8").why).toMatch(/owner ruled/u);
+  });
+
   it("adopts the group's reading where two or more agree; b is 19 and 108", () => {
     const { text, words, report } = run([sub("b")]);
     // b (19, 108) against o c₂ e₂ silent: 2 against 3 for B

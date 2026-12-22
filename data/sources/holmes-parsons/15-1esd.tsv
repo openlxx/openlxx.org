@@ -2215,7 +2215,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1esd	3:6	15	3	4	βυσσίνην	3:6	17	βυσσίνην	245	substitution		βυσσινον		ok
 1esd	3:6	15	3	5	καὶ μανιάκην	3:6	18-19	καὶ μανιάκην	134	substitution		και μανιακιν		ok
 1esd	3:6	15	3	6	περὶ τὸν τράχηλον	3:6	20-22	περὶ τὸν τράχηλον	58	addition	+	αυτου		ok
-1esd	3:7	15	4	1	Δαρείου 1°	3:7	4	Δαρείου	245	substitution		Δαρειω	1° not printed (after καθιεῖται); (58. sic infra): 58 reads so later, not here	ok
+1esd	3:7	15	4	1	Δαρείου 1°	3:7	4	Δαρείου	58	substitution		Δαρειω	1° not printed (after καθιεῖται); printed (58. sic infra)	ok
+1esd	3:7	15	4	1	Δαρείου 1°	3:7	4	Δαρείου	245	substitution		Δαρειω	1° not printed (after καθιεῖται); printed (58. sic infra)	ok
 1esd	3:7	15	4	2	διὰ τὴν σοφίαν αὐτοῦ	3:7	5-8	διὰ τὴν σοφίαν αὐτοῦ	XI	substitution		δια την σοφιαν εαυτου		ok
 1esd	3:7	15	4	3	διὰ τὴν σοφίαν αὐτοῦ	3:7	8	αὐτοῦ	44	omission	om	αυτου		ok
 1esd	3:7	15	4	3	διὰ τὴν σοφίαν αὐτοῦ	3:7	8	αὐτοῦ	74	omission	om	αυτου		ok
@@ -3431,7 +3432,13 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1esd	4:52	19	10	8	δέκα κατ' ἐνιαυτόν	4:52	18-20	δέκα κατ’ ἐνιαυτόν	64	transposition		κατ' ενιαυτον δεκα		ok
 1esd	4:52	19	10	8	δέκα κατ' ἐνιαυτόν	4:52	18-20	δέκα κατ’ ἐνιαυτόν	243	transposition		κατ' ενιαυτον δεκα		ok
 1esd	4:52	19	10	8	δέκα κατ' ἐνιαυτόν	4:52	18-20	δέκα κατ’ ἐνιαυτόν	248	transposition		κατ' ενιαυτον δεκα		ok
-1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	58	substitution		τοις προβαινουσιν	(44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	44	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	58	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	64	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	74	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	106	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	121	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
+1esd	4:53	19	11	1	τοῖς προσβαίνουσιν 1°	4:53	3-4	τοῖς προσβαίνουσιν	134	substitution		τοις προβαινουσιν	printed (44, 64, 74, 106, 121, 134. Ald. sic infra.)	ok
 1esd	4:53	19	11	2	ἀπὸ τῆς Βαβυλωνίας	4:53	6	τῆς	44	omission	om	της		ok
 1esd	4:53	19	11	2	ἀπὸ τῆς Βαβυλωνίας	4:53	6	τῆς	74	omission	om	της		ok
 1esd	4:53	19	11	3	ὑπάρχειν τὴν	4:53	11-12	ὑπάρχειν τὴν	44	substitution		υπαρχειν τε και την		ok

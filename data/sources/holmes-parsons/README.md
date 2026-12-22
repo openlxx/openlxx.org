@@ -157,7 +157,7 @@ H-P number or a listed Greek Father:
 
 Editorial Latin is read and used, not transcribed as a reading: `∧` (om.),
 `+` (adds), `præmitt.` (adds before), `Tr.` (transposes), `sic`, `sic
-infra`/`postea`/`constanter` (the manuscript spells it so later too), `in
+infra`/`postea`/`constanter` (the manuscript reads so here and later), `in
 marg.`, `manus rec.`, `pro lit. erasa` and the like go in `marks`.
 
 ## Notes file format
@@ -192,13 +192,16 @@ ref	lemma	op	reading	witnesses	marks
   ου, ϛ στ, ϗ και; the ligatures of the italic Greek in letters); a lost
   letter as `.`.
 - `witnesses`: the Greek manuscripts and Fathers that have the reading
-  here, comma-separated as printed. A list in parentheses after `sic infra`
-  or `sic postea` names manuscripts that read so *elsewhere*, not here: it
-  goes in `marks`, not `witnesses` (`Χελλαιων (sic infra, X, XI, 15 ...)
-  131` is 131 alone). A parenthesized manuscript with a remark on its
-  reading *here* (`(56. ex emend.)`, `(primo: habet m. rec. 16.)`, `(63.
-  ut videtur)`) is a witness, on a line of its own with the remark in
-  `marks`.
+  here, comma-separated and in number order. One in parentheses with `sic
+  infra`, `sic postea`, `sic alibi` or `sic in com. seq.` reads so *here
+  and* further on, so it is a witness on the same line as the others, with
+  the print quoted in `marks` (#423): `55, (57. sic infra.) 77` is 55, 57
+  and 77, marked `printed 55, (57. sic infra.) 77`, and `Χελλαιων (sic
+  infra, X, XI, 15 ...) 131` is X, XI, 15 and the rest with 131. The
+  versions and editions in such a list stay out. A parenthesized
+  manuscript with a remark on its reading here only (`(56. ex emend.)`,
+  `(primo: habet m. rec. 16.)`, `(63. ut videtur)`) is a witness on a line
+  of its own, with the remark in `marks`.
 - `marks`: the editorial Latin that goes with it, as printed, and
   `ambiguous: <why>` where the print is doubtful.
 - A Greek Father not yet in `GREEK_FATHERS` is added there, never left as
@@ -243,8 +246,8 @@ verses.
 | | |
 |---|---|
 | Leaves | 14 (13 read from copy B, 1 from copy A) |
-| Note lines | 1,583 (about 115 a leaf) |
-| Rows | 4,872, of 977 notes; 4,377 `ok` |
+| Note lines | 1,586 (about 115 a leaf) |
+| Rows | 4,920, of 977 notes; 4,413 `ok` |
 | Witnesses | 41 manuscripts (II, III, X, XI and 37 minuscules) and 3 Greek Fathers (`Cat. Nic.`, `Theodoret.`, `Theophylact.`) |
 | Lemmas not our text | 254: 173 matched by spelling, 2 in the verse before (3:1 as our 2:23), 74 unmatched, 5 ambiguous (a word twice in the verse with no `1°`) |
 | Doubtful print | 24 `ambiguous:` marks |
@@ -307,12 +310,12 @@ Hexaplaric margins and remarks on the Three) is left out, as in Ruth.
 | | |
 |---|---|
 | Leaves | 127 |
-| Note lines | 14,057 |
-| Rows | 36,410; 30,033 `ok` |
+| Note lines | 14,058 |
+| Rows | 36,547; 30,158 `ok` |
 | Witnesses | 37 manuscripts (II, III, X, XI and 33 minuscules) and 21 Greek Fathers |
-| Lucianic rows | 19: 1,355; 82: 2,197; 93: 2,703; 108: 2,411 (127 is cited only in the Addenda, chapter 1) |
+| Lucianic rows | 19: 1,357; 82: 2,201; 93: 2,709; 108: 2,416 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 2,693: 1,377 matched by spelling, 68 in a neighboring verse, 1,186 unmatched, 62 ambiguous |
-| Doubtful print | 110 `ambiguous:` marks |
+| Doubtful print | 109 `ambiguous:` marks |
 
 The Sixtine prints passages that B, and so Swete, leaves out: 394 of
 the 1,186 unmatched lemmas are in chapters 17–18 (B lacks 17:12–31,
@@ -342,10 +345,10 @@ at about a dozen places and left out; Jacob of Nisibis (Syriac) and the
   includit`, `post hæc est rasura`, a margin "a prima manu") has the
   lemma's words as its reading and an empty op; it loads as `agrees`.
 - A manuscript in parentheses with `sic infra`, `sic postea` or `sic in
-  seq.` (`(242. sic infra.)`) reads so elsewhere, not here: it is in marks
-  only. `(108. sic constanter.)`, `(119, ita semper.)` read so here too
-  and are witnesses. All 151 such lines in 1 Kingdoms were checked again
-  on the images; 6 were wrong (one of them a false 108) and are fixed.
+  seq.` (`(242. sic infra.)`) is a witness here, as are `(108. sic
+  constanter.)` and `(119, ita semper.)`. The book was first done with the
+  opposite rule; #423 put the manuscripts back (see
+  [below](#sic-infra-423)).
 - "sic, nisi X" / "sic, sine X" / "sic, cum X pro Y" after a reading: the
   cited witness's reading is written out with the change applied, the
   Latin in marks. A spot check in 2 Kingdoms found an agent that had
@@ -384,10 +387,10 @@ out, as before. From 10:1 this is one of B's *kaige* stretches (#222).
 | | |
 |---|---|
 | Leaves | 102 |
-| Note lines | 12,444 |
-| Rows | 35,954; 32,553 `ok` |
+| Note lines | 12,445 |
+| Rows | 36,229; 32,783 `ok` |
 | Witnesses | 33 manuscripts (II, III, X, XI and 29 minuscules) and 13 Greek Fathers |
-| Lucianic rows | 19: 1,693; 82: 2,460; 93: 2,966; 108: 2,708 (127 is cited only in the Addenda, chapter 1) |
+| Lucianic rows | 19: 1,695; 82: 2,465; 93: 2,977; 108: 2,714 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 1,920: 1,338 matched by spelling, 8 in a neighboring verse, 497 unmatched (spread through the book), 77 ambiguous |
 | Doubtful print | 95 `ambiguous:` marks |
 
@@ -398,8 +401,8 @@ a reading, not a witness number: 11 of them on one leaf whose agent had
 copied the base reading for "sic, nisi X" instead of applying X. All 358
 such lines in the book were then checked: 43 were unapplied (24 with a
 Lucianic witness) and are fixed, as are the spot check's other errors. The
-`sic infra` lines (199) were checked again on the images and were all
-right.
+`sic infra` lines (199) were checked again on the images; their
+parenthesized manuscripts became witnesses with #423.
 
 **Printed oddities kept as printed and flagged** (`ambiguous:`): 85 in
 "19, 85, 93, 108" at 20:17 (82?), 147 once and
@@ -419,10 +422,10 @@ B's second *kaige* stretch (#222).
 | | |
 |---|---|
 | Leaves | 110 |
-| Note lines | 12,401 |
-| Rows | 32,356; 27,041 `ok` |
+| Note lines | 12,402 |
+| Rows | 32,559; 27,213 `ok` |
 | Witnesses | 36 manuscripts (II, III, XI and 33 minuscules; X is not cited) and 14 Greek Fathers |
-| Lucianic rows | 19: 1,441; 82: 1,715; 93: 2,450; 108: 2,000 (127 is cited only in the Addenda, chapter 1) |
+| Lucianic rows | 19: 1,445; 82: 1,722; 93: 2,457; 108: 2,009 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 2,997: 1,135 matched by spelling, 633 in another verse (most by the numbering below), 1,053 unmatched, 176 ambiguous |
 | Doubtful print | 96 `ambiguous:` marks |
 
@@ -451,7 +454,8 @@ opening of 4 Kingdoms after 22:54, later erased.
 654) were transcribed again from the image and compared: **9 errors in
 3,231 rows (0.28%)**, **none in the 738 Lucianic rows**. All were
 readings; all are fixed. The 220 "sic, nisi" lines were checked again (5
-were unapplied, none Lucianic) and the 243 `sic infra` lines (all right).
+were unapplied, none Lucianic) and the 243 `sic infra` lines (their
+parenthesized manuscripts became witnesses with #423).
 
 **"Theod."** Several notes print `Theod. l. cit.` or `Theod. Q. … in 3
 Reg.` in a run of Theodoret's citations; these are taken as Theodoret
@@ -472,12 +476,12 @@ where they stopped, and three of the leaves they finished then (731, 744,
 | | |
 |---|---|
 | Leaves | 100 |
-| Note lines | 11,505 |
-| Rows | 31,798; 28,391 `ok` |
+| Note lines | 11,507 |
+| Rows | 31,982; 28,546 `ok` |
 | Witnesses | 38 manuscripts (II, III, XI and 35 minuscules) and 9 Greek Fathers |
-| Lucianic rows | 19: 1,916; 82: 2,134; 93: 2,927; 108: 2,669 (127 is cited only in the Addenda, chapter 1) |
+| Lucianic rows | 19: 1,921; 82: 2,142; 93: 2,936; 108: 2,676 (127 is cited only in the Addenda, chapter 1) |
 | Lemmas not our text | 1,878: 1,296 matched by spelling, 12 in a neighboring verse, 479 unmatched (spread through the book), 91 ambiguous |
-| Doubtful print | 93 `ambiguous:` marks |
+| Doubtful print | 92 `ambiguous:` marks |
 
 **For the manuscripts' history** (#222): 19 puts 1:1 at the end of 3
 Kingdoms ("ponit ad calcem libri præced."); 19, 82, 93 and 108 move 13:12–13
@@ -491,7 +495,8 @@ errors in 4,002 rows (1.2%)**, **6 in the 1,271 Lucianic rows**. 41 of the
 22:2 that belong to 22:1, where the text margin's "2." misled the reader.
 Without it, 8 in 4,002 (0.2%), none Lucianic and no wrong witness number.
 All are fixed. The 215 "sic, nisi" lines and the 186 `sic infra` lines
-were checked again and were all right.
+were checked again (the parenthesized manuscripts of the latter became
+witnesses with #423).
 
 ## Judges
 
@@ -507,12 +512,12 @@ appendix to Judges.
 | | |
 |---|---|
 | Leaves | 130 |
-| Note lines | 16,200 |
-| Rows | 56,867; 53,009 `ok` |
+| Note lines | 16,204 |
+| Rows | 57,208; 53,309 `ok` |
 | Witnesses | 45 manuscripts (II, III, IV, X, XI and 40 minuscules) and 9 Greek Fathers |
-| Lucianic rows | 54: 2,261; 59: 1,483; 75: 2,929; 82: 1,802 (and, not of the group in Judges, 19: 1,441; 108: 2,039) |
+| Lucianic rows | 54: 2,273; 59: 1,491; 75: 2,941; 82: 1,814 (and, not of the group in Judges, 19: 1,443; 108: 2,046) |
 | Lemmas not our text | 1,990: 1,432 matched by spelling, 19 in a neighboring verse, 468 unmatched, 71 ambiguous |
-| Doubtful print | 130 `ambiguous:` marks |
+| Doubtful print | 129 `ambiguous:` marks |
 
 **The preface** (copy B pages 3–4) gives what each manuscript has: 54,
 75, 82 and 108 are complete; 59 ends at 21:7 ("hîc definit Codex MS. 59");
@@ -553,8 +558,8 @@ only as "cætera cum Alex." (an edition) is not spelled out.
   margin, 1 `pr` written as a reading. No witness number was wrong. All are
   fixed. Then, book-wide:
   - the 663 "sic, nisi" lines were checked again on the images (1 unapplied)
-    and the 242 `sic infra` lines (7 wrong: a parenthesized witness taken
-    for a witness here, one of them a false 59 at 9:1);
+    and the 242 `sic infra` lines (their parenthesized manuscripts became
+    witnesses with #423);
   - the 588 margin lines (3 text lines missing, one of them 75 at 8:7);
   - the notes at every leaf's top and foot (1 line twice, 1 reading);
   - every line citing a rarely cited number (62, 74, 78, 107, 120; one
@@ -583,7 +588,7 @@ and at 4:1.
 |---|---|
 | Leaves | 13 |
 | Note lines | 1,281 |
-| Rows | 4,448; 4,192 `ok` |
+| Rows | 4,449; 4,193 `ok` |
 | Witnesses | 26 manuscripts (III, XII and 24 minuscules) and 14 Greek Fathers |
 | Most cited group | 22: 294, 36: 317, 48: 292, 51: 315, 62: 332, 96: 293, 231: 313 rows |
 | Lemmas not our text | 156: 107 matched by spelling, 9 in a neighboring verse, 40 unmatched |
@@ -837,7 +842,7 @@ cited; the only version is the Armenian (the Codices Sergii), left out.
 |---|---|
 | Leaves | 18 (17 and the Addenda) |
 | Note lines | 1,832 |
-| Rows | 2,880; 2,281 `ok` |
+| Rows | 2,881; 2,282 `ok` |
 | Witnesses | 13 manuscripts (III, 10 minuscules, and 125 and 234 from the Addenda) |
 | Lemmas not our text | 489: 309 matched by spelling, 1 in the next verse, 179 unmatched |
 | Doubtful print | 12 `ambiguous:` marks |
@@ -1089,7 +1094,7 @@ kept in marks.
 |---|---|
 | Leaves | 32 (30 and the two pages copy A lacks) |
 | Note lines | 3,290 |
-| Rows | 5,637; 5,250 `ok` |
+| Rows | 5,638; 5,251 `ok` |
 | Witnesses | 25 manuscripts (II, III, XI, 18 minuscules, with 93 and 108 in two texts each) and 3 Greek Fathers (Origen, Athanasius, Chrysostom) |
 | Lemmas not our text | 123 unmatched of 2,199: the Sixtine's wording or word order, and spans over several of our lettered verses |
 | Doubtful print | 97 `ambiguous:` marks, most of them a bare 93 or 108 |
@@ -1204,7 +1209,7 @@ times at 2:3–2:12, before the preface says it begins, kept as printed,
 |---|---|
 | Leaves | 38 (37 and the Addenda) |
 | Note lines | 5,292 |
-| Rows | 11,211; 9,080 `ok` |
+| Rows | 11,218; 9,087 `ok` |
 | Witnesses | 25 manuscripts (II, III, XI, 19 minuscules, 125 from the Addenda, and the doubtful 131 and 254) and 4 Greek Fathers (Cyril of Alexandria, Theodoret, also from the Catena Nicephori, Athanasius, Didymus) |
 | Lemmas not our text | 394 of 2,892 (382 unmatched, 12 ambiguous): the Sixtine's names and fused numbers in the lists of chapters 5, 8 and 9, where our text follows B, and words our text lacks |
 | Doubtful print | 58 `ambiguous:` marks |
@@ -1271,7 +1276,7 @@ probably misprints: kept, `ambiguous:`.
 |---|---|
 | Leaves | 41 (40 and the Addenda) |
 | Note lines | 4,749 |
-| Rows | 8,200; 6,225 `ok` |
+| Rows | 8,203; 6,228 `ok` |
 | Witnesses | 16 manuscripts (III, 13 minuscules, 125 and 234 from the Addenda; and the doubtful 63 and 92) and 2 Greek Fathers (Origen, Theodoret) |
 | Lemmas not our text | 433 of 3,199 (432 unmatched, 1 ambiguous): the Sixtine's wording, order or word division, and abbreviated lemmas |
 | Doubtful print | 75 `ambiguous:` marks, about half of them spans split by verse |
@@ -1326,8 +1331,8 @@ kept, `ambiguous:`.
 | | |
 |---|---|
 | Leaves | 49 (46 of notes, 2 of appendix, 1 of Addenda) |
-| Note lines | 4,518 |
-| Rows | 9,471; 9,150 `ok` |
+| Note lines | 4,519 |
+| Rows | 9,472; 9,151 `ok` |
 | Witnesses | 28 manuscripts (III, 20 minuscules, the doubtful 69, 154 and 249, and 37, 125, 132 and 234 from the Addenda) and 17 Greek Fathers |
 | Lemmas not our text | 58 of 2,992 (57 unmatched, 1 ambiguous): the Sixtine's wording, order or word division |
 | Doubtful print | 75 `ambiguous:` marks |
@@ -1418,8 +1423,8 @@ copy B's "198" is 108 in copy A, and is filed as 108 with a mark.
 | | |
 |---|---|
 | Leaves | 60 (25 of Ezra, 34 of Nehemiah, 1 of appendix) |
-| Note lines | 9,812 |
-| Rows | 18,091; 14,263 `ok` |
+| Note lines | 9,816 |
+| Rows | 18,146; 14,308 `ok` |
 | Witnesses | 24 manuscripts (II, III, XI, 19 minuscules, 41 and the appendix's `19b`) and 6 Greek Fathers |
 | Lemmas not our text | 962 of 5,907 (952 unmatched, 10 ambiguous): mostly the Sixtine's names and numbers, see below |
 | Doubtful print | 416 lines with an `ambiguous:` mark |
@@ -1456,7 +1461,7 @@ for each verse wholly lacking. "∧ alterutr. cum intermed." (one of two
 like phrases left out with the words between, the print not saying
 which) is kept, `ambiguous:`. An overlined numeral is written as printed
 with its value in marks. A manuscript named only in parentheses with
-"sic infra" (it reads so later) gets no line here (2:24, 17:46, 22:22).
+"sic infra" is a witness here (2:24, 17:46, 22:22; #423).
 "(108. marg. ut Ed.)" is a line for 108's text with the reading and a
 `marg.` line with the lemma. A lemma word that stands twice in the verse
 is given its number, with `not printed` in marks. A Father cited only for
@@ -1518,7 +1523,7 @@ and is filed as 106.
 |---|---|---|
 | Leaves | 60 | 3 (1 of notes, 2 of Addenda) |
 | Note lines | 5,448 | 109 |
-| Rows | 9,582; 9,262 `ok` | 136; 131 `ok` |
+| Rows | 9,587; 9,267 `ok` | 136; 131 `ok` |
 | Witnesses | 17 manuscripts (III, 13 minuscules and the doubtful 22, 54 and 306) and 13 Greek Fathers | 12 manuscripts (10 of the list, the doubtful 206, and 234 from the Addenda) |
 | Lemmas not our text | 88 of 4,215 (85 unmatched, 3 ambiguous) | 3 of 90 |
 | Doubtful print | 151 lines with an `ambiguous:` mark | 26 |
@@ -1710,8 +1715,8 @@ numbers are not in the list: 143 (9:21), 246 (20:16), 118 (23:4), 258
 | | |
 |---|---|
 | Leaves | 81 (79 of notes, the appendix, the Addenda block) |
-| Note lines | 10,375 |
-| Rows | 25,061; 21,190 `ok` |
+| Note lines | 10,378 |
+| Rows | 25,164; 21,273 `ok` |
 | Witnesses | 29 manuscripts (II, III, XI, 19 minuscules of the list, 125 and 127 from the Addenda, and the five doubtful numbers) and 8 Greek Fathers |
 | Lemmas not our text | 714 of 7,015 (682 unmatched, 32 ambiguous): the Sixtine's names, numbers and wording where our text goes with II |
 | Doubtful print | 319 lines with an `ambiguous:` mark, 65 of them a Father cited only for leaving words out |
@@ -1746,8 +1751,8 @@ are kept on its leaf, all `ambiguous:`, for the owner.
 (Armenian) and the Old Latin are left out as versions. Theodoret quoted
 from the Catena Nicephori is `Cat. Nic.` with his name in marks (25
 rows). A Father cited only for leaving words out is kept, `ambiguous:`.
-A "sic infra" manuscript in parentheses gets no line (243 at 33:20 among
-them). An "alterutr." omission, where the print does not say which of
+A "sic infra" manuscript in parentheses is a witness here (243 at 33:20
+among them; #423). An "alterutr." omission, where the print does not say which of
 two like words goes, is kept `ambiguous:`. The Addenda block prints its
 lemmas; its marks begin `Addenda`. The Addenda's readings of the Codex
 Meermani at 33:11–22 (17 notes, with the Prayer of Manasseh after
@@ -1800,7 +1805,7 @@ kept `ambiguous:`. The only Father is Theodoret, in chapter 1.
 |---|---|
 | Leaves | 60 (59 of notes and the Addenda block) |
 | Note lines | 6,674 |
-| Rows | 11,000; 8,695 `ok` |
+| Rows | 11,006; 8,697 `ok` |
 | Witnesses | 18 manuscripts (III, 14 minuscules of the list, 125 and 234 from the Addenda, and the doubtful 109) and Theodoret |
 | Lemmas not our text | 520 of 4,838 (517 unmatched, 3 ambiguous): the Sixtine's wording where ours differs, and lemmas cut short with "&c." |
 | Doubtful print | 147 lines with an `ambiguous:` mark |
@@ -1881,11 +1886,11 @@ remark in the marks.
 | | |
 |---|---|
 | Leaves | 86 (84 of notes, the appendix and the Addenda block) |
-| Note lines | 15,474 |
-| Rows | 37,002; 28,856 `ok` |
+| Note lines | 15,480 |
+| Rows | 37,294; 29,116 `ok` |
 | Witnesses | 30 manuscripts (II, III, XI, 21 minuscules of the list, 125 and 127 from the Addenda, and the doubtful 109, 131, 136 and 234), six Fathers and the catena |
 | Lemmas not our text | 2,809 lemmas (1,146 unmatched, 1,608 by spelling, 34 found in a neighboring verse, 21 ambiguous): above all the Sixtine's names, where ours are Vaticanus's |
-| Doubtful print | 682 lines with an `ambiguous:` mark |
+| Doubtful print | 683 lines with an `ambiguous:` mark |
 
 **Numbering.** The notes carry Holmes–Parsons' printed chapter and verse.
 All 29 chapters begin where ours do, and the margin numbers were compared
@@ -2101,17 +2106,17 @@ each on a new page, so no leaf holds two books:
 
 | Book | Leaves | Note lines | Rows (`ok`) |
 |---|---|---|---|
-| Hosea | 539–557 | 2,218 | 6,541 (6,139) |
-| Amos | 558–572 | 1,774 | 5,315 (4,831) |
+| Hosea | 539–557 | 2,218 | 6,542 (6,140) |
+| Amos | 558–572 | 1,774 | 5,325 (4,841) |
 | Micah | 573–584, appendix 651–652 | 1,708 | 4,723 (4,351) |
 | Joel | 585–591, appendix 652 | 756 | 2,145 (1,928) |
 | Obadiah | 592–594, appendix 653 | 282 | 938 (806) |
-| Jonah | 595–599 | 552 | 1,919 (1,621) |
+| Jonah | 595–599 | 552 | 1,920 (1,622) |
 | Nahum | 600–604 | 488 | 1,504 (1,464) |
-| Habakkuk | 605–610, appendix 653 | 762 | 2,160 (2,052) |
+| Habakkuk | 605–610, appendix 653 | 762 | 2,162 (2,054) |
 | Zephaniah | 611–616, appendix 653 | 534 | 1,753 (1,614) |
 | Haggai | 617–620 | 384 | 1,215 (1,108) |
-| Zechariah | 621–623, 626–643, appendix 653–654 | 2,280 | 6,958 (6,330) |
+| Zechariah | 621–623, 626–643, appendix 653–654 | 2,280 | 6,959 (6,331) |
 | Malachi | 644–650 | 743 | 1,959 (1,829) |
 
 Copy B is `vol4-06-MinorProphets.pdf` (128 pages). Its page is leaf − 534
@@ -2125,7 +2130,7 @@ the Twelve, and vol. IV has no corrigenda after them.
 |---|---|
 | Leaves | 118 files: 110 leaves of notes and 8 files from the 4 appendix leaves |
 | Note lines | 12,481 |
-| Rows | 37,130; 34,073 `ok` |
+| Rows | 37,145; 34,088 `ok` |
 | Witnesses | 50 manuscript numbers (III, VII, XII, 36 minuscules of the list, 37 from the appendix and eleven numbers outside the list), 18 Fathers and the catena |
 | Lemmas not our text | 1,621 lemmas (290 unmatched, 894 by spelling, 375 in another verse, nearly all by the numbering below, 62 ambiguous) |
 | Doubtful print | 823 lines with an `ambiguous:` mark |
@@ -2250,8 +2255,8 @@ pages 5–27 and leaf − 316 for pages 28–131. It lacks leaves 342–343
 | | |
 |---|---|
 | Leaves | 129 files: 120 leaves of notes, 8 from the appendix (leaf 442 has no Greek evidence to take) and the Addenda |
-| Note lines | 14,485 (55 from the appendix, 20 from the Addenda) |
-| Rows | 44,708; 41,925 `ok` |
+| Note lines | 14,489 (55 from the appendix, 20 from the Addenda) |
+| Rows | 44,798; 42,011 `ok` |
 | Witnesses | 35 manuscript numbers (III, XII, 24 minuscules of the list, 37, 132 and 234 from the appendix and Addenda, and six numbers outside the list), 14 Fathers and the catena |
 | Lemmas not our text | 1,296 (853 by spelling, 362 unmatched, 57 in another verse, 24 ambiguous) |
 | Doubtful print | 332 lines with an `ambiguous:` mark |
@@ -2300,8 +2305,9 @@ owner.
 - "bis script." gives the word twice as the reading, and "semel tantum"
   gives it once;
 - manuscripts in parentheses with "sic infra", "sic alibi" or "sic com.
-  18" (45:15) read so elsewhere and have no line, by the rule under
-  Format;
+  18" (45:15) are witnesses here, by the rule under Format (#423). The
+  nine of 45:15 read so at 45:18 too, where the print does not repeat
+  them; they are filed at 45:15 only;
 - the Emendanda are applied at 18:23, 21:11, 24:20 and 27:27. Their entry
   for 21:22 corrects a word that stands only in the note on 21:11, where
   it is applied.
@@ -2313,8 +2319,7 @@ dropped on most; the matching ignores them.
 readings in about twenty places (62 at 1:13 and 18:20, 23 at 7:6 and 7:13,
 147 at 27:22 and others), and both lines are kept, marked. 21:11 and 39:15
 print "23, 23", one of which is surely another number (22 at 39:15?). III
-is known at 27:24 and 27:30 only through Alex. If "sic com. 18" at 45:15
-is to be read as evidence for 45:18, eight witnesses there have no line.
+is known at 27:24 and 27:30 only through Alex.
 
 **Faults of the matching, not of the notes:** the Sixtine's words written
 as one (Διατοῦτο, ἀναμέσον) and its numbers written out stay unmatched,
@@ -2331,9 +2336,9 @@ as do most lemmas that span into the next verse.
   Book-wide, one pass read 19 leaves of the first half whole (2,340
   lines) and found one misread word, with a second at a page join (2:3
   ἀπιστήσαντα, 9:8 τους); the other compared some 1,100 lines of the
-  second half and found no misreading. The commonest fault was one of
-  judgment: 25 places gave a line to a parenthesized "sic infra" manuscript.
-  All 155 such lines were then checked and the false ones removed. Checked
+  second half and found no misreading. The parenthesized "sic infra"
+  manuscripts were first taken out as witnesses and put back with #423.
+  Checked
   by script: every witness against the list and gaps, and the ligature
   check. Not checked: about half the leaves beyond their joins and spots,
   most leaves against copy A, and whether every `# left out:` header names
@@ -2397,12 +2402,9 @@ IV. The appendix is mostly the Three, left out and named in the headers.
 Its Greek Fathers and the margins credited to no one are kept, marked
 `Appendix;`, with 15 margins credited to the Seventy (`Ο.`).
 
-**Conventions used:** as in Ezekiel, with one change. **"Sic infra" is
-read as "so here and further on"**: `55, (57. sic infra.) 77` makes 57 a
-witness here, and likewise with "sic postea", "sic alibi" and "in seq.".
-Looking up 163 such citations in the finished books showed that the later
-notes seldom name the manuscript again (#423). The books done before this
-one still follow the older rule under Format, until the owner decides.
+**Conventions used:** as in Ezekiel. "Sic infra" was read as "so here and
+further on" from the start in this book; the rule under Format now says so
+for all (#423).
 
 **For the owner:**
 
@@ -2941,6 +2943,27 @@ mark.
   ligature check. Checked on every leaf: the joins with the next page. Not
   checked: copy B was used only for doubtful places, so most of the text rests
   on copy A.
+
+## Sic infra (#423)
+
+`(57. sic infra.)` says that 57 reads so here and again further on. Every
+book before Joshua had taken it as "further on, not here" and kept such
+manuscripts in marks only. On 2026-12-22 they were put back as witnesses,
+by a script from the marks and by hand on the image where the script could
+not settle a line: 1,768 witness readings in 23 books, 22 of the lines
+new, for readings whose only witnesses stood in such parentheses.
+
+- **Checked on the images:** more than 60 of the changed lines, over every
+  volume and nearly every book, and every "sic alibi" and "sic com." case.
+  One line was wrong: at 1 Maccabees 14:42, 74 and 106 read `μελλη`, not
+  `μελει`.
+- **A manuscript named twice in one note** (55 at 1 Chronicles 2:21, 120 at
+  2:43, 93 at 9:43) keeps both lines, `ambiguous:`.
+- **Not searched:** a reading whose witnesses were all in such parentheses
+  got no line, and the leaf's header does not always say so. The headers
+  of all books were read, and about 40 leaves were read whole; five such
+  readings were found that way (Judges 4:5 and 12:13, Ruth 1:2 and 1:3
+  twice). Other leaves may hold a few more.
 
 ## A check for misread ligatures
 
