@@ -13,8 +13,10 @@ import { existsSync, readdirSync } from "node:fs";
 import { readText } from "./core.js";
 import {
   type ApparatusFile,
+  type CommonWord,
   type EntryLine,
   lemmaTokens,
+  matchLemma,
   type Note,
   PLACE_TOKEN,
   type Reading,
@@ -647,13 +649,165 @@ export interface BmLeaf {
   readonly printed: string | null;
   /** Whether a second, independent reading has been settled into it (`# proofread`). */
   readonly proofread: boolean;
+  /** Its `# dagger` comments. */
+  readonly daggers: readonly Dagger[];
 }
+
+/** Words the edition prints between daggers, which are not B's (README, "Daggers in the text"). */
+export interface Dagger {
+  readonly ref: string;
+  /** The words between the daggers; none for `††`. */
+  readonly printed: readonly string[];
+  /** B's words in their place; none where B lacks them. */
+  readonly b: readonly string[];
+  /** The word before them and its occurrence, none at the verse's start; null where not given. */
+  readonly after: readonly string[] | null;
+}
+
+/**
+ * The dagger comment S on REF: `WORDS (om B) after WORD 2°` (or `at the
+ * start`), `WORDS (WORDS B)` or `†† (+ WORDS B)`, these two with a place or
+ * without. None for a verse B lacks; null where S does not say enough.
+ */
+function dagger(ref: string, s: string): Dagger[] | null {
+  const m = /^([^()]+) \(([^()]+)\)(?: (at the start)| after (\S+(?: [0-9]+°)?))?$/u.exec(
+    // (the place may stand before the parenthesis too, `†† after αυριον (+ αυριον B)`)
+    s.replace(/^(.+?)( (?:at the start|after \S+(?: [0-9]+°)?))( \(.*\))$/u, "$1$3$2")
+  );
+  if (!m) return null;
+  const [, printed, given, start, after] = m;
+  const b = given.split(" ").filter((w) => !w.startsWith("B"));
+  if (b.length === given.split(" ").length || b.length === 0) return null;
+  if (printed === "totum comma" && b[0] === "om") return [];
+  if (/[—°]/u.test(printed + b.join("")) || (printed === "††") !== (b[0] === "+")) return null;
+  const om = b[0] === "om";
+  if (om && (b.length > 1 || (!start && !after))) return null;
+  return [
+    {
+      ref,
+      printed: printed === "††" ? [] : printed.split(" "),
+      b: om ? [] : b.filter((w) => w !== "+"),
+      after: start ? [] : (after?.split(" ") ?? null),
+    },
+  ];
+}
+
+/**
+ * Our text (VERSES, and each word's place, COMMON) with the words of DAGGERS
+ * as the edition prints them, so an occurrence counts alike: its own words
+ * put in with a † before each (`apparatusRows` lays no note to them), B's
+ * that it leaves out taken away, the other words' places kept. Nothing where
+ * our text has the edition's words already (Exod 2:24).
+ */
+export function withDaggers(
+  daggers: readonly Dagger[],
+  verses: ReadonlyMap<string, string>,
+  common: ReadonlyMap<string, readonly CommonWord[]> | null
+): {
+  readonly verses: ReadonlyMap<string, string>;
+  readonly common: ReadonlyMap<string, readonly CommonWord[]> | null;
+  readonly problems: readonly string[];
+} {
+  if (daggers.length === 0) return { verses, common, problems: [] };
+  const wordsOf = (t: string) => t.split(" ").filter((w) => w !== "");
+  const text = new Map(verses);
+  const place = new Map(
+    common ??
+      [...verses].map(([ref, t]) => [ref, wordsOf(t).map((_, i): CommonWord => [ref, i + 1])])
+  );
+  const problems: string[] = [];
+  for (const d of daggers) {
+    const words = wordsOf(text.get(d.ref) ?? "");
+    const places = place.get(d.ref) ?? [];
+    // (a verse our text lacks)
+    if (words.length === 0) continue;
+    const problem = (s: string) => problems.push(`dagger ${d.ref}: ${s}`);
+    const find = (xs: readonly string[]) => matchLemma(xs, words);
+    const has = (xs: readonly string[]) => {
+      const m = xs.length > 0 ? find(xs) : null;
+      return m !== null && !("fail" in m && m.fail === "unmatched");
+    };
+    const put = (from: number, n: number) => {
+      const near = places[from - 1] ?? places[from];
+      text.set(
+        d.ref,
+        [...words.slice(0, from), ...d.printed.map((w) => `†${w}`), ...words.slice(from + n)].join(
+          " "
+        )
+      );
+      place.set(d.ref, [
+        ...places.slice(0, from),
+        ...d.printed.map(() => near),
+        ...places.slice(from + n),
+      ]);
+    };
+    if (d.after === null) {
+      const m = find(d.b);
+      if ("fail" in m ? has(d.b) || !has(d.printed) : has(d.printed))
+        problem(
+          "add `after` the word before the daggers: our text has both readings, neither, or one of them twice"
+        );
+      else if (!("fail" in m)) put(m.spans[0][0] - 1, d.b.length);
+      continue;
+    }
+    const before = d.after.length > 0 ? find(d.after) : { spans: [[0, 0]] };
+    if ("fail" in before) {
+      problem(`our text has no single \`${d.after.join(" ")}\` to put the words after`);
+      continue;
+    }
+    const from = before.spans[0][1];
+    const next = (xs: readonly string[]) =>
+      xs.length > 0 && !("fail" in matchLemma(xs, words.slice(from, from + xs.length)));
+    if (next(d.printed)) continue;
+    if (d.b.length === 0 || next(d.b)) put(from, d.b.length);
+    else if (d.printed.length > 0)
+      problem(`our text has neither reading after \`${d.after.join(" ") || "its start"}\``);
+  }
+  return { verses: text, common: place, problems };
+}
+
+/** W, a siglum of a leaf of BOOK: b's hands in I.2 are those of b′, 19 ("denoted by b* bᵃ bᵇ", leaf 9). */
+const handOf19 = (w: string, book: string): string =>
+  book === "exod" || book === "lev" ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
 
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
 
-/** Parse a leaf file of BOOK (format: data/sources/brooke-mclean/README.md, "The apparatus"). */
-export function parseBmLeaf(text: string, book = ""): BmLeaf {
+/** Verse to the manuscripts that lack all of it. */
+type Omitted = ReadonlyMap<string, readonly string[]>;
+
+/**
+ * The verses inside the passages one manuscript's own notes say it omits
+ * (`40:1 om και—(17) σκηνην k`: 40:2 to 40:16). The edition's ranges pass it
+ * over there (40:14 `d-gi-nps` is without k). A qualified siglum (`z(txt)`,
+ * `d₂(½)`) is no such omission, and an end in another chapter is not read.
+ */
+function omittedIn(leaves: readonly BmLeaf[]): Omitted {
+  const all = leaves.flatMap(({ file }) =>
+    file.lines.flatMap(({ ref, notes }) =>
+      notes.flatMap(({ lemma, readings }) => {
+        const [, c, v] = /^([0-9]+):([0-9]+)$/u.exec(ref) ?? [];
+        const end = /— \(([0-9]+)\)/u.exec(lemma.join(" "))?.[1];
+        const inside = Array.from(
+          { length: Math.max(0, Number(end ?? 0) - Number(v ?? 0) - 1) },
+          (_, i) => `${c}:${Number(v) + 1 + i}`
+        );
+        return readings
+          .filter((r) => r.op === "om" && r.marks.length === 0)
+          .flatMap((r) => r.witnesses.filter((w) => w === bmManuscript(w)))
+          .flatMap((w) => inside.map((x) => [x, w] as const));
+      })
+    )
+  );
+  return new Map(all.map(([x]) => [x, all.filter(([y]) => y === x).map(([, w]) => w)]));
+}
+
+/**
+ * Parse a leaf file of BOOK (format: data/sources/brooke-mclean/README.md,
+ * "The apparatus"); a range in a verse counts none of the manuscripts OMITTED
+ * has there.
+ */
+export function parseBmLeaf(text: string, book = "", omitted: Omitted = new Map()): BmLeaf {
   const problems: string[] = [];
   let scan: string | null = null;
   let leaf: number | null = null;
@@ -661,6 +815,7 @@ export function parseBmLeaf(text: string, book = ""): BmLeaf {
   let done: string[] | null = null;
   let printed: string | null = null;
   const lines: EntryLine[] = [];
+  const daggers: Dagger[] = [];
   let n = 0;
   for (const raw of text.normalize("NFC").split("\n")) {
     const h = /^# (\S+) leaf ([0-9]+) \(printed page ([^)]*)\)$/u.exec(raw);
@@ -669,6 +824,15 @@ export function parseBmLeaf(text: string, book = ""): BmLeaf {
     if (h) [scan, leaf, printedPage] = [h[1], Number(h[2]), h[3]];
     if (w) printed = w[1];
     if (d) done = [d[1], d[2]];
+    const g = /^# dagger (\S+): (.+)$/u.exec(raw);
+    if (g) {
+      const read = dagger(g[1], g[2]);
+      if (read) daggers.push(...read);
+      else
+        problems.push(
+          `dagger ${g[1]}: give every word between the daggers and where they stand, \`WORDS (om B) after WORD 2°\` (or \`at the start\`), \`WORDS (WORDS B)\` or \`†† (+ WORDS B)\`: ${g[2]}`
+        );
+    }
     if (raw.startsWith("#") || raw.trim() === "") continue;
     n++;
     const m = /^(\S+) (.+)$/u.exec(raw);
@@ -679,14 +843,28 @@ export function parseBmLeaf(text: string, book = ""): BmLeaf {
       continue;
     }
     const witnesses = printed === null ? [] : expandWitnesses(printed);
+    const inRanges = witnesses.filter((w) => !omitted.get(m[1])?.includes(w));
     const variantsOf: VariantsOf = (t, at) =>
-      VARIANTS_AS_MARKS.has(book) ? [] : variantsIn(t, at, witnesses);
+      VARIANTS_AS_MARKS.has(book) ? [] : variantsIn(t, at, inRanges);
     const local: string[] = [];
     // (a hand's hyphen, `Fᵇ⁻ᵐᵍ`, is printed or not: read as `Fᵇᵐᵍ`)
     const printedNotes = m[2].replace(/(?<=\p{Lm})⁻(?=\p{Lm})/gu, "");
-    const notes = splitTop(printedNotes, " | ").flatMap((x) =>
-      note(x, witnesses, local, variantsOf)
-    );
+    const notes = splitTop(printedNotes, " | ")
+      .flatMap((x) => note(x, inRanges, local, variantsOf))
+      .map((x) => ({
+        ...x,
+        lemmaWitnesses: x.lemmaWitnesses.map((s) => handOf19(s, book)),
+        readings: x.readings.map((r) => ({
+          ...r,
+          witnesses: r.witnesses.map((s) => handOf19(s, book)),
+        })),
+      }));
+    // a divider with a space missing joins two notes; a bar straight after a
+    // Greek letter is a manuscript's own line end (`οι|δε`, `μεζοο| 𝐷`)
+    for (const [near] of m[2].matchAll(
+      /.{0,12}(?:(?<= )\|(?! )|(?<![ .\p{Script=Greek}\p{M}])\||(?<=[.\p{Script=Greek}\p{M}])\|(?![ .\p{Script=Greek}]|$)).{0,12}/gu
+    ))
+      local.push(`a divider needs a space on each side: ${near}`);
     // a word of Greek and Latin (or Cyrillic) letters at once: a slip of the keyboard
     const mixed = m[2]
       .split(/[\s()⟨⟩⟦⟧{}[\]|:—,.;¦-]+/u)
@@ -724,6 +902,7 @@ export function parseBmLeaf(text: string, book = ""): BmLeaf {
     witnesses: printed === null ? [] : expandWitnesses(printed),
     printed,
     proofread: /^# proofread \S+ \S+$/mu.test(text),
+    daggers,
   };
 }
 
@@ -731,14 +910,39 @@ export function parseBmLeaf(text: string, book = ""): BmLeaf {
 export function readBmLeaves(book: string, dir = BM_APPARATUS): [number, BmLeaf][] {
   const d = `${dir}/${book}`;
   if (!existsSync(d)) return [];
-  return readdirSync(d)
+  const leaves = readdirSync(d)
     .flatMap((f) => {
       const m = /^v[0-9]+p[0-9]+-([0-9]+)\.txt$/u.exec(f);
-      return m
-        ? [[Number(m[1]), parseBmLeaf(readText(`${d}/${f}`), book)] as [number, BmLeaf]]
-        : [];
+      return m ? [[Number(m[1]), readText(`${d}/${f}`)] as const] : [];
     })
-    .sort((a, b) => a[0] - b[0]);
+    .sort((a, b) => a[0] - b[0])
+    .map(([n, text]) => ({ n, text, leaf: parseBmLeaf(text, book) }));
+  const omitted = omittedIn(leaves.map((l) => l.leaf));
+  return leaves.map(({ n, text, leaf }) => [
+    n,
+    leaf.file.lines.some((l) => omitted.has(l.ref)) ? parseBmLeaf(text, book, omitted) : leaf,
+  ]);
+}
+
+/**
+ * BOOK's `text.txt`: the words of the edition's own text that are not ours,
+ * where it prints a corrector's reading and Swete keeps B*'s (Exodus,
+ * Leviticus), each line as in a `# dagger` comment; none if there is no file.
+ */
+export function readBmText(
+  book: string,
+  dir = BM_APPARATUS
+): { readonly daggers: readonly Dagger[]; readonly problems: readonly string[] } {
+  const f = `${dir}/${book}/text.txt`;
+  const read = (existsSync(f) ? readText(f) : "")
+    .normalize("NFC")
+    .split("\n")
+    .filter((l) => l.trim() !== "" && !l.startsWith("#"))
+    .map((l) => ({ l, d: dagger(l.slice(0, l.indexOf(": ")), l.slice(l.indexOf(": ") + 2)) }));
+  return {
+    daggers: read.flatMap(({ d }) => d ?? []),
+    problems: read.flatMap(({ l, d }) => (d ? [] : [`text.txt: not read: ${l}`])),
+  };
 }
 
 /** Where B stands alone in Brooke–McLean's notes (#217, #222 rule 5), beside Swete's report. */

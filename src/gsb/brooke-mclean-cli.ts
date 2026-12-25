@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, renameSync, writeFileSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
-import { BM_ROOT, BM_SCANS, readBmLeaves } from "./brooke-mclean.js";
+import { BM_ROOT, BM_SCANS, readBmLeaves, readBmText, withDaggers } from "./brooke-mclean.js";
 import { type ApparatusFile, apparatusRows, ROWS_HEADER } from "./swete-apparatus.js";
 import { sweteVersesOf } from "./swete-cli.js";
 
@@ -53,8 +53,17 @@ export function bmRows(book: string): { rows: string[][]; status: string[] } {
   const leaves = readBmLeaves(book)
     .filter(([, l]) => l.file.done !== null)
     .map(([n, l]): [number, ApparatusFile] => [n, l.file]);
-  const { verses, common, starts } = sweteVersesOf(book);
-  return apparatusRows(book, leaves, verses, common, starts);
+  const { verses, common } = bmText(book);
+  return apparatusRows(book, leaves, verses, common, sweteVersesOf(book).starts);
+}
+
+/** BOOK's text with the edition's own words, from its `text.txt` and its daggers (`withDaggers`). */
+function bmText(book: string): ReturnType<typeof withDaggers> {
+  const text = readBmText(book);
+  const daggers = [...text.daggers, ...readBmLeaves(book).flatMap(([, l]) => l.daggers)];
+  const { verses, common } = sweteVersesOf(book);
+  const t = withDaggers(daggers, verses, common);
+  return { ...t, problems: [...text.problems, ...t.problems] };
 }
 
 async function fetchLeaves(part: string, leaves: readonly number[], r: BmResult): Promise<void> {
@@ -117,6 +126,11 @@ export async function bmCli(args: readonly string[]): Promise<BmResult> {
     for (const [n, l] of leaves)
       for (const p of l.file.problems) {
         r.stderr += `leaf ${n}: ${p}\n`;
+        r.code = 1;
+      }
+    if (folder === null)
+      for (const p of bmText(book).problems) {
+        r.stderr += `${p}\n`;
         r.code = 1;
       }
     if (cmd === "check" || r.code !== 0) {

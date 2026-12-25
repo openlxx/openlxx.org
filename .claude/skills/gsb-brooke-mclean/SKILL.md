@@ -93,6 +93,8 @@ One line per verse entry, as the README's format says. Points that go wrong:
   has no Greek manuscript: the reading goes. `σοι egjnc₂𝔅ℭ Chr` has:
   `σοι egjnc₂`. A note left with no reading goes altogether; a verse left with
   no note gets no line. Latin readings (italic) always go.
+- **A reading labeled for the Three** (`α′`, `σ′`, `θ′`) in the main apparatus
+  goes; a sign on a witness, `v(sub θ′)`, stays.
 - **A lemma's own witnesses** stay when the lemma has any Greek manuscript
   (`αυτου AEgi*rvc₂]`).
 - **A reading printed with no lemma** (`ημων lq`) gets ours in braces:
@@ -104,15 +106,30 @@ One line per verse entry, as the README's format says. Points that go wrong:
   dmnpd₂` is `a(οις sup ras)dmnpd₂`. Hands and `(mg)`, `(txt)`, `(uid)`
   likewise.
 - **⟨ ⟩:** each Holmes–Parsons reading in its own pair, `⟨παιδα 83⟩ : ⟨παιδος
-  79⟩`; a note wholly in brackets as `⟨lemma] reading 74⟩`.
+  79⟩`; a note wholly in brackets as `⟨lemma] reading 74⟩`. Where the page brackets
+  only the number (`om ⟨71⟩`, `παιδος ⟨79⟩`), keep that: the brackets go exactly
+  where they are printed.
 - **Corrections:** look up your verses in your book's `corrections.txt`
   (safe before a second reading too; it holds no transcription), apply them
   and add the `# corrected` comment.
 
 - **b, b′ and 𝑏** (`exod`, `lev`): three shapes, all three common. Look at every b.
-- **The verse number** (`exod`, `lev`) is the one outside the parentheses.
-- **Daggers** († † in the text, `exod` and `lev`): where the line under the text
-  says B omits the words, add `# dagger 36:28: κατωθεν—επωμιδος 2° (om B)`.
+- **The verse number** (`exod`, `lev`) is the page's, the one outside the
+  parentheses, also where `data/sources/swete/` has another (Exodus 25): the
+  rows step maps it.
+- **The edition's words are not always ours** (`exod`, `lev`): where it prints a
+  corrector's reading (`αυτου Bᵃᵇ] om B*` under the text) copy the note as
+  printed, with no comment. The book's `text.txt` lists these places; report
+  one that is missing.
+- **Daggers** († † in the text, `exod` and `lev`): add a comment with every word
+  between them, what B has (the line under the text says), and the word before
+  them with its occurrence. No `—`:
+  - B omits the words: `# dagger 1:1: WORDS (om B) after WORD 2°` (or `at the
+    start`);
+  - B reads otherwise: `# dagger 2:24: ισαακ (ισακ B)`;
+  - an empty pair, ††, where B has more: `# dagger 16:23: †† (+ αυριον B)
+    after αυριον`, the words after the `+` being B's;
+  - over two verses: one comment for each.
 - **A New Testament quotation** at the head of a verse, up to the ‖, is left out.
 - **Sigla printed out of order** (`AGgnk`) are put in order, with a `# misprint`.
 
