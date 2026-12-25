@@ -211,15 +211,20 @@ export function cutLeaf(hocr: string, jp2: number): string {
   return out;
 }
 
-/** The last capture of RX on each line of TEXT, joined by newlines (sed -n 's/.*X\(...\)Y.*\/\1/p'). */
-function sedCapture(text: string, rx: RegExp): string {
-  return text
-    .split("\n")
-    .flatMap((l) => {
-      const m = rx.exec(l);
-      return m ? [m[1]] : [];
-    })
-    .join("\n");
+/**
+ * Where to fetch item ID's volume files: archive.org/download/ may redirect
+ * to a mirror that stalls on the 85 MB hOCR, so go to the item's own server.
+ * META is its metadata; `server` is the one archive.org picks among the
+ * `workable_servers`, while `d1` is named even when it is down.
+ */
+export function itemBase(id: string, meta: string): string {
+  try {
+    const { server, dir } = JSON.parse(meta) as { server?: string; dir?: string };
+    if (server && dir) return `https://${server}${dir}`;
+  } catch {
+    // no metadata: the public address
+  }
+  return `https://archive.org/download/${id}`;
 }
 
 /** Run the fetcher with ARGS: what it printed and its exit code. */
@@ -264,19 +269,14 @@ export async function sweteFetch(args: string[]): Promise<FetchResult> {
     const dir = `${cache}/${id}`;
     mkdirSync(dir, { recursive: true });
 
-    // Volume files. archive.org/download/ may redirect to a mirror that
-    // stalls on the 85 MB hOCR, so ask the metadata API for the item's
-    // primary server instead.
+    // Volume files.
     let base: string | null = null;
     for (const f of ["page_numbers.json", "hocr.html"]) {
       if (nonEmpty(`${dir}/${id}_${f}`)) continue;
-      if (base === null) {
-        base = `https://archive.org/download/${id}`;
-        const meta = (await get(`https://archive.org/metadata/${id}`))?.toString("utf8") ?? "";
-        const d1 = sedCapture(meta, /.*"d1":"([^"]*)".*/);
-        const idir = sedCapture(meta, /.*"dir":"([^"]*)".*/);
-        if (d1 !== "" && idir !== "") base = `https://${d1}${idir}`;
-      }
+      base ??= itemBase(
+        id,
+        (await get(`https://archive.org/metadata/${id}`))?.toString("utf8") ?? ""
+      );
       err.push(`${PROG}: downloading ${id}_${f}\n`);
       if (!(await download(`${base}/${id}_${f}`, `${dir}/${id}_${f}`))) {
         die(`download of ${id}_${f} failed: check the network, then rerun`);

@@ -21,7 +21,7 @@ import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { parseRowWords, swete } from "./swete-cli.js";
 import { rowsRevision } from "./swete.js";
-import { cutLeaf, fetchCache, fetchUsage, sweteFetch } from "./swete-fetch.js";
+import { cutLeaf, fetchCache, fetchUsage, itemBase, sweteFetch } from "./swete-fetch.js";
 import { sweteVerses } from "./swete-verses.js";
 
 const SWETE = "data/sources/swete";
@@ -449,6 +449,16 @@ describe("gsb-swete-fetch, offline", () => {
       '<div class="ocr_page" title=\'image "x_0002.jp2"\'>\ntwo\n</div>\n</html>\n'
     );
     expect(cutLeaf(vol, 3)).toBe("");
+  });
+  it("fetches a volume file from the server archive.org says is up, not a fixed d1", () => {
+    // vol. I on 2026-12-25: d1 answered 502 and only d2 was workable.
+    const meta =
+      '{"alternate_locations":{"servers":[{"server":"dn1.eu.archive.org","dir":"/0/items/x"}]},' +
+      '"d1":"ia1.us.archive.org","d2":"ia2.us.archive.org","dir":"/32/items/x",' +
+      '"server":"ia2.us.archive.org","workable_servers":["ia2.us.archive.org"]}';
+    expect(itemBase("x", meta)).toBe("https://ia2.us.archive.org/32/items/x");
+    for (const none of ["", "{}", "<html>"])
+      expect(itemBase("x", none)).toBe("https://archive.org/download/x");
   });
   it("finds its cache as the sh script did (an empty variable is unset)", () => {
     expect(fetchCache({ GSB_SWETE_CACHE: "/c" })).toBe("/c");
