@@ -8,14 +8,15 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Genesis (leaves 17-170 of part I.1), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
+Status: Genesis (leaves 17-170 of part I.1), Exodus and Leviticus (leaves
+13-151 and 163-263 of part I.2), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
 Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later. Judges followed
 for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
-(2026-12-25) is the first book of the rest of the Octateuch; Exodus and
-Leviticus (part I.2) are being transcribed.
+(2026-12-25) is the first book of the rest of the Octateuch, and Exodus and
+Leviticus follow it; Numbers, Deuteronomy and Joshua are to come.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -544,6 +545,43 @@ Manuscripts panel under Brooke–McLean.
   they say, and the image had our reading in all three; 12 differed only in
   the brackets of a Holmes-Parsons number.
 - **Time:** about 1 minute of agent time a page for each reading.
+
+## Exodus: measurements
+
+- **Pages:** 139 (I.2 leaves 13-151), 11,421 notes, 48,445 rows: 47,743
+  matched to our words (98.6%), 471 unmatched (390 on words only the edition
+  prints, the rest words printed only in part or that our text spells
+  otherwise), 1 ambiguous (26:17), 139 on whole verses, 26 on verses our text
+  lacks, 10 remarks with no lemma, 55 titles. The appendix (leaves 152-162)
+  is left out.
+- **Proofreading:** the first reading was wrong on 5 notes, the second on 4;
+  2 more were right but on the neighboring leaf; 352 differences were only
+  form. The log is `apparatus/exod/proofread.txt`.
+- **A third reading, by another maker's model:** eight leaves drawn at random
+  (33, 35, 56, 78, 79, 91, 102, 113) were read again, blind, by Gemini. Of 664
+  notes, one was wrong in both our readings: at 20:23 `om ad Phil` had been
+  taken for Latin, and a and d were missing. No other note in Genesis, Exodus
+  or Leviticus has sigla that read as a Latin word before a Father's name and
+  were missed. The other differences were form, or a slip of the page already
+  in a `# misprint` comment.
+- **Not right yet:** a leaf file does not record where in a page a manuscript
+  begins, so `rell` counts u at 17:12, one verse early.
+
+## Leviticus: measurements
+
+- **Pages:** 101 (I.2 leaves 163-263), 9,012 notes, 38,222 rows: 37,642
+  matched to our words (98.5%), 413 unmatched (391 on words only the edition
+  prints), 2 ambiguous (8:16), 101 on whole verses, 4 remarks with no lemma,
+  60 titles.
+- **Proofreading:** the first reading was wrong on 3 notes, two of them a
+  lemma we supply; the second on 3; 45 differences were only form. The log is
+  `apparatus/lev/proofread.txt`.
+- **A third reading, by another maker's model:** seven leaves drawn at random
+  (174, 184, 196, 202, 213, 258, 260) were read again, blind, by Gemini. Of
+  its 608 notes none showed a mistake in ours; the few differences were form,
+  or a lemma we supply.
+- **Time:** about 1 minute of agent time a page for each reading, in both
+  books.
 
 ## 1 Kingdoms: measurements
 
