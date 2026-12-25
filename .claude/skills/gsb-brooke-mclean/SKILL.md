@@ -93,6 +93,23 @@ One line per verse entry, as the README's format says. Points that go wrong:
   (safe before a second reading too; it holds no transcription), apply them
   and add the `# corrected` comment.
 
+- **Settled in the first wave** (write them this way in every reading):
+  - Ours as the lemma of a Holmes–Parsons reading: `⟨{ἀναβαίνοντες}
+    επιβαινοντες 20⟩`, the braces inside the ⟨ ⟩.
+  - A detail inside ⟨ ⟩ stands against its number: `⟨… 32(uid)⟩`, `⟨… 64(mg)⟩`.
+  - A colon inside a detail is spaced: `(mg : sine και)`.
+  - Latin after a siglum goes in parentheses: `Aᵈ(qui etiam accentus addidit)`.
+  - A `{ }` lemma leaves out the square brackets our text has for lost letters.
+  - The manuscript's own line end (a bar inside a word or a detail) is written
+    without spaces, `(κα|ρα E*)`, so it does not split the note.
+  - `ϗ` for the καί sign, `ϟ` for the koppa, `′` after a Greek numeral, `(½)`
+    after a siglum, and dots for lost letters, all as printed.
+  - A note on a range of verses gets a line of its own: `15:6-15 nonnulla
+    rescr Aᵈ`.
+  - A printer's slip you put right gets a line `# misprint c:v | what is
+    printed`; a manuscript added to the line of authorities, `# added c:v |
+    why`.
+
 ## Common misreadings
 
 Check these on every leaf. They are the kinds of error the earlier books'
@@ -110,7 +127,7 @@ proofreading logs hold, and the letters that look alike in this type.
   (the ς only), `θυ̅`, `πρ̅ς`. The bar is U+0305 after each letter.
 - The occurrence (`1°`, `2°`), and `om X` against `X] om`.
 - The first notes of the right column, and notes of one or two words: the ones
-  missed whole.
+  missed whole. Count the `|` dividers on each strip against your file.
 
 ## First reading
 
