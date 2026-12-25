@@ -8,13 +8,13 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
+Status: Genesis (leaves 17-170 of part I.1), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
 Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later. Judges followed
-for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis is
-under way: leaves 17-22, 100 and 170 of part I.1 have their first reading.
+for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
+(2026-12-25) is the first book of the rest of the Octateuch.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -400,6 +400,23 @@ edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
 `131`, `rell`) and each leaf into `witness_leaves` (`collated`: its
 `# witnesses` line). The study and review pages show them in the verse's
 Manuscripts panel under Brooke–McLean.
+
+## Genesis: measurements
+
+- **Pages:** 154 (I.1 leaves 17-170), 13,162 notes, 55,386 rows: 55,221
+  matched to our words (99.7%), 39 unmatched (words printed only in part,
+  `αναμεσον` as one word, lemmas our text spells otherwise), 2 ambiguous
+  (42:37), 62 on whole verses, 15 remarks with no lemma, 47 titles.
+- **Proofreading:** the first reading was wrong on 11 of the notes (0.1%), 2
+  of them corrections of leaf 171 not applied. The second reading was wrong
+  on 9; both on 1; 209 differences were only form. The log is
+  `apparatus/gen/proofread.txt`.
+- **A third reading, by another maker's model:** both readings were by the
+  same model, so eight leaves drawn at random (37, 39, 60, 83, 95, 106, 117,
+  166) were read again, blind, by Gemini. Of 733 notes, 3 differed in what
+  they say, and the image had our reading in all three; 12 differed only in
+  the brackets of a Holmes-Parsons number.
+- **Time:** about 1 minute of agent time a page for each reading.
 
 ## 1 Kingdoms: measurements
 
