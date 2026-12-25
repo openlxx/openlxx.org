@@ -1,3 +1,6 @@
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { bmCli, bmRows, bmStem } from "./brooke-mclean-cli.js";
 import {
@@ -15,7 +18,8 @@ import {
 } from "./brooke-mclean.js";
 import { readText } from "./core.js";
 import type { ApparatusRow } from "./witnesses.js";
-import { ROWS_HEADER } from "./swete-apparatus.js";
+import { apparatusRows, ownToCommon, ROWS_HEADER } from "./swete-apparatus.js";
+import { sweteVersesOf } from "./swete-cli.js";
 
 const W = expandWitnesses("AMNa-km-ya₂b₂e₂");
 
@@ -115,7 +119,10 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     // out-of-order letters (`hab`) and a listed word before the run (`corr`) are Latin
     expect([hab.readings[0].witnesses, hab.readings[0].marks]).toEqual([["c₂"], ["hab", "mg"]]);
     expect(corr.readings[0].witnesses).toEqual(["oᵃ"]);
-    expect(hp.readings[0].witnesses).toEqual(["A", "d", "p", "q", "t", "74"]);
+    expect(hp.readings.map((r) => [r.witnesses.join(" "), r.marks.join(" ")])).toEqual([
+      ["A d p q t", ""],
+      ["74", "⟨HP⟩ (om του)"],
+    ]);
     expect(leaf.file.lines.map((l) => l.ref)).toEqual(["2:35a", "6:13-7:1"]);
     // a minuscule not extant on the leaf is named
     expect(
@@ -197,6 +204,381 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  const leafOf = (...lines: readonly string[]) =>
+    parseBmLeaf(
+      ["# s leaf 1 (printed page 1)", "# witnesses (D)MSa-dfimoptvyzc₂", ...lines].join("\n")
+    );
+  /** The rows of LINES on VERSES: ref, lemma, common, words, matched, witness, op, reading, marks, status. */
+  const rowsOf = (lines: readonly string[], verses: Readonly<Record<string, string>>) => {
+    const own = Object.entries(verses).map(([ref, t]) => [ref, t] as const);
+    const { rows } = apparatusRows(
+      "gen",
+      [[1, leafOf(...lines).file]],
+      new Map(own),
+      ownToCommon(own, own)
+    );
+    return rows.map((r) => [1, 5, 6, 7, 9, 11, 12, 13, 14].map((i) => r[i]));
+  };
+
+  /** NOTES' readings on a leaf of Genesis 48-50: op, words, witnesses, marks. */
+  const late = (notes: string) => {
+    const { file } = parseBmLeaf(
+      `# s leaf 1 (printed page 1)\n# witnesses A𝐷FLGMa-d₂\n1:1 ${notes}`
+    );
+    return {
+      problems: file.problems,
+      readings: file.lines[0].notes.map((n) =>
+        n.readings.map((r) => [r.op, r.words.join(" "), r.witnesses.join(" "), r.marks.join(" ")])
+      ),
+    };
+  };
+
+  it("gives a sign at the end of a run to the manuscripts it names", () => {
+    expect(
+      [
+        "ηθελησεν] + ο πη̅ρ αυτου M(mg)acmvxzb₂c₂(sub ※ Mᵐᵍz)", // Gen 48:19
+        "σπηλαιω] + τω διπλω LM(mg)dfnptvz(sub ※ vz)", // 49:29
+        "και ανελαβον αυτον] pr και ηραν αυτον jᵐᵍvᵐᵍzᵐᵍ(sub ※ vᵐᵍzᵐᵍ)", // 50:13
+        "αυτον] + καιγε αδελφοι M(mg)ackmxc₂(sub ※ Mᵐᵍ) ⟦om καιγε km⟧", // 50:18
+        "δυο] pr και τας καμηλους EGM(mg)acmov(mg)xc₂ ⟦sub ※ Gvᵐᵍ | τους Gox⟧", // 32:7
+        "υμας] + ο θς̅ M(sub ÷)dgz(sub ÷)a₂(om ταυτης) rell", // 48:21
+      ].map((n) => late(n))
+    ).toEqual(
+      [
+        [
+          ["+", "ο πη̅ρ αυτου", "a c m v x b₂ c₂", "(mg)"],
+          ["+", "ο πη̅ρ αυτου", "M", "(mg) (sub ※)"],
+          ["+", "ο πη̅ρ αυτου", "z", "(sub ※)"],
+        ],
+        [
+          ["+", "τω διπλω", "L M d f n p t", "(mg)"],
+          ["+", "τω διπλω", "v", "(sub ※)"],
+          ["+", "τω διπλω", "z", "(sub ※)"],
+        ],
+        [
+          ["pr", "και ηραν αυτον", "jᵐᵍ", ""],
+          ["pr", "και ηραν αυτον", "vᵐᵍ", "(sub ※)"],
+          ["pr", "και ηραν αυτον", "zᵐᵍ", "(sub ※)"],
+        ],
+        [
+          ["+", "καιγε αδελφοι", "a c k m x c₂", "⟦om καιγε km⟧ (mg)"],
+          ["+", "καιγε αδελφοι", "M", "⟦om καιγε km⟧ (mg) (sub ※)"],
+        ],
+        [
+          ["pr", "και τας καμηλους", "E M a c m o x c₂", "⟦τους Gox⟧ (mg) (mg)"],
+          ["pr", "και τας καμηλους", "G", "⟦τους Gox⟧ (sub ※)"],
+          ["pr", "και τας καμηλους", "v", "⟦τους Gox⟧ (mg) (sub ※)"],
+        ],
+        [
+          ["+", "ο θς̅", "d g a₂ rell", "(om ταυτης)"],
+          ["+", "ο θς̅", "M", "(sub ÷)"],
+          ["+", "ο θς̅", "z", "(sub ÷)"],
+        ],
+      ].map((r) => ({ problems: [], readings: [r] }))
+    );
+    // one in a range, one among the rest, and one the reading does not cite
+    expect(late("αυτον] + μου a-d(sub ※ c) : + σου M rell(sub ※ v)").readings).toEqual([
+      [
+        ["+", "μου", "a b d", ""],
+        ["+", "μου", "c", "(sub ※)"],
+        ["+", "σου", "M rell", ""],
+        ["+", "σου", "v", "(sub ※)"],
+      ],
+    ]);
+    expect(late("αυτον] + μου ab(sub ※ z)").problems).toEqual([
+      "line 1: a sign for z, not a witness of its reading: + μου ab(sub ※ z)",
+    ]);
+  });
+
+  it("keeps each Holmes–Parsons number's own detail", () => {
+    expect(
+      // Gen 49:3 (leaf 162), leaf 120, 42:13 (leaf 142), 1 Kgdms 24:21
+      ["σκληρος] σκληρως ⟨31(κλ-).64⟩", "λεγω] ειπεν dp ⟨31(om τοις).128(om τοις)⟩"]
+        .concat([
+          "⟨ερωτων] αυτος ημιν 14.16(ημας).77⟩",
+          "⟨και] om 74⟩ : ⟨om γυναικος 236(uid).242⟩",
+        ])
+        .map((n) => late(n))
+    ).toEqual(
+      [
+        [
+          ["", "σκληρως", "64", "⟨HP⟩"],
+          ["", "σκληρως", "31", "⟨HP⟩ (κλ-)"],
+        ],
+        [
+          ["", "ειπεν", "d p", ""],
+          ["", "ειπεν", "31", "⟨HP⟩ (om τοις)"],
+          ["", "ειπεν", "128", "⟨HP⟩ (om τοις)"],
+        ],
+        [
+          ["", "αυτος ημιν", "14 77", "⟨HP⟩"],
+          ["", "αυτος ημιν", "16", "⟨HP⟩ (ημας)"],
+        ],
+        [
+          ["om", "", "74", "⟨HP⟩"],
+          ["om", "γυναικος", "242", "⟨HP⟩"],
+          ["om", "γυναικος", "236", "⟨HP⟩ (uid)"],
+        ],
+      ].map((r) => ({ problems: [], readings: [r] }))
+    );
+  });
+
+  it("gives a variant inside a reading to the manuscripts it names", () => {
+    const r = (n: string) => {
+      const x = late(n);
+      expect(x.problems).toEqual([]);
+      return x.readings[0].map(([op, words, w]) => [op, words, w].filter(Boolean).join(" | "));
+    };
+    // Gen 40:5, 41:3, 42:32, 43:21
+    expect(r("εν τω] εν (επι 78) τοις δεσμωτηριοις egj ⟨78⟩")).toEqual([
+      "εν τοις δεσμωτηριοις | e g j",
+      "επι τοις δεσμωτηριοις | 78",
+    ]);
+    expect(r("αι βοες] παρα τας (τους m) βοας DM rell")).toEqual([
+      "παρα τας βοας | D M rell",
+      "παρα τους βοας | m",
+    ]);
+    expect(r("εις γην] εστιν εν γη (τη i*) fir")).toEqual([
+      "εστιν εν γη | f i r",
+      "εστιν εν τη | i*",
+    ]);
+    expect(r("απεστρεψαμεν] + αυτο μεθ ημων(υμ- o*) o")).toEqual([
+      "+ | αυτο μεθ ημων | o",
+      "+ | αυτο μεθ υμων | o*",
+    ]);
+    // endings: 41:18, 31:24
+    expect(r("καλαι] εκλεκται (-τοι dfp) ταις σαρξιν και καλαι (-λοι f) τω ειδει a-dfp")).toEqual([
+      "εκλεκται ταις σαρξιν και καλαι τω ειδει | a b c",
+      "εκλεκτοι ταις σαρξιν και καλαι τω ειδει | d",
+      "εκλεκτοι ταις σαρξιν και καλοι τω ειδει | f",
+      "εκλεκτοι ταις σαρξιν και καλαι τω ειδει | p",
+    ]);
+    expect(r("λαλησης] σκληρα λαλησης (-σας g) μετα ιακωβ egj")[1]).toBe(
+      "σκληρα λαλησας μετα ιακωβ | g"
+    );
+    // several variants in one pair of brackets, words added and left out: 30:32, Judg 3:8, 4 Kgdms 1:17
+    expect(r("και] + περκνον (περκον ak : λευκον o : + και ραντον k) και παν akox")).toEqual([
+      "+ | περκνον και παν | x",
+      "+ | περκον και παν | a",
+      "+ | περκον και ραντον και παν | k",
+      "+ | λευκον και παν | o",
+    ]);
+    expect(r("ηλειου] ηλιας ο (om g) αδελφος (αυτου o) gox")).toEqual([
+      "ηλιας ο αδελφος | x",
+      "ηλιας αδελφος | g",
+      "ηλιας ο αυτου | o",
+    ]);
+    expect(r("ουκ] ουδε (οι δε o) οι ποδες bo")).toEqual([
+      "ουδε οι ποδες | b",
+      "οι δε οι ποδες | o",
+    ]);
+    // one it cannot place (how many of the words before it?) stays a mark
+    expect(late("ηλειου] και ηλιας (εν χειρι ηλιου g) go").readings[0]).toEqual([
+      ["", "και ηλιας", "g o", "(εν χειρι ηλιου g)"],
+    ]);
+    // after the whole run it is a detail as before: Judg 5:10, Δ₉ being no Greek word
+    expect(late("οδους] εν τω ιη̅λ MΔ₉ab₂ (ισ̅λ Δ₉b₂)")).toEqual({
+      problems: [],
+      readings: [[["", "εν τω ιη̅λ", "M Δ₉ a b₂", "(ισ̅λ Δ₉b₂)"]]],
+    });
+    // (and after Holmes–Parsons' numbers, Judg 7:8)
+    expect(late("ανδρων] εκρατησεν AMtv ⟨84⟩ (om δε 84 : εκρατησαν tv)").readings).toEqual([
+      [["", "εκρατησεν", "A M t v 84", "⟨HP⟩ (om δε 84 : εκρατησαν tv)"]],
+    ]);
+    // in the lemma: 41:4, and a manuscript of the lemma, 4 Kgdms inscr
+    expect(late("εκλεκτας (-τους f)] + ταις σαρξιν rt").readings[0]).toEqual([
+      ["+", "ταις σαρξιν", "r t", "(-τους f)"],
+    ]);
+    expect(r("βασιλειων (-λεων c₂*) δ′ BANc₂*] βασιλειων τεταρτη ey")).toEqual([
+      "βασιλεων δ′ | c₂*",
+      "βασιλειων τεταρτη | e y",
+    ]);
+  });
+
+  it("keeps a variant inside a reading as a mark in the books rule 4 reads", () => {
+    const text =
+      "# s leaf 1 (printed page 1)\n# witnesses DMa-c\n1:1 αι βοες] παρα τας (τους c) βοας DMc";
+    const readings = (book: string) =>
+      parseBmLeaf(text, book).file.lines[0].notes[0].readings.map((r) => r.words.join(" "));
+    expect(readings("gen")).toEqual(["παρα τας βοας", "παρα τους βοας"]);
+    for (const book of ["judg", "2kgdms", "3kgdms", "4kgdms"])
+      expect(readings(book)).toEqual(["παρα τας βοας"]);
+  });
+
+  it("reads `om και ⟨73⟩` as `⟨om και 73⟩`", () => {
+    const rows = (n: string) => rowsOf([`1:1 ${n}`], { "1:1": "ἦν καὶ ὅς" });
+    expect(rows("om και ⟨73⟩")).toEqual(rows("⟨om και 73⟩"));
+    expect(rows("om και ⟨73⟩")).toEqual([
+      ["1:1", "και", "1:1", "2", "73", "om", "και", "⟨HP⟩", "ok"],
+    ]);
+    expect(rows("και] om ⟨73⟩ : τε a")).toEqual(rows("και] ⟨om 73⟩ : τε a"));
+  });
+
+  it("reads a hyphened hand, a line end and the metobelus as one form (Gen 49:31, 36:39, 34:25)", () => {
+    expect(late("αβρααμ] pr τον Fᵇ⁻ᵐᵍk : om E(ras Eᵃ⁻ᵐᵍ)").readings[0]).toEqual([
+      ["pr", "τον", "Fᵇᵐᵍ k", ""],
+      ["om", "", "E", "(ras Eᵃᵐᵍ)"],
+    ]);
+    expect(late("μεζοοβ] μεζοο| 𝐷 : μαιζοοβ ik").readings[0]).toEqual([
+      ["", "μεζοο|", "𝐷", ""],
+      ["", "μαιζοοβ", "i k", ""],
+    ]);
+    expect(late("μονον εν τουτω] ÷ εν τουτω ↙ μονον G").readings[0]).toEqual([
+      ["", "εν τουτω μονον", "G", "÷ ↙"],
+    ]);
+  });
+
+  it("gives every reading of a note the lemma printed inside its first ⟨ ⟩", () => {
+    const notes = (n: string) => {
+      const { file } = leafOf(`1:1 ${n}`);
+      expect(file.problems).toEqual([]);
+      return file.lines[0].notes.map((x) => [
+        x.lemma.join(" "),
+        x.ours,
+        ...x.readings.map((r) =>
+          [r.op, ...r.words, ...r.witnesses, ...r.marks].filter(Boolean).join(" ")
+        ),
+      ]);
+    };
+    // Gen 24:52, 26:31; 4 Kgdms 20:11
+    expect(
+      notes("⟨την γην] την πηγην 31⟩ : ⟨om 18⟩ | ⟨απωχοντο] απερχονται 79⟩ : ⟨+ δε 32⟩")
+    ).toEqual([
+      ["την γην", false, "την πηγην 31 ⟨HP⟩", "om 18 ⟨HP⟩"],
+      ["απωχοντο", false, "απερχονται 79 ⟨HP⟩", "+ δε 32 ⟨HP⟩"],
+    ]);
+    expect(
+      notes("⟨εις τα οπισω] post βαθμους 244⟩ : ⟨om εις τα 236.242⟩ : ⟨om εις 123⟩")[0].length
+    ).toBe(5);
+    expect(notes("⟨{ἀναβαίνοντες} επιβαινοντες 20⟩ : ⟨om 18⟩")).toEqual([
+      ["ἀναβαίνοντες", true, "επιβαινοντες 20 ⟨HP⟩", "om 18 ⟨HP⟩"],
+    ]);
+  });
+
+  it("matches a span that runs into the next verse, each end in its own verse", () => {
+    const verses = {
+      "1:7": "καὶ ἐποίησεν ὁ θεὸς τὸ στερέωμα, καὶ διεχώρισεν",
+      "1:8": "καὶ ἐκάλεσεν ὁ θεὸς τὸ στερέωμα οὐρανόν. καὶ ἴδεν",
+      "1:9": "καὶ εἶπεν",
+    };
+    // (Gen 1:7, no lemma printed: not an omission of και alone)
+    expect(rowsOf(["1:7 om και 2°—(8) στερεωμα m"], verses)).toEqual([
+      ["1:7", "και 2° — (8) στερεωμα", "1:7", "7-1:8#6", "m", "om", "και — στερεωμα", "", "ok"],
+    ]);
+    // the end's occurrence counts in its own verse, and a word there is not looked for in the first
+    expect(
+      rowsOf(["1:7 στερεωμα—(8) και 2°] sup ras a | om διεχωρισεν—(8) στερεωμα b"], verses).map(
+        (r) => [r[3], r[8]]
+      )
+    ).toEqual([
+      ["6-1:8#8", "ok"],
+      ["8-1:8#6", "ok"],
+    ]);
+    // a verse between, and an end our verse lacks
+    expect(
+      rowsOf(["1:7 om διεχωρισεν—(9) ειπεν b | om διεχωρισεν—(8) ειπεν b"], verses).map((r) => [
+        r[3],
+        r[8],
+      ])
+    ).toEqual([
+      ["8-1:9#2", "ok"],
+      ["", "unmatched"],
+    ]);
+  });
+
+  it("matches a span into the next chapter or a lettered verse (`(VIII 9)`, `(xvi. 15)`, `(24 z)`)", () => {
+    const span = (line: string, verses: Readonly<Record<string, string>>) =>
+      rowsOf([line], verses).map((r) => [r[1], r[3], r[8]]);
+    const chapters = { "15:21": "καὶ τοὺς Εὑαίους", "16:1": "Σάρα δὲ ἡ γυνὴ" };
+    expect(span("15:21 om ευαιους—(xvi. 1) δε d", chapters)).toEqual([
+      ["ευαιους — (xvi. 1) δε", "3-16:1#2", "ok"],
+    ]);
+    expect(span("15:21 om ευαιους—(XVI 1) δε d", chapters)[0][1]).toBe("3-16:1#2");
+    expect(
+      span("12:24y ουτος—(24 z) κυριου] om d", { "12:24y": "καὶ οὗτος", "12:24z": "τοῦ κυρίου" })
+    ).toEqual([["ουτος — (24 z) κυριου", "2-12:24z#2", "ok"]]);
+  });
+
+  it("keeps a reading's last word after a parenthesis and a dash (Gen 1:14)", () => {
+    const [r] = leafOf("1:14 και αρχειν—νυκτος 1°] και αρχετωσαν (D)—νυκτος 𝐷*").file.lines[0]
+      .notes[0].readings;
+    expect([r.words, r.witnesses, r.marks]).toEqual([
+      ["και", "αρχετωσαν", "—", "νυκτος"],
+      ["𝐷*"],
+      ["(D)"],
+    ]);
+    // a count in a remark is no span
+    expect(leafOf("1:1 ras 2—3 litt a").file.lines[0].notes[0].readings[0].words).toEqual([]);
+  });
+
+  it("reads hands with a point or a raised parenthesis (Sᶜ·ᵃ, Bᵃ⁽ᵘⁱᵈ⁾ᵇ)", () => {
+    const last = (line: string) => {
+      const { problems, lines } = leafOf(line).file;
+      return [problems, lines[0].notes[0].readings.at(-1)!.witnesses];
+    };
+    expect(last("24:36 pr παντα DMSᶜ·ᵃa")).toEqual([[], ["D", "M", "Sᶜ·ᵃ", "a"]]);
+    expect(last("24:3 μετ] εν αυτοις D(+𝐷ˢⁱˡ)MSᶜ·ᵃᵐᵍ rell")).toEqual([
+      [],
+      ["D", "M", "Sᶜ·ᵃᵐᵍ", "rell"],
+    ]);
+    expect(last("13:3 ιωναδαμ 1°] ιωναδαβ Bᵃ⁽ᵘⁱᵈ⁾ᵇAMN rell")).toEqual([
+      [],
+      ["Bᵃ⁽ᵘⁱᵈ⁾ᵇ", "A", "M", "N", "rell"],
+    ]);
+    expect(bmManuscript("Sᶜ·ᵃᵐᵍ")).toBe("S");
+  });
+
+  it("names sigla it cannot read instead of dropping them", () => {
+    const problems = (line: string) => leafOf(line).file.problems;
+    expect(problems("1:1 μετ] εν D%MSᵃ rell")).toEqual([
+      "line 1: sigla not read, `D%MSᵃ`: εν D%MSᵃ rell",
+    ]);
+    // (a detail in ⟦ ⟧ inside a run: write it in parentheses)
+    expect(problems("1:1 ην] om d⟦λεια ην] λιαν⟧p rell")).toEqual([
+      "line 1: sigla not read, `d⟦λεια ην] λιαν⟧p`: om d⟦λεια ην] λιαν⟧p rell",
+    ]);
+    expect(problems("1:1 εν αρχη AM% rell] om a")).toEqual([
+      "line 1: sigla not read, `AM%`: εν αρχη AM% rell",
+    ]);
+    // a remark's own letters are none
+    expect(problems("15:7 ευειλατ] λ sup ras yᵇ?, τ add yᵇ")).toEqual([]);
+  });
+
+  it("ends an omitted lemma before sigla whose detail is Greek (Gen 27:1, 3 Kgdms 9:3)", () => {
+    const { file } = leafOf("1:1 om και 4°—εγω fi(hab ωδε iᵃ) | om σου 2° ad(δεησεως ης bis scr)f");
+    expect(file.problems).toEqual([]);
+    expect(
+      file.lines[0].notes.map((n) => [n.lemma.join(" "), n.readings[0].witnesses.join("")])
+    ).toEqual([
+      ["και 4° — εγω", "fi"],
+      ["σου 2°", "adf"],
+    ]);
+  });
+
+  it("reads `bis` in a lemma as Latin (Gen 11:13)", () => {
+    const verses = { "11:13": "τὸν Σάλα καὶ ἔζησεν Σάλα" };
+    expect(rowsOf(["11:13 σαλα bis] σαλαμ m"], verses).map((r) => [r[3], r[4], r[8]])).toEqual([
+      ["2", "m", "ok"],
+      ["5", "m", "ok"],
+    ]);
+  });
+
+  it("puts the edition's verse divisions, which are Swete's, on our words (Gen 6:1 is our 5:32 and 6:1)", () => {
+    const { verses, common } = sweteVersesOf("gen");
+    const at = (ref: string) => {
+      const ws = (verses.get(ref) ?? "").split(" ");
+      const places = common?.get(ref) ?? [];
+      return [ws[0], places[0], places.at(-1), ws.length === places.length];
+    };
+    expect(at("6:1")).toEqual(["Καὶ", ["5:32", 1], ["6:1", 15], true]);
+    expect(at("15:20")).toEqual(["καὶ", ["15:20", 1], ["15:21", 15], true]);
+    expect(at("23:6")).toEqual(["Μή,", ["23:5", 9], ["23:6", 35], true]);
+    expect(at("23:15")).toEqual(["Οὐχί,", ["23:14", 7], ["23:15", 21], true]);
+    expect(at("24:26")).toEqual(["καὶ", ["24:25", 15], ["24:26", 2], true]);
+    expect(verses.has("5:32") || verses.has("15:21")).toBe(false);
+    expect(common?.get("23:5")?.at(-1)).toEqual(["23:5", 8]);
+  });
+
   it("keeps Ruth's leaves as they are", () => {
     expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
       241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
@@ -214,6 +596,26 @@ describe("Brooke–McLean's apparatus (#219)", () => {
         ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")
       );
     }, 120_000);
+
+  it("checks a folder outside the repo, for a second reading not yet compared", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "bm-check-"));
+    try {
+      expect((await bmCli(["check", dir])).stderr).toContain(`no leaf files in ${dir}`);
+      const head = "# s leaf 23 (printed page 7)\n# witnesses EMa-d\n";
+      writeFileSync(join(dir, "v1p1-0023.txt"), `${head}3:9 om και a\n`);
+      const ok = await bmCli(["check", dir]);
+      expect([ok.code, ok.stdout]).toEqual([0, "1 leaves, 1 notes, no problems\n"]);
+      writeFileSync(join(dir, "v1p1-0023.txt"), `${head}3:9 om και x\n`);
+      const bad = await bmCli(["check", dir]);
+      expect([bad.code, bad.stderr]).toEqual([
+        1,
+        "leaf 23: line 1: minuscules not in # witnesses: x\n",
+      ]);
+      expect((await bmCli(["rows", dir])).code).toBe(2);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
 
   it("shows usage, and names the fix for a wrong book", async () => {
     expect((await bmCli([])).stdout).toContain(
@@ -257,9 +659,38 @@ describe("where B stands alone in Brooke–McLean (#217, #222 rule 5)", () => {
       ],
     ]);
   });
-  it("leaves b (b′ and 𝑏 together) out of `rell` where either is named", () => {
+  it("counts b (b′ and 𝑏 together) neither way beside `rell` where only one of them is named", () => {
     const rows = [note("𝑏", "substitution", "y"), note("rell", "substitution", "z")];
-    expect(bmBAlone(rows, page)[0][8]).toBe("y 𝑏 | z A a c d");
+    expect(bmBAlone(rows, page)[0].slice(6, 9)).toEqual(["alone", "", "y 𝑏 | z a c d"]);
+  });
+  // "`rell` = reliqui, i.e. the rest of the selected cursives"; the uncials are
+  // "given in full. If any are omitted it is because their evidence is not
+  // decisive for or against the particular variant" (I.1 leaves 16, 10)
+  it("counts an uncial left out beside `rell` or `omn` neither with B nor against it", () => {
+    const rows = [note("a", "substitution", "y"), note("rell", "substitution", "z")];
+    expect(bmBAlone(rows, page)[0].slice(6, 9)).toEqual(["alone", "", "y a | z b c d"]);
+    expect(bmBAlone([note("omn", "substitution", "z")], page)[0].slice(6, 9)).toEqual([
+      "alone",
+      "",
+      "z a b c d",
+    ]);
+  });
+  it("starts in Genesis after 46:28, where B's first hand begins; A is the text before", () => {
+    const at = (ref: string) =>
+      ["A", "a"].map((w) => ({ ...note(w, "substitution"), book: "gen", ref, common: ref }));
+    const leaf = new Map([["gen:241", "Aa"]]);
+    expect(bmBAlone([...at("46:27"), ...at("46:28")], leaf)).toEqual([]);
+    expect(bmBAlone(at("46:29"), leaf)[0].slice(0, 9)).toEqual([
+      "gen.46.29",
+      "3",
+      "λόγος",
+      "241",
+      "2",
+      "1",
+      "alone",
+      "",
+      "x A a",
+    ]);
   });
   it("counts a manuscript on the page and not cited as reading B's text", () => {
     expect(bmBAlone([note("A", "substitution"), note("a", "substitution")], page)).toEqual([]);

@@ -93,22 +93,13 @@ One line per verse entry, as the README's format says. Points that go wrong:
   (safe before a second reading too; it holds no transcription), apply them
   and add the `# corrected` comment.
 
-- **Settled in the first wave** (write them this way in every reading):
-  - Ours as the lemma of a Holmes–Parsons reading: `⟨{ἀναβαίνοντες}
-    επιβαινοντες 20⟩`, the braces inside the ⟨ ⟩.
-  - A detail inside ⟨ ⟩ stands against its number: `⟨… 32(uid)⟩`, `⟨… 64(mg)⟩`.
-  - A colon inside a detail is spaced: `(mg : sine και)`.
-  - Latin after a siglum goes in parentheses: `Aᵈ(qui etiam accentus addidit)`.
-  - A `{ }` lemma leaves out the square brackets our text has for lost letters.
-  - The manuscript's own line end (a bar inside a word or a detail) is written
-    without spaces, `(κα|ρα E*)`, so it does not split the note.
-  - `ϗ` for the καί sign, `ϟ` for the koppa, `′` after a Greek numeral, `(½)`
-    after a siglum, and dots for lost letters, all as printed.
-  - A note on a range of verses gets a line of its own: `15:6-15 nonnulla
-    rescr Aᵈ`.
-  - A printer's slip you put right gets a line `# misprint c:v | what is
-    printed`; a manuscript added to the line of authorities, `# added c:v |
-    why`.
+- **Small notations** (a detail after a Latin word, line ends, `ϗ`, ranges,
+  `# misprint c:v: what is printed`, `# added c:v: why`, our apostrophe in a
+  `{ }` lemma) are in the README's "Leaf file format". Two that go wrong:
+  - `D(+𝐷)`, no space after the `+`; but `ras(uid) E`, a space before the
+    siglum after a Latin word.
+  - A sign after a run that names its manuscripts, `c₂(sub ※ Mᵐᵍz)`, stays
+    there as printed.
 
 ## Common misreadings
 
@@ -138,8 +129,9 @@ proofreading logs hold, and the letters that look alike in this type.
 2. Reread each strip against your file once.
 3. `npm run --silent gsb:brooke-mclean -- check gen`. Fix what it names on your
    leaves **from the image**. A minuscule "not in # witnesses" is a misread
-   siglum, or a line of authorities read wrongly; a Latin word taken for sigla
-   goes in your report. If the page itself cites a manuscript its own line
+   siglum, or a line of authorities read wrongly; "sigla not read" is a run
+   written in a form the README does not have, whose manuscripts would be
+   lost. A Latin word taken for sigla goes in your report. If the page itself cites a manuscript its own line
    leaves out, add it to `# witnesses` and report it. Other agents' leaves may
    show problems while they work: leave those.
 
@@ -149,6 +141,8 @@ proofreading logs hold, and the letters that look alike in this type.
    (`corrections.txt` excepted), read all your leaves from the image into
    `$W/v1p1-LLLL.txt`, same format, dated today and stamped `brooke-mclean-2`.
    If you have seen the first reading of a leaf, say so and hand the leaf back.
+   Check your own reading, and fix it from the image, before you compare:
+   `npm run --silent gsb:brooke-mclean -- check $W`.
 2. Only then compare, one note a line:
 
    ```sh

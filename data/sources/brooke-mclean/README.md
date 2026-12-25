@@ -96,6 +96,11 @@ recorded:** no sign in their rows says nothing about the page.
   The parser gives that manuscript a row of its own with `(sub ※)` in
   `marks`, and the others rows without it. The same holds in the lemma's own
   witnesses (`αυτου aG(sub ※)M] om rell`: G reads the word, under the sign).
+- A sign printed after a run may name its own manuscripts: `M(mg)acmvxzb₂c₂(sub
+  ※ Mᵐᵍz)`, or in the double brackets, `xc₂ ⟦sub ※ Gvᵐᵍ | ...⟧`. It is copied
+  so, and the parser gives the sign to the manuscripts it names and to no
+  other witness of the reading. `check` names one that is not a witness of
+  the reading.
 - A sign on the whole reading stands as printed: `sub ÷ jv` (the lemma's own
   words are under the sign in j and v: kept though they read the same
   words), `pr ※ κ̅ς̅ v(mg)`. Every row of the reading has it in `marks`
@@ -103,6 +108,13 @@ recorded:** no sign in their rows says nothing about the page.
 - A detail naming another manuscript stays as printed, `om κυριος M rell(hab
   sub ※ v-mg)`: the sign is v's, not that of the row's own manuscript, and
   the mark says so.
+- "÷ is the hexaplaric obelus. Varying forms of this (a dash with one dot
+  below, ∼) are only noted for 𝔖" (I.1 leaf 16). So a Greek manuscript's
+  obelus is written ÷ whatever its form on the page: at 50:22 z's is printed
+  as a dash with one dot.
+- The metobelus, which closes the words under a sign, is written `↙`
+  wherever it stands. It is a mark of the reading in the rows, not one of its
+  words.
 - Left out: a sign resting only on 𝔖 or another version, and every reading
   of the Three. A sign given for 𝔖 and a Greek manuscript together (`sub ※
   G𝔖`) is kept for the Greek one (`sub ※ G`).
@@ -146,8 +158,12 @@ What differs from the later parts:
   the numerator the number of times that it supports the particular variant"
   (leaf 16). They go out with the Father. A number after a Father is never a
   Holmes-Parsons number; those stand in ⟨ ⟩.
-- **`rell` and `omn`** are "the remaining cursives" and "all the cursives"
-  only (leaf 10): the uncials are named beside them. Where `omn` is Latin
+- **`rell` and `omn`** are "the rest of the selected cursives" and "all the
+  selected cursives" (leaf 16). The other Greek manuscripts are "given in
+  full. If any are omitted it is because their evidence is not decisive for
+  or against the particular variant" (leaf 10): an uncial not named beside
+  `rell` is neither for the reading nor against it, and
+  `data/reports/brooke-mclean-b-alone.tsv` counts it so. Where `omn` is Latin
   *omnia* and not the cursives (1:31 `rescr omn 𝐷ᵃ`), put it in
   parentheses, `rescr (omn) 𝐷ᵃ`.
 - **Hands** (leaf 13): `*` is the first hand; in the cursives `ᵃ` is a
@@ -160,11 +176,14 @@ What differs from the later parts:
   for the text of the Lucianic recension" (I.4 leaf 258, the preface to the
   Octateuch); Zuqninensis is "of the type shewn by the cursive manuscripts
   glnow" (I.4 leaf 11, of Judges only).
-- **Numbering.** The edition begins chapter 3 at our 2:25 (margin "III (II
-  25)"). The leaf files keep the page's numbers and the rows step maps them.
-- **Unmatched by design:** a span printed across a verse (`om και
-  εγενετο—(12) γης`), a remark on no words, and words the edition prints
-  only in part (`ουρα sup ras`).
+- **Numbering.** The edition divides the verses as Swete does. Where that is
+  not our numbering (its 3:1 begins at our 2:25, its 6:1 is our 5:32 and 6:1,
+  its 15:20 takes in our 15:21, and 23:5/6, 23:14/15 and 24:25/26 divide
+  elsewhere) the leaf files keep the page's numbers and the rows step maps
+  them.
+- **Unmatched by design:** a remark on no words (`multa rescr Aᵈ`), words the
+  edition prints only in part (`ουρα sup ras`), and αναμεσον in one word for
+  our ἀνὰ μέσον.
 - **Not transcribed:** I.4 leaf 12 collates five Greek fragments of Genesis
   that "came to our knowledge too late" (Munich 610, Oxyrhynchus 1166 and
   1167, Rainer 1-3, on verses of chapters 16, 31, 37-40).
@@ -293,6 +312,9 @@ What differs from Kingdoms:
 - One line per verse entry, `chapter:verse` (a range `2:17-18` for a note
   across verses), then the notes as printed, separated by ` | `. The
   readings of one note are separated by ` : `, as the edition prints them.
+- A span that runs into another verse is as printed, `om και 2°—(8)
+  στερεωμα`, `(xvi. 15)` or `(VIII 9)` for another chapter: the number belongs
+  to the word after it, and an occurrence is counted in its own word's verse.
 - As printed: the Greek unaccented, the lemma before `]` with the witnesses
   that read it (`βαιθλεεμ B]`), `pr` (adds before), `+` (adds after), `om`,
   an occurrence `2°`, a span `και 5°—αυτου 2°`, `post` (transposed), `sup
@@ -300,14 +322,43 @@ What differs from Kingdoms:
   after a siglum (`q(sup ras)`, `A(-ται)`), `⟦...⟧` for its double-bracketed
   details of a long reading (`[[ ]]` on the page), `⟨...⟩` for a citation
   from Holmes–Parsons. A nomen sacrum is barred (`κ̅ς̅`).
-- Other lines starting `#` are comments: `# corrected 1:12: ...` (Genesis,
-  "Printed corrections") and `# misprint 50:23: ...` for a slip of the
-  printer put right in the notes.
+- Details stand against their siglum with no space, `a(οις sup ras)dm`,
+  `D(+𝐷)`, and against a Holmes–Parsons number inside the ⟨ ⟩, `⟨σκληρως
+  31(κλ-).64⟩`, `⟨... 32(uid)⟩`: each number keeps its own. A detail after a
+  Latin word keeps the space before the siglum, `ras(uid) E`.
+- A detail inside a run is always in parentheses, `d(λεια ην] λιαν)p`; `⟦ ⟧`
+  stand only after the whole run (inside one, `check` reports the run as not
+  read).
+- A colon inside a detail is spaced, `(mg : sine και)`. Latin after a siglum
+  goes in parentheses, `Aᵈ(qui etiam accentus addidit)`.
+- A variant inside a reading belongs to the manuscripts it names: `εν (επι 78) τοις
+  δεσμωτηριοις egj ⟨78⟩` (78 reads ἐπί), `εκλεκται (-τοι dfp) ταις`,
+  `ημων(υμ- o*)o`. The rows give them their own words. **In Judges and 2-4
+  Kingdoms the rows still keep it as a mark** on every manuscript of the
+  reading: rule 4 makes our text from those rows and cannot read them split
+  yet (`VARIANTS_AS_MARKS` in `src/gsb/brooke-mclean.ts`).
+- A hand of two raised parts is written without the hyphen some pages print:
+  `Fᵇᵐᵍ`.
+- A manuscript's own line end, printed as a bar, is written without spaces,
+  `(κα|ρα E*)`, so it does not divide the note.
+- `ϗ` for the καί sign, `ϟ` for the koppa, `′` after a Greek numeral, `(½)`
+  after a siglum and dots for lost letters are as printed.
+- A note on a range of verses has a line of its own: `15:6-15 nonnulla rescr
+  Aᵈ`.
+- Each Holmes–Parsons reading has its own ⟨ ⟩. Where the lemma is inside the
+  first, `⟨την γην] την πηγην 31⟩ : ⟨om 18⟩`, it is the lemma of them all.
+- Other lines starting `#` are comments. `# misprint c:v: what is printed`
+  is a slip of the printer put right in the notes, `# added c:v: why` a
+  manuscript added to `# witnesses`, `# corrected 1:12: ...` a correction of
+  the edition's own (Genesis, "Printed corrections").
 - A verse may be lettered (`2:35a` in 3 Kingdoms) and a range may cross
   chapters (`6:13-7:1`).
 - `{...}`: a lemma supplied by us where the edition cites no lemma of its own
   for a reading (only where the edition's note is a reading only: `{λιμὸς}
-  λοιμος dnv` for its `λοιμος dnv`); spelled as our text has it.
+  λοιμος dnv` for its `λοιμος dnv`); spelled as our text has it, its own
+  apostrophe included (printed Greek keeps the page's), without the square
+  brackets our text has for lost letters. For a Holmes–Parsons reading the
+  braces are inside the ⟨ ⟩: `⟨{ἀναβαίνοντες} επιβαινοντες 20⟩`.
 
 ### Proofreading
 
@@ -326,13 +377,18 @@ letters run out of that order (`hab`, `sup`, `lin`) is Latin. A Latin word
 whose letters happen to be in order (`in`, `bis`, `corr`) is listed in the
 parser (`LATIN`) and taken as Latin, except as a reading's last run, which
 is always sigla (`pr του fin` is f, i and n). `check` names any minuscule
-not on the leaf's `# witnesses` line.
+not on the leaf's `# witnesses` line, and any run it cannot read (``sigla not
+read, `d⟦λεια ην] λιαν⟧p` ``), whose manuscripts would otherwise be lost. It
+also takes a folder of leaf files, inside or outside the repo: `npm run
+gsb:brooke-mclean -- check <folder>`.
 
 ### Rows
 
 The parser (`src/gsb/brooke-mclean.ts`) reads a leaf into the parsed form of
 Swete's apparatus, and `apparatusRows` (`src/gsb/swete-apparatus.ts`)
-matches each lemma to our words, exactly as for Swete's notes. Ruth: 11
+matches each lemma to our words, exactly as for Swete's notes. A span into
+another verse is matched at each end in its own verse, and its `words` are
+`7-1:8#6`: word 7 to word 6 of 1:8. Ruth: 11
 leaves, 1,024 notes, 6,040 rows; 5,977 with the lemma matched, 4 unmatched
 (3:10 `σε`: Swete's text has no σέ there; B's first hand omits it, the
 edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
@@ -347,10 +403,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## 1 Kingdoms: measurements
 
-- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,906 rows: 43,602
-  matched to our words, 919 on verses our text lacks, 235 unmatched (most
-  are spans printed across a verse, `αυτου 4°—(27) ηλθεν`, and words our
-  text spells otherwise), 8 ambiguous, 27 remarks with no lemma, 26 titles.
+- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,986 rows: 43,740
+  matched to our words, 919 on verses our text lacks, 188 unmatched (most
+  are words our text spells otherwise), 89 on whole verses, 2 remarks with
+  no lemma, 47 titles.
 - **Proofreading:** the first reading was wrong on 138 of 9,436 notes
   (1.5%). About 50 of those were right but on the neighboring leaf (a note
   that starts at the foot of a page belongs to that page), so about 0.9%
@@ -364,11 +420,11 @@ Manuscripts panel under Brooke–McLean.
 
 ## 2 Kingdoms: measurements
 
-- **Pages:** 95 (II.1 leaves 122-216), 8,745 notes, 44,170 rows: 43,801
-  matched to our words (99.2%), 264 unmatched (spans printed across a
-  verse, the names of chapter 23 numbered otherwise, words our text spells
-  otherwise), 9 on verses our text lacks, 3 ambiguous, 25 remarks with no
-  lemma, 46 titles.
+- **Pages:** 95 (II.1 leaves 122-216), 8,745 notes, 44,174 rows: 43,886
+  matched to our words (99.3%), 206 unmatched (the names of chapter 23
+  numbered otherwise, words our text spells otherwise), 22 on whole verses,
+  9 on verses our text lacks, 3 ambiguous, 2 remarks with no lemma, 46
+  titles.
 - **Proofreading:** the first reading was wrong on 61 of 8,745 notes
   (0.7%), and 3 more notes were right but on the neighboring leaf. The
   second reading was wrong on 90 (1.0%); both were wrong on 4 (0.05%); 116
@@ -378,10 +434,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## 3 Kingdoms: measurements
 
-- **Pages:** 98 (II.2 leaves 15-112), 8,874 notes, 37,112 rows: 36,283
-  matched to our words (97.8%), 318 on verses our text lacks (14:1-20,
-  22:47-50 and other passages B lacks), 108 unmatched, 14 ambiguous, 90
-  remarks with no lemma, 37 titles.
+- **Pages:** 98 (II.2 leaves 15-112), 8,874 notes, 37,112 rows: 36,432
+  matched to our words (98.2%), 317 on verses our text lacks (14:1-20,
+  22:47-50 and other passages B lacks), 262 on whole verses, 20 unmatched, 6
+  ambiguous, 38 remarks with no lemma, 37 titles.
 - **Proofreading:** the first reading was wrong on 79 of 8,874 notes
   (0.9%); 31 of those were only a nomen sacrum's bar drawn over more
   letters than the page bars, and 5 kept an obelus note before the rule
@@ -392,9 +448,9 @@ Manuscripts panel under Brooke–McLean.
 
 ## 4 Kingdoms: measurements
 
-- **Pages:** 91 (II.2 leaves 113-203), 8,079 notes, 35,023 rows: 34,793
-  matched to our words (99.3%), 95 unmatched, 6 on verses our text lacks,
-  5 ambiguous, 27 remarks with no lemma, 45 titles.
+- **Pages:** 91 (II.2 leaves 113-203), 8,079 notes, 35,023 rows: 34,845
+  matched to our words (99.5%), 72 unmatched, 52 on whole verses, 6 on
+  verses our text lacks, 3 ambiguous, 45 titles.
 - **Proofreading:** the first reading was wrong on 127 of 8,079 notes
   (1.6%), but 97 of those were only a nomen sacrum's bar drawn over more
   letters than the page bars, so about 0.4% were wrong in substance. 5
@@ -405,10 +461,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## Judges: measurements
 
-- **Pages:** 103 (I.4 leaves 138-240), 8,518 notes, 66,274 rows: 65,949
-  matched to our words (99.5%), 234 unmatched (spans printed across a
-  verse, the edition's numbering at 18:31 (our 19:1), and words our text
-  spells otherwise), 5 ambiguous, 54 titles.
+- **Pages:** 103 (I.4 leaves 138-240), 8,518 notes, 66,274 rows: 66,007
+  matched to our words (99.6%), 189 unmatched (the edition's numbering at
+  18:31 (our 19:1), and words our text spells otherwise), 23 on whole
+  verses, 1 remark with no lemma, 54 titles.
 - **Proofreading:** the first reading was wrong on 69 of 8,518 notes
   (0.8%); 9 of those were only a nomen sacrum's bar, and 5 notes were
   missed whole (one leaf lost four at the top of its right column). 5 more
@@ -422,7 +478,7 @@ Manuscripts panel under Brooke–McLean.
 
 ## 1-4 Kingdoms together
 
-389 pages, 35,134 notes, 161,211 rows (158,479 matched, 98.3%). The
+389 pages, 35,134 notes, 161,295 rows (158,903 matched, 98.5%). The
 first reading was wrong on 405 notes (1.2%), about 0.8% once a nomen
 sacrum's bar is set aside; the second, independent reading on 409; both
 on 26. Both readings were made by the same model, so an error they share

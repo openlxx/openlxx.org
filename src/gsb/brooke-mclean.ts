@@ -11,13 +11,21 @@
 
 import { existsSync, readdirSync } from "node:fs";
 import { readText } from "./core.js";
-import type { ApparatusFile, EntryLine, Note, Reading } from "./swete-apparatus.js";
+import {
+  type ApparatusFile,
+  type EntryLine,
+  lemmaTokens,
+  type Note,
+  PLACE_TOKEN,
+  type Reading,
+} from "./swete-apparatus.js";
 import {
   B_ALONE_HEADER,
   bAlone,
   readApparatusRows,
   type ApparatusRow,
   type Notation,
+  UNDECIDED,
 } from "./witnesses.js";
 
 export const BM_ROOT = "data/sources/brooke-mclean";
@@ -48,9 +56,9 @@ export const BM_SCANS: Readonly<Record<string, string>> = {
  * letter, italic 𝑏 for one of the two b's, b′ for the other, italic 𝑖 beside i (3-4 Kingdoms), a subscript ₂
  * for the second alphabet: a₂ b₂ e₂), or a Holmes–Parsons number (cited in
  * ⟨ ⟩ from their edition); then its hand and doubt (`*`, `ᵃ`, `ᵇ`, `?`,
- * `ᵐᵍ`).
+ * `ᵐᵍ`; with a point or a raised parenthesis in it, `Sᶜ·ᵃ`, `Bᵃ⁽ᵘⁱᵈ⁾ᵇ`).
  */
-const ONE = String.raw`(?:[A-Z𝐷][₀-₉]*′?|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²]|\p{Lm})*`;
+const ONE = String.raw`(?:[A-Z𝐷][₀-₉]*′?|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²⁽⁾]|·(?=\p{Lm})|\p{Lm})*`;
 const SIGLA_RX = new RegExp(`^(?:-?${ONE}|\\.(?=[0-9]))+$`, "u");
 /** `rell` (the rest of the leaf's witnesses), `omn` (all), witnesses too. */
 const ALL = new Set(["rell", "omn"]);
@@ -71,6 +79,10 @@ const GREEK = /\p{Script=Greek}/u;
 const SIGN = /[※÷]/u;
 /** One manuscript of a run with its own details, a sign among them: `G(sub ※)`, `v(mg)(sub ※)`. */
 const SIGNED = new RegExp(`(${ONE})((?:\\([^()]*\\))*\\([^()]*[※÷][^()]*\\))`, "gu");
+/** A Holmes–Parsons number with a detail of its own: `31(κλ-)` in `31(κλ-).64`. */
+const NUMBERED = /([0-9]{1,3}[*?\p{Lm}]*)((?:\([^()]*\))+)/gu;
+/** A sign that names its manuscripts, after a run (`(sub ※ Mᵐᵍz)`). */
+const NAMED_SIGN = /^((?:sub )?[※÷]) (\S+)$/u;
 
 /** The base of a siglum, its manuscript: `a₂ᵃ?` a₂, `b′` b′, `N*` N, `𝐷ˢⁱˡ` D, `125` 125. */
 export const bmManuscript = (w: string): string =>
@@ -151,6 +163,35 @@ export function splitSigla(run: string, witnesses: readonly string[]): string[] 
   });
 }
 
+/**
+ * S's tokens, a span's dash one of them (`2°—(8)`, `(D)—νυκτος`), but not
+ * the dash of a count (`ras 2—3 litt`).
+ */
+const tokens = (s: string): string[] =>
+  splitTop(s, " ").flatMap((t) => {
+    const [a, b, ...more] = splitTop(t, "—");
+    return b !== undefined && more.length === 0 && (GREEK.test(b) || PLACE_TOKEN.test(b))
+      ? [a, "—", b]
+      : [t];
+  });
+
+/**
+ * The tokens among TOKS, left over once the sigla are read, that look like
+ * sigla all the same: a run the parser cannot read (`D%MSᵃ`), whose
+ * manuscripts would be lost without a word. Not a remark's one capital, its
+ * Roman numeral or a siglum inside its sentence (`yᵇ?,`).
+ */
+const unreadSigla = (toks: readonly string[]): string[] =>
+  toks.filter((t) => {
+    const u = unparen(t);
+    return (
+      !u.endsWith(",") &&
+      !GREEK.test(u.replace(/⟦.*⟧|Δ[₀-₉]+/gu, "")) &&
+      !/^[IVXLC0-9—°]+$/u.test(u) &&
+      (/\p{Lm}|\S⟦/u.test(u) || /[A-Z𝐷].+/u.test(u.replace(/[*?]+$/u, "")))
+    );
+  });
+
 /** T's parenthesized details, outermost (`ow(ponit post (11) ...)`: one). */
 const parens = (t: string): string[] => {
   const out: string[] = [];
@@ -179,15 +220,188 @@ interface Signed {
 function runOf(t: string, witnesses: readonly string[]) {
   const run = unparen(t);
   // (`rell(hab sub ※ v-mg)`: the sign is another manuscript's, a plain detail)
+  const own = /^[0-9]/u.test(run) ? NUMBERED : SIGNED;
   const signed: readonly Signed[] = ALL.has(run)
     ? []
-    : [...t.matchAll(SIGNED)].map((m) => ({ witness: m[1], marks: parens(m[2]) }));
+    : [...t.matchAll(own)].map((m) => ({ witness: m[1], marks: parens(m[2]) }));
   return {
     sigla: splitSigla(run, witnesses).filter((w) => !signed.some((x) => x.witness === w)),
     signed,
-    details: parens(signed.length > 0 ? t.replace(SIGNED, "") : t),
+    details: parens(signed.length > 0 ? t.replace(own, "") : t),
   };
 }
+
+/** The signs among DETAILS (without their brackets) that name their manuscripts: each manuscript and its mark. */
+const namedSigns = (details: readonly string[], witnesses: readonly string[]): Signed[] =>
+  details.flatMap((d) => {
+    const m = NAMED_SIGN.exec(d);
+    return m && isSigla(m[2], true)
+      ? splitSigla(m[2], witnesses).map((w) => ({ witness: w, marks: [`(${m[1]})`] }))
+      : [];
+  });
+
+/** A variant printed inside a reading, after the word AT (counted from 1): `παρα τας (τους m) βοας`. */
+interface Variant {
+  readonly at: number;
+  readonly op: Reading["op"];
+  readonly words: readonly string[];
+  readonly witnesses: readonly string[];
+  /** The parenthesis as printed. */
+  readonly mark: string;
+}
+
+/** The variants in the parenthesis T, `(περκον akm : om o : + και m)`; none if it is anything else. */
+function variantsIn(t: string, at: number, witnesses: readonly string[]): Variant[] {
+  if (!/^\([^()]*\)$/u.test(t)) return [];
+  const parts = splitTop(t.slice(1, -1), " : ").map((part): Variant | null => {
+    const toks = part.split(/\s+/u);
+    const end = toks.map((x, i) => isSigla(x, i === toks.length - 1)).lastIndexOf(false) + 1;
+    const op = (["om", "pr", "+"] as const).find((o) => toks[0] === o) ?? "";
+    const words = toks.slice(op ? 1 : 0, end);
+    const greek = words.every((w) => /^-?[\p{Script=Greek}\u0305|]+-?$/u.test(w));
+    if (end === toks.length || !greek || (words.length === 0 && op !== "om")) return null;
+    const names = toks.slice(end).flatMap((x) => splitSigla(x, witnesses));
+    return { at, op, words, witnesses: names, mark: t };
+  });
+  return parts.some((x) => x === null) ? [] : (parts as Variant[]);
+}
+
+/** A word's variant in full: `-τοι` on εκλεκται is εκλεκτοι, `υμ-` on ημων υμων; null where the join is not certain. */
+function inFull(v: string, word: string): string | null {
+  if (!v.includes("-")) return v;
+  const [start, end] = [v.endsWith("-"), v.startsWith("-")];
+  const part = [...v.replaceAll("-", "")];
+  if ((start && end) || /\u0305|\|/u.test(v + word)) return null;
+  const letters = [...word];
+  const same = (a: string, b: string) => a.replace("ς", "σ") === b.replace("ς", "σ");
+  // (the join is at the letter that leaves the word nearest its own length)
+  const joins = letters.flatMap((c, i) => {
+    if (start) return same(c, part.at(-1)!) ? [[i, Math.abs(i + 1 - part.length)]] : [];
+    return i > 0 && same(c, part[0]) ? [[i, Math.abs(letters.length - i - part.length)]] : [];
+  });
+  const off = Math.min(...joins.map((x) => x[1]));
+  const best = joins.filter((x) => x[1] === off);
+  if (best.length !== 1 || off > 1) return null;
+  const at = best[0][0];
+  return start
+    ? [...part, ...letters.slice(at + 1)].join("")
+    : [...letters.slice(0, at), ...part].join("");
+}
+
+/** WORDS as V's manuscripts read them; null where it is not certain which of the words before it V replaces. */
+function applied(words: readonly string[], v: Variant): readonly string[] | null {
+  const before = words[v.at - 1];
+  if (before === undefined || before === "—") return null;
+  const put = (from: number, to: number, xs: readonly string[]) => [
+    ...words.slice(0, from),
+    ...xs,
+    ...words.slice(to),
+  ];
+  const n = v.words.length;
+  if (v.op === "om") {
+    if (n === 0) return put(v.at - 1, v.at, []);
+    return words.slice(v.at - n, v.at).join(" ") === v.words.join(" ") && v.at >= n
+      ? put(v.at - n, v.at, [])
+      : null;
+  }
+  if (n === 1 && v.op === "") {
+    const w = inFull(v.words[0], before);
+    return w === null ? null : put(v.at - 1, v.at, [w]);
+  }
+  if (v.words.some((w) => w.includes("-"))) return null;
+  if (v.op === "+") return put(v.at, v.at, v.words);
+  if (v.op === "pr") return put(v.at - 1, v.at - 1, v.words);
+  if (v.at === 1) return put(0, 1, v.words);
+  // as many words as it has: the same ones in another order, or each like its own
+  const old = words.slice(v.at - n, v.at);
+  const alike =
+    v.at >= n &&
+    ([...old].sort().join(" ") === [...v.words].sort().join(" ") ||
+      old.every((w, i) => w[0] === v.words[i][0]));
+  return alike ? put(v.at - n, v.at, v.words) : null;
+}
+
+/**
+ * READINGS, one reading's, with each manuscript that VARIANTS name given its
+ * own words, after the others. A hand the reading does not cite so (`(τη i*)
+ * fir`), or one of `rell`, is added and the siglum stays; a variant that
+ * names no witness of the reading, or that cannot be placed, stays a mark.
+ */
+function assign(readings: readonly Reading[], variants: readonly Variant[]): Reading[] {
+  const names = [...new Set(variants.flatMap((v) => v.witnesses))];
+  const cites = (r: Reading, f: (w: string) => boolean) => r.witnesses.some(f);
+  const own = names.flatMap((w): Reading[] => {
+    const from =
+      readings.find((r) => cites(r, (x) => x === w)) ??
+      readings.find((r) => cites(r, (x) => bmManuscript(x) === bmManuscript(w))) ??
+      readings.find((r) => cites(r, (x) => ALL.has(x)));
+    if (!from) return [];
+    // (from the last place to the first, so the places before stay right)
+    const mine = variants
+      .filter((v) => v.witnesses.includes(w))
+      .sort((a, b) => b.at - a.at || Number(b.op === "+") - Number(a.op === "+"));
+    const { words, left } = mine.reduce<{ words: readonly string[]; left: readonly string[] }>(
+      (acc, v) => {
+        const next = applied(acc.words, v);
+        return next ? { ...acc, words: next } : { ...acc, left: [...acc.left, v.mark] };
+      },
+      { words: from.words, left: [] }
+    );
+    if (left.length === mine.length) return [];
+    const done = new Set(mine.map((v) => v.mark).filter((m) => !left.includes(m)));
+    return [{ ...from, words, witnesses: [w], marks: from.marks.filter((m) => !done.has(m)) }];
+  });
+  const moved = new Set(own.map((r) => r.witnesses[0]));
+  const rest = readings
+    .map((r) => ({ ...r, witnesses: r.witnesses.filter((w) => !moved.has(w)) }))
+    .filter((r, i) => r.witnesses.length > 0 || readings[i].witnesses.length === 0);
+  return [...rest, ...own];
+}
+
+/** The variants in a parenthesis after AT words: `variantsIn`, or none in `VARIANTS_AS_MARKS`. */
+type VariantsOf = (t: string, at: number) => readonly Variant[];
+
+/**
+ * The books whose rows keep a variant inside a reading (`(επι 78)`) as a mark,
+ * not as its manuscript's own words. Rule 4 (`lucianic.ts`) makes our text
+ * from these rows, and splitting them changes 67 of its verses, some for the
+ * worse; it has to learn to read them first.
+ */
+const VARIANTS_AS_MARKS: ReadonlySet<string> = new Set(["judg", "2kgdms", "3kgdms", "4kgdms"]);
+
+/** TOKS with a variant printed against its word (`ημων(υμ- o*)`) as a token of its own. */
+const apart = (toks: readonly string[], variantsOf: VariantsOf): string[] =>
+  toks.flatMap((t) => {
+    const m = /^([^()]*\p{Script=Greek}[^()]*)((?:\([^()]*\))+)$/u.exec(t);
+    return m && parens(m[2]).every((x) => variantsOf(x, 0).length > 0)
+      ? [m[1], ...parens(m[2])]
+      : [t];
+  });
+
+/** The words among TOKS (not an occurrence, a place or a parenthesis), and the variants between them. */
+function wordsAndVariants(
+  toks: readonly string[],
+  variantsOf: VariantsOf
+): { words: readonly string[]; variants: readonly Variant[] } {
+  return toks.reduce<{ words: readonly string[]; variants: readonly Variant[] }>(
+    (acc, t) => {
+      const vs = variantsOf(t, acc.words.length);
+      if (vs.length > 0) return { ...acc, variants: [...acc.variants, ...vs] };
+      return isWord(t) && !isOccurrence(t)
+        ? { ...acc, words: [...acc.words, ...lemmaTokens(t).filter((x) => !isOccurrence(x))] }
+        : acc;
+    },
+    { words: [], variants: [] }
+  );
+}
+
+/** TOKS less the variants among them. */
+const withoutVariants = (toks: readonly string[], variantsOf: VariantsOf): string[] =>
+  toks.filter((t) => variantsOf(t, 0).length === 0);
+
+/** An occurrence, `3°`: it places the lemma and is not a word read. */
+const isOccurrence = (t: string): boolean => /^[0-9]+°$/u.test(t);
+const isWord = (t: string): boolean => (GREEK.test(t) && !t.startsWith("(")) || t === "—";
 
 /** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }, and a fragment's restored letters `[ηλ]`. */
 export function splitTop(s: string, sep: string): string[] {
@@ -222,76 +436,124 @@ const unwrapHp = (s: string): [string, boolean] =>
  * with a sign of its own (`aG(sub ※)bc`) comes out as a reading of its own,
  * after the others, so the sign is not laid to them.
  */
-function reading(given: string, witnesses: readonly string[], problems: string[]): Reading[] {
+function reading(
+  given: string,
+  witnesses: readonly string[],
+  problems: string[],
+  variantsOf: VariantsOf
+): Reading[] {
   const [s, hp] = unwrapHp(given.trim());
   const marks: string[] = hp ? ["⟨HP⟩"] : [];
-  const detail = /\s*(⟦.*⟧)\s*$/u.exec(s);
+  const detail = /\s*⟦(.*)⟧\s*$/u.exec(s);
   const body = detail ? s.slice(0, detail.index) : s;
-  if (detail) marks.push(detail[1]);
+  // (`c₂(sub ※ Mᵐᵍz)`, `c₂ ⟦sub ※ Gvᵐᵍ | τους Gox⟧`: the sign is of the manuscripts it names)
+  const details = detail ? splitTop(detail[1], " | ") : [];
+  const plain = details.filter((d) => namedSigns([d], witnesses).length === 0);
+  const named = namedSigns(details, witnesses);
+  if (plain.length > 0) marks.push(`⟦${plain.join(" | ")}⟧`);
   // (a Holmes–Parsons number set against the sigla, `c₂e₂⟨246⟩`, is a run of its own)
-  const toks = splitTop(body.replace(/([^\s(])⟨/gu, "$1 ⟨"), " ");
+  const toks = tokens(body.replace(/([^\s(])⟨/gu, "$1 ⟨"));
   // the sigla run(s) at the end, parentheses printed against them as marks
   let k = toks.length;
   const sigla: string[] = [];
   const tail: string[] = [];
   const signed: Signed[] = [];
+  let runs = "";
   while (k > 0) {
     const t = toks[k - 1];
     const paren = /^\(.*\)$/u.test(t);
+    // (`εν γη (τη i*) fir`: a variant of the word before it, not a detail of the sigla)
+    if (
+      paren &&
+      k > 1 &&
+      isWord(toks[k - 2]) &&
+      !isSigla(unparen(toks[k - 2]), true) &&
+      variantsOf(t, 0).length > 0
+    )
+      break;
     // Holmes–Parsons numbers beside the edition's own sigla: `rell ⟨236.241⟩`
-    const hpRun = /^⟨([0-9.*?\p{Lm}]+)\s*(\([^()]*\))?⟩$/u.exec(t);
+    const hpRun = /^⟨([0-9][^⟨⟩]*)⟩$/u.exec(t)?.[1].replaceAll(" (", "(");
     const bare = unparen(t);
     // (a doubt or hand spaced after the sigla, `⟨κατελιπεν 18 uid⟩`, `64 txt`, is a mark)
     if (paren || (["uid", "txt", "mg"].includes(t) && k === toks.length)) {
       if (SIGN.test(t))
         problems.push(`a sign set apart from its manuscript, write G(sub ※): ${given}`);
       tail.unshift(t);
-    } else if (hpRun && SIGN.test(hpRun[2] ?? "")) {
-      const run = splitSigla(hpRun[1], witnesses);
-      sigla.unshift(...run.slice(0, -1));
-      signed.unshift({ witness: run.at(-1) ?? "", marks: ["⟨HP⟩", hpRun[2]] });
-      if (run.length > 1) marks.push("⟨HP⟩");
-    } else if (hpRun) {
-      sigla.unshift(...splitSigla(hpRun[1], witnesses));
-      if (hpRun[2]) tail.unshift(hpRun[2]);
-      if (!marks.includes("⟨HP⟩")) marks.push("⟨HP⟩");
+    } else if (hpRun && /^[0-9.*?\p{Lm}]+$/u.test(unparen(hpRun))) {
+      const run = runOf(hpRun, witnesses);
+      sigla.unshift(...run.sigla);
+      signed.unshift(...run.signed.map((x) => ({ ...x, marks: ["⟨HP⟩", ...x.marks] })));
+      tail.unshift(...run.details);
+      if (run.sigla.length > 0 && !marks.includes("⟨HP⟩")) marks.push("⟨HP⟩");
     } else if (bare !== "" && isSigla(bare, sigla.length + signed.length === 0)) {
-      const run = runOf(t, witnesses);
+      const last = parens(t).at(-1) ?? "";
+      const names = t.endsWith(last) ? namedSigns([last.slice(1, -1)], witnesses) : [];
+      named.push(...names);
+      const text = names.length > 0 ? t.slice(0, -last.length) : t;
+      runs = text + runs;
+      const run = runOf(text, witnesses);
       sigla.unshift(...run.sigla);
       signed.unshift(...run.signed);
       tail.unshift(...run.details);
     } else break;
     k--;
   }
+  for (const x of named) {
+    const i = [
+      sigla.indexOf(x.witness),
+      sigla.findIndex((w) => bmManuscript(w) === bmManuscript(x.witness)),
+    ].find((j) => j >= 0);
+    const rest = sigla.some((w) => ALL.has(w));
+    if (i === undefined && !rest) {
+      problems.push(`a sign for ${x.witness}, not a witness of its reading: ${given}`);
+      continue;
+    }
+    const witness = i === undefined ? x.witness : sigla.splice(i, 1)[0];
+    // (its other details, `M(mg)...(sub ※ Mᵐᵍ)`, go with it)
+    const at = runs.indexOf(`${witness}(`);
+    const own =
+      at < 0 ? "" : (/^(?:\([^()]*\))+/u.exec(runs.slice(at + witness.length))?.[0] ?? "");
+    signed.push({ witness, marks: [...parens(own), ...x.marks] });
+  }
   const head = toks.slice(0, k);
   const op = (["om", "pr", "+"] as const).find((o) => head[0] === o) ?? "";
-  const rest = op ? head.slice(1) : head;
-  // (an occurrence, `και 3° sup ras q`, places the lemma: not a word read)
-  // (and a parenthesis inside a reading, `και (+ του Δ₁₀) πιειν`, a remark)
-  const occ = (t: string) => /^[0-9]+°$/u.test(t);
-  const word = (t: string) => (GREEK.test(t) && !t.startsWith("(")) || t === "—";
-  const words = lemmaTokens(rest.filter(word).join(" ")).filter((t) => !occ(t));
-  marks.push(...rest.filter((t) => !word(t) && !occ(t)));
+  // (the verse a span ends in, `και 2° — (8) στερεωμα`, places the lemma)
+  const rest = apart(op ? head.slice(1) : head, variantsOf).filter(
+    (t, i, all) => !(PLACE_TOKEN.test(t) && all[i - 1] === "—")
+  );
+  // (`παρα τας (τους m) βοας`: a mark of the reading, and m's own words)
+  const { words, variants } = wordsAndVariants(rest, variantsOf);
+  marks.push(...rest.filter((t) => !isWord(t) && !isOccurrence(t)));
+  for (const t of unreadSigla(rest)) problems.push(`sigla not read, \`${t}\`: ${given}`);
   if (sigla.length + signed.length === 0) problems.push(`a reading with no witness: ${given}`);
   const all: Reading = { op, words, witnesses: sigla, marks: [...marks, ...tail] };
-  return [
+  const readings = [
     ...(sigla.length > 0 || signed.length === 0 ? [all] : []),
-    ...signed.map((x) => ({ ...all, witnesses: [x.witness], marks: [...marks, ...x.marks] })),
+    ...signed.map((x) => ({
+      ...all,
+      witnesses: [x.witness],
+      marks: [...marks, ...x.marks.filter((m) => m !== "⟨HP⟩" || !marks.includes(m))],
+    })),
   ];
+  // (inside words left out, `om παντα (παν 𝑏) οσα`, a variant is of the text, not of the reading)
+  return op === "om" ? readings : assign(readings, variants);
 }
 
-/** A lemma's tokens, a dash between two words its own token (`τω—κριτας`: τω — κριτας). */
-const lemmaTokens = (s: string) =>
-  s
-    .replace(/—/gu, " — ")
-    .split(/\s+/u)
-    .filter((t) => t !== "");
-
 /** One note: `lemma [sigla]] readings` (`:` between readings), `{ours} readings`, `om words sigla`, or `words remark sigla`. */
-function note(given: string, witnesses: readonly string[], problems: string[]): Note[] {
-  const [s, hp] = unwrapHp(given);
+function note(
+  given: string,
+  witnesses: readonly string[],
+  problems: string[],
+  variantsOf: VariantsOf
+): Note[] {
+  // (`⟨lemma] reading 74⟩ : ⟨reading 75⟩`: the lemma is every reading's, out of the first ⟨ ⟩)
+  const [s, hp] = unwrapHp(
+    given.replace(/^⟨([^⟨⟩]*?\]|\{[^}]*\}) ([^⟨⟩]*⟩ : )/u, (_, lemma, rest) => `${lemma} ⟨${rest}`)
+  );
   const read = (x: string): Reading[] =>
-    reading(x, witnesses, problems).map((r) => (hp ? { ...r, marks: ["⟨HP⟩", ...r.marks] } : r));
+    reading(x, witnesses, problems, variantsOf).map((r) =>
+      hp ? { ...r, marks: ["⟨HP⟩", ...r.marks] } : r
+    );
   const ours = /^\{([^}]*)\}\s*(.*)$/u.exec(s);
   const close = splitTop(s, "] ");
   if (ours) {
@@ -308,18 +570,38 @@ function note(given: string, witnesses: readonly string[], problems: string[]): 
     const [l, r = ""] = s.endsWith("]") ? [s.slice(0, -1), ""] : close;
     const toks = splitTop(l, " ");
     let k = toks.length;
-    while (k > 0 && isSigla(unparen(toks[k - 1]), k === toks.length)) k--;
+    // (`σαλα bis]`: the word at both its places, not b, i and s)
+    while (k > 0 && toks[k - 1] !== "bis" && isSigla(unparen(toks[k - 1]), k === toks.length)) k--;
+    for (const t of unreadSigla(toks.slice(0, k))) problems.push(`sigla not read, \`${t}\`: ${l}`);
     const runs = toks.slice(k).map((t) => runOf(t, witnesses));
     // (a manuscript of the lemma with a sign of its own: it reads the lemma, under the sign)
     const signed = runs
       .flatMap((x) => x.signed)
       .map((x): Reading => ({ op: "", words: [], witnesses: [x.witness], marks: x.marks }));
+    // (a variant of the lemma, `βασιλειων (-λεων c₂*) δ′ BAc₂]`: a reading of its own if the
+    // lemma's witnesses have it, a mark of the note's readings if not, `εκλεκτας (-τους f)]`)
+    const head = apart(toks.slice(0, k), variantsOf);
+    const { words, variants } = wordsAndVariants(head, variantsOf);
+    const cited = runs.flatMap((x) => x.sigla);
+    const base: Reading = { op: "", words, witnesses: cited, marks: [] };
+    const own = assign([base], variants).filter((x) => x.words !== words);
+    const taken = new Set(own.map((x) => x.witnesses[0]));
+    const marks = [
+      ...new Set(
+        variants.filter((v) => !v.witnesses.every((w) => taken.has(w))).map((v) => v.mark)
+      ),
+    ];
+    const readings = splitTop(r, " : ").flatMap(read);
     return [
       {
-        lemma: lemmaTokens(toks.slice(0, k).join(" ")),
+        lemma: lemmaTokens(withoutVariants(head, variantsOf).join(" ")),
         ours: false,
-        lemmaWitnesses: runs.flatMap((x) => x.sigla),
-        readings: [...signed, ...splitTop(r, " : ").flatMap(read)],
+        lemmaWitnesses: cited.filter((w) => !taken.has(w)),
+        readings: [
+          ...signed,
+          ...own,
+          ...readings.map((x) => (marks.length > 0 ? { ...x, marks: [...x.marks, ...marks] } : x)),
+        ],
       },
     ];
   }
@@ -336,13 +618,23 @@ function note(given: string, witnesses: readonly string[], problems: string[]): 
     ];
   // no lemma printed: the words omitted, or the words remarked on (those
   // before the first Latin word: `τη δευτερα ρουθ periere in r`)
-  const toks = splitTop(s, " ");
+  const toks = tokens(s);
   const from = toks[0] === "om" ? 1 : 0;
   // (a numbered fragment, `Δ₉`, is a siglum, not a Greek word)
   const end = toks.findIndex(
-    (t, i) => i >= from && !GREEK.test(t.replace(/Δ[₀-₉]+/gu, "")) && !/^[0-9]+°$/u.test(t)
+    (t, i) =>
+      i >= from &&
+      // (nor a detail against sigla, `gi(hab ωδε iᵃ)`)
+      !GREEK.test((unparen(t) || t).replace(/Δ[₀-₉]+/gu, "")) &&
+      !/^(?:[0-9]+°|—)$/u.test(t) &&
+      !(PLACE_TOKEN.test(t) && toks[i - 1] === "—")
   );
-  const lemma = lemmaTokens(toks.slice(from, end < 0 ? toks.length : end).join(" "));
+  const lemma = lemmaTokens(
+    withoutVariants(
+      apart(toks.slice(from, end < 0 ? toks.length : end), variantsOf),
+      variantsOf
+    ).join(" ")
+  );
   return [{ lemma, ours: false, lemmaWitnesses: [], readings: read(s) }];
 }
 
@@ -359,8 +651,8 @@ export interface BmLeaf {
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
 
-/** Parse a leaf file (format: data/sources/brooke-mclean/README.md, "The apparatus"). */
-export function parseBmLeaf(text: string): BmLeaf {
+/** Parse a leaf file of BOOK (format: data/sources/brooke-mclean/README.md, "The apparatus"). */
+export function parseBmLeaf(text: string, book = ""): BmLeaf {
   const problems: string[] = [];
   let scan: string | null = null;
   let leaf: number | null = null;
@@ -386,8 +678,14 @@ export function parseBmLeaf(text: string): BmLeaf {
       continue;
     }
     const witnesses = printed === null ? [] : expandWitnesses(printed);
+    const variantsOf: VariantsOf = (t, at) =>
+      VARIANTS_AS_MARKS.has(book) ? [] : variantsIn(t, at, witnesses);
     const local: string[] = [];
-    const notes = splitTop(m[2], " | ").flatMap((x) => note(x, witnesses, local));
+    // (a hand's hyphen, `Fᵇ⁻ᵐᵍ`, is printed or not: read as `Fᵇᵐᵍ`)
+    const printedNotes = m[2].replace(/(?<=\p{Lm})⁻(?=\p{Lm})/gu, "");
+    const notes = splitTop(printedNotes, " | ").flatMap((x) =>
+      note(x, witnesses, local, variantsOf)
+    );
     // a word of Greek and Latin (or Cyrillic) letters at once: a slip of the keyboard
     const mixed = m[2]
       .split(/[\s()⟨⟩⟦⟧{}[\]|:—,.;¦-]+/u)
@@ -435,7 +733,9 @@ export function readBmLeaves(book: string, dir = BM_APPARATUS): [number, BmLeaf]
   return readdirSync(d)
     .flatMap((f) => {
       const m = /^v[0-9]+p[0-9]+-([0-9]+)\.txt$/u.exec(f);
-      return m ? [[Number(m[1]), parseBmLeaf(readText(`${d}/${f}`))] as [number, BmLeaf]] : [];
+      return m
+        ? [[Number(m[1]), parseBmLeaf(readText(`${d}/${f}`), book)] as [number, BmLeaf]]
+        : [];
     })
     .sort((a, b) => a[0] - b[0]);
 }
@@ -452,9 +752,11 @@ const BM_NOTATION: Notation = {
 
 /**
  * `bAlone` on Brooke–McLean's rows, with PAGES each leaf's printed list of
- * manuscripts (`book:leaf`). Its `rell` is every manuscript on the whole
- * page the note doesn't name, `omn` every one; B, whose text is the
- * lemma, is in neither.
+ * manuscripts (`book:leaf`). Its `rell` is every cursive on the whole page
+ * the note doesn't name, `omn` every one. The uncials are named beside them,
+ * and "if any are omitted it is because their evidence is not decisive for or
+ * against the particular variant" (I.1 leaf 10): such an uncial's row is
+ * `UNDECIDED`. B, whose text is the lemma, is in neither.
  */
 export function bmBAlone(
   rows: readonly ApparatusRow[],
@@ -466,18 +768,21 @@ export function bmBAlone(
     notes.set(k, [...(notes.get(k) ?? []), r]);
   }
   const expanded = [...notes.values()].flatMap((note) => {
-    // (b is b′ and 𝑏 together: naming either takes b out of `rell`)
     const named = new Set(
-      note
-        .filter((r) => !ALL.has(r.witness))
-        .map((r) => bmManuscript(r.witness).replace(/^(?:b′|𝑏)$/u, "b"))
+      note.filter((r) => !ALL.has(r.witness)).map((r) => bmManuscript(r.witness))
     );
+    // (b is b′ and 𝑏 together: where one is named, b as a whole reads neither text)
+    const split = !named.has("b") && (named.has("b′") || named.has("𝑏"));
     return note.flatMap((r) => {
       if (!ALL.has(r.witness)) return [r];
       const extant = wholeWitnesses(pages.get(`${r.book}:${Number(r.leaf)}`) ?? "");
       return extant
         .filter((m) => m !== "B" && (r.witness === "omn" || !named.has(m)))
-        .map((m) => ({ ...r, witness: m }));
+        .flatMap((m) => {
+          if (m === "b" && split) return [{ ...r, witness: m, kind: UNDECIDED }];
+          if (!/^\p{Lu}/u.test(m)) return [{ ...r, witness: m }];
+          return named.has(m) ? [] : [{ ...r, witness: m, kind: UNDECIDED }];
+        });
     });
   });
   return bAlone(expanded, pages, BM_NOTATION);

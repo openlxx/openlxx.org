@@ -167,6 +167,16 @@ const ARTICLE = /^(?:ο|η|το|του|της|τω|τη|τον|την|οι|αι|
 const NUMERAL = /^\p{Script=Greek}{1,3}[′'ʹ]$/u;
 /** A gap: `...` (or more dots, `......`, or two, `..`), `…` or `—`. */
 const isGap = (t: string) => /^(?:—|\.{2,}|…)$/u.test(t);
+/**
+ * The verse a span ends in, printed after its dash where it is another
+ * (Brooke–McLean's `και 2°—(8) στερεωμα`): `(8)`, a lettered one `(24 z)`,
+ * one of another chapter `(xvi. 15)`.
+ */
+const PLACE = String.raw`\((?:([ivxlcIVXLC]+)\.? )?([0-9]+) ?([a-z]?)\)`;
+export const PLACE_TOKEN = new RegExp(`^${PLACE}$`, "u");
+/** A lemma's words with its dashes and the verse after one (`PLACE`) as tokens of their own. */
+export const lemmaTokens = (s: string): string[] =>
+  s.replace(/—/gu, " — ").match(new RegExp(`${PLACE}(?=\\s|$)|\\S+`, "gu")) ?? [];
 /** An occurrence: `2°`, `(2°)` after a manuscript's spelling, `1°,` in a list (`ουτε 1°, 2°, 3°`). */
 // (Swete's misprint `2ᶜ` for 2°, exod 34:21 `καταπαυσις 2ᶜ]`, read as 2°)
 const OCC = /^\(?[0-9]+[°ᶜ]\)?,?$/u;
@@ -2725,6 +2735,43 @@ export function apparatusRows(
     : first;
 }
 
+/** A Roman numeral's number (`xvi` 16). */
+const roman = (s: string): number =>
+  [...s.toLowerCase()]
+    .map((c) => ({ i: 1, v: 5, x: 10, l: 50, c: 100 })[c] ?? 0)
+    .reduce((n, x, i, all) => n + (x < (all[i + 1] ?? 0) ? -x : x), 0);
+
+/**
+ * Where LEMMA of a note on REF runs into another verse, printed after its
+ * dash (`και 2° — (8) στερεωμα`): the token that names the verse and the
+ * verse, `c:v`; null where it does not.
+ */
+function runsInto(lemma: readonly string[], ref: string): { k: number; to: string } | null {
+  if (/[-,]/u.test(ref)) return null;
+  const k = lemma.findIndex((t, i) => i > 0 && isGap(lemma[i - 1]) && PLACE_TOKEN.test(t));
+  const m = k < 0 ? null : PLACE_TOKEN.exec(lemma[k]);
+  return m ? { k, to: `${m[1] ? roman(m[1]) : ref.split(":")[0]}:${m[2]}${m[3]}` } : null;
+}
+
+/**
+ * Where such a LEMMA, its verse named by token K, stands in VERSES (each
+ * one's words, from the note's to the one it ends in): its beginning in the
+ * first and its end in the last, an occurrence counted in its own verse.
+ */
+function matchAcross(
+  lemma: readonly string[],
+  k: number,
+  verses: readonly (readonly string[])[]
+): ReturnType<typeof matchLemma> {
+  const last = verses.at(-1) ?? [];
+  const a = matchLemma(lemma.slice(0, k - 1), verses[0] ?? []);
+  const b = matchLemma(lemma.slice(k + 1), last);
+  if ("fail" in a) return a;
+  if ("fail" in b) return b;
+  const before = verses.reduce((n, v) => n + v.length, 0) - last.length;
+  return { spans: [[a.spans[0][0], before + b.spans[0][1]]] };
+}
+
 /** Where a note matched one place: its order among the book's notes, the verses read, the span. */
 type Placed = { readonly seq: number; readonly within: string; readonly span: [number, number] };
 
@@ -2844,6 +2891,7 @@ function rowsPass(
     for (const e of file.lines) {
       e.notes.forEach((note, i) => {
         seq++;
+        const across = runsInto(note.lemma, e.ref);
         const emit = (
           ref: string,
           witness: string,
@@ -2851,8 +2899,9 @@ function rowsPass(
           r: Reading | null,
           // (at a verse named by `item`: how many places there)
           item?: number,
-          // (the verses to look in, where not REF: its lettered verses)
-          within: string = ref,
+          // (the verses to look in, where not REF: its lettered verses, or
+          // those a span runs across)
+          within: string = across === null ? ref : `${ref}-${across.to}`,
           // (#217) the kind and reading already set against a spelling in the
           // lemma: `lemma` for a witness of the lemma's own spelling
           settled: "" | "spelt" | "lemma" = ""
@@ -3053,7 +3102,16 @@ function rowsPass(
                 : "no-lemma",
               null
             );
-          const exact = matchLemma(note.lemma, ws, times);
+          const exact =
+            across === null
+              ? matchLemma(note.lemma, ws, times)
+              : matchAcross(
+                  note.lemma,
+                  across.k,
+                  refs(within, leaf).map((x) =>
+                    (verses.get(x) ?? "").split(" ").filter((w) => w !== "")
+                  )
+                );
           // At a verse named by `item`, a word whose ending changes there
           // (4 Kgdms 1:8 `{Θεσβείτην}`, Θεσβείτης at 1:3; a name spelled
           // otherwise): its stem, as an abbreviation (`Θεσβειτ.`).

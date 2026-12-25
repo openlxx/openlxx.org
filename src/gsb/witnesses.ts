@@ -239,6 +239,8 @@ export function unresolvedReport(): string {
 
 /** What a reading does that differs from our text (`agrees`, `remark` and `punctuation` do not). */
 const DIFFERS = new Set(["substitution", "omission", "addition", "transposition"]);
+/** A row's kind in `bAlone` where the edition says the manuscript decides nothing: neither with B nor against it. */
+export const UNDECIDED = "undecided";
 
 /**
  * Where Swete's text is not B (c * 1000 + v, inclusive): Genesis to 46:28
@@ -390,7 +392,12 @@ export function bAlone(
     const margin = collated.get(leaf) ?? null;
     const extant = margin === null ? [...(cited.get(leaf) ?? [])] : extantOn(margin);
     const agree = hands.filter((r) => r.kind === "agrees").map((r) => manuscript(r.witness));
-    const withB = [...new Set([...extant, ...agree])].filter((m) => m !== "B" && !differ.has(m));
+    const undecided = new Set(
+      hands.filter((r) => r.kind === UNDECIDED).map((r) => manuscript(r.witness))
+    );
+    const withB = [...new Set([...extant, ...agree])].filter(
+      (m) => m !== "B" && !differ.has(m) && !undecided.has(m)
+    );
     const b =
       differ.size >= 2 && withB.length === 0
         ? "alone"
