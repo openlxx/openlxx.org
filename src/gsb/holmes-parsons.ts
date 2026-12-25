@@ -153,6 +153,32 @@ export function parseNotes(text: string, where = ""): NoteLine[] {
   });
 }
 
+/** The readings the edition's appendix credits to an interpreter (`readFlags`). */
+export const FLAGS = `${HP}/interpreters.tsv`;
+const FLAGS_HEADER = "book\tref\tlemma\top\treading\twitnesses";
+
+/**
+ * BOOK's entries in interpreters.tsv (TEXT): note lines, each with the
+ * witnesses whose reading the edition's appendix credits to an interpreter.
+ * Their rows are kept with the status `interpreter`, hidden on the site and
+ * no evidence for our text (owner, 2026-12-25, #220).
+ */
+export function readFlags(book: string, text = readText(FLAGS)): NoteLine[] {
+  const [header, ...lines] = text.split("\n").filter((l) => l !== "");
+  if (header !== FLAGS_HEADER) throw new Error(`${FLAGS}: the first line must be: ${FLAGS_HEADER}`);
+  const entries = lines.map((l) => [l.slice(0, l.indexOf("\t")), l.slice(l.indexOf("\t") + 1)]);
+  for (const id of new Set(entries.map(([id]) => id)))
+    if (!existsSync(`${HP}/notes/${id}`)) throw new Error(`${FLAGS}: no notes for ${id}`);
+  return parseNotes(
+    [NOTES_HEADER, ...entries.filter(([id]) => id === book).map(([, note]) => note)].join("\n"),
+    `${FLAGS} (${book})`
+  );
+}
+
+/** One witness of a reading, for matching interpreters.tsv to the notes. */
+const witnessKey = (n: NoteLine, w: string): string =>
+  [n.ref, n.lemma, n.op, n.reading, w].join("\t");
+
 /** A phrase's letters for comparing: no accents, breathings or punctuation, lower case. */
 const letters = (s: string): string =>
   baseLetters(s)
@@ -1296,13 +1322,18 @@ export interface Mismatch {
  * The rows (`ROWS_HEADER`, without it) of one book's notes FILES (leaf and
  * text, in leaf order), matched to VERSES, and every lemma that is not our
  * text. `line` is the verse's place among the leaf's verses, `note` the
- * lemma's among the verse's notes; a note's readings share both.
+ * lemma's among the verse's notes; a note's readings share both. The
+ * witnesses in FLAGGED (`readFlags`) have the status `interpreter`; an entry
+ * that matches no row throws.
  */
 export function hpRows(
   book: string,
   files: readonly { leaf: number; text: string }[],
-  verses: ReadonlyMap<string, readonly string[]>
+  verses: ReadonlyMap<string, readonly string[]>,
+  flagged: readonly NoteLine[] = []
 ): { rows: string[][]; mismatches: Mismatch[] } {
+  const flags = new Set(flagged.flatMap((n) => n.witnesses.map((w) => witnessKey(n, w))));
+  const matched = new Set<string>();
   const rows: string[][] = [];
   const mismatches: Mismatch[] = [];
   // The previous note's place in the same Holmes–Parsons verse, across
@@ -1370,8 +1401,10 @@ export function hpRows(
       const at = span ? span.join("-") : "";
       if (prev?.ref !== n.ref || prev.lemma !== n.lemma || prev.at !== at) note += 1;
       prev = { ref: n.ref, lemma: n.lemma, at };
-      const matched = span ? words.slice(span[0] - 1, span[1]).join(" ") : "";
-      for (const w of n.witnesses)
+      const ours = span ? words.slice(span[0] - 1, span[1]).join(" ") : "";
+      for (const w of n.witnesses) {
+        const key = witnessKey(n, w);
+        if (flags.has(key)) matched.add(key);
         rows.push([
           book,
           n.ref,
@@ -1381,10 +1414,10 @@ export function hpRows(
           n.lemma,
           span ? common : "",
           span ? (span[0] === span[1] ? `${span[0]}` : `${span[0]}-${span[1]}`) : "",
-          matched,
+          ours,
           w,
           span
-            ? kindOf(n.op, n.reading, matched)
+            ? kindOf(n.op, n.reading, ours)
             : n.op === "om"
               ? "omission"
               : n.op
@@ -1393,10 +1426,16 @@ export function hpRows(
           n.op,
           n.reading,
           n.marks,
-          status,
+          flags.has(key) ? "interpreter" : status,
         ]);
+      }
     }
   }
+  const stale = [...flags].filter((k) => !matched.has(k));
+  if (stale.length > 0)
+    throw new Error(
+      `${FLAGS}: ${book}: an entry matches no row (ref, lemma, op, reading, witness must be as in ${HP}/notes/${book}/): ${stale.join("; ")}`
+    );
   return { rows, mismatches };
 }
 
@@ -1440,7 +1479,7 @@ export const rowsPath = (book: BookRow): string => `${HP}/${bookFileStem(book)}.
 /** The text of BOOK's rows file, and its mismatches. */
 export function rowsText(book: BookRow): { text: string; mismatches: Mismatch[] } {
   const id = bookField(book, "id");
-  const { rows, mismatches } = hpRows(id, notesFiles(id), readVerseWords(book));
+  const { rows, mismatches } = hpRows(id, notesFiles(id), readVerseWords(book), readFlags(id));
   return {
     text: [ROWS_HEADER, ...rows.map((r) => r.join("\t"))].map((l) => l + "\n").join(""),
     mismatches,
@@ -1450,7 +1489,9 @@ export function rowsText(book: BookRow): { text: string; mismatches: Mismatch[] 
 const USAGE = `usage: npm run gsb:holmes-parsons -- rows|check BOOK
 
   rows BOOK    write ${HP}/NN-<id>.tsv from ${HP}/notes/<id>/, and list every
-               lemma that is not our text (Holmes-Parsons prints the Sixtine)
+               lemma that is not our text (Holmes-Parsons prints the Sixtine);
+               the readings in ${FLAGS} get the status
+               interpreter, and an entry there that matches no row fails
   check BOOK   fail where the committed rows file is stale (run rows BOOK to fix)
 
 BOOK is a book id from data/books.tsv with notes written (e.g. ruth).

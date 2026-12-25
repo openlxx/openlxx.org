@@ -13,6 +13,7 @@ import {
   matchBySpelling,
   NOTES_HEADER,
   parseNotes,
+  readFlags,
 } from "./holmes-parsons.js";
 
 const file = (...lines: string[]) => [`# leaf`, NOTES_HEADER, ...lines].join("\n") + "\n";
@@ -60,6 +61,40 @@ describe("parseNotes", () => {
   it("refuses a malformed line", () => {
     expect(() => parseNotes(file("1:1\tλιμὸς\tadd\tλοιμος\t75"))).toThrow(/op add/);
     expect(() => parseNotes(file("i\tλιμὸς\t\tλοιμος\t75"))).toThrow(/c:v/);
+  });
+});
+
+// The owner's ruling of 2026-12-25 (#220): a reading the edition's appendix
+// credits to an interpreter keeps its row, with the status `interpreter`.
+describe("flagged readings (interpreters.tsv)", () => {
+  const rowsWith = (...flags: string[]) =>
+    hpRows(
+      "ruth",
+      [{ leaf: 279, text: file("1:1\tλόγος\t+\tμου\t58, 63", "1:1\tδύο\tom\tδυο\t58") }],
+      new Map([["1:1", ["λόγος"]]]),
+      parseNotes([NOTES_HEADER, ...flags].join("\n"))
+    ).rows.map((r) => [r[9], r[12], r[14]]);
+  it("marks the named witnesses of the reading and no other", () => {
+    expect(rowsWith("1:1\tλόγος\t+\tμου\t63")).toEqual([
+      ["58", "μου", "ok"],
+      ["63", "μου", "interpreter"],
+      ["58", "δυο", "unmatched"],
+    ]);
+  });
+  it("fails on an entry that matches no row", () => {
+    for (const stale of [
+      "1:1\tλόγος\t+\tμου\t63, 75", // 75 does not have it
+      "1:1\tλόγος\t\tμου\t63", // another op
+      "1:1\tλόγος\t+\tσου\t63",
+      "1:2\tλόγος\t+\tμου\t63",
+    ])
+      expect(() => rowsWith(stale)).toThrow(/interpreters\.tsv.*matches no row/u);
+  });
+  it("reads one book's entries, and refuses a book with no notes", () => {
+    const text = "book\tref\tlemma\top\treading\twitnesses\nruth\t1:1\tλόγος\t+\tμου\t63\n";
+    expect(readFlags("ruth", text)).toMatchObject([{ ref: "1:1", op: "+", witnesses: ["63"] }]);
+    expect(readFlags("gen", text)).toEqual([]);
+    expect(() => readFlags("gen", text.replace("ruth", "ruht"))).toThrow(/no notes for ruht/u);
   });
 });
 

@@ -21,15 +21,21 @@ const COLUMNS = ROWS_HEADER.split("\t");
 /** A row of an apparatus rows file (`ROWS_HEADER`), by column name. */
 export type ApparatusRow = Readonly<Record<(typeof COLUMNS)[number], string>>;
 
-/** The rows of PATH (an apparatus/NN-<id>.tsv), none if it is absent. */
-export function readApparatusRows(path: string): ApparatusRow[] {
+/**
+ * The rows of PATH (an apparatus/NN-<id>.tsv), none if it is absent. Those
+ * with the status `interpreter` (a reading the edition credits to an
+ * interpreter elsewhere, #220) are no evidence for our text or the reports:
+ * left out unless FLAGGED, which only the database asks for.
+ */
+export function readApparatusRows(path: string, flagged = false): ApparatusRow[] {
   if (!existsSync(path)) return [];
   return readLines(path)
     .slice(1)
     .map((l) => {
       const f = splitTab(l);
       return Object.fromEntries(COLUMNS.map((c, i) => [c, f[i] ?? ""]));
-    });
+    })
+    .filter((r) => flagged || r.status !== "interpreter");
 }
 
 /**

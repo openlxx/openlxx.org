@@ -34,6 +34,7 @@ Leviticus (vol. I), the Twelve Prophets and Ezekiel (vol. IV), Joshua (vol. II),
 |---|---|
 | `notes/<book>/v<vol>-<leaf>.tsv` | One leaf's notes as we read them (the source of truth), written by hand from the scan. Format below. |
 | `NN-<id>.tsv` | Generated (`npm run gsb:holmes-parsons -- rows ruth`): one row per witness of each reading, in the Swete apparatus's row format (`data/sources/swete/README.md`, "Rows"), loaded into `gsb.sqlite` as `witness_readings` with source `holmes-parsons`. |
+| `interpreters.tsv` | The readings the edition's own appendix credits to an interpreter, written by hand; their rows are flagged. See "Readings credited to an interpreter" below. |
 
 ## Scans and why they are public domain
 
@@ -237,6 +238,91 @@ Holmes–Parsons' apparatus is negative only in part: a manuscript it does
 not cite at a lemma reads the Sixtine there, which is not always our text.
 So where the Sixtine differs from ours, silence is not agreement with ours,
 and the site does not say so.
+
+## Readings credited to an interpreter
+
+In six books the notes give some readings without a name that the edition's
+own appendix credits to an ancient interpreter. The owner ruled on 2026-12-25
+(#220): keep each row, because a Greek manuscript has the reading, but flag
+it, hide it on the site, and never let it affect our text.
+
+`interpreters.tsv` lists them, one line per note line, copied from the leaf
+file (`book, ref, lemma, op, reading`, the refs Holmes–Parsons' own) with the
+`witnesses` that are flagged there. `npm run gsb:holmes-parsons -- rows BOOK`
+gives their rows the status `interpreter` in place of `ok` (or of
+`unmatched`; such a row has no `words`). An entry that matches no note line
+and witness fails `rows` and `check`, so a corrected leaf file and its entry
+change together.
+
+- **The database** (`witness_readings`) and the download have the flagged
+  rows, with that status.
+- **The site** shows only rows with the status `ok`.
+- **Our text and the reports** read rows with `readApparatusRows`
+  (`src/gsb/witnesses.ts`), which leaves the flagged ones out.
+
+| Book | Entries | Rows |
+|---|---|---|
+| Genesis | 23 | 96 |
+| Exodus | 16 | 24 |
+| Numbers | 11 | 40 |
+| Deuteronomy | 14 | 44 |
+| Psalms | 23 | 41 |
+| Jeremiah | 237 | 813 |
+
+The entries come from the lists on #220 ("The same reading"; for Jeremiah the
+entries without `~`), and only the witnesses named there are flagged. Where
+the Jeremiah list shortens a run of witnesses with "…" or "etc.", every
+manuscript the note gives for those words is taken, and no Father. The same
+words in a witness the list does not name stay unflagged (22, 36, 48, 51, 62,
+96 and 229 at Jer 41:18, for example).
+
+**Left unflagged.** A reading that more than 25 witnesses have is more likely
+an ordinary Septuagint variant that an interpreter shares, and one that agrees
+with the interpreter only in a word or a form is not the interpreter's
+reading. These entries of the lists were left out for one of the two reasons:
+
+| Place | Reading | Why |
+|---|---|---|
+| Gen 2:23 | + αυτη | 27 manuscripts |
+| Gen 4:7 | αν for ἐὰν | only the particle agrees |
+| Gen 49:3 | και αυθαδ. (79); καὶ left out before σκληρὸς (75, 84) | only the conjunction differs from the lemma |
+| Exod 18:21 | οιησιν, πλεονεξιαν, κενοδοξιαν (58 marg.) | one word of three agrees |
+| Exod 28:11 | the addition with συνεσφραγισμενους (72, 131 marg.) or συνεσφιγμενους (128, 130, 85 marg.) | one word of a longer addition agrees |
+| Exod 28:22 | the addition after καθαροῦ, with αντικρυς, συμφωνως or συμφωνος, και ου μη αποσπασθη (VII marg., 58, 72, 85, 131) | a few words of an addition of about a hundred agree |
+| Exod 28:28 | μέσ. + αυτου (131) | only the pronoun agrees |
+| Num 2:17 | ἐχόμενος + αυτου (130 marg.); ἡγεμονίας + αυτου (130, 131, 130 marg.); ἡγεμονίας + αυτων (IV, VII, X and others) | only the pronoun agrees |
+| Ps 12:1 | αποστρεφεις | 70 manuscripts |
+| Ps 18:3 | ὡν ουκ | only the negative agrees |
+| Ps 24:7 | + συ; + σὺ εἶ (277) | 99 manuscripts; in 277 only the pronoun agrees |
+| Ps 24:11 | και ιλασθητι; ιλασθητι (21, 187, 189, 191) | 100 manuscripts; the four have the same word, and the print does not say whether they leave out καὶ |
+| Ps 26:2 | επεσον | 94 manuscripts |
+| Ps 26:5 | οτι εκρυψαν με | only the plural verb agrees |
+| Ps 26:6 | ασω | 99 manuscripts |
+| Ps 26:8 | εξεζητησε σε; το προσωπον μου; + Κυριον ζητησω | 101, 101 and 105 manuscripts |
+| Ps 27:7 | Clement of Rome's longer sentence | only its last words agree |
+| Ps 29:0 | the title, with υπερ, ευχαριστ- or εξομολογ- | only single words agree |
+| Ps 31:5 | την ανομιαν μου at the beginning | 103 manuscripts |
+| Ps 32:6 | ἡ δυναμις αυτου (140, 144, 177, 204, 208, 216, 270, 274) | only the pronoun agrees |
+| Ps 40:8 | ου προσθησει | only the negative agrees |
+| Ps 43:12 | ημων | 102 manuscripts |
+| Ps 49:10 | του αγρου | 106 manuscripts |
+| Ps 58:15 | και γογγυσωσιν | 37 manuscripts |
+| Ps 71:14 | το ονομα αυτου | 101 manuscripts |
+| Ps 73:3 | εν τω αγιω σου (εν τω αγιω, 276 alone, is flagged) | 106 manuscripts |
+| Ps 73:8 | + πασας; του Θεου | 101 and 105 manuscripts |
+| Ps 78:10 | τα εθνη | 109 manuscripts |
+| Ps 81:3 | ορφανω και πτωχω | 101 manuscripts; one word agrees |
+| Ps 91:14 | ετι πληθυνθησονται; ετη (81, 223) | 93 manuscripts; ετη is the same reading misspelled |
+| Jer 28:17 | εμωρανθη | nearly all the manuscripts the book cites (23) |
+
+Not flagged either:
+
+- Deut 31:19 εις μαρτυριον and the sentence added at 31:21, which are the
+  manuscripts' own readings;
+- the lists' other headings: another form (`~` in Jeremiah), a guess of the
+  editor's only, a name or guess in the notes only, and the readings filed
+  from the appendix with no name that another margin names (73 at Gen 15:15
+  among them).
 
 ## Ruth (the pilot)
 
@@ -2550,7 +2636,7 @@ or repeated.
 |---|---|
 | Leaves | 147 files: 136 leaves of notes, ten from the appendix (293 has nothing to file) and one from the Addenda |
 | Note lines | 16,365 (40 from the appendix, 10 from the Addenda) |
-| Rows | 49,595; 46,623 `ok` |
+| Rows | 49,595; 45,817 `ok`, 813 `interpreter` |
 | Witnesses | 37 manuscript numbers (the preface's 27; 37, 132 and 341 from the appendix and Addenda; seven outside the list), 17 Fathers and the catena |
 | Lemmas not our text | 953 (485 by spelling, 389 unmatched, 79 ambiguous); the 4,138 in another verse are nearly all the numbering below |
 | Doubtful print | 444 lines with an `ambiguous:` mark, 213 of them a Father cited only for leaving words out |
@@ -2610,8 +2696,8 @@ print does not say whether it replaces or adds, is `ambiguous:`.
 - "XI" at 3:24, filed as XII;
 - manuscripts cited in their own gaps: 86 (3:17, 26:6), 198 (39:1) and 229
   (22:6–7, inside a gap the note at 21:13 runs to 22:9; 38:1);
-- the unnamed readings that the appendix credits to the Three, and those it
-  credits to the Seventy;
+- the unnamed readings that the appendix credits to the Three (since ruled on:
+  `interpreters.tsv`), and those it credits to the Seventy;
 - 86's margin at 13:17, whole in the appendix and in pieces in the note
   (only the note is filed), and 39:32, where 86 and 88 have a shorter
   reading in the note than in the appendix (both are filed);
@@ -2656,7 +2742,7 @@ throughout, so those places are read from copy A.
 |---|---|
 | Leaves | 152 files: 147 leaves of notes, two from the appendix and three from the Addenda |
 | Note lines | 16,250 (12 from the appendix, 282 from the Addenda) |
-| Rows | 46,471; 40,925 `ok` |
+| Rows | 46,471; 40,893 `ok`, 40 `interpreter` |
 | Witnesses | 55 manuscript numbers (48 of the preface's 49, four from the Addenda and three outside the list), 22 Fathers and the catena |
 | Lemmas not our text | 4,196 (3,374 by spelling, 667 unmatched, 155 ambiguous); the 668 in another verse are nearly all the numbering below |
 | Doubtful print | 798 lines with an `ambiguous:` mark, 254 of them a Father cited only for leaving words out |
@@ -2722,7 +2808,7 @@ cited inside a span it is said to leave out is filed as printed.
 - the margins that may be Samaritan, and those the editor only guesses to be
   Aquila's or Symmachus' (7:3, 16:3, 21:5, 21:8, 25:5, 25:7 among them);
 - the readings the appendix credits to the Seventy, and the unnamed readings
-  of the notes that it credits to the Three;
+  of the notes that it credits to the Three (since ruled on: `interpreters.tsv`);
 - 134 at 35:19, 21 and 22, though it is said to lack 35:17–22.
 
 **Faults of the matching, not of the notes:** 3:28 οἱ δῆμοι is matched to our
@@ -2758,7 +2844,7 @@ are read from copy A.
 |---|---|
 | Leaves | 157 files: 152 leaves of notes, three from the appendix and two from the Addenda |
 | Note lines | 17,078 (12 from the appendix, 260 from the Addenda) |
-| Rows | 58,316; 53,761 `ok` |
+| Rows | 58,316; 53,737 `ok`, 24 `interpreter` |
 | Witnesses | 99 manuscript numbers (40 of them Psalters, for the Song only), 34 Fathers and the catena |
 | Lemmas not our text | 505 unmatched, 123 ambiguous; the 1,102 in another verse are nearly all the numbering below |
 | Doubtful print | 1,418 lines with an `ambiguous:` mark, 488 of them a Father cited only for leaving words out and 325 "alterutrum" omissions (one of two words, the print not saying which) |
@@ -2834,7 +2920,8 @@ of handwriting on leaf 349) are not print.
   gaps;
 - the lines built from the Complutensian text;
 - the readings the appendix credits to the Seventy or to no one, and the
-  unnamed readings of the notes that it credits to the Three;
+  unnamed readings of the notes that it credits to the Three (since ruled on:
+  `interpreters.tsv`);
 - the Fathers who quote older writers, and "Auctor. in Spicileg. Grab." (6:18),
   left out.
 
@@ -2867,7 +2954,7 @@ in places, so the notes are read from copy A.
 |---|---|
 | Leaves | 152 files: 148 leaves of notes, two from the appendix and two from the Addenda |
 | Note lines | 15,948 (7 from the appendix, 190 from the Addenda) |
-| Rows | 61,808; 55,506 `ok` |
+| Rows | 61,808; 55,466 `ok`, 44 `interpreter` |
 | Witnesses | 110 manuscript numbers (59 of them in the Song only), 26 Fathers and the catena |
 | Lemmas not our text | 643 unmatched, 205 ambiguous; the 329 in another verse are the numbering below |
 | Doubtful print | 1,298 lines with an `ambiguous:` mark, 561 of them a Father cited only for leaving words out |
@@ -2927,7 +3014,8 @@ mark.
 - 31:19 εις μαρτυριον and 31:21, the added sentence, in many manuscripts but
   credited to Aquila;
 - the readings the appendix credits to the Seventy or to no one, and the
-  unnamed readings of the notes that it credits to the Three;
+  unnamed readings of the notes that it credits to the Three (since ruled on:
+  `interpreters.tsv`);
 - the manuscripts cited for two readings in one note.
 
 ### Measurements
@@ -2957,7 +3045,7 @@ places; handwriting is not filed.
 |---|---|
 | Leaves | 182 files: 169 leaves of notes, seven from the appendix and six from the Addenda |
 | Note lines | 24,882 (36 from the appendix, 1,665 from the Addenda) |
-| Rows | 69,658; 52,841 `ok` |
+| Rows | 69,658; 52,758 `ok`, 96 `interpreter` |
 | Witnesses | 75 manuscript numbers, 55 Fathers and the catena |
 | Lemmas not our text | 1,398 unmatched, 210 ambiguous; the 684 in another verse are nearly all the numbering below |
 | Doubtful print | 2,565 lines with an `ambiguous:` mark, about 1,200 of them a Father cited only for leaving words out |
@@ -3031,7 +3119,8 @@ in the margin of 31 (6:1–7, 9:16–28) are `om`, with a mark.
 - words in the text of a manuscript that the print credits to Aquila or
   Symmachus, kept as that manuscript's reading;
 - the readings the appendix credits to the Seventy or to no one, and the
-  unnamed readings of the notes that it credits to the Three;
+  unnamed readings of the notes that it credits to the Three (since ruled on:
+  `interpreters.tsv`);
 - the manuscripts cited for two readings in one note.
 
 ### Measurements
@@ -3064,7 +3153,7 @@ fails.
 |---|---|
 | Leaves | 209 files: 200 leaves of notes, eight from the appendix and one from the Addenda |
 | Note lines | 21,758 (15 from the appendix, 101 from the Addenda) |
-| Rows | 128,890; 121,795 `ok` |
+| Rows | 128,890; 121,754 `ok`, 41 `interpreter` |
 | Witnesses | 144 manuscript numbers, 21 Fathers and the catena |
 | Lemmas not our text | 653 unmatched, 88 ambiguous; the 4,863 in another verse are nearly all the numbering below |
 | Doubtful print | 1,008 lines with an `ambiguous:` mark, about 450 of them a Father cited only for leaving words out |
@@ -3133,7 +3222,8 @@ that follow, or on διάψαλμα everywhere, has one line where it is printed
   to give Psalms 35–49 only and the notes cite in the whole book;
 - about 70 places where one manuscript is cited for two readings in one note;
 - the readings the appendix prints with no name (marked), and the unnamed
-  readings of the notes that it credits to the Three;
+  readings of the notes that it credits to the Three (since ruled on:
+  `interpreters.tsv`);
 - 68:34 κινουμενον (264 marg.), 34:2 ασπιδος (190 marg.), 30:15 οἱ καιροι μου
   (179 and 181 marg.) and 50:5 εγεννησε (281 marg.), where the appendix has the
   interpreters' word or one close to it;

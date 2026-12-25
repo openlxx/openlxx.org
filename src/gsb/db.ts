@@ -1026,7 +1026,8 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       );
       // The other editions' Greek manuscripts, in the same row format:
       // Brooke–McLean (#219; `collated` is the leaf's `# witnesses` line)
-      // and Holmes–Parsons (#220; its witness is its manuscript number).
+      // and Holmes–Parsons (#220; its witness is its manuscript number),
+      // with the rows it credits to an interpreter (status `interpreter`).
       const editions = [
         {
           source: "brooke-mclean",
@@ -1045,7 +1046,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         yield* insert(
           "witness_readings",
           WITNESS_COLUMNS,
-          readApparatusRows(e.rows).map((r) => witnessValues(r, e.source, e.ms))
+          readApparatusRows(e.rows, true).map((r) => witnessValues(r, e.source, e.ms))
         );
         yield* insert(
           "witness_leaves",

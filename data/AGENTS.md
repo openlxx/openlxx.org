@@ -258,7 +258,11 @@ notes cite beads from the project's first home, jamesaorson/ursinia
       verse;
     - the Three (Aquila, Symmachus, Theodotion), Greek versions made from a
       Hebrew text: never consulted, cited or shown, nor their readings (the
-      α′ σ′ θ′ and οἱ γ′ notes in an apparatus) (owner, 2026-12-02, #221).
+      α′ σ′ θ′ and οἱ γ′ notes in an apparatus) (owner, 2026-12-02, #221). A
+      manuscript's unnamed reading that Holmes–Parsons' own appendix credits
+      to one of them keeps its row, but is flagged, hidden on the site and
+      never affects our text (owner, 2026-12-25, #220;
+      `data/sources/holmes-parsons/interpreters.tsv`).
 
     **Swete's apparatus** (owner rulings 2026-12-03, Q1-Q7, #218; in full
     in `data/sources/swete/README.md`, "The owner's rulings on a Greek

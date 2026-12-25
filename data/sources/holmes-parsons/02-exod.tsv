@@ -837,8 +837,8 @@ exod	1:21	247	5	1	ἐπεὶ δὲ				Cat. Nic.	substitution		επει ουν		u
 exod	1:21	247	5	2	αἱ μ. τὸν Θ.	1:21	3-6	αἱ μαῖαι τὸν θεόν	53	substitution		τον Θ. αι μαιαι		ok
 exod	1:21	247	5	2	αἱ μ. τὸν Θ.	1:21	3-6	αἱ μαῖαι τὸν θεόν	129	substitution		τον Θ. αι μαιαι		ok
 exod	1:21	247	5	3	αἱ μ. τὸν Θ.	1:21	5-6	τὸν θεόν	18	omission	om	τον Θ.		ok
-exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	X	substitution		εποιησεν		ok
-exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	Theodoret.	substitution		εποιησεν	printed atque in singulari videtur legisse Theodoret. i, 120; ambiguous: the editor only infers that Theodoret read the singular; for the owner	ok
+exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	X	substitution		εποιησεν		interpreter
+exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	Theodoret.	substitution		εποιησεν	printed atque in singulari videtur legisse Theodoret. i, 120; ambiguous: the editor only infers that Theodoret read the singular; for the owner	interpreter
 exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	15	addition	pr	και	præmitt.	ok
 exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	58	addition	pr	και	præmitt.	ok
 exod	1:21	247	5	4	ἐποίησαν	1:21	7	ἐποίησαν	72	addition	pr	και	præmitt.	ok
@@ -3810,8 +3810,8 @@ exod	3:22	255	1	2	ὑμῶν 2°	3:22	24	ὑμῶν	19	omission	om	υμων		ok
 exod	3:22	255	1	2	ὑμῶν 2°	3:22	24	ὑμῶν	58	omission	om	υμων		ok
 exod	3:22	255	1	2	ὑμῶν 2°	3:22	24	ὑμῶν	108	omission	om	υμων		ok
 exod	3:22	255	1	2	ὑμῶν 2°	3:22	24	ὑμῶν	118	omission	om	υμων		ok
-exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	25	substitution		σκυλευσετε		ok
-exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	135	substitution		σκυλευσετε		ok
+exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	25	substitution		σκυλευσετε		interpreter
+exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	135	substitution		σκυλευσετε		interpreter
 exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	58	substitution		σκυλευσητε		ok
 exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	72	substitution		σκυλευσητε		ok
 exod	3:22	255	1	3	σκυλεύσατε	3:22	26	σκυλεύσατε	75	substitution		συ σκυλευσατε	printed (sic)	ok
@@ -21728,7 +21728,7 @@ exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	
 exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	106	substitution		αποκαταστησω		ok
 exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	107	substitution		αποκαταστησω		ok
 exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	72	substitution		αποκατάστησον		ok
-exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	57	substitution		επιστραφητω	marg.; printed margo επιστραφητω 57	ok
+exod	14:26	296	7	4	ἀποκαταστήτω	14:26	14	ἀποκαταστήτω	57	substitution		επιστραφητω	marg.; printed margo επιστραφητω 57	interpreter
 exod	14:26	296	7	5	τὸ ὕδωρ	14:26	15-16	τὸ ὕδωρ	58	substitution		το υδ. επι χωρας		ok
 exod	14:26	296	7	6	ἐπικαλυψάτω	14:26	18	ἐπικαλυψάτω	53	substitution		καλυψατω		ok
 exod	14:26	296	7	6	ἐπικαλυψάτω	14:26	18	ἐπικαλυψάτω	72	substitution		επικαλυψω		ok
@@ -25966,7 +25966,7 @@ exod	17:12	307	4	10	ἐντεῦθεν 1°	17:12	24	ἐντεῦθεν	30	substi
 exod	17:12	307	4	11	ἐγένοντο	17:12	30	ἐγένοντο	X	substitution		εγενον		ok
 exod	17:12	307	4	11	ἐγένοντο	17:12	30	ἐγένοντο	Cyril.	substitution		ἐγίνοντο	printed Cyr. Al. i, parte prima, 88	ok
 exod	17:12	307	4	12	Μωυσῆ 2°	17:12	33	Μωυσῆ	53	substitution		αυτου		ok
-exod	17:12	307	4	13	ἐστηριγμέναι	17:12	34	ἐστηριγμέναι	57	substitution		επεστηριγμεναι		ok
+exod	17:12	307	4	13	ἐστηριγμέναι	17:12	34	ἐστηριγμέναι	57	substitution		επεστηριγμεναι		interpreter
 exod	17:13	307	5	1	ἐτρέψατο	17:13	2	ἐτρέψατο	106	substitution		ετρεψεν		ok
 exod	17:13	307	5	2	Ἰησοῦς	17:13	3	Ἰησοῦς	VII	substitution		Μωυσης		ok
 exod	17:13	307	5	2	Ἰησοῦς	17:13	3	Ἰησοῦς	54	substitution		Μωυσης		ok
@@ -27121,10 +27121,10 @@ exod	18:14	309	7	4	λέγει	18:14	9	λέγει	19	addition	+	αυτω		ok
 exod	18:14	309	7	4	λέγει	18:14	9	λέγει	53	addition	+	αυτω		ok
 exod	18:14	309	7	4	λέγει	18:14	9	λέγει	56	addition	+	αυτω		ok
 exod	18:14	309	7	4	λέγει	18:14	9	λέγει	129	addition	+	αυτω		ok
-exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	15	substitution		τι το ρημα τουτο		ok
-exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	72	substitution		τι το ρημα τουτο		ok
+exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	15	substitution		τι το ρημα τουτο		interpreter
+exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	72	substitution		τι το ρημα τουτο		interpreter
 exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	128	substitution		τι τουτο ρημα τουτο	printed (sic)	ok
-exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	130	substitution		τι το ρημα	suprascript. manus rec.; printed suprascript. manu recenti τι το ρημα 130. Recepta fuit intus Aquilæ versio; ambiguous: written above the line, the print not saying whether it replaces or adds, and the editor gives the words to Aquila; for the owner	ok
+exod	18:14	309	7	5	τί τοῦτο	18:14	10-11	Τί τοῦτο	130	substitution		τι το ρημα	suprascript. manus rec.; printed suprascript. manu recenti τι το ρημα 130. Recepta fuit intus Aquilæ versio; ambiguous: written above the line, the print not saying whether it replaces or adds, and the editor gives the words to Aquila; for the owner	interpreter
 exod	18:14	309	7	6	ὃ				75	substitution		ω	printed (sic)	ambiguous
 exod	18:14	309	7	6	ὃ				19	omission	om	ο		ambiguous
 exod	18:14	309	7	6	ὃ				108	omission	om	ο		ambiguous
@@ -32526,7 +32526,7 @@ exod	22:16	323	8	1	Ἐὰν δὲ	22:16	2	δὲ	136	omission	om	δε		ok
 exod	22:16	323	8	2	ἀπατήσῃ	22:16	3	ἀπατήσῃ	75	substitution		απατησει		ok
 exod	22:16	323	8	2	ἀπατήσῃ	22:16	3	ἀπατήσῃ	82	substitution		απαντηση	printed (sic)	ok
 exod	22:16	323	8	2	ἀπατήσῃ	22:16	3	ἀπατήσῃ	136	substitution		αποστηση	printed (sic)	ok
-exod	22:16	323	8	2	ἀπατήσῃ	22:16	3	ἀπατήσῃ	X	substitution		θελξη	marg.; printed margo θελξη X. Forte est Aquilæ; ambiguous: the editor guesses Aquila; for the owner	ok
+exod	22:16	323	8	2	ἀπατήσῃ	22:16	3	ἀπατήσῃ	X	substitution		θελξη	marg.; printed margo θελξη X. Forte est Aquilæ; ambiguous: the editor guesses Aquila; for the owner	interpreter
 exod	22:16	323	8	3	ἀπατ. τις	22:16	3-4	ἀπατήσῃ τις	25	substitution		τις απατ.		ok
 exod	22:16	323	8	3	ἀπατ. τις	22:16	3-4	ἀπατήσῃ τις	Cyril.	substitution		τις απατ.	printed Cyr. Al. i, parte prima, 256	ok
 exod	22:16	323	8	4	καὶ	22:16	7	καὶ	75	omission	om	και		ok
@@ -36277,13 +36277,13 @@ exod	25:29	334	5	2	ἄρτους	25:30	6	ἄρτους	59	omission	om	αρτου
 exod	25:29	334	5	3	ἐνωπίους	25:30	7	ἐνωπίους	II	substitution		ενθειους	marg. manu saec. XV; printed margo a manu 15 sæculi ενθειους II	ok
 exod	25:29	334	5	3	ἐνωπίους	25:30	7	ἐνωπίους	53	substitution		διπλοπροσωπους ενωπιους	printed Forte, nota marginalis hæc, προσωπων. προσωπων. (quod scil. Aquila et Theodotion sic vertissent) peperit hos errores Scribarum; ambiguous: the editor guesses Aquila and Theodotion; for the owner	ok
 exod	25:29	334	5	3	ἐνωπίους	25:30	7	ἐνωπίους	56	substitution		διπροσωπους	marg.; printed margo διπροσωπους 56. Forte, nota marginalis hæc, προσωπων. προσωπων. (quod scil. Aquila et Theodotion sic vertissent) peperit hos errores Scribarum; ambiguous: the editor guesses Aquila and Theodotion; for the owner	ok
-exod	25:29	334	5	3	ἐνωπίους	25:30	7	ἐνωπίους	Orig.	substitution		τῆς προθέσεως	printed Orig. iii, 435. Hoc Symmacho tribuitur: sed καὶ καλοῦνται προθέσεως Philo i, 543; ambiguous: the editor says the reading is given to Symmachus; for the owner	ok
+exod	25:29	334	5	3	ἐνωπίους	25:30	7	ἐνωπίους	Orig.	substitution		τῆς προθέσεως	printed Orig. iii, 435. Hoc Symmacho tribuitur: sed καὶ καλοῦνται προθέσεως Philo i, 543; ambiguous: the editor says the reading is given to Symmachus; for the owner	interpreter
 exod	25:29	334	5	4	ἐναντίον	25:30	8	ἐναντίον	19	substitution		ενωπιον		ok
 exod	25:29	334	5	4	ἐναντίον	25:30	8	ἐναντίον	53	substitution		ενωπιον		ok
 exod	25:29	334	5	4	ἐναντίον	25:30	8	ἐναντίον	56	substitution		ενωπιον		ok
 exod	25:29	334	5	4	ἐναντίον	25:30	8	ἐναντίον	108	substitution		ενωπιον		ok
 exod	25:29	334	5	5	μου	25:30	9	μου	118	substitution		εμου		ok
-exod	25:29	334	5	6	διαπαντός	25:30	11	παντός	75	addition	+	προσωπου	printed Rursus alia versio, et corrupta, huc ex marg. inducta est. Refer ad ἐνωπίους paulo ante; ambiguous: the editor guesses another version; for the owner	ok
+exod	25:29	334	5	6	διαπαντός	25:30	11	παντός	75	addition	+	προσωπου	printed Rursus alia versio, et corrupta, huc ex marg. inducta est. Refer ad ἐνωπίους paulo ante; ambiguous: the editor guesses another version; for the owner	interpreter
 exod	25:30	334	6	1	λυχνίαν 1°	25:31	3	λυχνίαν	131	substitution		την λυχν.		ok
 exod	25:30	334	6	1	λυχνίαν 1°	25:31	3	λυχνίαν	Basil.	substitution		την λυχν.	printed Bas. iii, 6	ok
 exod	25:30	334	6	2	τορευτὴν	25:31	7	τορευτὴν	53	substitution		τορνευτην		ok
@@ -40923,7 +40923,7 @@ exod	29:9	348	9	1	αὐτοὺς	29:9	3	αὐτοὺς	71	omission	om	αυτου
 exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	53	substitution		τας ζωνας		ok
 exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	75	substitution		τας ζωνας		ok
 exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	130	substitution		ταις ζωναις Ααρων	marg.; printed margo ō. ταις ζωναις Ααρων 130; ambiguous: a reading credited to the Seventy (Ο.); for the owner	ok
-exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	85	substitution		ζωνας Ααρων	marg.; printed margo ō. ζωνας Ααρων 85; ambiguous: a reading credited to the Seventy (Ο.); for the owner	ok
+exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	85	substitution		ζωνας Ααρων	marg.; printed margo ō. ζωνας Ααρων 85; ambiguous: a reading credited to the Seventy (Ο.); for the owner	interpreter
 exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	72	addition	+	Ααρων και τους υιους αυτου		ok
 exod	29:9	348	9	2	ταῖς ζών.	29:9	4-5	ταῖς ζώναις	32	substitution		εν ζωνη Ααρων		ok
 exod	29:9	348	9	3	περιθήσ.	29:9	7	περιθήσεις	30	substitution		επιθησ.		ok
@@ -41887,13 +41887,13 @@ exod	29:37	351	10	3	τὸ θυσ. 1° — τὸ θυσ. 2°	29:37	4-12	τὸ θ�
 exod	29:37	351	10	3	τὸ θυσ. 1° — τὸ θυσ. 2°	29:37	4-12	τὸ θυσιαστήριον καὶ ἁγιάσεις αὐτό καὶ ἔσται τὸ θυσιαστήριον	54	omission	om	το θυσιαστηριον — το θυσιαστηριον	printed ∧ alterutra et quæ iis interjacent; ambiguous: one of the two left out with the words between, the print not saying which	ok
 exod	29:37	351	10	3	τὸ θυσ. 1° — τὸ θυσ. 2°	29:37	4-12	τὸ θυσιαστήριον καὶ ἁγιάσεις αὐτό καὶ ἔσται τὸ θυσιαστήριον	56	omission	om	το θυσιαστηριον — το θυσιαστηριον	printed ∧ alterutra et quæ iis interjacent; ambiguous: one of the two left out with the words between, the print not saying which	ok
 exod	29:37	351	10	4	τὸ θυσιαστ. 2°	29:37	11-12	τὸ θυσιαστήριον	71	omission	om	το θυσιαστηριον		ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	19	substitution		αγιων		ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	108	substitution		αγιων		ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	Joh. Damasc.	substitution		αγιων	printed Damasc. ii, 461	ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	59	substitution		των αγιων		ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	128	substitution		των αγιων		ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	X	substitution		των αγιων	marg.; printed et sic margo X, 85	ok
-exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	85	substitution		των αγιων	marg.; printed et sic margo X, 85	ok
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	19	substitution		αγιων		interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	108	substitution		αγιων		interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	Joh. Damasc.	substitution		αγιων	printed Damasc. ii, 461	interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	59	substitution		των αγιων		interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	128	substitution		των αγιων		interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	X	substitution		των αγιων	marg.; printed et sic margo X, 85	interpreter
+exod	29:37	351	10	5	τοῦ ἁγ.	29:37	14-15	τοῦ ἁγίου	85	substitution		των αγιων	marg.; printed et sic margo X, 85	interpreter
 exod	29:37	351	10	6	τοῦ ἁγ.	29:37	14	τοῦ	55	omission	om	του		ok
 exod	29:37	351	10	7	πᾶς	29:37	16	πᾶς	Joh. Damasc.	substitution		καὶ πᾶς	printed Damasc. l. c.	ok
 exod	29:37	351	10	8	τοῦ θυσιαστ.	29:37	19-20	τοῦ θυσιαστηρίου	19	omission	om	του θυσιαστηριου		ok
@@ -44265,8 +44265,8 @@ exod	31:8	358	4	4	τὴν λυχν.	31:8	13	τὴν	58	omission	om	την		ok
 exod	31:8	358	4	5	καὶ πάντα 2°	31:8	17-18	καὶ πάντα	29	omission	om	και παντα cum sqq.	printed ∧ cum sqq.	ok
 exod	31:8	358	4	5	καὶ πάντα 2°	31:8	17-18	καὶ πάντα	53	omission	om	και παντα cum sqq.	printed ∧ cum sqq.	ok
 exod	31:8	358	4	5	καὶ πάντα 2°	31:8	17-18	καὶ πάντα	71	omission	om	και παντα cum sqq.	printed ∧ cum sqq.	ok
-exod	31:9	358	5	1	Καὶ τὸν	31:9	1-2	καὶ τὸν	85	addition	pr	και το θυσιαστηριον του θυμιαματος και το θυσιαστηριον της ολοκαυτωσεως και παντα τα σκευη αυτης	marg.; printed margo … 85, with no sign, but the next reading is “præmittit eadem in textu”	ok
-exod	31:9	358	5	1	Καὶ τὸν	31:9	1-2	καὶ τὸν	72	addition	pr	και το θυσιαστηριον του θυμιαματος και το θυσιαστηριον της ολοκαυτωσεως και παντα τα σκευη αυτου	printed præmittit eadem in textu, nisi quod habeat αυτου ad finem, 72; built on the reading just before	ok
+exod	31:9	358	5	1	Καὶ τὸν	31:9	1-2	καὶ τὸν	85	addition	pr	και το θυσιαστηριον του θυμιαματος και το θυσιαστηριον της ολοκαυτωσεως και παντα τα σκευη αυτης	marg.; printed margo … 85, with no sign, but the next reading is “præmittit eadem in textu”	interpreter
+exod	31:9	358	5	1	Καὶ τὸν	31:9	1-2	καὶ τὸν	72	addition	pr	και το θυσιαστηριον του θυμιαματος και το θυσιαστηριον της ολοκαυτωσεως και παντα τα σκευη αυτου	printed præmittit eadem in textu, nisi quod habeat αυτου ad finem, 72; built on the reading just before	interpreter
 exod	31:9	358	5	2	αὐτοῦ — αὐτοῦ in com. 10				53	omission	om	αυτου — αυτου	printed ∧ alterutr. et quæ iis interjacent; ambiguous: one of the two left out with the words between, the print not saying which; the span runs on into 31:10	unmatched
 exod	31:10	358	6	1	λειτουργικ.	31:10	5	λειτουργικὰς	58	addition	+	και τα ιματια		ok
 exod	31:10	358	6	1	λειτουργικ.	31:10	5	λειτουργικὰς	72	addition	+	και τα ιματια του αγιου		ok
@@ -44445,7 +44445,7 @@ exod	31:13	358	9	8	παρ᾽ ἐμοὶ	31:13	16-17	παρ’ ἐμοὶ	32	subs
 exod	31:13	358	9	8	παρ᾽ ἐμοὶ	31:13	16-17	παρ’ ἐμοὶ	Cat. Nic.	substitution		εν εμοι	Theodoret. in Cat. Nic.; printed sic Theodoret. l. c. sed ἀνὰ μέσον ἐμοῦ in uno Codice	ok
 exod	31:13	358	9	8	παρ᾽ ἐμοὶ	31:13	16-17	παρ’ ἐμοὶ	Cat. Nic.	substitution		ἀνὰ μέσον ἐμοῦ	Theodoret. in Cat. Nic.; printed sic Theodoret. l. c. sed ἀνὰ μέσον ἐμοῦ in uno Codice: one manuscript of Theodoret	ok
 exod	31:13	358	9	8	παρ᾽ ἐμοὶ	31:13	16-17	παρ’ ἐμοὶ	75	substitution		παρ᾽ εμοι εν εμοι	printed (sic)	ok
-exod	31:13	358	9	9	ἐν ὑμῖν	31:13	19-20	ἐν ὑμῖν	75	substitution		υμιν	printed υμιν tantum	ok
+exod	31:13	358	9	9	ἐν ὑμῖν	31:13	19-20	ἐν ὑμῖν	75	substitution		υμιν	printed υμιν tantum	interpreter
 exod	31:13	358	9	9	ἐν ὑμῖν	31:13	19-20	ἐν ὑμῖν	Cat. Nic.	substitution		τοῖς υἱοῖς Ἰσραὴλ	Theodoret. in Cat. Nic.; printed Theodoret. l. c. sed τῶν υἱῶν Ἰσραὴλ in uno Codice	ok
 exod	31:13	358	9	9	ἐν ὑμῖν	31:13	19-20	ἐν ὑμῖν	Cat. Nic.	substitution		τῶν υἱῶν Ἰσραὴλ	Theodoret. in Cat. Nic.; printed Theodoret. l. c. sed τῶν υἱῶν Ἰσραὴλ in uno Codice: one manuscript of Theodoret	ok
 exod	31:13	358	9	10	ὑμῶν	31:13	24	ὑμῶν	75	substitution		αυτων		ok
@@ -51387,7 +51387,7 @@ exod	35:10	374	6	4	καὶ τὰ κατακαλ.				55	substitution		και τα
 exod	35:10	374	6	4	καὶ τὰ κατακαλ.				III	substitution		και τα γλυμματα	printed (sic)	unmatched
 exod	35:10	374	6	4	καὶ τὰ κατακαλ.				58	addition	+	αυτης		unmatched
 exod	35:10	374	6	5	τὰ διατόνια	35:11	7-8	τὰ διατόνια	72	addition	+	αυτης		ok
-exod	35:10	374	6	5	τὰ διατόνια	35:11	7-8	τὰ διατόνια	72	addition	+	και τας σανιδας αυτης	printed Theodotionis est; ambiguous: the editor credits the words to Theodotion; for the owner	ok
+exod	35:10	374	6	5	τὰ διατόνια	35:11	7-8	τὰ διατόνια	72	addition	+	και τας σανιδας αυτης	printed Theodotionis est; ambiguous: the editor credits the words to Theodotion; for the owner	interpreter
 exod	35:10	374	6	6	μοχλοὺς	35:11	11	μοχλοὺς	72	addition	+	αυτης		ok
 exod	35:10	374	6	7	στύλους	35:11	14	στύλους	72	addition	+	αυτης		ok
 exod	35:10	374	6	7	στύλους	35:11	14	στύλους	58	addition	+	και τας βασεις		ok

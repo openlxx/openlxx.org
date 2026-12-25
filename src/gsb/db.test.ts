@@ -368,6 +368,16 @@ describe("gsb-db on data/", () => {
     ]);
   });
 
+  // The owner's ruling of 2026-12-25 (#220): kept and flagged, for others to see.
+  it("keeps the readings Holmes–Parsons credit to an interpreter, flagged", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT witness, status FROM witness_readings WHERE source = 'holmes-parsons' AND ref = 'gen.8.11' AND reading = 'θαλλον'"
+      )
+    ).toEqual([["83", "interpreter"]]);
+  });
+
   // Ps 50: the title runs on into Swete's verse 2, then the verses are poetry lines.
   it("has the printed lines of Psalm 50", async () => {
     expect(
