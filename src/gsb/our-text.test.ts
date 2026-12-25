@@ -1,49 +1,167 @@
-// Our text (#222): rule 2 leaves out 87's asterisked words, keeps obelized
-// and held ones, and records each word's provenance.
+// Our text (#222): rule 2 leaves out the words a manuscript has under the
+// asterisk, by the owner's rulings of 2026-12-25, and records each one.
 
 import { describe, expect, it } from "vitest";
+import { asteriskedSpans, bookText } from "./asterisked.js";
+import { type Decision, NOT_ALONE, ourText, reportOf, rule2 } from "./our-text.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
-import { ourText } from "./our-text.js";
 import type { ApparatusRow } from "./witnesses.js";
 
 // book|ref|leaf|line|note|lemma|common|words|matched|witness|kind|op|reading|marks|status
 const row = (line: string): ApparatusRow =>
   Object.fromEntries(ROWS_HEADER.split("\t").map((c, i) => [c, line.split("|")[i] ?? ""]));
 
-const words = ["καὶ", "ἦλθεν", "εἰς", "οἶκον·", "καὶ", "εἶπεν."].map((w, i) => ({
-  ref: i < 4 ? "dan.1.1" : "dan.1.2",
-  n: i < 4 ? i + 1 : i - 3,
-  pre: "",
-  word: w.replace(/[·.]$/u, ""),
-  post: /[·.]$/u.test(w) ? w.slice(-1) : "",
-}));
+const greek = (verses: Readonly<Record<string, string>>) =>
+  Object.entries(verses).flatMap(([cv, text]) =>
+    text.split(" ").map((w, i) => ({
+      ref: `job.${cv.replace(":", ".")}`,
+      n: i + 1,
+      pre: "",
+      word: w.replace(/[·.,;]$/u, ""),
+      post: /[·.,;]$/u.exec(w)?.[0] ?? "",
+    }))
+  );
+const words = greek({ "1:1": "καὶ ἦλθεν εἰς οἶκον· καὶ ἰδοὺ", "1:2": "καὶ εἶπεν." });
+
+/** A note: WITNESS has LEMMA, our WORDS of 1:1, under the sign. */
+const note = (witness: string, lemma: string, span: string, marks = "habet sub ※") =>
+  row(`job|1:1|9|1|1|${lemma}|1:1|${span}|${lemma}|${witness}|agrees|||${marks}|ok`);
+const house = (witness: string, marks?: string) => note(witness, "εἰς οἶκον", "3-4", marks);
+
+const run = (
+  hp: readonly ApparatusRow[],
+  decisions: readonly Decision[] = [],
+  ws = words,
+  swete: readonly ApparatusRow[] = []
+) => {
+  const t = bookText(
+    ws.map((w) => ({ cv: w.ref.split(".").slice(1).join(":"), n: w.n, word: w.word }))
+  );
+  const spans = asteriskedSpans("job", t, { swete, "holmes-parsons": hp });
+  const ruled = rule2("job", t, spans, decisions);
+  return { ...ourText(ws, ruled.omitted), ruled, t, spans };
+};
+const verse = (verses: string, n = 1) => verses.split("\n")[n].split("\t")[2];
+const outcomes = (r: ReturnType<typeof run>) => r.ruled.outcomes;
+const decided = (decision: Decision["decision"], w: string): Decision => ({
+  book: "job",
+  ref: "1:1",
+  words: w,
+  decision,
+  why: "a reason",
+});
+
+describe("rule 2", () => {
+  it("leaves out an asterisked span and records its witness and place", () => {
+    const r = run([house("248"), house("137")]);
+    expect(verse(r.verses)).toBe("καὶ ἦλθεν· καὶ ἰδοὺ");
+    expect(r.provenance.split("\n")[3]).toBe(
+      "job.1.1\t3\tεἰς\tomitted\tswete\t#222 rule 2\t248, 137\tholmes-parsons:9:1:1"
+    );
+    expect(r.provenance.split("\n")[1]).toBe("job.1.1\t1\tκαὶ\tkept\tswete\t\t\t");
+    expect(outcomes(r)).toEqual(["applied"]);
+  });
+
+  it("keeps obelized words, a sign the manuscript lacks, and unclear spans", () => {
+    for (const marks of ["sub ÷", "sine asterisco", "※ præmittit V."])
+      expect(verse(run([house("248", marks)]).verses)).toContain("εἰς οἶκον·");
+    expect(outcomes(run([house("248", "※ præmittit V.")]))).toEqual(["unclear"]);
+  });
+
+  it("leaves out words only a manuscript's margin has under the sign", () => {
+    const margin = row(
+      "job|1:1|9|1|1|εἰς οἶκον|1:1|3-4|εἰς οἶκον|XII|omission|om|εις οικον|printed ∧ (XII. adscript. marg. sub ※)|ok"
+    );
+    expect(verse(run([margin]).verses)).toBe("καὶ ἦλθεν· καὶ ἰδοὺ");
+  });
+
+  it("does not act on the ruling's seven manuscripts alone, only beside another", () => {
+    expect([...NOT_ALONE]).toEqual(["22", "23", "36", "48", "96", "231", "238"]);
+    const alone = run([house("22"), house("48")]);
+    expect([verse(alone.verses), outcomes(alone)]).toEqual([
+      "καὶ ἦλθεν εἰς οἶκον· καὶ ἰδοὺ",
+      ["excluded"],
+    ]);
+    expect(outcomes(run([house("22"), house("88")]))).toEqual(["applied"]);
+  });
+
+  it("keeps the words another manuscript has under an obelus, not the same one", () => {
+    const by = (witness: string) => run([house("88"), house(witness, "sub ÷")]);
+    expect([verse(by("IV").verses), outcomes(by("IV"))]).toEqual([
+      "καὶ ἦλθεν εἰς οἶκον· καὶ ἰδοὺ",
+      ["kept"],
+    ]);
+    expect(outcomes(by("88"))).toEqual(["applied"]);
+  });
+
+  it("holds or keeps the words a decision names, and leaves out the rest of the span", () => {
+    const r = run([house("248")], [decided("keep", "3")]);
+    expect(verse(r.verses)).toBe("καὶ ἦλθεν εἰς· καὶ ἰδοὺ");
+    expect(outcomes(r)).toEqual(["kept, applied"]);
+    const held = run([house("248")], [decided("hold", "3-4")]);
+    expect(verse(held.verses)).toBe("καὶ ἦλθεν εἰς οἶκον· καὶ ἰδοὺ");
+    expect(outcomes(held)).toEqual(["held"]);
+  });
+
+  it("fails on a decision for words the rule would not leave out", () => {
+    expect(() => run([house("248")], [decided("hold", "2-4")])).toThrow(/1:1#2 is not/u);
+    expect(() => run([house("22")], [decided("hold", "3-4")])).toThrow(/is not/u);
+  });
+
+  it("gives a left-out span's stop to the word before, across verses, but keeps a printed comma", () => {
+    const passage = (ref: string) =>
+      row(`job|${ref}|9|1|1|Tot. com.|${ref}|1-2||248|substitution||Tot. com.|habet sub ※|ok`);
+    const text = (end: string, stop = ".") =>
+      run(
+        [passage("1:2"), passage("1:3")],
+        [],
+        greek({
+          "1:1": `ἦλθεν οἶκον${end}`,
+          "1:2": "καὶ εἶπεν,",
+          "1:3": `καὶ ἔστη${stop}`,
+          "1:4": "καὶ ἦν",
+        })
+      ).verses;
+    expect(text("")).toBe(
+      "chapter\tverse\ttext\n1\t1\tἦλθεν οἶκον.\n1\t2\t\n1\t3\t\n1\t4\tκαὶ ἦν\n"
+    );
+    expect(verse(text(","))).toBe("ἦλθεν οἶκον,");
+    // A question's mark passes over the comma, but not from a span that ends inside a verse.
+    expect(verse(text(",", ";"))).toBe("ἦλθεν οἶκον;");
+    const inside = greek({ "1:1": "ἦλθεν εἰς, τὸν οἶκον; καὶ ἰδοὺ" });
+    expect(verse(run([note("248", "τὸν οἶκον", "3-4")], [], inside).verses)).toBe(
+      "ἦλθεν εἰς, καὶ ἰδοὺ"
+    );
+  });
+});
 
 describe("ourText", () => {
-  const asterisk = row("dan|1:1|522|1|1|{εἰς οἶκον}|1:1|3-4|εἰς οἶκον·|87|agrees||εις οικον|※|ok");
+  it("ends a sentence whose left-out words run on into the next verse", () => {
+    const ws = greek({ "1:1": "εἶπεν τοῖς φίλοις αὐτοῦ.", "1:2": "καὶ εἶπεν Ἰδοὺ" });
+    const o = { witness: "87", apparatus: "swete:1:1:1" };
+    const { verses } = ourText(ws, new Map(["1.1#4", "1.2#1"].map((k) => [`job.${k}`, o])));
+    expect(verses).toBe("chapter\tverse\ttext\n1\t1\tεἶπεν τοῖς φίλοις.\n1\t2\tεἶπεν Ἰδοὺ\n");
+  });
+});
 
-  it("leaves out an asterisked span, its closing point passing to the word before", () => {
-    const { verses, provenance } = ourText("dan", words, [asterisk], []);
-    expect(verses).toBe("chapter\tverse\ttext\n1\t1\tκαὶ ἦλθεν·\n1\t2\tκαὶ εἶπεν.\n");
-    expect(provenance.split("\n")[3]).toBe(
-      "dan.1.1\t3\tεἰς\tomitted\tswete\t#222 rule 2\t87\t522:1:1"
+describe("reportOf", () => {
+  it("gives each span's outcome and counts what rule 2 left out, not what rule 4 had", () => {
+    const whole = row(
+      "job|1:2|9|1|1|Tot. com.|1:2|1-2||248|substitution||Tot. com.|habet sub ※|ok"
     );
-    expect(provenance.split("\n")[1]).toBe("dan.1.1\t1\tκαὶ\tkept\tswete\t\t\t");
-  });
-
-  it("keeps obeli, a sign 87 lacks, and held entries; a held entry must exist", () => {
-    const obelus = { ...asterisk, marks: "÷" };
-    const lacking = { ...asterisk, marks: "(om ※)" };
-    const hold = { book: "dan", place: "522:1:1", decision: "hold" as const, why: "" };
-    for (const [rows, decisions] of [
-      [[obelus, lacking], []],
-      [[asterisk], [hold]],
-    ] as const)
-      expect(ourText("dan", words, rows, decisions).verses).toContain("εἰς οἶκον·");
-    expect(() => ourText("dan", words, [obelus], [hold])).toThrow(/no asterisk entry/);
-  });
-
-  it("spans verses", () => {
-    const across = { ...asterisk, words: "4-1:2#1" };
-    expect(ourText("dan", words, [across], []).verses).toContain("1\t2\tεἶπεν.");
+    const { t, spans, ruled } = run([house("248"), whole, note("22", "ἦλθεν", "2")]);
+    const book = { id: "job", t, spans, ...ruled };
+    const plain = reportOf([book], () => new Set());
+    expect(
+      plain.report
+        .split("\n")
+        .slice(1, -1)
+        .map((l) => l.split("\t")[10])
+    ).toEqual(["excluded", "applied", "applied"]);
+    expect(plain.counts.split("\n")[1]).toBe("job\t3\t0\t2\t1\t0\t0\t0\t4\t1");
+    // Rule 4 had already left out εἰς.
+    const met = reportOf([book], () => new Set(["job.1.1#3"]));
+    expect(met.report.split("\n")[2].split("\t")[10]).toBe("rule 4, applied");
+    expect(met.counts.split("\n")[1]).toBe("job\t3\t0\t2\t1\t0\t0\t1\t3\t1");
   });
 });

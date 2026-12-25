@@ -87,7 +87,6 @@ import {
   writeString,
 } from "./guile.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
-import { lucianicBuildOutputs } from "./lucianic.js";
 import { ourTextOutputs } from "./our-text.js";
 import { B_ALONE, bAloneReport, UNRESOLVED, unresolvedReport } from "./witnesses.js";
 import { BM_B_ALONE, bmBAloneReport } from "./brooke-mclean.js";
@@ -1076,11 +1075,10 @@ function main(args: string[], io: Io): void {
   output(BM_B_ALONE, bmBAloneReport());
   // Swete's abbreviated readings left unresolved (#272, ./witnesses.ts).
   output(UNRESOLVED, unresolvedReport());
-  // Our text, without the asterisked material (#222, ./our-text.ts).
+  // Our text: without the asterisked words (#222 rule 2, ./our-text.ts) and, in Judges and
+  // Kingdoms, with the Lucianic readings (rule 4, ./lucianic.ts); and the report of the asterisks.
   const greek = new Map(outputs);
-  for (const [path, text] of ourTextOutputs((p) => greek.get(p) ?? "")) output(path, text);
-  // Our text of Kingdoms: the Lucianic reading in the revised stretches (#222 rule 4, ./lucianic.ts).
-  for (const [path, text] of lucianicBuildOutputs((p) => greek.get(p) ?? "")) output(path, text);
+  for (const [path, text] of ourTextOutputs((p) => greek.get(p) ?? readText(p))) output(path, text);
   // The B-alone rows outside the revised stretches, classed for the owner (#222 rule 5, ./b-alone-review.ts).
   const [review, reviewCounts] = bAloneReview((p) => greek.get(p) ?? readText(p));
   output(B_ALONE_REVIEW, review);
