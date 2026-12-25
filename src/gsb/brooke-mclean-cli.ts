@@ -7,7 +7,7 @@
 // in data/sources/brooke-mclean/README.md.
 
 import { existsSync, mkdirSync, renameSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
 import { BM_ROOT, BM_SCANS, readBmLeaves } from "./brooke-mclean.js";
@@ -22,13 +22,14 @@ export const bmCache = (env: NodeJS.ProcessEnv = process.env): string =>
 
 const usage =
   () => `Usage: ${CMD} fetch PART LEAF...   page images into ${bmCache()}/<scan>/leaf-NNNN.jpg
-       ${CMD} check BOOK           read every leaf file of BOOK; fail on a problem
+       ${CMD} check BOOK|FOLDER    read every leaf file of BOOK, or of a folder of your own; fail on a problem
        ${CMD} rows BOOK            write ${BM_ROOT}/apparatus/NN-<book>.tsv
 
 PART is ${Object.entries(BM_SCANS)
     .map(([p, s]) => `${p} (${s})`)
     .join(", ")}.
-LEAF is the scan leaf (archive.org leafNum, 1-based): Judges is part 1.4, leaves 138-240; Ruth 1.4, 241-251;
+LEAF is the scan leaf (archive.org leafNum, 1-based): Genesis is part 1.1, leaves 17-170 (171: corrections);
+Judges is part 1.4, leaves 138-240; Ruth 1.4, 241-251;
 1 Kingdoms part 2.1, 17-121; 2 Kingdoms 2.1, 122-216; 3 Kingdoms 2.2, 15-112; 4 Kingdoms 2.2, 113-203.
 The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").
 `;
@@ -96,17 +97,20 @@ export async function bmCli(args: readonly string[]): Promise<BmResult> {
   if ((cmd === "check" || cmd === "rows") && rest.length === 1) {
     const book = rest[0];
     const stem = bmStem(book);
-    if (stem === undefined)
+    // (a second reader's own folder, outside the repo: a path, not a book's id)
+    const folder = cmd === "check" && stem === undefined && existsSync(book) ? resolve(book) : null;
+    if (stem === undefined && folder === null)
       return {
         ...r,
-        stderr: `unknown book '${book}': use its id in data/books.tsv (judg, ruth, 1kgdms, 3kgdms)\n`,
+        stderr: `unknown book '${book}': use its id in data/books.tsv (judg, ruth, 1kgdms, 3kgdms)${cmd === "check" ? ", or a folder of leaf files" : ""}\n`,
         code: 2,
       };
-    const leaves = readBmLeaves(book);
+    const leaves =
+      folder === null ? readBmLeaves(book) : readBmLeaves(basename(folder), dirname(folder));
     if (leaves.length === 0)
       return {
         ...r,
-        stderr: `no leaf files in ${BM_ROOT}/apparatus/${book}/: transcribe one first (README, "The apparatus")\n`,
+        stderr: `no leaf files in ${folder ?? `${BM_ROOT}/apparatus/${book}/`}: transcribe one first (README, "The apparatus")\n`,
         code: 1,
       };
     for (const [n, l] of leaves)

@@ -294,9 +294,11 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   only A there, so his report finds nothing in those books. The manuscripts
   extant on a leaf are those printed above its notes, less any in parentheses
   (extant on part of the page only), and `collated` is that line as printed.
-  `rell` stands for every one of them the note does not name (b, b′ and 𝑏
-  together, is named by either), `omn` for all; B is in neither. `against`
-  lists `rell` and `omn` by their manuscripts. For #222 rule 5: outside the
+  `rell` stands for every minuscule of them the note does not name, `omn` for
+  all; an uncial left out beside them decides nothing ("their evidence is not
+  decisive", I.1 leaf 10) and is counted neither with B nor against it, nor is
+  b beside `rell` where only its b′ or 𝑏 is named. `against` lists `rell` and `omn` by
+  their manuscripts. For #222 rule 5: outside the
   revised stretches (`reports/kaige/revised.tsv`) each row is for the owner,
   never changed automatically.
 - `reports/b-alone-review.tsv` (#222 rule 5) — a first pass for the owner

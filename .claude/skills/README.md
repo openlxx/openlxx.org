@@ -10,6 +10,10 @@ owner's standing decisions, which the skills follow.
   archive.org scans into `data/sources/swete/pages/`, settle each page's
   decisions, and see which pages are done (`npm run gsb:swete --`,
   `make gsb/swete/*`).
+- `gsb-brooke-mclean`: read leaves of Brooke–McLean's apparatus (the Greek
+  manuscripts of the Larger Cambridge Septuagint) into
+  `data/sources/brooke-mclean/apparatus/`, or proofread them with a second,
+  independent reading (`npm run gsb:brooke-mclean --`).
 - `gsb-translate`: extend the scripted hyper-literal layer
   (`data/literal/`) for a chapter range: analyze word forms, add concordance
   entries, generate the chapters and review them, fixing only data
