@@ -8,13 +8,15 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Genesis (leaves 17-170 of part I.1), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
+Status: Genesis (leaves 17-170 of part I.1), Exodus and Leviticus (leaves
+13-151 and 163-263 of part I.2), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
 Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later. Judges followed
 for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
-(2026-12-25) is the first book of the rest of the Octateuch.
+(2026-12-25) is the first book of the rest of the Octateuch, and Exodus and
+Leviticus follow it; Numbers, Deuteronomy and Joshua are to come.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -188,14 +190,136 @@ What differs from the later parts:
   that "came to our knowledge too late" (Munich 610, Oxyrhynchus 1166 and
   1167, Rainer 1-3, on verses of chapters 16, 31, 37-40).
 
-**Printed corrections.** Leaf 171 corrects the notes. Those on Greek
-manuscripts are in `apparatus/gen/corrections.txt`; those on Fathers and
-versions are left out. Whoever transcribes a leaf applies the corrections of
+**Printed corrections.** Leaf 171 corrects the notes, and so do later lists in
+I.3 (leaf 281) and I.4 (leaves 274-275). Those on Greek manuscripts are in
+`apparatus/gen/corrections.txt`; those on Fathers and versions are left out. Whoever transcribes a leaf applies the corrections of
 its verses in the leaf file and says so in a comment under `# done`, giving
 what the page itself prints:
 
 ```text
 # corrected 1:12: the page prints ⟨+ επι της γης 37.63⟩; leaf 171 omits 63 (corrections.txt)
+```
+
+### Exodus and Leviticus (part I.2)
+
+The leaves: Exodus I.2 13-151 (printed pages 155-293), its appendix 152-162
+(294-304), Leviticus 163-263 (305-405; leaf L is page L+142 throughout). No
+leaf holds both books. The preface is leaves 9-12 (March 1909); the lists of
+symbols are Genesis' (I.1 leaves 13-16) with the additions below. What differs
+from Genesis:
+
+- **The text is B's throughout**, on every leaf. It departs from Swete's more
+  than in Genesis: "In cases where the first hand of B (B*) stands almost
+  alone, and one or both of the correctors' hands known as Bᵃ Bᵇ have
+  introduced a reading which is supported by almost all the other
+  authorities, we have usually given the latter the preference in our text"
+  (leaf 9). A lemma may therefore differ from our text (Lev 1:5 οἱ υἱοὶ Ἀαρὼν
+  οἱ ἱερεῖς, ours οἱ ἱερεῖς οἱ υἱοὶ Ἀαρών); it is copied as printed. The
+  edition counts its occurrences in its own words, so
+  `apparatus/<book>/text.txt` lists every place where they are not ours,
+  spelling aside: 60 in 57 verses of Exodus, 87 in 74 of Leviticus, read from
+  all the pages and the line under the text:
+
+  ```text
+  6:8: εισαξω (εξαξω B*)
+  7:24: †† (+ απο του ποταμου B*) after υδωρ 1°
+  ```
+
+  The form is that of the daggers below, and `check` and `rows` read this file
+  before them. A leaf file needs no comment for such a place. A note on the
+  edition's word is `unmatched`: at 6:8 the reading `εξαξω B*l` is our word,
+  and no other manuscript is counted as agreeing with it.
+- **Daggers in the text.** Words between † † are not B's: B lacks them (36:28
+  κάτωθεν to ἐπωμίδος 2°, `om ... B` in the line under the text) or reads
+  otherwise (Lev 3:9 †θυσίας†, B θύρας). A pair with nothing between, ††,
+  stands where B has words the edition leaves out (40:3). The edition counts
+  an occurrence (`της 3°`) in its own text, so the leaf file gives each such
+  passage in full, every word and where it stands:
+
+  ```text
+  # dagger 36:28: κατωθεν αυτου κατα προσωπον κατα την συμβολην ανωθεν της συνυφης της επωμιδος (om B) after επωμιδος
+  # dagger 40:3: †† (+ του μαρτυριου B)
+  # dagger 2:24: ισαακ (ισακ B)
+  # dagger 4:26: totum comma (om B)
+  ```
+
+  `after` is the word before the daggers, with its occurrence in the printed
+  text up to there (`after σκηνης 2°`), or `at the start` of the verse. Words
+  B lacks always need it; the other two only where `check` asks. The witness
+  is B in any hand (`B*`), a passage over two verses is a comment for each,
+  and several in a verse stand in the order of the page. `rows` counts with
+  the edition's words, and a note on one of them is `unmatched`: it is never
+  laid to another word of ours. Where our text has the edition's word itself
+  (2:24), the comment changes nothing.
+- **b, b′ and 𝑏.** 108 (Vat. Gr. 330) is now collated: "we have used b as the
+  symbol for the two MSS. where they agree: while b′ denotes the Chigi MS. by
+  itself, and 𝑏 the Vatican MS. by itself. The hands of different scribes in
+  the one MS. are denoted by b* bᵃ bᵇ, and in the other by 𝑏* 𝑏ᵃ 𝑏ᵇ" (leaf 9).
+  So b is 19 and 108 together, not 19 alone, and `b*` is a hand of 19: it is
+  transcribed `b*`, and the rows of these two books file `b*`, `bᵃ` and `bᵇ`
+  under b′ (`b′*`). 9:14 cites `bᵃ𝑏` side by side. The three are three shapes,
+  to be told apart in every run.
+- **Uncials and fragments.** A, F, M; G (Colberto-Sarravianus) from Exodus 40:3
+  on, and through Leviticus with gaps; N from Lev 13:59. D, E, L and S end with
+  Genesis. The preface of I.3 (leaf 9) names those this one forgot: N is "Codex
+  Basiliano-Vaticanus", Rome Vat. Gr. 2106, with Venice, St Mark's Gr. 1; **U₅**
+  a papyrus of Ex 19:1, 2, 5, 6 (Amherst Papyri 191); **Δ₆** a vellum fragment
+  of Lev 22:3-23:22.
+- **F's hands.** Fᵃ corrects in uncials, Fᵇ (and Fᶜ) in cursive. Where F's
+  first hand is lost the line of authorities prints only the corrector
+  (`AFᵇMa-b₂`, leaf 120; `AF⁽*⁾ᵇMa-b₂`, leaf 118: the first hand on part of
+  the page). Copy it so.
+- **Cursives** are Genesis' letters and manuscripts: a 15, c 38, d 44, e 52,
+  f 53, g 54, h 55, i 56, j 57, k 58, l 59, m 72, n 75, o 82, p 106, q 120,
+  r 129, s 131, t 134, y 121, z 85, b₂ 29, c₂ 135, d₂ 61; u, v, w, x and a₂
+  have no Holmes-Parsons number of their own. c₂ breaks off at Ex 15:1; d₂, a
+  lectionary, is there only for its lessons and stands in parentheses.
+- **Holmes-Parsons numbers added** (leaf 10): 105, 132 (a lectionary), 133 and
+  136 (excerpts).
+- **Versions, left out,** gain 𝔏ᶻ (the Munich palimpsest) to Genesis' list.
+  **Fathers, left out,** gain `Did` (the Didascalia).
+- **The Three inside the main apparatus.** A reading labeled for Aquila,
+  Symmachus or Theodotion is left out (g's at Lev 13:7, 13:8, 13:11, 13:36,
+  15:3 and 16:8). A sign on a witness stays: `v(sub θ′)`.
+- **New Testament quotations** are printed in full at the head of a verse's
+  notes, closed by a double line (‖); under a range they can stand alone (`7, 8
+  ηυξησεν ο λαος ... Acta vii 18`). They are left out.
+- **The ode, Exodus 15,** has only the witnesses of the rest of the book; the
+  Psalter manuscripts that hold it are not cited (leaf 10).
+- **Manuscript groups.** The preface says nothing of them beyond b and 𝑏.
+- **Numbering** is Swete's own in both books, Exodus 35-40 and Lev 5-7
+  included; the verse numbers and first words of every page were compared with
+  his. `data/sources/swete/02-exod.tsv` and `03-lev.tsv` have our numbers,
+  which differ from the page's at Exodus 18:18, 20:13-15, 21:16-17, 25:6-35,
+  28:16-39, 30:2, 32:9 and 35:8-40:32, and Leviticus 6:31-7:28, 8:10-11,
+  25:52 and 26:1.
+  Hebrew numbers stand in parentheses beside them and in the text: `36 (28)`
+  in the margin is verse 36. The leaf files keep the number outside the
+  parentheses and the rows step maps it (its 36:23 is our 39:16, its 38:26 our
+  38:8). **4:26** is printed between daggers, for B lacks it; our text has no
+  such verse, and its rows have none (`no-verse`).
+- **Exodus 36:8-39:23.** Fᵇ, G, c, k and m, with 𝔄 𝔈ᶜ 𝔖, have these chapters
+  in the Hebrew order. The edition takes them off the line of authorities here
+  ("8—XXXIX 23 quae habent FᵇGckm𝔄𝔈ᶜ𝔖 uide in Appendice ad Exodum", leaf 138):
+  leaves 139-147 are `AMabd-jln-wy-b₂`, `AFMabd-iln-b₂` and the like, and `rell`
+  does not cover the five. Their silence there says nothing about B's text.
+  They come back at 40:1 (G at 40:3, k at 40:17). Where a manuscript's own note
+  says it omits a passage (`40:1 om και—(17) σκηνην k`), the rows do not count
+  it in a range on the verses inside (40:14 `d-gi-nps`).
+- **The Appendix to Exodus (leaves 152-162) is not transcribed.** It prints
+  28:23-28 after M, and 36:8-39:43 after G, with c where G has gaps, numbered
+  as in Hebrew, each with a line of authorities and notes of its own. Those
+  notes are on another text than B's and ours has no words for them to match.
+- **Not transcribed either:** I.3 leaf 11 collates two papyri that came too
+  late, Oxyrhynchus 1074 (Ex 31:13, 14; 32:7, 8) and 1075 (Ex 40:26-32).
+
+**Printed corrections.** I.2 has no page of them. I.3 leaves 281-282 print the
+first list and I.4 leaves 275-276 repeat it with more; the lists in
+`apparatus/exod/corrections.txt` and `apparatus/lev/corrections.txt` follow
+I.4. They are applied and noted as in Genesis:
+
+```text
+# corrected 36:29: the page prints συνεσφιξεν b′u; I.4 leaf 275 b′qu (corrections.txt)
 ```
 
 ### Kingdoms (parts II.1 and II.2)
@@ -292,7 +416,9 @@ What differs from Kingdoms:
 | File | What |
 |---|---|
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
-| `apparatus/gen/corrections.txt` | Genesis: the edition's own corrections to its notes on Greek manuscripts (leaf 171). |
+| `apparatus/gen/corrections.txt` | Genesis: the edition's own corrections to its notes on Greek manuscripts (I.1 leaf 171, I.3 leaf 281, I.4 leaves 274-275). |
+| `apparatus/exod/corrections.txt`, `apparatus/lev/corrections.txt` | The same for Exodus and Leviticus (I.4 leaves 275-276). |
+| `apparatus/exod/text.txt`, `apparatus/lev/text.txt` | The edition's own words where ours (B*'s) are others, for counting occurrences. |
 | `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
@@ -340,7 +466,9 @@ What differs from Kingdoms:
 - A hand of two raised parts is written without the hyphen some pages print:
   `Fᵇᵐᵍ`.
 - A manuscript's own line end, printed as a bar, is written without spaces,
-  `(κα|ρα E*)`, so it does not divide the note.
+  `(κα|ρα E*)`, so it does not divide the note; at the end of a word it stands
+  straight after it, `μεζοο| 𝐷`. `check` names any other bar with a space
+  missing, for two notes would run together there.
 - `ϗ` for the καί sign, `ϟ` for the koppa, `′` after a Greek numeral, `(½)`
   after a siglum and dots for lost letters are as printed.
 - A note on a range of verses has a line of its own: `15:6-15 nonnulla rescr
@@ -403,10 +531,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## Genesis: measurements
 
-- **Pages:** 154 (I.1 leaves 17-170), 13,162 notes, 55,386 rows: 55,221
+- **Pages:** 154 (I.1 leaves 17-170), 13,163 notes, 55,392 rows: 55,226
   matched to our words (99.7%), 39 unmatched (words printed only in part,
   `αναμεσον` as one word, lemmas our text spells otherwise), 2 ambiguous
-  (42:37), 62 on whole verses, 15 remarks with no lemma, 47 titles.
+  (42:37), 63 on whole verses, 15 remarks with no lemma, 47 titles.
 - **Proofreading:** the first reading was wrong on 11 of the notes (0.1%), 2
   of them corrections of leaf 171 not applied. The second reading was wrong
   on 9; both on 1; 209 differences were only form. The log is
@@ -417,6 +545,43 @@ Manuscripts panel under Brooke–McLean.
   they say, and the image had our reading in all three; 12 differed only in
   the brackets of a Holmes-Parsons number.
 - **Time:** about 1 minute of agent time a page for each reading.
+
+## Exodus: measurements
+
+- **Pages:** 139 (I.2 leaves 13-151), 11,421 notes, 48,445 rows: 47,743
+  matched to our words (98.6%), 471 unmatched (390 on words only the edition
+  prints, the rest words printed only in part or that our text spells
+  otherwise), 1 ambiguous (26:17), 139 on whole verses, 26 on verses our text
+  lacks, 10 remarks with no lemma, 55 titles. The appendix (leaves 152-162)
+  is left out.
+- **Proofreading:** the first reading was wrong on 5 notes, the second on 4;
+  2 more were right but on the neighboring leaf; 352 differences were only
+  form. The log is `apparatus/exod/proofread.txt`.
+- **A third reading, by another maker's model:** eight leaves drawn at random
+  (33, 35, 56, 78, 79, 91, 102, 113) were read again, blind, by Gemini. Of 664
+  notes, one was wrong in both our readings: at 20:23 `om ad Phil` had been
+  taken for Latin, and a and d were missing. No other note in Genesis, Exodus
+  or Leviticus has sigla that read as a Latin word before a Father's name and
+  were missed. The other differences were form, or a slip of the page already
+  in a `# misprint` comment.
+- **Not right yet:** a leaf file does not record where in a page a manuscript
+  begins, so `rell` counts u at 17:12, one verse early.
+
+## Leviticus: measurements
+
+- **Pages:** 101 (I.2 leaves 163-263), 9,012 notes, 38,222 rows: 37,642
+  matched to our words (98.5%), 413 unmatched (391 on words only the edition
+  prints), 2 ambiguous (8:16), 101 on whole verses, 4 remarks with no lemma,
+  60 titles.
+- **Proofreading:** the first reading was wrong on 3 notes, two of them a
+  lemma we supply; the second on 3; 45 differences were only form. The log is
+  `apparatus/lev/proofread.txt`.
+- **A third reading, by another maker's model:** seven leaves drawn at random
+  (174, 184, 196, 202, 213, 258, 260) were read again, blind, by Gemini. Of
+  its 608 notes none showed a mistake in ours; the few differences were form,
+  or a lemma we supply.
+- **Time:** about 1 minute of agent time a page for each reading, in both
+  books.
 
 ## 1 Kingdoms: measurements
 

@@ -2969,7 +2969,9 @@ function rowsPass(
             r.words.length === 0 &&
             r.marks.includes("tit") &&
             r.marks.some((m) => /^(?:deest|desunt|om)$/u.test(m));
-          const row = (printed: Status, span: [number, number] | null, as: Kind = kind) => {
+          const row = (printed: Status, span: [number, number] | null, as: Kind = kind): void => {
+            // (#219: a word only the edition prints, `withDaggers`, is no word of ours)
+            if (span?.some((n) => ws[n - 1]?.startsWith("†"))) return row("unmatched", null, as);
             // (a note whose witness Swete leaves unstated: one row, no witness)
             // (a siglum Swete misprinted, `# misprint`: no witness's reading)
             const st = misprinted(file, e.ref, witness)
@@ -2978,7 +2980,8 @@ function rowsPass(
                 ? "unattributed"
                 : printed;
             const [cref, cwords] = span === null ? ["", ""] : commonPlace(ref, span, places);
-            const matched = span === null ? [] : ws.slice(span[0] - 1, span[1]);
+            const matched =
+              span === null ? [] : ws.slice(span[0] - 1, span[1]).filter((w) => !w.startsWith("†"));
             // (a reading of our own words where the lemma abbreviates them,
             // num 21:19 `Μανθ.` and F¹ ᵐᵍ's Μανθαναειν, agrees)
             // (never a witness of a lemma our text spells otherwise, #217:
@@ -3047,7 +3050,7 @@ function rowsPass(
               titled ? "" : note.ours ? "{" + note.lemma.join(" ") + "}" : note.lemma.join(" "),
               cref,
               cwords,
-              span === null ? "" : ws.slice(span[0] - 1, span[1]).join(" "),
+              matched.join(" "),
               witness,
               k,
               r?.op ?? "",

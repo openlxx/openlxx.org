@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -13,8 +13,10 @@ import {
   expandWitnesses,
   parseBmLeaf,
   readBmLeaves,
+  readBmText,
   splitSigla,
   wholeWitnesses,
+  withDaggers,
 } from "./brooke-mclean.js";
 import { readText } from "./core.js";
 import type { ApparatusRow } from "./witnesses.js";
@@ -537,6 +539,13 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(problems("1:1 ην] om d⟦λεια ην] λιαν⟧p rell")).toEqual([
       "line 1: sigla not read, `d⟦λεια ην] λιαν⟧p`: om d⟦λεια ην] λιαν⟧p rell",
     ]);
+    // a divider with a space missing would join two notes
+    for (const bar of ["f |την", "f| την", "f|την", "(uid)| την", "b′ |την"])
+      expect(problems(`1:1 την 1°] om ${bar} 2°] om a`).join()).toMatch(/divider needs a space/);
+    expect(problems("1:1 την 1°] om a |").join()).toMatch(/divider needs a space/);
+    // a manuscript's own line end is no divider
+    for (const read of ["οι|δε a", "το| a", "καταλυσ...|ϗ a", "κα a(κα|ρα sup ras)"])
+      expect(problems(`1:1 την 1°] ${read} | την 2°] om f`)).toEqual([]);
     expect(problems("1:1 εν αρχη AM% rell] om a")).toEqual([
       "line 1: sigla not read, `AM%`: εν αρχη AM% rell",
     ]);
@@ -579,14 +588,234 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(common?.get("23:5")?.at(-1)).toEqual(["23:5", 8]);
   });
 
+  it("reads a line of authorities with only a manuscript's corrector on it, and fragments (Exodus, Leviticus)", () => {
+    // F's first hand is lost on I.2 leaves 118 (in part) and 120: its corrector is no witness to F's text
+    expect(expandWitnesses("AF⁽*⁾ᵇMa-c").join(" ")).toBe("A F M a b c");
+    expect(wholeWitnesses("AF⁽*⁾ᵇMa-c").join(" ")).toBe("A M a b c");
+    expect(wholeWitnesses("AFᵇMa-c").join(" ")).toBe("A M a b c");
+    expect(wholeWitnesses("AFM(U₅)N(Δ₆)a-c").join(" ")).toBe("A F M N a b c");
+    expect(expandWitnesses("A(Fᵇ)M(U₅)N(Δ₆)ab(c)d").join(" ")).toBe("A F M U₅ N Δ₆ a b c d");
+  });
+
+  it("takes Exodus' numbers, which are Swete's, to our verses; 4:26 is not in our text", () => {
+    const { verses, common, starts } = sweteVersesOf("exod");
+    const leaf = parseBmLeaf(
+      "# s leaf 140 (printed page 282)\n# witnesses AMab\n# done 2026-12-25 x\n4:26 om totum comma a | om και 1° b\n4:27 om και 1° b\n20:13 ου—(14) κλεψεις a\n20:15 om φονευσεις a\n21:16 om ο a\n21:17 om ος a\n28:16 om ποιησεις a\n18:18 om ουκ a\n25:6 om και 1° b\n25:25 om υπο την στεφανην a\n25:33 om και 1° a\n25:34 om ο a\n25:35 om και a\n36:23 om δυο 1° a\n38:26 om ουτος b\n",
+      "exod"
+    );
+    const { rows, status } = apparatusRows("exod", [[140, leaf.file]], verses, common, starts);
+    expect(leaf.file.problems).toEqual([]);
+    expect(rows.map((r, i) => [r[1], r[6], status[i]])).toEqual([
+      ["4:26", "", "verse"],
+      ["4:26", "", "no-verse"],
+      ["4:27", "4:27", "ok"],
+      ["20:13", "20:14", "ok"],
+      ["20:15", "20:13", "ok"],
+      ["21:16", "21:17", "ok"],
+      ["21:17", "21:16", "ok"],
+      ["28:16", "28:15", "ok"],
+      ["18:18", "18:17", "ok"],
+      ["25:6", "25:7", "ok"],
+      ["25:25", "25:27", "ok"],
+      ["25:33", "25:34a", "ok"],
+      ["25:34", "25:35", "ok"],
+      ["25:35", "25:34b", "ok"],
+      ["36:23", "39:16", "ok"],
+      ["38:26", "38:8", "ok"],
+    ]);
+  });
+
+  describe("the daggers (Exodus, Leviticus): words the edition prints that are not B's", () => {
+    /** The rows of NOTES on 1:1 with DAGGERS over our text OURS: lemma, common words, matched, witness, kind, status. */
+    const rows = (daggers: readonly string[], ours: string, notes: string) => {
+      const { file, daggers: read } = parseBmLeaf(
+        `# s leaf 1 (printed page 1)\n# witnesses AMab\n${daggers.map((d) => `# dagger 1:1: ${d}\n`).join("")}1:1 ${notes}`,
+        "exod"
+      );
+      const own = [["1:1", ours]] as const;
+      const t = withDaggers(read, new Map(own), ownToCommon(own, own));
+      const { rows } = apparatusRows("exod", [[1, file]], t.verses, t.common);
+      return {
+        problems: [...file.problems, ...t.problems],
+        rows: rows.map((r) => [5, 7, 8, 9, 10, 14].map((i) => r[i]).join(" | ")),
+      };
+    };
+
+    it("counts an occurrence past the words B lacks, and never lays a note on them to a word of ours", () => {
+      const dagger = "κατωθεν της αυτου (om B) after ωμους";
+      expect(
+        rows(
+          [dagger],
+          "ἐπὶ τοὺς ὤμους, ἄνωθεν τῆς συνυφῆς τῆς ἐπωμίδος",
+          "της 1°] om a | κατωθεν] om b | της 2°] om a | om της 3° b | om ωμους—ανωθεν a | om αυτου—συνυφης b"
+        )
+      ).toEqual({
+        problems: [],
+        rows: [
+          "της 1° |  |  | a | omission | unmatched",
+          "κατωθεν |  |  | b | omission | unmatched",
+          "της 2° | 5 | τῆς | a | omission | ok",
+          "της 3° | 7 | τῆς | b | omission | ok",
+          "ωμους — ανωθεν | 3-4 | ὤμους, ἄνωθεν | a | omission | ok",
+          "αυτου — συνυφης |  |  | b | omission | unmatched",
+        ],
+      });
+      expect(rows(["και (om B) at the start"], "ὁ καὶ ἡ", "και 2°] om a").rows).toEqual([
+        "και 2° | 2 | καὶ | a | omission | ok",
+      ]);
+    });
+
+    it("passes over the words of B the edition leaves out (††)", () => {
+      expect(
+        rows(["†† (+ του οικου B)"], "τὴν κιβωτὸν τοῦ οἴκου τοῦ λαοῦ", "του] om a | οικου] om b")
+      ).toEqual({
+        problems: [],
+        rows: ["του | 5 | τοῦ | a | omission | ok", "οικου |  |  | b | omission | unmatched"],
+      });
+      // our text without them, as the edition's (Exod 16:23); the place before B's words or after
+      for (const d of ["†† (+ αυριον B) after αυριον", "†† after αυριον (+ αυριον B)"])
+        expect(rows([d], "κυρίῳ αὔριον· ὅσα", "οσα] om a")).toEqual({
+          problems: [],
+          rows: ["οσα | 3 | ὅσα | a | omission | ok"],
+        });
+    });
+
+    it("sets the daggered words in the place of B's own, where our text has B's", () => {
+      expect(
+        rows(["θυσιας (θυρας B)"], "τῆς θύρας καὶ τῆς θυσίας", "θυσιας 1°] om a").problems
+      ).toHaveLength(1);
+      const at = "θυσιας (θυρας B) after της 1°";
+      expect(
+        rows([at], "τῆς θύρας καὶ τῆς θυσίας", "θυσιας 1° Aa] θυρας b | θυσιας 2°] om a")
+      ).toEqual({
+        problems: [],
+        rows: [
+          "θυσιας 1° |  |  | A | agrees | unmatched",
+          "θυσιας 1° |  |  | a | agrees | unmatched",
+          "θυσιας 1° |  |  | b | substitution | unmatched",
+          "θυσιας 2° | 5 | θυσίας | a | omission | ok",
+        ],
+      });
+      // our text (Swete's) has the edition's word here, not B's (Exod 2:24, 5:11)
+      expect(rows(["ισαακ (ισακ B)"], "καὶ Ἰσαὰκ", "ισαακ] ισακ a").rows).toEqual([
+        "ισαακ | 2 | Ἰσαὰκ | a | substitution | ok",
+      ]);
+      expect(rows(["ισαακ (B ισακ)"], "καὶ Ἰσαὰκ", "ισαακ] ισακ a").problems).toEqual([]);
+    });
+
+    it("takes several in one verse, each place counted in the text as printed so far", () => {
+      expect(
+        rows(
+          ["και θησεις (om B) at the start", "και (om B) after και 2°"],
+          "καὶ ἐγώ",
+          "και 3° a] om b"
+        ).rows
+      ).toEqual([
+        "και 3° |  |  | a | agrees | unmatched",
+        "και 3° |  |  | b | omission | unmatched",
+      ]);
+    });
+
+    it("asks for a comment that says every word and where they stand", () => {
+      const words = "give every word between the daggers";
+      const problem = (d: string, ours = "καὶ ἐγώ") => rows([d], ours, "εγω] om a").problems.join();
+      expect(problem("κατωθεν—επωμιδος 2° (om B)")).toContain(words);
+      expect(problem("κατωθεν (om B)")).toContain(words);
+      expect(problem("κατωθεν (om B) after ωμους")).toContain("our text has no single `ωμους`");
+      expect(problem("θυσιας (θυρας B)")).toContain("add `after`");
+      expect(problem("totum comma (om B)")).toBe("");
+    });
+  });
+
+  it("counts with the edition's own words where they are not ours (text.txt)", () => {
+    const { verses, common } = sweteVersesOf("exod");
+    const read = readBmText("exod");
+    expect(read.problems).toEqual([]);
+    const t = withDaggers(read.daggers, verses, common);
+    const leaf = parseBmLeaf(
+      "# s leaf 29 (printed page 171)\n# witnesses AMabl\n# done 2026-12-25 x\n6:8 {ἐξάξω} εξαξω B*l | υμιν] ημιν a\n7:24 om απο b | ποταμου 2°] om a\n",
+      "exod"
+    );
+    const { rows } = apparatusRows("exod", [[29, leaf.file]], t.verses, t.common);
+    expect(rows.map((r) => [1, 5, 7, 9, 14].map((i) => r[i]).join(" | "))).toEqual([
+      "6:8 | {ἐξάξω} |  | B* | unmatched",
+      "6:8 | {ἐξάξω} |  | l | unmatched",
+      "6:8 | υμιν | 23 | a | ok",
+      "7:24 | απο | 20 | b | ok",
+      "7:24 | ποταμου 2° | 22 | a | ok",
+    ]);
+  });
+
+  it("lists in text.txt only words our text has otherwise, each found in it", () => {
+    for (const book of ["exod", "lev"]) {
+      const { verses, common } = sweteVersesOf(book);
+      const { daggers, problems } = readBmText(book);
+      expect(problems).toEqual([]);
+      expect(daggers.length).toBeGreaterThan(50);
+      const last = daggers.reduce<ReturnType<typeof withDaggers>>(
+        (t, d) => {
+          const next = withDaggers([d], t.verses, t.common);
+          const same = next.verses.get(d.ref) === t.verses.get(d.ref);
+          return {
+            ...next,
+            problems: [...t.problems, ...next.problems, ...(same ? [`${d.ref}: nothing`] : [])],
+          };
+        },
+        { verses, common, problems: [] }
+      );
+      expect(last.problems).toEqual([]);
+    }
+  });
+
+  it("counts no manuscript in a range inside a passage its own note says it omits (Exod 40)", () => {
+    const dir = mkdtempSync(join(tmpdir(), "bm-"));
+    mkdirSync(join(dir, "exod"));
+    const leaf = (n: number, lines: string) =>
+      writeFileSync(
+        join(dir, "exod", `v1p2-${n}.txt`),
+        `# s leaf ${n} (printed page 1)\n# witnesses AMi-n\n${lines}\n`
+      );
+    leaf(148, "40:1 om και—(17) σκηνην k | om και 2°—(3) αυτης m(½)");
+    leaf(149, "40:14 παντα] om Ai-n : pr τα k\n40:17 παντα] om i-n");
+    const [, [, { file }]] = readBmLeaves("exod", dir);
+    rmSync(dir, { recursive: true });
+    expect(file.problems).toEqual([]);
+    expect(
+      file.lines.map((l) => l.notes[0].readings.map((r) => r.witnesses.join("")).join(" "))
+    ).toEqual(["Aijlmn k", "ijklmn"]);
+  });
+
+  it("files b's hands under b′, 19, in Exodus and Leviticus alone (I.2 leaf 9)", () => {
+    const witnesses = (book: string) =>
+      parseBmLeaf(
+        "# s leaf 1 (printed page 1)\n# witnesses AMabc\n1:1 και bᵃ𝑏] om ab*c : τε bᵇ? | ο] η b",
+        book
+      ).file.lines[0].notes.map((n) =>
+        [...n.lemmaWitnesses, ...n.readings.flatMap((r) => r.witnesses)].join(" ")
+      );
+    expect(witnesses("exod")).toEqual(["b′ᵃ 𝑏 a b′* c b′ᵇ?", "b"]);
+    expect(witnesses("lev")).toEqual(witnesses("exod"));
+    expect(witnesses("judg")).toEqual(["bᵃ 𝑏 a b* c bᵇ?", "b"]);
+    expect(bmManuscript("b′*")).toBe("b′");
+  });
+
   it("keeps Ruth's leaves as they are", () => {
     expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
       241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
     ]);
   });
 
-  // every transcribed book: no leaf with a problem, each one proofread, the rows in step
-  for (const book of [...BM_BOOKS].filter((b) => readBmLeaves(b).length > 0))
+  it("reads every leaf file of a book still being transcribed (no rows yet)", () => {
+    const problems = [...BM_BOOKS]
+      .filter((b) => !existsSync(`${BM_APPARATUS}/${bmStem(b)}.tsv`))
+      .flatMap((b) =>
+        readBmLeaves(b).flatMap(([n, l]) => l.file.problems.map((p) => `${b} ${n}: ${p}`))
+      );
+    expect(problems).toEqual([]);
+  });
+
+  // every finished book (its rows are written): no leaf with a problem, each one proofread, the rows in step
+  for (const book of [...BM_BOOKS].filter((b) => existsSync(`${BM_APPARATUS}/${bmStem(b)}.tsv`)))
     it(`keeps ${book}'s rows in step with its leaf files, every leaf proofread`, () => {
       const leaves = readBmLeaves(book);
       expect(leaves.flatMap(([n, l]) => l.file.problems.map((p) => `${n}: ${p}`))).toEqual([]);
@@ -622,6 +851,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       "Usage: npm run gsb:brooke-mclean -- fetch PART LEAF..."
     );
     expect((await bmCli(["--help"])).stdout).toContain("Genesis is part 1.1, leaves 17-170");
+    expect((await bmCli(["--help"])).stdout).toContain("Exodus is part 1.2, leaves 13-151");
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,

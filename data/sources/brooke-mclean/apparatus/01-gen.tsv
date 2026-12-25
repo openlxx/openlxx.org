@@ -24451,7 +24451,6 @@ gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	c	agrees				ok
 gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	f	agrees				ok
 gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	l	agrees				ok
 gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	p	agrees				ok
-gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	q	agrees				ok
 gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	E	omission	om			ok
 gen	27:30	88	2	4	τον 1°	27:30	8	τὸν	rell	omission	om			ok
 gen	27:30	88	2	5	τον 2° — ιακωβ 2°	27:30	10-17	τὸν υἱὸν αὐτοῦ, καὶ ἐγένετο ὡς ἐξῆλθεν Ἰακὼβ	p	substitution		μετα το εξελθειν		ok
@@ -25857,6 +25856,7 @@ gen	29:3	92	9	9	απεκαθιστων	29:3	21	ἀπεκαθίστων	c₂	subs
 gen	29:3	92	9	9	απεκαθιστων	29:3	21	ἀπεκαθίστων	f	substitution		απεκαθιστουν		ok
 gen	29:3	92	9	9	απεκαθιστων	29:3	21	ἀπεκαθίστων	n	substitution		απεκαθιστουν		ok
 gen	29:3	92	9	10	επι — φρεατος 2°	29:3	24-28	ἐπὶ τὸ στόμα τοῦ φρέατος	o	transposition		αυτου	post	ok
+gen	29:3	92	9	11	επι	29:3	24	ἐπὶ	q	substitution		εις		ok
 gen	29:3	92	9	11	επι	29:3	24	ἐπὶ	u	substitution		εις		ok
 gen	29:3	92	9	12	το στομα	29:3	25-26	τὸ στόμα	𝐷	substitution		τω στοματι		ok
 gen	29:3	92	9	12	το στομα	29:3	25-26	τὸ στόμα	M	substitution		τω στοματι		ok
@@ -29456,13 +29456,12 @@ gen	31:30	102	6	5	εις — σου	31:30	7-12	εἰς τὸν οἶκον το�
 gen	31:30	102	6	5	εις — σου	31:30	7-12	εἰς τὸν οἶκον τοῦ πατρός σου	M	transposition		απελθειν	post	ok
 gen	31:30	102	6	5	εις — σου	31:30	7-12	εἰς τὸν οἶκον τοῦ πατρός σου	rell	transposition		απελθειν	post	ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	A	agrees				ok
-gen	31:30	102	6	6	και	31:30	14	καὶ	i	agrees				ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	D	omission	om			ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	E	omission	om			ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	F	omission	om			ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	L	omission	om			ok
 gen	31:30	102	6	6	και	31:30	14	καὶ	M	omission	om			ok
-gen	31:30	102	6	6	και	31:30	14	καὶ	rell	omission	om			ok
+gen	31:30	102	6	6	και	31:30	14	καὶ	omn	omission	om			ok
 gen	31:30	102	6	7	τι	31:30	16	τί	k	addition	+	ουν		ok
 gen	31:30	102	6	8	τους	31:30	18	τοὺς	n	addition	pr	και		ok
 gen	31:31	102	7	1	{ἀποκριθεὶς}	31:31	1	ἀποκριθεὶς	b	substitution		απεκριθη		ok
@@ -34708,13 +34707,14 @@ gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	u	substitution		ολι
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	x	substitution		ολιβαμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	G	substitution		ολειβαμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	20	substitution		ολεβεμα	⟨HP⟩	ok
-gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	i*	substitution		ελιβεμα	(uid)	ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	d	substitution		ελιβεμαν		ok
+gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	iᵃ	substitution		ελιβεμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	t	substitution		ελιβεμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	h	substitution		ελιβαιμαν		ok
+gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	i*	substitution		ελιβαιμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	o	substitution		ελειβαιμαν		ok
-gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	a	substitution		ελιβαμα	(uid)	ok
-gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	iᵃ?	substitution		ελιβαμα	(uid)	ok
+gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	a	substitution		ελιβαμα		ok
+gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	iᵇ?	substitution		ελιβαμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	l	substitution		ελιβαμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	p	substitution		ελιβαμαν		ok
 gen	36:2	116	10	8	ολιβεμα	36:2	19	Ὀλιβεμά,	r	substitution		ελιβαμαν		ok
@@ -35502,7 +35502,6 @@ gen	36:15	117	10	1	ουτοι	36:15	1	οὗτοι	n	addition	+	ησαν		ok
 gen	36:15	117	10	1	ουτοι	36:15	1	οὗτοι	p	addition	+	ησαν		ok
 gen	36:15	117	10	1	ουτοι	36:15	1	οὗτοι	t	addition	+	ησαν		ok
 gen	36:15	117	10	2	οι	36:15	2	οἱ	A	agrees				ok
-gen	36:15	117	10	2	οι	36:15	2	οἱ	e	agrees				ok
 gen	36:15	117	10	2	οι	36:15	2	οἱ	g	agrees				ok
 gen	36:15	117	10	2	οι	36:15	2	οἱ	j	agrees				ok
 gen	36:15	117	10	2	οι	36:15	2	οἱ	D	omission	om			ok
@@ -39015,10 +39014,11 @@ gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	e	substitution		οδολαμιτης	(uid)	ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	m	substitution		οδολαμιτης	(uid)	ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	p	substitution		οδολαμιτης	(uid)	ok
+gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	q	substitution		οδολαμιτης	(uid)	ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	u	substitution		οδολαμιτης	(uid)	ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	y	substitution		οδολαμιτης	(uid)	ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	c₂	substitution		οδολαμιτης	(uid)	ok
-gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	g	substitution		οδαλλαμιτης		ok
+gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	g	substitution		οδαλαμιτης		ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	j	substitution		οδαλαμιτης		ok
 gen	38:12	125	12	14	οδολλαμειτης	38:12	28	Ὀδολλαμείτης,	d	substitution		οδολλατης		ok
 gen	38:12	125	12	15	θαμνα	38:12	30	Θαμνά.	f	substitution		δαμνα		ok
@@ -39576,23 +39576,24 @@ gen	38:26	127	6	5	σηλωμ	38:26	15	Σηλὼμ	s	substitution		σηλων		ok
 gen	38:26	127	6	5	σηλωμ	38:26	15	Σηλὼμ	n	substitution		σιλων		ok
 gen	38:26	127	6	6	{προσέθετο}	38:26	21	προσέθετο	m	substitution		προεθετο		ok
 gen	38:27	127	7	1					a	omission	om		totum comma	verse
-gen	38:27	127	7	2	ηνικα — αυτης	38:27	3-12	ἡνίκα ἔτεκεν, καὶ τῇδε ἦν δίδυμα ἐν τῇ κοιλίᾳ αὐτῆς.	f	omission	om	ηνικα — αυτης		ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	A	agrees				ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	b	agrees				ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	D	substitution		ετικτεν		ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	E	substitution		ετικτεν		ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	M	substitution		ετικτεν		ok
-gen	38:27	127	7	3	ετεκεν	38:27	4	ἔτεκεν,	rell	substitution		ετικτεν		ok
-gen	38:27	127	7	4	και τηδε	38:27	5-6	καὶ τῇδε	p	omission	om			ok
-gen	38:27	127	7	5	τη	38:27	10	τῇ	e	omission	om	τη		ok
-gen	38:27	127	7	5	τη	38:27	10	τῇ	l	omission	om	τη		ok
-gen	38:27	127	7	6	κοιλια	38:27	11	κοιλίᾳ	A	agrees				ok
-gen	38:27	127	7	6	κοιλια	38:27	11	κοιλίᾳ	D	substitution		γαστρι		ok
-gen	38:27	127	7	6	κοιλια	38:27	11	κοιλίᾳ	E	substitution		γαστρι		ok
-gen	38:27	127	7	6	κοιλια	38:27	11	κοιλίᾳ	M	substitution		γαστρι		ok
-gen	38:27	127	7	6	κοιλια	38:27	11	κοιλίᾳ	rell	substitution		γαστρι		ok
+gen	38:27	127	7	1					f	omission	om		totum comma	verse
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	A	agrees				ok
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	b	agrees				ok
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	D	substitution		ετικτεν		ok
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	E	substitution		ετικτεν		ok
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	M	substitution		ετικτεν		ok
+gen	38:27	127	7	2	ετεκεν	38:27	4	ἔτεκεν,	rell	substitution		ετικτεν		ok
+gen	38:27	127	7	3	και τηδε	38:27	5-6	καὶ τῇδε	p	omission	om			ok
+gen	38:27	127	7	4	τη	38:27	10	τῇ	e	omission	om	τη		ok
+gen	38:27	127	7	4	τη	38:27	10	τῇ	l	omission	om	τη		ok
+gen	38:27	127	7	5	κοιλια	38:27	11	κοιλίᾳ	A	agrees				ok
+gen	38:27	127	7	5	κοιλια	38:27	11	κοιλίᾳ	D	substitution		γαστρι		ok
+gen	38:27	127	7	5	κοιλια	38:27	11	κοιλίᾳ	E	substitution		γαστρι		ok
+gen	38:27	127	7	5	κοιλια	38:27	11	κοιλίᾳ	M	substitution		γαστρι		ok
+gen	38:27	127	7	5	κοιλια	38:27	11	κοιλίᾳ	rell	substitution		γαστρι		ok
 gen	38:28	127	8	1	εγενετο δε	38:28	1-2	ἐγένετο δὲ	d	substitution		και		ok
 gen	38:28	127	8	1	εγενετο δε	38:28	1-2	ἐγένετο δὲ	p	omission	om	δε		ok
+gen	38:28	127	8	2	προεξηνεγκεν	38:28	9	προεξήνεγκεν	q	substitution		προσεξηνεγκε		ok
 gen	38:28	127	8	2	προεξηνεγκεν	38:28	9	προεξήνεγκεν	u	substitution		προσεξηνεγκε		ok
 gen	38:28	127	8	2	προεξηνεγκεν	38:28	9	προεξήνεγκεν	14	substitution		προεξηγαγε	⟨HP⟩	ok
 gen	38:28	127	8	2	προεξηνεγκεν	38:28	9	προεξήνεγκεν	16	substitution		προεξηγαγε	⟨HP⟩	ok
@@ -40157,12 +40158,11 @@ gen	39:10	128	9	1	ηνικα δε	39:10	1-2	ἡνίκα δὲ	x	substitution		κ
 gen	39:10	128	9	1	ηνικα δε	39:10	1-2	ἡνίκα δὲ	c₂	substitution		και εγενετο ηνικα		ok
 gen	39:10	129	1	1	{ἐλάλει}	39:10	3	ἐλάλει	j	substitution		ελαλησε		ok
 gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	A	agrees				ok
-gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	i	agrees				ok
 gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	D	addition	pr	τω		ok
 gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	E	addition	pr	τω		ok
 gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	L	addition	pr	τω		ok
 gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	M	addition	pr	τω		ok
-gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	rell	addition	pr	τω		ok
+gen	39:10	129	1	2	ιωσηφ	39:10	4	Ἰωσὴφ	omn	addition	pr	τω		ok
 gen	39:10	129	1	3	ημεραν	39:10	5	ἡμέραν	c	substitution		ημερα		ok
 gen	39:10	129	1	4	και	39:10	8	καὶ	e	omission	om	και		ok
 gen	39:10	129	1	4	και	39:10	8	καὶ	g	omission	om	και		ok
@@ -41890,6 +41890,7 @@ gen	41:13	133	10	1	εγενηθη	41:13	1	ἐγενήθη	f	substitution		εγε
 gen	41:13	133	10	1	εγενηθη	41:13	1	ἐγενήθη	iᵃ	substitution		εγενετο		ok
 gen	41:13	133	10	1	εγενηθη	41:13	1	ἐγενήθη	r	substitution		εγενετο		ok
 gen	41:13	133	10	2	δε 1°	41:13	2	δὲ	128	omission	om	δε	⟨HP⟩	ok
+gen	41:13	133	10	3	καθως	41:13	3	καθὼς	q	addition	pr	και		ok
 gen	41:13	133	10	3	καθως	41:13	3	καθὼς	u	addition	pr	και		ok
 gen	41:13	133	10	3	καθως	41:13	3	καθὼς	d	substitution		καθα		ok
 gen	41:13	133	10	3	καθως	41:13	3	καθὼς	n	substitution		καθα		ok
@@ -43817,7 +43818,6 @@ gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	d	agrees		
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	f	agrees				ok
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	i	agrees				ok
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	o	agrees				ok
-gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	q	agrees				ok
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	D	substitution		πριασθαι	(-σθε)	ok
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	E	substitution		πριασθαι	(-σθε)	ok
 gen	42:10	138	11	5	πριασασθαι	42:10	10	πριάσασθαι	M	substitution		πριασθαι	(-σθε)	ok
@@ -44090,6 +44090,7 @@ gen	42:20	139	8	5	{ἐποίησαν}	42:20	19	ἐποίησαν	o	substitution	
 gen	42:21	139	9	1	και ειπεν	42:21	1-2	καὶ εἶπεν	f	substitution		ειπεν δε		ok
 gen	42:21	139	9	1	και ειπεν	42:21	1-2	καὶ εἶπεν	i	substitution		ειπεν δε		ok
 gen	42:21	139	9	2	ειπεν	42:21	2	εἶπεν	E	substitution		ειπαν	(mg)	ok
+gen	42:21	139	9	2	ειπεν	42:21	2	εἶπεν	k	substitution		ειπαν	(mg)	ok
 gen	42:21	139	9	2	ειπεν	42:21	2	εἶπεν	m	substitution		ειπαν	(mg)	ok
 gen	42:21	139	9	2	ειπεν	42:21	2	εἶπεν	o	substitution		ειπαν	(mg)	ok
 gen	42:21	139	9	2	ειπεν	42:21	2	εἶπεν	r	substitution		ειπαν	(mg)	ok
@@ -45193,7 +45194,7 @@ gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	A	agrees				ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	h	agrees				ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	m	agrees				ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	y	agrees				ok
-gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	𝐷	substitution		εις		ok
+gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	𝐷ˢⁱˡ	substitution		εις		ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	F	substitution		εις		ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	L	substitution		εις		ok
 gen	43:9	142	5	6	προς 2°	43:9	23	πρὸς	M	substitution		εις		ok
@@ -46760,7 +46761,6 @@ gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	F	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	M	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	g	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	i	agrees				ok
-gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	q	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	s	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	v	agrees				ok
 gen	44:12	146	9	8	τω 2°	44:12	19	τῷ	x	agrees				ok
@@ -48194,6 +48194,7 @@ gen	45:17	150	7	2	προς	45:17	4	πρὸς	iᵃ?	substitution		τω		ok
 gen	45:17	150	7	2	προς	45:17	4	πρὸς	r	substitution		τω		ok
 gen	45:17	150	7	3	ειπον	45:17	6	Εἰπὸν	k	substitution		ειπε		ok
 gen	45:17	150	7	3	ειπον	45:17	6	Εἰπὸν	m	substitution		ειπε		ok
+gen	45:17	150	7	4	σου	45:17	9	σου	a	addition	+	οτι		ok
 gen	45:17	150	7	4	σου	45:17	9	σου	c	addition	+	οτι		ok
 gen	45:17	150	7	4	σου	45:17	9	σου	m	addition	+	οτι		ok
 gen	45:17	150	7	4	σου	45:17	9	σου	o	addition	+	οτι		ok
@@ -48864,6 +48865,7 @@ gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	c	addition	+	ιακωβ		ok
 gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	d	addition	+	ιακωβ		ok
 gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	t	addition	+	ιακωβ		ok
 gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	x	addition	+	ιακωβ		ok
+gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	b₂	addition	+	ιακωβ		ok
 gen	46:5	152	2	5	ισραηλ	46:5	13	Ἰσραὴλ	c₂	addition	+	ιακωβ		ok
 gen	46:5	152	2	6	αυτων 1°	46:5	16	αὐτῶν	e	substitution		εαυτων		ok
 gen	46:5	152	2	6	αυτων 1°	46:5	16	αὐτῶν	j	substitution		εαυτων		ok
@@ -49265,39 +49267,40 @@ gen	46:10	152	7	13	υιος	46:10	15	υἱὸς	v	substitution		ο εκ	(txt)	ok
 gen	46:11	152	8	1	δε	46:11	2	δὲ	d	omission	om	δε		ok
 gen	46:11	152	8	1	δε	46:11	2	δὲ	m	omission	om	δε		ok
 gen	46:11	152	8	1	δε	46:11	2	δὲ	a₂	omission	om	δε		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	k	substitution		γηρσωμ		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	a₂	substitution		γηρσωμ		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	l	substitution		γερσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	n	substitution		γερσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	b	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	h	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	iᵃ?	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	p	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	t	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	v	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	w	substitution		γεδσων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	30	substitution		γεθσων	⟨HP⟩	ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	d	substitution		γεδεων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	f	substitution		γεδεων		ok
-gen	46:11	152	8	2	γηρσων	46:11	4	Γηρσών,	i*	substitution		γεδεων		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	𝐷	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	a	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	b	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	c	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	f	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	i	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	k	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	m	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	s	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	w	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	x	addition	pr	και		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	e	substitution		κααδ		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	g	substitution		κααδ		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	j	substitution		κααδ		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	q	substitution		καλθ		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	u	substitution		καλθ		ok
-gen	46:11	152	8	3	κααθ	46:11	5	Καὰθ	x*	substitution		καθ		ok
-gen	46:11	152	8	4	μεραρει	46:11	7	Μεραρεί.	a	substitution		μαραρει		ok
+gen	46:11	152	8	2	{Λευί}	46:11	3	Λευί·	o	substitution		λευιν		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	k	substitution		γηρσωμ		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	a₂	substitution		γηρσωμ		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	l	substitution		γερσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	n	substitution		γερσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	b	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	h	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	iᵃ?	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	p	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	t	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	v	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	w	substitution		γεδσων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	30	substitution		γεθσων	⟨HP⟩	ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	d	substitution		γεδεων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	f	substitution		γεδεων		ok
+gen	46:11	152	8	3	γηρσων	46:11	4	Γηρσών,	i*	substitution		γεδεων		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	𝐷	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	a	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	b	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	c	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	f	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	i	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	k	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	m	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	s	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	w	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	x	addition	pr	και		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	e	substitution		κααδ		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	g	substitution		κααδ		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	j	substitution		κααδ		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	q	substitution		καλθ		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	u	substitution		καλθ		ok
+gen	46:11	152	8	4	κααθ	46:11	5	Καὰθ	x*	substitution		καθ		ok
+gen	46:11	152	8	5	μεραρει	46:11	7	Μεραρεί.	a	substitution		μαραρει		ok
 gen	46:12	152	9	1	υιοι 1°	46:12	1	υἱοὶ	c₂	substitution		υιος		ok
 gen	46:12	152	9	2	δε 1°	46:12	2	δὲ	d	omission	om	δε		ok
 gen	46:12	152	9	2	δε 1°	46:12	2	δὲ	a₂	omission	om	δε		ok
@@ -50963,7 +50966,6 @@ gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	g	agrees				ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	h	agrees				ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	i	agrees				ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	m	agrees				ok
-gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	q	agrees				ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	A	omission	om			ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	𝐷	omission	om			ok
 gen	47:12	157	2	4	αυτου 1°	47:12	6	αὐτοῦ	M	omission	om			ok
@@ -51724,7 +51726,8 @@ gen	47:26	159	1	3	τω φαραω αποπεμπτουν	47:26	14-16	τῷ Φα�
 gen	47:26	159	1	3	τω φαραω αποπεμπτουν	47:26	14-16	τῷ Φαραὼ ἀποπεμπτοῦν,	q	omission	om	τω φαραω		ok
 gen	47:26	159	1	3	τω φαραω αποπεμπτουν	47:26	14-16	τῷ Φαραὼ ἀποπεμπτοῦν,	u	omission	om	τω φαραω		ok
 gen	47:26	159	1	3	τω φαραω αποπεμπτουν	47:26	14-16	τῷ Φαραὼ ἀποπεμπτοῦν,	k	addition	+	δε τω φαραω		ok
-gen	47:26	159	1	4	{ἀποπεμπτοῦν}	47:26	16	ἀποπεμπτοῦν,	18	substitution		αποπεμπουσων	⟨HP⟩	ok
+gen	47:26	159	1	4	αποπεμπτουν	47:26	16	ἀποπεμπτοῦν,	m	substitution		αποπεμπτον		ok
+gen	47:26	159	1	4	αποπεμπτουν	47:26	16	ἀποπεμπτοῦν,	18	substitution		αποπεμπουσων	⟨HP⟩	ok
 gen	47:26	159	1	5	χωρις της γης	47:26	17-19	χωρὶς τῆς γῆς	c	transposition		της γης χωρις		ok
 gen	47:26	159	1	5	χωρις της γης	47:26	17-19	χωρὶς τῆς γῆς	l	omission	om	της γης		ok
 gen	47:26	159	1	6	μονον	47:26	22	μόνον·	A	substitution		μονων		ok
@@ -52609,6 +52612,7 @@ gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	l	addition	+	μο�
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	m	addition	+	μου		ok
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	n*	addition	+	μου		ok
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	p	addition	+	μου		ok
+gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	q	addition	+	μου		ok
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	r	addition	+	μου		ok
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	s	addition	+	μου		ok
 gen	48:15	161	4	10	νεοτητος	48:15	24	νεότητος	t	addition	+	μου		ok
@@ -53016,6 +53020,7 @@ gen	49:2	162	7	4	υιοι ιακωβ ακουσατε	49:2	5-7	υἱοὶ Ἰα�
 gen	49:2	162	7	4	υιοι ιακωβ ακουσατε	49:2	5-7	υἱοὶ Ἰακώβ· ἀκούσατε	a₂	addition	pr	οι	(mg)	ok
 gen	49:2	162	7	4	υιοι ιακωβ ακουσατε	49:2	5-7	υἱοὶ Ἰακώβ· ἀκούσατε	d₂*	omission	om			ok
 gen	49:2	162	7	4	υιοι ιακωβ ακουσατε	49:2	5-7	υἱοὶ Ἰακώβ· ἀκούσατε	107	omission	om	υιοι	⟨HP⟩	ok
+gen	49:2	162	7	5	ιακωβ	49:2	6	Ἰακώβ·	b	substitution		ιη̅λ		ok
 gen	49:2	162	7	5	ιακωβ	49:2	6	Ἰακώβ·	w	substitution		ιη̅λ		ok
 gen	49:2	162	7	6	ακουσατε 2° — υμων	49:2	7-12	ἀκούσατε Ἰσραήλ, ἀκούσατε τοῦ πατρὸς ὑμῶν.	𝐷	omission	om			ok
 gen	49:2	162	7	7	ακουσατε 2°	49:2	7	ἀκούσατε	n	omission	om	ακουσατε		ok
@@ -53175,6 +53180,7 @@ gen	49:8	163	5	5	σοι	49:8	16	σοι	h	substitution		σε	(οι suprascr F¹?�
 gen	49:8	163	5	5	σοι	49:8	16	σοι	iᵃ?	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
 gen	49:8	163	5	5	σοι	49:8	16	σοι	lᵃ?	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
 gen	49:8	163	5	5	σοι	49:8	16	σοι	p	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
+gen	49:8	163	5	5	σοι	49:8	16	σοι	q	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
 gen	49:8	163	5	5	σοι	49:8	16	σοι	r	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
 gen	49:8	163	5	5	σοι	49:8	16	σοι	t	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
 gen	49:8	163	5	5	σοι	49:8	16	σοι	u	substitution		σε	(οι suprascr F¹?ᵃ?)	ok
@@ -53747,11 +53753,12 @@ gen	49:26	166	3	14	κορυφης	49:26	23	κορυφῆς	q	substitution		κο�
 gen	49:26	166	3	14	κορυφης	49:26	23	κορυφῆς	u	substitution		κορυφην	(+ σου qu)	ok
 gen	49:26	166	3	14	κορυφης	49:26	23	κορυφῆς	y	substitution		κορυφην	(+ σου qu)	ok
 gen	49:26	166	3	14	κορυφης	49:26	23	κορυφῆς	z	substitution		κορυφην	(+ σου qu)	ok
-gen	49:26	166	3	15	ηγησατο	49:26	25	ἡγήσατο	f	substitution		ηγαπησατο		ok
-gen	49:26	166	3	15	ηγησατο	49:26	25	ἡγήσατο	i*	substitution		ηγαπησατο		ok
-gen	49:26	166	3	15	ηγησατο	49:26	25	ἡγήσατο	l	substitution		ηγωνισατο		ok
-gen	49:26	166	3	16	αδελφων	49:26	26	ἀδελφῶν.	f	addition	pr	των		ok
-gen	49:26	166	3	16	αδελφων	49:26	26	ἀδελφῶν.	c₂	addition	+	αυτου		ok
+gen	49:26	166	3	15	ων	49:26	24	ὧν	b	substitution		ω		ok
+gen	49:26	166	3	16	ηγησατο	49:26	25	ἡγήσατο	f	substitution		ηγαπησατο		ok
+gen	49:26	166	3	16	ηγησατο	49:26	25	ἡγήσατο	i*	substitution		ηγαπησατο		ok
+gen	49:26	166	3	16	ηγησατο	49:26	25	ἡγήσατο	l	substitution		ηγωνισατο		ok
+gen	49:26	166	3	17	αδελφων	49:26	26	ἀδελφῶν.	f	addition	pr	των		ok
+gen	49:26	166	3	17	αδελφων	49:26	26	ἀδελφῶν.	c₂	addition	+	αυτου		ok
 gen	49:27	166	4	1	βενιαμειν	49:27	1	Βενιαμεὶν	l	substitution		βενιαμιν	(ante ν ras 1 lit)	ok
 gen	49:27	166	4	1	βενιαμειν	49:27	1	Βενιαμεὶν	n	substitution		βενιαμην		ok
 gen	49:27	166	4	1	βενιαμειν	49:27	1	Βενιαμεὶν	w	substitution		βενιαμειμ		ok
@@ -53904,7 +53911,6 @@ gen	49:30	167	2	5	μαμβρη	49:30	8	Μαμβρὴ	n	substitution		μαμβρ�
 gen	49:30	167	2	5	μαμβρη	49:30	8	Μαμβρὴ	s*	substitution		μαβρη		ok
 gen	49:30	167	2	5	μαμβρη	49:30	8	Μαμβρὴ	c*	substitution		μαμφρη		ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	B	agrees				ok
-gen	49:30	167	2	6	γη	49:30	10	γῇ	b	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	e	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	g	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	i*	agrees				ok
@@ -53912,6 +53918,7 @@ gen	49:30	167	2	6	γη	49:30	10	γῇ	j	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	p	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	w	agrees				ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	a₂	agrees				ok
+gen	49:30	167	2	6	γη	49:30	10	γῇ	b	substitution		τη		ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	b₂	substitution		τη χωρα		ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	A	addition	pr	τη		ok
 gen	49:30	167	2	6	γη	49:30	10	γῇ	𝐷	addition	pr	τη		ok
@@ -54174,7 +54181,6 @@ gen	50:2	167	7	10	τον ισραηλ	50:2	17-18	τὸν Ἰσραήλ.	n	additi
 gen	50:2	167	7	10	τον ισραηλ	50:2	17-18	τὸν Ἰσραήλ.	v	addition	+	πρ̅α ιωσηφ	(mg)	ok
 gen	50:2	167	7	10	τον ισραηλ	50:2	17-18	τὸν Ἰσραήλ.	f	addition	+	τον πρ̅α αυτου		ok
 gen	50:3	167	8	1	επληρωσεν	50:3	2	ἐπλήρωσεν	B	agrees				ok
-gen	50:3	167	8	1	επληρωσεν	50:3	2	ἐπλήρωσεν	k	agrees				ok
 gen	50:3	167	8	1	επληρωσεν	50:3	2	ἐπλήρωσεν	z	agrees				ok
 gen	50:3	167	8	1	επληρωσεν	50:3	2	ἐπλήρωσεν	A	substitution		επληρωσαν		ok
 gen	50:3	167	8	1	επληρωσεν	50:3	2	ἐπλήρωσεν	F	substitution		επληρωσαν		ok
