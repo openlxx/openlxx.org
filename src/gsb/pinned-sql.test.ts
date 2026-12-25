@@ -10,7 +10,7 @@ const sha256 = (s: string): string => createHash("sha256").update(s).digest("hex
 describe("pinned outputs", () => {
   it("writes the database's SQL text unchanged", () => {
     expect(sha256([...writeSql({ say: () => {} })].join(""))).toBe(
-      "06923be83b786581ac9e97e632714be6a1cc7269c2051800f6cd5e0be0f42359"
+      "6c41ea8d5a026ec2bd6c580954a61c199663e2d2dc44076f0cbdad10e83e9527"
     );
   }, 300_000);
 });

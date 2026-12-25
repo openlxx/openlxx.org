@@ -13,7 +13,10 @@ Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Gr
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later. Judges followed
-for #222 (rule 4 in Judges, whose B text is revised throughout).
+for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis is
+under way: leaves 17-22, 100 and 170 of part I.1 have their first reading.
+The steps for a reading are the
+[`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
 ## Scans and why they are public domain
 
@@ -74,11 +77,107 @@ only**:
 - **Left out:** the versions (𝔄 Armenian, ℭ Bohairic, 𝔈 Ethiopic, 𝔏 Old
   Latin, 𝔖 Syro-hexaplar, and their readings in Latin), the Fathers
   (Theodoret, `Thdt`; the anonymous `Anon`; Origen), the Syro-hexaplar's
-  signs (`sub ※`, `sub ÷`), the line of B's corrections (Swete's apparatus
+  signs (`sub ※`, `sub ÷`; for a Greek manuscript's own, see "Origen's
+  signs"), the line of B's corrections (Swete's apparatus
   has B's hands), and the whole hexaplaric apparatus at the foot (`α′ σ′
   ...`, the Three, #217 and #221). A reading cited for a version alone is
   left out with it; where a version shares a reading with Greek
   manuscripts, the version's siglum alone is dropped.
+
+### Origen's signs
+
+From Genesis on, a sign (※ or ÷) that the edition gives to a **Greek
+manuscript** is kept, since #222 rule 2 uses it. **Judges, Ruth and 1-4
+Kingdoms were transcribed before this rule and their signs were not
+recorded:** no sign in their rows says nothing about the page.
+
+- A sign belongs to the manuscript it is printed against, with no space
+  before the parenthesis: `aG(sub ※)bc`, `v(mg)(sub ※)`, `⟨127 (sub ※)⟩`.
+  The parser gives that manuscript a row of its own with `(sub ※)` in
+  `marks`, and the others rows without it. The same holds in the lemma's own
+  witnesses (`αυτου aG(sub ※)M] om rell`: G reads the word, under the sign).
+- A sign on the whole reading stands as printed: `sub ÷ jv` (the lemma's own
+  words are under the sign in j and v: kept though they read the same
+  words), `pr ※ κ̅ς̅ v(mg)`. Every row of the reading has it in `marks`
+  (`sub ÷`, `※ (mg)`).
+- A detail naming another manuscript stays as printed, `om κυριος M rell(hab
+  sub ※ v-mg)`: the sign is v's, not that of the row's own manuscript, and
+  the mark says so.
+- Left out: a sign resting only on 𝔖 or another version, and every reading
+  of the Three. A sign given for 𝔖 and a Greek manuscript together (`sub ※
+  G𝔖`) is kept for the Greek one (`sub ※ G`).
+
+### Genesis (part I.1)
+
+The leaves: I.1 17-170 (printed pages 1-154; leaf L is page L-16). The
+preface is leaves 9-12, the lists of symbols 13-16, the corrections 171.
+What differs from the later parts:
+
+- **The text is A's where B is missing.** B's first hand begins at 46:28.
+  "The text of the Vatican MS. should be followed wherever extant, its
+  lacunae being supplied from the Alexandrian or another uncial MS." (leaf
+  9). "The symbol placed at the top of the outer margin on each page is that
+  of the MS. which supplies the text" (leaf 9): A up to there, then B. The
+  manuscript of the text is not on the line of authorities, so A is absent
+  from `# witnesses` before 46:28 and still cited with the lemma it
+  supports (`της γης ADMehjq]`). The notes between text and line of
+  authorities (small errors of the text's manuscript and the uncials) are
+  left out, as elsewhere.
+- **Greek uncials** (leaves 13-14): A, B, D, E, F, G, L, M, S and the fragments U₂
+  U₃ U₄ Δ₂ Δ₃ Δ₄ Δ₅. **D is burnt:** upright D is "the text of fragments still
+  legible", italic *D* (type `𝐷`, U+1D437) is Grabe's collation and `𝐷ˢⁱˡ`
+  "readings inferred from Grabe's silence". The parser counts all three as
+  the manuscript D. S is Sinaiticus.
+- **Cursives** (leaf 14): b is Holmes-Parsons 19 alone; the italic `𝑏` (108)
+  is cited only "to supply lacunae in b and some hexaplaric notes". There is
+  no b′. **c₂ is 135 (Basel), not the c₂ of Kingdoms (127);** a₂ continues E;
+  b₂ is 29; d₂ is 61, a lectionary.
+- **Blackletter is a version, left out, even where it looks like a capital:**
+  𝔄 Armenian, 𝔅 Bohairic (not B), ℭ Sahidic, 𝔈 Ethiopic (not E), 𝔏 Old
+  Latin (not L), 𝔓 Palestinian Aramaic, 𝔖 Syro-hexaplar, with their raised
+  letters (`𝔅ˡʷ`, `𝔈ᶜᶠᵖ`), `-ed` and `-cod(d)`.
+- **Fathers and other writers, left out:** `Phil Jos Evan Acta Paul Heb Cath
+  Apoc Clem-R Barn Just Theoph Clem Hip Or Adam Eus On Ath Cyr-hier Chr Thd
+  Cyr Jul-ap-Cyr Thdt A-Z T-A Theod-ap-Clem Iren Cyp de-P-C Nov Hil Luc Tyc
+  Prisc Spec Anon Tract Vulg`, with `-gr -lat -arm -syr -ed -cod(d) -txt
+  -mg`. `A-Z` and `T-A` are dialogues, not the manuscript A.
+- **Fractions** follow a Father's name (`Chr ⅐`): "the denominator the number
+  of times that the words in question are quoted by that authority, and ...
+  the numerator the number of times that it supports the particular variant"
+  (leaf 16). They go out with the Father. A number after a Father is never a
+  Holmes-Parsons number; those stand in ⟨ ⟩.
+- **`rell` and `omn`** are "the remaining cursives" and "all the cursives"
+  only (leaf 10): the uncials are named beside them. Where `omn` is Latin
+  *omnia* and not the cursives (1:31 `rescr omn 𝐷ᵃ`), put it in
+  parentheses, `rescr (omn) 𝐷ᵃ`.
+- **Hands** (leaf 13): `*` is the first hand; in the cursives `ᵃ` is a
+  correction by the same or a contemporary hand and `ᵇ` by a later one.
+- **Manuscript groups.** The Genesis preface makes no statement about them.
+  What the edition says elsewhere: of b and 𝑏, "Its close resemblance to the
+  Chigi MS. (H. and P. 19) suggested the advisability of using separate
+  symbols for the two only where their readings differ" (I.2 leaf 9, on 108);
+  Chrysostom and Theodoret are quoted "in view of their important evidence
+  for the text of the Lucianic recension" (I.4 leaf 258, the preface to the
+  Octateuch); Zuqninensis is "of the type shewn by the cursive manuscripts
+  glnow" (I.4 leaf 11, of Judges only).
+- **Numbering.** The edition begins chapter 3 at our 2:25 (margin "III (II
+  25)"). The leaf files keep the page's numbers and the rows step maps them.
+- **Unmatched by design:** a span printed across a verse (`om και
+  εγενετο—(12) γης`), a remark on no words, and words the edition prints
+  only in part (`ουρα sup ras`).
+- **Not transcribed:** I.4 leaf 12 collates five Greek fragments of Genesis
+  that "came to our knowledge too late" (Munich 610, Oxyrhynchus 1166 and
+  1167, Rainer 1-3, on verses of chapters 16, 31, 37-40).
+
+**Printed corrections.** Leaf 171 corrects the notes. Those on Greek
+manuscripts are in `apparatus/gen/corrections.txt`; those on Fathers and
+versions are left out. Whoever transcribes a leaf applies the corrections of
+its verses in the leaf file and says so in a comment under `# done`, giving
+what the page itself prints:
+
+```text
+# corrected 1:12: the page prints ⟨+ επι της γης 37.63⟩; leaf 171 omits 63 (corrections.txt)
+```
 
 ### Kingdoms (parts II.1 and II.2)
 
@@ -174,6 +273,8 @@ What differs from Kingdoms:
 | File | What |
 |---|---|
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
+| `apparatus/gen/corrections.txt` | Genesis: the edition's own corrections to its notes on Greek manuscripts (leaf 171). |
+| `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
 
@@ -199,6 +300,9 @@ What differs from Kingdoms:
   after a siglum (`q(sup ras)`, `A(-ται)`), `⟦...⟧` for its double-bracketed
   details of a long reading (`[[ ]]` on the page), `⟨...⟩` for a citation
   from Holmes–Parsons. A nomen sacrum is barred (`κ̅ς̅`).
+- Other lines starting `#` are comments: `# corrected 1:12: ...` (Genesis,
+  "Printed corrections") and `# misprint 50:23: ...` for a slip of the
+  printer put right in the notes.
 - A verse may be lettered (`2:35a` in 3 Kingdoms) and a range may cross
   chapters (`6:13-7:1`).
 - `{...}`: a lemma supplied by us where the edition cites no lemma of its own

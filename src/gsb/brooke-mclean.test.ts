@@ -151,6 +151,52 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  it("reads Genesis' italic 𝐷 (Grabe's collation) as D, its hands kept", () => {
+    expect(expandWitnesses("(𝐷)E(U₂)ab")).toEqual(["D", "E", "U₂", "a", "b"]);
+    expect(wholeWitnesses("A(𝐷)Mab")).toEqual(["A", "M", "a", "b"]);
+    expect(["𝐷", "𝐷ˢⁱˡ", "𝐷*", "Dᵃ"].map(bmManuscript)).toEqual(["D", "D", "D", "D"]);
+    const leaf = parseBmLeaf(
+      "# s leaf 22 (printed page 6)\n# witnesses (𝐷)EMa-c\n3:3 om των 𝐷(uid) | καρπου] pr του A𝐷ˢⁱˡa-c"
+    );
+    expect(leaf.file.problems).toEqual([]);
+    expect(leaf.file.lines[0].notes.map((n) => n.readings[0].witnesses)).toEqual([
+      ["𝐷"],
+      ["A", "𝐷ˢⁱˡ", "a", "b", "c"],
+    ]);
+  });
+
+  it("gives Origen's sign to the manuscript that has it, not to the run it stands in", () => {
+    const read = (notes: string) =>
+      parseBmLeaf(`# s leaf 1 (printed page 1)\n# witnesses GMa-cjvc₂\n1:1 ${notes}`).file;
+    const readings = (notes: string) =>
+      read(notes).lines[0].notes[0].readings.map((r) => [r.op, r.words, r.witnesses, r.marks]);
+    expect(readings("αυτου] + μου aG(sub ※)bc(mg)")).toEqual([
+      ["+", ["μου"], ["a", "b", "c"], ["(mg)"]],
+      ["+", ["μου"], ["G"], ["(sub ※)"]],
+    ]);
+    expect(readings("καρπον] + αυτων j(mg)v(mg)(sub ※) ⟨127 (sub ÷)⟩")).toEqual([
+      ["+", ["αυτων"], ["j"], ["(mg)"]],
+      ["+", ["αυτων"], ["v"], ["(mg)", "(sub ※)"]],
+      ["+", ["αυτων"], ["127"], ["⟨HP⟩", "(sub ÷)"]],
+    ]);
+    // the lemma's own words under a sign, and a sign before the words: the whole reading's
+    expect(readings("και 4°—ξηρα 2°] sub ÷ jv : ⟨+ ※ εις 127⟩ : pr ※ κ̅ς̅ v(mg)")).toEqual([
+      ["", [], ["j", "v"], ["sub", "÷"]],
+      ["+", ["εις"], ["127"], ["⟨HP⟩", "※"]],
+      ["pr", ["κ̅ς̅"], ["v"], ["※", "(mg)"]],
+    ]);
+    // against a siglum of the lemma: G reads the lemma, under the sign
+    const [lemma] = read("αυτου aG(sub ※)M(mg)] om rell").lines[0].notes;
+    expect(lemma.lemmaWitnesses).toEqual(["a", "M"]);
+    expect(lemma.readings.map((r) => [r.op, r.words, r.witnesses, r.marks])).toEqual([
+      ["", [], ["G"], ["(sub ※)"]],
+      ["om", [], ["rell"], []],
+    ]);
+    expect(read("αυτου] + μου aG (sub ※)").problems).toEqual([
+      "line 1: a sign set apart from its manuscript, write G(sub ※): + μου aG (sub ※)",
+    ]);
+  });
+
   it("keeps Ruth's leaves as they are", () => {
     expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
       241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
@@ -173,6 +219,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect((await bmCli([])).stdout).toContain(
       "Usage: npm run gsb:brooke-mclean -- fetch PART LEAF..."
     );
+    expect((await bmCli(["--help"])).stdout).toContain("Genesis is part 1.1, leaves 17-170");
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,
