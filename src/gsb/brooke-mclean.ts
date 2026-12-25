@@ -138,10 +138,11 @@ export function expandWitnesses(s: string): string[] {
 /**
  * The leaf's witnesses extant on the whole page: `expandWitnesses` with those
  * printed in parentheses, extant on part of it only, left out
- * (`A(M)Na-i(m)n-q` A N a-i n-q).
+ * (`A(M)Na-i(m)n-q` A N a-i n-q), and so is one whose corrector alone is on
+ * the page (`AFᵇMa-b₂`, `AF⁽*⁾ᵇMa-b₂`: F's first hand is lost there).
  */
 export const wholeWitnesses = (s: string): string[] =>
-  expandWitnesses(s.replace(/\([^()]*\)/gu, ""));
+  expandWitnesses(s.replace(/\([^()]*\)|[A-Z][⁽⁾*]*\p{Lm}+/gu, ""));
 
 /**
  * The sigla of a run as printed (`MNdefh-kmpr-vyb₂`, `N*tv*`, `18.70.128`),

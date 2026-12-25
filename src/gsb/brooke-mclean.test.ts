@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -579,14 +579,49 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(common?.get("23:5")?.at(-1)).toEqual(["23:5", 8]);
   });
 
+  it("reads a line of authorities with only a manuscript's corrector on it, and fragments (Exodus, Leviticus)", () => {
+    // F's first hand is lost on I.2 leaves 118 (in part) and 120: its corrector is no witness to F's text
+    expect(expandWitnesses("AF⁽*⁾ᵇMa-c").join(" ")).toBe("A F M a b c");
+    expect(wholeWitnesses("AF⁽*⁾ᵇMa-c").join(" ")).toBe("A M a b c");
+    expect(wholeWitnesses("AFᵇMa-c").join(" ")).toBe("A M a b c");
+    expect(wholeWitnesses("AFM(U₅)N(Δ₆)a-c").join(" ")).toBe("A F M N a b c");
+    expect(expandWitnesses("A(Fᵇ)M(U₅)N(Δ₆)ab(c)d").join(" ")).toBe("A F M U₅ N Δ₆ a b c d");
+  });
+
+  it("takes Exodus' numbers, which are Swete's, to our verses; 4:26 is not in our text", () => {
+    const { verses, common, starts } = sweteVersesOf("exod");
+    const leaf = parseBmLeaf(
+      "# s leaf 140 (printed page 282)\n# witnesses AMab\n# done 2026-12-25 x\n4:26 om totum comma a | om και 1° b\n4:27 om και 1° b\n36:23 om δυο 1° a\n38:26 om ουτος b\n",
+      "exod"
+    );
+    const { rows, status } = apparatusRows("exod", [[140, leaf.file]], verses, common, starts);
+    expect(leaf.file.problems).toEqual([]);
+    expect(rows.map((r, i) => [r[1], r[6], status[i]])).toEqual([
+      ["4:26", "", "verse"],
+      ["4:26", "", "no-verse"],
+      ["4:27", "4:27", "ok"],
+      ["36:23", "39:16", "ok"],
+      ["38:26", "38:8", "ok"],
+    ]);
+  });
+
   it("keeps Ruth's leaves as they are", () => {
     expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
       241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
     ]);
   });
 
-  // every transcribed book: no leaf with a problem, each one proofread, the rows in step
-  for (const book of [...BM_BOOKS].filter((b) => readBmLeaves(b).length > 0))
+  it("reads every leaf file of a book still being transcribed (no rows yet)", () => {
+    const problems = [...BM_BOOKS]
+      .filter((b) => !existsSync(`${BM_APPARATUS}/${bmStem(b)}.tsv`))
+      .flatMap((b) =>
+        readBmLeaves(b).flatMap(([n, l]) => l.file.problems.map((p) => `${b} ${n}: ${p}`))
+      );
+    expect(problems).toEqual([]);
+  });
+
+  // every finished book (its rows are written): no leaf with a problem, each one proofread, the rows in step
+  for (const book of [...BM_BOOKS].filter((b) => existsSync(`${BM_APPARATUS}/${bmStem(b)}.tsv`)))
     it(`keeps ${book}'s rows in step with its leaf files, every leaf proofread`, () => {
       const leaves = readBmLeaves(book);
       expect(leaves.flatMap(([n, l]) => l.file.problems.map((p) => `${n}: ${p}`))).toEqual([]);
@@ -622,6 +657,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       "Usage: npm run gsb:brooke-mclean -- fetch PART LEAF..."
     );
     expect((await bmCli(["--help"])).stdout).toContain("Genesis is part 1.1, leaves 17-170");
+    expect((await bmCli(["--help"])).stdout).toContain("Exodus is part 1.2, leaves 13-151");
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,
