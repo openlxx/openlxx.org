@@ -5,6 +5,7 @@
 import { describe, expect, it } from "vitest";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import {
+  type Asterisked,
   type BmLeafFacts,
   LUCIANIC,
   cites,
@@ -39,14 +40,21 @@ const leaves = new Map<number, BmLeafFacts>([
   [150, { extant: new Set(LUCIANIC), notes: new Map() }],
 ]);
 
-const run = (bm: string[], hp: string[] = [], extant = leaves) => {
+const run = (
+  bm: string[],
+  hp: string[] = [],
+  extant = leaves,
+  asterisked: Asterisked = new Map()
+) => {
   const out = new Map(
     lucianicOutputs(
       () => greek,
       [{ id: "2kgdms", stem: "10-2kgdms" }],
       [{ book: "2kgdms", from: "10:1", to: "24:25" }],
       dictionary(["ἔλεος", "υἱός", "καί", "καί"]),
-      { bm: () => bm.map(row), hp: () => hp.map(row), leaves: () => extant }
+      { bm: () => bm.map(row), hp: () => hp.map(row), leaves: () => extant },
+      undefined,
+      asterisked
     )
   );
   const report = (out.get("data/reports/lucianic-kingdoms.tsv") ?? "")
@@ -65,6 +73,25 @@ const bm = (witness: string, rest: string) => `2kgdms|10:2|150|1|1|${rest.replac
 const sub = (w: string) => bm(w, "ελεος|10:2|2|ἔλεος|W|substitution||ελεον||ok");
 
 describe("rule 4", () => {
+  it("leaves out the words rule 2 does where they still stand, and keeps its own change", () => {
+    const omission = { witness: "64", apparatus: "holmes-parsons:1:1:1" };
+    const { text, words } = run(
+      [sub("b"), sub("o")],
+      [],
+      leaves,
+      new Map([
+        ["2kgdms.10.2#2", omission], // ἔλεος, which rule 4 replaces with ἔλεον
+        ["2kgdms.10.2#5", omission],
+        ["2kgdms.10.2#6", omission],
+      ])
+    );
+    expect(text.split("\n")[1]).toMatch(/^10\t2\tΠοιήσω \S+ μετὰ Ἁννὼν\.$/u);
+    expect(words).toMatch(/10\.2\t2\tἔλεος\tomitted\tswete\t#222 rule 4/u);
+    expect(words).toContain(
+      "10.2\t6\tΝαάς\tomitted\tswete\t#222 rule 2\t64\tholmes-parsons:1:1:1\t\n"
+    );
+  });
+
   it("keeps a reading the owner ruled to stand where the editions disagree (#423)", () => {
     const words = (verse: string) =>
       ["τοῦ", "πορευθῆναι"].map((word, i) => ({

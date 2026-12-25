@@ -19,6 +19,7 @@ import { type ApparatusRow, readApparatusRows, resolveReading, wordSpan } from "
 export const REVISED = "data/reports/kaige/revised.tsv";
 export const LUCIANIC_REPORT = "data/reports/lucianic-kingdoms.tsv";
 export const RULE_LUCIANIC = "#222 rule 4";
+export const RULE_ASTERISK = "#222 rule 2";
 export const BM_ROWS = "data/sources/brooke-mclean/apparatus";
 export const HP_ROWS = "data/sources/holmes-parsons";
 
@@ -104,6 +105,12 @@ export interface GreekWord {
   readonly word: string;
   readonly post: string;
 }
+
+/** The words rule 2 leaves out (./our-text.ts), by their data/greek key (`2kgdms.10.2#6`). */
+export type Asterisked = ReadonlyMap<
+  string,
+  { readonly witness: string; readonly apparatus: string }
+>;
 
 /** The key two spellings share when they are one reading (foldKey, ει as ι, no movable ν, single letters for double). */
 // (οὐκ/οὐχ and an elided preposition's aspirate, ἀπ’/ἀφ’, are one word)
@@ -794,12 +801,13 @@ function form(
 
 export const PROVENANCE_HEADER = "ref\tn\tword\tstatus\tsource\trule\twitness\tapparatus\tform";
 
-/** Our text of one book: the verse table and the provenance rows, with the units' adopted readings applied. */
+/** Our text of one book: the verse table and the provenance rows, with the units' adopted readings applied, and the ASTERISKED words that still stand after them left out. */
 export function applyUnits(
   book: string,
   words: readonly GreekWord[],
   units: readonly Unit[],
-  dict: Dictionary
+  dict: Dictionary,
+  asterisked: Asterisked = new Map()
 ): { verses: string; provenance: string } {
   const byVerse = new Map<string, GreekWord[]>();
   for (const w of words) byVerse.set(w.ref, [...(byVerse.get(w.ref) ?? []), w]);
@@ -861,7 +869,9 @@ export function applyUnits(
         continue;
       }
       const w = ws[(k + 1) / 2 - 1];
-      if (u?.adopted?.get(k) === "-") {
+      const changed = u?.adopted?.get(k) === "-";
+      const marked = asterisked.get(`${ref}#${w.n}`);
+      if (changed || marked) {
         // its punctuation passes to the word before (closing) or after (opening)
         const prev = out.at(-1);
         if (w.post && prev && !prev.post) {
@@ -869,7 +879,9 @@ export function applyUnits(
           prev.passed = true;
         }
         pendingPre += w.pre;
-        plines.push([ref, w.n, w.word, "omitted", "swete", ...prov(u), ""].join("\t"));
+        const why =
+          changed || !marked ? prov(u) : [RULE_ASTERISK, marked.witness, marked.apparatus];
+        plines.push([ref, w.n, w.word, "omitted", "swete", ...why, ""].join("\t"));
         continue;
       }
       out.push({ pre: pendingPre + w.pre, word: w.word, post: w.post });
@@ -909,7 +921,8 @@ export function lucianicOutputs(
     hp: (stem: string) => readonly ApparatusRow[];
     leaves: (book: string) => ReadonlyMap<number, BmLeafFacts>;
   },
-  reportPath: string = LUCIANIC_REPORT
+  reportPath: string = LUCIANIC_REPORT,
+  asterisked: Asterisked = new Map()
 ): [string, string][] {
   const report: string[] = [REPORT_HEADER.join("\t")];
   const files: [string, string][] = [];
@@ -952,7 +965,7 @@ export function lucianicOutputs(
       units.push(...decide(id, cv, ws, here, extant));
     }
     files.push(
-      ...Object.entries(applyUnits(id, words, units, dict)).map(
+      ...Object.entries(applyUnits(id, words, units, dict, asterisked)).map(
         ([k, text]) =>
           [`data/text/${stem}${k === "verses" ? "" : ".words"}.tsv`, text] as [string, string]
       )
@@ -1023,8 +1036,11 @@ const RULE_4_BOOKS: readonly {
   },
 ];
 
-/** Every [path, text] of rule 4, for ./build.ts, from GREEK: a data/greek table's text by its path. */
-export function lucianicBuildOutputs(greek: (path: string) => string): [string, string][] {
+/** Every [path, text] of rule 4, from GREEK: a data/greek table's text by its path; ASTERISKED: the words rule 2 leaves out. */
+export function lucianicBuildOutputs(
+  greek: (path: string) => string,
+  asterisked: Asterisked = new Map()
+): [string, string][] {
   const stretches = readRevised();
   const all = readBooks().map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }));
   return RULE_4_BOOKS.flatMap(({ books, dict, report }) =>
@@ -1048,7 +1064,8 @@ export function lucianicBuildOutputs(greek: (path: string) => string): [string, 
         hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
         leaves: (book) => bmLeafFacts(book),
       },
-      report
+      report,
+      asterisked
     )
   );
 }

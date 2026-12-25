@@ -337,6 +337,45 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   `reports/b-alone-review-counts.tsv` gives the rows of each class by book
   (`book, slip, distinctive, undecidable, total`, then `TOTAL`). Evidence
   only: the text we print does not change.
+- `reports/asterisked.tsv` (#222 rule 2) — every span of our words that a
+  Greek manuscript has under Origen's asterisk, from Swete's apparatus and
+  Holmes–Parsons' notes, and what rule 2 did with it (written by
+  `make gsb`; `src/gsb/asterisked.ts`, `src/gsb/our-text.ts`): `book, ref,
+  words, text, witnesses, source, obelus, sign, exact, class, outcome,
+  reason, places`.
+  - A row's `kind` is not trusted: the words the print puts under the sign
+    are lined up with ours. So a `substitution` that repeats our words is
+    here, and so is an `addition` to the Sixtine that our text has at that
+    place; an addition we lack is not.
+  - `words` are our word numbers in `ref` (`3-5`; `16-10:16#3` runs into
+    another verse). Spans of different extent are separate rows and may
+    overlap.
+  - `witnesses` have the asterisk; `obelus` are those that mark any of the
+    same words with an obelus. Holmes–Parsons' XII is Swete's Q (`Qᵐᵍ` in the
+    margin): one manuscript, not two.
+  - `sign` is what the print says (the rows' `marks`), and `places` the
+    notes, `<source>:<leaf>:<line>:<note>`.
+  - `exact` is `yes` where the print says which words the sign covers.
+  - `class` is `clear` where they are our words and `exact`. Otherwise it is
+    `unclear`, with the `reason`: the print shows only where the sign begins;
+    the words under it are ours only in part; the words stand twice in the
+    verse; or the sign is a later hand's in ℵ, A or B, which are not
+    Hexaplaric.
+  - `outcome` is what became of the words ("Our text", rule 2, below):
+    `applied` (left out), `excluded` (only the manuscripts that do not count
+    alone have the sign), `kept` (another manuscript has an obelus on them,
+    or the owner ruled so), `held` (left in, because the sentence would
+    break), `rule 4` (rule 4 had already left them out) or `unclear`. Where
+    a span's words differ it gives each, in their order (`held, rule 4`).
+  - Left out: signs on a reading credited to the Three (rule 21).
+
+  Both editions report signs only where they chose to, so a word that is not
+  here is not shown to be free of one.
+  One verse is placed by hand, 1 Esdras 8:40 of the Sixtine, our 8:42.
+  `reports/asterisked-counts.tsv` gives, by book, the spans of each class and
+  outcome (a span with two outcomes counts under both), and the words and
+  whole verses rule 2 leaves out: `book, clear, unclear, applied, excluded,
+  kept, held, rule 4, words, verses`, then `TOTAL`.
 - `reports/swete-unresolved.tsv` (#272) — every reading Swete abbreviates
   (a word cut off, `γηρ.`; an ending, `-μενη`; an ellipsis, `...`) that our
   words at the lemma do not complete unambiguously, for review (written by
@@ -355,30 +394,56 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
 ## Our text (#222)
 
 Our Greek text: Swete's, departing from it only by the rules of #222, from
-Greek evidence alone. Written by `make gsb` for the books it covers so far:
-Daniel (rule 2, `src/gsb/our-text.ts`), Judges and 2-4 Kingdoms (rule 4,
-`src/gsb/lucianic.ts`). Evidence only for now: the literal layer and the
-site still read Swete's text.
+Greek evidence alone. Written by `make gsb` (`src/gsb/our-text.ts`) for the
+books that depart from Swete: by rule 2 every book with an `applied` span in
+`reports/asterisked.tsv`, and by rule 4 Judges and 2-4 Kingdoms
+(`src/gsb/lucianic.ts`), where rule 2 applies too. A book with no file is
+Swete's throughout. Evidence only for now: the literal layer and the site
+still read Swete's text.
 
-- `text/decisions.tsv` (by hand) — `book, leaf, line, note` (an apparatus
-  entry, as in `sources/swete/apparatus/NN-<id>.tsv`), `decision` (`hold`:
-  the rule is not applied there, pending the owner) and `why`. A decision
-  that names no entry the rule reads fails the build.
+- `text/decisions.tsv` (by hand) — words rule 2 would leave out and the text
+  keeps: `book, ref, words` (`3` or `3-5`, numbered as in `greek/`),
+  `decision` (`hold`: the omission would break the sentence, so the owner is
+  to rule; `keep`: the owner has ruled that they stay) and `why`. A decision
+  may cover part of a span. One that names a word the rule would not leave
+  out fails the build. `#` begins a comment.
 - `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
   (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
   whose every word is left out stays, empty. Where a left-out span ends a
-  sentence, its point passes to the word before it (`Σεναὰρ·`, Dan 1:2).
+  sentence, its point passes to the word before it (`Σεναὰρ·`, Dan 1:2),
+  across verses too. A point the print already has there stays, except that
+  a question whose end is left out keeps its mark (Job 19:23). Accents are
+  not changed (`καθεύδοντός`, Deut 11:19, where the enclitic is gone).
 - `text/NN-<id>.words.tsv` — every word of Swete's text, numbered as in
   `greek/`: `ref, n, word, status` (`kept`, `omitted`), `source` (`swete`:
   the manuscript Swete prints; in Daniel 87), and where it departs from
-  Swete, `rule` (`#222 rule 2`), `witness` (as printed: `87`, `87ᵛⁱᵈ`) and
-  `apparatus` (`leaf:line:note`).
+  Swete, `rule` (`#222 rule 2`), `witness` (as printed: `87`, `XII, 88`) and
+  `apparatus` (each note, `<source>:<leaf>:<line>:<note>`, as `places` in
+  `reports/asterisked.tsv`).
 
-Rule 2 (Origen's signs): where 87 marks words with an asterisk (`※` first
-in the entry's `marks`; not `(om ※)`, 87 lacking the sign), the words of
-Swete's lemma are left out. Obelized words (`÷`, and the dotted forms: see
-`sources/swete/README.md`) are kept. Signs only the Syro-Hexapla gives are
-out under rule 21 and are not in the apparatus rows.
+### Rule 2: Origen's signs
+
+Words a Greek manuscript has under the asterisk (※) are left out; words
+under the obelus (÷, and the dotted forms: see `sources/swete/README.md`)
+stay. The evidence is `reports/asterisked.tsv`, and by the owner's rulings
+of 2026-12-25:
+
+- Only `clear` spans are applied. Words only a manuscript's margin has under
+  the sign count: the manuscript's own text lacks them.
+- Holmes–Parsons' 22, 23, 36, 48, 96, 231 and 238 do not count alone. Most
+  of what they mark by themselves is long passages and whole verses (Jer
+  20:7, 21:8, 39:1-2) that neither edition reports under the sign in Q, 86
+  or 88. The list is `NOT_ALONE` in `src/gsb/our-text.ts`.
+- Where another manuscript has an obelus on the same words, they stay (Jer
+  4:26).
+- An omission that would leave a broken sentence is held, judged from the
+  Greek alone after all the omissions around it, and recorded in
+  `text/decisions.tsv`.
+- In Judges and 2-4 Kingdoms rule 4 goes first, and rule 2 leaves out only
+  words that still stand after it.
+
+Signs only the Syro-Hexapla gives are out under rule 21 and are not in the
+apparatus rows.
 
 ### Rule 4: the Lucianic reading in the revised stretches of Kingdoms and Judges
 
@@ -386,8 +451,8 @@ Inside the stretches the owner ruled revised (`reports/kaige/revised.tsv`:
 2 Kgdms 10:1 to 3 Kgdms 2:11, 3 Kgdms 22:1 to the end of 4 Kgdms, and the
 whole of Judges), our text
 takes the reading of the unrevised Lucianic group where it differs from B
-and at least two of its manuscripts agree. Outside them B stands, and 1
-Kingdoms is Swete's throughout (no `text/` file).
+and at least two of its manuscripts agree. Outside them B stands: 1 Kingdoms
+departs from Swete only by rule 2.
 
 - **The group** is five manuscripts, by their Holmes–Parsons numbers: 19,
   108, 82, 93 and 127. Brooke–McLean cites them as b′ (19), 𝑏 (108), o (82),
@@ -448,10 +513,11 @@ Kingdoms is Swete's throughout (no `text/` file).
   take it, but a single word put in ahead of the next (`pr και`) leaves it
   before itself (4 Kgdms 4:3 `κενά· καὶ μὴ`).
 
-Files: `text/NN-<id>.tsv` as for Daniel; `text/NN-<id>.words.tsv` with a
+Files: `text/NN-<id>.tsv` as above; `text/NN-<id>.words.tsv` with a
 `form` column: every word of Swete's (`kept`, `omitted`) and every word put
 in (`added`, numbered `n.k`, the k-th after our word n, source `lucianic`),
-with `rule` (`#222 rule 4`), `witness` (the manuscripts that read it),
+with `rule` (`#222 rule 4`, or `#222 rule 2` with that rule's `witness` and
+`apparatus`), `witness` (the manuscripts that read it),
 `apparatus` (each edition's `leaf:line:note` and siglum) and `form`
 (`ours`, `corpus`: our accented spelling, `printed`). And
 `reports/lucianic-kingdoms.tsv` (Judges: `reports/lucianic-judges.tsv`): every variant unit in the revised
