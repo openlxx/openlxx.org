@@ -96,12 +96,12 @@ deut	1:3	677	3	5	πάντας	1:3	17	πάντας	44	omission	om	παντας		o
 deut	1:3	677	3	5	πάντας	1:3	17	πάντας	74	omission	om	παντας		ok
 deut	1:3	677	3	5	πάντας	1:3	17	πάντας	76	omission	om	παντας		ok
 deut	1:3	677	3	5	πάντας	1:3	17	πάντας	134	omission	om	παντας		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	VII	substitution		τους υιους		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	32	substitution		τους υιους		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	44	substitution		τους υιους		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	74	substitution		τους υιους		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	76	substitution		τους υιους		ok
-deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	134	substitution		τους υιους		ok
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	VII	substitution		τους υιους		interpreter
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	32	substitution		τους υιους		interpreter
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	44	substitution		τους υιους		interpreter
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	74	substitution		τους υιους		interpreter
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	76	substitution		τους υιους		interpreter
+deut	1:3	677	3	6	υἱοὺς	1:3	18	υἱοὺς	134	substitution		τους υιους		interpreter
 deut	1:3	677	3	7	ἐνετείλ.	1:3	23	ἐνετείλατο	30	substitution		ελαλησεν		ok
 deut	1:3	677	3	8	Κύρ. αὐτ.	1:3	24-25	Κύριος αὐτῷ	X	substitution		αυτω Κυρ.	tr.	ok
 deut	1:3	677	3	8	Κύρ. αὐτ.	1:3	24-25	Κύριος αὐτῷ	15	substitution		αυτω Κυρ.	tr.	ok
@@ -719,7 +719,7 @@ deut	1:17	679	2	12	σκληρ. ᾖ	1:17	30-31	σκληρὸν ᾖ	118	substituti
 deut	1:17	679	2	12	σκληρ. ᾖ	1:17	30-31	σκληρὸν ᾖ	129	substitution		η σκλ.	tr.	ok
 deut	1:17	679	2	13	σκληρ. ᾖ	1:17	31	ᾖ	29	omission	om	ῃ		ok
 deut	1:17	679	2	13	σκληρ. ᾖ	1:17	31	ᾖ	55	omission	om	ῃ		ok
-deut	1:17	679	2	14	σκληρ. ᾖ	1:17	30-31	σκληρὸν ᾖ	85	substitution		υπερ υμας σκληρ. η	marg.; printed υπερ υμας σκληρ. η margo 85. Refer υπερ υμας ad ἀφ’ ὑμῶν.; ambiguous: written in the margin, the print not saying whether it replaces or adds; the editor refers υπερ υμας to ἀφ’ ὑμῶν	ok
+deut	1:17	679	2	14	σκληρ. ᾖ	1:17	30-31	σκληρὸν ᾖ	85	substitution		υπερ υμας σκληρ. η	marg.; printed υπερ υμας σκληρ. η margo 85. Refer υπερ υμας ad ἀφ’ ὑμῶν.; ambiguous: written in the margin, the print not saying whether it replaces or adds; the editor refers υπερ υμας to ἀφ’ ὑμῶν	interpreter
 deut	1:17	679	2	15	ἀφ᾽ ὑμῶν	1:17	32-33	ἀφ’ ὑμῶν	19	substitution		εφ᾽ υμων		ok
 deut	1:17	679	2	15	ἀφ᾽ ὑμῶν	1:17	32-33	ἀφ’ ὑμῶν	108	substitution		εφ᾽ υμων		ok
 deut	1:17	679	2	15	ἀφ᾽ ὑμῶν	1:17	32-33	ἀφ’ ὑμῶν	118	substitution		εφ᾽ υμων		ok
@@ -1176,7 +1176,7 @@ deut	1:25	680	4	9	ἡμῖν	1:25	27	ἡμῖν	82	substitution		υμιν		ok
 deut	1:25	680	4	9	ἡμῖν	1:25	27	ἡμῖν	106	substitution		υμιν		ok
 deut	1:25	680	4	9	ἡμῖν	1:25	27	ἡμῖν	VII	substitution		υμων	prima manu; printed υμων, sed super ω est ι suprascript. VII	ok
 deut	1:25	680	4	9	ἡμῖν	1:25	27	ἡμῖν	VII	substitution		υμιν	ex corr.; printed υμων, sed super ω est ι suprascript. VII	ok
-deut	1:26	680	5	1	ἀλλ᾽				131	substitution		αλλ᾽ η	marg.; printed αλλ’ η margo secunda manu 131; ambiguous: written in the margin, the print not saying whether it replaces or adds	unmatched
+deut	1:26	680	5	1	ἀλλ᾽				131	substitution		αλλ᾽ η	marg.; printed αλλ’ η margo secunda manu 131; ambiguous: written in the margin, the print not saying whether it replaces or adds	interpreter
 deut	1:26	680	5	1	ἀλλ᾽				II	substitution		και		unmatched
 deut	1:26	680	5	1	ἀλλ᾽				XI	substitution		και		unmatched
 deut	1:26	680	5	1	ἀλλ᾽				16	substitution		και		unmatched
@@ -1945,8 +1945,8 @@ deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	16	substi
 deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	16	agrees		ανεβαινετε	ex corr.; printed sic primo, sed ανεβαινετε ex. corr. 16: it agrees with the lemma	ok
 deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	82	substitution		αναβητε		ok
 deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	75	substitution		ανεβηται		ok
-deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	54	substitution		ανεβητε	ambiguous: the word is credited to Theodotion in the margins; for the owner	ok
-deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	55	substitution		ανεβητε	ambiguous: the word is credited to Theodotion in the margins; for the owner	ok
+deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	54	substitution		ανεβητε	ambiguous: the word is credited to Theodotion in the margins; for the owner	interpreter
+deut	1:41	682	1	13	ἀνεβαίνετε	1:41	34	ἀνεβαίνετε	55	substitution		ανεβητε	ambiguous: the word is credited to Theodotion in the margins; for the owner	interpreter
 deut	1:41	682	1	14	τὸ ὄρος	1:41	36	τὸ	16	omission	om	το	prima manu; printed ∧ τὸ primo, sed adscripsit recens manus, 16	ok
 deut	1:42	682	2	1	Κύριος	1:42	3	Κύριος	44	addition	+	ο Θεος		ok
 deut	1:42	682	2	2	εἶπον	1:42	6	Εἰπὸν	19	substitution		ειπε		ok
@@ -4454,8 +4454,8 @@ deut	3:5	688	6	3	ὀχυραὶ	3:5	3	ὀχυραί	108	substitution		ισχυρ
 deut	3:5	688	6	3	ὀχυραὶ	3:5	3	ὀχυραί	118	substitution		ισχυραι		ok
 deut	3:5	688	6	4	πλὴν	3:5	9	πλὴν	71	omission	om	πλην		ok
 deut	3:5	688	6	5	τῶν πολ.				71	substitution		πασων των πολ.		ambiguous
-deut	3:5	688	6	5	τῶν πολ.				54	addition	+	των ατειχιστων		ambiguous
-deut	3:5	688	6	5	τῶν πολ.				75	addition	+	των ατειχιστων		ambiguous
+deut	3:5	688	6	5	τῶν πολ.				54	addition	+	των ατειχιστων		interpreter
+deut	3:5	688	6	5	τῶν πολ.				75	addition	+	των ατειχιστων		interpreter
 deut	3:6	688	7	1	Ἐξωλ. 1°	3:6	1	ἐξωλεθρεύσαμεν	131	substitution		και εξωλ.		ok
 deut	3:6	688	7	1	Ἐξωλ. 1°	3:6	1	ἐξωλεθρεύσαμεν	VII	addition	+	αυτους		ok
 deut	3:6	688	7	1	Ἐξωλ. 1°	3:6	1	ἐξωλεθρεύσαμεν	X	addition	+	αυτους		ok
@@ -5870,24 +5870,24 @@ deut	3:27	691	8	5	σου 1°	3:27	21	σου	III	omission	om	σου		ok
 deut	3:27	691	8	5	σου 1°	3:27	21	σου	75	omission	om	σου		ok
 deut	3:27	691	8	5	σου 1°	3:27	21	σου	82	omission	om	σου		ok
 deut	3:27	691	8	5	σου 1°	3:27	21	σου	129	omission	om	σου		ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	VII	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	16	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	28	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	29	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	30	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	32	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	52	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	57	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	59	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	71	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	77	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	82	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	85	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	129	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	131	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	Cat. Nic.	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	X	substitution		Νοτον	printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: their text; ambiguous: the word is said to be the other interpreters’; for the owner	ok
-deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	130	substitution		Νοτον	printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: their text; ambiguous: the word is said to be the other interpreters’; for the owner	ok
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	VII	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	16	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	28	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	29	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	30	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	32	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	52	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	57	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	59	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	71	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	77	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	82	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	85	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	129	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	131	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	Cat. Nic.	substitution		Νοτον	printed Reliquorum esse dicitur; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	X	substitution		Νοτον	printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: their text; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
+deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	130	substitution		Νοτον	printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: their text; ambiguous: the word is said to be the other interpreters’; for the owner	interpreter
 deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	X	agrees		Λιβα	marg.; printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: the margin agrees with the lemma	ok
 deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	85	agrees		Λιβα	marg.; printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: the margin agrees with the lemma	ok
 deut	3:27	691	8	6	Λίβα	3:27	14	λίβα	130	agrees		Λιβα	marg.; printed sic in textu, sed Λιβα margo X, 85, et prima manu 130: the margin agrees with the lemma	ok
@@ -6161,7 +6161,7 @@ deut	4:3	692	6	5	ἡμῶν				15	substitution		υμων		ambiguous
 deut	4:3	692	6	5	ἡμῶν				59	substitution		υμων		ambiguous
 deut	4:3	692	6	5	ἡμῶν				106	substitution		υμων		ambiguous
 deut	4:3	692	6	5	ἡμῶν				85	substitution		σου		ambiguous
-deut	4:3	692	6	6	τῷ Β.	4:3	12-13	τῷ Βεελφεγώρ	85	substitution		επι του Β.	marg.; printed επι του Β. margo 85; ambiguous: written in the margin, the print not saying whether it replaces or adds	ok
+deut	4:3	692	6	6	τῷ Β.	4:3	12-13	τῷ Βεελφεγώρ	85	substitution		επι του Β.	marg.; printed επι του Β. margo 85; ambiguous: written in the margin, the print not saying whether it replaces or adds	interpreter
 deut	4:3	692	6	6	τῷ Β.	4:3	12-13	τῷ Βεελφεγώρ	X	substitution		επι τω Β.	marg.; printed οἱ ό, επι τω Β. margo X; ambiguous: a reading credited to the Seventy (οἱ ό) in the margin; for the owner	ok
 deut	4:3	692	6	7	Βεελφεγὼρ 1°	4:3	13	Βεελφεγώρ	118	substitution		Φεελφεγωρ		ok
 deut	4:3	692	6	8	ὅστις	4:3	17	ὅστις	54	substitution		ος		ok
@@ -6651,7 +6651,7 @@ deut	4:12	694	1	5	ἠκούσατε	4:12	14	ἠκούσατε	75	substitution		�
 deut	4:12	694	1	5	ἠκούσατε	4:12	14	ἠκούσατε	108	substitution		ηκουετε		ok
 deut	4:12	694	1	5	ἠκούσατε	4:12	14	ἠκούσατε	118	substitution		ηκουετε		ok
 deut	4:12	694	1	5	ἠκούσατε	4:12	14	ἠκούσατε	Cat. Nic.	substitution		ηκουετε	Clem. Al. in Cat. Nic.; printed Clem. Al. in Cat. Nic. ad l.	ok
-deut	4:12	694	1	6	ὁμοίωμα	4:12	16	ὁμοίωμα	75	substitution		μορφην	printed μορφην 75. sic margo X, 58, et prima manu 130. Symmacho tribuitur; ambiguous: the word is credited to Symmachus in the margins; for the owner	ok
+deut	4:12	694	1	6	ὁμοίωμα	4:12	16	ὁμοίωμα	75	substitution		μορφην	printed μορφην 75. sic margo X, 58, et prima manu 130. Symmacho tribuitur; ambiguous: the word is credited to Symmachus in the margins; for the owner	interpreter
 deut	4:12	694	1	7	εἴδετε	4:12	18	εἴδετε	44	substitution		ιδετε		ok
 deut	4:12	694	1	7	εἴδετε	4:12	18	εἴδετε	75	substitution		οιδετε		ok
 deut	4:13	694	2	1	ποιεῖν	4:13	10	ποιεῖν	54	omission	om	ποιειν		ok
@@ -24599,7 +24599,7 @@ deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θε�
 deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θεοῦ ὑμῶν	29	addition	+	ου φοιβησεται		ok
 deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θεοῦ ὑμῶν	15	addition	+	ου φοιβησητε		ok
 deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θεοῦ ὑμῶν	52	addition	+	ου φοιβησητε		ok
-deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θεοῦ ὑμῶν	71	addition	+	και κατατεμεισθε	printed + και κατατεμεισθε (sic) 71	ok
+deut	14:1	736	5	5	Κυρ. τοῦ Θ. ὑμ.	14:1	3-6	Κυρίου τοῦ θεοῦ ὑμῶν	71	addition	+	και κατατεμεισθε	printed + και κατατεμεισθε (sic) 71	interpreter
 deut	14:1	737	1	1	ὑμῶν 1° — Θεῷ σου in com. 2				58	omission	om	υμων 1° — Θεῳ σου in com. 2	printed ∧ postrem. et quæ his interjacent (habuit forte σου in utroque loco) 58; the span runs on into 14:2	unmatched
 deut	14:1	737	1	2	οὐκ ἐπιθ.	14:1	7-8	οὐκ ἐπιθήσετε	15	omission	om	ουκ επιθ.		ok
 deut	14:1	737	1	2	οὐκ ἐπιθ.	14:1	7-8	οὐκ ἐπιθήσετε	64	omission	om	ουκ επιθ.		ok
@@ -43835,10 +43835,10 @@ deut	27:2	782	5	3	ὁ Θεός σου	27:2	16	σου	134	omission	om	σου		ok
 deut	27:2	782	5	3	ὁ Θεός σου	27:2	16	σου	Cat. Nic.	omission	om	σου		ok
 deut	27:2	782	5	3	ὁ Θεός σου	27:2	16	σου	Orig.	omission	om	σου	printed Orig. l. c.; ambiguous: a Father cited only for leaving words out	ok
 deut	27:2	782	5	4	σοι	27:2	18	σοι	Orig.	substitution		ὑμῖν	printed Orig. l. c.; printed with accents	ok
-deut	27:2	782	5	4	σοι	27:2	18	σοι	15	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	ok
-deut	27:2	782	5	4	σοι	27:2	18	σοι	19	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	ok
-deut	27:2	782	5	4	σοι	27:2	18	σοι	83	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	ok
-deut	27:2	782	5	4	σοι	27:2	18	σοι	108	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	ok
+deut	27:2	782	5	4	σοι	27:2	18	σοι	15	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	interpreter
+deut	27:2	782	5	4	σοι	27:2	18	σοι	19	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	interpreter
+deut	27:2	782	5	4	σοι	27:2	18	σοι	83	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	interpreter
+deut	27:2	782	5	4	σοι	27:2	18	σοι	108	addition	+	εν κληρω	printed Aquilæ hæc tribuuntur; ambiguous: the words are credited to Aquila, but printed as the manuscripts' own text; for the owner	interpreter
 deut	27:2	782	5	5	στήσεις σεαυτῷ	27:2	20-21	στήσεις σεαυτῷ	19	substitution		στησης σεαυτω		ok
 deut	27:2	782	5	5	στήσεις σεαυτῷ	27:2	20-21	στήσεις σεαυτῷ	16	substitution		στησησεαυτω	printed στησησεαυτω (sic) 16, 131	ok
 deut	27:2	782	5	5	στήσεις σεαυτῷ	27:2	20-21	στήσεις σεαυτῷ	131	substitution		στησησεαυτω	printed στησησεαυτω (sic) 16, 131	ok
@@ -46845,7 +46845,7 @@ deut	28:25	789	4	3	ἐπὶ κοπὴν				106	substitution		επικοπην		u
 deut	28:25	789	4	3	ἐπὶ κοπὴν				130	substitution		επικοπην		unmatched
 deut	28:25	789	4	3	ἐπὶ κοπὴν				134	substitution		επικοπην		unmatched
 deut	28:25	789	4	3	ἐπὶ κοπὴν				Cat. Nic.	substitution		επικοπην		unmatched
-deut	28:25	789	4	3	ἐπὶ κοπὴν				58	substitution		θραυομενον	printed θραυομενον (quod Aquilæ tribuitur in Hexaplis) 58; ambiguous: the word is credited to Aquila in the Hexapla; for the owner	unmatched
+deut	28:25	789	4	3	ἐπὶ κοπὴν				58	substitution		θραυομενον	printed θραυομενον (quod Aquilæ tribuitur in Hexaplis) 58; ambiguous: the word is credited to Aquila in the Hexapla; for the owner	interpreter
 deut	28:25	789	4	3	ἐπὶ κοπὴν				75	substitution		θραυμενον	printed θραυμενον (sic) 75; ambiguous: the word (θραυομενον, 58) is credited to Aquila in the Hexapla; for the owner	unmatched
 deut	28:25	789	4	4	ἐναντίον	28:25	5	ἐναντίον	19	substitution		ενωπιον		ok
 deut	28:25	789	4	4	ἐναντίον	28:25	5	ἐναντίον	108	substitution		ενωπιον		ok
@@ -60252,8 +60252,8 @@ deut	33:10	820	2	6	σου ult.				75	omission	om	σου		ambiguous
 deut	33:11	820	3	1	κάταξον	33:11	13	κάταξον	83	substitution		παταξον		ok
 deut	33:11	820	3	1	κάταξον	33:11	13	κάταξον	108	substitution		παταξον	marg.; printed sic margo 108	ok
 deut	33:11	820	3	1	κάταξον	33:11	13	κάταξον	53	substitution		και ταξον		ok
-deut	33:11	820	3	2	ὀσφῦν	33:11	14	ὀσφὺν	58	substitution		ισχυν		ok
-deut	33:11	820	3	2	ὀσφῦν	33:11	14	ὀσφὺν	85	substitution		ισχυν		ok
+deut	33:11	820	3	2	ὀσφῦν	33:11	14	ὀσφὺν	58	substitution		ισχυν		interpreter
+deut	33:11	820	3	2	ὀσφῦν	33:11	14	ὀσφὺν	85	substitution		ισχυν		interpreter
 deut	33:11	820	3	2	ὀσφῦν	33:11	14	ὀσφὺν	Basil.	substitution		ὀφρῦν	printed ὀφρῦν in allus. Basil. ii, 202; printed with accents; ambiguous: an allusion, not a quotation	ok
 deut	33:11	820	3	3	ἐχθρ.	33:11	15	ἐχθρῶν	58	omission	om	εχθρ.		ok
 deut	33:11	820	3	3	ἐχθρ.	33:11	15	ἐχθρῶν	Basil.	omission	om	εχθρ.	printed ∧ … Basil. l. c.; ambiguous: a Father cited only for leaving words out	ok
@@ -60469,9 +60469,9 @@ deut	33:16	820	8	3	γῆς πληρωσ.	33:16	4-5	γῆς πληρώσεως	76
 deut	33:16	820	8	3	γῆς πληρωσ.	33:16	4-5	γῆς πληρώσεως	106	addition	+	αυτης		ok
 deut	33:16	820	8	3	γῆς πληρωσ.	33:16	4-5	γῆς πληρώσεως	134	addition	+	αυτης		ok
 deut	33:16	820	8	3	γῆς πληρωσ.	33:16	4-5	γῆς πληρώσεως	75	addition	+	αυτου		ok
-deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	54	substitution		τα δεκατα		ok
-deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	59	substitution		τα δεκατα		ok
-deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	75	substitution		τα δεκατα		ok
+deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	54	substitution		τα δεκατα		interpreter
+deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	59	substitution		τα δεκατα		interpreter
+deut	33:16	820	8	4	τὰ δεκτὰ	33:16	7-8	τὰ δεκτὰ	75	substitution		τα δεκατα		interpreter
 deut	33:16	820	8	5	τῷ ὀφθ.	33:16	9-10	τῷ ὀφθέντι	15	substitution		εν τω οφθ.		ok
 deut	33:16	820	8	5	τῷ ὀφθ.	33:16	9-10	τῷ ὀφθέντι	18	substitution		εν τω οφθ.		ok
 deut	33:16	820	8	5	τῷ ὀφθ.	33:16	9-10	τῷ ὀφθέντι	64	substitution		εν τω οφθ.		ok
@@ -61745,7 +61745,7 @@ deut	1:41	836	37	6	τὰ σκεύη	1:41	27-28	τὰ σκεύη	126	substitution
 deut	1:41	836	37	6	τὰ σκεύη	1:41	27-28	τὰ σκεύη	127	addition	+	αυτου	Addenda	ok
 deut	1:41	836	37	7	τὰ πολεμ.	1:41	29-30	τὰ πολεμικὰ	126	omission	om	τα πολεμ.	Addenda	ok
 deut	1:41	836	37	8	καὶ ult.				125	omission	om	και	Addenda	ambiguous
-deut	1:41	836	37	9	ἀνεβαίνετε εἰς	1:41	34-35	ἀνεβαίνετε εἰς	127	substitution		ανεβητε εις	Addenda; lemma not printed	ok
+deut	1:41	836	37	9	ἀνεβαίνετε εἰς	1:41	34-35	ἀνεβαίνετε εἰς	127	substitution		ανεβητε εις	Addenda; lemma not printed	interpreter
 deut	1:42	836	38	1	εἶπον αὐτοῖς	1:42	6-7	Εἰπὸν αὐτοῖς	127	substitution		ειπε αυτοις	Addenda; lemma not printed	ok
 deut	1:42	836	38	2	μὴ				126	omission	om	μη	Addenda	ambiguous
 deut	1:42	836	38	3	πολεμήσετε	1:42	12	πολεμήσετε	125	substitution		πολεμησητε	Addenda; lemma not printed	ok

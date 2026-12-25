@@ -1,7 +1,9 @@
 // Witness readings (#217): the rows loaded into gsb.sqlite and the report of
 // where B stands alone.
 
-import { readFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import {
@@ -12,6 +14,7 @@ import {
   runningTexts,
   firstHand,
   inScope,
+  readApparatusRows,
   resolveReading,
   spellingKey,
   UNRESOLVED,
@@ -37,6 +40,27 @@ describe("wordSpan", () => {
     expect(wordSpan("16-1:7#2")).toEqual([16, "1:7", 2]);
     expect(wordSpan("1-4:17aa#7")).toEqual([1, "4:17aa", 7]);
     expect(wordSpan("")).toBeNull();
+  });
+});
+
+describe("readApparatusRows", () => {
+  it("leaves out the readings flagged as an interpreter's unless asked for them (#220)", () => {
+    const dir = mkdtempSync(join(tmpdir(), "gsb-rows-"));
+    try {
+      const path = join(dir, "rows.tsv");
+      const line = (witness: string, status: string) =>
+        ["gen", "8:11", "82", "1", "1", "λ", "8:11", "3", "λ", witness, "addition", "pr", "x", ""]
+          .concat(status)
+          .join("\t");
+      writeFileSync(
+        path,
+        [ROWS_HEADER, line("83", "interpreter"), line("15", "ok"), ""].join("\n")
+      );
+      expect(readApparatusRows(path).map((r) => r.witness)).toEqual(["15"]);
+      expect(readApparatusRows(path, true).map((r) => r.witness)).toEqual(["83", "15"]);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });
 

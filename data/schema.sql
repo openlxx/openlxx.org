@@ -452,7 +452,11 @@ CREATE TABLE witness_readings (
   marks      TEXT,              -- the source's remarks on it: 'sup ras', '(item 2)', '※'
   status     TEXT NOT NULL      -- 'ok' (lemma matched), or why not: 'unmatched', 'ambiguous',
                                 -- 'no-lemma', 'title', 'verse', 'no-verse', 'unattributed', or 'misprint'
-                                -- (a siglum the source misprinted: no manuscript's reading, manuscript NULL)
+                                -- (a siglum the source misprinted: no manuscript's reading, manuscript NULL),
+                                -- or 'interpreter' (Holmes-Parsons: a manuscript's or Father's reading
+                                -- that the edition's own appendix credits to an ancient interpreter,
+                                -- data/sources/holmes-parsons/interpreters.tsv: kept here, not shown on
+                                -- the site and no evidence for our text; ref is NULL where unmatched)
 );
 CREATE INDEX witness_readings_ref ON witness_readings(ref);
 -- Swete's notes by their printed verse and by the verse they run on to: the

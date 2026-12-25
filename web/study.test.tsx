@@ -292,6 +292,18 @@ describe("the study edition from the database", () => {
     expect(html).not.toContain("gathered yet");
   });
 
+  it("leaves out a reading Holmes–Parsons credit to an interpreter (#220)", async () => {
+    const { chapters } = await readReading(DB);
+    const [genesis8] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Genesis 8")
+    );
+    const verse = genesis8.items.find((i) => "anchor" in i && i.anchor === "genesis-8-11");
+    // 83's θαλλον before φύλλον, among readings that are the manuscripts' own
+    expect((verse as StudyVerse).holmesParsons?.length).toBeGreaterThan(0);
+    expect(JSON.stringify(genesis8)).not.toContain("θαλλον");
+  });
+
   it("compares Brooke–McLean's and Holmes–Parsons's manuscripts too, each kept to its edition (#217)", async () => {
     const { chapters } = await readReading(DB);
     const [ruth1] = await readStudy(

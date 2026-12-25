@@ -169,7 +169,8 @@ export async function queryStudy(
     JSON.stringify([...new Set(words.map((w) => w.lemma).filter(Boolean))])
   );
   // Swete's apparatus on these verses: its notes matched to our words, each
-  // witness that reads otherwise or our text (remarks and punctuation left out).
+  // witness that reads otherwise or our text (remarks and punctuation left out;
+  // status 'ok' also leaves out Holmes–Parsons' 'interpreter' rows, #220).
   const variants = await db.all<VariantRow[]>(
     `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading, w.resolved, w.source,
             w.source || ' ' || w.leaf || ' ' || w.line || ' ' || w.note AS note

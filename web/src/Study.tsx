@@ -601,7 +601,7 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
               notes={verse.holmesParsons}
               uncovered="Not gathered yet."
               empty="No variants recorded for this verse."
-              intro="Greek manuscripts by their Holmes–Parsons number (II is B, III is A), and Greek Fathers. Collated against the Sixtine edition rather than Swete’s text, so unlisted manuscripts follow the Sixtine."
+              intro="Greek manuscripts by their Holmes–Parsons number (II is B, III is A), and Greek Fathers. Collated against the Sixtine edition rather than Swete’s text, so an unlisted manuscript usually follows the Sixtine."
             />
           </dd>
         </div>
