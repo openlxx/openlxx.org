@@ -592,6 +592,13 @@
       gloss: ["Abira"]
       why: "Greek Ἀβιρά (Genesis 25:4), transliterated by the #182 scheme: Abira."
 
+- lemma: "Ἀβισάακ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abisaak"]
+      why: "The Lucianic manuscripts' form of the name at 3 Kingdoms 1:3 and 1:15, where Swete prints Ἀβεισά: a different form of the name, so its own lemma (#197). Greek Ἀβισάακ, transliterated by the #182 scheme: Abisaak."
+
 - lemma: "Ἀβιτώβ"
   senses:
     - sense: name
@@ -14804,6 +14811,15 @@
       gloss: ["court rule"]
       why: "(LXX, supplied.) The office of the court ruler (αὐλάρχης \"court ruler\"), charge of the palace: Benaiah ἐπὶ τῆς αὐλαρχίας (3 Kingdoms 2:46h). \"Court rule\" keeps it with αὐλάρχης."
 
+- lemma: "αὐλέω"
+  senses:
+    - sense: pipe
+      actor: person
+      intransitive: true
+      verb: ["pipe", "piped", "piped"]
+      gloss: ["pipe", "piped", "pipes", "piping"]
+      why: "To play the pipe (αὐλός \"pipe\"): ηὔλουν ἐν αὐλοῖς, the people behind Solomon (3 Kingdoms 1:40); Matthew 11:17 Ηὐλήσαμεν ὑμῖν. \"Pipe\" for the verb and the noun, as the Greek has one root."
+
 - lemma: "αὐλή"
   senses:
     - sense: court
@@ -15215,6 +15231,12 @@
     - sense: despair
       gloss: ["despair", "despaired", "despairs", "despairing"]
       why: "(LXX, supplied.) To give up hope (ἀπό + ἐλπίζω), the same compound as ἀπελπίζω with the aspirate carried over: ὁ δὲ ἀποκαλύψας μυστήρια ἀφήλπισεν (Sirach 27:21). Shares \"despair\" with ἀπελπίζω, its other spelling."
+
+- lemma: "ἀφελῶς"
+  senses:
+    - sense: artlessly
+      gloss: ["artlessly"]
+      why: "(LXX, supplied.) Plainly, simply, without design (the adverb beside ἀφελότης, Acts 2:46): ἐνέτεινεν εἷς τὸ τόξον αὐτοῦ ἀφελῶς (3 Kingdoms 22:34), one bent his bow, with no aim at the king. \"Artlessly\" because ἁπλῶς has \"simply\"."
 
 - lemma: "ἄφεμα"
   senses:
