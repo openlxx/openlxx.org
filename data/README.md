@@ -437,7 +437,9 @@ the compare view shows whole.
   sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
   units that touch the words (the verse's last word reaches those put in after it;
   `3.1` is the gap after word 3)
-  are read as that manuscript of the group has them; `read B`: they stay as B has them;
+  are read as that manuscript of the group has them, and a further row in the
+  same unit that names another manuscript sets only its own words (Judg 1:14);
+  `read B`: they stay as B has them;
   `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
   rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
   and `point none`, #448: the point after that word of the finished text)
