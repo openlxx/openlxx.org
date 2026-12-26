@@ -12,7 +12,7 @@ import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import { existingChapters, generatedChapter } from "./literal-cli.js";
 import { bookField, bookFileStem, literalChapterPath, loadLiteralEnv } from "./literal.js";
-import { greekTablePath, readGreekTable } from "./translation.js";
+import { readBookText } from "./translation.js";
 
 const only = process.env.GSB_LITERAL_BOOKS?.split(",");
 const { env, problems } = loadLiteralEnv();
@@ -30,7 +30,7 @@ describe("data/literal regenerated", () => {
   });
   for (const [book, chapters] of books) {
     it(`${bookField(book, "id")}: ${chapters.length} chapters byte for byte`, () => {
-      const verses = readGreekTable(greekTablePath(book));
+      const { verses } = readBookText(book);
       const differ: string[] = [];
       for (const c of chapters) {
         const committed = literalChapterPath(book, c);

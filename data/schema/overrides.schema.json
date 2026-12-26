@@ -9,9 +9,9 @@
       "type": "object",
       "properties": {
         "word": {
-          "description": "book.chapter.verse#word",
+          "description": "book.chapter.verse#word (#3; #3.001 for the first word our text puts in after word 3)",
           "type": "string",
-          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.[1-9][0-9]*\\.[0-9]+[a-z]{0,2}([-,][0-9]+[a-z]?)?#[1-9][0-9]*$"
+          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.[1-9][0-9]*\\.[0-9]+[a-z]{0,2}([-,][0-9]+[a-z]?)?#([1-9][0-9]*|[0-9]+\\.[0-9]*[1-9])$"
         },
         "lemma": { "type": "string", "minLength": 1 },
         "tag": { "description": "A Robinson tag, as in the NT tables", "type": "string", "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$" },

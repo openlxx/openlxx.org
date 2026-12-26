@@ -164,6 +164,114 @@ export function readGreekTable(path: string): TableVerse[] {
   return out;
 }
 
+// ---- Our own text (#222, #452): Swete's words but for those data/text/ changes
+
+/**
+ * The books that still read Swete's text: rule 4 puts words into them that
+ * have no lemma, tag or gloss yet. Take a book off to move its literal layer,
+ * database and pages to our text (#452, phase 2).
+ */
+export const STILL_SWETE: ReadonlySet<string> = new Set(["judg", "2kgdms", "3kgdms", "4kgdms"]);
+
+/** A word where our text is not Swete's: one it leaves out, one put in, or one of his it corrects. */
+export interface Departure {
+  readonly ref: string;
+  readonly n: number;
+  readonly status: "omitted" | "added" | "corrected";
+  /** Swete's word there; null for a word put in. */
+  readonly swete: string | null;
+  /** The rule of #222 (`#222 rule 2`), and the manuscripts it rests on, as printed (`XII, 88`). */
+  readonly rule: string;
+  readonly witness: string;
+  readonly apparatus: string;
+}
+
+/** A book's Greek: SWETE's verses (data/greek), our own VERSES, and where they differ. */
+export interface BookText {
+  readonly swete: TableVerse[];
+  /** Every verse of Swete's, in his order; one whose every word is left out has no words. */
+  readonly verses: TableVerse[];
+  readonly departures: readonly Departure[];
+}
+
+/**
+ * A word's number in data/text as one number: Swete's own, `3`, or for a word
+ * put in, `3.1` (the first after word 3), n and k thousandths, 3.001. So the
+ * numbers sort in reading order, `3.1` and `3.10` stay two words, and no
+ * number of Swete's ever changes.
+ */
+export function textWordNumber(n: string): number {
+  const [word, k = "0"] = n.split(".");
+  return (Number(word) * 1000 + Number(k)) / 1000;
+}
+
+/**
+ * Our verses from SWETE's: his words but for those WORDS (rows of
+ * data/text/NN-<id>.words.tsv) leaves out, puts in or corrects, each with the
+ * points it has in TEXTS (verse text by ref, data/text/NN-<id>.tsv).
+ */
+export function ourText(
+  swete: TableVerse[],
+  words: readonly (readonly string[])[],
+  texts: ReadonlyMap<string, string>
+): Omit<BookText, "swete"> {
+  const byRef = new Map<string, (readonly string[])[]>();
+  for (const r of words) {
+    const rows = byRef.get(r[0]);
+    if (rows) rows.push(r);
+    else byRef.set(r[0], [r]);
+  }
+  const stale = (ref: string) =>
+    new Error(`data/text: ${ref} does not match data/greek or its own word list; run \`make gsb\``);
+  const verses = swete.map(([ref, theirs]): TableVerse => {
+    const rows = (byRef.get(ref) ?? []).filter((r) => r[3] !== "omitted");
+    const tokens = (texts.get(ref) ?? "").split(" ").filter(Boolean);
+    if (tokens.length !== rows.length) throw stale(ref);
+    return [
+      ref,
+      rows.map(([, at, text, status], i): WordRow => {
+        const n = textWordNumber(at);
+        const base = theirs.find((w) => w.n === n);
+        const start = tokens[i].indexOf(text);
+        if (start < 0 || (status === "added") !== (base === undefined)) throw stale(ref);
+        const points = {
+          pre: tokens[i].slice(0, start),
+          post: tokens[i].slice(start + text.length),
+        };
+        return base
+          ? { ...base, text, ...points }
+          : { n, text, ...points, lemma: "", strong: "", morph: "", flags: [] };
+      }),
+    ];
+  });
+  const table = new Map(swete);
+  const departures = words.flatMap(
+    ([ref, at, text, status, , rule = "", witness = "", apparatus = ""]): Departure[] => {
+      const n = textWordNumber(at);
+      const printed = table.get(ref)?.find((w) => w.n === n)?.text ?? null;
+      if (status === "kept" && printed === text) return [];
+      if (status !== "added" && printed === null) throw stale(ref);
+      const kind = status === "kept" ? "corrected" : (status as "omitted" | "added");
+      return [{ ref, n, status: kind, swete: printed, rule, witness, apparatus }];
+    }
+  );
+  return { verses, departures };
+}
+
+/** BOOK's Greek as its literal layer and pages have it: our text, or Swete's in a book with no data/text file or in STILL (STILL_SWETE). */
+export function readBookText(book: BookRow, still = STILL_SWETE): BookText {
+  const path = greekTablePath(book);
+  const swete = existsSync(path) ? readGreekTable(path) : [];
+  const stem = `data/text/${bookFileStem(book)}`;
+  if (still.has(bookField(book, "id")) || !existsSync(`${stem}.words.tsv`))
+    return { swete, verses: swete, departures: [] };
+  const rows = (p: string) => readLines(p).slice(1).map(splitTab);
+  const texts = rows(`${stem}.tsv`).map(
+    ([c, v, text = ""]) => [`${bookField(book, "id")}.${c}.${v}`, text] as const
+  );
+  return { swete, ...ourText(swete, rows(`${stem}.words.tsv`), new Map(texts)) };
+}
+
 // ---- Concordance: data/lexicon/glosses/ --------------------------------------
 //
 // - lemma: "λόγος"
@@ -891,7 +999,7 @@ export function checkChapter(
       if (!wordAt(n)) {
         return [
           e(
-            `${what} refers to Greek word ${n}, which this verse does not have (words 1-${words.length})`
+            `${what} refers to Greek word ${n}, which this verse does not have (${words.length === 0 ? "our text leaves the whole verse out" : `words ${words[0].n}-${words[words.length - 1].n}`})`
           ),
         ];
       }
@@ -921,7 +1029,7 @@ export function checkChapter(
           } else if (!wordAt(n)) {
             errs.push(
               e(
-                `segment ${quote(text)} continues Greek word ${n}, which this verse does not have (words 1-${words.length})`
+                `segment ${quote(text)} continues Greek word ${n}, which this verse does not have (${words.length === 0 ? "our text leaves the whole verse out" : `words ${words[0].n}-${words[words.length - 1].n}`})`
               )
             );
           } else if (!first.has(n)) {

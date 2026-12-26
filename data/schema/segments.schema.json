@@ -9,7 +9,7 @@
       "pattern": "^[A-Za-z][A-Za-z0-9-]*$"
     },
     "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
-    "wordNumber": { "description": "A Greek word's number in its verse (data/greek/).", "type": "integer", "minimum": 1 },
+    "wordNumber": { "description": "A Greek word's number in its verse: Swete's (data/greek/), or for the k-th word our text puts in after word n (n.k in data/text/), n and k thousandths: 3.001.", "type": "number", "exclusiveMinimum": 0 },
     "verseNumber": {
       "description": "A verse number, or a string for a lettered or joined verse (\"35a\", \"21-22\").",
       "oneOf": [

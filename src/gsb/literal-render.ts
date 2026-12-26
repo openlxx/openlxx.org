@@ -6109,7 +6109,12 @@ function predicateAfterCopula(span0: Unit[]): Unit[] {
     ))
       continue;
     const n = u(x, "n");
-    const p = span.findIndex((y, k) => k < i - 1 && typeof n === "number" && u(y, "n") === n - 1);
+    // (the word before in the Greek: a word our text puts in has its number between, 3.001)
+    const before = span.flatMap((y) => {
+      const m = u(y, "n");
+      return typeof n === "number" && typeof m === "number" && m < n && m >= n - 1 ? [m] : [];
+    });
+    const p = span.findIndex((y, k) => k < i - 1 && u(y, "n") === Math.max(...before));
     if (p < 0) continue;
     const a = span[p];
     const t = span[p + 1];
