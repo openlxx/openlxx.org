@@ -406,9 +406,9 @@ Swete's throughout.
 
 The literal layer, the database, the site, the search, the API and the
 council read our text (`readBookText` in `src/gsb/translation.ts`), but for
-the books in its `STILL_SWETE`, Judges and 2-4 Kingdoms, whose words put in
-have no lemma, tag or gloss yet: taking a book off that list, and
-regenerating its literal chapters, moves it. `greek/`, the reports, the
+the books in its `STILL_SWETE`, Judges, 2 Kingdoms and 4 Kingdoms, whose
+words put in have no lemma, tag or gloss yet: "Moving a book to our text" in
+`literal/README.md` is how each is moved. `greek/`, the reports, the
 decisions and every apparatus row stay on Swete's text, which the compare
 view shows whole.
 
@@ -566,7 +566,8 @@ departs from Swete only by rule 2.
   reason, in `text/decisions.tsv`: at Judges 19:8 the owner ruled (#423) that
   ἀπελθεῖν stands for πορευθῆναι, since both editions give it and differ only
   on the τοῦ before it.
-- **Not applied, and reported:** readings that change only spelling; a
+- **Not applied, and reported:** readings that change only spelling (a name
+  in -εαι for our -εε, Βηρσάβεαι, is one); a
   group divided evenly or mostly with B; a reading the editions disagree on;
   a manuscript's reading the edition qualifies (a detail of other words
   after its siglum, or a parenthesis or `⟦ ⟧` detail naming it that the rows
