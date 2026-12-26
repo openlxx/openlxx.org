@@ -13,11 +13,14 @@
 // and every judgment it embodies are in data/README.md, "Our text".
 import { foldKey, graveToAcute, lcsOps, readLines, splitTab } from "./core.js";
 import {
+  type Dagger,
   bmManuscript,
   detailedWords,
   readBmLeaves,
+  readBmText,
   splitSigla,
   splitTop,
+  withDaggers,
 } from "./brooke-mclean.js";
 import { matchBySpelling } from "./holmes-parsons.js";
 import { editDistance, matchLemma } from "./swete-apparatus.js";
@@ -482,6 +485,90 @@ function placeOfLemma(lemma: string, ours: readonly string[]): readonly [number,
   );
 }
 
+/** (#459) Words the edition prints that are not ours (`text.txt`), in place of our words S..E (E = S-1: put in before S). */
+interface Printed {
+  readonly s: number;
+  readonly e: number;
+  readonly words: readonly string[];
+}
+/** A verse as the edition prints it: each word with our word's number, or the `Printed` it is of. */
+type PrintedVerse = readonly { readonly word: string; readonly at: number | Printed }[];
+
+/** The verses of DAGGERS as the edition prints them (`withDaggers`, which marks its own words with †). */
+function printedVerses(
+  daggers: readonly Dagger[],
+  verses: ReadonlyMap<string, readonly GreekWord[]>
+): ReadonlyMap<string, PrintedVerse> {
+  const text = new Map([...verses].map(([cv, ws]) => [cv, formsOf(ws).join(" ")]));
+  const t = withDaggers(daggers, text, null);
+  if (t.problems.length > 0) throw new Error(t.problems.join("\n"));
+  return new Map(
+    [...new Set(daggers.map((d) => d.ref))].map((cv) => {
+      const words = (t.verses.get(cv) ?? "").split(" ");
+      const number = (i: number) => t.common?.get(cv)?.[i]?.[1] ?? 0;
+      const own = (i: number) => words[i]?.startsWith("†") ?? false;
+      const at = words.map((_, i): number | Printed => {
+        if (!own(i)) return number(i);
+        const from = words
+          .slice(0, i)
+          .map((_, k) => own(k))
+          .lastIndexOf(false);
+        const to = words.findIndex((_, k) => k > i && !own(k));
+        return {
+          s: from < 0 ? 1 : number(from) + 1,
+          e: (to < 0 ? formsOf(verses.get(cv)).length + 1 : number(to)) - 1,
+          words: words.slice(from + 1, to < 0 ? undefined : to).map((w) => w.slice(1)),
+        };
+      });
+      return [cv, words.map((word, i) => ({ word, at: at[i] }))];
+    })
+  );
+}
+
+/** A row on words of the edition that are not ours: put on ours, with those BEFORE and AFTER its lemma that it leaves, and the places it speaks for. */
+interface OnPrinted {
+  readonly row: ApparatusRow;
+  readonly before: readonly string[];
+  readonly after: readonly string[];
+  readonly places: readonly number[];
+}
+function onPrinted(r: ApparatusRow, verse: PrintedVerse | undefined): OnPrinted | null {
+  // (words added to the edition's leave the edition's: such a manuscript has both)
+  if (!verse || r.status !== "unmatched" || !/^(?:substitution|omission)$/u.test(r.kind))
+    return null;
+  const m = matchLemma(
+    r.lemma.split(/\s+/u),
+    verse.map((w) => w.word)
+  );
+  if ("fail" in m || m.spans.length !== 1) return null;
+  const [first, last] = m.spans[0];
+  const lemma = verse.slice(first - 1, last);
+  const s = lemma[0].at;
+  const e = lemma[lemma.length - 1].at;
+  const printed = lemma.flatMap(({ at }) => (typeof at === "number" ? [] : [at.s]));
+  if (printed.length === 0) return null;
+  const rest = (ws: PrintedVerse, of: number | Printed) =>
+    typeof of === "number"
+      ? []
+      : ws.flatMap(({ word, at }) =>
+          typeof at !== "number" && at.s === of.s ? [word.slice(1)] : []
+        );
+  const span = [typeof s === "number" ? s : s.s, typeof e === "number" ? e : e.e];
+  return {
+    row: {
+      ...r,
+      common: r.ref,
+      words: span.join("-"),
+      matched: "",
+      status: "ok",
+      ...(r.op === "om" ? { reading: "" } : {}),
+    },
+    before: rest(verse.slice(0, first - 1), s),
+    after: rest(verse.slice(last), e),
+    places: [...new Set(printed)],
+  };
+}
+
 /** A Brooke–McLean row whose lemma is not our text word for word, on our words where they are found (`placeOfLemma`). */
 function onOurWords(
   r: ApparatusRow,
@@ -531,7 +618,36 @@ function splitVerses(
   return [part(r.common, s, formsOf(verses.get(r.common)).length), part(next, 1, e)];
 }
 
-/** Every Lucianic citation in BOOK's rows of one edition, on verses in a revised stretch; and the rows that cannot be placed. */
+/** Whether Brooke–McLean collates a manuscript in a verse: on every leaf ROWS has a note to the verse on, and it does not lack the verse. */
+function collates(
+  rows: readonly ApparatusRow[],
+  leaves: ReadonlyMap<number, BmLeafFacts>,
+  lacking: ReadonlySet<string>
+): (cv: string, ms: string) => boolean {
+  const leavesOf = new Map<string, Set<number>>();
+  for (const r of rows) {
+    const cv = r.common || r.ref;
+    if (!cv) continue;
+    const set = leavesOf.get(cv) ?? new Set<number>();
+    leavesOf.set(cv, set);
+    set.add(Number(r.leaf));
+  }
+  return (cv, ms) => {
+    const ls = [...(leavesOf.get(cv) ?? [])];
+    return (
+      !lacking.has(`${cv} ${ms}`) &&
+      ls.length > 0 &&
+      ls.every((l) => leaves.get(l)?.extant.has(ms) ?? false)
+    );
+  };
+}
+
+/**
+ * Every Lucianic citation in BOOK's rows of one edition, on verses in a
+ * revised stretch; and the rows that cannot be placed. DAGGERS: where
+ * Brooke–McLean's text has other words than ours (`text.txt`); a manuscript it
+ * collates and does not note there reads those (#459).
+ */
 export function cites(
   edition: Edition,
   book: string,
@@ -539,12 +655,23 @@ export function cites(
   verses: ReadonlyMap<string, readonly GreekWord[]>,
   stretches: readonly Stretch[],
   dict: Dictionary,
-  leaves: ReadonlyMap<number, BmLeafFacts> = new Map()
+  leaves: ReadonlyMap<number, BmLeafFacts> = new Map(),
+  daggers: readonly Dagger[] = []
 ): { cites: Cite[]; unplaced: ApparatusRow[]; lacking: ReadonlySet<string> } {
+  const printed = printedVerses(daggers, verses);
+  const noted = new Map<ApparatusRow, OnPrinted>();
   const rows = printedRows
-    .map((r) => (edition === "brooke-mclean" ? onOurWords(r, verses) : r))
+    .map((r) => {
+      if (edition !== "brooke-mclean") return r;
+      const on = onPrinted(r, printed.get(r.ref));
+      if (!on) return onOurWords(r, verses);
+      noted.set(on.row, on);
+      return on.row;
+    })
     .flatMap((r) => splitVerses(r, verses));
   const out: Cite[] = [];
+  // the places of the edition's own words a manuscript has a note on: `9:24 3 54`
+  const spoken = new Set<string>();
   const unplaced: ApparatusRow[] = [];
   // the manuscripts each Brooke–McLean note names, for `rell` and `omn`
   const named = new Map<string, Set<string>>();
@@ -628,8 +755,22 @@ export function cites(
       why = `${r.lemma}: ${r.marks}`;
     if (edition === "brooke-mclean") why = bmDetail(r, leaves);
     const note = leaves.get(Number(r.leaf))?.notes.get(`${r.line}:${r.note}`);
-    const put = (row: ApparatusRow) =>
-      sequence(row, ours, ours, span[0], span[2]!, dict, edition === "holmes-parsons", note);
+    const on = noted.get(r);
+    const put = (row: ApparatusRow): ReturnType<typeof sequence> => {
+      const seq = sequence(
+        row,
+        ours,
+        ours,
+        span[0],
+        span[2]!,
+        dict,
+        edition === "holmes-parsons",
+        note
+      );
+      return on && typeof seq !== "string"
+        ? [seq[0], seq[1], [...on.before, ...seq[2], ...on.after]]
+        : seq;
+    };
     const got = put(r);
     const inside =
       edition === "brooke-mclean" && r.op !== "om"
@@ -638,6 +779,7 @@ export function cites(
     const whole = inside ? put({ ...r, kind: "substitution", reading: inside.join(" ") }) : got;
     const own = edition === "brooke-mclean" ? leaves.get(Number(r.leaf))?.own : undefined;
     for (const ms of mss) {
+      for (const place of on?.places ?? []) spoken.add(`${r.common} ${place} ${ms}`);
       const detailed = r.op === "om" ? undefined : own?.get(`${r.line}:${r.note} ${ms}`);
       const unclear = why || (typeof got === "string" ? got : "");
       const mine = detailed ? put({ ...r, reading: detailed.join(" ") }) : got;
@@ -666,7 +808,38 @@ export function cites(
       });
     }
   }
-  return { cites: out, unplaced, lacking };
+  const collated = collates(printedRows, leaves, lacking);
+  const silent = [...printed].flatMap(([verse, ws]) =>
+    !inStretch(stretches, book, verse)
+      ? []
+      : [...new Map(ws.flatMap(({ at }) => (typeof at === "number" ? [] : [[at.s, at]])))].flatMap(
+          ([, { s, e, words }]) =>
+            groupOf(book)
+              .mss.filter(
+                (ms) =>
+                  collated(verse, ms) &&
+                  !spoken.has(`${verse} ${s} ${ms}`) &&
+                  !out.some((c) => c.verse === verse && c.ms === ms && c.s <= e && s <= c.e)
+              )
+              .map((ms): Cite => ({
+                edition,
+                ms,
+                verse,
+                s,
+                e,
+                seq: words,
+                printed: words,
+                lead: "",
+                moved: false,
+                why: "",
+                place: "text.txt",
+                siglum: "silent",
+                lo: gapBefore(s),
+                hi: gapBefore(e + 1),
+              }))
+        )
+  );
+  return { cites: [...out, ...silent], unplaced, lacking };
 }
 
 const unparen = (t: string): string => t.replace(/\([^()]*\)/gu, "");
@@ -773,7 +946,8 @@ function witnessed(ours: readonly string[], cs: readonly Cite[], prefer?: Editio
   }
   const text: string[] = [];
   let i = 1;
-  for (const c of placed.sort((a, b) => a.s - b.s)) {
+  // (words put in before a word stand before what that word is read as)
+  for (const c of placed.sort((a, b) => a.s - b.s || a.e - b.e)) {
     text.push(...ours.slice(i - 1, c.s - 1), ...c.seq!);
     i = c.e + 1;
   }
@@ -853,8 +1027,9 @@ const lengthened = (changes: ReadonlyMap<number, string>): number =>
  * The variant units of one verse and the group's reading in each. EXTANT:
  * whether Brooke–McLean collates a manuscript here (where it does and is
  * silent, the manuscript reads B: the edition is a full collation of its
- * manuscripts). Holmes–Parsons' silence says nothing (its text is the
- * Sixtine), so it speaks only where it cites a manuscript.
+ * manuscripts; where the edition's own text is not ours, CITED has its words
+ * for them). Holmes–Parsons' silence says nothing (its text is the Sixtine),
+ * so it speaks only where it cites a manuscript.
  */
 export function decide(
   book: string,
@@ -1506,6 +1681,8 @@ export function lucianicOutputs(
     bm: (stem: string) => readonly ApparatusRow[];
     hp: (stem: string) => readonly ApparatusRow[];
     leaves: (book: string) => ReadonlyMap<number, BmLeafFacts>;
+    /** Where Brooke–McLean's own text of the book has other words than ours. */
+    text?: (book: string) => readonly Dagger[];
   },
   reportPath: string = LUCIANIC_REPORT,
   asterisked: Asterisked = new Map(),
@@ -1530,18 +1707,12 @@ export function lucianicOutputs(
       verses.set(cv, [...(verses.get(cv) ?? []), w]);
     }
     const leaves = source.leaves(id);
-    const bm = cites("brooke-mclean", id, source.bm(stem), verses, stretches, dict, leaves);
+    const bmRows = source.bm(stem);
+    const text = source.text?.(id);
+    const bm = cites("brooke-mclean", id, bmRows, verses, stretches, dict, leaves, text);
     const hp = cites("holmes-parsons", id, source.hp(stem), verses, stretches, dict);
     const all = [...bm.cites, ...hp.cites];
-    // the leaves each verse's Brooke–McLean notes are on
-    const leavesOf = new Map<string, Set<number>>();
-    for (const r of source.bm(stem)) {
-      const cv = r.common || r.ref;
-      if (!cv) continue;
-      const set = leavesOf.get(cv) ?? new Set<number>();
-      leavesOf.set(cv, set);
-      set.add(Number(r.leaf));
-    }
+    const collated = collates(bmRows, leaves, bm.lacking);
     const units: Unit[] = [];
     const decided = reads.filter((r) => r.book === id);
     const lost = decided.find((r) => !all.some((c) => c.verse === r.ref));
@@ -1549,11 +1720,7 @@ export function lucianicOutputs(
     for (const [cv, ws] of verses) {
       const here = all.filter((c) => c.verse === cv);
       if (here.length === 0) continue;
-      const ls = [...(leavesOf.get(cv) ?? [])];
-      const extant = (ms: string) =>
-        !bm.lacking.has(`${cv} ${ms}`) &&
-        ls.length > 0 &&
-        ls.every((l) => leaves.get(l)?.extant.has(ms) ?? false);
+      const extant = (ms: string) => collated(cv, ms);
       const mine = decided.filter((r) => r.ref === cv);
       units.push(...decide(id, cv, ws, here, extant, mine));
     }
@@ -1706,6 +1873,7 @@ export function lucianicBuildOutputs(
         bm: (stem) => readApparatusRows(`${BM_ROWS}/${stem}.tsv`),
         hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
         leaves: (book) => bmLeafFacts(book),
+        text: (book) => readBmText(book).daggers,
       },
       report,
       asterisked,

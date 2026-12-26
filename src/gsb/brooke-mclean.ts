@@ -1102,8 +1102,8 @@ function leavesOf(book: string, dir: string) {
 
 /**
  * BOOK's `text.txt`: the words of the edition's own text that are not ours,
- * where it prints a corrector's reading and Swete keeps B*'s (Exodus,
- * Leviticus), each line as in a `# dagger` comment; none if there is no file.
+ * where it prints a corrector's reading and Swete keeps B*'s (Exodus
+ * to Judges), each line as in a `# dagger` comment; none if there is no file.
  */
 export function readBmText(
   book: string,

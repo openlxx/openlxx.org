@@ -1,0 +1,14 @@
+# p4oldtestamentin01broouoft leaves 138-240: where the edition's own text of Judges has other words than ours
+# The edition prints a corrector's reading where Swete, whose text ours is, keeps B*'s (README, "Judges"). Every place
+# where Swete's notes set a corrector of B against B* was read on the page: the text and the line under it
+# (`αυτου 2° Bᵃᵇᵐᵍ] om B*`). Differences of spelling are left out; elsewhere the edition keeps B*'s words as he does.
+# Form: `verse: the edition's words (ours, with B's siglum) after WORD 2°`, as in josh/text.txt; `om` where ours has
+# nothing there. `check` and `rows` read this file, and rule 4 (src/gsb/lucianic.ts): a manuscript the edition collates
+# and says nothing of has the edition's words.
+9:24: αυτου (om B*) after αδελφους
+9:42: τον (om B*) after εις
+11:24: χαμως (αμως B*) after σε
+11:40: τεσσαρας (τεσσαρες B*) after επι
+13:14: αυτη (αυτω B*) after ενετειλαμην
+20:25: παντες ουτοι ελκοντες ρομφαιαν (om B*) after γην
+20:47: τεσσαρας (τεσσαρες B*) after ρεμμων 2°
