@@ -734,11 +734,33 @@ export function decide(
   book: string,
   verse: string,
   words: readonly GreekWord[],
-  all: readonly Cite[],
+  cited: readonly Cite[],
   extant: (ms: string) => boolean,
   reads: readonly Read[] = []
 ): Unit[] {
   const ours = words.map((w) => w.word);
+  const touches = (r: Read, lo: number, hi: number): boolean => {
+    const { first, last } = firstLast(r.words);
+    return wordSlot(first) <= hi && lo <= wordSlot(last);
+  };
+  // `rell` is not of a manuscript that another note names for a wider stretch
+  // (2 Kgdms 23:18). ponytail: only at words decided by hand, for everywhere it
+  // would change the text of 90 verses; that is for the owner (#440)
+  const all = cited.filter(
+    (c) =>
+      !unnamed(c.siglum) ||
+      !reads.some((r) => touches(r, c.lo, c.hi)) ||
+      !cited.some(
+        (p) =>
+          p.ms === c.ms &&
+          p.edition === c.edition &&
+          !unnamed(p.siglum) &&
+          p.seq !== null &&
+          p.s <= c.s &&
+          c.e <= p.e &&
+          p.e - p.s > c.e - c.s
+      )
+  );
   const read = new Map<string, Witnessed>();
   for (const ms of groupOf(book).mss) {
     const bm = all.filter((c) => c.ms === ms && c.edition === "brooke-mclean");
@@ -775,10 +797,6 @@ export function decide(
       last[1] = Math.max(last[1], sp[1]);
     else units.push([...sp]);
   }
-  const touches = (r: Read, lo: number, hi: number): boolean => {
-    const { first, last } = firstLast(r.words);
-    return wordSlot(first) <= hi && lo <= wordSlot(last);
-  };
   for (const r of reads)
     if (!units.some(([lo, hi]) => touches(r, lo, hi)))
       throw new Error(`${book} ${verse} ${r.words}: a decision to read ${r.reading}, but no unit`);

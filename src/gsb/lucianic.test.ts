@@ -270,6 +270,38 @@ describe("rule 4", () => {
     expect(report[0].slice(4, 9)).toEqual(["adopted", "", "19 108 93", "", "82 127: (nothing)"]);
   });
 
+  it("does not count `rell`, at a place decided by hand, for one named for a wider stretch (2 Kgdms 23:18)", () => {
+    const verse = ["ἔλεος", "μετὰ", "Ἁννὼν"].map((word, i) => ({
+      ref: "2kgdms.10.2",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    const note = (n: number, rest: string) =>
+      row(`2kgdms|10:2|150|1|${n}|${rest}|substitution||${n === 1 ? "λογοσ προσ" : "παρα"}||ok`);
+    const { cites: cited } = cites(
+      "brooke-mclean",
+      "2kgdms",
+      [note(1, "ελεος—μετα|10:2|1-2|ἔλεος μετὰ|c₂"), note(2, "μετα|10:2|2|μετὰ|rell")],
+      new Map([["10:2", verse]]),
+      [{ book: "2kgdms", from: "10:1", to: "24:25" }],
+      dictionary([]),
+      new Map([[150, { extant: new Set(["127"]), notes: new Map(), printed: new Map() }]])
+    );
+    const of = (words?: string) =>
+      decide(
+        "2kgdms",
+        "10:2",
+        verse,
+        cited,
+        () => false,
+        words ? [{ book: "2kgdms", ref: "10:2", words, reading: "127" }] : []
+      ).map((u) => [u.result, u.reading, u.unclear]);
+    expect(of()[0][2]).toMatch(/^127: .*two readings of one place/u);
+    expect(of("1-2")).toEqual([["adopted", "λογοσ προσ", ""]]);
+  });
+
   it("counts a witness's own words inside a reading with that reading, and prints the commonest", () => {
     // `εν] επι τας (τους o) πυλας boc₂e₂`
     const own = "επι τους πυλας";

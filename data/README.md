@@ -407,10 +407,10 @@ still read Swete's text.
   keeps, places rule 4 cannot settle, and the words and points beside what
   rule 4 puts in: `book, ref, words` (`3` or `3-5`,
   numbered as in `greek/`; `3.1` is a word put in, as in
-  `text/NN-<id>.words.tsv`), `decision` (`hold`: the omission would break the
-  sentence, so the owner is to rule; `keep`: the owner has ruled that they
-  stay; `read 54`: rule 4's variant units that touch the words are read as
-  that manuscript of the group has them; `read B`: they stay as B has them;
+  `text/NN-<id>.words.tsv`), `decision` (`keep`: a ruling that the words
+  stay, for the reason in `why`; `hold`: the omission would break the
+  sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
+  units that touch the words are read as that manuscript of the group has them; `read B`: they stay as B has them;
   `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
   rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
   and `point none`, #448: the point after that word of the finished text)
@@ -421,7 +421,7 @@ still read Swete's text.
 - `text/accents.tsv` (by hand, #444) — the accents and capital of a word
   rule 4 puts in, where our own text does not settle them, and of a word of
   ours whose neighbors rule 4 changed (#448, `n` a whole number: `ὁ
-  judg.20.9 6`, where Swete's ὃ has lost its verb): `form` (as a
+  judg.20.9 6`, where Swete's ὃ is no longer a relative): `form` (as a
   lexicon has it, `ἤ`, `Ἄρβεαι`), `ref` and `n` (the word's place as in
   `text/NN-<id>.words.tsv`; no `n`: every such word of the verse; no `ref`:
   every place), and `note` (why, where there is a choice; `a name with no
@@ -462,7 +462,7 @@ of 2026-12-25:
   or 88. The list is `NOT_ALONE` in `src/gsb/our-text.ts`.
 - Where another manuscript has an obelus on the same words, they stay (Jer
   4:26).
-- An omission that would leave a broken sentence is held, judged from the
+- An omission that would leave a broken sentence is not made, judged from the
   Greek alone after all the omissions around it, and recorded in
   `text/decisions.tsv`.
 - In Judges and 2-4 Kingdoms rule 4 goes first, and rule 2 leaves out only
@@ -500,7 +500,9 @@ departs from Swete only by rule 2.
   `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
   name, but not for one that another note names as leaving out the words
-  (Judg 18:3). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
+  (Judg 18:3), nor, at words `text/decisions.tsv` has a `read` for, for one
+  that another note names for a wider stretch (2 Kgdms 23:18; everywhere, that
+  would change 90 verses, #440). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
   speaks only where it cites a manuscript. A manuscript's verse is our
   words with each of its readings applied, then lined up with ours as a
   whole, so the same text gives the same reading wherever a note printed it.
