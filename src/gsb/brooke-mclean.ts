@@ -657,6 +657,104 @@ function note(
   return [{ lemma, ours: false, lemmaWitnesses: [], readings: read(s) }];
 }
 
+/** Where LEMMA (`του βααλ`, `επι 2°`, `απηλθαν—ιη̅λ`) stands once among WORDS, `[from, to)`, or null. */
+function within(words: readonly string[], lemma: string): readonly [number, number] | null {
+  const toks = lemmaTokens(lemma);
+  const span = toks.indexOf("—");
+  if (span >= 0) {
+    const [a, b] = [toks.slice(0, span), toks.slice(span + 1)].map((t) =>
+      within(words, t.join(" "))
+    );
+    return a && b && a[0] <= b[0] ? [a[0], b[1]] : null;
+  }
+  const nth = Number(toks.find(isOccurrence)?.slice(0, -1) ?? 0);
+  const xs = toks.filter((t) => !isOccurrence(t));
+  const at = words.flatMap((_, i) =>
+    xs.length > 0 && xs.every((x, j) => words[i + j] === x) ? [i] : []
+  );
+  const from = nth > 0 ? at[nth - 1] : at.length === 1 ? at[0] : undefined;
+  return from === undefined ? null : [from, from + xs.length];
+}
+
+/** The one word of WORDS most like W, printed without its lemma (`αυτας`), by the letters they begin with: `[from, to)`, or null. */
+function likeOne(words: readonly string[], w: string): readonly [number, number] | null {
+  const alike = words.map((x) => {
+    const differs = [...w].findIndex((c, i) => c !== [...x][i]);
+    return differs < 0 ? w.length : differs;
+  });
+  const most = Math.max(...alike);
+  const at = alike.indexOf(most);
+  return most >= 2 && alike.lastIndexOf(most) === at ? [at, at + 1] : null;
+}
+
+/**
+ * The words of the manuscripts that the details of a reading, GIVEN as
+ * printed, name with words of their own (#455): `απηλθαν οι υιοι omn ⟦απηλθαν]
+ * απηλθον glnwx⟧` (each detail a note on the reading's words), `αφηκαν rell (+
+ * εκειθεν dglnptw)`. By manuscript, b as b′ and 𝑏; a corrector's or a
+ * margin's word is not the manuscript's text, and a detail that cannot be put
+ * on the words is passed over.
+ */
+export function detailedWords(
+  given: string,
+  witnesses: readonly string[]
+): ReadonlyMap<string, readonly string[]> {
+  const variantsOf: VariantsOf = (t, at) => variantsIn(t, at, witnesses);
+  const { op, words } = reading(given, witnesses, [], variantsOf)[0];
+  const detail = /\s*⟦(.*)⟧\s*$/u.exec(given);
+  const toks = tokens(detail ? given.slice(0, detail.index) : given);
+  const details: readonly (readonly [lemma: string | null, readings: string])[] = [
+    // (after the sigla: a parenthesis after a word is that word's, `assign`)
+    ...toks
+      .filter((t, i) => /^\(.*\)$/u.test(t) && isSigla(unparen(toks[i - 1] ?? ""), true))
+      .map((t) => [null, t.slice(1, -1)] as const),
+    ...splitTop(detail?.[1] ?? "", " | ").map((d) => {
+      const [lemma, rest] = splitTop(d, "] ");
+      return rest === undefined ? ([null, lemma] as const) : ([lemma, rest] as const);
+    }),
+  ];
+  const edits = details.flatMap(([printed, readings]) =>
+    splitTop(readings, " : ").flatMap((r) => {
+      const plain = unparen(r).replace(/\s+/gu, " ").trim();
+      // (`om οι 2°—δαν d`: the words left out are the lemma)
+      const out = /^om (.*[\p{Script=Greek}\u0305°]) (\P{Script=Greek}+)$/u.exec(plain);
+      const lemma = out ? out[1] : printed;
+      return variantsOf(`(${out ? `om ${out[2]}` : plain})`, 0).flatMap((v) => {
+        const at =
+          lemma !== null
+            ? within(words, lemma)
+            : v.op !== "" || words.length === v.words.length
+              ? ([0, words.length] as const)
+              : v.words.length === 1
+                ? likeOne(words, v.words[0])
+                : null;
+        if (!at) return [];
+        const put = v.words.map((w, i) => inFull(w, words[at[0] + i] ?? ""));
+        if (put.some((w) => w === null)) return [];
+        const [from, to] = v.op === "+" ? [at[1], at[1]] : v.op === "pr" ? [at[0], at[0]] : at;
+        return v.witnesses
+          .filter((w) => /^[*?]*$/u.test(w.slice(bmManuscript(w).length)))
+          .flatMap((w) => (bmManuscript(w) === "b" ? ["b′", "𝑏"] : [bmManuscript(w)]))
+          .map((w) => ({ w, from, to, put: put.filter((x) => x !== null) }));
+      });
+    })
+  );
+  return op === "om"
+    ? new Map()
+    : new Map(
+        [...new Set(edits.map((e) => e.w))].map((w) => [
+          w,
+          edits
+            .filter((e) => e.w === w)
+            .sort((a, b) => b.from - a.from || b.to - a.to)
+            .reduce<readonly string[]>(
+              (xs, e) => [...xs.slice(0, e.from), ...e.put, ...xs.slice(e.to)],
+              words
+            ),
+        ])
+      );
+}
+
 /** A Brooke–McLean leaf file: its header, entry lines and the leaf's witnesses; problems instead of a throw. */
 export interface BmLeaf {
   readonly file: ApparatusFile;

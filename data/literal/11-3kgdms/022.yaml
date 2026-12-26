@@ -835,8 +835,13 @@
     - ["him", 22]
     - ["to battle;", [22.001, infinitive, "ὁ"], 23]
     - ["and", 24]
-    - ["Iosaphath", [26, name, "Ἰωσαφάθ"]]
-    - ["shouted out.", 25]
+    - ["Iosaphath", [26.001, name, "Ἰωσαφάθ"]]
+    - ["shouted out,", 25]
+    - ["and", [26.002, and, "καί"]]
+    - ["[the]"]
+    - ["lord", [26.003, lord, "κύριος"]]
+    - ["saved", [26.004, save, "σῴζω"]]
+    - ["him.", [26.005, pronoun, "αὐτός"]]
 
 - verse: 33
   status: draft

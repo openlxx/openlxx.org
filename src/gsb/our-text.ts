@@ -65,7 +65,7 @@ export const NOT_ALONE: ReadonlySet<string> = new Set(["22", "23", "36", "48", "
 export interface Decision {
   readonly book: string;
   readonly ref: string;
-  /** `3` or `3-5`, the words' numbers in data/greek; `3.1`, a word rule 4 puts in. */
+  /** `3` or `3-5`, the words' numbers in data/greek; `3.1`, a word rule 4 puts in (with `read 54`, the gap it goes into). */
   readonly words: string;
   readonly decision: string;
   readonly why: string;
@@ -73,7 +73,8 @@ export interface Decision {
 
 /** Each decision, and how its words are given. */
 const DECISION_SHAPES: readonly (readonly [decision: RegExp, words: RegExp])[] = [
-  [/^(?:hold|keep|read \w+)$/u, /^\d+(?:-\d+)?$/u],
+  [/^(?:hold|keep)$/u, /^\d+(?:-\d+)?$/u],
+  [/^read \w+$/u, /^\d+(?:-\d+|\.\d+)?$/u],
   [/^read \p{L}[\p{L}\p{M}]* for \p{L}+$/u, /^\d+\.\d+$/u],
   [/^point (?:none|[,.·;])$/u, /^\d+(?:\.\d+)?$/u],
 ];
@@ -88,7 +89,7 @@ export function readDecisions(path = DECISIONS): Decision[] {
       const shape = DECISION_SHAPES.find(([d]) => d.test(decision));
       if (!shape?.[1].test(words) || !why)
         throw new Error(
-          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold, keep, read <manuscript>, ` +
+          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold, keep, read <manuscript> (3, 3-5 or 3.1), ` +
             "read <our word> for <the reading's> (3.1) or point <,.·; or none> (3 or 3.1), and why"
         );
       return { book, ref, words, decision, why };

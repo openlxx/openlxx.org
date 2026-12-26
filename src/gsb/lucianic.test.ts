@@ -46,7 +46,7 @@ const greek =
   "2kgdms.9.1\t1\t\tἔλεος\t.\n";
 
 const leaves = new Map<number, BmLeafFacts>([
-  [150, { extant: new Set(LUCIANIC), notes: new Map(), printed: new Map() }],
+  [150, { extant: new Set(LUCIANIC), notes: new Map(), printed: new Map(), own: new Map() }],
 ]);
 
 const run = (
@@ -134,7 +134,7 @@ describe("rule 4", () => {
         verse,
         words(verse),
         [...read("brooke-mclean"), ...read("holmes-parsons")],
-        () => false,
+        (ms) => ms === "w", // (which has no note: it reads B)
         reading ? [{ book: "judg", ref: verse, words: at, reading }] : []
       )[0];
     };
@@ -152,6 +152,35 @@ describe("rule 4", () => {
     expect(unit("19:8", "B")).toMatchObject({ result: "not applied", adopted: null });
     expect(() => unit("19:8", "82")).toThrow(/no reading of 82/u);
     expect(() => unit("19:8", "54", "7")).toThrow(/but no unit/u);
+  });
+
+  it("reads the words put into a gap by the number they take there, `1.1` after word 1 (#455)", () => {
+    const words = ["τοῦ", "πορευθῆναι", "αὐτόν"].map((word, i) => ({
+      ref: "judg.19.8",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    // 54 adds δη after word 1 and has another word for word 3; the other three read B
+    const { cites: cited } = cites(
+      "brooke-mclean",
+      "judg",
+      [
+        row("judg|19:8|1|1|1|του|19:8|1|τοῦ|g|addition|+|δη||ok"),
+        row("judg|19:8|1|1|2|αυτον|19:8|3|αὐτόν|g|substitution||αυτους||ok"),
+      ],
+      new Map([["19:8", words]]),
+      [{ book: "judg", from: "1:1", to: "21:25" }],
+      dictionary([])
+    );
+    const units = (at: string) =>
+      decide("judg", "19:8", words, cited, (ms) => ["n", "o", "w"].includes(ms), [
+        { book: "judg", ref: "19:8", words: at, reading: "54" },
+      ]).map((u) => u.result);
+    expect(units("1.1")).toEqual(["adopted", "not applied"]);
+    expect(units("3")).toEqual(["not applied", "adopted"]);
+    expect(() => units("1")).toThrow(/but no unit/u);
   });
 
   it("adopts the group's reading where two or more agree; b is 19 and 108", () => {
@@ -301,7 +330,9 @@ describe("rule 4", () => {
       new Map([["10:2", verse]]),
       [{ book: "2kgdms", from: "10:1", to: "24:25" }],
       dictionary([]),
-      new Map([[150, { extant: new Set(["127"]), notes: new Map(), printed: new Map() }]])
+      new Map([
+        [150, { extant: new Set(["127"]), notes: new Map(), printed: new Map(), own: new Map() }],
+      ])
     );
     const units = decide("2kgdms", "10:2", verse, cited, () => false);
     expect(units.map((u) => [u.reading, u.support, u.unclear])).toEqual([
@@ -325,7 +356,17 @@ describe("rule 4", () => {
         new Map([["10:2", verse]]),
         [{ book: "2kgdms", from: "10:1", to: "24:25" }],
         dictionary([]),
-        new Map([[150, { extant: new Set(), notes: new Map([["1:1", note]]), printed: new Map() }]])
+        new Map([
+          [
+            150,
+            {
+              extant: new Set(),
+              notes: new Map([["1:1", note]]),
+              printed: new Map(),
+              own: new Map(),
+            },
+          ],
+        ])
       );
       return cited.map((c) => [c.s, c.e, c.seq?.join(" ")]);
     };
@@ -346,6 +387,7 @@ describe("rule 4", () => {
         {
           extant: new Set(LUCIANIC),
           notes: new Map(),
+          own: new Map(),
           printed: new Map([["1:1 o", ["επι", "τας", "πυλας"]]]),
         },
       ],
@@ -390,6 +432,7 @@ describe("rule 4", () => {
     expect(spelling("δυναμει")).toBe(spelling("δυναμι"));
     // the dative of a word in -σις and its accusative are two forms (2 Kgdms 16:12)
     expect(spelling("ταπείνωσιν")).not.toBe(spelling("ταπεινώσει"));
+    expect(spelling("πόλιν")).not.toBe(spelling("πόλει"));
   });
 
   it("does not put our own word in for itself where a name ends in -αι for -ε (Βηρσάβεε, #452)", () => {
@@ -414,6 +457,45 @@ describe("rule 4", () => {
     expect(out.get("data/text/10-2kgdms.words.tsv") ?? "").not.toContain("added");
   });
 
+  it("leaves out our word where the details of the reading give the manuscripts none for it (#455)", () => {
+    const both = ["b", "o", "c₂", "e₂"].map((w) =>
+      bm(w, "ελεος μετα|10:2|2-3|ἔλεος μετὰ|W|substitution||οικτιρμον ελεος μετα||ok")
+    );
+    expect(run(both).text).toContain("Ποιήσω οικτιρμον ἔλεος μετὰ");
+    const [leaf, facts] = [...leaves][0];
+    const own = new Map(LUCIANIC.map((ms) => [`1:1 ${ms}`, ["οικτιρμον", "ελεος"]]));
+    expect(run(both, [], new Map([[leaf, { ...facts, own }]])).text).toContain(
+      "Ποιήσω οικτιρμον ἔλεος Ἁννὼν"
+    );
+  });
+
+  it("adopts the reading Brooke–McLean gives for the whole group, whatever Holmes–Parsons has (#455)", () => {
+    const hp = (ms: string, w = "ἔλεος") =>
+      `2kgdms|10:2|469|9|2|ἔλεος|10:2|2|ἔλεος|${ms}|substitution||${w}||ok`;
+    const others = ["19", "82", "93", "108"].map((ms) => hp(ms, "οικτιρμον"));
+    const all = run(["b", "o", "c₂", "e₂"].map(sub), others).report[0];
+    expect(all.slice(3, 7)).toEqual([
+      "ελεον",
+      "adopted",
+      "the editions differ on 19 108 82 93; Brooke–McLean's agreed reading stands",
+      "19 108 82 93 127",
+    ]);
+    // split in Brooke–McLean (127 silent: it reads B)
+    expect(run(["b", "o", "e₂"].map(sub), others).report[0].slice(4, 6)).toEqual([
+      "not applied",
+      "the two editions disagree on 19 108 82 93",
+    ]);
+    // 127 unclear in Brooke–McLean
+    const unclear = bm("c₂", "ελεος|10:2|2|ἔλεος|W|substitution||ελ.||ok");
+    expect(run([...["b", "o", "e₂"].map(sub), unclear], others).report[0][4]).toBe("not applied");
+    // one manuscript only that Brooke–McLean collates here
+    const one = new Map([[150, { ...leaves.get(150)!, extant: new Set(["82"]) }]]);
+    expect(run([sub("o")], others, one).report[0][5]).not.toMatch(/agreed/u);
+    // agreed on B, by silence: the page has a note on another word
+    const elsewhere = bm("o", "υιου|10:2|5|υἱοῦ|W|substitution||θυγατρος||ok");
+    expect(run([elsewhere], others).report[0][4]).toBe("not applied");
+  });
+
   it("reads Judges with its own group, g l n o w and the uncials K and Z, into its own report", () => {
     expect(groupOf("judg").mss).toEqual(["54", "59", "75", "82", "w", "K", "Z"]);
     expect(groupOf("2kgdms").mss).toEqual(LUCIANIC);
@@ -430,7 +512,12 @@ describe("rule 4", () => {
     const extant = new Map<number, BmLeafFacts>([
       [
         138,
-        { extant: new Set(["54", "59", "75", "82", "w"]), notes: new Map(), printed: new Map() },
+        {
+          extant: new Set(["54", "59", "75", "82", "w"]),
+          notes: new Map(),
+          printed: new Map(),
+          own: new Map(),
+        },
       ],
     ]);
     const out = new Map(

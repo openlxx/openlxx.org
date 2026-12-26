@@ -331,6 +331,7 @@ describe("readDecisions (#448)", () => {
   });
 
   it("refuses a word put in where the decision is of ours, and more than one word for a point", () => {
+    expect(read("2kgdms\t20:7\t5.1\tread 93\twhy")).toEqual(["read 93"]); // a gap (#455)
     expect(() => read("2kgdms\t24:12\t3.1\tkeep\twhy")).toThrow(/expected book, ref/u);
     expect(() => read("2kgdms\t24:12\t3-4\tpoint ,\twhy")).toThrow(/expected book, ref/u);
     expect(() => read("2kgdms\t24:12\t3\tread αἴρω for ερω\twhy")).toThrow(/expected book, ref/u);
