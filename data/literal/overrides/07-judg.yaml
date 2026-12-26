@@ -644,9 +644,142 @@
     - ["went", 30]
     - ["with", 31]
     - ["him.", 32]
+- verse: "judg.1.7"
+  why: "τὰ ἄκρα is what was cut from the kings, who are the subject of ἀποκεκομμένοι ἦσαν and of συλλέγοντες."
+  literal:
+    - ["And", 1]
+    - ["Adonibezek", [3, name, "Ἀδωνιβέζεκ"]]
+    - ["said,", 2]
+    - ["Seventy", 4]
+    - ["kings", 5]
+    - ["the tops", 6, [7, top, "ἄκρον"]]
+    - ["of their", 10]
+    - ["hands", [8, absorbed], 9]
+    - ["and", 11]
+    - ["of their", 16]
+    - ["feet", [14, absorbed], 15]
+    - ["were", 18]
+    - ["cut away", [17, cut-away, "ἀποκόπτω"]]
+    - ["and", [18.001, and, "καί"]]
+    - ["collecting", 19]
+    - ["the [things]", 20]
+    - ["under", 21]
+    - ["my", 24]
+    - ["table;", [22, absorbed], 23]
+    - ["therefore", 26]
+    - ["just as", 25]
+    - ["I did,", [27, do]]
+    - ["so", 28]
+    - ["God", [31, unrendered], 32]
+    - ["paid back", [29, pay-back, "ἀνταποδίδωμι"]]
+    - ["to me.", 30]
+    - ["And", 33]
+    - ["they brought", [34.001, bring, "ἄγω"]]
+    - ["him", 35]
+    - ["into", 36]
+    - ["Ierousalem,", [37, name, "Ἰερουσαλήμ"]]
+    - ["and", 38]
+    - ["he/she/it died", 39]
+    - ["there.", 40]
+- word: "judg.1.10#21"
+  sense: unrendered
+  english: ""
+  why: "τὸ πρότερον, the adverb: the article has no English of its own (Genesis 13:3)."
+- word: "judg.1.10#22"
+  tag: "ADV"
+  english: "formerly"
+  why: "τὸ πρότερον, the adverb: the city's name before."
+- verse: "judg.1.13"
+  why: "Γοθονιήλ is the subject; the rules left him after the verb, as if he were its object."
+  literal:
+    - ["And", 1]
+    - ["Gothoniel", [4, name, "Γοθονιήλ"]]
+    - ["son", 5]
+    - ["of Kenez", [6, name, "Κενέζ"]]
+    - ["brother", 7]
+    - ["of Chaleb", [8, name, "Χαλέβ"]]
+    - ["the younger", 9, 10]
+    - ["overtook", [2, overtake-first, "προκαταλαμβάνω"]]
+    - ["her/it", 3]
+    - ["first;", {cont: 2}]
+    - ["and", 11]
+    - ["Chaleb", [14, name, "Χαλέβ"]]
+    - ["gave", 12]
+    - ["to him", 13]
+    - ["Aschan", [15, unrendered], [16.001, name, "Ἄσχαν"]]
+    - ["his", 18]
+    - ["daughter", 17]
+    - ["into", 19]
+    - ["woman.", 20]
+- word: "judg.1.18#14"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.18#18"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.18#21"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.18#25"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.18#28"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
 - word: "judg.1.22#7.001"
   sense: also
   why: "καί γε καὶ αὐτοί: they too went up; the second καί joins nothing."
+- word: "judg.1.27#11"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#15"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#19"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#22"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#26"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#30"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#34"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#38"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#42"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#46"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#50"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#54"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#58"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#62"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.27#66"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.33#8.002"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
+- word: "judg.1.33#11.002"
+  sense: nor
+  why: "οὐ ... οὐδέ: the next in a list of things not taken, \"nor\"."
 - word: "judg.1.34#13.001"
   sense: allow
   why: "οὐκ ἀφῆκεν αὐτὸν καταβῆναι: to let someone do a thing."
@@ -712,6 +845,15 @@
     - ["you", 49]
     - ["into", 50]
     - ["the age.", 51, 52]
+- word: "judg.2.2#12"
+  sense: nor
+  why: "οὐ διαθήσεσθε ... οὐδὲ τοῖς θεοῖς: a second thing forbidden, \"nor\"."
+- word: "judg.2.2#16.003"
+  english: "will you worship at all"
+  why: "After \"nor\" the English verb comes before its subject."
+- word: "judg.2.14#13"
+  english: "of [ones] pillaging"
+  why: "προνομευόντων with no article: people who pillage."
 - word: "judg.2.18#38.001"
   helper: ""
   why: "τῶν πολιορκούντων αὐτοὺς καὶ κακούντων αὐτούς: the second participle shares the article, of the [ones] besieging them and mistreating them."
@@ -745,6 +887,9 @@
     - ["they did not obey", 26, [27.001, obey, "ὑπακούω"]]
     - ["my", 30]
     - ["voice,", [28, absorbed], 29]
+- word: "judg.2.23#11"
+  before: "[with]"
+  why: "τὸ τάχος, the accusative of manner, as 9:54."
 - verse: "judg.3.9"
   why: "τὸν νεώτερον αὐτοῦ: the genitive after the comparative, the brother younger than Χαλέβ; the rules read \"his younger\"."
   literal:
@@ -1026,6 +1171,12 @@
     - ["upon", [22.001, upon, "ἐπί"]]
     - ["the torrent", 23, [24, torrent, "χείμαρρος"]]
     - ["of Keison.", [25, name, "Κεισών"]]
+- word: "judg.4.15#30"
+  helper: "with"
+  why: "ἔφυγεν τοῖς ποσίν: on foot, the means."
+- word: "judg.4.17#4"
+  helper: "with"
+  why: "ἀνεχώρησεν τοῖς ποσίν: on foot, the means."
 - word: "judg.4.18#21"
   english: "her"
   why: "ἐξένευσεν πρὸς αὐτήν: Ἰαήλ."
@@ -1050,6 +1201,29 @@
     - ["bless", 9]
     - ["[the]"]
     - ["lord.", 10]
+- word: "judg.5.5#6"
+  helper: ""
+  why: "Κυρίου Ἐλωεί: the name stands beside κυρίου."
+- verse: "judg.5.8"
+  why: "θυρεὸς ἐὰν ὀφθῇ καὶ λόγχη: ἐάν governs both, the shield and the spearhead; the rules read ἐὰν ... καί as \"if also\"."
+  literal:
+    - ["They preferred", [1.001, prefer, "αἱρετίζω"]]
+    - ["new", 3]
+    - ["gods,", 2]
+    - ["when", 4]
+    - ["they battled", 5]
+    - ["cities", 6]
+    - ["of rulers;", 7]
+    - ["if", [9, if]]
+    - ["long shield", [8, long-shield, "θυρεός"]]
+    - ["appear", [10, appear, "ὁράω"]]
+    - ["and", [11, and]]
+    - ["spearhead", 12]
+    - ["in", 13]
+    - ["forty", 14]
+    - ["thousands", 15]
+    - ["in", 16]
+    - ["Israel.", 17]
 - word: "judg.5.11#3"
   english: "of [ones] strumming"
   why: "ἀνακρουομένων with no article: people strumming, whose voice it is."
@@ -1074,6 +1248,42 @@
 - word: "judg.5.14#28.006"
   helper: ""
   why: "ἐνισχύοντος ἡγήσεως: the word between ἐν σκήπτρῳ and the participle belongs to the participle."
+- word: "judg.5.17#12"
+  subject: "he/she/it"
+  why: "Δὰν stands before the question, \"and Dan, why does he sojourn\"."
+- verse: "judg.5.21"
+  why: "ψυχή μου δυνατή: \"my mighty soul\"; the rules set the adjective after \"them\"."
+  literal:
+    - ["Torrent", [1, torrent, "χείμαρρος"]]
+    - ["of Keison", [2, name, "Κεισών"]]
+    - ["cast", [3.001, cast-out, "ἐκβάλλω"]]
+    - ["them", 4]
+    - ["out,", {cont: 3.001}]
+    - ["torrent", [5, torrent, "χείμαρρος"]]
+    - ["of ancients,", 6]
+    - ["torrent", [7, torrent, "χείμαρρος"]]
+    - ["of Keison;", [8, name, "Κεισών"]]
+    - ["my", 12]
+    - ["mighty", [13, mighty, "δυνατός"]]
+    - ["soul", 11]
+    - ["will trample", [9, trample, "καταπατέω"]]
+    - ["them", [10.001, pronoun, "αὐτός"]]
+    - ["and", [13.001, and, "καί"]]
+    - ["my", [13.006, pronoun, "ἐγώ"]]
+    - ["heel", [13.004, absorbed, "ὁ"], [13.005, heel, "πτέρνα"]]
+    - ["will level", [13.002, level, "ὁμαλίζω"]]
+    - ["them.", [13.003, pronoun, "αὐτός"]]
+- verse: "judg.5.22"
+  why: "ἰσχυροὶ αὐτοῦ: his strong ones, the subject of ἔσπευσαν."
+  literal:
+    - ["At that time", 1]
+    - ["heels", [3, heel, "πτέρνα"]]
+    - ["of horse", 4]
+    - ["were cut away,", [2.001, cut-away, "ἀποκόπτω"]]
+    - ["in haste", 5]
+    - ["his/its", 8]
+    - ["strong [ones]", 7]
+    - ["hastened.", [6, hasten, "σπεύδω"]]
 - word: "judg.5.23#2.005"
   english: "[ones] residing in"
   why: "κατοικοῦντες is the subject of ἴδοιεν: those who live in Μαζώρ."
@@ -1096,6 +1306,9 @@
     - ["in", 11]
     - ["tents", 12]
     - ["may she be blessed.", [13, bless, "εὐλογέω"]]
+- word: "judg.5.25#8.003"
+  sense: bring-near
+  why: "προσήγγισεν βούτυρον: with an object, she brings it near."
 - verse: "judg.5.26"
   why: "τῇ σφύρᾳ διήλασε: the hammer is what she drives through with; the hands and the acts are hers, and the head and temple his."
   literal:
@@ -1127,6 +1340,9 @@
     - ["and", [23.001, and, "καί"]]
     - ["completed", [23.002, complete, "συντελέω"]]
     - ["Seisara.", [23.003, unrendered, "ὁ"], [23.004, name, "Σεισαρά"]]
+- word: "judg.5.27#21.003"
+  subject: "he/she/it"
+  why: "ταλαίπωρος goes with the man who leaped, \"leaped wretched\"."
 - word: "judg.5.29#2"
   after: "[women]"
   why: "σοφαί is the subject: wise [women], of those ruling with her."
@@ -1136,6 +1352,10 @@
 - word: "judg.5.30#8.002"
   helper: ""
   why: "φιλιάζων φίλοις: the friends are the verb's object in English."
+- word: "judg.5.30#20"
+  english: "they"
+  before: "[are]"
+  why: "βάμματα ποικιλτῶν αὐτά: a clause with no verb."
 - word: "judg.6.2#8"
   sense: make
   why: "ἐποίησαν ἑαυτοῖς μάνδρας: folds are made, not done."
@@ -1151,6 +1371,9 @@
 - word: "judg.6.11#16"
   helper: ""
   why: "ἐν τῇ Ἰωὰς πατρός: in apposition to the genitive Ἰωάς, as the rules have it before ἐν γῇ."
+- word: "judg.6.11#28"
+  english: "fleeing out"
+  why: "εἰς ἐκφυγεῖν: the infinitive after a preposition."
 - verse: "judg.6.12"
   why: "Κύριος μετὰ σοῦ is the angel's greeting, with no verb; the rules made Κύριος the one who speaks."
   literal:
@@ -1272,6 +1495,18 @@
 - word: "judg.6.27#37"
   english: "by night"
   why: "νυκτός: genitive of time, by night."
+- word: "judg.6.29#19.001"
+  english: "they said,"
+  why: "εἶπον opens their answer; Γεδεών has a capital as a name, so the rules set no comma."
+- word: "judg.6.31#20"
+  english: "will you"
+  why: "The second question of the two: the English verb comes round its subject."
+- word: "judg.6.31#21"
+  english: "save"
+  why: "The second question of the two: \"will you save him?\"."
+- word: "judg.6.31#39"
+  english: "his"
+  why: "τὸ θυσιαστήριον αὐτοῦ: Baal's."
 - word: "judg.6.31#39.003"
   sense: why
   why: "τί with an intransitive verb asks the reason: why do you rally to him?"
@@ -1299,6 +1534,9 @@
 - word: "judg.7.5#41.004"
   english: "himself"
   why: "καθ’ ἑαυτόν: πᾶς ὃς ἐὰν κάμψῃ, a man."
+- word: "judg.7.8#29.001"
+  helper: ""
+  why: "ἐκράτησεν takes the genitive: the three hundred he kept."
 - verse: "judg.7.14"
   why: "Οὐκ ἔστιν αὕτη ἀλλ’ ἢ ῥομφαία Γεδεών: not [anything] rather than (as Genesis 28:17); the phrase's bare \"rather\" would deny it; and Γεδεών is a genitive with υἱοῦ."
   literal:
@@ -1461,6 +1699,46 @@
 - word: "judg.8.5#21.001"
   tag: "V-PAI-3P"
   why: "ὅτι πεινῶσιν: \"because they hunger\"; the form row is the participle."
+- word: "judg.8.5#30"
+  helper: ""
+  why: "βασιλέων Μαδιάμ stands beside the two names."
+- word: "judg.8.10#4.003"
+  english: "hidden"
+  why: "ἦσαν κεκρυμμένοι, passive: they were hidden."
+- verse: "judg.8.11"
+  why: "ἡ παρεμβολή is the subject of πεποιθυῖα; and ὁδὸν κατοικούντων is the way of those who live in tents."
+  literal:
+    - ["And", 1]
+    - ["Gedeon", 3]
+    - ["went up", 2]
+    - ["way", 4]
+    - ["of [ones] residing", [6.001, reside, "κατοικέω"]]
+    - ["in", 7]
+    - ["tents", 8]
+    - ["of easts", 10]
+    - ["of Nabaith", [11, unrendered], [12.001, name, "Ναβαίθ"]]
+    - ["out of", [12.002, out-of, "ἐκ"]]
+    - ["opposite", [12.003, opposite, "ἐναντίος"]]
+    - ["Zebee", [12.004, name, "Ζέβεε"]]
+    - ["and", 13]
+    - ["Salmana;", [14.001, name, "Σαλμανά"]]
+    - ["but", [14.003, but, "δέ"]]
+    - ["the encampment", [14.002, the, "ὁ"], [14.004, encampment, "παρεμβολή"]]
+    - ["of Kedmiei", [14.005, name, "Κεδμιεί"]]
+    - ["was", [14.006, be, "εἰμί"]]
+    - ["in", [14.007, in, "ἐν"]]
+    - ["Nabaith,", [14.008, unrendered, "ὁ"], [14.009, name, "Ναβαίθ"]]
+    - ["and", 15]
+    - ["the encampment", [15.002, the, "ὁ"], [15.003, encampment, "παρεμβολή"]]
+    - ["[was]"]
+    - ["having relied;", [15.001, rely, "πείθω"]]
+    - ["and", [15.004, and, "καί"]]
+    - ["Gedeon", [16.001, name, "Γεδεών"]]
+    - ["struck", 16]
+    - ["the encampment", 17, 18]
+    - ["upon", [21.001, upon, "ἐπί"]]
+    - ["which", [22, which, "ὅς"]]
+    - ["they had relied.", [23.001, rely, "πείθω"]]
 - word: "judg.8.11#6.001"
   english: "of [ones] residing"
   why: "κατοικούντων with no article: people who live in tents."
@@ -1717,6 +1995,45 @@
 - word: "judg.9.25#24"
   subject: "it"
   why: "ἀπηγγέλη τῷ Ἀβειμέλεχ: impersonal; what is reported is the deed."
+- verse: "judg.9.28"
+  why: "οὐχ υἱὸς Ἰεροβάαλ, καὶ Ζεβούλ, ... κατεδουλώσατο ...; one question: did the two of them not subjugate the men of Ἑμμώρ?"
+  literal:
+    - ["And", 1]
+    - ["Gaad", [3, name, "Γάαδ"]]
+    - ["son", 4]
+    - ["of Abed", [5.001, name, "Ἀβέδ"]]
+    - ["said,", 2]
+    - ["Who", 6]
+    - ["is", 7]
+    - ["Abimelech", [8, name, "Ἀβιμέλεχ"]]
+    - ["and", 9]
+    - ["who", 10]
+    - ["is", 11]
+    - ["son", 12]
+    - ["of Sychem", 13]
+    - ["that", [14, that]]
+    - ["we will slave for", [15, slave, "δουλεύω"]]
+    - ["him?", 16]
+    - ["Did", [28.001, subjugate, "καταδουλόω"]]
+    - ["son", 18]
+    - ["of Ierobaal,", [19, name, "Ἰεροβάαλ"]]
+    - ["and", 20]
+    - ["Zeboul,", [21, name, "Ζεβούλ"]]
+    - ["appointed", [23.001, appoint, "τάσσω"]]
+    - ["to him", [23.002, pronoun, "αὐτός"]]
+    - ["his", 25]
+    - ["bondman,", [24, bondman, "δοῦλος"]]
+    - ["not", 17]
+    - ["subjugate", {cont: 28.001}]
+    - ["the men", [28.002, the, "ὁ"], [28.003, man, "ἀνήρ"]]
+    - ["of Emmor", [29, name, "Ἐμμώρ"]]
+    - ["father", 30]
+    - ["of Sychem?", 31]
+    - ["And", 32]
+    - ["what", 33]
+    - ["that", [34, that]]
+    - ["we will slave for", [35, slave, "δουλεύω"], 37]
+    - ["him?", 36]
 - word: "judg.9.28#28.001"
   subject: ""
   why: "Ζεβούλ, with the participle after it, is the subject."
@@ -2050,6 +2367,12 @@
 - word: "judg.11.6#10.001"
   english: "[one] governing"
   why: "εἰς ἡγούμενον: the participle as a noun, him who governs."
+- word: "judg.11.9#23"
+  english: "will I"
+  why: "A question: will I be your head?"
+- word: "judg.11.9#25.001"
+  english: "be"
+  why: "A question: will I be your head?"
 - word: "judg.11.11#19.001"
   english: "[one] governing"
   why: "εἰς ἡγούμενον: the participle as a noun, him who governs."
@@ -2123,6 +2446,15 @@
     - ["battled", [24.001, battle, "πολεμέω"]]
     - ["with", [24.002, with, "μετά"]]
     - ["Israel.", 25]
+- word: "judg.11.23#16"
+  english: "will you"
+  why: "A question: and will you inherit him?"
+- word: "judg.11.23#17"
+  english: "inherit"
+  why: "A question: and will you inherit him?"
+- word: "judg.11.24#11"
+  english: "will you inherit"
+  why: "A question with οὐχί: these will you not inherit?"
 - verse: "judg.11.25"
   why: "μὴ μάχῃ ἐμαχέσατο ... ἢ πολεμῶν ἐπολέμησεν αὐτοῖς ...; questions expecting no: the auxiliary goes before the subject; the first is verbless, [are]; and τοῦ δικασαμένου stands beside τοῦ βασιλέως."
   literal:
@@ -3100,6 +3432,47 @@
     - ["into", [28.001, into, "εἰς"]]
     - ["our", [28.004, pronoun, "ἐγώ"]]
     - ["hands.", [28.002, absorbed, "ὁ"], [28.003, hand, "χείρ"]]
+- verse: "judg.16.24"
+  why: "Κύριος ὁ θεὸς ἡμῶν in the mouth of the Phylistines is their own god (16:23), lowercase (owner, 2026-12-05, #86, O8); the rules gave the Lord's title."
+  literal:
+    - ["And", 1]
+    - ["they called", [3.001, call, "καλέω"]]
+    - ["Sampson", [3.002, unrendered, "ὁ"], [3.003, name, "Σαμψών"]]
+    - ["out of", [3.004, out-of, "ἐκ"]]
+    - ["the prison", [3.005, the, "ὁ"], [3.006, prison, "δεσμωτήριον"]]
+    - ["and", [3.007, and, "καί"]]
+    - ["were mocking", [3.008, mock, "ἐμπαίζω"]]
+    - ["him", [3.009, pronoun, "αὐτός"]]
+    - ["in sight of", [3.010, in-sight-of, "ἐνώπιον"]]
+    - ["them", [3.011, pronoun, "αὐτός"]]
+    - ["and", [3.012, and, "καί"]]
+    - ["the people", 4, 5]
+    - ["saw", [3.013, see, "ὁράω"]]
+    - ["Sampson,", [8, unrendered], [9.001, name, "Σαμψών"]]
+    - ["and", [9.002, and, "καί"]]
+    - ["they lauded", [9.003, laud, "αἰνέω"]]
+    - ["their", 10]
+    - ["gods,", [9.004, absorbed, "ὁ"], [9.005, other-god, "θεός"]]
+    - ["and", [11.001, and, "καί"]]
+    - ["said,", [11.002, say, "λέγω"]]
+    - ["The lord", [12.001, lord, "κύριος"], 13]
+    - ["our", 15]
+    - ["god", [14, other-god]]
+    - ["handed over", 12]
+    - ["our", 18]
+    - ["enemy", [16, absorbed], 17]
+    - ["in", 19]
+    - ["our", 21]
+    - ["hand,", 20]
+    - ["and", [21.001, and, "καί"]]
+    - ["the [one]", 22]
+    - ["devastating", [23.001, devastate, "ἐξερημόω"]]
+    - ["our", 26]
+    - ["land", [24, absorbed], [25, land]]
+    - ["who", [28.001, who, "ὅστις"]]
+    - ["multiplied", [29, multiply, "πληθύνω"]]
+    - ["our", 32]
+    - ["wounded.", [30, absorbed], [31, wounded, "τραυματίας"]]
 - word: "judg.16.25#8.001"
   tag: "V-2AAI-3P"
   why: "The Phylistines speak."
@@ -3210,6 +3583,9 @@
     - ["in", 43]
     - ["his", 46]
     - ["life.", [44, absorbed], 45]
+- word: "judg.17.3#18.001"
+  helper: "with"
+  why: "Ἁγιασμῷ ἡγίασα: the noun strengthens its own verb, as δεσμῷ δήσομεν (15:13)."
 - word: "judg.17.3#35.001"
   sense: bring-back
   why: "ἐπιστρέψω σοι αὐτό: she gives the silver back."
