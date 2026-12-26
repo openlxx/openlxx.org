@@ -364,7 +364,8 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   the edition numbers some names otherwise than our text: its 23:30
   (τοῦ Ἐφραθαίου) is the end of our 23:29, its 23:31 our 23:31a, its 23:40
   our 23:30 and its 23:41 our 23:31b. The leaf files keep the page's
-  numbers, so those notes match no words (`unmatched`).
+  numbers, and the rows give ours (`BM_NUMBERS` and `BM_HALVED` in
+  `src/gsb/brooke-mclean-cli.ts`).
 
 **The Lucianic manuscripts** (#222 rule 4), from the list of manuscripts
 (II.1 leaves 11-12, read on the scan; II.2 leaf 13 keeps the symbols for

@@ -70,11 +70,14 @@ const BM_NUMBERS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
     "24:30": "24:31",
     "24:30a": "24:31a",
   },
+  // (Swete's page has a second 23:31 at the end of the list)
+  "2kgdms": { "23:30": "23:40", "23:31#2": "23:41" },
 };
 
-/** A verse of Swete's the edition prints as two: his number, the second's and its first word (he prints `21, 22` as one). */
+/** A verse of Swete's the edition prints as two: his number, the second's and its first word (he prints `21, 22` as one, and ends 2 Kingdoms 23:29 with τοῦ Ἐφραθαίου). */
 const BM_HALVED: Readonly<Record<string, readonly [ref: string, second: string, word: number]>> = {
   josh: ["12:21", "12:22", 5],
+  "2kgdms": ["23:29", "23:30", 8],
 };
 
 /** BOOK's verses in our text (`sweteVersesOf`) by the edition's own numbers. */

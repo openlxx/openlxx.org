@@ -954,6 +954,20 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  it("takes the edition's own numbers in the list of 2 Kingdoms 23, the rows ours (#457)", () => {
+    const { verses, common } = bmVerses("2kgdms");
+    const at = (ref: string) => [verses.get(ref)?.split(" ")[0], common?.get(ref)?.[0]?.join("#")];
+    expect(["23:28", "23:29", "23:30", "23:31", "23:32", "23:40", "23:41"].map(at)).toEqual([
+      ["Ἐλλὼν", "23:28#1"],
+      ["Ἐσθαεὶ", "23:29#1"],
+      ["τοῦ", "23:29#8"],
+      ["Ἀσβὼθ", "23:31a#1"],
+      ["Ἐμασοὺ", "23:32#1"],
+      ["Ἁδαοὶ", "23:30#1"],
+      ["Γαδαβιὴλ", "23:31b#1"],
+    ]);
+  });
+
   it("takes the words moved for the lemma where other readings follow (Deut 23:18, 3:28)", () => {
     const parsed = parseBmLeaf(
       "# s leaf 1 (printed page 1)\n# witnesses ABNbmow\n" +
