@@ -166,13 +166,6 @@ export function readGreekTable(path: string): TableVerse[] {
 
 // ---- Our own text (#222, #452): Swete's words but for those data/text/ changes
 
-/**
- * The books that still read Swete's text: rule 4 puts words into them that
- * have no lemma, tag or gloss yet. Take a book off to move its literal layer,
- * database and pages to our text (#452; the steps are in data/literal/README.md).
- */
-export const STILL_SWETE: ReadonlySet<string> = new Set(["judg"]);
-
 /** A word where our text is not Swete's: one it leaves out, one put in, or one of his it corrects. */
 export interface Departure {
   readonly ref: string;
@@ -258,13 +251,12 @@ export function ourText(
   return { verses, departures };
 }
 
-/** BOOK's Greek as its literal layer and pages have it: our text, or Swete's in a book with no data/text file or in STILL (STILL_SWETE). */
-export function readBookText(book: BookRow, still = STILL_SWETE): BookText {
+/** BOOK's Greek as its literal layer and pages have it: our text, or Swete's in a book with no data/text file. */
+export function readBookText(book: BookRow): BookText {
   const path = greekTablePath(book);
   const swete = existsSync(path) ? readGreekTable(path) : [];
   const stem = `data/text/${bookFileStem(book)}`;
-  if (still.has(bookField(book, "id")) || !existsSync(`${stem}.words.tsv`))
-    return { swete, verses: swete, departures: [] };
+  if (!existsSync(`${stem}.words.tsv`)) return { swete, verses: swete, departures: [] };
   const rows = (p: string) => readLines(p).slice(1).map(splitTab);
   const texts = rows(`${stem}.tsv`).map(
     ([c, v, text = ""]) => [`${bookField(book, "id")}.${c}.${v}`, text] as const

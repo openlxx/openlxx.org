@@ -73,7 +73,8 @@ const msOf = (base: string, book: string): readonly string[] => {
 /**
  * A place the rule cannot settle, decided by hand in data/text/decisions.tsv
  * (`read 54`): every unit that touches WORDS of REF (`3.1`: the gap after
- * word 3) is read as the manuscript READING has it, or as B.
+ * word 3) is read as the manuscript READING has it, or as B. A further row in
+ * the unit that names another sets only its own words.
  */
 export interface Read {
   readonly book: string;
@@ -1040,12 +1041,16 @@ export function decide(
   reads: readonly Read[] = []
 ): Unit[] {
   const ours = words.map((w) => w.word);
-  const touches = (r: Read, lo: number, hi: number): boolean => {
+  const slotsOf = (r: Read): readonly [from: number, to: number] => {
     const { first, last } = firstLast(r.words);
     // (`3.1` names the gap after word 3, where the group puts words in)
     const slot = (n: number) => (Number.isInteger(n) ? wordSlot(n) : 2 * Math.floor(n));
     // (words put in after the verse's last word have no word to name but it)
-    return slot(first) <= hi && lo <= slot(last) + (last === ours.length ? 1 : 0);
+    return [slot(first), slot(last) + (last === ours.length ? 1 : 0)];
+  };
+  const touches = (r: Read, lo: number, hi: number): boolean => {
+    const [from, to] = slotsOf(r);
+    return from <= hi && lo <= to;
   };
   // `rell` is not of a manuscript that another note names for a wider stretch
   // (2 Kgdms 23:18), but it is of one that only moves words past these (18:11)
@@ -1266,7 +1271,7 @@ export function decide(
       unclear: unclear.join("; "),
       apparatus,
     };
-    const read1 = reads.find((r) => touches(r, lo, hi));
+    const [read1, ...more] = reads.filter((r) => touches(r, lo, hi));
     if (!read1) return unit;
     const decided = `${because || why}; decided in text/decisions.tsv`;
     if (read1.reading === "B")
@@ -1274,22 +1279,47 @@ export function decide(
     // (Holmes–Parsons' where Brooke–McLean's note could not be put on our words, and
     // left the manuscript with B's: Judg 7:1)
     const printed = own.get(read1.reading);
-    const theirs =
+    const whole =
       printed && keyOf(printed, lo, hi, ours) === bKey
         ? (alt.get(read1.reading) ?? printed)
         : printed;
-    if (!theirs) throw new Error(`${book} ${verse} ${read1.words}: no reading of ${read1.reading}`);
+    if (!whole) throw new Error(`${book} ${verse} ${read1.words}: no reading of ${read1.reading}`);
+    // (the words of a further row, and the gap after them, as its own manuscript has
+    // them: Judg 1:14, where 54 has a slip in the last two)
+    const also = more.filter((r) => r.reading !== read1.reading);
+    const mix = <T>(first: ReadonlyMap<number, T>, of: (ms: string) => ReadonlyMap<number, T>) =>
+      also.reduce((v, r) => {
+        const [from, to] = slotsOf(r);
+        const inside = ([k]: readonly [number, T]) =>
+          k >= from && k <= (to % 2 === 1 ? to + 1 : to);
+        return new Map([...[...v].filter((c) => !inside(c)), ...[...of(r.reading)].filter(inside)]);
+      }, first);
+    // (words left out side by side have what stands for them in one place, after the last)
+    for (const r of also) {
+      const [from, to] = slotsOf(r);
+      const run = (a: number, b: number) => whole.get(a) === "-" && whole.get(b) === "-";
+      if (run(from - 2, from) || run(to, to + 2))
+        throw new Error(
+          `${book} ${verse} ${r.words}: cuts a run of words ${read1.reading} replaces`
+        );
+    }
+    const theirs = mix(whole, (ms) => {
+      const v = ms === "B" ? new Map<number, string>() : own.get(ms);
+      if (!v) throw new Error(`${book} ${verse}: no reading of ${ms}`);
+      return v;
+    });
     const key = keyOf(theirs, lo, hi, ours);
     const like = [
       ...new Set([
         ...(theirs === printed ? [] : [read1.reading]),
+        ...also.map((r) => r.reading).filter((ms) => ms !== "B"),
         ...[...own].filter(([, v]) => keyOf(v, lo, hi, ours) === key).map(([ms]) => ms),
       ]),
     ];
     return {
       ...unit,
       adopted: key === bKey ? null : theirs,
-      leads: leadsOf(read1.reading),
+      leads: mix(leadsOf(read1.reading), leadsOf),
       result: key === bKey ? "not applied" : "adopted",
       why: decided,
       reading: textOf(theirs, lo, hi, ours).join(" ") || "(nothing)",

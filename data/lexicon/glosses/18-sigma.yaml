@@ -423,6 +423,13 @@
       gloss: ["decayed"]
       why: "(LXX, supplied.) Unsound, rotten: χαλκὸν δὲ ὥσπερ ξύλον σαθρόν (Job 41:27). \"Decayed\" keeps it apart from σήπω \"rot\"."
 
+- lemma: "σαθρόω"
+  senses:
+    - sense: make-decayed
+      verb: ["make decayed", "made decayed", "made decayed"]
+      gloss: ["make decayed", "made decayed", "makes decayed", "making decayed"]
+      why: "(LXX, supplied.) To make rotten or unsound, the verb of σαθρός \"decayed\": ἐσάθρωσαν καὶ ἔθλασαν τοὺς υἱοὺς Ἰσραήλ (Judges 10:8)."
+
 - lemma: "Σαιά"
   senses:
     - sense: name
@@ -2632,6 +2639,13 @@
       gloss: ["Semathei"]
       why: "Greek Σεμαθεί (1 Chronicles 12:20), transliterated by the #182 scheme: Semathei."
 
+- lemma: "Σεμεγάρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Semegar"]
+      why: "The Lucianic manuscripts' form of the name at Judges 3:31, where Swete prints Σαμαγάρ: a different form of the name, so its own lemma (#197). Greek Σεμεγάρ, transliterated by the #182 scheme: Semegar."
+
 - lemma: "Σεμεγών"
   senses:
     - sense: name
@@ -3004,6 +3018,13 @@
       gloss: ["Sephei"]
       why: "Greek Σεφεί (1 Kingdoms 19:22), transliterated by the #182 scheme: Sephei."
 
+- lemma: "Σεφεινά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Sepheina"]
+      why: "Where the men of Ἐφράιμ came, in the Lucianic manuscripts (Judges 12:1, ἦλθον εἰς Σεφεινά), where Swete has βορρᾶν \"north\". Greek Σεφεινά, transliterated by the #182 scheme: Sepheina."
+
 - lemma: "Σεφέκ"
   senses:
     - sense: name
@@ -3256,6 +3277,13 @@
       intransitive: true
       gloss: ["rot", "rotted", "rots", "rotting"]
       why: "To make rotten; the passive, to rot, decay: ἕως ἂν σαπῶσιν αὐτοῦ αἱ σάρκες (Job 33:21); James 5:2 ὁ πλοῦτος ὑμῶν σέσηπεν. The passive is rendered active, \"rot\". (LXX form supplied.)"
+
+- lemma: "Σηρώθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Seroth"]
+      why: "The Lucianic manuscripts' form of the name at Judges 3:26, where Swete prints Σετειρῶθα: a different form of the name, so its own lemma (#197). A place in the Greek: διεσώθη εἰς Σηρώθ. Greek Σηρώθ, transliterated by the #182 scheme: Seroth."
 
 - lemma: "Σήρων"
   senses:
@@ -4456,6 +4484,13 @@
       gloss: ["Soudei"]
       why: "Greek Σουδεί (Numbers 13:10), transliterated by the #182 scheme: Soudei. One person in the Greek: Γουδιὴλ υἱὸς Σουδεί (Numbers 13:10)."
 
+- lemma: "Σουδείν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Soudein"]
+      why: "The Lucianic manuscripts' form of the name at Judges 7:25, where Swete prints Σούρ: a different form of the name, so its own lemma (#197). A place in the Greek: ἀπέκτειναν τὸν Ὠρὴβ ἐν Σουδείν. Greek Σουδείν, transliterated by the #182 scheme: Soudein."
+
 - lemma: "Σουδίας"
   senses:
     - sense: name
@@ -5440,6 +5475,10 @@
       verb: ["set up pillar", "set up pillar", "set up pillar"]
       gloss: ["set up pillar", "sets up pillar", "setting up pillar"]
       why: "(LXX, supplied.) To set up a pillar (στήλη \"pillar\") as a memorial: Στήλωσον, Ἰσραήλ, ὑπὲρ τῶν τεθνηκότων (2 Kingdoms 1:19), the first words of David's lament."
+    - sense: post
+      verb: ["post", "posted", "posted"]
+      gloss: ["post", "posted", "posts", "posting"]
+      why: "(LXX sense, supplied.) Passive, to be set up standing like a pillar, of men: ἐστηλωμένοι παρὰ τὴν θύραν (Judges 18:16), the six hundred by the door, where Swete has ἑστῶτες. Chosen by form row."
 
 - lemma: "στήμων"
   senses:
@@ -9213,6 +9252,13 @@
     - sense: sorek
       gloss: ["sorek"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: ἐφύτευσα ἄμπελον σωρήκ (Isaiah 5:2), a kind of vine planted in the vineyard of the song. The Greek does not translate it, so the English transliterates it (as μαασαναί \"maasanai\"), lowercase, kept apart from the valley name Ἁλσωρήχ \"Sorek\"."
+
+- lemma: "Σωρήχ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Sorech"]
+      why: "The Lucianic manuscripts' form of the name at Judges 16:4, where Swete prints Ἁλσωρήχ: a different form of the name, so its own lemma (#197). A place in the Greek: ἐπὶ τοῦ χειμάρρου Σωρήχ. Greek Σωρήχ, transliterated by the #182 scheme: Sorech."
 
 - lemma: "Σώρθ"
   senses:

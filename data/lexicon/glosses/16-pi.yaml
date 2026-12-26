@@ -1451,6 +1451,10 @@
       verb: ["carry aside", "carried aside", "carried aside"]
       gloss: ["carry aside", "carried aside", "carries aside", "carrying aside"]
       why: "(LXX, supplied.) To bring along, carry aside, carry away; passive, to be carried off, swept aside: David καὶ παρεφέρετο ἐν ταῖς χερσὶν αὐτοῦ, \"was being carried aside in his hands\", feigning madness at Gath (1 Kingdoms 21:13); Mark 14:36 παρένεγκε τὸ ποτήριον; Hebrews 13:9 μὴ παραφέρεσθε. The compound of φέρω \"carry\", with \"aside\" for παρά."
+    - sense: carry-along
+      verb: ["carry along", "carried along", "carried along"]
+      gloss: ["carry along", "carried along", "carries along", "carrying along"]
+      why: "(LXX sense, supplied.) To carry with one, of baggage: τὰς σκηνὰς αὐτῶν παρέφερον (Judges 6:5), Μαδιάμ coming up with tents and camels. Chosen by form row."
 
 - lemma: "παραφορά"
   senses:
@@ -3528,6 +3532,12 @@
     - sense: scraping
       gloss: ["scraping", "scrapings"]
       why: "What is wiped off all round (περί + ψάω \"wipe\"), a scraping, a thing thrown away as worthless: ἀλλὰ περίψημα τοῦ παιδίου ἡμῶν γένοιτο (Tobit 5:19), let the money be as refuse beside the child; 1 Corinthians 4:13 περίψημα πάντων. \"Scraping\" keeps the image and keeps it apart from περικάθαρμα \"offscouring\"."
+
+- lemma: "περίψυκτος"
+  senses:
+    - sense: cherished
+      gloss: ["cherished"]
+      why: "(LXX, supplied.) From περιψύχω, to fan and cool, and so to tend and cherish: μονογενὴς αὐτῷ ἀγαπητή, περίψυκτος αὐτῷ (Judges 11:34, the Lucianic text), Iephthae's only daughter. Shares \"cherished\" with στέργω."
 
 - lemma: "περκάζω"
   senses:
@@ -5854,6 +5864,13 @@
       gloss: ["progress", "progressed", "progresses", "progressing"]
       why: "(LXX, supplied.) To go forward, be advanced (ἥκω \"come\" with πρό): τὴν ἡλικίαν προήκων (4 Maccabees 5:4), Eleazaros advanced in age. \"Progress\" because προβαίνω has \"advance\"."
 
+- lemma: "προθερίζω"
+  senses:
+    - sense: harvest-beforehand
+      verb: ["harvest beforehand", "harvested beforehand", "harvested beforehand"]
+      gloss: ["harvest beforehand", "harvested beforehand", "harvests beforehand", "harvesting beforehand"]
+      why: "(LXX, supplied.) To harvest before (θερίζω \"harvest\"): τὰ προτεθερισμένα ἀπὸ τῆς στοιβῆς (Judges 15:5), the grain already cut, beside the standing ears."
+
 - lemma: "πρόθεσις"
   senses:
     - sense: setting-forth
@@ -6022,6 +6039,12 @@
       verb: ["rank above", "ranked above", "ranked above"]
       gloss: ["rank above", "ranked above", "ranks above", "ranking above"]
       why: "(LXX, supplied.) To judge one thing before another, prefer (πρό + κρίνω), with the genitive of what is placed below: προέκρινα αὐτὴν σκήπτρων καὶ θρόνων (Wisdom 7:8). \"Rank above\", apart from προαιρέω \"prefer\" (7:10)."
+
+- lemma: "πρόκωπος"
+  senses:
+    - sense: ready-drawn
+      gloss: ["ready-drawn"]
+      why: "(LXX, supplied.) Held by the hilt, of a sword drawn and ready (πρό + κώπη, its handle): ἔρριψεν τὴν ψυχὴν αὐτοῦ πρόκωπον ἐξ ἐναντίας (Judges 9:17, the Lucianic text), he flung his soul at the enemy like a drawn sword. \"Ready-drawn\" to keep it apart from the \"drawn\" of σπάω."
 
 - lemma: "προλαμβάνω"
   senses:
@@ -6493,6 +6516,9 @@
     - sense: approach
       gloss: ["approach", "approached", "approaches", "approaching"]
       why: "(LXX, supplied.) To come near to, approach (Genesis 33:6-7, the maidservants, Leah and Rachel approached and bowed down; Mark 2:4 in some texts). Kept apart from ἐγγίζω \"draw near\"."
+    - sense: bring-near
+      gloss: ["bring near", "brought near", "brings near", "bringing near"]
+      why: "(LXX sense.) With an object, to bring a thing near: προσήγγισεν βούτυρον (Judges 5:25, the Lucianic group), Iael serving Seisara. \"Approached butter\" would have her walk up to it."
 
 - lemma: "προσεγκρούω"
   senses:
@@ -8095,6 +8121,12 @@
     - sense: flash
       gloss: ["flash", "flashed", "flashes", "flashing"]
       why: "(LXX, supplied.) To signal by fire, light a beacon (πυρσός \"torch, beacon\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28). \"Flash\" because σημασία has \"signal\", ἐκκαίω \"kindle\" and φλέγω \"flare\"."
+
+- lemma: "πυρσός"
+  senses:
+    - sense: fire-beacon
+      gloss: ["fire-beacon", "fire-beacons"]
+      why: "(LXX, supplied.) A signal fire: ἀρεῖτε πυρσὸν εἰς ὕψος (Judges 20:31), what the men in ambush at Γαβαά are to raise; 20:38 and 20:40. \"Beacon\" alone is σημείωσις's."
 
 - lemma: "πυρφόρος"
   senses:
