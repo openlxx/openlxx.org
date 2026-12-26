@@ -270,7 +270,21 @@ describe("rule 4", () => {
     expect(report[0].slice(4, 9)).toEqual(["adopted", "", "19 108 93", "", "82 127: (nothing)"]);
   });
 
-  it("does not count `rell`, at a place decided by hand, for one named for a wider stretch (2 Kgdms 23:18)", () => {
+  it("counts `rell` for a manuscript another note only moves words past these for: it does not read B (2 Kgdms 18:11)", () => {
+    const { report } = run([
+      `2kgdms|10:2|150|1|1|ελεος|10:2|2|ἔλεος|o|transposition||υιου|post|ok`,
+      `2kgdms|10:2|150|1|2|μετα|10:2|3|μετὰ|rell|substitution||προς||ok`,
+    ]);
+    expect(report[0].slice(3, 5)).toEqual(["ἔλεος προς Ἁννὼν υἱοῦ", "adopted"]);
+    expect(report[0].slice(6, 10)).toEqual([
+      "19 108 93 127",
+      "",
+      "",
+      "82: rell brooke-mclean 150:1:2: two readings of one place",
+    ]);
+  });
+
+  it("does not count `rell` for a manuscript another note names for a wider stretch (2 Kgdms 23:18)", () => {
     const verse = ["ἔλεος", "μετὰ", "Ἁννὼν"].map((word, i) => ({
       ref: "2kgdms.10.2",
       n: i + 1,
@@ -289,17 +303,38 @@ describe("rule 4", () => {
       dictionary([]),
       new Map([[150, { extant: new Set(["127"]), notes: new Map(), printed: new Map() }]])
     );
-    const of = (words?: string) =>
-      decide(
+    const units = decide("2kgdms", "10:2", verse, cited, () => false);
+    expect(units.map((u) => [u.reading, u.support, u.unclear])).toEqual([
+      ["λογοσ προσ", "127", ""],
+    ]);
+  });
+
+  it("puts a word moved `post ελεος 2°` after that ἔλεος where the word stands twice (4 Kgdms 3:22)", () => {
+    const verse = ["ἔλεος", "μετὰ", "ἔλεος", "Ναάς"].map((word, i) => ({
+      ref: "2kgdms.10.2",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    const read = (note: string) => {
+      const { cites: cited } = cites(
+        "brooke-mclean",
         "2kgdms",
-        "10:2",
-        verse,
-        cited,
-        () => false,
-        words ? [{ book: "2kgdms", ref: "10:2", words, reading: "127" }] : []
-      ).map((u) => [u.result, u.reading, u.unclear]);
-    expect(of()[0][2]).toMatch(/^127: .*two readings of one place/u);
-    expect(of("1-2")).toEqual([["adopted", "λογοσ προσ", ""]]);
+        [row("2kgdms|10:2|150|1|1|μετα|10:2|2|μετὰ|b|transposition||ελεος|post|ok")],
+        new Map([["10:2", verse]]),
+        [{ book: "2kgdms", from: "10:1", to: "24:25" }],
+        dictionary([]),
+        new Map([[150, { extant: new Set(), notes: new Map([["1:1", note]]), printed: new Map() }]])
+      );
+      return cited.map((c) => [c.s, c.e, c.seq?.join(" ")]);
+    };
+    const twice = (x: unknown) => [x, x];
+    expect(read("μετα] post ελεος 2° b")).toEqual(twice([2, 3, "ἔλεος μετὰ"]));
+    expect(read("μετα] post ελεος 1° b")).toEqual(twice([1, 2, "ἔλεος μετὰ"]));
+    // no place given, or one the verse lacks: not placed
+    expect(read("μετα] post ελεος b")).toEqual(twice([2, 2, undefined]));
+    expect(read("μετα] post ελεος 3° b")).toEqual(twice([2, 2, undefined]));
   });
 
   it("counts a witness's own words inside a reading with that reading, and prints the commonest", () => {
@@ -352,6 +387,9 @@ describe("rule 4", () => {
     expect(spelling("συνλυσων")).toBe(spelling("συλλυσων"));
     expect(spelling("οὐχ")).toBe(spelling("οὐκ"));
     expect(spelling("ἐστιν")).toBe(spelling("εστι"));
+    expect(spelling("δυναμει")).toBe(spelling("δυναμι"));
+    // the dative of a word in -σις and its accusative are two forms (2 Kgdms 16:12)
+    expect(spelling("ταπείνωσιν")).not.toBe(spelling("ταπεινώσει"));
   });
 
   it("reads Judges with its own group, g l n o w and the uncials K and Z, into its own report", () => {

@@ -437,7 +437,8 @@ view shows whole.
   `text/NN-<id>.words.tsv`), `decision` (`keep`: a ruling that the words
   stay, for the reason in `why`; `hold`: the omission would break the
   sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
-  units that touch the words are read as that manuscript of the group has them; `read B`: they stay as B has them;
+  units that touch the words (the verse's last word reaches those put in after it)
+  are read as that manuscript of the group has them; `read B`: they stay as B has them;
   `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
   rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
   and `point none`, #448: the point after that word of the finished text)
@@ -527,9 +528,10 @@ departs from Swete only by rule 2.
   `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
   name, but not for one that another note names as leaving out the words
-  (Judg 18:3), nor, at words `text/decisions.tsv` has a `read` for, for one
-  that another note names for a wider stretch (2 Kgdms 23:18; everywhere, that
-  would change 90 verses, #440). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
+  (Judg 18:3) or for a wider stretch (2 Kgdms 23:18, #450). A note that only
+  moves words past these does not count as one (2 Kgdms 18:11), and a word
+  noted `post υδατα 2°` goes after the second ὕδατα of the verse (4 Kgdms
+  3:22). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
   speaks only where it cites a manuscript. A manuscript's verse is our
   words with each of its readings applied, then lined up with ours as a
   whole, so the same text gives the same reading wherever a note printed it.
@@ -539,8 +541,9 @@ departs from Swete only by rule 2.
 - **A variant unit** is a run of our words and the gaps between them that
   some manuscript of the group changes, runs that touch joined. In each, the
   manuscripts are grouped by their text (spelled alike: no accents, ει as
-  ι, ω as ο, αι as ε, single letters for double, no movable ν, assimilated
-  ν, οὐκ/οὐχ). A manuscript named with words of its own inside a reading,
+  ι, but not at the end of a word in -σει, -ξει or -ψει, which would be the dative of a word
+  in -σις for its accusative (2 Kgdms 16:12 ταπεινώσει, ταπείνωσιν), ω as ο,
+  αι as ε, single letters for double, no movable ν, assimilated ν, οὐκ/οὐχ). A manuscript named with words of its own inside a reading,
   `παρα τας (τους m) βοας`, counts for that reading; the words adopted are
   those most of the reading's manuscripts have, and of several as common the
   ones printed as the reading. The reading of the largest group is adopted when it is not

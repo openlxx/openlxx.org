@@ -123,7 +123,7 @@ export type Asterisked = ReadonlyMap<
   { readonly witness: string; readonly apparatus: string }
 >;
 
-/** The key two spellings share when they are one reading (foldKey, ει as ι, no movable ν, single letters for double). */
+/** The key two spellings share when they are one reading (foldKey, ει as ι but for a final -σει, no movable ν, single letters for double). */
 // (οὐκ/οὐχ and an elided preposition's aspirate, ἀπ’/ἀφ’, are one word)
 const ASPIRATE: Readonly<Record<string, string>> = {
   ουχ: "ουκ",
@@ -136,7 +136,8 @@ const ASPIRATE: Readonly<Record<string, string>> = {
 };
 export const spelling = (w: string): string =>
   ((k) => ASPIRATE[k] ?? k)(foldKey(w).replace(/[^\p{L}]/gu, ""))
-    .replaceAll("ει", "ι")
+    // (at the end of a word -σει is no spelling of -σιν: ταπεινώσει, ταπείνωσιν)
+    .replace(/(?<![σξψ])ει|ει(?!$)/gu, "ι")
     .replace(/ν(?=[γκξχ])/gu, "γ")
     .replace(/ν(?=[μβπφψ])/gu, "μ")
     .replace(/ν(?=[λρ])/gu, (_, i: number, w: string) => w[i + 1])
@@ -265,6 +266,8 @@ interface Cite {
   readonly printed: readonly string[] | null;
   /** The one word an addition puts ahead of its lemma (`pr και`), or "". */
   readonly lead: string;
+  /** Its words are moved, not changed (`post Χ`): S..E runs on to where they go. */
+  readonly moved: boolean;
   readonly why: string;
   readonly place: string;
   readonly siglum: string;
@@ -346,7 +349,15 @@ function changesOf(
 const UNCLEAR_HP =
   /marg|manus|m\. ?rec|emend|ambiguous|ponit|transp|adjic|habet (?:ante|post)|com\. seq|Tot\. com|Deest/iu;
 
-/** The reading a row gives our words S..E, or why it cannot be put on them. */
+/** Which X of the verse NOTE puts a word after (`post υδατα 2°`: 2), or null where it does not say. */
+function placeAfter(note: string, x: readonly string[]): number | null {
+  const places = [...note.matchAll(/(?<= post )([^:|\]°]+) ([0-9]+)°/gu)]
+    .filter((m) => bare(m[1]) === bare(x.join(" ")))
+    .map((m) => Number(m[2]));
+  return new Set(places).size === 1 ? places[0] : null;
+}
+
+/** The reading a row gives our words S..E, or why it cannot be put on them. NOTE: Brooke–McLean's, as printed. */
 function sequence(
   r: ApparatusRow,
   ours: readonly string[],
@@ -354,7 +365,8 @@ function sequence(
   s: number,
   e: number,
   dict: Dictionary,
-  sixtine: boolean
+  sixtine: boolean,
+  note = ""
 ): [number, number, readonly string[]] | string {
   const lemma = ours.slice(s - 1, e);
   if (r.kind === "agrees") return [s, e, lemma];
@@ -402,12 +414,12 @@ function sequence(
     // `lemma post X`, printed as the lemma and X (or X alone): the lemma moved after X
     const x = same(words.slice(0, lemma.length), lemma) ? words.slice(lemma.length) : words;
     if (x.length === 0) return `post with no word: ${full}`;
-    const find = (from: number, to: number) =>
-      verse.flatMap((_, i) =>
-        i >= from && i + x.length <= to && same(verse.slice(i, i + x.length), x) ? [i + 1] : []
-      );
-    const after = find(e, verse.length);
-    const before = find(0, s - 1);
+    const nth = placeAfter(note, x);
+    const at = verse
+      .flatMap((_, i) => (same(verse.slice(i, i + x.length), x) ? [i] : []))
+      .filter((_, i) => nth === null || i === nth - 1);
+    const after = at.filter((i) => i >= e).map((i) => i + 1);
+    const before = at.filter((i) => i + x.length <= s - 1).map((i) => i + 1);
     if (after.length + before.length !== 1) return `post ${x.join(" ")}: not once in the verse`;
     if (after.length === 1) {
       const xe = after[0] + x.length - 1;
@@ -514,8 +526,9 @@ export function cites(
     if (edition === "holmes-parsons" && UNCLEAR_HP.test(`${r.lemma} ${r.marks}`))
       why = `${r.lemma}: ${r.marks}`;
     if (edition === "brooke-mclean") why = bmDetail(r, leaves);
+    const note = leaves.get(Number(r.leaf))?.notes.get(`${r.line}:${r.note}`);
     const put = (row: ApparatusRow) =>
-      sequence(row, ours, ours, span[0], span[2]!, dict, edition === "holmes-parsons");
+      sequence(row, ours, ours, span[0], span[2]!, dict, edition === "holmes-parsons", note);
     const got = put(r);
     const inside =
       edition === "brooke-mclean"
@@ -539,6 +552,7 @@ export function cites(
             : whole[2],
         // (a longer `pr` is a phrase, which may end the clause before as well as begin the next)
         lead: r.op === "pr" && seq && seq.length - (e - s + 1) === 1 ? seq[0] : "",
+        moved: /(^|\s)post(\s|$)/u.test(r.marks) && r.kind === "transposition",
         why: unclear,
         place: placeOf(r),
         siglum,
@@ -741,20 +755,20 @@ export function decide(
   const ours = words.map((w) => w.word);
   const touches = (r: Read, lo: number, hi: number): boolean => {
     const { first, last } = firstLast(r.words);
-    return wordSlot(first) <= hi && lo <= wordSlot(last);
+    // (words put in after the verse's last word have no word to name but it)
+    return wordSlot(first) <= hi && lo <= wordSlot(last) + (last === ours.length ? 1 : 0);
   };
   // `rell` is not of a manuscript that another note names for a wider stretch
-  // (2 Kgdms 23:18). ponytail: only at words decided by hand, for everywhere it
-  // would change the text of 90 verses; that is for the owner (#440)
+  // (2 Kgdms 23:18), but it is of one that only moves words past these (18:11)
   const all = cited.filter(
     (c) =>
       !unnamed(c.siglum) ||
-      !reads.some((r) => touches(r, c.lo, c.hi)) ||
       !cited.some(
         (p) =>
           p.ms === c.ms &&
           p.edition === c.edition &&
           !unnamed(p.siglum) &&
+          !p.moved &&
           p.seq !== null &&
           p.s <= c.s &&
           c.e <= p.e &&
