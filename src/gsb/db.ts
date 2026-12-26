@@ -56,13 +56,13 @@ import {
   chapterFileNumber,
   chapterFiles,
   checkGlosses,
-  greekTablePath,
   type Glosses,
   literalClauses,
   parseGlosses,
   readBooks,
   readGlosses,
-  readGreekTable,
+  readBookText,
+  type TableVerse,
   readableText,
   readLiteralChapter,
   readTranslation,
@@ -868,8 +868,9 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   // verses, words, translation, search: one book at a time
   for (const book of books) {
     const id = bookField(book, "id");
-    const path = greekTablePath(book);
-    const verses = existsSync(path) ? readGreekTable(path) : [];
+    // our text (#452); SWETE is his, for what is his: the witnesses' running
+    // texts and the pronunciations
+    const { swete, verses, departures } = readBookText(book);
     const greek = new Map<string, WordRow[]>();
     for (const [r, ws] of verses) greek.set(r, ws);
     const printed = new Map<string, string>();
@@ -918,12 +919,17 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           englishRef(english, slug, ref, typeof loc[0] === "string" ? loc[0] : null),
           ...loc.slice(1),
           asPrinted !== undefined && asPrinted !== t ? asPrinted : false,
-          t,
+          text(t),
         ];
       })
     );
+    yield* insert(
+      "text_departures",
+      ["ref", "n", "status", "swete", "rule", "witness", "apparatus"],
+      departures.map((d) => [d.ref, d.n, d.status, d.swete, d.rule, d.witness, d.apparatus])
+    );
     const ot = bookField(book, "testament") === "OT";
-    const wordRows = verses.flatMap(([ref, ws]) => {
+    const rowsOf = ([ref, ws]: TableVerse) => {
       // LXX: lemma and tag of the reading the literal layer chooses, where it has a tag.
       const readings: (Reading | F)[] = ot ? chooseReadings(env, ref, ws) : ws.map(() => false);
       return ws.map((w, i): Value[] => {
@@ -944,12 +950,15 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           w.flags.length > 0 ? json(w.flags) : false,
         ];
       });
-    });
+    };
+    const wordRows = verses.flatMap(rowsOf);
     // the Septuagint's words and lemmas as printed, for the pronunciations
-    // tables. A word still in Swete's unaccented capitals (flag caps) is said
+    // tables: ours, and the verses of Swete's that ours departs from. A word still in Swete's unaccented capitals (flag caps) is said
     // by the accented form recorded for it in data/audio/capitals.tsv.
     if (ot) {
-      for (const r of wordRows) {
+      const departed = new Set(departures.map((d) => d.ref));
+      const printedRows = swete.filter(([ref]) => departed.has(ref)).flatMap(rowsOf);
+      for (const r of [...wordRows, ...printedRows]) {
         const note = (s: Value) => {
           if (typeof s === "string" && s !== "") otSpellings.add(s);
         };
@@ -1001,7 +1010,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         "witness_texts",
         ["source", "manuscript", "ref", "text", "status"],
         runningTexts(
-          verses.flatMap(([ref, ws]) => {
+          swete.flatMap(([ref, ws]) => {
             const [sweteRef, leafFirst, , leafLast] =
               where.get(ref.split(".").slice(1).join(".")) ?? [];
             return typeof sweteRef === "string" &&

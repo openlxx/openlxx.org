@@ -292,6 +292,102 @@ describe("gsb-db on a two-verse tree", () => {
   });
 });
 
+describe("gsb-db on a book in our own text (#452)", () => {
+  // Swete's three verses; ours leaves out 1.1#1 and the whole of 1.3, and
+  // puts a word in after 1.2#1, as rule 4 does.
+  const tmp = mkdtempSync(join(tmpdir(), "gsb-db-ours-"));
+  afterAll(() => rmSync(tmp, { recursive: true, force: true }));
+  const put = (path: string, text: string) => {
+    mkdirSync(dirname(join(tmp, path)), { recursive: true });
+    writeFileSync(join(tmp, path), text);
+  };
+  const db = join(tmp, "out.sqlite");
+
+  beforeAll(async () => {
+    put("data/schema.sql", schema);
+    put(
+      "data/books.tsv",
+      "nn\tid\tenglish\tgreek\ttestament\tdeuterocanonical\trole\tsource\tnotes\tchapters\n01\tgen\tGenesis\tΓένεσις\tOT\tno\tmain\tswete\t\t50\n"
+    );
+    put(
+      "data/greek/01-gen.tsv",
+      "ref\tn\tpre\tword\tpost\tlemma\tstrong\tmorph\tflags\n" +
+        "gen.1.1\t1\t\tἐν\t\tἐν\tG1722\t\t\n" +
+        "gen.1.1\t2\t\tἀρχῇ\t.\tἀρχή\tG746\t\t\n" +
+        "gen.1.2\t1\t\tἡ\t\tὁ\tG3588\t\t\n" +
+        "gen.1.2\t2\t\tγῆ\t.\tγῆ\tG1093\t\t\n" +
+        "gen.1.3\t1\t\tφῶς\t.\tφῶς\tG5457\t\t\n"
+    );
+    put("data/text/01-gen.tsv", "chapter\tverse\ttext\n1\t1\tἀρχῇ.\n1\t2\tἡ δὲ γῆ.\n1\t3\t\n");
+    put(
+      "data/text/01-gen.words.tsv",
+      "ref\tn\tword\tstatus\tsource\trule\twitness\tapparatus\n" +
+        "gen.1.1\t1\tἐν\tomitted\tswete\t#222 rule 2\tXII\tswete:33:1:εν\n" +
+        "gen.1.1\t2\tἀρχῇ\tkept\tswete\t\t\t\n" +
+        "gen.1.2\t1\tἡ\tkept\tswete\t\t\t\n" +
+        "gen.1.2\t1.1\tδὲ\tadded\tlucianic\t#222 rule 4\t82\tbrooke-mclean:1:1:δε\n" +
+        "gen.1.2\t2\tγῆ\tkept\tswete\t\t\t\n" +
+        "gen.1.3\t1\tφῶς\tomitted\tswete\t#222 rule 2\t88\tswete:33:3:φως\n"
+    );
+    put(
+      "data/lexicon/glosses/01-alpha.yaml",
+      "# yaml-language-server: $schema=../../schema/glosses.schema.json\n" +
+        '- lemma: "ὁ"\n  senses:\n    - sense: the\n      gloss: ["the"]\n      why: "w"\n' +
+        '- lemma: "δέ"\n  senses:\n    - sense: but\n      gloss: ["but"]\n      why: "w"\n' +
+        '- lemma: "γῆ"\n  senses:\n    - sense: earth\n      gloss: ["earth"]\n      why: "w"\n'
+    );
+    put(
+      "data/translation/01-gen/001.yaml",
+      "# yaml-language-server: $schema=../../schema/translation.schema.json\n" +
+        "- verse: 2\n  status: draft\n" +
+        '  literal: [["But", [1.001, but, "δέ"]], ["the earth.", 1, 2]]\n'
+    );
+    await inDir(tmp, () => buildDatabase("out.sqlite"));
+  });
+
+  it("holds our words, Swete's numbers and the words put in between them", async () => {
+    expect(await q(db, "SELECT ref, n, word FROM words ORDER BY ref, n")).toEqual([
+      ["gen.1.1", "2", "ἀρχῇ"],
+      ["gen.1.2", "1", "ἡ"],
+      ["gen.1.2", "1.001", "δὲ"],
+      ["gen.1.2", "2", "γῆ"],
+    ]);
+    expect(
+      await q(db, "SELECT n, lemma, english FROM word_english WHERE ref = 'gen.1.2' ORDER BY n")
+    ).toEqual([
+      ["1", "ὁ", "the earth."],
+      ["1.001", "δέ", "But"],
+      ["2", "γῆ", "the earth."],
+    ]);
+  });
+
+  it("keeps the place of a verse our text does not have", async () => {
+    expect(await q(db, "SELECT ref, greek FROM verses ORDER BY id")).toEqual([
+      ["gen.1.1", "ἀρχῇ."],
+      ["gen.1.2", "ἡ δὲ γῆ."],
+      ["gen.1.3", ""],
+    ]);
+  });
+
+  it("says what our text leaves out and puts in, and why", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT ref, n, status, ifnull(swete, 'NULL'), rule, witness FROM text_departures ORDER BY ref, n"
+      )
+    ).toEqual([
+      ["gen.1.1", "1", "omitted", "ἐν", "#222 rule 2", "XII"],
+      ["gen.1.2", "1.001", "added", "NULL", "#222 rule 4", "82"],
+      ["gen.1.3", "1", "omitted", "φῶς", "#222 rule 2", "88"],
+    ]);
+  });
+
+  it("still gives the pronunciation of every word Swete prints", async () => {
+    const said = (await q(db, "SELECT spelling FROM pronunciations")).flat();
+    expect(said).toEqual(expect.arrayContaining(["ἐν", "φῶσ", "δέ"]));
+  });
+});
+
 describe("gsb-db on data/", () => {
   const tmp = mkdtempSync(join(tmpdir(), "gsb-db-full-"));
   afterAll(() => rmSync(tmp, { recursive: true, force: true }));
@@ -307,6 +403,18 @@ describe("gsb-db on data/", () => {
           "(SELECT count(*) FROM books)"
       )
     ).toEqual([["1", "0", "82"]]);
+  });
+
+  it("reads our text, with a place for each verse it leaves out (#452)", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT count(*), sum(greek = ''), " +
+          "(SELECT count(*) FROM text_departures d JOIN words w ON w.ref = d.ref AND w.n = d.n WHERE d.status = 'omitted'), " +
+          "(SELECT count(*) FROM translation t JOIN verses v ON v.ref = t.ref WHERE v.greek = '') " +
+          "FROM verses WHERE ref IN ('job.36.5', 'job.36.6', 'job.36.7')"
+      )
+    ).toEqual([["3", "2", "0", "0"]]);
   });
 
   // Rows pinned from the real data.

@@ -150,7 +150,7 @@ gsb/literal/redundant: ## List the literal overrides, fields and pins that chang
 
 # The database is built under build/ (gitignored), only when an input changed.
 GSB_DB := build/gsb/gsb.sqlite
-GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/greek/*.tsv data/lexicon/* \
+GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/greek/*.tsv data/text/*.tsv data/lexicon/* \
 	data/translation/*.md data/translation/*/*.yaml data/reports/*.tsv data/sources/*/README.md \
 	data/sources/swete/*.tsv data/sources/swete/apparatus/*.tsv data/sources/swete/pages/*/*.txt data/lexicon/glosses/*.yaml \
 	data/sources/brooke-mclean/apparatus/*.tsv data/sources/brooke-mclean/apparatus/*/*.txt \
