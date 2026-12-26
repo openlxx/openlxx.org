@@ -62,10 +62,7 @@
     - ["in", 5]
     - ["field,", 6]
     - ["on behalf of", [7, on-behalf-of]]
-    - ["me", 8]
-    - ["having gone forth", 9]
-    - ["the rank", 10, 12]
-    - ["of themselves;", 11]
+    - ["me;", 8]
     - ["bread", 15]
     - ["was gratified", [13, gratify, "ἡδύνω"]]
     - ["to him/it", 14]
@@ -104,25 +101,10 @@
     - ["soul", 8]
     - ["they removed;", [10, remove, "ἀφαιρέω"]]
 
-- verse: 8
-  status: draft
-  literal:
-    - ["from", 1]
-    - ["droplets", [2, droplet, "ψεκάς"]]
-    - ["of mountains", 3]
-    - ["they are made wet,", [4, make-wet, "ὑγραίνω"]]
-    - ["beside", 5]
-    - ["themselves'", 9]
-    - ["not", [6, infinitive], 7]
-    - ["having", 8]
-    - ["shelter", [10, shelter, "σκέπη"]]
-    - ["rock", 11]
-    - ["they threw around.", [12, throw-around, "περιβάλλω"]]
-
 - verse: 9
   status: draft
   literal:
-    - ["They snatched", [1, snatch, "ἁρπάζω"]]
+    - ["they snatched", [1, snatch, "ἁρπάζω"]]
     - ["orphan", [2, orphan, "ὀρφανός"]]
     - ["from", 3]
     - ["breast,", [4, breast, "μαστός"]]
@@ -212,61 +194,10 @@
     - ["as", 13]
     - ["thief.", 14]
 
-- verse: 15
-  status: draft
-  literal:
-    - ["And", 1]
-    - ["eye", 2]
-    - ["of adulterer", [3, adulterer, "μοιχός"]]
-    - ["guarded", 4]
-    - ["darkness,", 5]
-    - ["saying,", 6]
-    - ["Eye", 10]
-    - ["will not notice", 7, [8, notice, "προσνοέω"]]
-    - ["me,", 9]
-    - ["and", 11]
-    - ["concealment", [12, concealment, "ἀποκρυφή"]]
-    - ["of face", 13]
-    - ["he/she/it put.", 14]
-
-- verse: 16
-  status: draft
-  literal:
-    - ["He/she/it dug through", [1, dig-through, "διορύσσω"]]
-    - ["in", 2]
-    - ["darkness", 3]
-    - ["houses;", 4]
-    - ["of day", 5]
-    - ["they sealed", [6, seal, "σφραγίζω"]]
-    - ["themselves,", 7]
-    - ["they did not recognize", 8, 9]
-    - ["light;", 10]
-
-- verse: 17
-  status: draft
-  literal:
-    - ["because", [1, because]]
-    - ["with one accord", 2]
-    - ["to them", 3]
-    - ["the morning", 4, 5]
-    - ["[is]"]
-    - ["shadow", 6]
-    - ["of death,", 7]
-    - ["because", [8, because]]
-    - ["commotion", 10]
-    - ["of shadow", [11, shadow, "σκιά"]]
-    - ["of death", 12]
-    - ["will recognize.", [9, recognize, "ἐπιγινώσκω"]]
-
 - verse: 18
   status: draft
   literal:
-    - ["He is", 2]
-    - ["lightweight", [1, lightweight, "ἐλαφρός"]]
-    - ["upon", 3]
-    - ["face", 4]
-    - ["of water;", 5]
-    - ["may", [6, curse, "καταράομαι"]]
+    - ["May", [6, curse, "καταράομαι"]]
     - ["their", 9]
     - ["portion", [7, absorbed], 8]
     - ["be cursed", {cont: 6}]

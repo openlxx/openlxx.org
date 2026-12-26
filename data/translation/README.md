@@ -19,7 +19,8 @@ data/lexicon/glosses/*.yaml           the concordance: lemma -> senses -> gloss 
 
 `NN-<id>` is the book's prefix and id from `data/books.tsv`, the same stem as
 its Greek table `data/greek/NN-<id>.tsv`. Word numbers below are the `n`
-column of that table: `john.1.1#5` is word 5 of John 1:1.
+column of that table: `john.1.1#5` is word 5 of John 1:1. Our text leaves out
+some of Swete's words (`data/text/`, #452): their numbers are not used.
 
 ## Chapter file
 
@@ -233,8 +234,8 @@ A sense may also carry fields for the scripted literal layer, such as
   gloss's Latin etymology is fine too), beyond the
   appeals listed in `data/greek-only-baseline.tsv` when the rule was
   made (#177 rewrites those; a line no longer matching must be deleted);
-- the verse exists in `data/greek/`, appears once, and every word number in
-  segments, `untranslated` and word notes exists;
+- the verse exists in our text (`data/text/`, else `data/greek/`), appears
+  once, and every word number in segments, `untranslated` and word notes exists;
 - `status` is `draft` or `reviewed`; no unknown items;
 - the concordance is well formed: one entry per lemma, unique sense names,
   every sense with a gloss and a `why`.

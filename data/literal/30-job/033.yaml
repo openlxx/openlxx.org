@@ -286,38 +286,18 @@
     - ["sickness", [6, sickness, "μαλακία"]]
     - ["upon", 7]
     - ["couch,", [8, couch, "κοίτη"]]
-    - ["and", 9]
-    - ["multitude", 10]
-    - ["of his/its", 12]
-    - ["bones", [11, bone, "ὀστέον"]]
-    - ["grew numb;", [13, grow-numb, "ναρκάω"]]
-
-- verse: 20
-  status: draft
-  literal:
-    - ["but", 2]
-    - ["every", [1, every]]
-    - ["eatable", [3, eatable, "βρωτός"]]
-    - ["of grain", 4]
-    - ["he/she/it will not be able at all", 5, 6, 7]
-    - ["to welcome,", [8, welcome, "προσδέχομαι"]]
-    - ["and", 9]
-    - ["his", 12]
-    - ["soul", [10, absorbed], 11]
-    - ["eating", 13]
-    - ["will desire;", [14, desire, "ἐπιθυμέω"]]
 
 - verse: 21
   status: draft
   literal:
     - ["until", 1]
     - ["ever", 2]
-    - ["his", 4]
+    - ["his/its", 4]
     - ["fleshes", [5, absorbed], [6, flesh, "σάρξ"]]
     - ["rot,", [3, rot, "σήπω"]]
     - ["and", 7]
     - ["he/she/it designate", [8, designate, "ἀποδείκνυμι"]]
-    - ["his", 11]
+    - ["his/its", 11]
     - ["bones", [9, absorbed], [10, bone, "ὀστέον"]]
     - ["empty.", 12]
 
@@ -447,39 +427,10 @@
     - ["of which", 15]
     - ["I sinned.", 16]
 
-- verse: 28
-  status: draft
-  literal:
-    - ["Save", 1]
-    - ["my", 3]
-    - ["soul", 2]
-    - ["not", [4, infinitive], 5]
-    - ["to come", 6]
-    - ["into", 7]
-    - ["corruption,", 8]
-    - ["and", 9]
-    - ["my", 12]
-    - ["life", [10, absorbed], 11]
-    - ["light", 13]
-    - ["will see.", 14]
-
-- verse: 29
-  status: draft
-  literal:
-    - ["Behold", [1, behold]]
-    - ["these", 2]
-    - ["all", 3]
-    - ["the strong", 5, 6]
-    - ["will work", [4, work, "ἐργάζομαι"]]
-    - ["three", 8]
-    - ["ways", 7]
-    - ["with", 9]
-    - ["man;", 10]
-
 - verse: 30
   status: draft
   literal:
-    - ["rather", 1]
+    - ["Rather", 1]
     - ["he/she/it delivered", 2]
     - ["my", 5]
     - ["soul", [3, absorbed], 4]
@@ -521,16 +472,3 @@
     - ["I want", 7]
     - ["you", 10]
     - ["to be justified.", 9]
-
-- verse: 33
-  status: draft
-  literal:
-    - ["If", 1]
-    - ["not,", 2]
-    - ["you", 3]
-    - ["hear", [4, hear, "ἀκούω"]]
-    - ["me;", 5]
-    - ["be mute,", [6, be-mute, "κωφεύω"]]
-    - ["and", 7]
-    - ["I will teach", [8, teach, "διδάσκω"]]
-    - ["you.", 9]

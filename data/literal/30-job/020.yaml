@@ -28,20 +28,6 @@
     - ["also", [12, also]]
     - ["I.", 13]
 
-- verse: 3
-  status: draft
-  literal:
-    - ["Discipline", 1]
-    - ["of my", 3]
-    - ["abashment", [2, abashment, "ἐντροπή"]]
-    - ["I will hear,", [4, hear, "ἀκούω"]]
-    - ["and", 5]
-    - ["spirit", 6]
-    - ["out of", 7]
-    - ["the intelligence", 8, 9]
-    - ["will answer", 10]
-    - ["to me.", 11]
-
 - verse: 4
   status: draft
   literal:
@@ -118,20 +104,6 @@
     - ["nightly", [11, nightly, "νυκτερινός"]]
     - ["apparition;", [10, apparition, "φάσμα"]]
 
-- verse: 9
-  status: draft
-  literal:
-    - ["eye", 1]
-    - ["glanced at,", [2, glance-at, "παραβλέπω"]]
-    - ["and", 3]
-    - ["will not add,", 4, [5, add, "προστίθημι"]]
-    - ["and", 6]
-    - ["no longer", 7]
-    - ["his/its", 12]
-    - ["place", [10, absorbed], 11]
-    - ["will notice", [8, notice, "προσνοέω"]]
-    - ["him/it.", 9]
-
 - verse: 10
   status: draft
   literal:
@@ -147,21 +119,6 @@
     - ["flash", {cont: 10}]
     - ["to anguishes.", 11]
 
-- verse: 11
-  status: draft
-  literal:
-    - ["His/its", 2]
-    - ["bones", [1, bone, "ὀστέον"]]
-    - ["were filled full", 3]
-    - ["with his/its", 5]
-    - ["youth,", 4]
-    - ["and", 6]
-    - ["with", 7]
-    - ["him", 8]
-    - ["upon", 9]
-    - ["soil", [10, soil, "χῶμα"]]
-    - ["he/she/it will lie down.", [11, lie-down, "κοιμάομαι"]]
-
 - verse: 12
   status: draft
   literal:
@@ -169,22 +126,17 @@
     - ["wickedness", 6]
     - ["be sweetened", [2, sweeten, "γλυκαίνω"]]
     - ["in", 3]
-    - ["his/its", 5]
+    - ["his", 5]
     - ["mouth,", 4]
     - ["he/she/it will hide", [7, hide, "κρύπτω"]]
     - ["it", 8]
     - ["under", 9]
-    - ["his/its", 12]
+    - ["his", 12]
     - ["tongue,", [10, absorbed], 11]
 
 - verse: 13
   status: draft
   literal:
-    - ["he/she/it will not spare", 1, 2]
-    - ["her/it", 3]
-    - ["and", 4]
-    - ["will not forsake", 5, [6, forsake, "ἐγκαταλείπω"]]
-    - ["her/it;", 7]
     - ["and", 8]
     - ["he/she/it will gather", 9]
     - ["her/it", 10]
@@ -278,18 +230,6 @@
     - ["and", 9]
     - ["did not set up.", 10, [11, set-up]]
 
-- verse: 20
-  status: draft
-  literal:
-    - ["His/its", 3]
-    - ["safety", 4]
-    - ["is not", 1, 2]
-    - ["to the [things] belonging,", 5, 6]
-    - ["in", 7]
-    - ["his/its", 9]
-    - ["desire", 8]
-    - ["he/she/it will not be saved.", 10, 11]
-
 - verse: 21
   status: draft
   literal:
@@ -313,17 +253,11 @@
     - ["already", 4]
     - ["to have been filled,", [5, fill, "πληρόω"]]
     - ["he/she/it will be afflicted,", [6, afflict, "θλίβω"]]
-    - ["but", 8]
-    - ["every", [7, every]]
-    - ["necessity", 9]
-    - ["upon", 10]
-    - ["him", 11]
-    - ["will come over.", 12]
 
 - verse: 23
   status: draft
   literal:
-    - ["If", 1]
+    - ["if", 1]
     - ["somehow", [2, somehow, "πώς"]]
     - ["he/she/it may fill", 3]
     - ["his/its", 5]
@@ -366,11 +300,7 @@
     - ["stars", 7]
     - ["in", 9]
     - ["his/its", 11]
-    - ["homes", [10, home, "δίαιτα"]]
-    - ["may walk;", [12, walk, "περιπατέω"]]
-    - ["upon", 13]
-    - ["him/it", 14]
-    - ["fears,", 15]
+    - ["homes,", [10, home, "δίαιτα"]]
 
 - verse: 26
   status: draft

@@ -389,7 +389,6 @@
 - verse: 19
   status: draft
   literal:
-    - ["behold", [1, behold]]
     - ["I", 2]
     - ["make", 3]
     - ["new", 4]
@@ -513,12 +512,7 @@
     - ["am", 4]
     - ["the [one] blotting out", 5, [6, blot-out, "ἐξαλείφω"]]
     - ["your", 9]
-    - ["lawlessnesses", [7, absorbed], 8]
-    - ["on account of", 10]
-    - ["me,", 11]
-    - ["and", 12]
-    - ["your", 15]
-    - ["sins,", [13, absorbed], 14]
+    - ["lawlessnesses,", [7, absorbed], 8]
     - ["and", 16]
     - ["I will not remember.", 17, 18]
 

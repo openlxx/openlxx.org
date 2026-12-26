@@ -2003,3 +2003,29 @@
     - ["were taking", [33, take-by-siege, "ἐκπολιορκέω"]]
     - ["it", 34]
     - ["by siege.", {cont: 33}]
+
+# #452: verses our text shortens (rule 2)
+
+- verse: "josh.13.16"
+  why: "ἡ πόλις ἐν τῇ φάραγγι: one more place in the list of the borders, not a clause of its own (\"the city [is] in the ravine\")."
+  literal:
+    - ["And", 1]
+    - ["their", 3]
+    - ["borders", [4, absorbed], 5]
+    - ["came to be", 2]
+    - ["from", 6]
+    - ["Aroer,", [7, name, "Ἀροήρ"]]
+    - ["which", [8, which, "ὅς"]]
+    - ["is", 9]
+    - ["according to", 10]
+    - ["face", 11]
+    - ["of ravine", [12, ravine, "φάραγξ"]]
+    - ["of Arnon,", [13, name, "Ἀρνών"]]
+    - ["and", 14]
+    - ["the city", 15, 16]
+    - ["in", 18]
+    - ["the ravine", 19, [20, ravine, "φάραγξ"]]
+    - ["of Arnon;", [21, name, "Ἀρνών"]]
+    - ["and", 22]
+    - ["all", 23]
+    - ["Meisor", [24, unrendered], [25, name, "Μεισώρ"]]

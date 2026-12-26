@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/translation.schema.json
 # Genesis 2. Format: data/translation/README.md. Check: make gsb/lint
 
-- note: "**The divine name.** From 2:4 the Greek alternates between ὁ θεός, \"God\", and Κύριος ὁ θεός, \"the Lord God\". Κύριος ὁ θεός is one segment, \"the Lord God\": the Greek article (before θεός) carries the English \"the\", moved to the front as English requires. The Greek has plain ὁ θεός, \"God\", at 2:5, 7, 9, 19 and 21, and the English follows the Greek in each verse."
+- note: "**The divine name.** From 2:8 the Greek alternates between ὁ θεός, \"God\", and Κύριος ὁ θεός, \"the Lord God\". Κύριος ὁ θεός is one segment, \"the Lord God\": the Greek article (before θεός) carries the English \"the\", moved to the front as English requires. The Greek has plain ὁ θεός, \"God\", at 2:4, 5, 7, 9, 19 and 21, and the English follows the Greek in each verse."
 
 - note: "**ἄνθρωπος and Ἀδάμ.** The Greek says ὁ ἄνθρωπος, \"the human\", through 2:15, and Ἀδάμ, \"Adam\", from 2:16 on. We translate the Greek word in each place: ἄνθρωπος is always \"human\", Ἀδάμ always \"Adam\". The Greek's article with the name (τῷ Ἀδάμ, τὸν Ἀδάμ) is aligned and left unrendered, as with \"God\"."
 
@@ -96,7 +96,7 @@
     - clause:
         - ["on which", 10]
         - ["day", 11]
-        - ["the lord God", 13, [14, the], 15]
+        - ["God", [14, unrendered], 15]
         - ["made", [12, make]]
         - ["the heaven", [16, the], 17]
         - ["and", [18, and]]
@@ -108,8 +108,6 @@
       note: "γένεσις, \"genesis\": origin, coming into being. Chosen over \"origin\" and \"generation\" because only the English loanword shows the link with the book's name and with Matthew 1:1; a decision for the owner."
     - word: 9
       note: "ἐγένετο is singular, \"it came to be\", after the pair \"heaven and earth\" (or after \"the book\"). The referent is left open as in the Greek."
-    - word: 13
-      note: "First occurrence of Κύριος ὁ θεός, \"the Lord God\" (chapter note)."
     - word: 20
       note: "The sentence runs on into 2:5: see the note there."
 
@@ -234,6 +232,8 @@
         - ["whom", 16]
         - ["he formed.", [17, form, "πλάσσω"]]
   notes:
+    - word: 3
+      note: "First occurrence of Κύριος ὁ θεός, \"the Lord God\" (chapter note)."
     - word: 8
       note: "Ἐδέμ: rendered from the Greek, Edem (#182). In 3:23-24 the Septuagint translates the name instead (τρυφή, \"delight\")."
     - word: 10

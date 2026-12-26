@@ -117,36 +117,6 @@
 - word: "dan.8.25#4"
   after: "[is]"
   why: "ἐπὶ τοὺς ἁγίους τὸ διανόημα αὐτοῦ: verbless, does not read without it."
-- verse: "dan.8.13"
-  why: "The rule scattered the question (\"Until what will the vision also the sacrifice ... stand\"). Ἕως τίνος is \"until what [time]\" (as Exod 10:3); καί joins the sacrifice, \"and\"; τὰ ἅγια neuter plural, \"the holy [things]\". ἤκουον is Daniel's \"I was hearing\". Rule fault: a question with several subjects joined by καί after the verb. (ὁ ἕτερος ἅγιος as the subject, \"the other holy said\", is now by rule, #224.)"
-  literal:
-    - ["And", 1]
-    - ["I was hearing", 2]
-    - ["other", 3]
-    - ["holy", 4]
-    - ["speaking;", 5]
-    - ["and", 6]
-    - ["the other holy [one]", 8, 9, 10]
-    - ["said", 7]
-    - ["to the phelmouni", 11, [12, phelmouni, "φελμουνί"]]
-    - ["speaking,", [13, attributive], 14]
-    - ["Until", 15]
-    - ["what", 16]
-    - ["will", [19, stand, "ἵστημι"]]
-    - ["the vision", 17, 18]
-    - ["stand,", {cont: 19}]
-    - ["and", 20]
-    - ["the sacrifice", 21, 22]
-    - ["having been lifted", [23, attributive], [24, lift, "αἴρω"]]
-    - ["and", 25]
-    - ["the sin", 26, 27]
-    - ["of desolation", 28]
-    - ["the [one] having been given,", 29, 30]
-    - ["and", 31]
-    - ["the holy [things]", 32, 33]
-    - ["will be laid waste", [34, lay-waste, "ἐρημόω"]]
-    - ["into", 35]
-    - ["treading underfoot?", [36, treading-underfoot, "καταπάτημα"]]
 - word: "dan.8.26#13"
   before: "[is]"
   why: "νῦν πεφραγμένον τὸ ὅραμα: verbless, does not read without it."
@@ -393,18 +363,6 @@
 - word: "dan.3.7#10"
   tag: "N-NPN"
   why: "As #8: nominative, the subject."
-- word: "dan.3.7#18"
-  tag: "N-GSF"
-  why: "κιθάρας among the genitives: \"of harp\" (as 3:5)."
-- word: "dan.3.9#4"
-  english: "to Nabouchodonosor"
-  why: "εἶπον Ναβουχοδονοσὸρ τῷ βασιλεῖ: the name is dative with its apposition τῷ βασιλεῖ, the one spoken to; in Greek order it read as the subject."
-- word: "dan.3.9#5"
-  english: "the"
-  why: "τῷ βασιλεῖ in apposition to the name: its \"to\" is given once, on the name (#4)."
-- word: "dan.3.10#20"
-  tag: "N-GSF"
-  why: "κιθάρας among the genitives (as 3:5)."
 - word: "dan.3.10#28"
   subject: ""
   why: "ἵνα πᾶς ἄνθρωπος ... πεσὼν προσκυνήσῃ: πᾶς ἄνθρωπος is the subject, stated before the relative clause; no pronoun."
@@ -420,9 +378,6 @@
 - word: "dan.3.14#2"
   sense: also
   why: "οὓς καὶ συνιδών: adverbial \"also\", not joining clauses."
-- word: "dan.3.15#15"
-  tag: "N-GSF"
-  why: "κιθάρας among the genitives (as 3:5)."
 - word: "dan.3.16#6"
   subject: ""
   why: "ἀποκριθέντες δὲ Σεδράχ, Μισάχ, Ἀβδεναγώ, εἶπαν: the names are the subject; no pronoun."
@@ -454,15 +409,6 @@
 - word: "dan.3.91#19"
   sense: marvel
   why: "ἐθαύμασε with no object: \"marveled\"."
-- word: "dan.3.91#28"
-  sense: not
-  why: "Οὐχὶ ... ἐβάλομεν ...; a question expecting yes; \"No\" read as a denial (as 2kgdms.11.10#19)."
-- word: "dan.3.91#33"
-  sense: midst
-  why: "εἰς μέσον τοῦ πυρός: \"into [the] midst\", not \"between\"."
-- word: "dan.3.91#38"
-  tag: "V-2AAI-3P"
-  why: "καὶ εἶπον τῷ βασιλεῖ Ἀληθῶς, βασιλεῦ: the friends answer, third plural."
 - word: "dan.3.92#17"
   sense: no
   why: "φθορὰ οὐδεμία: attributive, \"no destruction\", not \"no one\"."
@@ -694,9 +640,6 @@
 - word: "dan.9.27#60"
   sense: sacred-place
   why: "ἐπὶ τὸ ἱερόν: the neuter adjective used as a noun, the sacred [place] (the temple), not an attribute of βδέλυγμα, the subject of ἔσται. For the owner: whether ἱερόν \"temple\" needs a sense of its own (ναός has \"temple\")."
-- word: "dan.4.3#1"
-  sense: how
-  why: "ὡς μεγάλα καὶ ἰσχυρά: an exclamation, \"How great and strong\", not a comparison."
 - word: "dan.4.5#2"
   tag: "V-2AAI-1S"
   why: "εἶδον: the king tells his own dream (4:4 ἤμην), first singular."
@@ -1287,9 +1230,6 @@
 - word: "dan.4.23#6"
   sense: that
   why: "ἡ ὅρασις ἣν εἶδες, ὅτι ἄγγελος ... ἀπεστάλη: what the sight was, \"that\"; the καὶ ὅτι after it follows (round 12b)."
-- word: "dan.1.2#33"
-  sense: other-god
-  why: "εἰς οἶκον τοῦ θεοῦ αὐτοῦ ... ἐν τῷ εἰδωλείῳ αὐτοῦ: Nabouchodonosor's god; lowercase (owner, 2026-12-05, #86, O8)."
 - word: "dan.11.18#13"
   sense: bring-back
   why: "ἐπιστρέφω with an object brought back (wrath): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
@@ -1352,3 +1292,44 @@
 - word: "dan.11.32#11"
   sense: populace
   why: "δῆμος here is the whole people of a city or nation, not a clan within a tribe (#86)."
+
+# #452: verses our text shortens (rule 2)
+
+- verse: "dan.3.3"
+  why: "ἔστησαν οἱ προσγεγραμμένοι κατέναντι τῆς εἰκόνος: κατέναντι goes with ἔστησαν, \"stood opposite the image\"; at the verse's end the rule took it with the participle (\"the [ones] enlisted opposite the image stood\")."
+  literal:
+    - ["And", 29]
+    - ["the [ones] enlisted", 31, [32, enlist, "προσγράφω"]]
+    - ["stood", 30]
+    - ["opposite", 33]
+    - ["the image.", 34, 35]
+- verse: "dan.8.13"
+  why: "The rule scattered the question (\"Until what will the vision also the sacrifice ... stand\"). Ἕως τίνος is \"until what [time]\" (as Exod 10:3); καί joins the sacrifice, \"and\"; τὰ ἅγια neuter plural, \"the holy [things]\". ἤκουον is Daniel's \"I was hearing\". Rule fault: a question with several subjects joined by καί after the verb."
+  literal:
+    - ["And", 1]
+    - ["I was hearing", 2]
+    - ["other", 3]
+    - ["holy", 4]
+    - ["speaking;", 5]
+    - ["and", 6]
+    - ["the other", 8, 9]
+    - ["said", 7]
+    - ["to the phelmouni", 11, [12, phelmouni, "φελμουνί"]]
+    - ["speaking,", [13, attributive], 14]
+    - ["Until", 15]
+    - ["what", 16]
+    - ["will", [19, stand, "ἵστημι"]]
+    - ["the vision", 17, 18]
+    - ["stand,", {cont: 19}]
+    - ["and", 20]
+    - ["the sacrifice", 21, 22]
+    - ["having been lifted", [23, attributive], [24, lift, "αἴρω"]]
+    - ["and", 25]
+    - ["the sin", 26, 27]
+    - ["of desolation", 28]
+    - ["the [one] having been given,", 29, 30]
+    - ["and", 31]
+    - ["the holy [things]", 32, 33]
+    - ["will be laid waste", [34, lay-waste, "ἐρημόω"]]
+    - ["into", 35]
+    - ["treading underfoot?", [36, treading-underfoot, "καταπάτημα"]]

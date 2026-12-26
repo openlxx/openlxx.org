@@ -31,18 +31,7 @@
     - ["For", 2]
     - ["what", 1]
     - ["does it concern", 3]
-    - ["the lord", 4, 5]
-    - ["if", [6, if]]
-    - ["you", 7]
-    - ["were", 8]
-    - ["to the works", 9, 10]
-    - ["blameless?", 11]
-    - ["Or", 12]
-    - ["benefit", [13, benefit, "ὠφέλεια"]]
-    - ["because", [14, because]]
-    - ["you thrust away", [15, thrust-away, "ἀπωθέω"]]
-    - ["your", 18]
-    - ["way?", [16, absorbed], 17]
+    - ["the lord?", 4, 5]
 
 - verse: 4
   status: draft
@@ -164,33 +153,6 @@
     - ["the [ones]", 8]
     - ["being carried", [11, carry, "φέρω"]]
     - ["to insolence?", [10, insolence, "ὕβρις"]]
-
-- verse: 13
-  status: draft
-  literal:
-    - ["And", 1]
-    - ["you said,", 2]
-    - ["What", 3]
-    - ["did", 4]
-    - ["the strong", 5, 6]
-    - ["know,", {cont: 4}]
-    - ["or", 7]
-    - ["against", [8, against]]
-    - ["the gloom", 9, [10, gloom, "γνόφος"]]
-    - ["he/she/it judges?", 11]
-
-- verse: 14
-  status: draft
-  literal:
-    - ["Cloud", 1]
-    - ["of his/its", 3]
-    - ["concealment,", [2, concealment, "ἀποκρυφή"]]
-    - ["and", 4]
-    - ["he/she/it will not be seen,", 5, [6, see, "ὁράω"]]
-    - ["and", 7]
-    - ["compass", [8, compass, "γῦρος"]]
-    - ["of heaven", 9]
-    - ["he/she/it passes through.", [10, pass-through, "διαπορεύομαι"]]
 
 - verse: 15
   status: draft
@@ -314,31 +276,11 @@
     - ["in front of", 7]
     - ["[the]"]
     - ["lord,", 8]
-    - ["far", 9]
-    - ["you did", [10, do]]
-    - ["from", 11]
-    - ["your", 13]
-    - ["home", [12, home, "δίαιτα"]]
-    - ["unrighteous;", [14, unrighteous, "ἄδικος"]]
-
-- verse: 24
-  status: draft
-  literal:
-    - ["you will put", [1, put, "τίθημι"]]
-    - ["upon", 2]
-    - ["soil", [3, soil, "χῶμα"]]
-    - ["in", 4]
-    - ["rock,", 5]
-    - ["and", 6]
-    - ["as", 7]
-    - ["rock", 8]
-    - ["of torrent", 9]
-    - ["of Sopheir.", [10, name, "Σωφείρ"]]
 
 - verse: 25
   status: draft
   literal:
-    - ["Therefore", 2]
+    - ["therefore", 2]
     - ["your", 3]
     - ["Almighty", [4, absorbed], 5]
     - ["will be", 1]
@@ -397,24 +339,10 @@
     - ["will be", 10]
     - ["brightness.", 11]
 
-- verse: 29
-  status: draft
-  literal:
-    - ["Because", [1, because]]
-    - ["you humbled", [2, humble, "ταπεινόω"]]
-    - ["yourself,", 3]
-    - ["and", 4]
-    - ["you will say,", [5, say, "λέγω"]]
-    - ["He/she/it acted haughtily,", [6, act-haughtily, "ὑπερηφανεύομαι"]]
-    - ["and", 7]
-    - ["bowing down", [8, bow-down, "κύφω"]]
-    - ["to eyes", 9]
-    - ["he/she/it will save;", 10]
-
 - verse: 30
   status: draft
   literal:
-    - ["he/she/it will deliver", 1]
+    - ["He/she/it will deliver", 1]
     - ["innocent,", 2]
     - ["and", 3]
     - ["be rescued", [4, rescue, "διασῴζω"]]

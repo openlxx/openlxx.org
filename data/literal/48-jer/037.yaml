@@ -147,7 +147,6 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they", 3]
     - ["the Chaldaioi", 4, [5, name, "Χαλδαῖος"]]
     - ["will come back", [2, come-back, "ἀναστρέφω"]]
     - ["and", 6]
@@ -345,10 +344,7 @@
   literal:
     - ["And", 1]
     - ["Sedekias", [3, name, "Σεδεκίας"]]
-    - ["sent", 2]
-    - ["and", 4]
-    - ["called", 5]
-    - ["him,", 6]
+    - ["sent,", 2]
     - ["and", 7]
     - ["the king", 10, 11]
     - ["was asking", 8]

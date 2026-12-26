@@ -70,40 +70,6 @@
     - ["to be", 18]
     - ["ungodly.", 19]
 
-- verse: 4
-  status: draft
-  literal:
-    - ["But", 2]
-    - ["Elious", [1, name, "Ἐλιοῦς"]]
-    - ["waited", 3]
-    - ["to give", 4]
-    - ["response", 5]
-    - ["to Iob,", 6]
-    - ["because", [7, because]]
-    - ["older", 8]
-    - ["than him", 9]
-    - ["they are", 10]
-    - ["on days.", 11]
-
-- verse: 5
-  status: draft
-  literal:
-    - ["And", 1]
-    - ["Elious", [3, name, "Ἐλιοῦς"]]
-    - ["saw", 2]
-    - ["that", 4]
-    - ["[there]"]
-    - ["is not", 5, 6]
-    - ["response", [7, response, "ἀπόκρισις"]]
-    - ["in", 8]
-    - ["mouth", 9]
-    - ["of the three", 10, 11]
-    - ["men,", 12]
-    - ["and", 13]
-    - ["was angered", 14]
-    - ["with his/its", 16]
-    - ["wrath.", 15]
-
 - verse: 6
   status: draft
   literal:
@@ -193,15 +159,11 @@
     - ["utterances,", [3, absorbed], 4]
     - ["you", 5]
     - ["hearing,", 6]
-    - ["as far as", 7]
-    - ["which", [8, which, "ὅς"]]
-    - ["you examine", [9, examine, "ἐτάζω"]]
-    - ["words.", 10]
 
 - verse: 12
   status: draft
   literal:
-    - ["And", 1]
+    - ["and", 1]
     - ["up to", 2]
     - ["you", 3]
     - ["I will comprehend;", [4, comprehend, "συνίημι"]]
@@ -246,16 +208,6 @@
     - ["out of", 6]
     - ["them", 7]
     - ["words.", 8]
-
-- verse: 16
-  status: draft
-  literal:
-    - ["I waited,", [1, wait, "ὑπομένω"]]
-    - ["for", 3]
-    - ["I did not speak;", 2, 4]
-    - ["because", [5, because]]
-    - ["they stood,", 6]
-    - ["they did not answer.", 7, 8]
 
 - verse: 17
   status: draft
