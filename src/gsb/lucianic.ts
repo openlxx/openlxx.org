@@ -16,6 +16,7 @@ import {
   type Dagger,
   bmManuscript,
   detailedWords,
+  expandWitnesses,
   readBmLeaves,
   readBmText,
   splitSigla,
@@ -303,7 +304,7 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
     readBmLeaves(book, dir).map(([leaf, l]) => {
       // a siglum in parentheses on the line is extant on part of the page only
       const partial = new Set(
-        [...(l.printed ?? "").matchAll(/\(([^)]*)\)/gu)].flatMap((m) => [...m[1]])
+        [...(l.printed ?? "").matchAll(/\(([^)]*)\)/gu)].flatMap((m) => expandWitnesses(m[1]))
       );
       const full = l.witnesses.filter((w) => !partial.has(w));
       const extant = new Set(full.flatMap((w) => msOf(w, book)));

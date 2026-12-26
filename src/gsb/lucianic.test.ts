@@ -15,6 +15,7 @@ import {
   type Unit,
   accentKey,
   applyUnits,
+  bmLeafFacts,
   cites,
   decide,
   dictionary,
@@ -1049,5 +1050,16 @@ describe("the accents of the adopted words (#444)", () => {
       text: "ἡ καὶ παιδεία ἦν",
       faults: [],
     });
+  });
+});
+
+describe("a leaf's witness line", () => {
+  it("leaves out a manuscript printed in parentheses, extant on part of the page: `(c₂e₂)` (#466)", () => {
+    const facts = bmLeafFacts("3kgdms");
+    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), Nbgh𝑖jnouvza₂(c₂)e₂ and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂)
+    const on = (leaf: number) => [...facts.get(leaf)!.extant].sort();
+    const [all, noC2, none] = [on(98), on(71), on(111)];
+    expect(all.length - noC2.length).toBe(1);
+    expect(none).toEqual([]);
   });
 });
