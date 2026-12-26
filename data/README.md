@@ -405,11 +405,10 @@ Swete's throughout.
 ### Where it is read (#452)
 
 The literal layer, the database, the site, the search, the API and the
-council read our text (`readBookText` in `src/gsb/translation.ts`), but for
-the books in its `STILL_SWETE`, now none: "Moving a book to our text" in
-`literal/README.md` is how each is moved. `greek/`, the reports, the
-decisions and every apparatus row stay on Swete's text, which the compare
-view shows whole.
+council read our text (`readBookText` in `src/gsb/translation.ts`). How to
+change it is in `literal/README.md`, "Changing our text". `greek/`, the
+reports, the decisions and every apparatus row stay on Swete's text, which
+the compare view shows whole.
 
 - **Word numbers** are Swete's and never change: a word left out leaves a
   gap, so `<ref>#<n>` names the same word in `greek/`, the literal layer and

@@ -383,7 +383,7 @@ make check       # lint, types and make check/data
 ## Translating a chapter
 
 Follow `data/translation/README.md`. In short: confirm the Greek table
-exists; read the chapter's words from `data/greek`, less those `data/text/` leaves out (#452); add any new lemma or sense
+exists; read the chapter's words from `data/greek` as `data/text/` changes them (#452); add any new lemma or sense
 to `data/lexicon/glosses/` with its `why` before using it, checking how the
 lemma is already rendered elsewhere; write the chapter with every verse
 `status: draft`; run `make gsb/lint` and `make check/data` until clean; and

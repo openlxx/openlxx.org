@@ -4,8 +4,7 @@
 // here the owner's rulings say which of them are left out. Written by `make
 // gsb` (./build.ts) with the report of every span and what became of it;
 // formats in data/README.md, "Our text". The literal layer, the database and
-// the site read it (`readBookText` in ./translation.ts, #452), but for the
-// books listed there that rule 4 changes.
+// the site read it (`readBookText` in ./translation.ts, #452).
 
 import {
   ASTERISKED_HEADER,
