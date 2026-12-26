@@ -604,6 +604,19 @@ departs from Swete only by rule 2.
   are left out of the other (Judg 5:10-11 and 5:13-14, 2 Kgdms 23:5-6,
   4 Kgdms 22:18-19). An omission over two verses is a gap in the manuscript,
   not a reading, and stays unplaced.
+- **Whole verses (#452).** Where Brooke–McLean notes that every manuscript of
+  the group on the page leaves out a verse, or a run of whole verses (`om totum
+  comma`, `22:41-51 om boc₂e₂`), our text leaves them out: the group has the
+  matter elsewhere, and its words there are adopted already, so B's verse would
+  tell it twice. Those are 2 Kgdms 23:30 and 23:31b (Swete prints the two
+  names after 23:39), 3 Kgdms 22:41-50 (in 16:28a-h), and 4 Kgdms 11:21 (in
+  12:1), 13:12-13 and 14:15 (in 13:25) and 13:23 (in 13:7). The note's numbers
+  are the edition's: a verse of ours is left out if every note on its words
+  stands under one of them, so our 3 Kgdms 22:51 stays, which is the edition's
+  22:52 and which the group has. A verse only some of the group leave out stays
+  as it is, and those manuscripts are no witness in it. A manuscript that lacks
+  the page or has it in part, a space left for the words and a doubtful note
+  (`uid`) are not omissions. Holmes–Parsons does not decide it (#455).
 - **Where the text left would not read (#455).** A unit is settled by itself,
   so B's words can be left beside a reading adopted next to them that needs the
   group's (Judg 3:11 had "forty years fifty"). Such a place is read as one
@@ -621,9 +634,8 @@ departs from Swete only by rule 2.
   margin's reading is not the manuscript's text and is left out); notes
   that cannot be put on our words (Holmes–Parsons' Sixtine lemmas our text
   lacks, an omission across two verses, an abbreviation that does not
-  resolve); and whole verses left out, moved or added (`22:41-51 om
-  boc₂e₂`, 4 Kgdms 13:12-13 and 13:23): those are for the owner, and a
-  manuscript is no witness in verses it leaves out. Holmes–Parsons notes
+  resolve); and whole verses moved or added, or left out by only some of the
+  group: a manuscript is no witness in verses it leaves out. Holmes–Parsons notes
   that move words (`ponit`, `habet ante`), a whole verse (`Tot. com.`), or
   are printed doubtful (`ambiguous:`) are unclear.
 - **Adopted words** are printed without accents. Each takes its accents

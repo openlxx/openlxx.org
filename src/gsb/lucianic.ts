@@ -290,6 +290,8 @@ interface Cite {
 /** Brooke–McLean's leaf facts: the Lucianic manuscripts each leaf collates, and each note's text. */
 export interface BmLeafFacts {
   readonly extant: ReadonlySet<string>;
+  /** Those the page has in part only, or in part wants. */
+  readonly partly?: ReadonlySet<string>;
   readonly notes: ReadonlyMap<string, string>;
   /** By `line:note witness`, the words of the reading that prints the witness's own inside it. */
   readonly printed: ReadonlyMap<string, readonly string[]>;
@@ -306,6 +308,9 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
       );
       const full = l.witnesses.filter((w) => !partial.has(w));
       const extant = new Set(full.flatMap((w) => msOf(w, book)));
+      const partly = new Set(
+        l.witnesses.flatMap((w) => msOf(w, book)).filter((m) => !extant.has(m))
+      );
       const notes = new Map(
         l.file.lines.flatMap((x) =>
           splitTop(x.text, " | ").map((t, i) => [`${x.line}:${i + 1}`, t] as const)
@@ -332,7 +337,7 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
             .flatMap(([w, words]) => msOf(w, book).map((ms) => [`${at} ${ms}`, words] as const))
         )
       );
-      return [leaf, { extant, notes, printed, own }];
+      return [leaf, { extant, partly, notes, printed, own }];
     })
   );
 }
@@ -683,19 +688,62 @@ export function cites(
       named.set(k, set);
       for (const m of msOf(bmManuscript(r.witness), book)) set.add(m);
     }
+  /** The group's manuscripts a Brooke–McLean row speaks for: `rell` and `omn` are those of the leaf its note does not name. */
+  const speaksFor = (r: ApparatusRow): readonly string[] => {
+    const base = bmManuscript(r.witness);
+    if (base !== "rell" && base !== "omn") return msOf(base, book);
+    const others = named.get(placeOf(r)) ?? new Set<string>();
+    const extant = leaves.get(Number(r.leaf))?.extant;
+    return groupOf(book).mss.filter(
+      (m) => (extant?.has(m) ?? false) && (base === "omn" || !others.has(m))
+    );
+  };
+  /** Whether it is the manuscript's own text: not a corrector's or a margin's. */
+  const firstHand = (r: ApparatusRow) =>
+    /^[*?]*$/u.test(r.witness.slice(bmManuscript(r.witness).length));
   // the verses a manuscript leaves out (`22:41-51 om boc₂e₂`): it is no witness there
   const lacking = new Set<string>();
   const range = (ref: string): [string, string] | null => {
     const m = /^([0-9]+):([0-9]+[a-z]?)(?:-(?:([0-9]+):)?([0-9]+[a-z]?))?$/u.exec(ref);
     return m ? [`${m[1]}:${m[2]}`, `${m[3] ?? m[1]}:${m[4] ?? m[2]}`] : null;
   };
-  for (const r of rows) {
-    const vr = r.status === "verse" && r.kind === "omission" ? range(r.ref) : null;
-    if (!vr || !/^[*?]*$/u.test(r.witness.slice(bmManuscript(r.witness).length))) continue;
-    for (const cv of verses.keys())
-      if (cmp(vr[0], cv) <= 0 && cmp(cv, vr[1]) <= 0)
-        for (const m of msOf(bmManuscript(r.witness), book)) lacking.add(`${cv} ${m}`);
-  }
+  // the edition's numbers for each verse of ours, by its notes on our words (its
+  // 22:52 is our 22:51); a verse with no note goes by its own number
+  const theirs = new Map<string, Set<string>>();
+  for (const r of rows)
+    if (r.status === "ok" && r.common)
+      theirs.set(r.common, (theirs.get(r.common) ?? new Set()).add(r.ref));
+  const versesOf = ([from, to]: readonly [string, string]): string[] =>
+    [...verses.keys()].filter((cv) =>
+      [...(theirs.get(cv) ?? [cv])].every((ref) => cmp(from, ref) <= 0 && cmp(ref, to) <= 0)
+    );
+  // by note, the whole verses it says are left out, and by which of the group
+  const omitted = new Map<string, { leaf: number; verses: string[]; mss: Set<string> }>();
+  if (edition === "brooke-mclean")
+    for (const r of rows) {
+      const vr = r.status === "verse" && r.kind === "omission" ? range(r.ref) : null;
+      if (!vr || !firstHand(r)) continue;
+      const at = omitted.get(placeOf(r)) ?? {
+        leaf: Number(r.leaf),
+        verses: versesOf(vr),
+        mss: new Set<string>(),
+      };
+      for (const m of speaksFor(r)) {
+        for (const cv of at.verses) lacking.add(`${cv} ${m}`);
+        // (a space left for the words, or a doubt, is no reading)
+        if (/^(?:totum comma)?$/u.test(r.marks)) at.mss.add(m);
+      }
+      omitted.set(placeOf(r), at);
+    }
+  // left out by every manuscript of the group the leaf has, even in part: the group's reading (#452)
+  const agreed = new Set(
+    [...omitted]
+      .filter(([, { leaf, mss }]) => {
+        const { extant, partly } = leaves.get(leaf) ?? {};
+        return mss.size > 1 && extant && [...extant, ...(partly ?? [])].every((m) => mss.has(m));
+      })
+      .map(([k]) => k)
+  );
   for (const r of rows) {
     const cv = r.common || r.ref;
     const vr = range(cv);
@@ -716,18 +764,31 @@ export function cites(
       if (r.marks.startsWith("Addenda")) continue;
     } else {
       const base = bmManuscript(r.witness);
-      const facts = leaves.get(Number(r.leaf));
-      if (base === "rell" || base === "omn") {
-        const others = named.get(placeOf(r)) ?? new Set<string>();
-        mss = groupOf(book).mss.filter(
-          (m) => (facts?.extant.has(m) ?? false) && (base === "omn" || !others.has(m))
-        );
-        siglum = base;
-      } else mss = msOf(base, book);
-      mss = mss.filter((m) => r.status === "verse" || !lacking.has(`${cv} ${m}`));
-      if (mss.length === 0) continue;
-      // a corrector's or a margin's reading is not the manuscript's text
-      if (!/^[*?]*$/u.test(r.witness.slice(base.length))) continue;
+      if (base === "rell" || base === "omn") siglum = base;
+      mss = speaksFor(r).filter((m) => r.status === "verse" || !lacking.has(`${cv} ${m}`));
+      if (mss.length === 0 || !firstHand(r)) continue;
+    }
+    const gone = edition === "brooke-mclean" && r.kind === "omission" && r.status === "verse";
+    if (gone && agreed.has(placeOf(r))) {
+      for (const verse of omitted.get(placeOf(r))!.verses)
+        for (const ms of inStretch(stretches, book, verse) ? mss : [])
+          out.push({
+            edition,
+            ms,
+            verse,
+            s: 1,
+            e: verses.get(verse)!.length,
+            seq: [],
+            printed: [],
+            lead: "",
+            moved: false,
+            why: "",
+            place: placeOf(r),
+            siglum,
+            lo: gapBefore(1),
+            hi: gapBefore(verses.get(verse)!.length + 1),
+          });
+      continue;
     }
     if (
       r.status !== "ok" ||
