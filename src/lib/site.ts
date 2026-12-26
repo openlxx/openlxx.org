@@ -620,7 +620,7 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
     const from = Math.max(0, Math.trunc(Number(body.from)) || 0);
     // (a verse our text does not have, #452, has no form, and takes no version)
     const error = versionProblem(text);
-    if (error || !ref || !item?.words?.length) {
+    if (error || !ref || item?.words?.length === 0) {
       await show(
         {
           draft: {
@@ -634,7 +634,7 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
       return;
     }
     const db = (req as Request<Dependencies>).deps.council;
-    const verse = { ref, words: item.words, segments: item.segments ?? [] };
+    const verse = { ref, words: item?.words ?? [], segments: item?.segments ?? [] };
     // Started from a suggested verse (#202): its alignment carries over instead.
     const prefill = parsePrefill(body.prefill, verse);
     const { number, saved } = await saveVersion(db, {
@@ -877,7 +877,7 @@ export function suggestHandler(
     const chapter = await find(book!, label!);
     const index = chapter?.items.findIndex((i) => i.verse !== undefined && i.verse === verse) ?? -1;
     const item = chapter?.items[index];
-    if (!chapter || !item?.ref || !item.words?.length) {
+    if (!chapter || !item?.ref || item.words?.length === 0) {
       next();
       return;
     }
