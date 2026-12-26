@@ -406,8 +406,8 @@ Swete's throughout.
 
 The literal layer, the database, the site, the search, the API and the
 council read our text (`readBookText` in `src/gsb/translation.ts`), but for
-the books in its `STILL_SWETE`, Judges and 4 Kingdoms, whose words
-put in have no lemma, tag or gloss yet: "Moving a book to our text" in
+the book in its `STILL_SWETE`, Judges, whose words put in
+have no lemma, tag or gloss yet: "Moving a book to our text" in
 `literal/README.md` is how each is moved. `greek/`, the reports, the
 decisions and every apparatus row stay on Swete's text, which the compare
 view shows whole.

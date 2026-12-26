@@ -292,9 +292,9 @@ inflected form must still contain one of the sense's glosses, which
 
 ## Moving a book to our text (#452)
 
-Judges and 4 Kingdoms still read Swete's text here, because rule 4 puts words
-into them that have no analysis yet. 3 Kingdoms was the first to move, then 2
-Kingdoms. For the next one:
+Judges still reads Swete's text here, because rule 4 puts words into it that
+have no analysis yet. 3 Kingdoms was the first to move, then 2 and 4 Kingdoms.
+For the next one:
 
 1. Take the book off `STILL_SWETE` (`src/gsb/translation.ts`).
 2. Read the changed verses of `data/text/NN-<id>.tsv` through, in Greek alone,

@@ -1085,6 +1085,13 @@
       gloss: ["second rank", "second ranks"]
       why: "(LXX, supplied.) The second place, the second order (δεύτερος \"second\"): τοῖς ἱερεῦσιν τῆς δευτερώσεως (4 Kingdoms 23:4), the priests of the second rank; Σοφονίαν υἱὸν τῆς δευτερώσεως (25:18)."
 
+- lemma: "Δεφλάθα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Dephlatha"]
+      why: "Where Pharaoh Necho held Jehoahaz, in the Lucianic manuscripts (4 Kingdoms 23:33, ἐν Δεφλάθα ἐν γῇ Αἱμάθ), beside Δεβλάθα in 25:6: a different form of the name, so its own lemma (#197). Greek Δεφλάθα, transliterated by the #182 scheme: Dephlatha."
+
 - lemma: "Δεφρῶνα"
   senses:
     - sense: name
@@ -2671,6 +2678,14 @@
       gloss: ["configure", "configured", "configures", "configuring"]
       why: "(LXX, supplied.) To shape, give form throughout (τύπος \"impress, pattern\" with δια-): ὅλη γὰρ ἡ κτίσις ἐν ἰδίῳ γένει πάλιν ἄνωθεν διετυποῦτο, the whole creation was being shaped anew in its own kind (Wisdom 19:6). \"Configure\" because πλάσσω and μορφή have \"form\" and ῥυθμός \"fashion\"."
 
+- lemma: "διαυγάζω"
+  senses:
+    - sense: shine-through
+      intransitive: true
+      verb: ["shine through", "shone through", "shone through"]
+      gloss: ["shine through", "shone through", "shines through", "shining through"]
+      why: "To shine through, of the first daylight (διά + αὐγή \"gleam\"): ἤδη διαυγάζοντος (4 Kingdoms 7:5), with no subject, when it was already growing day; 2 Peter 1:19 ἕως οὗ ἡμέρα διαυγάσῃ. \"Shine through\", shared with διαφωτίζω, which does not meet it in a verse."
+
 - lemma: "διαφαίνω"
   senses:
     - sense: shine-out
@@ -2787,6 +2802,14 @@
       verb: ["be missing", "was missing", "been missing"]
       gloss: ["be missing", "was missing", "were missing", "been missing", "is missing", "being missing", "missing"]
       why: "(LXX, supplied.) Literally to differ in voice, disagree, and so to be wanting from a count, be missing (Exodus 24:11, of the picked men of Israel οὐ διεφώνησεν οὐδὲ εἷς, none was missing, no one died at the sight of God)."
+
+- lemma: "διαφώσκω"
+  senses:
+    - sense: grow-light
+      intransitive: true
+      verb: ["grow light", "grew light", "grown light"]
+      gloss: ["grow light", "grew light", "grown light", "grows light", "growing light"]
+      why: "(LXX, supplied.) To grow light, of the day (διά + φῶς \"light\"): ἤδη διαφώσκοντος (4 Kingdoms 7:7), with no subject. The same word as διαφαύσκω \"grow light\" in another form, so the same gloss."
 
 - lemma: "διαφωτίζω"
   senses:
