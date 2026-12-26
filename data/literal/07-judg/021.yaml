@@ -32,6 +32,8 @@
     - ["the people", 3, 4]
     - ["arrived", [2.001, arrive, "παραγίνομαι"]]
     - ["into", 5]
+    - ["Massepha", [5.001, name, "Μασσηφά"]]
+    - ["and", [5.002, and, "καί"]]
     - ["Baithel,", [6, name, "Βαιθήλ"]]
     - ["and", 7]
     - ["sat", 8]
@@ -232,10 +234,18 @@
     - ["there", 8]
     - ["man", 9]
     - ["from", 10]
-    - ["[ones]"]
-    - ["dwelling", [11, dwell, "οἰκέω"]]
+    - ["the [ones] residing", [11.001, the, "ὁ"], [11.002, reside, "κατοικέω"]]
     - ["Iabeis", [12, name, "Ἰαβείς"]]
-    - ["Galaad.", [13, name, "Γαλαάδ"]]
+    - ["Galaad,", [13, name, "Γαλαάδ"]]
+    - ["because", [13.001, because, "ὅτι"]]
+    - ["oath", [13.002, oath, "ὅρκος"]]
+    - ["was", [13.003, be, "εἰμί"]]
+    - ["upon", [13.004, upon, "ἐπί"]]
+    - ["the [one] not", [13.005, the, "ὁ"], [13.006, not, "μή"]]
+    - ["going up,", [13.007, go-up, "ἀναβαίνω"]]
+    - ["by death", [13.008, death, "θάνατος"]]
+    - ["him", [13.01, pronoun, "αὐτός"]]
+    - ["to be put to death.", [13.009, put-to-death, "θανατόω"]]
 
 - verse: 10
   status: draft
@@ -288,16 +298,15 @@
     - ["of male", [11, male, "ἄρσην"]]
     - ["you will anathematize,", [12, anathematize, "ἀναθεματίζω"]]
     - ["but", 14]
-    - ["the virgins", 13, [15, virgin, "παρθένος"]]
-    - ["you will preserve.", [16, preserve, "περιποιέω"]]
-    - ["And", 17]
-    - ["they did", [18, do]]
-    - ["so;", 19]
+    - ["every", [13.001, every, "πᾶς"]]
+    - ["young woman", [19.001, young-woman, "νεᾶνις"]]
+    - ["virgin", [19.002, virgin, "παρθένος"]]
+    - ["preserve.", [19.003, preserve, "περιποιέω"]]
 
 - verse: 12
   status: draft
   literal:
-    - ["and", 1]
+    - ["And", 1]
     - ["they found", 2]
     - ["in", [4.001, in, "ἐν"]]
     - ["the [ones] residing", [4.002, the, "ὁ"], [4.003, reside, "κατοικέω"]]
@@ -345,7 +354,9 @@
     - ["called", 17]
     - ["them", 18]
     - ["into", 19]
-    - ["peace.", 20]
+    - ["peace", 20]
+    - ["in", [20.001, in, "ἐν"]]
+    - ["Selo.", [20.002, name, "Σηλώ"]]
 
 - verse: 14
   status: draft
@@ -486,6 +497,8 @@
     - ["into", 29]
     - ["Baithel", [30.001, name, "Βαιθήλ"]]
     - ["and", 31]
+    - ["Sikima", [31.001, name, "Σίκιμα"]]
+    - ["and", [31.002, and, "καί"]]
     - ["from", 32]
     - ["south", 33]
     - ["of Libanos", [33.001, unrendered, "ὁ"], [33.002, name, "Λίβανος"]]

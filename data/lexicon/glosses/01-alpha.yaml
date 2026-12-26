@@ -8539,6 +8539,12 @@
       gloss: ["give in return", "gave in return", "given in return", "gives in return", "giving in return"]
       why: "(LXX, supplied.) To give in exchange, in return (ἀντί + δίδωμι): καὶ τοῖς εἰσαγομένοις ἀντεδίδους τοὺς μισθούς σου (Ezekiel 27:15), to those being brought in you were giving your wages in return. \"Give in return\", as ἀντακούω \"hear in return\"."
 
+- lemma: "ἀντιδικέω"
+  senses:
+    - sense: litigate
+      gloss: ["litigate", "litigated", "litigates", "litigating"]
+      why: "(LXX, supplied.) To be the other side in a suit (ἀντίδικος \"opponent\"): Ἀνὴρ ἀντιδικῶν ἤμην ἐγὼ καὶ ὁ λαός μου (Judges 12:2, the Lucianic text), Iephthae of his quarrel with Ammon. \"Litigate\" because δικάζω has \"judge\" and \"plead\", and ἀντικρίνω \"contend\"."
+
 - lemma: "ἀντίδικος"
   senses:
     - sense: opponent
@@ -10903,6 +10909,14 @@
     - sense: decamp
       gloss: ["decamp", "decamped", "decamps", "decamping"]
       why: "(LXX, supplied.) To strike one's tent and move off (Genesis 13:18), from σκηνή \"tent\". \"Decamp\" keeps it apart from ἀπαίρω \"depart\" and σκηνόω \"tent\"."
+
+- lemma: "ἀποσκιρτάω"
+  senses:
+    - sense: spring-away
+      intransitive: true
+      verb: ["spring away", "sprang away", "sprung away"]
+      gloss: ["spring away", "sprang away", "sprung away", "springs away", "springing away"]
+      why: "(LXX, supplied.) ἀπό + σκιρτάω \"leap\": αὐτὸς δὲ ἀπεσκίρτησεν ἐν μέσῳ τῶν ποδῶν αὐτῆς καὶ ἀπέθανεν (Judges 4:21, the Lucianic text), Seisara struck in his sleep. \"Spring away\" because ἀποπηδάω has \"leap away\" and ἀφάλλομαι \"bound away\"."
 
 - lemma: "ἀποσκληρύνω"
   senses:
@@ -13457,6 +13471,13 @@
       person: true
       gloss: ["Aseir"]
       why: "Greek Ἀσείρ (Exodus 6:24), transliterated by the #182 scheme: Aseir. One person in the Greek: Θάαθ υἱοῦ Ἀσεὶρ υἱοῦ Ἀβιασὰρ (1 Chronicles 6:37)."
+
+- lemma: "Ἀσειρώθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Aseiroth"]
+      why: "The Lucianic manuscripts' form of the name at Judges 4:2, where Swete prints Ἁρεισώθ: a different form of the name, so its own lemma (#197). A place in the Greek: κατῴκει ἐν Ἀσειρὼθ τῶν ἐθνῶν. Greek Ἀσειρώθ, transliterated by the #182 scheme: Aseiroth."
 
 - lemma: "ἀσέλγεια"
   senses:
