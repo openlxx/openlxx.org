@@ -324,6 +324,13 @@
       gloss: ["Saddok"]
       why: "(LXX, supplied.) Swete's Σαδδώκ (2 Kingdoms 15:24), spelled otherwise than Σαδδούκ: a different form of the name, so its own lemma (#197). Greek Σαδδώκ, transliterated by the #182 scheme: Saddok."
 
+- lemma: "σαδηρώθ"
+  senses:
+    - sense: saderoth
+      plural: "saderoth"
+      gloss: ["saderoth"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, plural by its article: Ἐξαγάγετε αὐτὴν ἔσωθεν τῶν σαδηρώθ (4 Kingdoms 11:15), out of which Athaliah is led; Swete prints ἀσηρώθ. Transliterated by its sound; 11:8 has ἀδηρώθ."
+
 - lemma: "Σαδούχ"
   senses:
     - sense: name
@@ -485,6 +492,20 @@
       gloss: ["Sala"]
       why: "Greek Σαλά (Genesis 10:24), transliterated by the #182 scheme: Sala."
 
+- lemma: "Σαλαάδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Salaad"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:37, where Swete prints Ἐλειέ: a different form of the name, so its own lemma (#197). Greek Σαλαάδ, transliterated by the #182 scheme: Salaad. A person in the Greek: Σαλαὰδ ὁ Ἀναμίν (23:37)."
+
+- lemma: "Σαλαβάθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Salabath"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:32, where Swete prints Ἐμασού: a different form of the name, so its own lemma (#197). Greek Σαλαβάθ, transliterated by the #182 scheme: Salabath. A person in the Greek: Σαλαβὰθ ὁ Σαλαμανί (23:32)."
+
 - lemma: "Σαλαβείν"
   senses:
     - sense: name
@@ -540,6 +561,13 @@
       person: true
       gloss: ["Salamanassar"]
       why: "Greek Σαλαμανάσσαρ (4 Kingdoms 17:3), transliterated by the #182 scheme: Salamanassar."
+
+- lemma: "Σαλαμανί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Salamani"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:32, where Swete prints Σαλαβωνείτης: a different form of the name, so its own lemma (#197). Greek Σαλαμανί, transliterated by the #182 scheme: Salamani."
 
 - lemma: "Σαλαμεί"
   senses:
@@ -712,6 +740,13 @@
       person: true
       gloss: ["Salmana"]
       why: "(LXX, supplied.) Swete's Σαλμανά (Judges 8:21), an indeclinable form of the name beside the declined Σελμανά: a different form of the name, so its own lemma (#197). Greek Σαλμανά, transliterated by the #182 scheme: Salmana."
+
+- lemma: "Σαλμανάσαρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Salmanasar"]
+      why: "The king of the Assyrians in the Lucianic manuscripts at 4 Kingdoms 17:3 (ἀνέβη Σαλμανάσαρ βασιλεὺς Ἀσσυρίων): a different form of the name from Swete's, so its own lemma (#197). Greek Σαλμανάσαρ, transliterated by the #182 scheme: Salmanasar."
 
 - lemma: "Σαλμώ"
   senses:
@@ -1487,6 +1522,13 @@
       gloss: ["Saraias"]
       why: "Greek Σαραίας (1 Chronicles 8:38), transliterated by the #182 scheme: Saraias."
 
+- lemma: "Σαραιβαθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Saraibathei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:31a, where Swete prints Βαρδιαμείτης: a different form of the name, so its own lemma (#197). Greek Σαραιβαθεί, transliterated by the #182 scheme: Saraibathei."
+
 - lemma: "Σαράλ"
   senses:
     - sense: name
@@ -1507,6 +1549,13 @@
       plural: "Saraoureitai"
       gloss: ["Saraoureites", "Saraoureitai"]
       why: "Greek Σαραουρείτης (2 Kingdoms 23:33), transliterated by the #182 scheme: Saraoureites, plural Saraoureitai, the Greek plural."
+
+- lemma: "Σαράσα"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sarasa"]
+      why: "A son of Sennacherim in the Lucianic manuscripts (4 Kingdoms 19:37, Ἀδραμέλεχ καὶ Σαράσα οἱ υἱοὶ αὐτοῦ), where Swete prints Σαράσαρ: a different form of the name, so its own lemma (#197). Greek Σαράσα, transliterated by the #182 scheme: Sarasa."
 
 - lemma: "Σαρασαδαί"
   senses:
@@ -1711,6 +1760,12 @@
       plural: "Saroneitai"
       gloss: ["Saroneites", "Saroneitai"]
       why: "Greek Σαρωνείτης (1 Chronicles 27:29), transliterated by the #182 scheme: Saroneites, plural Saroneitai, the Greek plural."
+
+- lemma: "σάσσω"
+  senses:
+    - sense: pack
+      gloss: ["pack", "packed", "packs", "packing"]
+      why: "(LXX, supplied.) To pack, load a beast (σάγμα \"pack-saddle\"): Οἱ ὄνοι οἱ σεσαγμένοι (2 Kingdoms 16:2), Σειβά's donkeys with their loads. \"Pack\" because the compound ἐπισάσσω has \"saddle\"."
 
 - lemma: "σατάν"
   senses:
@@ -2008,6 +2063,13 @@
     - sense: clearly
       gloss: ["clearly"]
       why: "(LXX, supplied.) Clearly, plainly, for certain (σαφής \"clear\"): ἀληθῶς σαφῶς ὁ λόγος, the report about the apostate city found true (Deuteronomy 13:14)."
+
+- lemma: "Σαχαρώ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sacharo"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:33, where Swete prints Ἀραί: a different form of the name, so its own lemma (#197). Greek Σαχαρώ, transliterated by the #182 scheme: Sacharo. A person in the Greek: Ἀραχεὶ υἱὸς Σαχαρώ (23:33)."
 
 - lemma: "Σαχερδονός"
   senses:
@@ -2768,6 +2830,12 @@
       gloss: ["Sepphamar"]
       why: "Greek Σεπφάμαρ (Numbers 34:10), transliterated by the #182 scheme: Sepphamar."
 
+- lemma: "Σεπφαρείμ"
+  senses:
+    - sense: name
+      gloss: ["Sepphareim"]
+      why: "The Lucianic manuscripts' form of the town and its people (4 Kingdoms 17:24 ἀπὸ Σεπφαρείμ; 17:31 οἱ Σεπφαρείμ), where Swete prints Σεπφαρουάιν and others: a different form of the name, so its own lemma (#197). Greek Σεπφαρείμ, transliterated by the #182 scheme: Sepphareim."
+
 - lemma: "Σεπφαρουάιν"
   senses:
     - sense: name
@@ -2857,6 +2925,13 @@
       gloss: ["Serouch"]
       why: "Greek Σερούχ (Genesis 11:20), transliterated by the #182 scheme: Serouch. One person in the Greek: καὶ Σεροὺχ ἐγέννησεν τὸν (1 Chronicles 2:22)."
 
+- lemma: "Σερράν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Serran"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:9), whose words Swete does not have. Greek Σερράν, transliterated by the #182 scheme: Serran. A place in the Greek: ἦν μετὰ Δαυεὶδ ἐν Σερράν (23:9)."
+
 - lemma: "σερσερώθ"
   senses:
     - sense: serseroth
@@ -2929,6 +3004,13 @@
       person: true
       gloss: ["Seph"]
       why: "Greek Σέφ (2 Kingdoms 21:18), transliterated by the #182 scheme: Seph."
+
+- lemma: "Σεφεεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sepheei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 17:27, where Swete prints Οὐεσβεί: a different form of the name, so its own lemma (#197). Greek Σεφεεί, transliterated by the #182 scheme: Sepheei. A person in the Greek: Σεφεεὶ υἱὸς Ναάς (17:27)."
 
 - lemma: "Σεφεί"
   senses:
@@ -4139,6 +4221,13 @@
       gloss: ["Sobal"]
       why: "Greek Σοβάλ (1 Chronicles 27:2), transliterated by the #182 scheme: Sobal."
 
+- lemma: "Σοβεκχί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sobekchi"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 21:18, where Swete prints Ὀεβοχά: a different form of the name, so its own lemma (#197). Greek Σοβεκχί, transliterated by the #182 scheme: Sobekchi. A person in the Greek: Σοβεκχὶ ὁ Ἁστατωθεί (21:18)."
+
 - lemma: "Σόβνας"
   senses:
     - sense: name
@@ -4206,6 +4295,12 @@
       place: true
       gloss: ["Sokchotha"]
       why: "(LXX, supplied.) Swete's Σοκχώθα, Σοκχωθά (Exodus 12:37), spelled otherwise than Σοκχώθ: a different form of the name, so its own lemma (#197). Greek Σοκχωθά, transliterated by the #182 scheme: Sokchotha. A place in the Greek: Ῥαμεσσὴ εἰς Σοκχώθα εἰς ἑξακοσίας (Exodus 12:37)."
+
+- lemma: "Σοκχωθβανιθά"
+  senses:
+    - sense: name
+      gloss: ["Sokchothbanitha"]
+      why: "What the men of Babylon made, in the Lucianic manuscripts (4 Kingdoms 17:30, ἐποίησαν τὴν Σοκχωθβανιθά), where Swete prints Ῥοχχωθβαινειθεί: its own lemma (#197). Greek Σοκχωθβανιθά, transliterated by the #182 scheme: Sokchothbanitha."
 
 - lemma: "Σολομών"
   senses:
@@ -4504,6 +4599,13 @@
       plural: "Sousa"
       gloss: ["Sousa"]
       why: "Greek Σοῦσα (Esther 1:1b), transliterated by the #182 scheme: Sousa, the same in the plural."
+
+- lemma: "Σουσά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sousa"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 20:25, where Swete prints Ἰησοῦς: a different form of the name, so its own lemma (#197). Greek Σουσά, transliterated by the #182 scheme: Sousa. A person in the Greek: Σουσὰ γραμματεύς (20:25)."
 
 - lemma: "Σουσακείμ"
   senses:
@@ -5155,6 +5257,12 @@
       gloss: ["become barren", "became barren", "becomes barren", "becoming barren"]
       why: "(LXX, supplied.) From στεῖρα \"barren\": of a wife, συνῳκηκυῖα μή ποτε στειρώσῃ (Sirach 42:10), the active used of the woman herself. \"Become barren\"."
 
+- lemma: "στελεόν"
+  senses:
+    - sense: helve
+      gloss: ["helve", "helves"]
+      why: "(LXX, supplied.) The wooden handle of an axe: ἐξέπεσεν τοῦ στελεοῦ τὸ σιδήριον εἰς τὸ ὕδωρ (4 Kingdoms 6:5), the iron fell from it. \"Helve\" because κοντός has \"haft\"."
+
 - lemma: "στέλεχος"
   senses:
     - sense: stem
@@ -5412,6 +5520,12 @@
       plural: "stibi"
       gloss: ["stibi"]
       why: "(LXX, supplied.) A black eye paint, a foreign word the Greek keeps in its own letters, indeclinable: ἐὰν ἐνχρίσῃ στίβι τοὺς ὀφθαλμούς σου (Jeremiah 4:30). The Greek does not translate it, so the English keeps the Greek word, transliterated by the #182 scheme: stibi. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
+- lemma: "στιβίζω"
+  senses:
+    - sense: paint
+      gloss: ["paint", "painted", "paints", "painting"]
+      why: "(LXX, supplied.) To paint with stibi, the dark eye-paint (στίβι): ἐστιβίσατο τοὺς ὀφθαλμοὺς αὐτῆς (4 Kingdoms 9:30), where Swete prints στιμίζω. The same word in another form, so the same gloss, \"paint\"."
 
 - lemma: "στίγμα"
   senses:
@@ -6180,6 +6294,13 @@
       plural: "shuttings in"
       gloss: ["shutting in", "shuttings in"]
       why: "(LXX, supplied.) A shutting in, closing together, the noun of συγκλείω \"shut up\" (also of a siege): τὴν φωνὴν τοῦ συνκλεισμοῦ ἀπὸ τοῦ ἄλσους τοῦ κλαυθμῶνος (2 Kingdoms 5:24), Swete's unassimilated spelling συν-. \"Shutting in\" keeps it apart from the verb's \"shut up\"."
+
+- lemma: "συγκλειστής"
+  senses:
+    - sense: encloser
+      person: true
+      gloss: ["encloser", "enclosers"]
+      why: "(LXX, supplied.) One who shuts in or fastens, the agent noun beside συγκλειστός \"enclosed\": τὸν τέκτονα καὶ τὸν συγκλειστήν (4 Kingdoms 24:16), a craft named with the carpenter's."
 
 - lemma: "συγκλειστός"
   senses:
@@ -7849,6 +7970,12 @@
       gloss: ["gladden together", "gladdened together", "gladdens together", "gladdening together"]
       why: "(LXX, supplied.) Passive, to rejoice together: καὶ συνευφραίνου μετὰ γυναικὸς τῆς ἐκ νεότητός σου (Proverbs 5:18). εὐφραίνω \"gladden\" with \"together\" for σύν; the passive reads \"be gladdened together\"."
 
+- lemma: "συνεχής"
+  senses:
+    - sense: continuous
+      gloss: ["continuous"]
+      why: "(LXX, supplied.) Holding together, unbroken (συνέχω \"hold together\"): ἐξερήμωσα ποταμοὺς συνεχεῖς (4 Kingdoms 19:24), rivers that do not stop running."
+
 - lemma: "συνέχω"
   senses:
     - sense: restrain
@@ -8178,6 +8305,14 @@
       gloss: ["curtail", "curtailed", "curtails", "curtailing"]
       why: "(LXX, supplied.) To cut short, cut down, bring to a quick end: συντετελεσμένα καὶ συντετμημένα πράγματα (Isaiah 28:22); Romans 9:28 quotes Isaiah 10:23 λόγον συντετμημένον. \"Curtail\" keeps it apart from κολοβόω \"cut short\" and συντελέω \"complete\"."
 
+- lemma: "συντήκω"
+  senses:
+    - sense: languish
+      actor: person
+      intransitive: true
+      gloss: ["languish", "languished", "languishes", "languishing"]
+      why: "(LXX, supplied.) To melt away (σύν + τήκω \"melt\"); the perfect with no object, to have wasted away: τί σοι ὅτι σὺ οὕτως συντέτηκας τὸ πρωὶ πρωί (2 Kingdoms 13:4), said to Ἀμνών, who is ill for love. \"Languish\" because ἐντήκω has \"pine away\"."
+
 - lemma: "συντηρέω"
   senses:
     - sense: keep-safe
@@ -8479,6 +8614,10 @@
     - sense: collection
       gloss: ["collection", "collections"]
       why: "(LXX, supplied; Swete prints συστέματα.) A whole made of parts, a body or collection (Genesis 1:10, \"the collections of the waters\"). Not in the New Testament."
+    - sense: corps
+      plural: "corps"
+      gloss: ["corps"]
+      why: "(LXX, supplied.) A body of troops set together: τὸ σύστημα τῶν ἀλλοφύλων ἦν τότε ἐν Βηθλέεμ (2 Kingdoms 23:14), where Swete prints ὑπόστημα \"outpost\"."
 
 - lemma: "σύστρεμμα"
   senses:
@@ -9079,6 +9218,12 @@
     - sense: unharmed
       gloss: ["unharmed"]
       why: "(LXX, supplied.) Safe and sound, unharmed: σῴους διεκόμισας (3 Maccabees 2:7), of Israel brought through the sea. \"Unharmed\" because ἀσφαλής has \"safe\"."
+
+- lemma: "Σωράιμ"
+  senses:
+    - sense: name
+      gloss: ["Soraim"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 13:34, where Swete prints Ὠρωνήν: a different form of the name, so its own lemma (#197). Greek Σωράιμ, transliterated by the #182 scheme: Soraim. A road's name: τὴν ὁδὸν τὴν Σωράιμ (13:34)."
 
 - lemma: "Σωρείν"
   senses:

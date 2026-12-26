@@ -396,6 +396,13 @@
       gloss: ["stone-chisel", "stone-chisels"]
       why: "(LXX, supplied.) A stonecutter's tool, from λαξεύω \"chisel\": ἐν πελέκει καὶ λαξευτηρίῳ κατέρραξαν αὐτήν (Psalm 73:6), the doors of the sanctuary hacked down. \"Stone-chisel\" keeps the noun apart from the verb's \"chisel\" and from πέλεκυς \"axe\" beside it."
 
+- lemma: "λαξευτής"
+  senses:
+    - sense: chiseler
+      person: true
+      gloss: ["chiseler", "chiselers"]
+      why: "(LXX, supplied.) One who dresses stone with the chisel, the agent noun of λαξεύω \"chisel\": τοῖς λαξευταῖς καὶ τοῖς οἰκοδόμοις (4 Kingdoms 12:12)."
+
 - lemma: "λαξευτός"
   senses:
     - sense: chisel-cut
