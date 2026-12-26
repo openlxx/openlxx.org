@@ -70,7 +70,7 @@ import {
   readBooks,
   readGlossFile,
   readGlosses,
-  readGreekTable,
+  readBookText,
   readLiteralChapter,
   readTranslation,
   segmentsText,
@@ -189,7 +189,8 @@ function chapterVerses(verses: TableVerse[], id: string, chapter: Chapter): Tabl
 }
 
 /**
- * The verses of CHAPTER the generator writes and checks: all but those an
+ * The verses of CHAPTER the generator writes and checks: all but those our
+ * text leaves out whole (#452: no words, so no English) and those an
  * override marks pending (env.pending: first and last ref, in table order).
  * `todo` still lists the pending verses' forms.
  */
@@ -207,7 +208,7 @@ function generatedVerses(
       return i < 0 || j < i ? [] : refs.slice(i, j + 1);
     })
   );
-  return vs.filter(([ref]) => !skip.has(ref));
+  return vs.filter(([ref, words]) => words.length > 0 && !skip.has(ref));
 }
 
 /** `verse-number`: a ref's verse, a number where it reads as one. */
@@ -218,12 +219,12 @@ function verseNumber(ref: string): number | string {
   return n !== null ? n : s;
 }
 
-/** `book-verses`: BOOK's Greek table, or die. */
+/** `book-verses`: BOOK's Greek as we have it (our text, #452), or die. */
 function bookVerses(io: Io, book: BookRow): TableVerse[] {
   const p = greekTablePath(book);
   if (!existsSync(p))
     die(io, `no Greek table ${p}; the book is not transcribed yet (or run \`make gsb\`)`);
-  return readGreekTable(p);
+  return readBookText(book).verses;
 }
 
 /** `parse-chapters`: a number, or the capital letter of a lettered addition (Esther A-F). */
@@ -444,6 +445,43 @@ interface Counts {
   readonly warnings: number;
 }
 
+/**
+ * The overrides and pins of BOOK's CHAPTERS, or of a chapter it does not
+ * have, that name a word or a verse our text does not have (#452): they would
+ * do nothing, silently.
+ */
+export function danglingOverrides(
+  env: Env,
+  id: string,
+  verses: readonly TableVerse[],
+  chapters: readonly Chapter[]
+): string[] {
+  const words = new Map(verses.map(([ref, ws]) => [ref, new Set(ws.map((w) => w.n))]));
+  const all = new Set(verses.map(([ref]) => ref.split(".")[1]));
+  const ours = (ref: string) => {
+    const [book, c] = ref.split(".");
+    return book === id && (chapters.some((x) => String(x) === c) || !all.has(c));
+  };
+  const why = (ref: string) =>
+    !words.has(ref)
+      ? "no such verse"
+      : words.get(ref)!.size === 0
+        ? "our text leaves the whole verse out"
+        : null;
+  const fix = "update or delete the entry in data/literal/overrides/";
+  return [
+    ...[...env.overrides.keys()].flatMap((at) => {
+      const [ref, n] = at.split("#");
+      const no = why(ref) ?? (words.get(ref)!.has(Number(n)) ? null : "our text has no such word");
+      return ours(ref) && no ? [`dangling-override\t${at}\t\t${no}; ${fix}`] : [];
+    }),
+    ...[...env.pins.keys(), ...env.pending.flat()].flatMap((ref) => {
+      const no = why(ref);
+      return ours(ref) && no ? [`dangling-override\t${ref}\t\t${no}; ${fix}`] : [];
+    }),
+  ];
+}
+
 /** `check`: errors fail; warnings are listed. */
 function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
   const heads = verbHeads(env);
@@ -474,6 +512,7 @@ function checkBook(
     io.out.push("warning\t" + line + "\n");
   };
   const verses = bookVerses(io, book);
+  for (const d of danglingOverrides(env, bookField(book, "id"), verses, chapters)) problem(d);
   for (const c of chapters) {
     let prev: WordRow[] = [];
     for (const [ref, words] of generatedVerses(env, verses, bookField(book, "id"), c)) {

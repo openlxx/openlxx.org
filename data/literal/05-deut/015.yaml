@@ -309,7 +309,7 @@
     - ["six", 15]
     - ["years,", 16]
     - ["and", 17]
-    - ["on the seventh", 18, [19, seventh, "ἕβδομος"]]
+    - ["on seventh", [19, seventh, "ἕβδομος"]]
     - ["you will send", [20, send-out, "ἐξαποστέλλω"]]
     - ["him", 21]
     - ["out", {cont: 20}]

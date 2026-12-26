@@ -159,12 +159,7 @@
     - ["his/its", 4]
     - ["quiver", [3, quiver, "φαρέτρα"]]
     - ["he mistreated", 5]
-    - ["me,", 6]
-    - ["and", 7]
-    - ["bridle", [8, bridle, "χαλινός"]]
-    - ["of my", 11]
-    - ["face", [9, absorbed], 10]
-    - ["he/she/it sent out.", 12]
+    - ["me.", 6]
 
 - verse: 12
   status: draft
@@ -227,51 +222,6 @@
     - ["my", 16]
     - ["safety.", [14, absorbed], 15]
 
-- verse: 16
-  status: draft
-  literal:
-    - ["And", 1]
-    - ["now", 2]
-    - ["upon", 3]
-    - ["me", 4]
-    - ["my", 8]
-    - ["soul", [6, absorbed], 7]
-    - ["will be poured out,", 5]
-    - ["but", 10]
-    - ["days", 12]
-    - ["of anguishes", [13, anguish, "ὀδύνη"]]
-    - ["have", 9]
-    - ["me;", 11]
-
-- verse: 17
-  status: draft
-  literal:
-    - ["but", 2]
-    - ["in night", 1]
-    - ["my", 3]
-    - ["bones", [4, absorbed], [5, bone, "ὀστέον"]]
-    - ["have been confused,", 6]
-    - ["but", 8]
-    - ["my", 10]
-    - ["sinews", [7, absorbed], [9, sinew, "νεῦρον"]]
-    - ["have been dissolved.", [11, dissolve, "διαλύω"]]
-
-- verse: 18
-  status: draft
-  literal:
-    - ["In", 1]
-    - ["much", 2]
-    - ["strength", 3]
-    - ["he/she/it took hold", [4, take-hold, "ἐπιλαμβάνω"]]
-    - ["of my", 5]
-    - ["robe,", [6, absorbed], [7, robe, "στολή"]]
-    - ["as if", 8]
-    - ["the opening", 9, [10, opening, "περιστόμιον"]]
-    - ["of my", 13]
-    - ["tunic", [11, absorbed], [12, tunic, "χιτών"]]
-    - ["encompassed", 14]
-    - ["me.", 15]
-
 - verse: 19
   status: draft
   literal:
@@ -294,10 +244,7 @@
     - ["but", 2]
     - ["I have shouted", [1, shout, "κράζω"]]
     - ["to", [3, to]]
-    - ["you", 4]
-    - ["and", 5]
-    - ["you do not hear", 6, 7]
-    - ["me,", 8]
+    - ["you,", 4]
     - ["but", 10]
     - ["they stood", 9]
     - ["and", 11]
@@ -396,19 +343,6 @@
     - ["me", 7]
     - ["more.", 8]
 
-- verse: 27
-  status: draft
-  literal:
-    - ["My", 3]
-    - ["belly", [1, absorbed], 2]
-    - ["seethed", [4, seethe, "ἐκζέω"]]
-    - ["and", 5]
-    - ["will not be silent,", 6, [7, be-silent, "σιωπάω"]]
-    - ["days", 10]
-    - ["of poverty", [11, poverty, "πτωχεία"]]
-    - ["anticipated", [8, anticipate, "προφθάνω"]]
-    - ["me.", 9]
-
 - verse: 28
   status: draft
   literal:
@@ -445,19 +379,3 @@
     - ["bones", [7, absorbed], [9, bone, "ὀστέον"]]
     - ["from", 11]
     - ["heat.", [12, heat, "καῦμα"]]
-
-- verse: 31
-  status: draft
-  literal:
-    - ["But", 2]
-    - ["the harp", 6, 7]
-    - ["turned out", [1, turn-out, "ἀποβαίνω"]]
-    - ["into", 3]
-    - ["my", 5]
-    - ["suffering,", 4]
-    - ["but", 9]
-    - ["my", 11]
-    - ["psalm", [8, absorbed], [10, psalm, "ψαλμός"]]
-    - ["into", 12]
-    - ["wailing", [13, wailing, "κλαυθμός"]]
-    - ["to me.", 14]

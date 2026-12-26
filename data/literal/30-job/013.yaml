@@ -60,9 +60,7 @@
     - ["unrighteous", 5]
     - ["physicians", [4, physician, "ἰατρός"]]
     - ["and", 6]
-    - ["healers", [7, healer, "ἰατής"]]
-    - ["of bad", 8]
-    - ["all.", 9]
+    - ["healers.", [7, healer, "ἰατής"]]
 
 - verse: 5
   status: draft
@@ -260,37 +258,10 @@
     - ["righteous", 11]
     - ["I will show up.", [12, show-up, "ἀναφαίνω"]]
 
-- verse: 19
-  status: draft
-  literal:
-    - ["For", 2]
-    - ["who", 1]
-    - ["is", 3]
-    - ["the [one] about to be judged", 4, [5, judge, "κρίνω"]]
-    - ["to me,", 6]
-    - ["that", 7]
-    - ["now", 8]
-    - ["I will be mute", [9, be-mute, "κωφεύω"]]
-    - ["and", 10]
-    - ["I will fail?", [11, fail, "ἐκλείπω"]]
-
-- verse: 20
-  status: draft
-  literal:
-    - ["But", 2]
-    - ["two", [1, two, "δύο"]]
-    - ["me", 3]
-    - ["you will use,", [4, use, "χράομαι"]]
-    - ["at that time", 5]
-    - ["from", 6]
-    - ["your", 9]
-    - ["face", [7, absorbed], 8]
-    - ["I will not hide;", 10, [11, hide, "κρύπτω"]]
-
 - verse: 21
   status: draft
   literal:
-    - ["the hand", 1, 2]
+    - ["The hand", 1, 2]
     - ["from", 3]
     - ["me", 4]
     - ["keep away,", [5, keep-away, "ἀπέχω"]]

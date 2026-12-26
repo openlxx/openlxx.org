@@ -176,6 +176,10 @@ word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
 `subject: "..."` (the pronoun of a verb's ending; `""` for none), `helper:
 "..."` (the case helper, below), and a required `why`.
 
+The chapters render our text (`data/text/`, #452), with Swete's word
+numbers: an entry on a word or a verse our text leaves out fails `check`
+(`dangling-override`); delete it, or write the pin again without the word.
+
 - A `tag:` binds: a case it sets is not reread by the subject rules. A
   neuter tagged nominative is the subject even right after an object
   pronoun (καταφάγεταί σε πῦρ, `N-NSN` on πῦρ: "fire will devour you"), a
@@ -856,7 +860,7 @@ test file's "Round 1" block):
 - *πρεσβύτερος:* the plural forms are the office, a noun (form rows with
   sense `elder`, tags N-...PM): οἱ πρεσβύτεροι Ἰσραήλ "the elders of
   Israel", with no "than" and no "older Israel". A predicate of age is
-  "older" by override (Gen 18:11 πρεσβύτεροι προβεβηκότες, Job 32:4, 6).
+  "older" by override (Gen 18:11 πρεσβύτεροι προβεβηκότες, Job 32:6).
 - *First singular or third plural:* an imperfect or second aorist in -ον
   (a contract imperfect in -ουν, -ων) that the rows give only as one gets
   the other as a twin reading; with no cue the listed one stays, as

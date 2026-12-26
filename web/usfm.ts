@@ -425,7 +425,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "readable",
     about:
-      "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text.",
+      "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { poetry: number; text: string })[]>(
         `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref, ${POETRY}, t.text
@@ -446,7 +446,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "literal",
     about:
-      "literal layer: a hyper-literal English translation of the Septuagint, Swete's text. Supplied words are marked as translator's additions.",
+      "literal layer: a hyper-literal English translation of the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk. Supplied words are marked as translator's additions.",
     async verses(db, book) {
       const rows = await db.all<
         {
@@ -476,7 +476,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "greek",
     about:
-      "Greek: Swete's Septuagint in our transcription, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
+      "Greek: Swete's Septuagint in our transcription, without the words Greek manuscripts mark with Origen's asterisk, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { lines: string | null })[]>(
         `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref,
@@ -493,31 +493,34 @@ export const EDITIONS: readonly Edition[] = [
       );
       const byRef = new Map<string, WordRow[]>();
       for (const w of words) byRef.set(w.ref, [...(byRef.get(w.ref) ?? []), w]);
-      return rows.map((r) => {
-        const lines = new Map(
-          (r.lines ?? "")
-            .split(",")
-            .filter(Boolean)
-            .map((l) => {
-              const [n, kind] = l.split(" ");
-              return [Number(n), LINE[kind] ?? "\\q1"] as const;
-            })
-            // A title's printed lines run on as one paragraph.
-            .filter(([, m], i, all) => !(m === "\\p" && all[i - 1]?.[1] === "\\p"))
-        );
-        const ws = byRef.get(r.ref) ?? [];
-        return {
-          chapter: r.chapter,
-          verse: r.verse,
-          swete_ref: r.swete_ref,
-          english_ref: r.english_ref,
-          lead: lines.get(ws[0]?.n ?? 1) ?? null,
-          text: ws
-            .map((w, i) => (i > 0 && lines.has(w.n) ? `\n${lines.get(w.n)} ` : "") + tagged(w))
-            .join(" ")
-            .replace(/ \n/g, "\n"),
-        };
-      });
+      // (a verse our text does not have, #452, is left out as an untranslated one is)
+      return rows
+        .filter((r) => byRef.has(r.ref))
+        .map((r) => {
+          const lines = new Map(
+            (r.lines ?? "")
+              .split(",")
+              .filter(Boolean)
+              .map((l) => {
+                const [n, kind] = l.split(" ");
+                return [Number(n), LINE[kind] ?? "\\q1"] as const;
+              })
+              // A title's printed lines run on as one paragraph.
+              .filter(([, m], i, all) => !(m === "\\p" && all[i - 1]?.[1] === "\\p"))
+          );
+          const ws = byRef.get(r.ref) ?? [];
+          return {
+            chapter: r.chapter,
+            verse: r.verse,
+            swete_ref: r.swete_ref,
+            english_ref: r.english_ref,
+            lead: lines.get(ws[0]?.n ?? 1) ?? null,
+            text: ws
+              .map((w, i) => (i > 0 && lines.has(w.n) ? `\n${lines.get(w.n)} ` : "") + tagged(w))
+              .join(" ")
+              .replace(/ \n/g, "\n"),
+          };
+        });
     },
   },
   {

@@ -94,6 +94,23 @@ describe("the read API", () => {
     expect(range.map((v: { verse: string }) => v.verse)).toEqual(["2", "3", "4"]);
   });
 
+  it("gives our text, and each word of Swete's it leaves out (#452)", async () => {
+    const [v4] = (await get("/api/v1/books/genesis/2/4")).body.verses;
+    expect(v4.words.map((w: { n: number }) => w.n)).not.toContain(13);
+    expect(v4.departures).toEqual([
+      {
+        n: 13,
+        status: "omitted",
+        swete: "Κύριος",
+        rule: "#222 rule 2",
+        witness: expect.any(String),
+      },
+    ]);
+    const [v7] = (await get("/api/v1/books/job/36/7")).body.verses;
+    expect([v7.greek, v7.words, v7.literal]).toEqual(["", [], null]);
+    expect(v7.departures.length).toBeGreaterThan(5);
+  });
+
   it("answers an unknown book, chapter, verse or route with a JSON 404", async () => {
     for (const path of [
       "/api/v1/books/nowhere/1",

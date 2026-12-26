@@ -21,36 +21,10 @@
     - ["understanding,", [4, understand, "ἐπίσταμαι"]]
     - ["give ear;", [5, give-ear, "ἐνωτίζομαι"]]
 
-- verse: 3
-  status: draft
-  literal:
-    - ["because", [1, because]]
-    - ["ear", 2]
-    - ["words", 3]
-    - ["proves,", 4]
-    - ["and", 5]
-    - ["gullet", 6]
-    - ["tastes", [7, taste, "γεύομαι"]]
-    - ["eating.", 8]
-
-- verse: 4
-  status: draft
-  literal:
-    - ["Judgment", 1]
-    - ["let us elect", [2, elect, "αἱρέω"]]
-    - ["to ourselves,", 3]
-    - ["let us know", [4, know, "γινώσκω"]]
-    - ["between", 5, 6]
-    - ["ourselves", 7]
-    - ["which", 8]
-    - ["one", 9]
-    - ["[is]"]
-    - ["good.", 10]
-
 - verse: 5
   status: draft
   literal:
-    - ["Because", [1, because]]
+    - ["because", [1, because]]
     - ["Iob", 3]
     - ["has said,", [2, say, "λέγω"]]
     - ["Righteous", 4]
@@ -309,10 +283,9 @@
     - ["not even", 1]
     - ["will be", 2]
     - ["place", 3]
-    - ["of", [4, infinitive]]
-    - ["the [ones] making", 6, 7]
-    - ["the lawless [things]'s", 8, [9, lawless, "ἄνομος"]]
-    - ["hiding;", 5]
+    - ["the [ones] doing", 6, [7, do]]
+    - ["the lawless [things]", 8, [9, lawless, "ἄνομος"]]
+    - ["to hide;", 5]
 
 - verse: 23
   status: draft
@@ -377,104 +350,12 @@
     - ["but", 7]
     - ["his", 8]
     - ["statutes", 6]
-    - ["they did not recognize,", 9, 10]
-
-- verse: 28
-  status: draft
-  literal:
-    - ["to bring on", [1, infinitive], 2]
-    - ["upon", 3]
-    - ["him", 4]
-    - ["outcry", [5, outcry, "κραυγή"]]
-    - ["of needy,", [6, needy, "πένης"]]
-    - ["and", 7]
-    - ["outcry", [8, outcry, "κραυγή"]]
-    - ["of poor", 9]
-    - ["he/she/it will hearken.", [10, hearken, "εἰσακούω"]]
-
-- verse: 29
-  status: draft
-  literal:
-    - ["And", 1]
-    - ["he", 2]
-    - ["quiet", 3]
-    - ["will grant,", 4]
-    - ["and", 5]
-    - ["who", 6]
-    - ["will sentence?", [7, sentence, "καταδικάζω"]]
-    - ["And", 8]
-    - ["he/she/it will hide", [9, hide, "κρύπτω"]]
-    - ["face,", 10]
-    - ["and", 11]
-    - ["who", 12]
-    - ["will see", 13]
-    - ["him?", 14]
-    - ["And", 15]
-    - ["against", [16, against]]
-    - ["nation", 17]
-    - ["and", 18]
-    - ["against", [19, against]]
-    - ["human", 20]
-    - ["jointly;", 21]
-
-- verse: 30
-  status: draft
-  literal:
-    - ["reigning", [1, reign, "βασιλεύω"]]
-    - ["human", 2]
-    - ["hypocrite", [3, hypocrite, "ὑποκριτής"]]
-    - ["from", 4]
-    - ["difficulty", [5, difficulty, "δυσκολία"]]
-    - ["of people.", 6]
-
-- verse: 31
-  status: draft
-  literal:
-    - ["Because", [1, because]]
-    - ["to", [2, to]]
-    - ["the strong", 3, 4]
-    - ["the [one] saying,", 5, 6]
-    - ["I have taken,", 7]
-    - ["I will not take as security;", 8, [9, take-as-security, "ἐνεχυράζω"]]
-
-- verse: 32
-  status: draft
-  literal:
-    - ["without", 1]
-    - ["myself", 2]
-    - ["I will see,", 3]
-    - ["you,", 4]
-    - ["show", 5]
-    - ["to me;", 6]
-    - ["if", 7]
-    - ["unrighteousness", 8]
-    - ["I worked,", [9, work, "ἐργάζομαι"]]
-    - ["I will not add at all.", 10, 11, [12, add, "προστίθημι"]]
-
-- verse: 33
-  status: draft
-  literal:
-    - ["Will he/she/it make good", [1, question], [4, make-good, "ἀποτίνω"]]
-    - ["from", 2]
-    - ["you", 3]
-    - ["her/it,", 5]
-    - ["because", [6, because]]
-    - ["you thrust away?", [7, thrust-away, "ἀπωθέω"]]
-    - ["Because", [8, because]]
-    - ["you", 9]
-    - ["choose", [10, choose, "ἐκλέγω"]]
-    - ["and", 11]
-    - ["not", 12]
-    - ["I;", 13]
-    - ["and", 14]
-    - ["what", 15]
-    - ["you knew", 16]
-    - ["speak.", [17, speak, "λαλέω"]]
+    - ["they did not recognize;", 9, 10]
 
 - verse: 34
   status: draft
   literal:
-    - ["Wherefore", 1]
+    - ["wherefore", 1]
     - ["intelligent", [2, intelligent, "συνετός"]]
     - ["of heart", 3]
     - ["will say", [4, say, "λέγω"]]

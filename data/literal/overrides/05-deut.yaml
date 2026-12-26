@@ -3225,3 +3225,39 @@
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
 
 # #86 O31 (owner, 2026-12-07): καθίστημι "settled", the intransitive perfect
+
+# #452: verses our text shortens (rule 2)
+
+- verse: "deut.10.21"
+  why: "τὰ μεγάλα καὶ ἔνδοξα ταῦτα: one article and one ταῦτα for both, \"these great and glorious [things]\"; \"the great and glorious these which\" does not read."
+  literal:
+    - ["this", 1]
+    - ["[is]"]
+    - ["your", 3]
+    - ["boast", 2]
+    - ["and", 4]
+    - ["this", 5]
+    - ["[is]"]
+    - ["your", 7]
+    - ["God,", 6]
+    - ["who", 8]
+    - ["did", [9, do]]
+    - ["in", 10]
+    - ["you", 11]
+    - ["these", 17]
+    - ["great", [12, absorbed], 13]
+    - ["and", 14]
+    - ["glorious [things]", [16, glorious, "ἔνδοξος"]]
+    - ["which", 18]
+    - ["your", 22]
+    - ["eyes", [20, absorbed], 21]
+    - ["saw.", [19, see, "ὁράω"]]
+- word: "deut.11.19#15"
+  english: "going"
+  why: "πορευομένου without its own σου goes on with καθημένου σου, \"you being seated ... and going\", not \"of going\"."
+- word: "deut.11.19#20"
+  english: "being asleep"
+  why: "As 11.19#15."
+- word: "deut.11.19#23"
+  english: "rising up"
+  why: "As 11.19#15."

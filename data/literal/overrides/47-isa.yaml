@@ -1888,32 +1888,6 @@
     - ["in", 21]
     - ["her/it", 22]
     - ["redeemed", [23, redeem, "λυτρόω"]]
-- verse: "isa.36.10"
-  why: "μὴ ἄνευ Κυρίου ἀνέβημεν ...;: a question expecting no; with the prepositional phrase before the verb the rules gave \"not without [the] Lord we went up?\" (as 4 Kgdms 18:25, pinned the same way; ursinia-vff.63)."
-  literal:
-    - ["And", 1]
-    - ["now", 2]
-    - ["did we go up", [3, question], [6, go-up, "ἀναβαίνω"]]
-    - ["without", 4]
-    - ["[the]"]
-    - ["lord", 5]
-    - ["upon", 7]
-    - ["this", 10]
-    - ["country", [8, absorbed], 9]
-    - ["to battle", 11]
-    - ["it?", 12]
-    - ["[The]"]
-    - ["lord", 13]
-    - ["said", 14]
-    - ["to", [15, to]]
-    - ["me,", 16]
-    - ["Go up", [17, go-up, "ἀναβαίνω"]]
-    - ["upon", 18]
-    - ["this", 21]
-    - ["land", [19, absorbed], [20, land]]
-    - ["and", 22]
-    - ["ravage", [23, ravage, "διαφθείρω"]]
-    - ["it.", 24]
 - verse: "isa.36.1"
   why: "βασιλεύοντος Ἑζεκίου: a genitive absolute with a name subject, \"Hezekiah reigning\"; the rule gave \"over reigning Hezekiah\" (ursinia-vff.68 (8))."
   literal:
@@ -3579,40 +3553,6 @@
     - ["will be", 29]
     - ["to me", 30]
     - ["strength.", 31]
-- verse: "isa.49.23"
-  why: "οὐκ αἰσχυνθήσονται οἱ ὑπομένοντές με: με is the participle's object; the rules left it after the verb, \"will not be ashamed me\" (rule fault .70 (1)). ὅτι ἐγὼ Κύριος is verbless: \"[am]\". βασιλεῖς is the subject of ἔσονται."
-  literal:
-    - ["and", 1]
-    - ["kings", 3]
-    - ["will be", 2]
-    - ["your", 5]
-    - ["fosterers,", [4, fosterer, "τιθηνός"]]
-    - ["but", 7]
-    - ["their", 9]
-    - ["rulers", [6, absorbed], [8, ruler, "ἄρχων"]]
-    - ["your", 11]
-    - ["nurses;", [10, nurse, "τροφός"]]
-    - ["upon", 12]
-    - ["face", 13]
-    - ["of the earth", 14, 15]
-    - ["they will worship", 16]
-    - ["you,", 17]
-    - ["and", 18]
-    - ["the dust", 19, 20]
-    - ["of your", 23]
-    - ["feet", [21, absorbed], 22]
-    - ["they will lick;", [24, lick, "λείχω"]]
-    - ["and", 25]
-    - ["you will know", 26]
-    - ["that", 27]
-    - ["I", 28]
-    - ["[am]"]
-    - ["[the]"]
-    - ["lord,", 29]
-    - ["and", 30]
-    - ["the [ones] waiting", 33, 34]
-    - ["me", 35]
-    - ["will not be ashamed.", 31, [32, ashamed, "αἰσχύνω"]]
 - verse: "isa.49.26"
   why: "οἱ θλίψαντές σε: σε is the participle's object; the rules gave \"will eat you\", a wrong object (rule fault .70 (1)). ὅτι ἐγὼ Κύριος ...: verbless, \"[am]\"."
   literal:
@@ -4409,3 +4349,72 @@
 - word: "isa.11.15#15"
   sense: wind
   why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+
+# #452: verses our text shortens (rule 2)
+
+- verse: "isa.29.5"
+  why: "ὡς χνοῦς φερόμενος: the participle is what the powder does, after its noun as in the Greek; \"as being carried powder\" does not read."
+  literal:
+    - ["And", 1]
+    - ["the wealth", 7, 8]
+    - ["of the ungodly", 9, 10]
+    - ["will be", 2]
+    - ["as", 3]
+    - ["fine dust", [4, fine-dust, "κονιορτός"]]
+    - ["from", 5]
+    - ["wall,", [6, wall, "τοῖχος"]]
+    - ["and", 11]
+    - ["as", 12]
+    - ["powder", [13, powder, "χνοῦς"]]
+    - ["being carried,", [14, carry, "φέρω"]]
+    - ["and", 20]
+    - ["it will be", 21]
+    - ["as", 22]
+    - ["instant", 23]
+    - ["immediately", 24]
+- verse: "isa.36.10"
+  why: "μὴ ἄνευ Κυρίου ἀνέβημεν ...;: a question expecting no; with the prepositional phrase before the verb the rules gave \"not without [the] lord we went up?\" (as 4 Kgdms 18:25, pinned the same way; ursinia-vff.63)."
+  literal:
+    - ["And", 1]
+    - ["now", 2]
+    - ["did we go up", [3, question], [6, go-up, "ἀναβαίνω"]]
+    - ["without", 4]
+    - ["[the]"]
+    - ["lord", 5]
+    - ["upon", 7]
+    - ["this", 10]
+    - ["country", [8, absorbed], 9]
+    - ["to battle", 11]
+    - ["it?", 12]
+- verse: "isa.49.23"
+  why: "βασιλεῖς is the subject of ἔσονται, \"kings will be your fosterers\", not \"will be kings your fosterers\". ὅτι ἐγὼ Κύριος is verbless: \"[am]\"."
+  literal:
+    - ["and", 1]
+    - ["kings", 3]
+    - ["will be", 2]
+    - ["your", 5]
+    - ["fosterers,", [4, fosterer, "τιθηνός"]]
+    - ["but", 7]
+    - ["their", 9]
+    - ["rulers", [6, absorbed], [8, ruler, "ἄρχων"]]
+    - ["your", 11]
+    - ["nurses;", [10, nurse, "τροφός"]]
+    - ["upon", 12]
+    - ["face", 13]
+    - ["of the earth", 14, 15]
+    - ["they will worship", 16]
+    - ["you,", 17]
+    - ["and", 18]
+    - ["the dust", 19, 20]
+    - ["of your", 23]
+    - ["feet", [21, absorbed], 22]
+    - ["they will lick;", [24, lick, "λείχω"]]
+    - ["and", 25]
+    - ["you will know", 26]
+    - ["that", 27]
+    - ["I", 28]
+    - ["[am]"]
+    - ["[the]"]
+    - ["lord,", 29]
+    - ["and", 30]
+    - ["they will not be ashamed.", 31, [32, ashamed, "αἰσχύνω"]]

@@ -41,6 +41,16 @@ export const tidy = (groups: readonly Group[]): Group[] =>
     .filter((g) => g.readable.length > 0);
 
 /**
+ * GROUPS on the Greek words NS a verse has now: a word our text no longer has
+ * (#452) leaves its group, and a group with none left goes, its English
+ * unassigned; one that never had any (supplied English) stays.
+ */
+export const onWords = <G extends Group>(groups: readonly G[], ns: readonly number[]): G[] =>
+  groups
+    .map((g) => ({ ...g, greek: g.greek.filter((n) => ns.includes(n)) }))
+    .filter((g, i) => g.greek.length > 0 || groups[i]!.greek.length === 0);
+
+/**
  * Why GROUPS can't be an alignment of a verse with the Greek words NS and
  * COUNT readable words, or null. Words left out are allowed (coverage says
  * which); a word that is not in the verse, or in two groups, is not.

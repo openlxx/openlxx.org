@@ -400,12 +400,39 @@ Greek evidence alone. Written by `make gsb` (`src/gsb/our-text.ts`) for the
 books that depart from Swete: by rule 2 every book with an `applied` span in
 `reports/asterisked.tsv`, and by rule 4 Judges and 2-4 Kingdoms
 (`src/gsb/lucianic.ts`), where rule 2 applies too. A book with no file is
-Swete's throughout. Evidence only for now: the literal layer and the site
-still read Swete's text.
+Swete's throughout.
+
+### Where it is read (#452)
+
+The literal layer, the database, the site, the search, the API and the
+council read our text (`readBookText` in `src/gsb/translation.ts`), but for
+the books in its `STILL_SWETE`, Judges and 2-4 Kingdoms, whose words put in
+have no lemma, tag or gloss yet: taking a book off that list, and
+regenerating its literal chapters, moves it. `greek/`, the reports, the
+decisions and every apparatus row stay on Swete's text, which the compare
+view shows whole.
+
+- **Word numbers** are Swete's and never change: a word left out leaves a
+  gap, so `<ref>#<n>` names the same word in `greek/`, the literal layer and
+  the council's threads. A word put in, `3.1` here, is `3.001` everywhere
+  else (its place after word 3 in thousandths, so `3.10` is `3.01`, and the
+  numbers sort in reading order).
+- **A verse left out whole** keeps its place, its ref and its numbers: a row
+  of `verses` with no Greek, no words, no English and nothing to search or
+  review. The pages say our text does not have it, and why.
+- **`text_departures`** in the database has each word of Swete's left out or
+  corrected and each word put in, with its rule and witnesses. The note under
+  a verse on `/study/` and `/review/`, the compare view and the API read it.
+- **What names a word**: `make gsb/literal/check` fails on an override or a
+  pin on a word or a verse our text does not have (`dangling-override`), and
+  `make gsb/lint` on a hand translation's segment or note.
+- **The council**: a thread on a word since left out keeps its quote and
+  marks no word; a saved alignment lets go of the word, and English left with
+  no Greek is unassigned (`onWords` in `src/council/alignment.ts`).
 
 - `text/decisions.tsv` (by hand) — words rule 2 would leave out and the text
   keeps, places rule 4 cannot settle, and the words and points beside what
-  rule 4 puts in: `book, ref, words` (`3` or `3-5`,
+  the rules change: `book, ref, words` (`3` or `3-5`,
   numbered as in `greek/`; `3.1` is a word put in, as in
   `text/NN-<id>.words.tsv`), `decision` (`keep`: a ruling that the words
   stay, for the reason in `why`; `hold`: the omission would break the
@@ -417,11 +444,12 @@ still read Swete's text.
   and `point none`, #448: the point after that word of the finished text)
   and `why`. A `hold` or `keep` may cover part of a span. One that names a
   word the rule would not leave out, or words in no variant unit, fails the
-  build, as does one that names a word not put in or a point already there.
+  build, as does one that names a word not put in, a point already there, or
+  a word or point of a book whose text we do not change.
   `#` begins a comment.
 - `text/accents.tsv` (by hand, #444) — the accents and capital of a word
   rule 4 puts in, where our own text does not settle them, and of a word of
-  ours whose neighbors rule 4 changed (#448, `n` a whole number: `ὁ
+  ours whose neighbors a rule changed (#448, `n` a whole number: `ὁ
   judg.20.9 6`, where Swete's ὃ is no longer a relative): `form` (as a
   lexicon has it, `ἤ`, `Ἄρβεαι`), `ref` and `n` (the word's place as in
   `text/NN-<id>.words.tsv`; no `n`: every such word of the verse; no `ref`:
@@ -437,16 +465,27 @@ still read Swete's text.
 - `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
   (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
   whose every word is left out stays, empty. Where a left-out span ends a
-  sentence, its point passes to the word before it (`Σεναὰρ·`, Dan 1:2),
+  sentence, its point passes to the word before it (`Σεναάρ·`, Dan 1:2),
   across verses too. A point the print already has there stays, except that
-  a question whose end is left out keeps its mark (Job 19:23). Accents are
-  not changed (`καθεύδοντός`, Deut 11:19, where the enclitic is gone).
+  a question whose end is left out keeps its mark (Job 19:23). Where the
+  sentence as it now stands wants another, `point` in `text/decisions.tsv`
+  sets it (#452): `θλιβήσεται.` (Job 20:22), whose comma led to a clause left
+  out. A comma stays where the verse runs on into the next (Job 22:23, Dan
+  7:15). A word that stays is set for its new neighbors as in rule 4's books
+  ("The words that stay", below): by rule its accent (`καθεύδοντος`, Deut
+  11:19, where Swete's `καθεύδοντός` has lost its σου; `ἰαταί.`, Job 13:4),
+  for the next verse's first word where no point ends its own, and by
+  `text/accents.tsv` a capital (`Διότι`, Dan 2:5, which now begins the
+  speech). Any other accent is Swete's.
 - `text/NN-<id>.words.tsv` — every word of Swete's text, numbered as in
   `greek/`: `ref, n, word, status` (`kept`, `omitted`), `source` (`swete`:
   the manuscript Swete prints; in Daniel 87), and where it departs from
   Swete, `rule` (`#222 rule 2`), `witness` (as printed: `87`, `XII, 88`) and
   `apparatus` (each note, `<source>:<leaf>:<line>:<note>`, as `places` in
-  `reports/asterisked.tsv`).
+  `reports/asterisked.tsv`). A word that stays and is corrected (`kept`) has
+  the word as our text has it, `rule` `#448` and the word Swete prints in
+  `apparatus` (`swete καθεύδοντός`). The books of rule 4 have one more
+  column, `form`, below.
 
 ### Rule 2: Origen's signs
 

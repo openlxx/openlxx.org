@@ -2790,36 +2790,6 @@
     - ["into", 12]
     - ["the ears", 13, 14]
     - ["of the people.", 15, 16]
-- verse: "jer.36.23"
-  why: "ἀναγινώσκοντος Ἰουδεὶν τρεῖς σελίδας: genitive absolute with the name after the participle, \"Jehudi reading\", not \"of reading Jehudi\" (ursinia-vff.69 (4)); τῷ ξυρῷ is the instrument, \"with the razor\", not \"to\" (ursinia-vff.70 (3))."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["Ioudein", [4, name, "Ἰουδείν"]]
-    - ["reading", 3]
-    - ["three", 5]
-    - ["pages", [6, page, "σελίς"]]
-    - ["and", 7]
-    - ["four,", 8]
-    - ["he/she/it was slicing", [9, slice-off, "ἀποτέμνω"]]
-    - ["them", 10]
-    - ["off", {cont: 9}]
-    - ["with the razor", 11, [12, razor, "ξυρόν"]]
-    - ["of the scribe", 13, [14, scribe, "γραμματεύς"]]
-    - ["and", 15]
-    - ["was throwing", [16, throw, "ῥίπτω"]]
-    - ["into", 17]
-    - ["the fire", 18, 19]
-    - ["upon", [20, attributive], 21]
-    - ["the grate,", 22, [23, grate, "ἐσχάρα"]]
-    - ["until", 24]
-    - ["all", 26]
-    - ["the paper", 27, [28, paper, "χάρτης"]]
-    - ["failed", [25, fail, "ἐκλείπω"]]
-    - ["into", 29]
-    - ["the fire", 30, 31]
-    - ["upon", [32, attributive], 33]
-    - ["the grate.", 34, [35, grate, "ἐσχάρα"]]
 - verse: "jer.36.9"
   why: "ἐν τῷ ἔτει τῷ ὀγδόῳ βασιλεῖ Ἰωακεὶμ τῷ μηνὶ τῷ ἐνάτῳ ἐξεκκλησίασαν ... πᾶς ὁ λαός: the year formula gave \"the year to the eighth king of Jehoiakim to the month to the ninth\" (the eighth king; ursinia-vff.66 (2)), and the subject at the end kept a doubled \"they\". The dative of the reign is \"to king Jehoiakim\" (as 4 Kgdms 12:1), the dative of time \"in\"; the subject goes before its verb."
   literal:
@@ -2936,10 +2906,6 @@
 - word: "jer.23.5#10"
   sense: rising
   why: "ἀνατολὴν δικαίαν raised up to David: a rising (one who springs up), not the compass point east."
-- word: "jer.23.8#18"
-  lemma: "οὗ"
-  tag: "ADV"
-  why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
 - word: "jer.23.11#12"
   tag: "N-APF"
   why: "εἶδον πονηρίας αὐτῶν: accusative plural object, \"their malices\", not a genitive."
@@ -3452,3 +3418,31 @@
 - word: "jer.39.3#25"
   sense: remaining
   why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."
+
+# #452: verses our text shortens (rule 2)
+
+- word: "jer.31.16#26"
+  sense: land
+  why: "ἐπιστρέψουσιν ἐκ γῆς: the land they come back from, \"land\", not the earth."
+- verse: "jer.36.23"
+  why: "ἀναγινώσκοντος Ἰουδεὶν τρεῖς σελίδας: genitive absolute with the name after the participle, \"Ioudein reading\", not \"of reading Ioudein\" (ursinia-vff.69 (4)); τῷ ξυρῷ is the instrument, \"with the razor\", not \"to\" (ursinia-vff.70 (3))."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["Ioudein", [4, name, "Ἰουδείν"]]
+    - ["reading", 3]
+    - ["three", 5]
+    - ["pages", [6, page, "σελίς"]]
+    - ["and", 7]
+    - ["four,", 8]
+    - ["he/she/it was slicing", [9, slice-off, "ἀποτέμνω"]]
+    - ["them", 10]
+    - ["off", {cont: 9}]
+    - ["with the razor", 11, [12, razor, "ξυρόν"]]
+    - ["of the scribe", 13, [14, scribe, "γραμματεύς"]]
+    - ["and", 15]
+    - ["was throwing", [16, throw, "ῥίπτω"]]
+    - ["into", 17]
+    - ["the fire", 18, 19]
+    - ["upon", [20, attributive], 21]
+    - ["the grate.", 22, [23, grate, "ἐσχάρα"]]

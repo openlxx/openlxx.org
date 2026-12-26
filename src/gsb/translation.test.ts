@@ -23,11 +23,13 @@ import {
   chapterFileNumber,
   glossReasoning,
   otherSourceTerms,
+  ourText,
   translationReasoning,
   type Glosses,
   parseGlosses,
   readableText,
   stripSupplied,
+  textWordNumber,
   type TableVerse,
   verseUses,
   type WordRow,
@@ -781,6 +783,71 @@ describe("checkLoanwords", () => {
     ).toEqual([]);
     expect(checkLoanwords([marked("τάλαντον", ["talent"])], foreign, [])[0]).toMatch(
       /gloss "talent" should be "talanton"/
+    );
+  });
+});
+
+describe("our own text (#452)", () => {
+  // Swete: ὁ λόγος, καὶ θεός. | λόγος.   Ours leaves out word 3 and the whole
+  // second verse, puts two words in after word 2 and corrects word 4.
+  const swete: TableVerse[] = [
+    [
+      "x.1.1",
+      [
+        row(1, "ὁ", "", "ὁ"),
+        row(2, "λόγος", ",", "λόγος"),
+        row(3, "καὶ", "", "καί"),
+        row(4, "θεός", ".", "θεός"),
+      ],
+    ],
+    ["x.1.2", [row(1, "λόγος", ".", "λόγος")]],
+  ];
+  const words = [
+    ["x.1.1", "1", "ὁ", "kept", "swete", "", "", ""],
+    ["x.1.1", "2", "λόγος", "kept", "swete", "", "", ""],
+    ["x.1.1", "2.1", "πρὸς", "added", "lucianic", "#222 rule 4", "19 108", "bm 1:2:3 b"],
+    ["x.1.1", "2.2", "τὸν", "added", "lucianic", "#222 rule 4", "19 108", "bm 1:2:3 b"],
+    ["x.1.1", "3", "καὶ", "omitted", "swete", "#222 rule 4", "19 108", "bm 1:2:3 b"],
+    ["x.1.1", "4", "θεὸς", "kept", "swete", "#448", "", "swete θεός", "seat"],
+    ["x.1.2", "1", "λόγος", "omitted", "swete", "#222 rule 2", "Q, 86", "swete:1:2:3"],
+  ];
+  const texts = new Map([
+    ["x.1.1", "ὁ λόγος (πρὸς τὸν) θεὸς·"],
+    ["x.1.2", ""],
+  ]);
+  const { verses, departures } = ourText(swete, words, texts);
+
+  it("numbers a word put in between the words it stands between", () => {
+    expect(["3", "3.1", "3.10", "0.1"].map(textWordNumber)).toEqual([3, 3.001, 3.01, 0.001]);
+  });
+
+  it("keeps Swete's numbers, with gaps, and takes the points of our text", () => {
+    expect(verses[0][1].map((w) => [w.n, w.pre + w.text + w.post, w.lemma])).toEqual([
+      [1, "ὁ", "ὁ"],
+      [2, "λόγος", "λόγος"],
+      [2.001, "(πρὸς", ""],
+      [2.002, "τὸν)", ""],
+      [4, "θεὸς·", "θεός"],
+    ]);
+  });
+
+  it("keeps the place of a verse whose every word is left out", () => {
+    expect(verses[1]).toEqual(["x.1.2", []]);
+  });
+
+  it("says where it departs from Swete, and on what witness", () => {
+    expect(departures.map((d) => [d.ref, d.n, d.status, d.swete, d.witness])).toEqual([
+      ["x.1.1", 2.001, "added", null, "19 108"],
+      ["x.1.1", 2.002, "added", null, "19 108"],
+      ["x.1.1", 3, "omitted", "καὶ", "19 108"],
+      ["x.1.1", 4, "corrected", "θεός", ""],
+      ["x.1.2", 1, "omitted", "λόγος", "Q, 86"],
+    ]);
+  });
+
+  it("refuses a verse text its word list does not give", () => {
+    expect(() => ourText(swete, words, new Map([["x.1.1", "ὁ λόγος"]]))).toThrow(
+      /x\.1\.1.*make gsb/
     );
   });
 });

@@ -24,7 +24,7 @@ function usage(): string {
     `Usage: ${CMD} [OUT]       build the database (default ${DEFAULT_OUT})\n` +
     `       ${CMD} doctor    check that SQLite is new enough\n` +
     `       ${CMD} sql       print the SQL text the database is built from\n\n` +
-    "Reads data/books.tsv, data/greek/, data/lexicon/, data/literal/, data/translation/,\n" +
+    "Reads data/books.tsv, data/greek/, data/text/, data/lexicon/, data/literal/, data/translation/,\n" +
     "data/reports/, data/sources/*/README.md and data/sources/swete/ (verse tables, page\n" +
     "files, logs). Normally run as `make gsb/db`.\n"
   );

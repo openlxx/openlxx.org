@@ -163,6 +163,16 @@ export interface Lemma {
   ipa?: string;
 }
 
+/** A word where our text is not Swete's (#452): one of his left out or corrected (SWETE), or one put in (null). */
+export interface Departure {
+  n: number;
+  status: "omitted" | "added" | "corrected";
+  swete: string | null;
+  /** The rule of data/README.md, "Our text" (`#222 rule 2`), and the manuscripts it rests on, as printed. */
+  rule: string;
+  witness: string;
+}
+
 export interface StudyVerse {
   kind: "verse";
   ref: string;
@@ -174,7 +184,10 @@ export interface StudyVerse {
   readable: string | null;
   draft: boolean;
   lines?: Line[];
+  /** Our text's words; none where it does not have the verse (#452). */
   words: StudyWord[];
+  /** Where our text is not Swete's, which the notes and the compare view are on. */
+  departures?: Departure[];
   /** The literal English cut into segments, each with the Greek words (n) it translates. */
   segments: { text: string; ns: number[] }[];
   /** The readable English cut the same way, where it is aligned to the Greek. */

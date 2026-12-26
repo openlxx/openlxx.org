@@ -22,7 +22,10 @@
 --   * A verse is addressed by `ref`, '<book id>.<chapter>.<verse>':
 --     'gen.1.1', 'john.3.16'. Verse labels can be lettered or combined as
 --     Swete prints them ('gen.31.48a', 'exod.37.4-5'), so `verse` is text.
---   * A word is addressed by (ref, n), n counting from 1 within the verse.
+--   * A word is addressed by (ref, n), n counting from 1 within the verse as
+--     Swete prints it. Where our text leaves a word of his out its number is
+--     not used, and a word our text puts in has a number between two of his,
+--     in thousandths: 3.001 is the first after word 3 (see text_departures).
 --   * Empty values are NULL. Text is UTF-8, Unicode NFC.
 --   * Flags and lists of forms are JSON arrays: use json_each().
 --   * Rows keep the order of their source files; `id`/`ord` columns record it.
@@ -84,16 +87,20 @@ CREATE TABLE verses (
   line_first INTEGER,
   leaf_last  INTEGER,              -- ... and where it ends (see transcription_pages)
   line_last  INTEGER,
-  printed    TEXT,                 -- LXX: the verse exactly as Swete prints it (capitals, brackets), stored only
+  printed    TEXT,                 -- LXX: the verse exactly as Swete prints it (capitals, brackets, and the words
+                                   -- our text leaves out), stored only
                                    -- where that differs from `greek` (NULL: as `greek`; verse_text.printed fills it in)
-  greek      TEXT NOT NULL         -- the words as published, with punctuation (words.pre || word || post)
+  greek      TEXT NOT NULL         -- the words as published, with punctuation (words.pre || word || post);
+                                   -- '' where our text leaves the whole verse out: it keeps its place and
+                                   -- number, and has no words or translation
 );
 CREATE INDEX verses_book ON verses(book, chapter);
 
 -- One row per Greek word.
 CREATE TABLE words (
   ref    TEXT NOT NULL REFERENCES verses(ref),
-  n      INTEGER NOT NULL,  -- 1-based position in the verse; restored TR words are numbered in place
+  n      INTEGER NOT NULL,  -- 1-based position in the verse; restored TR words are numbered in place. LXX:
+                            -- the position in Swete's verse, so a number can be missing, or lie between two (3.001)
   book   TEXT NOT NULL,
   pre    TEXT,              -- punctuation before the word: '(' '“'
   word   TEXT NOT NULL,     -- elision written U+2019: 'κατ’'
@@ -119,6 +126,20 @@ CREATE TABLE words (
 --   lemma?    LXX: lemma guessed (several candidates, or matched without accents)
 --   siglum    LXX: an editorial siglum was removed here
 --   bracket   LXX: square brackets (letters lost in the manuscript) removed from this word
+
+-- Where our own text (#222, data/text/) departs from Swete's: a word of his
+-- we leave out, one we put in, or one of his we correct. verses.printed has
+-- the whole verse as he prints it.
+CREATE TABLE text_departures (
+  ref       TEXT NOT NULL REFERENCES verses(ref),
+  n         INTEGER NOT NULL,  -- as words.n; an omitted word's number has no row in words
+  status    TEXT NOT NULL,     -- 'omitted', 'added', 'corrected'
+  swete     TEXT,              -- Swete's word (NULL for a word put in)
+  rule      TEXT,              -- '#222 rule 2': the rule of data/README.md, "Our text"
+  witness   TEXT,              -- the manuscripts it rests on, as printed: 'XII, 88'
+  apparatus TEXT,              -- where their notes are, '<source>:<leaf>:<line>:<note>'
+  PRIMARY KEY (ref, n)
+) WITHOUT ROWID;
 
 -- The printed lines of a verse set as poetry (Psalms): one row for the verse's
 -- first word and one for each word that starts a printed line. Swete's
@@ -497,8 +518,8 @@ CREATE TABLE witness_omissions (
 
 -- Each manuscript's running text from Swete's apparatus (#217), verse by
 -- verse, for every manuscript his margin collates on all of the verse's
--- leaves (witness_leaves): he notes only differences, so its text is ours
--- with its first-hand readings applied, our words accented and its own
+-- leaves (witness_leaves): he notes only differences, so its text is Swete's
+-- with its first-hand readings applied, his words accented and its own
 -- unaccented as he prints them, abbreviations completed (#272). Where that
 -- can't be done text is NULL and status says why, so a fragment never stands
 -- for the manuscript's text. Correctors are left out; the text we print

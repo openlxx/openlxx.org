@@ -147,24 +147,7 @@
     - ["or", 3]
     - ["mother", 4]
     - ["lantern", [6, lantern, "λαμπτήρ"]]
-    - ["will be quenched,", [5, quench, "σβέννυμι"]]
-    - ["but", 8]
-    - ["the pupils", 7, [9, pupil, "κόρη"]]
-    - ["of his/its", 12]
-    - ["eyes", [10, absorbed], 11]
-    - ["will see", 13]
-    - ["darkness.", 14]
-
-- verse: 21
-  status: draft
-  literal:
-    - ["Portion", 1]
-    - ["being urged", [2, urge, "ἐπισπουδάζω"]]
-    - ["in", 3]
-    - ["first", 4]
-    - ["in", 5]
-    - ["the final", 6, [7, final, "τελευταῖος"]]
-    - ["will not be blessed.", 8, [9, bless, "εὐλογέω"]]
+    - ["will be quenched.", [5, quench, "σβέννυμι"]]
 
 - verse: 22
   status: draft

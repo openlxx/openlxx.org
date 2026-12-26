@@ -26,7 +26,7 @@ import { Fragment, type ReactNode } from "react";
 import { LAYERS, locate, units, type Layer, type Unit } from "../../src/council/anchors";
 import { diffWords } from "../../src/council/diff";
 import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
-import { GreekWords, WitnessPanel } from "./Study";
+import { GreekWords, TextNote, WitnessPanel } from "./Study";
 import { Alignment, alignReason } from "./Align";
 import { Renderings, SuggestedVerse } from "./Suggest";
 import { FootnoteList, FootnoteMark, FootnoteText, type ShownNote, shownNotes } from "./Footnotes";
@@ -95,12 +95,14 @@ export function ReviewPage({ review }: { review: Review }) {
 function ChapterPage({ review, verses }: { review: Review; verses: StudyVerse[] }) {
   const { chapter, council } = review;
   const { slug } = chapter.book;
-  const needy = verses.filter((v) => stage(council, v.ref).needs);
+  // A verse our text does not have (#452) has nothing to translate or approve.
+  const ours = verses.filter((v) => v.words.length > 0);
+  const needy = ours.filter((v) => stage(council, v.ref).needs);
   return (
     <>
       <ChapterHeading chapter={chapter} />
       <p className="subline">
-        Review · {tally(council, verses)}. <a href={chapterHref(slug, chapter.label)}>Read</a> ·{" "}
+        Review · {tally(council, ours)}. <a href={chapterHref(slug, chapter.label)}>Read</a> ·{" "}
         <a href={studyHref(slug, chapter.label)}>Study</a> ·{" "}
         <a href={reviewBookHref(slug)}>Progress</a>
         {!council.you && (
@@ -167,7 +169,7 @@ function ChapterPage({ review, verses }: { review: Review; verses: StudyVerse[] 
  * approves what (approve). Wide screens put the threads beside the rest.
  */
 function VersePage({
-  review: { chapter, council },
+  review: { chapter, council: all },
   verse,
   at,
   verses,
@@ -186,6 +188,9 @@ function VersePage({
   backLabel: string;
 }) {
   const { slug } = chapter.book;
+  // Nothing to write, align or approve where our text does not have the verse (#452): no forms.
+  const none = verse.words.length === 0;
+  const council = none ? { ...all, csrf: undefined } : all;
   const versions = council.versions[verse.ref] ?? [];
   const threads = council.threads?.[verse.ref] ?? [];
   const [prev, next] = [verses[at - 1], verses[at + 1]];
@@ -228,7 +233,7 @@ function VersePage({
       </p>
       <div className="title-row">
         <h1>{title}</h1>
-        <Chip council={council} ref_={verse.ref} />
+        {!none && <Chip council={council} ref_={verse.ref} />}
       </div>
       <div className="verses">
         <ReviewVerse
@@ -611,82 +616,89 @@ function ReviewVerse({
         <VerseNumber verse={verse} href={href} label={label} />
       </div>
       <div className="vbody">
-        <GreekWords
-          verse={verse}
-          layer="greek"
-          word={(w, i, text) => (
-            <GreekWord n={w.n} i={i} threads={greek[i]!} page={page}>
-              {text}
-            </GreekWord>
-          )}
-        />
-        <dl className="layers">
-          <div>
-            <dt>Literal</dt>
-            <dd
-              className={verse.english === null ? "literal missing" : "literal"}
-              data-layer={verse.segments.length ? "literal" : undefined}
-            >
-              {verse.english === null ? (
-                "Not yet translated."
-              ) : verse.segments.length ? (
-                <Marked layer="literal" {...marked} />
-              ) : (
-                verse.english
-              )}
-            </dd>
-          </div>
-          <div>
-            <dt>Readable{shown && ` v${shown.number}`}</dt>
-            <dd
-              className={!shown && verse.readable === null ? "readable missing" : "readable"}
-              data-layer={shown ? "readable" : undefined}
-              data-version={shown?.number}
-            >
-              {shown ? (
-                <Marked layer="readable" readable={shown} notes={notes} {...marked} />
-              ) : verse.readable === null ? (
-                "No version yet."
-              ) : (
-                <FootnoteText text={verse.readable} notes={notes} />
-              )}
-            </dd>
-            {notes.length > 0 && (
-              <dd>
-                <FootnoteList notes={notes} label={`Footnotes to verse ${verse.verse}`} />
-              </dd>
+        {verse.words.length > 0 && (
+          <GreekWords
+            verse={verse}
+            layer="greek"
+            word={(w, i, text) => (
+              <GreekWord n={w.n} i={i} threads={greek[i]!} page={page}>
+                {text}
+              </GreekWord>
             )}
-            {one && newest && versions.length > 1 && (
-              <dd className="switch">
-                <span id="switch-label">Show</span>
-                <ul aria-labelledby="switch-label">
-                  {versions.map((v) => (
-                    <li key={v.number}>
-                      <a
-                        href={`${here}${v === newest ? "" : `?v=${v.number}`}#${verse.anchor}`}
-                        aria-current={v === shown ? "true" : undefined}
-                      >
-                        v{v.number}
-                        {accepted?.number === v.number && (
-                          <>
-                            <span aria-hidden="true"> ✓</span>
-                            <span className="visually-hidden"> (accepted)</span>
-                          </>
-                        )}
-                        {v === newest && <span className="visually-hidden"> (newest)</span>}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-                {shown !== newest && (
-                  <span>An earlier version. The newest is v{newest.number}.</span>
+          />
+        )}
+        <TextNote verse={verse} />
+        {verse.words.length > 0 && (
+          <dl className="layers">
+            <div>
+              <dt>Literal</dt>
+              <dd
+                className={verse.english === null ? "literal missing" : "literal"}
+                data-layer={verse.segments.length ? "literal" : undefined}
+              >
+                {verse.english === null ? (
+                  "Not yet translated."
+                ) : verse.segments.length ? (
+                  <Marked layer="literal" {...marked} />
+                ) : (
+                  verse.english
                 )}
               </dd>
-            )}
-          </div>
-        </dl>
+            </div>
+            <div>
+              <dt>Readable{shown && ` v${shown.number}`}</dt>
+              <dd
+                className={!shown && verse.readable === null ? "readable missing" : "readable"}
+                data-layer={shown ? "readable" : undefined}
+                data-version={shown?.number}
+              >
+                {shown ? (
+                  <Marked layer="readable" readable={shown} notes={notes} {...marked} />
+                ) : verse.readable === null ? (
+                  "No version yet."
+                ) : (
+                  <FootnoteText text={verse.readable} notes={notes} />
+                )}
+              </dd>
+              {notes.length > 0 && (
+                <dd>
+                  <FootnoteList notes={notes} label={`Footnotes to verse ${verse.verse}`} />
+                </dd>
+              )}
+              {one && newest && versions.length > 1 && (
+                <dd className="switch">
+                  <span id="switch-label">Show</span>
+                  <ul aria-labelledby="switch-label">
+                    {versions.map((v) => (
+                      <li key={v.number}>
+                        <a
+                          href={`${here}${v === newest ? "" : `?v=${v.number}`}#${verse.anchor}`}
+                          aria-current={v === shown ? "true" : undefined}
+                        >
+                          v{v.number}
+                          {accepted?.number === v.number && (
+                            <>
+                              <span aria-hidden="true"> ✓</span>
+                              <span className="visually-hidden"> (accepted)</span>
+                            </>
+                          )}
+                          {v === newest && <span className="visually-hidden"> (newest)</span>}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  {shown !== newest && (
+                    <span>An earlier version. The newest is v{newest.number}.</span>
+                  )}
+                </dd>
+              )}
+            </div>
+          </dl>
+        )}
         {one && <WitnessPanel verse={verse} />}
-        <Status council={council} verse={verse} here={here} threads={one ? undefined : threads} />
+        {verse.words.length > 0 && (
+          <Status council={council} verse={verse} here={here} threads={one ? undefined : threads} />
+        )}
       </div>
     </div>
   );

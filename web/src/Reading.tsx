@@ -226,7 +226,14 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
               key={item.anchor}
             >
               <VerseNumber verse={item} href={`#${item.anchor}`} />
-              {item.readable === null ? (
+              {item.greek === "" ? (
+                <p className="en missing">
+                  Our text does not have this verse ·{" "}
+                  <a href={`${study}#${item.anchor}`}>
+                    See why<span className="visually-hidden"> for verse {item.verse}</span>
+                  </a>
+                </p>
+              ) : item.readable === null ? (
                 <p className="en missing">
                   Not yet accepted ·{" "}
                   <a href={`${study}#${item.anchor}`}>

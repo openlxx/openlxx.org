@@ -37,7 +37,7 @@ import {
   type Reasoning,
   readBooks,
   readGlossFile,
-  readGreekTable,
+  readBookText,
   readLiteralChapter,
   readNameExceptions,
   readTranslation,
@@ -148,7 +148,7 @@ function checkBook(book: BookRow, glosses: Glosses): string[] {
   const dir = translationDir(book);
   const tablePath = greekTablePath(book);
   const files = bookChapters(book);
-  const verses = existsSync(tablePath) ? readGreekTable(tablePath) : false;
+  const verses = existsSync(tablePath) ? readBookText(book).verses : false;
   if (files.length === 0) return [];
   if (verses === false) {
     return [
@@ -300,7 +300,7 @@ function uses(
   for (const book of books) {
     const tablePath = greekTablePath(book);
     if (!existsSync(tablePath)) continue;
-    const verses = readGreekTable(tablePath);
+    const { verses } = readBookText(book);
     for (const [, chapter, forms] of usesChapters(book)) {
       if (typeof forms === "string" || forms.length === 0 || chapter === false) continue;
       const vs = forms.filter(isVerse);

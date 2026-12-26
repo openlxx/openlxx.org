@@ -38,6 +38,7 @@ interface Span {
   /** The chapter's first and last verse ids: Swete prints some chapters inside others. */
   first: number;
   last: number;
+  /** Those with a text: not one our text leaves out whole (#452). */
   verses: number;
 }
 
@@ -56,7 +57,7 @@ export async function openReview(path: string, audio?: string): Promise<ReviewTe
   // Every chapter in order, for previous and next across the Old Testament.
   const spans = await db.all<Span[]>(
     `SELECT b.id, b.slug, b.english, CAST(v.chapter AS TEXT) AS chapter, min(v.id) AS first, max(v.id) AS last,
-            count(*) AS verses
+            sum(v.greek <> '') AS verses
      FROM verses v JOIN books b ON b.id = v.book AND b.testament = 'OT'
      GROUP BY v.book, v.chapter ORDER BY b.ord, min(v.id)`
   );

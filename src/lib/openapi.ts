@@ -165,7 +165,10 @@ export const OPENAPI = {
         type: "object",
         properties: {
           id: { type: "string", description: "<ref>#<n>", example: "gen.1.1#2" },
-          n: int,
+          n: {
+            type: "number",
+            description: "Its number in Swete's verse; 3.001 is put in after 3",
+          },
           word: str,
           pre: nullable("string"),
           post: nullable("string"),
@@ -184,8 +187,25 @@ export const OPENAPI = {
             description: "Swete's chapter:verse where it differs",
           },
           english: { type: ["string", "null"], description: "The English Bible's number" },
-          greek: str,
+          greek: { type: "string", description: "Our text; empty where it lacks the verse" },
           words: { type: "array", items: ref("Word") },
+          departures: {
+            type: "array",
+            description: "Where our text is not Swete's, and why",
+            items: {
+              type: "object",
+              properties: {
+                n: { type: "number" },
+                status: { type: "string", enum: ["omitted", "added", "corrected"] },
+                swete: {
+                  type: ["string", "null"],
+                  description: "Swete's word; null for one put in",
+                },
+                rule: nullable("string"),
+                witness: { type: ["string", "null"], description: "The manuscripts it rests on" },
+              },
+            },
+          },
           literal: {
             type: ["object", "null"],
             properties: {
@@ -194,7 +214,7 @@ export const OPENAPI = {
                 type: "array",
                 items: {
                   type: "object",
-                  properties: { text: str, words: { type: "array", items: int } },
+                  properties: { text: str, words: { type: "array", items: { type: "number" } } },
                 },
               },
             },
@@ -261,7 +281,7 @@ export const OPENAPI = {
                 ref: str,
                 label: str,
                 href: str,
-                words: { type: "array", items: int },
+                words: { type: "array", items: { type: "number" } },
                 greek: { type: "array", items: str },
                 english: { type: ["array", "null"], items: str },
               },

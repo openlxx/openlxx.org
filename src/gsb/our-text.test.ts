@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { asteriskedSpans, bookText } from "./asterisked.js";
+import { accentKey, type Accents, type ByHand, dictionary, unsettled } from "./lucianic.js";
 import {
   type Decision,
   NOT_ALONE,
@@ -39,6 +40,8 @@ const note = (witness: string, lemma: string, span: string, marks = "habet sub �
   row(`job|1:1|9|1|1|${lemma}|1:1|${span}|${lemma}|${witness}|agrees|||${marks}|ok`);
 const house = (witness: string, marks?: string) => note(witness, "εἰς οἶκον", "3-4", marks);
 
+const formsOf = (ws: typeof words) => dictionary(ws.map((w) => w.word));
+
 const run = (
   hp: readonly ApparatusRow[],
   decisions: readonly Decision[] = [],
@@ -50,7 +53,7 @@ const run = (
   );
   const spans = asteriskedSpans("job", t, { swete, "holmes-parsons": hp });
   const ruled = rule2("job", t, spans, decisions);
-  return { ...ourText(ws, ruled.omitted), ruled, t, spans };
+  return { ...ourText(ws, ruled.omitted, formsOf(ws)), ruled, t, spans };
 };
 const verse = (verses: string, n = 1) => verses.split("\n")[n].split("\t")[2];
 const outcomes = (r: ReturnType<typeof run>) => r.ruled.outcomes;
@@ -154,8 +157,100 @@ describe("ourText", () => {
   it("ends a sentence whose left-out words run on into the next verse", () => {
     const ws = greek({ "1:1": "εἶπεν τοῖς φίλοις αὐτοῦ.", "1:2": "καὶ εἶπεν Ἰδοὺ" });
     const o = { witness: "87", apparatus: "swete:1:1:1" };
-    const { verses } = ourText(ws, new Map(["1.1#4", "1.2#1"].map((k) => [`job.${k}`, o])));
+    const omitted = new Map(["1.1#4", "1.2#1"].map((k) => [`job.${k}`, o]));
+    const { verses } = ourText(ws, omitted, formsOf(ws));
     expect(verses).toBe("chapter\tverse\ttext\n1\t1\tεἶπεν τοῖς φίλοις.\n1\t2\tεἶπεν Ἰδοὺ\n");
+  });
+
+  /** VERSES without the words at GONE (`1.1#3`), with the rows POINTS (`1.1#2`, a point) and ACCENTS (`1.1#2`, a form). */
+  const set = (
+    verses: Readonly<Record<string, string>>,
+    gone: readonly string[],
+    points: Readonly<Record<string, string>> = {},
+    rows: Readonly<Record<string, string>> = {},
+    more: Partial<ByHand> = {}
+  ) => {
+    const ws = greek(verses);
+    const accents: Accents = new Map(
+      Object.entries(rows).map(([k, f]) => {
+        const [ref, n] = k.split("#");
+        return [accentKey(f, `job.${ref}`, n), f];
+      })
+    );
+    const out = ourText(
+      ws,
+      new Map(gone.map((k) => [`job.${k}`, { witness: "248", apparatus: "hp:1:1:1" }])),
+      formsOf(ws),
+      accents,
+      {
+        points: new Map(Object.entries(points).map(([k, p]) => [`job.${k}`, p])),
+        words: new Map(),
+        ...more,
+      }
+    );
+    return {
+      text: out.verses
+        .split("\n")
+        .slice(1, -1)
+        .map((l) => l.split("\t")[2]),
+      corrected: out.provenance
+        .split("\n")
+        .filter((l) => l.includes("#448"))
+        .map((l) => l.replaceAll("\t", " ")),
+      faults: unsettled([out.provenance], accents),
+    };
+  };
+
+  it("sets the accent of a word that stays for what now follows it, and records Swete's (#452)", () => {
+    // Deut 11:19, 4:21: an enclitic gone; and a stop come
+    expect(set({ "1:1": "καθεύδοντός σου καὶ" }, ["1.1#2"])).toEqual({
+      text: ["καθεύδοντος καὶ"],
+      corrected: ["job.1.1 1 καθεύδοντος kept swete #448  swete καθεύδοντός"],
+      faults: [],
+    });
+    expect(set({ "1:1": "θεός σου δίδωσίν σοι ἐν" }, ["1.1#2", "1.1#4"]).text).toEqual([
+      "θεὸς δίδωσιν ἐν",
+    ]);
+    expect(set({ "1:1": "ἐπὶ αὐτὸν ἐκεῖ." }, ["1.1#3"]).text).toEqual(["ἐπὶ αὐτόν."]);
+  });
+
+  it("reads the next word over a verse's end, and leaves Swete's accent beside his own words", () => {
+    // no stop ends 1:1: the sentence runs on
+    expect(set({ "1:1": "τὸν λαὸν αὐτοῦ", "1:2": "εἶπεν" }, ["1.1#3"]).text[0]).toBe("τὸν λαὸν");
+    const odd = set({ "1:1": "τὸν λαὸν. ἀνήρ ἦν ἐκεῖ" }, ["1.1#5"]);
+    expect([odd.text, odd.corrected]).toEqual([["τὸν λαὸν. ἀνήρ ἦν"], []]);
+  });
+
+  it("sets a point by hand, before the accents, and fails where the row changes nothing (#452)", () => {
+    const verse = { "1:1": "ἐπὶ τὸν λαὸν, αὐτοῦ. καὶ" };
+    // (his own λαὸν before a stop stands)
+    expect(set(verse, ["1.1#4"], { "1.1#3": "." }).text).toEqual(["ἐπὶ τὸν λαὸν. καὶ"]);
+    expect(set({ "1:1": "ἰδὼν αὐτὸν ἐκεῖ ἦν" }, ["1.1#3"], { "1.1#2": "," }).text).toEqual([
+      "ἰδὼν αὐτόν, ἦν",
+    ]);
+    expect(() => set(verse, ["1.1#4"], { "1.1#3": "," })).toThrow(/job\.1\.1#3: .*already/u);
+    expect(() => set(verse, ["1.1#4"], { "1.1#4": "." })).toThrow(/job\.1\.1#4: no such word/u);
+    expect(() => set(verse, ["1.1#4"], { "1.7#1": "." })).toThrow(/job\.1\.7#1: no such verse/u);
+    const put: Partial<ByHand> = { words: new Map([["job.1.1#1.1", ["αἴρω", "ερω"]]]) };
+    expect(() => set(verse, ["1.1#4"], {}, {}, put)).toThrow(
+      /job\.1\.1#1\.1: no such word put in/u
+    );
+  });
+
+  it("corrects a word by an accents row for its number, and names a row that changes nothing (#452)", () => {
+    const verse = { "1:1": "λέγει Κύριος Ἀλλὰ λῦε" };
+    const at = (rows: Readonly<Record<string, string>>) => set(verse, ["1.1#2"], {}, rows);
+    expect(at({ "1.1#3": "ἀλλά" })).toEqual({
+      text: ["λέγει ἀλλὰ λῦε"],
+      corrected: ["job.1.1 3 ἀλλὰ kept swete #448  swete Ἀλλὰ"],
+      faults: [],
+    });
+    for (const [k, f] of [
+      ["1.1#4", "λῦε"],
+      ["1.1#2", "κύριος"],
+      ["1.9#1", "λῦε"],
+    ])
+      expect(at({ [k]: f }).faults).toEqual([expect.stringMatching(/no word takes this row/u)]);
   });
 });
 

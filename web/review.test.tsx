@@ -38,7 +38,7 @@ describe("review pages", () => {
   it("outlines every book's chapters with their verse counts", async () => {
     const db = await sqlite.open({ filename: DB, driver: sqlite3.Database });
     const { verses } = (await db.get<{ verses: number }>(
-      "SELECT count(*) AS verses FROM verses v JOIN books b ON b.id = v.book AND b.testament = 'OT'"
+      "SELECT count(*) AS verses FROM verses v JOIN books b ON b.id = v.book AND b.testament = 'OT' WHERE v.greek <> ''"
     ))!;
     await db.close();
     const all = books.flatMap((b) => b.chapters);
@@ -72,6 +72,27 @@ describe("review pages", () => {
       ).toContain("<h1>");
     }
   }, 300_000);
+
+  it("shows a verse our text does not have, with nothing to write or approve (#452)", async () => {
+    const job36 = (await chapter("job", "36"))!;
+    const council = {
+      members: 2,
+      versions: {},
+      approvals: {},
+      accepted: {},
+      csrf: "t",
+      you: { name: "Ann", admin: false },
+    } as unknown as Review["council"];
+    const one = page({ chapter: job36, verse: "7", council });
+    expect(one).toContain("Our text does not have this verse.");
+    expect(one).not.toContain("<textarea");
+    expect(one).not.toContain("No version yet</span>");
+    // The verses it has still have their forms, and only they are counted.
+    expect(page({ chapter: job36, verse: "12", council })).toContain("<textarea");
+    const ours = job36.items.filter((i) => i.kind === "verse" && i.words.length > 0).length;
+    expect(page({ chapter: job36, council })).toContain(`${ours} verses: ${ours} without`);
+    expect(books.find((b) => b.id === "job")!.chapters[35]).toEqual({ label: "36", verses: ours });
+  });
 
   it("addresses lettered and ranged verses", async () => {
     const gen = (await chapter("genesis", "31"))!;
