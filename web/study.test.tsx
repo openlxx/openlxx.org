@@ -7,10 +7,26 @@ import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
-import type { StudyChapter, StudyVerse } from "./src/page.js";
+import type { Chapter, StudyChapter, StudyVerse } from "./src/page.js";
 import { compare, kindOf, SWETE, sweteWords, witnessesOf } from "./src/compare.js";
-import { CompareWitnesses, TextNote, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
-import { bmExtant, bmLacking, describeTag, readStudy, verseCoverage } from "./study.js";
+import {
+  CompareWitnesses,
+  detailsOf,
+  TextNote,
+  typeset,
+  WitnessPanel,
+  WordDetails,
+} from "./src/Study.js";
+import {
+  assembleStudy,
+  bmExtant,
+  bmLacking,
+  type DepartureRow,
+  describeTag,
+  readStudy,
+  verseCoverage,
+  type WordRow,
+} from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -528,9 +544,84 @@ describe("the study edition from the database", () => {
         .replaceAll("<!-- -->", "")
         .replace(/<[^>]+>/g, "")
     ).toBe(
-      "Our text puts in οὗτος ἦν, after 82; leaves out ἐγένετο … ὁ, after 82; " +
-        "reads (Swete’s word in brackets) μέγας (μέγας·), after 82."
+      "Our text takes its readings here from the Lucianic manuscript 82. " +
+        "Choose a word to see whether Swete has it; “Manuscripts” shows his text."
     );
+  });
+
+  it("names rule 4's manuscripts once, and not every word they change (#452)", () => {
+    const d = (n: number, status: string, rule: string, witness: string) => ({
+      n,
+      status,
+      swete: status === "added" ? null : "ὁ",
+      rule,
+      witness,
+    });
+    const note = (departures: unknown[], manuscripts?: boolean) =>
+      renderToString(
+        <TextNote
+          verse={{ words: [{ n: 1, word: "ὃ" }], departures } as unknown as StudyVerse}
+          manuscripts={manuscripts}
+        />
+      )
+        .replaceAll("<!-- -->", "")
+        .replace(/<[^>]+>/g, "");
+    const four = [
+      d(1, "corrected", "#448", ""),
+      d(1.001, "added", "#222 rule 4", "19 108 82"),
+      d(2, "omitted", "#222 rule 4", "82 93 127"),
+    ];
+    expect(note([...four, d(3, "omitted", "#222 rule 2", "XII, 88")])).toBe(
+      "Our text takes its readings here from the Lucianic manuscripts 19, 82, 93, 108 and 127. " +
+        "Choose a word to see whether Swete has it; “Manuscripts” shows his text. " +
+        "Our text leaves out ὁ, under Origen’s asterisk (※) in XII, 88."
+    );
+    // The review chapter has no “Manuscripts” under its verses.
+    expect(note(four, false)).toBe(
+      "Our text takes its readings here from the Lucianic manuscripts 19, 82, 93, 108 and 127. " +
+        "Choose a word to see whether Swete has it."
+    );
+  });
+
+  it("hangs Swete's notes on his words only, and says which words are not his (#452)", () => {
+    const row = (n: number, word: string) =>
+      ({ ref: "gen.1.1", n, word, lemma: null, flags: null, seg: null }) as unknown as WordRow;
+    const [chapter] = assembleStudy(
+      [
+        {
+          book: { slug: "genesis" },
+          label: "1",
+          items: [{ kind: "verse", ref: "gen.1.1", anchor: "genesis-1-1" }],
+        } as unknown as Chapter,
+      ],
+      [row(1, "καὶ"), row(1.001, "Κύριος"), row(2, "ὃ")],
+      [],
+      [],
+      new Set(),
+      [],
+      new Map(),
+      new Set(),
+      new Map(),
+      new Map(),
+      [],
+      [
+        { n: 1.001, status: "added", swete: null, rule: "#222 rule 4", witness: "19 82" },
+        { n: 2, status: "corrected", swete: "ὁ", rule: "#448", witness: "" },
+      ].map((d) => ({ ref: "gen.1.1", ...d }) as DepartureRow)
+    );
+    const verse = chapter.items[0] as StudyVerse;
+    expect(verse.words.map((w) => w.notes)).toEqual([
+      undefined,
+      ["Not in Swete’s text: our text has it from 19 and 82."],
+      ["Swete prints ὁ."],
+    ]);
+    const noted = {
+      ...verse,
+      variants: [{ from: 1, to: 2, readings: [["om", ["A"]]] }],
+    } as unknown as StudyVerse;
+    expect(verse.words.map((w) => detailsOf(chapter, noted, w).variants?.length)).toEqual([
+      1, 0, 1,
+    ]);
   });
 
   it("never shows a witness's silence as agreement (#217)", () => {

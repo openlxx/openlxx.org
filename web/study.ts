@@ -35,6 +35,8 @@ import {
   type StudyVerse,
   type StudyWord,
   type Variant,
+  listed,
+  manuscriptsOf,
 } from "./src/page.js";
 
 export interface WordRow {
@@ -443,6 +445,12 @@ const FLAG_NOTES: Record<string, string> = {
   siglum: "An editorial mark printed here in Swete is left out.",
 };
 
+/** What a word of ours that is not as Swete prints it tells a reader (#452). */
+const notSwetes = ({ swete, witness }: Departure) =>
+  swete === null
+    ? `Not in Swete’s text: our text has it from ${listed(manuscriptsOf([witness]))}.`
+    : `Swete prints ${swete}.`;
+
 /** Each reading-text chapter as the study edition's, its verses split into words. */
 export function assembleStudy(
   chapters: Chapter[],
@@ -500,6 +508,9 @@ export function assembleStudy(
           english.set(n, before ? `${before} … ${s.text}` : s.text);
         }
       }
+      const departures = (departuresOf.get(item.ref) ?? []).map(
+        ({ n, status, swete, rule, witness }): Departure => ({ n, status, swete, rule, witness })
+      );
       const words = (wordsOf.get(item.ref) ?? []).map((r): StudyWord => {
         if (r.lemma && !lemmas[r.lemma]) {
           lemmas[r.lemma] = {
@@ -514,9 +525,11 @@ export function assembleStudy(
           };
         }
         if (r.morph && !(r.morph in parses)) parses[r.morph] = describeTag(r.morph);
-        const notes = (JSON.parse(r.flags ?? "[]") as string[])
-          .map((f) => FLAG_NOTES[f])
-          .filter(Boolean);
+        const departure = departures.find((d) => d.n === r.n);
+        const notes = [
+          ...(JSON.parse(r.flags ?? "[]") as string[]).map((f) => FLAG_NOTES[f]),
+          departure && notSwetes(departure),
+        ].filter((x) => x !== undefined);
         return {
           n: r.n,
           pre: r.pre ?? undefined,
@@ -532,9 +545,6 @@ export function assembleStudy(
           notes: notes.length ? notes : undefined,
         };
       });
-      const departures = (departuresOf.get(item.ref) ?? []).map(
-        ({ n, status, swete, rule, witness }): Departure => ({ n, status, swete, rule, witness })
-      );
       // The editions' notes are on Swete's words, so they end where his verse does.
       const last = sweteWords({ words, departures }).at(-1)?.n ?? 0;
       const variants = verseVariants(variantsOf.get(item.ref) ?? [], last);
