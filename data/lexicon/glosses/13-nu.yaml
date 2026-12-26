@@ -819,6 +819,13 @@
       gloss: ["Neere"]
       why: "(LXX, supplied.) Swete's Νεερέ (1 Chronicles 11:30), spelled otherwise than Νοερέ: a different form of the name, so its own lemma (#197). Greek Νεερέ, transliterated by the #182 scheme: Neere."
 
+- lemma: "Νεεσθάν"
+  senses:
+    - sense: name
+      female: true
+      gloss: ["Neesthan"]
+      why: "The mother of Jehoiachin in the Lucianic manuscripts (4 Kingdoms 24:8, ὄνομα τῇ μητρὶ αὐτοῦ Νεεσθάν), where Swete prints Νεσθά: a different form of the name, so its own lemma (#197). Greek Νεεσθάν, transliterated by the #182 scheme: Neesthan."
+
 - lemma: "Νεεσσαράν"
   senses:
     - sense: name
@@ -999,6 +1006,15 @@
     - sense: name
       gloss: ["Netopha"]
       why: "(LXX, supplied.) Swete's Νετωφά (2 Esdras 2:22), spelled otherwise than Νετουφάτ: a different form of the name, so its own lemma (#197). Greek Νετωφά, transliterated by the #182 scheme: Netopha."
+
+- lemma: "Νετωφαθίτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Netophathitai"
+      gloss: ["Netophathites", "Netophathitai"]
+      why: "A man of Νετωφά: Σαραίας υἱὸς Θανέμαθ ὁ Νετωφαθίτης (4 Kingdoms 25:23), in the Lucianic manuscripts, where Swete prints Νεφφαθιείτης: a different form of the name, so its own lemma (#197). Greek Νετωφαθίτης, transliterated by the #182 scheme: Netophathites, plural Netophathitai."
 
 - lemma: "Νετωφατεί"
   senses:
@@ -1201,6 +1217,12 @@
       person: true
       gloss: ["Nereias"]
       why: "Greek Νηρείας (2 Chronicles 36:5), transliterated by the #182 scheme: Nereias."
+
+- lemma: "Νηρειγέδ"
+  senses:
+    - sense: name
+      gloss: ["Nereiged"]
+      why: "What the men of Χούθ made, in the Lucianic manuscripts (4 Kingdoms 17:30, ἐποίησαν τὸν Νηρειγέδ), where Swete prints Ἐργέλ: its own lemma (#197). Greek Νηρειγέδ, transliterated by the #182 scheme: Nereiged."
 
 - lemma: "νῆσος"
   senses:

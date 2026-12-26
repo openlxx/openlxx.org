@@ -149,6 +149,12 @@
       gloss: ["Eblazer"]
       why: "Greek Ἐβλαζέρ (4 Kingdoms 17:31), transliterated by the #182 scheme: Eblazer."
 
+- lemma: "Ἐβλαιζέρ"
+  senses:
+    - sense: name
+      gloss: ["Eblaizer"]
+      why: "What the Εὐαῖοι made, in the Lucianic manuscripts (4 Kingdoms 17:31, ἐποίησαν τὴν Ἐβλαιζέρ), where Swete prints Ἐβλαζέρ: a different form of the name, so its own lemma (#197). Greek Ἐβλαιζέρ, transliterated by the #182 scheme: Eblaizer."
+
 - lemma: "Ἑβραῖος"
   senses:
     - sense: name
@@ -880,6 +886,12 @@
     - sense: name
       gloss: ["Edom"]
       why: "Greek Ἐδώμ (Genesis 25:30), transliterated by the #182 scheme: Edom."
+
+- lemma: "Ἐεσθάν"
+  senses:
+    - sense: name
+      gloss: ["Eesthan"]
+      why: "What the bronze serpent was called, in the Lucianic manuscripts (4 Kingdoms 18:4, ἐκάλεσαν αὐτὸν Ἐεσθάν), where Swete prints Νεσθαλεί: a different form of the name, so its own lemma (#197). Greek Ἐεσθάν, transliterated by the #182 scheme: Eesthan."
 
 - lemma: "Ἐζαβάθ"
   senses:
@@ -2761,6 +2773,13 @@
       gloss: ["carve off", "carved off", "carves off", "carving off"]
       why: "(LXX, supplied.) To cut the flesh off (ἐκ + σάρξ \"flesh\"): σκέλος καὶ ὦμον ἐκσεσαρκισμένα ἀπὸ τῶν ὀστῶν (Ezekiel 24:4), meat cut from the bone for the pot. Shares \"carve\" with γλύφω, the engraver's word; the particle marks the butcher's cut."
 
+- lemma: "ἐκσείω"
+  senses:
+    - sense: shake-out
+      verb: ["shake out", "shook out", "shaken out"]
+      gloss: ["shake out", "shook out", "shaken out", "shakes out", "shaking out"]
+      why: "(LXX, supplied.) To shake out (ἐκ + σείω): ἐξέσεισαν τὸν Μωάβ (4 Kingdoms 3:25), of Moab driven from its towns. The verb's own parts, \"shake out\"."
+
 - lemma: "ἐκσιφωνίζω"
   senses:
     - sense: siphon-off
@@ -2833,6 +2852,12 @@
       person: true
       gloss: ["Ektae"]
       why: "Greek Ἐκτᾶε (1 Chronicles 14:5), transliterated by the #182 scheme: Ektae."
+
+- lemma: "ἔκταξις"
+  senses:
+    - sense: array
+      gloss: ["array", "arrays"]
+      why: "(LXX, supplied.) A drawing up in order, the noun of ἐκτάσσω \"draw up\": ἐξέταξας ἡμῖν πᾶσαν τὴν ἔκταξιν ταύτην (4 Kingdoms 4:13), all that the woman set in order for Elisha. \"Array\", shared with παράταξις, which does not meet it in a verse."
 
 - lemma: "ἐκταράσσω"
   senses:
@@ -3216,6 +3241,13 @@
       person: true
       gloss: ["Elaad"]
       why: "Greek Ἐλαάδ (1 Chronicles 7:21), transliterated by the #182 scheme: Elaad."
+
+- lemma: "Ἑλαάθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Helaath"]
+      why: "Where the people of Samaria were settled, in the Lucianic manuscripts (4 Kingdoms 17:6, ἐν Ἑλαὰθ καὶ ἐν Ἁβώρ), where Swete prints Ἁλάε: its own lemma (#197). Greek Ἑλαάθ, transliterated by the #182 scheme: Helaath."
 
 - lemma: "ἐλαία"
   senses:
@@ -5006,6 +5038,13 @@
       gloss: ["Enab"]
       why: "Greek Ἔναβ (Joshua 13:19), transliterated by the #182 scheme: Enab."
 
+- lemma: "Ἑνάγ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Henag"]
+      why: "A town beside Σεπφαρείμ in the Lucianic manuscripts (4 Kingdoms 19:13), where Swete prints Ἁνάγ: a different form of the name, so its own lemma (#197). Greek Ἑνάγ, transliterated by the #182 scheme: Henag."
+
 - lemma: "Ἐναγαλείμ"
   senses:
     - sense: name
@@ -5807,6 +5846,13 @@
     - sense: nineteenth
       gloss: ["nineteenth"]
       why: "(LXX, supplied.) Nineteenth (ἐννέα + καί + δέκατος): ἐνιαυτὸς ἐννεακαιδέκατος τῷ Ναβουχοδονοσόρ (4 Kingdoms 25:8)."
+
+- lemma: "Ἐννεεσθάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Enneesthan"]
+      why: "The father of Νεεσθάν in the Lucianic manuscripts (4 Kingdoms 24:8, θυγάτηρ Ἐννεεσθάν), where Swete prints Ἐλλαναθάμ: a different form of the name, so its own lemma (#197). Greek Ἐννεεσθάν, transliterated by the #182 scheme: Enneesthan."
 
 - lemma: "ἐννέμω"
   senses:
@@ -10851,6 +10897,13 @@
       gloss: ["Esseiel"]
       why: "Greek Ἐσσειήλ (1 Chronicles 11:47), transliterated by the #182 scheme: Esseiel."
 
+- lemma: "Ἐσσελίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Esselias"]
+      why: "The father of Σαφφάν in the Lucianic manuscripts (4 Kingdoms 22:3, υἱὸν Ἐσσελίου υἱοῦ Μεσολλάμ), where Swete prints Ἐλίου: its own lemma (#197). Greek Ἐσσελίας, transliterated by the #182 scheme: Esselias."
+
 - lemma: "ἑστία"
   senses:
     - sense: hearth
@@ -10976,6 +11029,13 @@
       gloss: ["examination", "examinations"]
       why: "(LXX, supplied.) An examination, a testing by affliction (Genesis 12:17), the noun of ἐτάζω and given its English; the dative is the means, \"with examinations\"."
 
+- lemma: "Ἐτεβάθα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Etebatha"]
+      why: "Where the mother of Amon was from, in the Lucianic manuscripts (4 Kingdoms 21:19, θυγάτηρ Ἁροὺς ἐξ Ἐτεβάθα), where Swete prints Ἰεσεβάλ: its own lemma (#197). Greek Ἐτεβάθα, transliterated by the #182 scheme: Etebatha."
+
 - lemma: "ἑτερόζυγος"
   senses:
     - sense: other-yoked
@@ -11077,6 +11137,12 @@
       plural: "good news"
       gloss: ["good news"]
       why: "Good news, and in the older sense the reward given for good news: ᾧ ἔδει με δοῦναι εὐαγγέλια, \"to whom it was needful me to give good news\", the reward the messenger expected (2 Kingdoms 4:10); Mark 1:1, 15; Romans 1:16. \"Good news\" keeps it with εὐαγγελίζω \"bring good news\"."
+
+- lemma: "εὐαγγελισμός"
+  senses:
+    - sense: bringing-of-good-news
+      gloss: ["bringing of good news"]
+      why: "(LXX, supplied.) The bringing of good news, the noun of εὐαγγελίζω \"bring good news\": ἡ ἡμέρα αὕτη ἡμέρα εὐαγγελισμοῦ ἐστίν (4 Kingdoms 7:9). The act, beside εὐαγγέλιον \"good news\" and εὐαγγελία \"tidings\"."
 
 - lemma: "Εὑαῖος"
   senses:
@@ -11240,6 +11306,13 @@
     - sense: name
       gloss: ["Heueila"]
       why: "Greek Εὑειλά (Genesis 10:29), transliterated by the #182 scheme: Heueila."
+
+- lemma: "Εὐειλαδμαρωδάχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eueiladmarodach"]
+      why: "The king of Babylon who raised up Jehoiachin, in the Lucianic manuscripts (4 Kingdoms 25:27, Εὐειλαδμαρωδὰχ βασιλεὺς Βαβυλῶνος), where Swete prints Εὐειαλμαρωδέκ: a different form of the name, so its own lemma (#197). Greek Εὐειλαδμαρωδάχ, transliterated by the #182 scheme: Eueiladmarodach."
 
 - lemma: "Εὑειλάτ"
   senses:
@@ -12673,6 +12746,13 @@
     - sense: stew
       gloss: ["stew", "stews"]
       why: "(LXX, supplied.) Something boiled, a stew, broth (Genesis 25:29-34, Jacob's stew; from ἕψω \"boil\")."
+
+- lemma: "Ἑψιβά"
+  senses:
+    - sense: name
+      female: true
+      gloss: ["Hepsiba"]
+      why: "The mother of Manasseh in the Lucianic manuscripts (4 Kingdoms 21:1, ὄνομα τῇ μητρὶ αὐτοῦ Ἑψιβά), where Swete prints Ὁψειβά: a different form of the name, so its own lemma (#197). Greek Ἑψιβά, transliterated by the #182 scheme: Hepsiba."
 
 - lemma: "ἕψω"
   senses:
