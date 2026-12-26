@@ -1436,6 +1436,10 @@
       verb: ["carry aside", "carried aside", "carried aside"]
       gloss: ["carry aside", "carried aside", "carries aside", "carrying aside"]
       why: "(LXX, supplied.) To bring along, carry aside, carry away; passive, to be carried off, swept aside: David καὶ παρεφέρετο ἐν ταῖς χερσὶν αὐτοῦ, \"was being carried aside in his hands\", feigning madness at Gath (1 Kingdoms 21:13); Mark 14:36 παρένεγκε τὸ ποτήριον; Hebrews 13:9 μὴ παραφέρεσθε. The compound of φέρω \"carry\", with \"aside\" for παρά."
+    - sense: carry-along
+      verb: ["carry along", "carried along", "carried along"]
+      gloss: ["carry along", "carried along", "carries along", "carrying along"]
+      why: "(LXX sense, supplied.) To carry with one, of baggage: τὰς σκηνὰς αὐτῶν παρέφερον (Judges 6:5), Μαδιάμ coming up with tents and camels. Chosen by form row."
 
 - lemma: "παραφορά"
   senses:
@@ -5813,6 +5817,13 @@
       gloss: ["progress", "progressed", "progresses", "progressing"]
       why: "(LXX, supplied.) To go forward, be advanced (ἥκω \"come\" with πρό): τὴν ἡλικίαν προήκων (4 Maccabees 5:4), Eleazaros advanced in age. \"Progress\" because προβαίνω has \"advance\"."
 
+- lemma: "προθερίζω"
+  senses:
+    - sense: harvest-beforehand
+      verb: ["harvest beforehand", "harvested beforehand", "harvested beforehand"]
+      gloss: ["harvest beforehand", "harvested beforehand", "harvests beforehand", "harvesting beforehand"]
+      why: "(LXX, supplied.) To harvest before (θερίζω \"harvest\"): τὰ προτεθερισμένα ἀπὸ τῆς στοιβῆς (Judges 15:5), the grain already cut, beside the standing ears."
+
 - lemma: "πρόθεσις"
   senses:
     - sense: setting-forth
@@ -8046,6 +8057,12 @@
     - sense: flash
       gloss: ["flash", "flashed", "flashes", "flashing"]
       why: "(LXX, supplied.) To signal by fire, light a beacon (πυρσός \"torch, beacon\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28). \"Flash\" because σημασία has \"signal\", ἐκκαίω \"kindle\" and φλέγω \"flare\"."
+
+- lemma: "πυρσός"
+  senses:
+    - sense: fire-beacon
+      gloss: ["fire-beacon", "fire-beacons"]
+      why: "(LXX, supplied.) A signal fire: ἀρεῖτε πυρσὸν εἰς ὕψος (Judges 20:31), what the men in ambush at Γαβαά are to raise; 20:38 and 20:40. \"Beacon\" alone is σημείωσις's."
 
 - lemma: "πυρφόρος"
   senses:

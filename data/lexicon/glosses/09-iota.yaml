@@ -225,6 +225,13 @@
       gloss: ["Iakeim"]
       why: "Greek Ἰακείμ (1 Kingdoms 9:4), transliterated by the #182 scheme: Iakeim. A place in the Greek: τῆς γῆς Ἰακείμ καὶ οὐχ (1 Kingdoms 9:4)."
 
+- lemma: "Ἰακεφζήβ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Iakephzeb"]
+      why: "The Lucianic manuscripts' form of the name at Judges 7:25, where Swete prints Ἰακεφζήφ: a different form of the name, so its own lemma (#197). A place in the Greek: τὸν Ζὴβ ἀπέκτειναν ἐν Ἰακεφζήβ. Greek Ἰακεφζήβ, transliterated by the #182 scheme: Iakephzeb."
+
 - lemma: "Ἰακεφζήφ"
   senses:
     - sense: name
@@ -1806,6 +1813,13 @@
       person: true
       gloss: ["Ierobeam"]
       why: "Greek Ἰεροβεάμ (Tobit ℵ 1:5), transliterated by the #182 scheme: Ierobeam. Sinaiticus's form with ε, a different form from Ἰεροβοάμ, so its own lemma (rule 8). One person in the Greek: Ἰεροβεὰμ ὁ βασιλεὺς Ἰσραήλ (Tobit ℵ 1:5)."
+
+- lemma: "Ἰεροβόαλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ieroboal"]
+      why: "The Lucianic manuscripts' spelling at Judges 9:19 (μετὰ Ἰεροβόαλ) of the name that they, like Swete, have as Ἰεροβάαλ in the rest of the chapter: a different form of the name, so its own lemma (#197). Greek Ἰεροβόαλ, transliterated by the #182 scheme: Ieroboal."
 
 - lemma: "Ἰεροβοάμ"
   senses:

@@ -292,7 +292,7 @@ inflected form must still contain one of the sense's glosses, which
 
 ## Moving a book to our text (#452)
 
-Judges, 2 Kingdoms and 4 Kingdoms still read Swete's text here, because rule 4
+2 Kingdoms and 4 Kingdoms still read Swete's text here, because rule 4
 puts words into them that have no analysis yet. 3 Kingdoms was the first to
 move. For the next one:
 

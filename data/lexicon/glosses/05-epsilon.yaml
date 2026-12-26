@@ -491,6 +491,13 @@
       gloss: ["wearisome"]
       why: "(LXX, supplied.) Wearied, wearisome (ἐν + κόπος): πάντες οἱ λόγοι ἔγκοποι (Ecclesiastes 1:8). \"Wearisome\" because κόπος has \"toil\" and κόπωσις \"weariness\"."
 
+- lemma: "ἐγκόπτω"
+  senses:
+    - sense: cut-into
+      verb: ["cut into", "cut into", "cut into"]
+      gloss: ["cut into", "cuts into", "cutting into"]
+      why: "To cut into (κόπτω): ἐν τοῖς ξύλοις τοῦ ἄλσους οὗ ἐγκόψεις (Judges 6:26), the grove Γεδεών is to cut down. In the New Testament the figure is of a road cut into, and so of hindering (Romans 15:22; 1 Thessalonians 2:18), which would be its own sense."
+
 - lemma: "ἐγκοτέω"
   senses:
     - sense: resent
@@ -2845,6 +2852,9 @@
     - sense: extent
       gloss: ["extent"]
       why: "(LXX, supplied.) A stretching out, extension (ἐκτείνω \"stretch out\"), of wings: ὁ μακρὸς τῇ ἐκτάσει (Ezekiel 17:3), the great eagle \"long in the extent\". \"Extent\" keeps it apart from the verb's \"stretching out\"."
+    - sense: stretching
+      gloss: ["stretching"]
+      why: "(LXX sense, supplied.) The act of stretching out, not the extent: ἐν ἐκτάσει διάσματος (Judges 16:13), the curls of Σαμψών stretched on the loom as a web; 16:14 μετὰ ἐκτάσεως. Chosen by form row or word override."
 
 - lemma: "ἐκτάσσω"
   senses:
@@ -4462,6 +4472,13 @@
       gloss: ["Hememaon"]
       why: "Greek Ἑμεμαών (Joshua 19:28), transliterated by the #182 scheme: Hememaon."
 
+- lemma: "Ἐμενή"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Emene"]
+      why: "The Lucianic manuscripts' form of the name at Judges 3:15, where Swete prints Ἰεμενεί: a different form of the name, so its own lemma (#197). Greek Ἐμενή, transliterated by the #182 scheme: Emene."
+
 - lemma: "Ἑμερών"
   senses:
     - sense: name
@@ -4759,6 +4776,13 @@
     - sense: obstructive
       gloss: ["obstructive"]
       why: "(LXX, supplied.) Apt to hinder, standing in the way (ἐμποδίζω \"hinder\"), with the genitive of what it hinders: τῶν τῆς δικαιοσύνης ἐμποδιστικῶν παθῶν (4 Maccabees 1:4). \"Obstructive\" keeps it apart from ἐμποδίζω and κωλυτικός."
+
+- lemma: "ἐμποδοστατέω"
+  senses:
+    - sense: hinder
+      verb: ["hinder", "hindered", "hindered"]
+      gloss: ["hinder", "hindered", "hinders", "hindering"]
+      why: "(LXX, supplied.) To stand in the way of someone, the verb of ἐμποδοστάτης \"hinderer\": ἐμπεποδοστάτηκάς με (Judges 11:35), Ἰεφθάε to his daughter. It shares \"hinder\" with ἐμποδίζω, as the noun does."
 
 - lemma: "ἐμποδοστάτης"
   senses:
@@ -5768,6 +5792,13 @@
       person: true
       gloss: ["Enlamei"]
       why: "Greek Ἐνλαμεί (3 Kingdoms 12:24o), transliterated by the #182 scheme: Enlamei."
+
+- lemma: "Ἐννααλά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Ennaala"]
+      why: "The Lucianic manuscripts' form of the name at Judges 1:30, where Swete prints Δωμανά: a different form of the name, so its own lemma (#197). A place in the Greek: τοὺς κατοικοῦντας Ἐννααλά. Greek Ἐννααλά, transliterated by the #182 scheme: Ennaala."
 
 - lemma: "Ἐννάκ"
   senses:
@@ -7108,6 +7139,13 @@
       gloss: ["trace out", "traced out", "traces out", "tracing out"]
       why: "(LXX, supplied.) To track out, follow the footprints (ἴχνος \"track\") to the end, explore: the Danite spies sent τοῦ κατασκέψασθαι τὴν γῆν καὶ ἐξιχνιάσαι αὐτήν (Judges 18:2). \"Trace out\" keeps the track in it and stays apart from ἐξερευνάω \"search out\" and κατασκέπτομαι."
 
+- lemma: "ἐξιχνιασμός"
+  senses:
+    - sense: tracing-out
+      plural: "tracings-out"
+      gloss: ["tracing-out", "tracings-out"]
+      why: "(LXX, supplied.) The tracking of something to its end, the noun of ἐξιχνιάζω \"trace out\": μεγάλοι ἐξιχνιασμοὶ καρδίας (Judges 5:16), the heart-searchings of Ῥουβήν."
+
 - lemma: "ἐξοδεύω"
   senses:
     - sense: march-out
@@ -7619,6 +7657,10 @@
       verb: ["come to rest", "came to rest", "come to rest"]
       gloss: ["come to rest", "came to rest", "comes to rest", "coming to rest"]
       why: "(LXX, supplied.) To rest upon, settle on: of the spirit on the seventy elders, ὡς δὲ ἐπανεπαύσατο τὸ πνεῦμα ἐπ’ αὐτούς (Numbers 11:25-26); Luke 10:6, your peace ἐπαναπαήσεται upon him. \"Come to rest\" because ἀναπαύω has \"repose\" and the ἐπί after it gives \"upon\"; the word \"rest\" is also the noun ἀνάπαυσις, said here only inside the phrase."
+    - sense: rest
+      verb: ["rest", "rested", "rested"]
+      gloss: ["rest", "rested", "rests", "resting"]
+      why: "(LXX sense, supplied.) The active ἐπαναπαύω, to let someone rest on something: Ἐπανάπαυσον δή με (Judges 16:26), Σαμψών to the boy who leads him to the pillars. It shares \"rest\" with the noun ἀνάπαυσις. Chosen by form row."
 
 - lemma: "ἐπανάστασις"
   senses:
@@ -9633,6 +9675,9 @@
     - sense: notable
       gloss: ["notable"]
       why: "(LXX, supplied.) Appearing, conspicuous, notable (ἐπί + φαίνω): ὄνομα μέγα καὶ ἐπιφανές (1 Chronicles 17:21), God's name for Israel; Acts 2:20 ἡμέραν Κυρίου τὴν μεγάλην καὶ ἐπιφανῆ, quoting Joel 2:31. \"Notable\", as Acts 2:20 is usually rendered."
+    - sense: in-view
+      gloss: ["in view"]
+      why: "(LXX sense, supplied.) Showing, open to the eye, of a camp: ἐν τῇ κοιλάδι ἐπιφανεῖς (Judges 7:1), Μαδιάμ and Ἀμαλήκ in the valley below Γεδεών. \"Notable\" would be their fame. Chosen by form row."
 
 - lemma: "Ἐπιφανής"
   senses:
@@ -10284,6 +10329,13 @@
       gloss: ["discord", "discords"]
       why: "Strife, contentiousness: θυμὸς καὶ ζῆλος καὶ ταραχὴ ... καὶ ἔρις (Sirach 40:5, 9); Romans 1:29; 1 Corinthians 1:11. \"Discord\" because νεῖκος has \"strife\", μάχη \"quarrel\" and ἐρίζω \"strive\"."
 
+- lemma: "Ἑρίσωθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Herisoth"]
+      why: "The Lucianic manuscripts' form of the name at Judges 4:13, where Swete prints Ἁρείσωθ: a different form of the name, so its own lemma (#197). A place in the Greek: ἀπὸ Ἑρίσωθ τῶν ἐθνῶν. Greek Ἑρίσωθ, transliterated by the #182 scheme: Herisoth."
+
 - lemma: "ἐρίφιον"
   senses:
     - sense: little-kid
@@ -10843,6 +10895,13 @@
     - sense: name
       gloss: ["Hesron"]
       why: "Greek Ἑσρών (Ruth 4:18), transliterated by the #182 scheme: Hesron."
+
+- lemma: "Ἑσσεβών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hessebon"]
+      why: "The Lucianic manuscripts' form of the name at Judges 12:8, 12:9 and 12:10, where Swete prints Ἀβαισάν: a different form of the name, so its own lemma (#197). Greek Ἑσσεβών, transliterated by the #182 scheme: Hessebon."
 
 - lemma: "Ἐσσειήλ"
   senses:

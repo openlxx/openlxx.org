@@ -1869,6 +1869,22 @@
       gloss: ["Phoutiel"]
       why: "Greek Φουτιήλ (Exodus 6:25), transliterated by the #182 scheme: Phoutiel."
 
+- lemma: "Φρααθών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Phraathon"]
+      why: "The Lucianic manuscripts' form of the name at Judges 12:15, where Swete prints Φαραθώμ: a different form of the name, so its own lemma (#197). A place in the Greek: ἐτάφη ἐν Φρααθὼν ἐν ὄρει Ἐφράιμ. Greek Φρααθών, transliterated by the #182 scheme: Phraathon."
+
+- lemma: "Φρααθωνίτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Phraathonitai"
+      gloss: ["Phraathonites", "Phraathonitai"]
+      why: "The Lucianic manuscripts' form of the name at Judges 12:13 and 12:15, where Swete prints Φαραθωνείτης: a different form of the name, so its own lemma (#197). Greek Φρααθωνίτης, transliterated by the #182 scheme: Phraathonites, plural Phraathonitai, the Greek plural."
+
 - lemma: "φραγμός"
   senses:
     - sense: fence

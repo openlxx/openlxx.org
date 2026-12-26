@@ -51,6 +51,13 @@
       gloss: ["Thaesthen"]
       why: "Greek Θαεσθέν (4 Kingdoms 19:12), transliterated by the #182 scheme: Thaesthen."
 
+- lemma: "Θαιβεσά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thaibesa"]
+      why: "The Lucianic manuscripts' form of the name at Judges 9:50, where Swete prints Θηβής: a different form of the name, so its own lemma (#197). A place in the Greek: ἐπορεύθη Ἀβειμέλεχ εἰς Θαιβεσά. Greek Θαιβεσά, transliterated by the #182 scheme: Thaibesa."
+
 - lemma: "Θαιγραμά"
   senses:
     - sense: name
@@ -319,6 +326,15 @@
       gloss: ["Thamnatha"]
       why: "Greek Θαμναθά (Joshua 15:57), transliterated by the #182 scheme: Thamnatha."
 
+- lemma: "Θαμναθαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Thamnathaioi"
+      gloss: ["Thamnathaios", "Thamnathaioi"]
+      why: "The Lucianic manuscripts' form of the name at Judges 15:6, where Swete prints Θαμνεί: a different form of the name, so its own lemma (#197). Greek Θαμναθαῖος, transliterated by the #182 scheme: Thamnathaios, plural Thamnathaioi, the Greek plural."
+
 - lemma: "Θαμναθάρες"
   senses:
     - sense: name
@@ -336,6 +352,13 @@
     - sense: name
       gloss: ["Thamnasarach"]
       why: "Greek Θαμνασαράχ (Joshua 21:42b), transliterated by the #182 scheme: Thamnasarach."
+
+- lemma: "Θαμνασάχαρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thamnasachar"]
+      why: "The Lucianic manuscripts' form of the name at Judges 2:9, where Swete prints Θαμναθάρες: a different form of the name, so its own lemma (#197). A place in the Greek: ἐν Θαμνασάχαρ ἐν ὄρει Ἐφράιμ. Greek Θαμνασάχαρ, transliterated by the #182 scheme: Thamnasachar."
 
 - lemma: "Θαμνασαχαράθ"
   senses:
@@ -1171,6 +1194,12 @@
       gloss: ["heat"]
       why: "(LXX, supplied.) Hotness (θερμός \"hot\"): ὁμίχλη ... ὑπὸ θερμότητος αὐτοῦ βαρυνθεῖσα (Wisdom 2:4), mist weighed down by the sun's heat. \"Heat\" because θέρμη has \"warmth\"."
 
+- lemma: "θερμῶς"
+  senses:
+    - sense: hotly
+      gloss: ["hotly"]
+      why: "(LXX, supplied.) The adverb of θερμός \"hot\", with heat, eagerly: ἐξέτεινεν εἰς πάσσαλον θερμῶς (Judges 5:26), Ἰαήλ reaching for the peg."
+
 - lemma: "θέρος"
   senses:
     - sense: summer
@@ -1578,6 +1607,13 @@
       person: true
       gloss: ["Tholmein"]
       why: "Greek Θολμείν (Judges 1:10), transliterated by the #182 scheme: Tholmein."
+
+- lemma: "Θολομεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tholomei"]
+      why: "The Lucianic manuscripts' form of the name at Judges 1:10, where Swete prints Θολμείν: a different form of the name, so its own lemma (#197). Greek Θολομεί, transliterated by the #182 scheme: Tholomei."
 
 - lemma: "Θόμθει"
   senses:
