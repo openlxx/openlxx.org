@@ -31,9 +31,10 @@ describe("Brooke–McLean's manuscripts on a verse's pages", () => {
 
 describe("the study edition from the database", () => {
   let genesis1: StudyChapter;
+  let chapters: Awaited<ReturnType<typeof readReading>>["chapters"];
   beforeAll(async () => {
     if (!existsSync(DB)) throw new Error(`${DB} is missing: run \`make gsb/db\` first.`);
-    const { chapters } = await readReading(DB);
+    ({ chapters } = await readReading(DB));
     const study = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Genesis 1")
@@ -89,7 +90,6 @@ describe("the study edition from the database", () => {
   it("cuts an aligned readable verse into segments, leaving unaligned English plain", async () => {
     // No readable verse of Genesis 1 is accepted or aligned yet (the drafts
     // went in #87): align 1:1 in a copy of the database and approve two here.
-    const { chapters } = await readReading(DB);
     const chapter = chapters.find((c) => c.title === "Genesis 1")!;
     // 1:1 has a footnote (#259): its segments still spell its words.
     const approved = [
@@ -162,10 +162,10 @@ describe("the study edition from the database", () => {
     expect(html).toContain(
       `<p class="en rd"><span class="visually-hidden layer-label">Readable: </span>${v2.readable}</p>`
     );
-  });
+    // (it copies the whole database)
+  }, 30_000);
 
   it("marks the words other manuscripts read otherwise, from Swete's apparatus (#217)", async () => {
-    const { chapters } = await readReading(DB);
     const [ruth1] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Ruth 1")
@@ -212,7 +212,6 @@ describe("the study edition from the database", () => {
   });
 
   it("lists each manuscript's readings in a verse, and what the notes don't cover (#217)", async () => {
-    const { chapters } = await readReading(DB);
     const [ruth1] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Ruth 1")
@@ -276,7 +275,6 @@ describe("the study edition from the database", () => {
   });
 
   it("compares a verse's witnesses side by side, each difference named (#217)", async () => {
-    const { chapters } = await readReading(DB);
     const [ruth1, gen5] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Ruth 1" || c.title === "Genesis 5")
@@ -308,7 +306,6 @@ describe("the study edition from the database", () => {
   });
 
   it("leaves out a reading Holmes–Parsons credit to an interpreter (#220)", async () => {
-    const { chapters } = await readReading(DB);
     const [genesis8] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Genesis 8")
@@ -320,7 +317,6 @@ describe("the study edition from the database", () => {
   });
 
   it("compares Brooke–McLean's and Holmes–Parsons's manuscripts too, each kept to its edition (#217)", async () => {
-    const { chapters } = await readReading(DB);
     const [ruth1] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "Ruth 1")
@@ -364,7 +360,6 @@ describe("the study edition from the database", () => {
   });
 
   it("carries each witness's family into the compare view (#217, rule 21)", async () => {
-    const { chapters } = await readReading(DB);
     const [k10] = await readStudy(
       DB,
       chapters.filter((c) => c.title === "2 Kingdoms 10")
