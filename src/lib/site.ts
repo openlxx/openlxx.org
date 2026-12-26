@@ -806,13 +806,13 @@ export function parsePrefill(
 export function parseGroups(value: unknown): Group[] | null {
   try {
     const parsed: unknown = JSON.parse(typeof value === "string" ? value : "");
-    const ints = (v: unknown): v is number[] =>
-      Array.isArray(v) && v.every((n) => Number.isInteger(n));
+    // (a Greek word our text puts in has a number between two of Swete's, 3.001: #452)
+    const all = (v: unknown, is: (n: unknown) => boolean) => Array.isArray(v) && v.every(is);
     const isGroup = (g: unknown): g is Group =>
       typeof g === "object" &&
       g !== null &&
-      ints((g as Group).greek) &&
-      ints((g as Group).readable);
+      all((g as Group).greek, Number.isFinite) &&
+      all((g as Group).readable, Number.isInteger);
     return Array.isArray(parsed) && parsed.every(isGroup)
       ? parsed.map((g) => ({ greek: g.greek, readable: g.readable }))
       : null;

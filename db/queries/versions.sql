@@ -30,7 +30,7 @@ ORDER BY v.ref, v.number;
 -- name: InsertAlignment :exec
 INSERT INTO alignment_groups (ref, number, ord, greek, readable, lemmas, forms, english)
 SELECT sqlc.arg(ref), sqlc.arg(number), g.ord - 1,
-       ARRAY(SELECT jsonb_array_elements_text(g.value->'greek')::int),
+       ARRAY(SELECT jsonb_array_elements_text(g.value->'greek')::double precision),
        ARRAY(SELECT jsonb_array_elements_text(g.value->'readable')::int),
        g.value->>'lemmas', g.value->>'forms', g.value->>'english'
 FROM jsonb_array_elements(sqlc.arg(groups)::jsonb) WITH ORDINALITY AS g (value, ord);

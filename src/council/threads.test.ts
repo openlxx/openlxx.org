@@ -27,6 +27,8 @@ const pages: ReviewPages = {
                 { n: 1, word: "ἐν" },
                 { n: 2, word: "ἀρχῇ" },
                 { n: 3, word: "ἐποίησεν" },
+                // a word our text puts in (#452)
+                { n: 3.001, word: "Κύριος" },
               ],
               segments: [
                 { text: "in", ns: [1] },
@@ -151,8 +153,17 @@ describe("threads", () => {
               body: "Readable",
             });
 
+            const added = await start({
+              ...lists,
+              layer: "greek",
+              start_greek: "3",
+              end_greek: "3.001",
+              body: "A word put in",
+            });
+
             const threads = (await council()).threads![REF]!;
-            expect(threads.map((t) => t.id)).toEqual([whole, greek, literal, readable]);
+            expect(threads.map((t) => t.id)).toEqual([whole, greek, literal, readable, added]);
+            expect(threads[4]).toMatchObject({ first: 3, last: 3.001, quote: "ἐποίησεν Κύριος" });
             expect(threads[0]).toMatchObject({ layer: "verse", quote: "" });
             expect(threads[0]!.comments[0]!.body).toBe("The whole verse <b>");
             expect(threads[0]).not.toHaveProperty("first");
@@ -260,6 +271,7 @@ describe("threads", () => {
             await refused({ layer: "greek", start_greek: "3", end_greek: "2" }, /Choose/)
           ).toMatchObject({ layer: "greek", start: 3, end: 2 });
           await refused({ layer: "greek", start_greek: "1", end_greek: "9" }, /Choose/);
+          await refused({ layer: "greek", start_greek: "1", end_greek: "3.002" }, /Choose/);
           await refused({ layer: "greek" }, /Choose/);
           // Another layer's words don't count.
           await refused({ layer: "greek", start_literal: "1", end_literal: "1" }, /Choose/);

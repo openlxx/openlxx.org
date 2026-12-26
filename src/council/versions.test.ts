@@ -147,6 +147,32 @@ describe("readable versions", () => {
       })
   );
 
+  it.skipIf(skipWithoutCouncilDb)("keeps the number of a word our text puts in (#452)", () =>
+    withRollback(async (db) => {
+      const ref = `test.${randomUUID()}`;
+      const text = "In beginning";
+      const added = {
+        ref,
+        words: [
+          { n: 1, word: "ἐν", lemma: "ἐν" },
+          { n: 1.001, word: "ἀρχῇ", lemma: "ἀρχή" },
+        ],
+        segments: [
+          { text: "in", ns: [1] },
+          { text: "beginning", ns: [1.001] },
+        ],
+      };
+      const alignment = await draftAlignment(db, added, text, 0);
+      expect(alignment.aligned).toBe(true);
+      await saveVersion(db, { ref, text, author: await member(db), alignment });
+      const rows = await listAlignment(db, { refs: [ref] });
+      expect(rows.map((r) => [r.greek, r.readable])).toEqual([
+        [[1], [1]],
+        [[1.001], [2]],
+      ]);
+    })
+  );
+
   it.skipIf(skipWithoutCouncilDb)("refuses an alignment added to a version saved earlier", () =>
     inTurn(async () => {
       const pool = new pg.Pool(poolConfig({ connectionString: LOCAL_CONNECTION_STRING }));

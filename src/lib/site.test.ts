@@ -4,7 +4,16 @@ import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { audioHandler, siteHandler } from "./site.js";
+import { audioHandler, parseGroups, siteHandler } from "./site.js";
+
+describe("parseGroups", () => {
+  it("takes the number of a word our text puts in, but whole numbers of English words (#452)", () => {
+    const groups = [{ greek: [3, 3.001], readable: [1, 2] }];
+    expect(parseGroups(JSON.stringify(groups))).toEqual(groups);
+    expect(parseGroups('[{"greek":[3],"readable":[1.5]}]')).toBeNull();
+    expect(parseGroups('[{"greek":["3"],"readable":[1]}]')).toBeNull();
+  });
+});
 
 describe("siteHandler", () => {
   const dir = mkdtempSync(join(tmpdir(), "site-"));
