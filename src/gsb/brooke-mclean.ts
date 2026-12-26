@@ -20,6 +20,7 @@ import {
   type Note,
   PLACE_TOKEN,
   type Reading,
+  runsInto,
 } from "./swete-apparatus.js";
 import {
   B_ALONE_HEADER,
@@ -150,8 +151,8 @@ export const wholeWitnesses = (s: string): string[] =>
 /**
  * The sigla of a run as printed (`MNdefh-kmpr-vyb₂`, `N*tv*`, `18.70.128`),
  * one witness each; a range (`h-k`) is every witness of the leaf (WITNESSES,
- * `expandWitnesses`) from one to the other, or the letters between where an
- * end is not among them.
+ * `expandWitnesses`) from one to the other, but for one in parentheses, `(m)`,
+ * which omits the verse, or the letters between where an end is not among them.
  */
 export function splitSigla(run: string, witnesses: readonly string[]): string[] {
   if (ALL.has(run)) return [run];
@@ -160,9 +161,13 @@ export function splitSigla(run: string, witnesses: readonly string[]): string[] 
     if (!p.startsWith("-")) return [p];
     const from = bmManuscript(parts[i - 1] ?? "");
     const to = p.slice(1);
-    const [a, b] = [witnesses.indexOf(from), witnesses.indexOf(bmManuscript(to))];
+    const [a, b] = [from, bmManuscript(to)].map((m) =>
+      witnesses.findIndex((w) => w === m || w === `(${m})`)
+    );
     const between =
-      a >= 0 && b > a ? witnesses.slice(a + 1, b) : through(from, bmManuscript(to)).slice(1, -1);
+      a >= 0 && b > a
+        ? witnesses.slice(a + 1, b).filter((w) => !w.startsWith("("))
+        : through(from, bmManuscript(to)).slice(1, -1);
     return [...between, to];
   });
 }
@@ -778,33 +783,68 @@ const handOf19 = (w: string, book: string): string =>
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
 
-/** Verse to the manuscripts that lack all of it. */
-type Omitted = ReadonlyMap<string, readonly string[]>;
+/** The manuscripts that lack the whole of a verse, by the page's number for it. */
+export interface Omitted {
+  readonly get: (ref: string) => readonly string[] | undefined;
+}
+
+/** REF's first and last verse (`2:35a`, `3:16-4:12`) as numbers in their order; NaN for `inscr`. */
+function endsOf(ref: string): readonly [number, number] {
+  const [, c, v, a, c2, v2, b] =
+    /^([0-9]+):([0-9]+)([a-z]?)(?:-(?:([0-9]+):)?([0-9]+)([a-z]?))?$/u.exec(ref) ?? [];
+  const at = (chapter: string, verse: string, letter = "") =>
+    Number(chapter) * 1e6 + Number(verse) * 100 + (letter ? letter.charCodeAt(0) - 96 : 0);
+  return [at(c, v, a), v2 ? at(c2 ?? c, v2, b) : at(c, v, a)];
+}
+
+/** A half, a text, a margin or a doubt: the omission is not that of the manuscript as a whole. */
+const QUALIFIED = /^\((?:½|txt|mg|uid)\)$/u;
 
 /**
- * The verses inside the passages one manuscript's own notes say it omits
- * (`40:1 om και—(17) σκηνην k`: 40:2 to 40:16). The edition's ranges pass it
- * over there (40:14 `d-gi-nps` is without k). A qualified siglum (`z(txt)`,
- * `d₂(½)`) is no such omission, and an end in another chapter is not read.
+ * The verses the notes say a manuscript omits whole: those of a line with no
+ * words (`17:8-19:16 om h`, `3:22 om totum comma L`), and those strictly
+ * inside a passage (`40:1 om και—(17) σκηνην k`: 40:2 to 40:16; `6:14 om
+ * και—(xviii 11) σου f`; `3:16-4:12 om η—ταυτης w`). The edition's ranges
+ * and its `rell` pass the manuscript over there (40:14 `d-gi-nps` is without
+ * k). A hand (`y*`) or a qualified siglum (`z(txt)`, `d₂(½)`) is no such
+ * omission. (ponytail: the details of a run are its reading's, so in `cz(txt)`
+ * c does not count either: four verses so far.)
  */
 function omittedIn(leaves: readonly BmLeaf[]): Omitted {
+  const wordsOf = (xs: readonly string[]) =>
+    xs.filter((t) => !isOccurrence(t) && !PLACE_TOKEN.test(t)).join(" ");
   const all = leaves.flatMap(({ file }) =>
     file.lines.flatMap(({ ref, notes }) =>
       notes.flatMap(({ lemma, readings }) => {
-        const [, c, v] = /^([0-9]+):([0-9]+)$/u.exec(ref) ?? [];
-        const end = /— \(([0-9]+)\)/u.exec(lemma.join(" "))?.[1];
-        const inside = Array.from(
-          { length: Math.max(0, Number(end ?? 0) - Number(v ?? 0) - 1) },
-          (_, i) => `${c}:${Number(v) + 1 + i}`
-        );
+        const [first, last] = endsOf(ref);
+        const to = lemma.length === 0 ? null : (runsInto(lemma, ref)?.to ?? null);
+        const end = to === null ? last : endsOf(to)[0];
+        const omits = (x: number, y: number) =>
+          lemma.length === 0 ? first <= x && y <= end : first < x && y < end;
         return readings
-          .filter((r) => r.op === "om" && r.marks.length === 0)
+          .filter(
+            (r) =>
+              r.op === "om" &&
+              // (`X—(17) Y] om Z k` omits Z alone)
+              (r.words.length === 0 || wordsOf(r.words) === wordsOf(lemma)) &&
+              !r.marks.some((m) => QUALIFIED.test(m))
+          )
           .flatMap((r) => r.witnesses.filter((w) => w === bmManuscript(w)))
-          .flatMap((w) => inside.map((x) => [x, w] as const));
+          .map((w) => ({ w, omits }));
       })
     )
   );
-  return new Map(all.map(([x]) => [x, all.filter(([y]) => y === x).map(([, w]) => w)]));
+  const seen = new Map<string, readonly string[]>();
+  return {
+    get: (ref) => {
+      const known = seen.get(ref);
+      if (known) return known;
+      const [x, y] = endsOf(ref);
+      const found = [...new Set(all.filter((o) => o.omits(x, y)).map((o) => o.w))];
+      seen.set(ref, found);
+      return found;
+    },
+  };
 }
 
 /**
@@ -848,14 +888,21 @@ export function parseBmLeaf(text: string, book = "", omitted: Omitted = new Map(
       continue;
     }
     const witnesses = printed === null ? [] : expandWitnesses(printed);
-    const inRanges = witnesses.filter((w) => !omitted.get(m[1])?.includes(w));
+    const absent = omitted.get(m[1]) ?? [];
+    const inRanges = witnesses.map((w) => (absent.includes(w) ? `(${w})` : w));
     const variantsOf: VariantsOf = (t, at) =>
       VARIANTS_AS_MARKS.has(book) ? [] : variantsIn(t, at, inRanges);
     const local: string[] = [];
     // (a hand's hyphen, `Fᵇ⁻ᵐᵍ`, is printed or not: read as `Fᵇᵐᵍ`)
     const printedNotes = m[2].replace(/(?<=\p{Lm})⁻(?=\p{Lm})/gu, "");
     const notes = splitTop(printedNotes, " | ")
-      .flatMap((x) => note(x, inRanges, local, variantsOf))
+      .flatMap((x) => {
+        const read = note(x, inRanges, local, variantsOf);
+        // (a note that the whole verse is omitted counts the manuscripts that omit it)
+        return read.some((y) => y.lemma.length === 0) && absent.length > 0
+          ? note(x, witnesses, [], variantsOf)
+          : read;
+      })
       .map((x) => ({
         ...x,
         lemmaWitnesses: x.lemmaWitnesses.map((s) => handOf19(s, book)),
@@ -913,20 +960,30 @@ export function parseBmLeaf(text: string, book = "", omitted: Omitted = new Map(
 
 /** BOOK's leaf files (`BM_APPARATUS/<book>/v<vol>p<part>-LLLL.txt`), parsed, by leaf; none if there are none. */
 export function readBmLeaves(book: string, dir = BM_APPARATUS): [number, BmLeaf][] {
+  const { leaves, omitted } = leavesOf(book, dir);
+  return leaves.map(({ n, text, leaf }) => [
+    n,
+    leaf.file.lines.some((l) => omitted.get(l.ref)?.length)
+      ? parseBmLeaf(text, book, omitted)
+      : leaf,
+  ]);
+}
+
+/** The manuscripts that omit each verse of BOOK (`omittedIn`). */
+export const readBmOmitted = (book: string, dir = BM_APPARATUS): Omitted =>
+  leavesOf(book, dir).omitted;
+
+/** BOOK's leaf files in DIR, parsed with every range whole, and the verses they say are omitted. */
+function leavesOf(book: string, dir: string) {
   const d = `${dir}/${book}`;
-  if (!existsSync(d)) return [];
-  const leaves = readdirSync(d)
+  const leaves = (existsSync(d) ? readdirSync(d) : [])
     .flatMap((f) => {
       const m = /^v[0-9]+p[0-9]+-([0-9]+)\.txt$/u.exec(f);
       return m ? [[Number(m[1]), readText(`${d}/${f}`)] as const] : [];
     })
     .sort((a, b) => a[0] - b[0])
     .map(([n, text]) => ({ n, text, leaf: parseBmLeaf(text, book) }));
-  const omitted = omittedIn(leaves.map((l) => l.leaf));
-  return leaves.map(({ n, text, leaf }) => [
-    n,
-    leaf.file.lines.some((l) => omitted.has(l.ref)) ? parseBmLeaf(text, book, omitted) : leaf,
-  ]);
+  return { leaves, omitted: omittedIn(leaves.map((l) => l.leaf)) };
 }
 
 /**
@@ -966,11 +1023,13 @@ const BM_NOTATION: Notation = {
  * the note doesn't name, `omn` every one. The uncials are named beside them,
  * and "if any are omitted it is because their evidence is not decisive for or
  * against the particular variant" (I.1 leaf 10): such an uncial's row is
- * `UNDECIDED`. B, whose text is the lemma, is in neither.
+ * `UNDECIDED`. B, whose text is the lemma, is in neither, and a manuscript
+ * that OMITS the note's verse whole, unless the note names it, is `UNDECIDED`.
  */
 export function bmBAlone(
   rows: readonly ApparatusRow[],
-  pages: ReadonlyMap<string, string | null>
+  pages: ReadonlyMap<string, string | null>,
+  omits: (book: string, ref: string) => readonly string[] = () => []
 ): string[][] {
   const notes = new Map<string, ApparatusRow[]>();
   for (const r of rows) {
@@ -981,19 +1040,22 @@ export function bmBAlone(
     const named = new Set(
       note.filter((r) => !ALL.has(r.witness)).map((r) => bmManuscript(r.witness))
     );
-    // (b is b′ and 𝑏 together: where one is named, b as a whole reads neither text)
-    const split = !named.has("b") && (named.has("b′") || named.has("𝑏"));
-    return note.flatMap((r) => {
+    const absent = omits(note[0].book, note[0].ref).filter((m) => !named.has(m));
+    // (b is b′ and 𝑏 together: where one is named, or omits the verse, b as a whole reads neither text)
+    const split = !named.has("b") && ["b′", "𝑏"].some((m) => named.has(m) || absent.includes(m));
+    const undecided = absent.map((m) => ({ ...note[0], witness: m, kind: UNDECIDED }));
+    const cited = note.flatMap((r) => {
       if (!ALL.has(r.witness)) return [r];
       const extant = wholeWitnesses(pages.get(`${r.book}:${Number(r.leaf)}`) ?? "");
       return extant
-        .filter((m) => m !== "B" && (r.witness === "omn" || !named.has(m)))
+        .filter((m) => m !== "B" && !absent.includes(m) && (r.witness === "omn" || !named.has(m)))
         .flatMap((m) => {
           if (m === "b" && split) return [{ ...r, witness: m, kind: UNDECIDED }];
           if (!/^\p{Lu}/u.test(m)) return [{ ...r, witness: m }];
           return named.has(m) ? [] : [{ ...r, witness: m, kind: UNDECIDED }];
         });
     });
+    return [...cited, ...undecided];
   });
   return bAlone(expanded, pages, BM_NOTATION);
 }
@@ -1011,7 +1073,12 @@ export function bmBAloneReport(): string {
           l.printed,
         ])
       );
-      return bmBAlone(readApparatusRows(`${BM_APPARATUS}/${f}`), pages);
+      const omitted = readBmOmitted(book);
+      return bmBAlone(
+        readApparatusRows(`${BM_APPARATUS}/${f}`),
+        pages,
+        (_, ref) => omitted.get(ref) ?? []
+      );
     });
   return [B_ALONE_HEADER, ...lines].map((l) => l.join("\t") + "\n").join("");
 }

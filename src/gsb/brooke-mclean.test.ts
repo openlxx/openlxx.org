@@ -907,6 +907,68 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  // each line's manuscripts of its first reading, from leaves of one book
+  const inRanges = (book: string, ...texts: string[]) => {
+    const dir = mkdtempSync(join(tmpdir(), "bm-"));
+    mkdirSync(join(dir, book));
+    texts.forEach((t, i) =>
+      writeFileSync(
+        join(dir, book, `v1p3-${String(i + 1).padStart(4, "0")}.txt`),
+        `# s leaf ${i + 1} (printed page 1)\n# witnesses ABabdf-pr\n${t}\n`
+      )
+    );
+    const leaves = readBmLeaves(book, dir);
+    rmSync(dir, { recursive: true });
+    expect(leaves.flatMap(([, l]) => l.file.problems)).toEqual([]);
+    return new Map(
+      leaves.flatMap(([, l]) =>
+        l.file.lines.map((x) => [x.ref, x.notes[0].readings[0].witnesses.join("")] as const)
+      )
+    );
+  };
+  it("counts no manuscript in a range inside verses a range line says it omits (Deut 17:8-19:16)", () => {
+    const got = inRanges(
+      "deut",
+      "17:7 και] τε f-k\n17:8-19:16 om h\n17:8 και] τε f-k\n17:9 και] τε h-k\n17:10 om totum comma f-k",
+      "18:3 και] τε f-k\n19:16 και] τε g-p\n19:17 και] τε f-k\n28:36-59 om m(𝑏=Holmes 108)\n28:55 και] τε l-pr"
+    );
+    expect(Object.fromEntries(got)).toEqual({
+      "17:7": "fghijk",
+      "17:8-19:16": "h",
+      "17:8": "fgijk",
+      // (named outright, as an end of the range: it stays)
+      "17:9": "hijk",
+      // (an omission's own range counts the manuscripts that omit it)
+      "17:10": "fghijk",
+      "18:3": "fgijk",
+      "19:16": "gijklmnop",
+      "19:17": "fghijk",
+      "28:36-59": "m",
+      "28:55": "lnopr",
+    });
+  });
+  it("reads an omission's end in another chapter, and the verses strictly inside a part range", () => {
+    const got = inRanges(
+      "exod",
+      "19:9 om ιδου—(xxi 22) το παι g\n19:9a και] τε f-i\n20:5 και] τε f-i\n21:22 και] τε f-i\n22:16-23:2 om η—ταυτης h\n22:16 και] τε f-i\n23:1 και] τε f-i\n23:2 και] τε f-i"
+    );
+    expect(["19:9a", "20:5", "21:22", "22:16", "23:1", "23:2"].map((r) => got.get(r))).toEqual([
+      "fhi",
+      "fhi",
+      "fghi",
+      "fghi",
+      "fgi",
+      "fghi",
+    ]);
+  });
+  it("keeps a manuscript whose hand, half or text alone omits, or that omits a part of the lemma", () => {
+    const got = inRanges(
+      "exod",
+      "6:19-23 om h*\n6:20 και] τε f-i\n7:1-9 om h(½)\n7:2 και] τε f-i\n8:1 και—(5) λογος] om και h\n8:2 και] τε f-i"
+    );
+    expect(["6:20", "7:2", "8:2"].map((r) => got.get(r))).toEqual(["fghi", "fghi", "fghi"]);
+  });
+
   it("counts no manuscript in a range inside a passage its own note says it omits (Exod 40)", () => {
     const dir = mkdtempSync(join(tmpdir(), "bm-"));
     mkdirSync(join(dir, "exod"));
@@ -1033,6 +1095,24 @@ describe("where B stands alone in Brooke–McLean (#217, #222 rule 5)", () => {
   it("counts b (b′ and 𝑏 together) neither way beside `rell` where only one of them is named", () => {
     const rows = [note("𝑏", "substitution", "y"), note("rell", "substitution", "z")];
     expect(bmBAlone(rows, page)[0].slice(6, 9)).toEqual(["alone", "", "y 𝑏 | z a c d"]);
+  });
+  it("counts a manuscript that omits the verse neither way, in `rell` or in silence, unless named", () => {
+    const omits = (book: string, ref: string) =>
+      `${book} ${ref}` === "ruth 1:1" ? ["c", "d"] : [];
+    const rows = [note("A", "substitution", "y"), note("rell", "substitution", "z")];
+    expect(bmBAlone(rows, page, omits)[0].slice(6, 9)).toEqual(["alone", "", "y A | z a b"]);
+    const silent = [
+      note("A", "substitution"),
+      note("a", "substitution"),
+      note("b", "substitution"),
+    ];
+    expect(bmBAlone(silent, page)).toEqual([]);
+    expect(bmBAlone(silent, page, omits)[0].slice(6, 9)).toEqual(["alone", "", "x A a b"]);
+    expect(bmBAlone([...rows, note("c", "agrees", "")], page, omits)[0].slice(6, 9)).toEqual([
+      "nearly alone",
+      "c",
+      "y A | z a b",
+    ]);
   });
   // "`rell` = reliqui, i.e. the rest of the selected cursives"; the uncials are
   // "given in full. If any are omitted it is because their evidence is not

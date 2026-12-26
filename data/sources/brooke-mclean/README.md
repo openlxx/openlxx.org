@@ -303,9 +303,13 @@ from Genesis:
   ("8—XXXIX 23 quae habent FᵇGckm𝔄𝔈ᶜ𝔖 uide in Appendice ad Exodum", leaf 138):
   leaves 139-147 are `AMabd-jln-wy-b₂`, `AFMabd-iln-b₂` and the like, and `rell`
   does not cover the five. Their silence there says nothing about B's text.
-  They come back at 40:1 (G at 40:3, k at 40:17). Where a manuscript's own note
-  says it omits a passage (`40:1 om και—(17) σκηνην k`), the rows do not count
-  it in a range on the verses inside (40:14 `d-gi-nps`).
+  They come back at 40:1 (G at 40:3, k at 40:17).
+- **A manuscript that omits whole verses** (`17:8-19:16 om h`, `3:22 om totum
+  comma L`, `40:1 om και—(17) σκηνην k`, `6:14 om και—(xviii 11) σου f`) is no
+  witness there: the rows do not count it in a range on those verses (40:14
+  `d-gi-nps`), and the report of B's readings alone counts it neither in `rell`
+  nor with B. Named outright in a note, it stays. A hand (`y*`) or a half, text
+  or margin (`d₂(½)`, `z(txt)`) is not taken so.
 - **The Appendix to Exodus (leaves 152-162) is not transcribed.** It prints
   28:23-28 after M, and 36:8-39:43 after G, with c where G has gaps, numbered
   as in Hebrew, each with a line of authorities and notes of its own. Those
