@@ -6,7 +6,15 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { asteriskedSpans, bookText } from "./asterisked.js";
-import { type Decision, NOT_ALONE, ourText, readAccents, reportOf, rule2 } from "./our-text.js";
+import {
+  type Decision,
+  NOT_ALONE,
+  ourText,
+  readAccents,
+  readDecisions,
+  reportOf,
+  rule2,
+} from "./our-text.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import type { ApparatusRow } from "./witnesses.js";
 
@@ -173,31 +181,64 @@ describe("reportOf", () => {
   });
 });
 
-describe("readAccents (#444)", () => {
-  const read = (...rows: readonly string[]) => {
-    const dir = mkdtempSync(join(tmpdir(), "gsb-accents-"));
-    try {
-      const path = join(dir, "accents.tsv");
-      writeFileSync(path, ["form\tref\tn\tnote", ...rows].join("\n") + "\n");
-      return [...readAccents(path)];
-    } finally {
-      rmSync(dir, { recursive: true });
-    }
-  };
+/** What READ makes of a file of HEADER and ROWS. */
+const fromFile = <T>(read: (path: string) => T, header: string, rows: readonly string[]): T => {
+  const dir = mkdtempSync(join(tmpdir(), "gsb-our-text-"));
+  try {
+    const path = join(dir, "table.tsv");
+    writeFileSync(path, [header, ...rows].join("\n") + "\n");
+    return read(path);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+};
 
-  it("reads a form for every place, for one verse and for one word of it", () => {
+describe("readAccents (#444, #448)", () => {
+  const read = (...rows: readonly string[]) => [
+    ...fromFile(readAccents, "form\tref\tn\tnote", rows),
+  ];
+
+  it("reads a form for every place, for one verse, for one word put in and for one of Swete's", () => {
     expect(
-      read("# names", "Ἰλά\t\t\ta name", "ἢ\t2kgdms.19.42\t", "ἤ\tjudg.18.19\t9.2\tor")
+      read(
+        "# names",
+        "Ἰλά\t\t\ta name",
+        "ἢ\t2kgdms.19.42\t",
+        "ἤ\tjudg.18.19\t9.2\tor",
+        "ὁ\tjudg.20.9\t5\tthe article"
+      )
     ).toEqual([
       ["ιλα", "Ἰλά"],
       ["η 2kgdms.19.42", "ἢ"],
       ["η judg.18.19 9.2", "ἤ"],
+      ["ο judg.20.9 5", "ὁ"],
     ]);
   });
 
-  it("refuses a place that is not a word put in, and two rows for one place", () => {
-    expect(() => read("ἤ\tjudg.18.19\t9")).toThrow(/expected form, ref/u);
+  it("refuses a word's number that is none or has no verse, and two rows for one place", () => {
+    expect(() => read("ἤ\tjudg.18.19\tx")).toThrow(/expected form, ref/u);
     expect(() => read("ἤ\t\t9.1")).toThrow(/expected form, ref/u);
     expect(() => read("ἤ\t\t", "ἦ\t\t")).toThrow(/two rows for η/u);
+  });
+});
+
+describe("readDecisions (#448)", () => {
+  const read = (...rows: readonly string[]) =>
+    fromFile(readDecisions, "book\tref\twords\tdecision\twhy", rows).map((d) => d.decision);
+
+  it("reads our word for one put in, and a point moved, dropped or put in", () => {
+    const rows = ["8.1\tread αἴρω for ερω", "3\tpoint none", "3.1\tpoint ·"];
+    expect(read(...rows.map((r) => `2kgdms\t24:12\t${r}\twhy`))).toEqual([
+      "read αἴρω for ερω",
+      "point none",
+      "point ·",
+    ]);
+  });
+
+  it("refuses a word put in where the decision is of ours, and more than one word for a point", () => {
+    expect(() => read("2kgdms\t24:12\t3.1\tkeep\twhy")).toThrow(/expected book, ref/u);
+    expect(() => read("2kgdms\t24:12\t3-4\tpoint ,\twhy")).toThrow(/expected book, ref/u);
+    expect(() => read("2kgdms\t24:12\t3\tread αἴρω for ερω\twhy")).toThrow(/expected book, ref/u);
+    expect(() => read("2kgdms\t24:12\t3\tpoint x\twhy")).toThrow(/expected book, ref/u);
   });
 });

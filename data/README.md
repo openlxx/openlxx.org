@@ -404,16 +404,24 @@ Swete's throughout. Evidence only for now: the literal layer and the site
 still read Swete's text.
 
 - `text/decisions.tsv` (by hand) — words rule 2 would leave out and the text
-  keeps, and places rule 4 cannot settle: `book, ref, words` (`3` or `3-5`,
-  numbered as in `greek/`), `decision` (`hold`: the omission would break the
-  sentence, so the owner is to rule; `keep`: the owner has ruled that they
-  stay; `read 54`: rule 4's variant units that touch the words are read as
-  that manuscript of the group has them; `read B`: they stay as B has them)
+  keeps, places rule 4 cannot settle, and the words and points beside what
+  rule 4 puts in: `book, ref, words` (`3` or `3-5`,
+  numbered as in `greek/`; `3.1` is a word put in, as in
+  `text/NN-<id>.words.tsv`), `decision` (`keep`: a ruling that the words
+  stay, for the reason in `why`; `hold`: the omission would break the
+  sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
+  units that touch the words are read as that manuscript of the group has them; `read B`: they stay as B has them;
+  `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
+  rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
+  and `point none`, #448: the point after that word of the finished text)
   and `why`. A `hold` or `keep` may cover part of a span. One that names a
   word the rule would not leave out, or words in no variant unit, fails the
-  build. `#` begins a comment.
+  build, as does one that names a word not put in or a point already there.
+  `#` begins a comment.
 - `text/accents.tsv` (by hand, #444) — the accents and capital of a word
-  rule 4 puts in, where our own text does not settle them: `form` (as a
+  rule 4 puts in, where our own text does not settle them, and of a word of
+  ours whose neighbors rule 4 changed (#448, `n` a whole number: `ὁ
+  judg.20.9 6`, where Swete's ὃ is no longer a relative): `form` (as a
   lexicon has it, `ἤ`, `Ἄρβεαι`), `ref` and `n` (the word's place as in
   `text/NN-<id>.words.tsv`; no `n`: every such word of the verse; no `ref`:
   every place), and `note` (why, where there is a choice; `a name with no
@@ -454,7 +462,7 @@ of 2026-12-25:
   or 88. The list is `NOT_ALONE` in `src/gsb/our-text.ts`.
 - Where another manuscript has an obelus on the same words, they stay (Jer
   4:26).
-- An omission that would leave a broken sentence is held, judged from the
+- An omission that would leave a broken sentence is not made, judged from the
   Greek alone after all the omissions around it, and recorded in
   `text/decisions.tsv`.
 - In Judges and 2-4 Kingdoms rule 4 goes first, and rule 2 leaves out only
@@ -492,7 +500,9 @@ departs from Swete only by rule 2.
   `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
   name, but not for one that another note names as leaving out the words
-  (Judg 18:3). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
+  (Judg 18:3), nor, at words `text/decisions.tsv` has a `read` for, for one
+  that another note names for a wider stretch (2 Kgdms 23:18; everywhere, that
+  would change 90 verses, #440). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
   speaks only where it cites a manuscript. A manuscript's verse is our
   words with each of its readings applied, then lined up with ours as a
   whole, so the same text gives the same reading wherever a note printed it.
@@ -530,13 +540,26 @@ departs from Swete only by rule 2.
 - **Adopted words** are printed without accents. Each takes its accents
   and capital (#444) from, in order: a row of `text/accents.tsv` for its
   place; the word of ours with the same letters (or another spelling of them)
-  it stands in place of; a row there for its letters; our one accented form
-  of them, anywhere in the Old Testament. Swete's practice is followed:
+  it stands in place of; a row there for its letters; our spelling of the
+  name, below; our one accented form of its letters, anywhere in the Old
+  Testament. Swete's practice is followed:
   Κύριος has its capital where no article stands before it, a word that takes
   the place of the first of a sentence or speech takes its capital, and the
   accents are set for the next word (a grave, an enclitic's second accent).
-  The accents of the words that stay are not changed. A nomen sacrum
-  (κ̅ς̅) is written out from our words.
+  A nomen sacrum (κ̅ς̅) is written out from our words.
+- **Names (#448):** a name that differs from ours only in spelling, as above,
+  is written as ours is: the spelling of the verse, else of the book, else of
+  the rest of our text (Ἐλεισαῖε, not Ἐλισαῖε; Ἐδώμ, not Αἰδώμ). A name that
+  is another form stays as the manuscripts have it (Σαλμανά), and a row in
+  `text/accents.tsv` for a name's letters keeps it as adopted.
+- **The words that stay (#448)** are Swete's, but one that no longer fits
+  because a word beside it changed is corrected. By rule: where a stop, an
+  enclitic or another word now follows and something of another kind followed
+  in Swete, its accent is set for what follows (4 Kgdms 1:8 `οὗτος`, where
+  Swete's `οὗτός` has lost its ἐστιν). By hand, in `text/accents.tsv`: a capital, a
+  breathing, or an enclitic's own accent. What Swete prints among his own
+  words is not touched. A word of an adopted reading that breaks the sentence
+  goes back to ours by `read X for y` in `text/decisions.tsv`.
 - **Points:** a word left out passes its closing point to the word before it;
   words put in after a closing point take it, but a single word put in ahead
   of the next (`pr και`) leaves it before itself (4 Kgdms 4:3 `κενά· καὶ
@@ -544,7 +567,8 @@ departs from Swete only by rule 2.
   a preposition, an article, a relative): it goes back before it (2 Kgdms
   24:14 `σφόδρα, καὶ εἰς χεῖρας`; 4 Kgdms 9:16 `Συρίας, καὶ [ἀνὴρ δυνάμεως·
   καὶ] Ὀχοζείας`), and is dropped after a word that opens a speech or a word
-  of ours but καί, and before a pronoun (2 Kgdms 16:4 `τοῦ κυρίου μου`).
+  of ours but καί, and before a pronoun (2 Kgdms 16:4 `τοῦ κυρίου μου`). Where the
+  sentence wants another, `point` in `text/decisions.tsv` sets it (#448).
 
 Files: `text/NN-<id>.tsv` as above; `text/NN-<id>.words.tsv` with a
 `form` column: every word of Swete's (`kept`, `omitted`) and every word put
@@ -553,7 +577,11 @@ with `rule` (`#222 rule 4`, or `#222 rule 2` with that rule's `witness` and
 `apparatus`), `witness` (the manuscripts that read it),
 `apparatus` (each edition's `leaf:line:note` and siglum) and `form`
 (what settled its accents: `ours`, the word of ours it stands in place of;
-`corpus`, our one form of its letters; `table`, `text/accents.tsv`). And
+`corpus`, our one form of its letters; `table`, `text/accents.tsv`; `name`,
+our spelling of the name; `for ερω`, our word read for the one named). A word
+of Swete's that stays and is corrected has `rule` `#448`, the word he prints
+in `apparatus` (`swete ὃ`) and in `form` `seat` (its accent set for the next
+word) or `table`. And
 `reports/lucianic-kingdoms.tsv` (Judges: `reports/lucianic-judges.tsv`): every variant unit in the revised
 stretches, and every note that cannot be put on our words: `book, ref,
 ours, reading, result` (`adopted`, `not applied`), `why`, `for` (the

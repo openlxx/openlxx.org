@@ -8,6 +8,7 @@ import {
   type Accents,
   type Asterisked,
   type BmLeafFacts,
+  type ByHand,
   type GreekWord,
   LUCIANIC,
   type Unit,
@@ -93,7 +94,7 @@ describe("rule 4", () => {
         ["2kgdms.10.2#6", omission],
       ])
     );
-    expect(text.split("\n")[1]).toMatch(/^10\t2\tΠοιήσω \S+ μετὰ Ἁννὼν\.$/u);
+    expect(text.split("\n")[1]).toMatch(/^10\t2\tΠοιήσω \S+ μετὰ Ἁννών\.$/u);
     expect(words).toMatch(/10\.2\t2\tἔλεος\tomitted\tswete\t#222 rule 4/u);
     expect(words).toContain(
       "10.2\t6\tΝαάς\tomitted\tswete\t#222 rule 2\t64\tholmes-parsons:1:1:1\t\n"
@@ -269,6 +270,38 @@ describe("rule 4", () => {
     expect(report[0].slice(4, 9)).toEqual(["adopted", "", "19 108 93", "", "82 127: (nothing)"]);
   });
 
+  it("does not count `rell`, at a place decided by hand, for one named for a wider stretch (2 Kgdms 23:18)", () => {
+    const verse = ["ἔλεος", "μετὰ", "Ἁννὼν"].map((word, i) => ({
+      ref: "2kgdms.10.2",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    const note = (n: number, rest: string) =>
+      row(`2kgdms|10:2|150|1|${n}|${rest}|substitution||${n === 1 ? "λογοσ προσ" : "παρα"}||ok`);
+    const { cites: cited } = cites(
+      "brooke-mclean",
+      "2kgdms",
+      [note(1, "ελεος—μετα|10:2|1-2|ἔλεος μετὰ|c₂"), note(2, "μετα|10:2|2|μετὰ|rell")],
+      new Map([["10:2", verse]]),
+      [{ book: "2kgdms", from: "10:1", to: "24:25" }],
+      dictionary([]),
+      new Map([[150, { extant: new Set(["127"]), notes: new Map(), printed: new Map() }]])
+    );
+    const of = (words?: string) =>
+      decide(
+        "2kgdms",
+        "10:2",
+        verse,
+        cited,
+        () => false,
+        words ? [{ book: "2kgdms", ref: "10:2", words, reading: "127" }] : []
+      ).map((u) => [u.result, u.reading, u.unclear]);
+    expect(of()[0][2]).toMatch(/^127: .*two readings of one place/u);
+    expect(of("1-2")).toEqual([["adopted", "λογοσ προσ", ""]]);
+  });
+
   it("counts a witness's own words inside a reading with that reading, and prints the commonest", () => {
     // `εν] επι τας (τους o) πυλας boc₂e₂`
     const own = "επι τους πυλας";
@@ -368,7 +401,8 @@ describe("the accents of the adopted words (#444)", () => {
     verse: string,
     changes: readonly (readonly [lo: number, hi: number, put: string])[],
     ours: readonly string[] = [],
-    table: readonly string[] = []
+    table: readonly string[] = [],
+    byHand: Partial<ByHand> = {}
   ) => {
     const words: GreekWord[] = verse.split(" ").map((w, i) => ({
       ref: "2kgdms.10.2",
@@ -401,10 +435,15 @@ describe("the accents of the adopted words (#444)", () => {
       units,
       dictionary([...words.map((w) => w.word), ...ours]),
       new Map(),
-      accents
+      accents,
+      { points: new Map(), words: new Map(), ...byHand }
     );
     return {
       text: verses.split("\n")[1].split("\t")[2],
+      kept: provenance
+        .split("\n")
+        .filter((l) => l.includes("\tkept\t") && l.includes("#448"))
+        .map((l) => l.split("\t").slice(1).join(" ")),
       form: provenance
         .split("\n")
         .filter((l) => l.includes("\tadded\t"))
@@ -433,7 +472,7 @@ describe("the accents of the adopted words (#444)", () => {
   it("gives a word of ours in the same place its accent, then our one form, then the table's", () => {
     // ἦν stands in the place; elsewhere the letters are also ἤν
     const same = adopt("καὶ ἦν ἐκεῖ", [[1, 2, "ην"]], ["ἤν"]);
-    expect(same).toEqual({ text: "ἦν ἐκεῖ", form: ["ours"], faults: [] });
+    expect(same).toEqual({ text: "ἦν ἐκεῖ", kept: [], form: ["ours"], faults: [] });
     expect(adopt("καὶ ἐκεῖ", [[2, 1, "λογοσ"]], ["λόγος", "λόγος"]).form).toEqual(["corpus"]);
     const two = adopt("καὶ ἐκεῖ", [[2, 1, "ην"]], ["ἤν", "ἦν"]);
     expect(two.form).toEqual(["printed"]);
@@ -442,6 +481,7 @@ describe("the accents of the adopted words (#444)", () => {
     ]);
     expect(adopt("καὶ ἐκεῖ", [[2, 1, "ην"]], ["ἤν", "ἦν"], ["ἦν"])).toEqual({
       text: "καὶ ἦν ἐκεῖ",
+      kept: [],
       form: ["table"],
       faults: [],
     });
@@ -455,7 +495,7 @@ describe("the accents of the adopted words (#444)", () => {
   it("names a word without an accent and a row no word uses", () => {
     expect(adopt("καὶ ἐκεῖ", [[2, 1, "αββα"]], [], ["αββα", "λόγος"]).faults).toEqual([
       "αββα (2kgdms.10.2 1.1): no accent; add its form",
-      "λόγος (λογοσ): no adopted word takes this row; take it out",
+      "λόγος (λογοσ): no word takes this row; take it out",
     ]);
     // (an enclitic, a proclitic and an elided word need none)
     expect(adopt("καὶ ἐκεῖ", [[2, 1, "ουκ δι’ μου"]], ["οὐκ", "δι’", "μου"]).faults).toEqual([]);
@@ -475,6 +515,9 @@ describe("the accents of the adopted words (#444)", () => {
     expect(of("κυριοσ")).toBe("εἶπεν Κύριος ἥκει");
     expect(of("ο κυριοσ")).toBe("εἶπεν ὁ κύριος ἥκει");
     expect(of("κυριε μου")).toBe("εἶπεν κύριέ μου ἥκει");
+    // said to a man (Judg 4:18): a row for its place is as it is written
+    const row = ["κύριε 2kgdms.10.2 1.1"];
+    expect(adopt("εἶπεν ἥκει", [[2, 1, "κυριε"]], [], row).text).toBe("εἶπεν κύριε ἥκει");
   });
 
   it("does not leave a point after a word that leads the next, or before a pronoun", () => {
@@ -494,5 +537,102 @@ describe("the accents of the adopted words (#444)", () => {
     expect(of("στήλην ἐν ᾗ ἐλήμφθη, τῇ κοιλάδι", 3, 4, "")).toBe("στήλην ἐν τῇ κοιλάδι");
     // 4 Kgdms 10:21: of the points before a καί of ours, the last left out
     expect(of("Ἰσραὴλ Καὶ νῦν, πάντες. ἦλθον", 3, 4, "")).toBe("Ἰσραὴλ. Καὶ ἦλθον");
+  });
+
+  it("sets the accent of a word that stays for its new neighbor, and records Swete's (#448)", () => {
+    // a stop gone, an enclitic come or gone, a stop come
+    const gone = adopt("ἦλθεν ἀνήρ, ἐκεῖνος ἦν", [[3, 3, "και"]], ["καὶ"]);
+    expect([gone.text, gone.kept]).toEqual(["ἦλθεν ἀνήρ, καὶ ἦν", []]);
+    const moved = adopt("ἦλθεν ἀνήρ, ἐκεῖνος ἦν", [[3, 2, "εκεινοσ"]]);
+    expect(moved.text).toBe("ἦλθεν ἀνὴρ ἐκεῖνος, ἐκεῖνος ἦν");
+    expect(moved.kept).toEqual(["2 ἀνὴρ kept swete #448  swete ἀνήρ seat"]);
+    expect(adopt("Ἐγὼ δὲ ἥκω", [[2, 2, "ειμι"]], ["εἰμι"]).text).toBe("Ἐγώ εἰμι ἥκω");
+    expect(adopt("οἶκόν μου ἔχω", [[2, 2, ""]]).text).toBe("οἶκον ἔχω");
+    expect(adopt("ἰδὼν αὐτὸν ἐκεῖνος, ἦν", [[3, 3, ""]]).text).toBe("ἰδὼν αὐτόν, ἦν");
+  });
+
+  it("reads no name after a word that leads it as the opening of a speech (Judg 9:34) (#448)", () => {
+    expect(adopt("ἐπὶ Συχὲμ ἦν", [[2, 2, "Σικιμα"]], ["σίκιμα"], ["Σίκιμα"]).text).toBe(
+      "ἐπὶ Σίκιμα ἦν"
+    );
+  });
+
+  it("leaves Swete's own accent where the words beside it are his (#448)", () => {
+    const { text, kept } = adopt("τὸν λαὸν. ἀνήρ ἦν ἐκεῖ", [[4, 4, "ηλθεν"]], ["ἦλθεν"]);
+    expect([text, kept]).toEqual(["τὸν λαὸν. ἀνήρ ἦλθεν ἐκεῖ", []]);
+  });
+
+  it("corrects a word that stays by a row for its number, which must change it (#448)", () => {
+    const at = (row: string) => adopt("ὃ λόγος ἦν", [[3, 3, ""]], [], [row]);
+    expect(at("ὁ 2kgdms.10.2 1")).toMatchObject({
+      text: "ὁ λόγος",
+      kept: ["1 ὁ kept swete #448  swete ὃ table"],
+      faults: [],
+    });
+    expect(at("λόγος 2kgdms.10.2 2").faults).toEqual([
+      "λόγος (λογοσ 2kgdms.10.2 2): no word takes this row; take it out",
+    ]);
+    // an enclitic, no longer before another (2 Kgdms 13:20)
+    const enclitic = adopt("καρδίᾳ σού ἐστιν ἐκεῖ", [[3, 3, ""]], [], ["σου 2kgdms.10.2 2"]);
+    expect(enclitic.text).toBe("καρδίᾳ σου ἐκεῖ");
+    // (a word that no longer stands)
+    expect(at("ἦν 2kgdms.10.2 3").faults).toHaveLength(1);
+  });
+
+  it("writes a name that differs from ours only in spelling as we do (#448)", () => {
+    // the verse's own spelling, the book's, and any other of our text
+    const of = (put: string, ours: readonly string[] = [], table: readonly string[] = []) => {
+      const r = adopt("Ἐδώμ ἦλθεν Ἐλεισαῖε", [[2, 1, put]], ["ἦλθεν", ...ours], table);
+      return [r.text.split(" ")[1], r.form[0]];
+    };
+    expect(of("αιδωμ")).toEqual(["Ἐδὼμ", "name"]);
+    expect(of("ελισεαι")).toEqual(["Ἐλεισαῖε", "name"]);
+    expect(of("νομαν", ["Ναιμάν"])).toEqual(["νομαν", "printed"]);
+    expect(of("νεμαν", ["Ναιμάν"])).toEqual(["Ναιμὰν", "name"]);
+    // a row says it is another name; a spelling of our own text stays, but for the verse's
+    expect(of("αιδωμ", [], ["Αἰδώμ"])).toEqual(["Αἰδὼμ", "table"]);
+    expect(of("νεμαν", ["Ναιμάν", "Ναιμάν", "Νεμάν"])).toEqual(["Νεμὰν", "corpus"]);
+    expect(of("ελισαιε", ["Ἐλισαῖε"])).toEqual(["Ἐλεισαῖε", "name"]);
+    // no ordinary word is one
+    expect(of("ειδωμ", ["ἴδωμ", "Ἰδώμ", "εἴδωμ"])).toEqual(["εἴδωμ", "corpus"]);
+  });
+
+  it("moves, drops or puts in a point by hand, and fails where the row changes nothing (#448)", () => {
+    const at = (points: readonly (readonly [string, string])[]) =>
+      adopt("καὶ ἀπέθανεν, ἀνὴρ ἦν", [[4, 3, "τισ"]], ["τις"], [], {
+        points: new Map(points.map(([n, p]) => [`2kgdms.10.2#${n}`, p])),
+      }).text;
+    expect(at([])).toBe("καὶ ἀπέθανεν, ἀνήρ τις ἦν");
+    expect(
+      at([
+        ["2", ""],
+        ["3.1", ","],
+      ])
+    ).toBe("καὶ ἀπέθανεν ἀνήρ τις, ἦν");
+    expect(() => at([["2", ","]])).toThrow(/2kgdms\.10\.2#2: .*already/u);
+    expect(() => at([["9", ","]])).toThrow(/2kgdms\.10\.2#9: no such word/u);
+  });
+
+  it("reads our word for one put in, which must be the one the row names (#448)", () => {
+    // 2 Kgdms 24:12
+    const at = (n: string, theirs: string) =>
+      adopt("ἐγώ εἰμι αἴρω ἐπὶ", [[2, 3, "ερω δε"]], ["δὲ"], [], {
+        words: new Map([[`2kgdms.10.2#${n}`, ["αἴρω", theirs]]]),
+      });
+    expect(at("3.1", "ερω")).toMatchObject({
+      text: "ἐγὼ αἴρω δὲ ἐπὶ",
+      form: ["for ερω", "corpus"],
+      faults: [],
+    });
+    expect(() => at("3.2", "ερω")).toThrow(/the word put in is δε, not ερω/u);
+    expect(() => at("1.1", "ερω")).toThrow(/no such word put in/u);
+  });
+
+  it("spells one word put in as its own row does (παιδεία, 2 Kgdms 22:36) (#448)", () => {
+    const row = ["παιδεία 2kgdms.10.2 1.2"];
+    expect(adopt("ἡ ἦν", [[2, 1, "και παιδια"]], ["καὶ", "παιδία"], row)).toMatchObject({
+      text: "ἡ καὶ παιδεία ἦν",
+      faults: [],
+    });
   });
 });

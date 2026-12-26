@@ -20,6 +20,7 @@ import {
   accentKey,
   type Accents,
   type Asterisked,
+  type ByHand,
   type GreekWord,
   firstLast,
   lucianicBuildOutputs,
@@ -49,16 +50,25 @@ export const NOT_ALONE: ReadonlySet<string> = new Set(["22", "23", "36", "48", "
 /**
  * Our words that rule 2 would leave out and the text keeps (a `hold`, for the
  * owner, or a ruling to `keep` them), or that rule 4 cannot settle: `read 54`
- * (a manuscript of the group) or `read B`.
+ * (a manuscript of the group) or `read B`; and what is set for one word of the
+ * text rule 4 makes (#448): our word for one it puts in, `read αἴρω for ερω`,
+ * and a closing point, `point ,` or `point none`.
  */
 export interface Decision {
   readonly book: string;
   readonly ref: string;
-  /** `3` or `3-5`, the words' numbers in data/greek. */
+  /** `3` or `3-5`, the words' numbers in data/greek; `3.1`, a word rule 4 puts in. */
   readonly words: string;
   readonly decision: string;
   readonly why: string;
 }
+
+/** Each decision, and how its words are given. */
+const DECISION_SHAPES: readonly (readonly [decision: RegExp, words: RegExp])[] = [
+  [/^(?:hold|keep|read \w+)$/u, /^\d+(?:-\d+)?$/u],
+  [/^read \p{L}[\p{L}\p{M}]* for \p{L}+$/u, /^\d+\.\d+$/u],
+  [/^point (?:none|[,.·;])$/u, /^\d+(?:\.\d+)?$/u],
+];
 
 /** The rows of data/text/decisions.tsv: `book ref words decision why`. */
 export function readDecisions(path = DECISIONS): Decision[] {
@@ -67,15 +77,17 @@ export function readDecisions(path = DECISIONS): Decision[] {
     .filter((l) => l !== "" && !l.startsWith("#"))
     .map((l) => {
       const [book = "", ref = "", words = "", decision = "", why = ""] = splitTab(l);
-      if (!/^(?:hold|keep|read \w+)$/u.test(decision) || !/^\d+(?:-\d+)?$/u.test(words) || !why)
+      const shape = DECISION_SHAPES.find(([d]) => d.test(decision));
+      if (!shape?.[1].test(words) || !why)
         throw new Error(
-          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold, keep or read <manuscript>, and why`
+          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold, keep, read <manuscript>, ` +
+            "read <our word> for <the reading's> (3.1) or point <,.·; or none> (3 or 3.1), and why"
         );
       return { book, ref, words, decision, why };
     });
 }
 
-/** The rows of data/text/accents.tsv: `form ref n note` (a form for every place has no ref, one for a whole verse no n). */
+/** The rows of data/text/accents.tsv: `form ref n note` (a form for every place has no ref, one for a whole verse no n; a whole n is a word of Swete's). */
 export function readAccents(path = ACCENTS): Accents {
   const rows = readLines(path)
     .slice(1)
@@ -84,10 +96,10 @@ export function readAccents(path = ACCENTS): Accents {
       const [form = "", ref = "", n = ""] = splitTab(l);
       if (
         !/^\p{L}[\p{L}\p{M}]*’?$/u.test(form) ||
-        (n !== "" && !/^\d+\.\d+$/u.test(n)) ||
+        (n !== "" && !/^\d+(?:\.\d+)?$/u.test(n)) ||
         (n && !ref)
       )
-        throw new Error(`${path}: ${l}: expected form, ref (or none), n (3.1, or none), note`);
+        throw new Error(`${path}: ${l}: expected form, ref (or none), n (3.1, 3 or none), note`);
       return [accentKey(form, ref, n), form] as const;
     });
   const accents = new Map(rows);
@@ -98,6 +110,25 @@ export function readAccents(path = ACCENTS): Accents {
 
 /** What a rule 4 decision reads (`read 54`: 54), or null. */
 const readOf = (d: Decision): string | null => /^read (\w+)$/u.exec(d.decision)?.[1] ?? null;
+
+/** What DECISIONS set for single words of rule 4's text. */
+function byHandOf(decisions: readonly Decision[]): ByHand {
+  const at = (d: Decision) => `${d.book}.${d.ref.replace(":", ".")}#${d.words}`;
+  return {
+    points: new Map(
+      decisions.flatMap((d) => {
+        const point = /^point (.+)$/u.exec(d.decision)?.[1];
+        return point ? [[at(d), point === "none" ? "" : point] as const] : [];
+      })
+    ),
+    words: new Map(
+      decisions.flatMap((d) => {
+        const m = /^read (.+) for (.+)$/u.exec(d.decision);
+        return m ? [[at(d), [m[1], m[2]] as const] as const] : [];
+      })
+    ),
+  };
+}
 
 /** The manuscript a siglum names, its hands and margins as one: Holmes–Parsons' XII is Swete's Q. */
 const identity = (w: string): string =>
@@ -140,7 +171,7 @@ export function rule2(
   );
   const decided = new Map(
     decisions
-      .filter((d) => d.book === book && readOf(d) === null)
+      .filter((d) => d.book === book && /^(?:hold|keep)$/u.test(d.decision))
       .flatMap((d) =>
         indexes(firstLast(d.words)).map((n) => {
           const i = t.index.get(`${d.ref}#${n}`) ?? -1;
@@ -311,7 +342,8 @@ export function ourTextOutputs(
       const reading = readOf(d);
       return reading === null ? [] : [{ ...d, reading }];
     }),
-    accents
+    accents,
+    byHandOf(decisions)
   );
   const faults = unsettled(
     lucianic.filter(([p]) => p.endsWith(".words.tsv")).map(([, text]) => text),
