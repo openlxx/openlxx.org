@@ -475,6 +475,24 @@ describe("the study edition from the database", () => {
     expect(html(genesis1.items[0] as StudyVerse)).toBe("");
   });
 
+  it("says a word corrected to fit its new neighbors is, not what manuscript it follows (#452)", () => {
+    const verse = {
+      words: [{ n: 1, word: "θεὸς" }],
+      departures: [
+        { n: 1, status: "corrected", swete: "θεός", rule: "#448", witness: "" },
+        { n: 2, status: "omitted", swete: "σου", rule: "#222 rule 2", witness: "85" },
+      ],
+    } as unknown as StudyVerse;
+    expect(
+      renderToString(<TextNote verse={verse} />)
+        .replaceAll("<!-- -->", "")
+        .replace(/<[^>]+>/g, "")
+    ).toBe(
+      "Our text reads (Swete’s word in brackets) θεὸς (θεός), to fit the words now beside it; " +
+        "leaves out σου, under Origen’s asterisk (※) in 85."
+    );
+  });
+
   it("takes words put in and corrected, numbered between Swete's (#452)", () => {
     const words = [
       { n: 1, word: "καὶ" },

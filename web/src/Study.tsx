@@ -535,9 +535,13 @@ export function GreekWords({
 const listed = (xs: readonly string[]) =>
   xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
 
-/** Why a departure of our text stands: rule 2 of data/README.md, "Our text", or the manuscripts it follows. */
+/** Why a departure of our text stands, by data/README.md, "Our text": rule 2, the manuscripts it follows, or (none) the words beside it. */
 const because = ({ rule, witness }: Departure) =>
-  rule === "#222 rule 2" ? `under Origen’s asterisk (※) in ${witness}` : `after ${witness}`;
+  rule === "#222 rule 2"
+    ? `under Origen’s asterisk (※) in ${witness}`
+    : witness
+      ? `after ${witness}`
+      : "to fit the words now beside it";
 
 /**
  * Under a verse where our text is not Swete's (#452): the words of his it
