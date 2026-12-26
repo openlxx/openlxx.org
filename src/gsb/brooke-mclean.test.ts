@@ -988,6 +988,11 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       "fghi",
     ]);
   });
+  it("takes `rell` in an omission as the leaf's manuscripts the note does not name (2 Kgdms 23:40)", () => {
+    const got = inRanges("2kgdms", "23:40-41 Bh] om A rell\n23:40 και] τε f-i");
+    // (f and i are named outright)
+    expect(got.get("23:40")).toBe("fhi");
+  });
   it("keeps a manuscript whose hand, half or text alone omits, or that omits a part of the lemma", () => {
     const got = inRanges(
       "exod",
