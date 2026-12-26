@@ -407,6 +407,13 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       "ουδε οι ποδες | b",
       "οι δε οι ποδες | o",
     ]);
+    // one that prints a manuscript's own line end: 2 Kgdms 20:12
+    expect(r("αμεσσαει] αμεσσαει (αμεσσα bo : α¦αβεσαι g) τεθνηκως (+ και bo) bgot")).toEqual([
+      "αμεσσαει τεθνηκως | t",
+      "αμεσσα τεθνηκως και | b",
+      "αμεσσα τεθνηκως και | o",
+      "α¦αβεσαι τεθνηκως | g",
+    ]);
     // one it cannot place (how many of the words before it?) stays a mark
     expect(late("ηλειου] και ηλιας (εν χειρι ηλιου g) go").readings[0]).toEqual([
       ["", "και ηλιας", "g o", "(εν χειρι ηλιου g)"],

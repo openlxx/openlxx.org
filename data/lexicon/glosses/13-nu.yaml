@@ -1000,6 +1000,13 @@
       gloss: ["Netopha"]
       why: "(LXX, supplied.) Swete's Νετωφά (2 Esdras 2:22), spelled otherwise than Νετουφάτ: a different form of the name, so its own lemma (#197). Greek Νετωφά, transliterated by the #182 scheme: Netopha."
 
+- lemma: "Νετωφαθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Netophathei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:29), whose words Swete does not have. Greek Νετωφαθεί, transliterated by the #182 scheme: Netophathei."
+
 - lemma: "Νετωφατεί"
   senses:
     - sense: name
@@ -1098,6 +1105,13 @@
       person: true
       gloss: ["Nephosasei"]
       why: "Greek Νεφωσασεί (2 Esdras 17:52), transliterated by the #182 scheme: Nephosasei."
+
+- lemma: "Νεχαβαί"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Nechabai"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:29), whose words Swete does not have. Greek Νεχαβαί, transliterated by the #182 scheme: Nechabai. A place in the Greek: ὁ ἐκ Νεχαβαί (23:29)."
 
 - lemma: "Νεχαώ"
   senses:

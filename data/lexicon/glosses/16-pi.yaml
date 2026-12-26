@@ -1369,6 +1369,14 @@
       gloss: ["pomp"]
       why: "(LXX, supplied.) From παρίστημι \"set beside, present\": what is set out on show, an array: εἶδεν τὴν δόξαν Σίμωνος καὶ κυλίκιον μετὰ χρυσωμάτων καὶ ἀργυρωμάτων καὶ παράστασιν ἱκανήν (1 Maccabees 15:32), of a court's display."
 
+- lemma: "παραστήκω"
+  senses:
+    - sense: stand-near
+      intransitive: true
+      verb: ["stand near", "stood near", "stood near"]
+      gloss: ["stand near", "stood near", "stands near", "standing near"]
+      why: "(LXX, supplied.) To stand beside, attend: the late present of παρέστηκα, as στήκω is of ἕστηκα: παραστηκέτω μοι ψωμίζουσά με (2 Kingdoms 13:5). \"Stand near\" because παρίστημι has \"stand by\"."
+
 - lemma: "παρασυμβάλλω"
   senses:
     - sense: compare
@@ -3112,6 +3120,13 @@
       gloss: ["entwine around", "entwined around", "entwines around", "entwining around"]
       why: "(LXX, supplied.) To twine around, wrap about (περί + πλέκω): σχοινία ἁμαρτωλῶν περιεπλάκησάν μοι (Psalm 118:61), the dative being what is entwined around, so no \"to\". \"Wrap\" is another lemma's."
 
+- lemma: "περιπνίγω"
+  senses:
+    - sense: choke-around
+      verb: ["choke around", "choked around", "choked around"]
+      gloss: ["choke around", "choked around", "chokes around", "choking around"]
+      why: "(LXX, supplied.) To choke on every side (περί + πνίγω \"choke\"): χείμαρροι βίαιοι περιέπνιξάν με (2 Kingdoms 22:5). Beside ἀποπνίγω \"choke off\"."
+
 - lemma: "περιποιέω"
   senses:
     - sense: preserve
@@ -3338,6 +3353,12 @@
       verb: ["wall around", "walled around", "walled around"]
       gloss: ["wall around", "walled around", "walls around", "walling around"]
       why: "(LXX, supplied.) To build a wall around (περί + τειχίζω \"fortify\"): πάντα τὰ περιτετειχισμένα σου (Hosea 10:14)."
+
+- lemma: "περιτείχισμα"
+  senses:
+    - sense: surrounding-wall
+      gloss: ["surrounding wall", "surrounding walls"]
+      why: "(LXX, supplied.) A wall built around a place (περιτειχίζω \"wall around\"): ἔστη ἐν τῷ περιτειχίσματι (2 Kingdoms 20:15), where Swete prints προτειχίσματι. περίτειχος has \"siege wall\"."
 
 - lemma: "περίτειχος"
   senses:
@@ -4002,6 +4023,13 @@
       gloss: ["form", "formed", "forms", "forming"]
       why: "(Supplied in Genesis 2, where the forms are LXX-only.) To form, mold, as a potter (Romans 9:20; 1 Timothy 2:13, \"Adam was formed first\"). \"Form\" keeps it apart from ποιέω \"make\" and κτίζω \"create\"."
 
+- lemma: "πλάστης"
+  senses:
+    - sense: molder
+      person: true
+      gloss: ["molder", "molders"]
+      why: "(LXX, supplied.) One who molds or forms (πλάσσω \"form\"): ὁ θεός μου πλάστης μου (2 Kingdoms 22:3). \"Molder\", as in χαλκοπλάστης, because \"former\" is read as \"earlier\"."
+
 - lemma: "πλάστιγξ"
   senses:
     - sense: scale-pan
@@ -4290,6 +4318,12 @@
     - sense: brick
       gloss: ["brick", "bricked", "bricks", "bricking"]
       why: "(LXX, supplied.) To make bricks (Genesis 11:3, πλινθεύσωμεν πλίνθους, \"let us brick bricks\"). The verb made from πλίνθος and given its English, as the Greek repeats its root."
+
+- lemma: "πλινθίον"
+  senses:
+    - sense: square-formation
+      gloss: ["square formation", "square formations"]
+      why: "(LXX, supplied.) A small brick (πλίνθος), and so a thing shaped like one, above all a body of troops drawn up in a square: Βαναίας ... ἐπὶ τοῦ πλινθίου καὶ ἐπὶ τοὺς δυνάστας (2 Kingdoms 20:23), set over soldiers, beside Ἰωὰβ over all the army."
 
 - lemma: "πλίνθος"
   senses:

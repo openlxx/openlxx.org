@@ -171,7 +171,7 @@ export function readGreekTable(path: string): TableVerse[] {
  * have no lemma, tag or gloss yet. Take a book off to move its literal layer,
  * database and pages to our text (#452; the steps are in data/literal/README.md).
  */
-export const STILL_SWETE: ReadonlySet<string> = new Set(["judg", "2kgdms", "4kgdms"]);
+export const STILL_SWETE: ReadonlySet<string> = new Set(["judg", "4kgdms"]);
 
 /** A word where our text is not Swete's: one it leaves out, one put in, or one of his it corrects. */
 export interface Departure {
