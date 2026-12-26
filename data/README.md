@@ -538,7 +538,8 @@ departs from Swete only by rule 2.
   with Ruth. Holmes–Parsons' 59 ends at 21:7.
 - **What each manuscript reads.** Brooke–McLean collates its manuscripts in
   full, so where it is silent a manuscript extant on the page (its
-  `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
+  `# witnesses` line, a parenthesized siglum not counting) reads B, or, where
+  the edition prints other words than ours, those (below); `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
   name, but not for one that another note names as leaving out the words
   (Judg 18:3) or for a wider stretch (2 Kgdms 23:18, #450). A note that only
@@ -578,8 +579,18 @@ departs from Swete only by rule 2.
   adopted whatever Holmes–Parsons gives, and `why` says "the editions differ
   on 82; Brooke–McLean's agreed reading stands". Brooke–McLean collated its
   manuscripts in full, and Holmes–Parsons prints readings sent in by many
-  hands. A manuscript that is silent reads B, so silence is never an agreed
-  reading. Where Brooke–McLean itself divides the group, the rule above holds.
+  hands. Silence is an agreed reading only where the edition's words are not
+  ours. Where Brooke–McLean itself divides the group, the rule above holds.
+- **Where the edition's text is not ours (#459).** In Judges Brooke–McLean
+  prints a corrector's words of B in seven places where Swete, and so our
+  text, keeps the first hand's
+  (`sources/brooke-mclean/apparatus/judg/text.txt`). A manuscript it is silent
+  on there reads the edition's words, not ours: all five have αὐτοῦ after
+  τοὺς ἀδελφούς at Judg 9:24. A note on those words is read on them (20:25
+  `παντες ουτοι ελκοντες] παντων τουτων σπωμενων`, which leaves the edition's
+  ῥομφαίαν). The corrector is no witness of the group: the words are adopted
+  because its manuscripts have them. In 2-4 Kingdoms there is no such place:
+  the edition keeps B* wherever Swete does.
 - **A note on words not quite ours (#457).** Brooke–McLean's rows leave a
   lemma that is not our word `unmatched`; rule 4 still puts the note on our
   words where the place is plain: the words stand as printed in our verse of

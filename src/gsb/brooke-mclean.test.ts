@@ -886,11 +886,11 @@ describe("Brooke–McLean's apparatus (#219)", () => {
   });
 
   it("lists in text.txt only words our text has otherwise, each found in it", () => {
-    for (const book of ["exod", "lev", "num", "deut", "josh"]) {
+    for (const book of ["exod", "lev", "num", "deut", "josh", "judg"]) {
       const { verses, common } = bmVerses(book);
       const { daggers, problems } = readBmText(book);
       expect(problems).toEqual([]);
-      expect(daggers.length).toBeGreaterThan(10);
+      expect(daggers.length).toBeGreaterThan(5);
       const last = daggers.reduce<ReturnType<typeof withDaggers>>(
         (t, d) => {
           const next = withDaggers([d], t.verses, t.common);
