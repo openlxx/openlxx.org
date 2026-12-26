@@ -10,7 +10,7 @@ import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
 import { compare, kindOf, SWETE, witnessesOf } from "./src/compare.js";
 import { CompareWitnesses, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
-import { bmExtant, describeTag, readStudy, verseCoverage } from "./study.js";
+import { bmExtant, bmLacking, describeTag, readStudy, verseCoverage } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -25,6 +25,29 @@ describe("Brooke–McLean's manuscripts on a verse's pages", () => {
     expect([...extant]).toEqual([
       ["gen.3.8", ["M", "a", "b"]],
       ["gen.3.9", []],
+    ]);
+  });
+
+  it("leaves out those the notes say omit the verse (#445)", () => {
+    const rows = [
+      { ref: "exod.40.14", collated: "ABa-ck", omitted: "k" },
+      // our verse made of two of the page's: h lacks one of them
+      { ref: "josh.7.2", collated: "Bbhk", omitted: "h k" },
+      { ref: "josh.7.2", collated: "Bbhk", omitted: "k" },
+      // b is b′ and 𝑏 together
+      { ref: "josh.7.3", collated: "Bbh", omitted: "b′" },
+      { ref: "josh.7.4", collated: "Bbh", omitted: null },
+    ];
+    expect([...bmExtant(rows)]).toEqual([
+      ["exod.40.14", ["A", "B", "a", "b", "c"]],
+      ["josh.7.2", ["B", "b"]],
+      ["josh.7.3", ["B", "h"]],
+      ["josh.7.4", ["B", "b", "h"]],
+    ]);
+    expect([...bmLacking(rows)]).toEqual([
+      ["exod.40.14", ["k"]],
+      ["josh.7.2", ["k"]],
+      ["josh.7.3", ["b′"]],
     ]);
   });
 });
@@ -303,6 +326,21 @@ describe("the study edition from the database", () => {
       '<td class="differs" data-label="A (Swete)"><span lang="grc">Βηθλεεμ</span>'
     );
     expect(html).not.toContain("gathered yet");
+  });
+
+  it("says which manuscripts omit the verse, and never compares them (#445)", async () => {
+    const [exodus40] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Exodus 40")
+    );
+    // `40:1 om και—(17) σκηνην k`
+    const verse = exodus40.items.find((i) => "ref" in i && i.ref === "exod.40.14") as StudyVerse;
+    expect(verse.brookeMcLeanLacking).toContain("k");
+    expect(verse.brookeMcLeanExtant).toContain("n");
+    expect(witnessesOf(verse).map((w) => w.id)).not.toContain("bm:k");
+    expect(renderToString(<CompareWitnesses verse={verse} />)).toContain(
+      "Without this verse, by Brooke–McLean&#x27;s notes: "
+    );
   });
 
   it("leaves out a reading Holmes–Parsons credit to an interpreter (#220)", async () => {

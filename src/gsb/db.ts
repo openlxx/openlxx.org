@@ -79,7 +79,7 @@ import {
   refN,
 } from "./translation.js";
 import { plainText } from "../council/footnotes.js";
-import { BM_APPARATUS, bmManuscript, readBmLeaves } from "./brooke-mclean.js";
+import { BM_APPARATUS, bmManuscript, readBmLeaves, readBmOmitted } from "./brooke-mclean.js";
 import { notesFiles, rowsPath as hpRowsPath } from "./holmes-parsons.js";
 import { editDistance } from "./swete-apparatus.js";
 import {
@@ -1054,6 +1054,18 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           e.leaves.map(([leaf, c]) => [e.source, id, leaf, c])
         );
       }
+      const omitted = readBmOmitted(id);
+      const refs = readApparatusRows(`${BM_APPARATUS}/${bookFileStem(book)}.tsv`, true).map(
+        (r) => r.ref
+      );
+      yield* insert(
+        "witness_omissions",
+        ["source", "book", "source_ref", "omitted"],
+        [...new Set(refs)].flatMap((ref) => {
+          const ms = omitted.get(ref) ?? [];
+          return ms.length ? [["brooke-mclean", id, ref, ms.join(" ")]] : [];
+        })
+      );
     }
     // ponytail: Psalms only, the one book the site sets as poetry lines (#88);
     // Proverbs, Job and the rest have the markers too, add them here to show theirs.

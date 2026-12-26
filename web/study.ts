@@ -233,11 +233,14 @@ export async function queryStudy(
      WHERE l.source <> 'swete' AND b.slug IN (SELECT value FROM json_each(?))`,
     slugs
   );
-  // The manuscripts printed above Brooke–McLean's notes on each verse's pages.
-  const bmLeaves = await db.all<{ ref: string; collated: string }[]>(
-    `SELECT DISTINCT w.ref, l.collated
+  // The manuscripts printed above Brooke–McLean's notes on each verse's pages,
+  // and those its notes say omit the verse (#445).
+  const bmLeaves = await db.all<BmPage[]>(
+    `SELECT DISTINCT w.ref, l.collated, o.omitted
      FROM witness_readings w
      JOIN witness_leaves l ON l.source = w.source AND l.book = w.book AND l.leaf = w.leaf
+     LEFT JOIN witness_omissions o
+       ON o.source = w.source AND o.book = w.book AND o.source_ref = w.source_ref
      JOIN verses v ON v.ref = w.ref
      JOIN books b ON b.id = v.book
      WHERE w.source = 'brooke-mclean' AND l.collated IS NOT NULL
@@ -263,24 +266,45 @@ export async function queryStudy(
     verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n]))),
     new Set(gathered.map((g) => `${g.source} ${g.book}`)),
     bmExtant(bmLeaves),
+    bmLacking(bmLeaves),
     families
   );
 }
 
+/** A Brooke–McLean page a verse has notes on: its printed list, and the manuscripts that omit the verse as it numbers it. */
+export interface BmPage {
+  ref: string;
+  collated: string;
+  omitted?: string | null;
+}
+
+const omittedOn = (r: BmPage) => r.omitted?.split(" ") ?? [];
+
 /**
  * Each verse's manuscripts extant on the whole of every Brooke–McLean page
- * its notes are on, by ref, from each page's printed list (COLLATED).
+ * its notes are on, by ref, from each page's printed list (COLLATED), but for
+ * those its notes say omit the verse (b is b′ and 𝑏 together).
  */
-export function bmExtant(
-  rows: readonly { ref: string; collated: string }[]
-): Map<string, string[]> {
+export function bmExtant(rows: readonly BmPage[]): Map<string, string[]> {
   return new Map(
     [...groupBy([...rows], (r) => r.ref)].map(([ref, rs]) => {
       // (a preface's collation of a fragment, `(P₁₀₀₇)`, is no page of the notes)
       const [first = [], ...rest] = rs
         .map((r) => wholeWitnesses(r.collated))
         .filter((ms) => ms.length > 0);
-      return [ref, first.filter((m) => rest.every((ms) => ms.includes(m)))];
+      const omitted = new Set(rs.flatMap(omittedOn));
+      if (omitted.has("b′") || omitted.has("𝑏")) omitted.add("b");
+      return [ref, first.filter((m) => !omitted.has(m) && rest.every((ms) => ms.includes(m)))];
+    })
+  );
+}
+
+/** The manuscripts Brooke–McLean's notes say omit each verse whole, by ref, where there are any. */
+export function bmLacking(rows: readonly BmPage[]): Map<string, string[]> {
+  return new Map(
+    [...groupBy([...rows], (r) => r.ref)].flatMap(([ref, [first, ...rest]]) => {
+      const ms = omittedOn(first).filter((m) => rest.every((r) => omittedOn(r).includes(m)));
+      return ms.length ? [[ref, ms] as const] : [];
     })
   );
 }
@@ -416,6 +440,8 @@ export function assembleStudy(
   gathered: ReadonlySet<string> = new Set(),
   /** Each verse's manuscripts extant on its Brooke–McLean pages (`bmExtant`). */
   extant: ReadonlyMap<string, string[]> = new Map(),
+  /** The manuscripts that omit each verse, by its notes (`bmLacking`). */
+  lacking: ReadonlyMap<string, string[]> = new Map(),
   familyRows: readonly FamilyRow[] = []
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
@@ -527,6 +553,7 @@ export function assembleStudy(
         ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
         ...Object.fromEntries(others),
         ...(extant.has(item.ref) && { brookeMcLeanExtant: extant.get(item.ref) }),
+        ...(lacking.has(item.ref) && { brookeMcLeanLacking: lacking.get(item.ref) }),
         ...familiesOf(familyRows, item.ref),
       };
       return verse;

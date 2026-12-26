@@ -822,9 +822,16 @@ const QUALIFIED = /^\((?:½|txt|mg|uid)\)$/u;
 function omittedIn(leaves: readonly BmLeaf[]): Omitted {
   const wordsOf = (xs: readonly string[]) =>
     xs.filter((t) => !isOccurrence(t) && !PLACE_TOKEN.test(t)).join(" ");
-  const all = leaves.flatMap(({ file }) =>
+  const all = leaves.flatMap(({ file, printed }) =>
     file.lines.flatMap(({ ref, notes }) =>
-      notes.flatMap(({ lemma, readings }) => {
+      notes.flatMap(({ lemma, lemmaWitnesses, readings }) => {
+        // (2 Kgdms 23:40-41 `Bha₂] om AMNvᵇ rell`)
+        const rest = () => {
+          const named = new Set(
+            [...lemmaWitnesses, ...readings.flatMap((r) => r.witnesses)].map(bmManuscript)
+          );
+          return wholeWitnesses(printed ?? "").filter((w) => !named.has(w));
+        };
         const [first, last] = endsOf(ref);
         const to = lemma.length === 0 ? null : (runsInto(lemma, ref)?.to ?? null);
         const end = to === null ? last : endsOf(to)[0];
@@ -838,7 +845,8 @@ function omittedIn(leaves: readonly BmLeaf[]): Omitted {
               (r.words.length === 0 || wordsOf(r.words) === wordsOf(lemma)) &&
               !r.marks.some((m) => QUALIFIED.test(m))
           )
-          .flatMap((r) => r.witnesses.filter((w) => w === bmManuscript(w)))
+          .flatMap((r) => r.witnesses.flatMap((w) => (w === "rell" ? rest() : w)))
+          .filter((w) => w === bmManuscript(w))
           .map((w) => ({ w, omits }));
       })
     )
