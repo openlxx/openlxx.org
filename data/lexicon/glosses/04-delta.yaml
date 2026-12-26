@@ -79,6 +79,13 @@
       gloss: ["Dadeia"]
       why: "Greek Δαδειά (2 Esdras 21:10), transliterated by the #182 scheme: Dadeia."
 
+- lemma: "Δαδού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Dadou"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 21:16, where Swete prints Ἰεσβί: a different form of the name, so its own lemma (#197). Greek Δαδού, transliterated by the #182 scheme: Dadou. A person in the Greek: Δαδοὺ υἱὸς Ἰωάς (21:16)."
+
 - lemma: "δᾳδουχία"
   senses:
     - sense: torchlight
@@ -312,6 +319,13 @@
       place: true
       gloss: ["Damaskos"]
       why: "Greek Δαμασκός (Genesis 14:15), transliterated by the #182 scheme: Damaskos. A place in the Greek: Ἐλεισαῖε εἰς Δαμασκόν καὶ υἱὸς (4 Kingdoms 8:7)."
+
+- lemma: "Δαμεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Damei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:34), whose words Swete does not have. Greek Δαμεί, transliterated by the #182 scheme: Damei. A person in the Greek: Δαμεὶ ὁ Ἐσσερεί (23:34-35)."
 
 - lemma: "Δαμνιήλ"
   senses:
@@ -3824,6 +3838,12 @@
     - sense: glorification
       gloss: ["glorification", "glorifications"]
       why: "(LXX, supplied.) A thing glorified, an object of glory, from δοξάζω: σωτηρίαν τῷ Ἰσραὴλ εἰς δόξασμα (Isaiah 46:13); κατέρριψεν ... δόξασμα Ἰσραήλ (Lamentations 2:1). \"Glorification\" keeps it apart from δόξα \"glory\" and καύχησις \"glorying\"."
+
+- lemma: "δοξασμός"
+  senses:
+    - sense: glorifying
+      gloss: ["glorifying"]
+      why: "(LXX, supplied.) The act of glorifying (δοξάζω): δοξασμός μου ἀπέναντι τῶν ὀφθαλμῶν αὐτοῦ (2 Kingdoms 22:25). It shares the verb's \"glorifying\" because δόξασμα has \"glorification\"."
 
 - lemma: "δοξαστός"
   senses:

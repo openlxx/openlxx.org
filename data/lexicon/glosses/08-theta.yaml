@@ -101,6 +101,13 @@
       gloss: ["Thaimanos", "Thaimanoi"]
       why: "Greek Θαιμανός (Genesis 36:34), transliterated by the #182 scheme: Thaimanos, plural Thaimanoi, the Greek plural."
 
+- lemma: "Θαλαάμ"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thalaam"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:34), whose words Swete does not have. Greek Θαλαάμ, transliterated by the #182 scheme: Thalaam."
+
 - lemma: "Θαλαβείν"
   senses:
     - sense: name
@@ -289,6 +296,13 @@
     - sense: amazement
       gloss: ["amazement", "amazements"]
       why: "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense."
+
+- lemma: "Θαμεσσεί"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thamessei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 11:21 and 11:22, where Swete prints Θαμασί: a different form of the name, so its own lemma (#197). Greek Θαμεσσεί, transliterated by the #182 scheme: Thamessei. A place in the Greek: ἀπέθανεν ἐν Θαμεσσεί (11:21)."
 
 - lemma: "Θαμμούζ"
   senses:
@@ -780,11 +794,25 @@
       gloss: ["Theiras"]
       why: "Greek Θειράς (Genesis 10:2), transliterated by the #182 scheme: Theiras."
 
+- lemma: "Θεκεεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thekeei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:26, where Swete prints Θεκωείτης: a different form of the name, so its own lemma (#197). Greek Θεκεεί, transliterated by the #182 scheme: Thekeei."
+
 - lemma: "Θεκέλ"
   senses:
     - sense: name
       gloss: ["Thekel"]
       why: "Greek Θεκέλ (Daniel 5:1), transliterated by the #182 scheme: Thekel."
+
+- lemma: "Θεκεμανεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thekemanei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:8), whose words Swete does not have. Greek Θεκεμανεί, transliterated by the #182 scheme: Thekemanei. A person in the Greek: Ἰεσβάαλ υἱὸς Θεκεμανεί (23:8)."
 
 - lemma: "Θεκεμείνα"
   senses:
@@ -805,6 +833,13 @@
     - sense: name
       gloss: ["Thekoue"]
       why: "Greek Θεκοῦε (3 Kingdoms 10:28), transliterated by the #182 scheme: Thekoue."
+
+- lemma: "Θεκουεῖτις"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thekoueitis"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 14:4 and 14:9, where Swete prints Θεκωεῖτις: a different form of the name, so its own lemma (#197). Greek Θεκουεῖτις, transliterated by the #182 scheme: Thekoueitis."
 
 - lemma: "Θεκούμ"
   senses:

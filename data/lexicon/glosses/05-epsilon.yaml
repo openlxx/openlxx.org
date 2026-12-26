@@ -990,6 +990,13 @@
       gloss: ["Ezreil"]
       why: "Greek Ἐζρείλ (1 Esdras 9:34), transliterated by the #182 scheme: Ezreil. One person: a man named in the list of 1 Esdras 9:34."
 
+- lemma: "Ἐζρί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ezri"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 21:8, where Swete prints Σερεί: a different form of the name, so its own lemma (#197). Greek Ἐζρί, transliterated by the #182 scheme: Ezri. A person in the Greek: τῷ Ἐζρὶ υἱῷ Βερζελλεί (21:8)."
+
 - lemma: "Ἐζωρά"
   senses:
     - sense: name
@@ -3753,6 +3760,13 @@
       gloss: ["Elemee"]
       why: "Greek Ἐλεμεέ (1 Chronicles 20:5), transliterated by the #182 scheme: Elemee."
 
+- lemma: "Ἐλεμί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Elemi"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 21:19), whose words Swete does not have. Greek Ἐλεμί, transliterated by the #182 scheme: Elemi. A person in the Greek: υἱοῦ τοῦ Ἐλεμί (21:19)."
+
 - lemma: "ἔλεος"
   senses:
     - sense: mercy
@@ -4172,6 +4186,13 @@
       person: true
       gloss: ["Ellanatham"]
       why: "Greek Ἐλλαναθάμ (4 Kingdoms 24:8), transliterated by the #182 scheme: Ellanatham."
+
+- lemma: "Ἐλλανάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ellanan"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 21:19 and 23:24, where Swete prints Ἐλεανάν: a different form of the name, so its own lemma (#197). Greek Ἐλλανάν, transliterated by the #182 scheme: Ellanan. A person in the Greek: Ἐλλανὰν υἱὸς Ἰεδδείν (21:19)."
 
 - lemma: "Ἑλλάς"
   senses:
@@ -7086,6 +7107,12 @@
       gloss: ["appeasement", "appeasements"]
       why: "(LXX, supplied.) An appeasing, another noun of ἐξιλάσκομαι \"appease\": ἡμέρα ἐξιλασμοῦ, day of appeasement, the tenth of the seventh month (Leviticus 23:27-28). It shares \"appeasement\" with ἐξίλασις, the same verb's other noun with the same meaning (Numbers 29:11 of the same day); the alignment shows which stands. Kept apart from ἱλασμός \"propitiation\"."
 
+- lemma: "ἐξιλεόω"
+  senses:
+    - sense: expiate
+      gloss: ["expiate", "expiated", "expiates", "expiating"]
+      why: "(LXX, supplied.) To make ἵλεως \"gracious\", to atone: ἐξιλέωσαν αὐτοὺς ἐν τῷ ὄρει ἔναντι Κυρίου (2 Kingdoms 21:9), of the seven given up for Σαούλ's wrong, after ἐξιλασόμεθα ἐν αὐτοῖς (21:6). \"Expiate\" because ἱλάσκομαι has \"propitiate\" and ἐξιλάσκομαι \"make atonement\" and \"appease\"."
+
 - lemma: "ἐξιππάζομαι"
   senses:
     - sense: ride-out
@@ -8062,6 +8089,9 @@
     - sense: hold-on
       gloss: ["hold on", "held on", "holds on", "holding on"]
       why: "(LXX sense, supplied.) Intransitive: to hold on, wait, stay (Genesis 8:10, 12, ἐπισχὼν ἔτι ἡμέρας ἑπτά, having held on yet seven days; Acts 19:22). \"Hold on\" keeps the root ἔχω \"have, hold\"; the New Testament's \"give heed\" (Luke 14:7; 1 Timothy 4:16) will be its own sense."
+    - sense: hold-off
+      gloss: ["hold off", "held off", "holds off", "holding off"]
+      why: "(LXX sense, supplied.) Intransitive with ἀπό: to hold off from someone, stop, of a plague: ὅπως ἐπίσχῃ ἡ πτῶσις ἀπὸ τοῦ λαοῦ (2 Kingdoms 24:21), ἐπέσχεν ἡ πτῶσις ἀπὸ Ἰσραήλ (24:25), where \"held on from Israel\" would say the opposite. Chosen by word override."
 
 - lemma: "ἐπήκοος"
   senses:
@@ -10013,6 +10043,13 @@
       gloss: ["Eppharouaim"]
       why: "Greek Ἐπφαρουαίμ (Isaiah 36:19), transliterated by the #182 scheme: Eppharouaim. A place in the Greek: τῆς πόλεως Ἐπφαρουαίμ μὴ ἐδύναντο (Isaiah 36:19)."
 
+- lemma: "ἐπωθέω"
+  senses:
+    - sense: thrust-upon
+      verb: ["thrust upon", "thrust upon", "thrust upon"]
+      gloss: ["thrust upon", "thrusts upon", "thrusting upon"]
+      why: "(LXX, supplied.) To push on or against (ἐπί + ὠθέω \"thrust\"): καὶ ἐπώσηται ἐφ’ ἡμᾶς τὴν πόλιν (2 Kingdoms 15:14)."
+
 - lemma: "ἐπωμίς"
   senses:
     - sense: shoulder-piece
@@ -10287,6 +10324,13 @@
     - sense: desolation
       gloss: ["desolation", "desolations"]
       why: "A making desolate, desolation (Leviticus 26:34-35 πάσας τὰς ἡμέρας τῆς ἐρημώσεως αὐτῆς; Matthew 24:15 τὸ βδέλυγμα τῆς ἐρημώσεως). The noun of ἐρημόω and of ἔρημος \"desolate\". (LXX form supplied.)"
+
+- lemma: "Ἐριβά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eriba"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:29, where Swete prints Ῥειβά: a different form of the name, so its own lemma (#197). Greek Ἐριβά, transliterated by the #182 scheme: Eriba. A person in the Greek: Ἐθθεὶ υἱὸς Ἐριβά (23:29)."
 
 - lemma: "ἐρίζω"
   senses:
@@ -10904,6 +10948,13 @@
       gloss: ["Esselias"]
       why: "The father of Σαφφάν in the Lucianic manuscripts (4 Kingdoms 22:3, υἱὸν Ἐσσελίου υἱοῦ Μεσολλάμ), where Swete prints Ἐλίου: its own lemma (#197). Greek Ἐσσελίας, transliterated by the #182 scheme: Esselias."
 
+- lemma: "Ἐσσερεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Esserei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:35), whose words Swete does not have. Greek Ἐσσερεί, transliterated by the #182 scheme: Esserei."
+
 - lemma: "ἑστία"
   senses:
     - sense: hearth
@@ -11142,7 +11193,7 @@
   senses:
     - sense: bringing-of-good-news
       gloss: ["bringing of good news"]
-      why: "(LXX, supplied.) The bringing of good news, the noun of εὐαγγελίζω \"bring good news\": ἡ ἡμέρα αὕτη ἡμέρα εὐαγγελισμοῦ ἐστίν (4 Kingdoms 7:9). The act, beside εὐαγγέλιον \"good news\" and εὐαγγελία \"tidings\"."
+      why: "(LXX, supplied.) The act of bringing good news, the noun of εὐαγγελίζω \"bring good news\": Οὐκ ἀνὴρ εὐαγγελισμοῦ εἶ σύ (2 Kingdoms 18:20); ἡ ἡμέρα αὕτη ἡμέρα εὐαγγελισμοῦ ἐστίν (4 Kingdoms 7:9). The verb's own English, beside εὐαγγέλιον \"good news\"."
 
 - lemma: "Εὑαῖος"
   senses:
