@@ -111,7 +111,11 @@ versions are pinned in `PINNED` in `src/gsb/audio.ts` (espeak-ng 1.52.0 and
 ffmpeg 9.1, which made the files from #105 on); `make gsb/audio` refuses
 other versions and says which to install, and `make gsb/audio/check` says so
 too. The files from before #105 came from an earlier toolchain that was not
-recorded; they stay as they are until their phonemes change.
+recorded; they stay as they are until their phonemes change. The
+2,820 files of #466 were made with the same two versions. Even so, older files
+made again beside them came out the same length but not the same bytes (seen in
+four files), so something else differs that is not pinned, perhaps the
+libmp3lame ffmpeg was built with.
 
 The sound is synthetic and plain. Its value is that every vowel, consonant
 and stress follows the rules above, which a recording of a modern speaker
