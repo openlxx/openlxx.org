@@ -421,7 +421,10 @@ still read Swete's text.
   names as Swete accents his. A form read differently in different places
   has a row for each. A word put in that nothing settles, one with no accent
   that is not an enclitic, a proclitic or elided, and a row no word uses fail
-  the build, by name. `#` begins a comment.
+  the build, by name. `#` begins a comment. Another maker's model accented all
+  1,300 rows again, blind: 136 differed, 95 of them only in the capital that
+  opens a speech; of the other 41, seven were settled its way, each on how
+  Swete prints that name.
 - `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
   (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
   whose every word is left out stays, empty. Where a left-out span ends a
