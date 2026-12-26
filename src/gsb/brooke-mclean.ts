@@ -624,10 +624,12 @@ function note(
   }
   // readings with no lemma (`subscr ρουθ BM(uid)Nafhrx : ρουθ τελος i : ...`)
   const several = splitTop(s, " : ");
+  // (`κυριω—σου 2° post εστιν Nb : om τω θεω σου m`: the words moved are the lemma of them all)
+  const moved = /^(\p{Script=Greek}.*?) post \p{Script=Greek}/u.exec(several[0]);
   if (several.length > 1)
     return [
       {
-        lemma: [],
+        lemma: moved ? lemmaTokens(moved[1]) : [],
         ours: false,
         lemmaWitnesses: [],
         readings: several.flatMap(read),

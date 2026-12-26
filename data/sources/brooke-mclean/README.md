@@ -516,7 +516,7 @@ with corrections (`text.txt`), daggers, and b with b′ and 𝑏. What is new:
   (15:42 `λεμνα] λεβνα AGNabcfksvxya₂`). Each name is a note of its own, so the
   rows give A one reading for each name of ours. The page says "multa
   perobscura in A" (much in A is hard to read) at 15:42-44.
-- **Verses B lacks:** 8:13, 8:26, 10:15 and 20:4-6 stand in the notes only, as
+- **Verses B lacks:** 8:13, 8:26, 10:15, 10:43, 13:33 and 20:4-6 stand in the notes only, as
   in Kingdoms: the words, their manuscripts, and the variants in ⟦ ⟧. Our text
   has no such verses, so their rows have none (`no-verse`).
 - **Verse numbers** are Swete's, chapter 9 included, where 9:3-8 are the
@@ -668,7 +668,7 @@ Swete's apparatus, and `apparatusRows` (`src/gsb/swete-apparatus.ts`)
 matches each lemma to our words, exactly as for Swete's notes. A span into
 another verse is matched at each end in its own verse, and its `words` are
 `7-1:8#6`: word 7 to word 6 of 1:8. Ruth: 11
-leaves, 1,024 notes, 6,040 rows; 5,977 with the lemma matched, 4 unmatched
+leaves, 1,025 notes, 6,044 rows; 5,981 with the lemma matched, 4 unmatched
 (3:10 `σε`: Swete's text has no σέ there; B's first hand omits it, the
 edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
 `η—ταυτης`), 1 remark on no lemma (4:19-22 `mutila in M`), 57 title rows
@@ -682,7 +682,8 @@ Manuscripts panel under Brooke–McLean.
 
 ## Genesis: measurements
 
-- **Pages:** 154 (I.1 leaves 17-170), 13,163 notes, 55,392 rows: 55,226
+- **Pages:** 154 (I.1 leaves 17-170), 13,201 notes with the two leaves of
+  fragments, 55,430 rows: 55,264
   matched to our words (99.7%), 39 unmatched (words printed only in part,
   `αναμεσον` as one word, lemmas our text spells otherwise), 2 ambiguous
   (42:37), 63 on whole verses, 15 remarks with no lemma, 47 titles.
@@ -699,11 +700,11 @@ Manuscripts panel under Brooke–McLean.
 
 ## Exodus: measurements
 
-- **Pages:** 139 (I.2 leaves 13-151), 11,421 notes, 48,445 rows: 47,743
-  matched to our words (98.6%), 471 unmatched (390 on words only the edition
+- **Pages:** 139 (I.2 leaves 13-151), 11,441 notes with the leaf of
+  fragments, 48,463 rows: 47,760 matched to our words (98.5%), 471 unmatched (390 on words only the edition
   prints, the rest words printed only in part or that our text spells
   otherwise), 1 ambiguous (26:17), 139 on whole verses, 26 on verses our text
-  lacks, 10 remarks with no lemma, 55 titles. The appendix (leaves 152-162)
+  lacks, 10 remarks with no lemma, 56 titles. The appendix (leaves 152-162)
   is left out.
 - **Proofreading:** the first reading was wrong on 5 notes, the second on 4;
   2 more were right but on the neighboring leaf; 352 differences were only
@@ -720,9 +721,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## Leviticus: measurements
 
-- **Pages:** 101 (I.2 leaves 163-263), 9,012 notes, 38,222 rows: 37,642
+- **Pages:** 101 (I.2 leaves 163-263), 9,016 notes with the leaf of
+  fragments, 38,227 rows: 37,648
   matched to our words (98.5%), 413 unmatched (391 on words only the edition
-  prints), 2 ambiguous (8:16), 101 on whole verses, 4 remarks with no lemma,
+  prints), 2 ambiguous (8:16), 101 on whole verses, 3 remarks with no lemma,
   60 titles.
 - **Proofreading:** the first reading was wrong on 3 notes, two of them a
   lemma we supply; the second on 3; 45 differences were only form. The log is
@@ -734,11 +736,49 @@ Manuscripts panel under Brooke–McLean.
 - **Time:** about 1 minute of agent time a page for each reading, in both
   books.
 
+## Numbers: measurements
+
+- **Pages:** 140 (I.3 leaves 13-152), 11,831 notes, 49,896 rows: 49,180
+  matched to our words (98.6%), 564 unmatched, 1 ambiguous (2:34), 79 on whole
+  verses, 14 remarks with no lemma, 58 titles. The unmatched are words only the
+  edition prints (`text.txt`), but for 33 notes on a word printed in part
+  (`sup ras`), on a span into another verse, or on a spelling.
+- **Proofreading:** the first reading was wrong on 8 notes, the second on 11;
+  8 more were right but on the neighboring leaf; 106 differences were only
+  form. The log is `apparatus/num/proofread.txt`.
+- **A third reading, by another maker's model:** eight leaves drawn at random
+  (23, 39, 86, 97, 99, 100, 124, 148) were read again, blind, by Gemini. Of 742
+  notes, two differed (19:18 `η γουν`, 22:13 `ου φιησιν`), and the image had
+  our reading in both.
+- **As printed, though it contradicts itself:** h is cited at 29:36, which the
+  edition says it lacks (29:11-30:2).
+
+## Deuteronomy: measurements
+
+- **Pages:** 128 (I.3 leaves 153-280), 11,117 notes with the two leaves of K
+  and the fragments, 51,206 rows: 50,112 matched to our words (97.9%), 845
+  unmatched, 7 ambiguous, 83 on whole verses, 55 on verses our text lacks, 44
+  with no lemma (a verse put after another, `post 18`, and the damaged parts of
+  K), 60 titles. The unmatched are as in Numbers.
+- **Proofreading:** the first reading was wrong on 8 notes, the second on 9;
+  both on 1: at 18:1 `εσται] εστιν in Cyr-cod` had been passed over as Latin,
+  but `in` is manuscripts i and n (Latin is in italics). 3 more were right but
+  on the neighboring leaf; 80 differences were only form. The log is
+  `apparatus/deut/proofread.txt`.
+- **A third reading, by another maker's model:** eight leaves drawn at random
+  (163, 167, 187, 191, 226, 246, 265, 274) were read again, blind, by Gemini.
+  Of 691 notes, none showed a mistake in ours: five differences were printed
+  corrections we apply, one a slip of Gemini's (2:35).
+- **As printed, though it contradicts itself:** x is cited for two readings at
+  10:7, v's margin on both sides at 24:4, and 19:19 prints `το F* : το a₂`.
+- **A sign whose witness is not sure:** at 17:11 `(sub ※)` begins a line after
+  `G𝔖ᵐ`; it is taken as 𝔖ᵐ's.
+
 ## 1 Kingdoms: measurements
 
-- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,986 rows: 43,740
-  matched to our words, 919 on verses our text lacks, 188 unmatched (most
-  are words our text spells otherwise), 89 on whole verses, 2 remarks with
+- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,990 rows: 43,745
+  matched to our words, 920 on verses our text lacks, 189 unmatched (most
+  are words our text spells otherwise), 87 on whole verses, 2 remarks with
   no lemma, 47 titles.
 - **Proofreading:** the first reading was wrong on 138 of 9,436 notes
   (1.5%). About 50 of those were right but on the neighboring leaf (a note
@@ -753,8 +793,8 @@ Manuscripts panel under Brooke–McLean.
 
 ## 2 Kingdoms: measurements
 
-- **Pages:** 95 (II.1 leaves 122-216), 8,745 notes, 44,174 rows: 43,886
-  matched to our words (99.3%), 206 unmatched (the names of chapter 23
+- **Pages:** 95 (II.1 leaves 122-216), 8,745 notes, 44,342 rows: 44,077
+  matched to our words (99.4%), 183 unmatched (the names of chapter 23
   numbered otherwise, words our text spells otherwise), 22 on whole verses,
   9 on verses our text lacks, 3 ambiguous, 2 remarks with no lemma, 46
   titles.
@@ -767,10 +807,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## 3 Kingdoms: measurements
 
-- **Pages:** 98 (II.2 leaves 15-112), 8,874 notes, 37,112 rows: 36,432
+- **Pages:** 98 (II.2 leaves 15-112), 8,874 notes, 37,404 rows: 36,731
   matched to our words (98.2%), 317 on verses our text lacks (14:1-20,
   22:47-50 and other passages B lacks), 262 on whole verses, 20 unmatched, 6
-  ambiguous, 38 remarks with no lemma, 37 titles.
+  ambiguous, 31 remarks with no lemma, 37 titles.
 - **Proofreading:** the first reading was wrong on 79 of 8,874 notes
   (0.9%); 31 of those were only a nomen sacrum's bar drawn over more
   letters than the page bars, and 5 kept an obelus note before the rule
@@ -781,9 +821,9 @@ Manuscripts panel under Brooke–McLean.
 
 ## 4 Kingdoms: measurements
 
-- **Pages:** 91 (II.2 leaves 113-203), 8,079 notes, 35,023 rows: 34,845
-  matched to our words (99.5%), 72 unmatched, 52 on whole verses, 6 on
-  verses our text lacks, 3 ambiguous, 45 titles.
+- **Pages:** 91 (II.2 leaves 113-203), 8,079 notes, 35,213 rows: 35,033
+  matched to our words (99.5%), 73 unmatched, 52 on whole verses, 6 on
+  verses our text lacks, 3 ambiguous, 46 titles.
 - **Proofreading:** the first reading was wrong on 127 of 8,079 notes
   (1.6%), but 97 of those were only a nomen sacrum's bar drawn over more
   letters than the page bars, so about 0.4% were wrong in substance. 5
@@ -794,7 +834,8 @@ Manuscripts panel under Brooke–McLean.
 
 ## Judges: measurements
 
-- **Pages:** 103 (I.4 leaves 138-240), 8,518 notes, 66,274 rows: 66,007
+- **Pages:** 103 (I.4 leaves 138-240), 8,523 notes with the leaf of
+  fragments, 66,309 rows: 66,042
   matched to our words (99.6%), 189 unmatched (the edition's numbering at
   18:31 (our 19:1), and words our text spells otherwise), 23 on whole
   verses, 1 remark with no lemma, 54 titles.
@@ -811,7 +852,7 @@ Manuscripts panel under Brooke–McLean.
 
 ## 1-4 Kingdoms together
 
-389 pages, 35,134 notes, 161,295 rows (158,903 matched, 98.5%). The
+389 pages, 35,134 notes, 161,949 rows (159,586 matched, 98.5%). The
 first reading was wrong on 405 notes (1.2%), about 0.8% once a nomen
 sacrum's bar is set aside; the second, independent reading on 409; both
 on 26. Both readings were made by the same model, so an error they share

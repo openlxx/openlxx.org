@@ -921,6 +921,19 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  it("takes the words moved for the lemma where other readings follow (Deut 23:18, 3:28)", () => {
+    const parsed = parseBmLeaf(
+      "# s leaf 1 (printed page 1)\n# witnesses ABNbmow\n" +
+        "1:1 κυριω—σου 2° post εστιν Nbw : κυριω post τω o : om τω θεω σου m | post 18 b : om m",
+      "deut"
+    );
+    expect(parsed.file.problems).toEqual([]);
+    const [moved, verse] = parsed.file.lines[0].notes;
+    expect(moved.lemma).toEqual(["κυριω", "—", "σου", "2°"]);
+    expect(moved.readings.map((r) => r.witnesses.join(""))).toEqual(["Nbw", "o", "m"]);
+    expect(verse.lemma).toEqual([]);
+  });
+
   // each line's manuscripts of its first reading, from leaves of one book
   const inRanges = (book: string, ...texts: string[]) => {
     const dir = mkdtempSync(join(tmpdir(), "bm-"));
