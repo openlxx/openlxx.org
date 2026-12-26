@@ -289,9 +289,9 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   there), and notes where B's first hand differs from our text. Evidence
   only: the text we print does not change.
 - `reports/brooke-mclean-b-alone.tsv` (#217) — the same report on
-  Brooke–McLean's notes (Ruth, 1-4 Kingdoms; `sources/brooke-mclean/apparatus/`),
+  Brooke–McLean's notes (Genesis to 4 Kingdoms; `sources/brooke-mclean/apparatus/`),
   kept apart from Swete's, with the same columns and thresholds. Swete collates
-  only A there, so his report finds nothing in those books. The manuscripts
+  only A in Judges, Ruth and Kingdoms, so his report finds nothing there. The manuscripts
   extant on a leaf are those printed above its notes, less any in parentheses
   (extant on part of the page only), and `collated` is that line as printed.
   `rell` stands for every minuscule of them the note does not name, `omn` for

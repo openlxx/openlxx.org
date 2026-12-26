@@ -71,7 +71,8 @@ export const witnessId = (source: Source, ms: string) => PREFIX[source] + ms;
 const BM_ALL = new Set(["rell", "omn"]);
 
 /** A Brooke–McLean siglum's manuscript (`bmManuscript` in src/gsb/brooke-mclean.ts): `c₂*` c₂, `N*` N. */
-const bmManuscript = (w: string) => /^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Z]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w;
+const bmManuscript = (w: string) =>
+  /^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-ZΘ]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w;
 
 /** A siglum's manuscript in SOURCE's notation; null for `rell` and `omn`. */
 function manuscriptIn(source: Source, siglum: string): string | null {

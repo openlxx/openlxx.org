@@ -257,7 +257,7 @@ function changesOf(
   s: number,
   seq: readonly string[]
 ): Map<number, string> {
-  const ops = lcsOps(ours, seq, (a, b) => spelling(a) === spelling(b));
+  const ops = lcsOps(ours.map(spelling), seq.map(spelling), (a, b) => a === b);
   const out = new Map<number, string>();
   let i = 0;
   let ins: string[] = [];

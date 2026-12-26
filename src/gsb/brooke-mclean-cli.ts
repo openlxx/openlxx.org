@@ -30,7 +30,8 @@ PART is ${Object.entries(BM_SCANS)
     .join(", ")}.
 LEAF is the scan leaf (archive.org leafNum, 1-based): Genesis is part 1.1, leaves 17-170 (171: corrections);
 Exodus is part 1.2, leaves 13-151 (152-162: its appendix, not transcribed); Leviticus 1.2, 163-263;
-Judges is part 1.4, leaves 138-240; Ruth 1.4, 241-251;
+Numbers is part 1.3, leaves 13-152; Deuteronomy 1.3, 153-280 (281-282: corrections);
+Joshua is part 1.4, leaves 29-137; Judges 1.4, 138-240; Ruth 1.4, 241-251;
 1 Kingdoms part 2.1, 17-121; 2 Kingdoms 2.1, 122-216; 3 Kingdoms 2.2, 15-112; 4 Kingdoms 2.2, 113-203.
 The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").
 `;
@@ -48,20 +49,72 @@ export const bmStem = (book: string): string | undefined => {
   return b && bookFileStem(b);
 };
 
+/** Verses the edition numbers otherwise than Swete's page does: his number to its. */
+const BM_NUMBERS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  num: {
+    "6:27": "6:24",
+    "6:24": "6:25",
+    "6:25": "6:26",
+    "6:26": "6:27",
+    "10:35": "10:34",
+    "10:36": "10:35",
+    "10:34": "10:36",
+  },
+  josh: {
+    "19:48": "19:47",
+    "19:48a": "19:47a",
+    "19:47": "19:48",
+    "19:47a": "19:48a",
+    "24:31": "24:29",
+    "24:29": "24:30",
+    "24:30": "24:31",
+    "24:30a": "24:31a",
+  },
+};
+
+/** A verse of Swete's the edition prints as two: his number, the second's and its first word (he prints `21, 22` as one). */
+const BM_HALVED: Readonly<Record<string, readonly [ref: string, second: string, word: number]>> = {
+  josh: ["12:21", "12:22", 5],
+};
+
+/** BOOK's verses in our text (`sweteVersesOf`) by the edition's own numbers. */
+export function bmVerses(book: string): ReturnType<typeof sweteVersesOf> {
+  const { verses, common, starts } = sweteVersesOf(book);
+  const own = <T>(m: ReadonlyMap<string, T>) =>
+    new Map([...m].map(([ref, x]) => [BM_NUMBERS[book]?.[ref] ?? ref, x]));
+  const [whole, second, word] = BM_HALVED[book] ?? [];
+  const halved = <T>(m: ReadonlyMap<string, T>, part: (x: T, from: number, to?: number) => T) =>
+    new Map(
+      [...m].flatMap(([ref, x]): [string, T][] =>
+        ref === whole && second && word
+          ? [
+              [ref, part(x, 0, word - 1)],
+              [second, part(x, word - 1)],
+            ]
+          : [[ref, x]]
+      )
+    );
+  return {
+    verses: halved(own(verses), (t, from, to) => t.split(" ").slice(from, to).join(" ")),
+    common: common && halved(own(common), (ws, from, to) => ws.slice(from, to)),
+    starts: own(starts),
+  };
+}
+
 /** BOOK's rows (ROWS_HEADER's columns) and each one's status. */
 export function bmRows(book: string): { rows: string[][]; status: string[] } {
   const leaves = readBmLeaves(book)
     .filter(([, l]) => l.file.done !== null)
     .map(([n, l]): [number, ApparatusFile] => [n, l.file]);
   const { verses, common } = bmText(book);
-  return apparatusRows(book, leaves, verses, common, sweteVersesOf(book).starts);
+  return apparatusRows(book, leaves, verses, common, bmVerses(book).starts);
 }
 
 /** BOOK's text with the edition's own words, from its `text.txt` and its daggers (`withDaggers`). */
 function bmText(book: string): ReturnType<typeof withDaggers> {
   const text = readBmText(book);
   const daggers = [...text.daggers, ...readBmLeaves(book).flatMap(([, l]) => l.daggers)];
-  const { verses, common } = sweteVersesOf(book);
+  const { verses, common } = bmVerses(book);
   const t = withDaggers(daggers, verses, common);
   return { ...t, problems: [...text.problems, ...t.problems] };
 }

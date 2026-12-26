@@ -642,3 +642,14 @@ format 40:26 | μωυσης c => {μωσης} μωυσης c
 format 40:26 | εκπορευομενων k => {εισπορευομενων} εκπορευομενων k
 # v1p2-0151
 notes 51
+# v1p3-0011
+notes 20
+format 31:13 | (in a comment) => παρ—(14) εξολεθρευθησεται ualde mutila in P₁₀₇₄
+proof 31:13 | παρ] π[αρ] P₁₀₇₄ => παρ] π̣[αρ] P₁₀₇₄(inc)
+format 31:14 | εξολεθρευθησεται] εξολεθ... P₁₀₇₄ => εξολεθρευθησεται] εξολεθ... P₁₀₇₄(expl)
+format 32:7 | (in a comment) => ο—(8) και 2° ualde mutila in P₁₀₇₄
+format 32:7 | (in a comment) => ο] inc P₁₀₇₄
+format 32:8 | (in a comment) => και 2°] expl P₁₀₇₄
+format 40:26-32 | (in a comment) => mutila in P₁₀₇₅
+proof 40:26 | τας] τ[ας] P₁₀₇₅ => τας] τ̣[ας] P₁₀₇₅(inc)
+format subscr | subscr εξοδος P₁₀₇₅ => εξοδος P₁₀₇₅(expl)

@@ -276,7 +276,10 @@ export function bmExtant(
 ): Map<string, string[]> {
   return new Map(
     [...groupBy([...rows], (r) => r.ref)].map(([ref, rs]) => {
-      const [first, ...rest] = rs.map((r) => wholeWitnesses(r.collated));
+      // (a preface's collation of a fragment, `(P₁₀₀₇)`, is no page of the notes)
+      const [first = [], ...rest] = rs
+        .map((r) => wholeWitnesses(r.collated))
+        .filter((ms) => ms.length > 0);
       return [ref, first.filter((m) => rest.every((ms) => ms.includes(m)))];
     })
   );

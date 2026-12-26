@@ -2748,7 +2748,7 @@ const roman = (s: string): number =>
  * dash (`και 2° — (8) στερεωμα`): the token that names the verse and the
  * verse, `c:v`; null where it does not.
  */
-function runsInto(lemma: readonly string[], ref: string): { k: number; to: string } | null {
+export function runsInto(lemma: readonly string[], ref: string): { k: number; to: string } | null {
   if (/[-,]/u.test(ref)) return null;
   const k = lemma.findIndex((t, i) => i > 0 && isGap(lemma[i - 1]) && PLACE_TOKEN.test(t));
   const m = k < 0 ? null : PLACE_TOKEN.exec(lemma[k]);
