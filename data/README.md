@@ -400,8 +400,35 @@ Greek evidence alone. Written by `make gsb` (`src/gsb/our-text.ts`) for the
 books that depart from Swete: by rule 2 every book with an `applied` span in
 `reports/asterisked.tsv`, and by rule 4 Judges and 2-4 Kingdoms
 (`src/gsb/lucianic.ts`), where rule 2 applies too. A book with no file is
-Swete's throughout. Evidence only for now: the literal layer and the site
-still read Swete's text.
+Swete's throughout.
+
+### Where it is read (#452)
+
+The literal layer, the database, the site, the search, the API and the
+council read our text (`readBookText` in `src/gsb/translation.ts`), but for
+the books in its `STILL_SWETE`, Judges and 2-4 Kingdoms, whose words put in
+have no lemma, tag or gloss yet: taking a book off that list, and
+regenerating its literal chapters, moves it. `greek/`, the reports, the
+decisions and every apparatus row stay on Swete's text, which the compare
+view shows whole.
+
+- **Word numbers** are Swete's and never change: a word left out leaves a
+  gap, so `<ref>#<n>` names the same word in `greek/`, the literal layer and
+  the council's threads. A word put in, `3.1` here, is `3.001` everywhere
+  else (its place after word 3 in thousandths, so `3.10` is `3.01`, and the
+  numbers sort in reading order).
+- **A verse left out whole** keeps its place, its ref and its numbers: a row
+  of `verses` with no Greek, no words, no English and nothing to search or
+  review. The pages say our text does not have it, and why.
+- **`text_departures`** in the database has each word of Swete's left out or
+  corrected and each word put in, with its rule and witnesses. The note under
+  a verse on `/study/` and `/review/`, the compare view and the API read it.
+- **What names a word**: `make gsb/literal/check` fails on an override or a
+  pin on a word or a verse our text does not have (`dangling-override`), and
+  `make gsb/lint` on a hand translation's segment or note.
+- **The council**: a thread on a word since left out keeps its quote and
+  marks no word; a saved alignment lets go of the word, and English left with
+  no Greek is unassigned (`onWords` in `src/council/alignment.ts`).
 
 - `text/decisions.tsv` (by hand) — words rule 2 would leave out and the text
   keeps, places rule 4 cannot settle, and the words and points beside what

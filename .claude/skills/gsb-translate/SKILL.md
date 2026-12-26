@@ -35,6 +35,8 @@ review). Stop and report rather than start a third chapter.
    $schema=../../schema/overrides.schema.json`).
 3. Check the chapters exist in `data/greek/NN-<id>.tsv`
    (`npm run gsb:literal -- todo <id> <chapters>` dies with a message if not).
+   The verses are our text's: a word or verse `data/text/` leaves out (#452)
+   is not rendered, and its number is not used.
 4. Do not start or stop the server (`make run`, `npm run dev:web`) or any
    other web server. No git commits, pushes or branches. Use the file edit
    tools for every data file (never shell redirection into a source file).

@@ -88,6 +88,7 @@ slug, english, greek }, chapter, verses }`. `{book}` is the slug
         "sense": "beginning"
       }
     ],
+    "departures": [],
     "literal": {
       "text": "In beginning God made …",
       "segments": [{ "text": "In", "words": [1] }]
@@ -99,7 +100,10 @@ slug, english, greek }, chapter, verses }`. `{book}` is the slug
   `swete` is Swete's own chapter:verse where it differs, `english` the
   English Bible's number (`psalm.23.1`) or null where English has none, and a
   literal segment's `words` are the numbers (`n`) of the Greek words it
-  translates.
+  translates. `greek` and `words` are our own text (#452): `departures` lists
+  each word of Swete's it leaves out (`{ "n": 5, "status": "omitted",
+"swete": "Κύριος", "rule": "#222 rule 2", "witness": "M" }`), whose number is
+  then not used, and `greek` is `""` where it leaves the whole verse out.
 
 - `GET /api/v1/lemmas/{lemma}?page={n}`: `{ lemma, senses: [{ sense, gloss,
 why }], uses, forms: [{ form, uses }], verses: { total, page,
