@@ -404,11 +404,14 @@ Swete's throughout. Evidence only for now: the literal layer and the site
 still read Swete's text.
 
 - `text/decisions.tsv` (by hand) — words rule 2 would leave out and the text
-  keeps: `book, ref, words` (`3` or `3-5`, numbered as in `greek/`),
-  `decision` (`hold`: the omission would break the sentence, so the owner is
-  to rule; `keep`: the owner has ruled that they stay) and `why`. A decision
-  may cover part of a span. One that names a word the rule would not leave
-  out fails the build. `#` begins a comment.
+  keeps, and places rule 4 cannot settle: `book, ref, words` (`3` or `3-5`,
+  numbered as in `greek/`), `decision` (`hold`: the omission would break the
+  sentence, so the owner is to rule; `keep`: the owner has ruled that they
+  stay; `read 54`: rule 4's variant units that touch the words are read as
+  that manuscript of the group has them; `read B`: they stay as B has them)
+  and `why`. A `hold` or `keep` may cover part of a span. One that names a
+  word the rule would not leave out, or words in no variant unit, fails the
+  build. `#` begins a comment.
 - `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
   (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
   whose every word is left out stays, empty. Where a left-out span ends a
@@ -475,7 +478,8 @@ departs from Swete only by rule 2.
   full, so where it is silent a manuscript extant on the page (its
   `# witnesses` line, a parenthesized siglum not counting) reads B; `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
-  name. Holmes–Parsons prints the Sixtine, so its silence says nothing; it
+  name, but not for one that another note names as leaving out the words
+  (Judg 18:3). Holmes–Parsons prints the Sixtine, so its silence says nothing; it
   speaks only where it cites a manuscript. A manuscript's verse is our
   words with each of its readings applied, then lined up with ours as a
   whole, so the same text gives the same reading wherever a note printed it.
@@ -486,17 +490,22 @@ departs from Swete only by rule 2.
   some manuscript of the group changes, runs that touch joined. In each, the
   manuscripts are grouped by their text (spelled alike: no accents, ει as
   ι, ω as ο, αι as ε, single letters for double, no movable ν, assimilated
-  ν, οὐκ/οὐχ). The reading of the largest group is adopted when it is not
+  ν, οὐκ/οὐχ). A manuscript named with words of its own inside a reading,
+  `παρα τας (τους m) βοας`, counts for that reading; the words adopted are
+  those most of the reading's manuscripts have, and of several as common the
+  ones printed as the reading. The reading of the largest group is adopted when it is not
   B's, has two or more manuscripts, and no other group (B's included) is as
   large. Where the outcome is different with Holmes–Parsons' reading of a
   manuscript in place of Brooke–McLean's, nothing is applied ("the two
-  editions disagree"). The owner made one exception (#423): at Judges 19:8
-  ἀπελθεῖν stands for πορευθῆναι, since both editions give it and differ
-  only on the τοῦ before it.
+  editions disagree"). A place this cannot settle is decided by hand, with its
+  reason, in `text/decisions.tsv`: at Judges 19:8 the owner ruled (#423) that
+  ἀπελθεῖν stands for πορευθῆναι, since both editions give it and differ only
+  on the τοῦ before it.
 - **Not applied, and reported:** readings that change only spelling; a
   group divided evenly or mostly with B; a reading the editions disagree on;
-  a manuscript's reading the edition qualifies (a parenthesis or `⟦ ⟧`
-  detail naming its siglum, `(om b)`, `⟦εγενετο b⟧`; a corrector's or a
+  a manuscript's reading the edition qualifies (a detail of other words
+  after its siglum, or a parenthesis or `⟦ ⟧` detail naming it that the rows
+  keep as a mark, `⟦εγενετο b⟧`; a corrector's or a
   margin's reading is not the manuscript's text and is left out); notes
   that cannot be put on our words (Holmes–Parsons' Sixtine lemmas our text
   lacks, a reading across two verses, an abbreviation that does not
@@ -513,7 +522,9 @@ departs from Swete only by rule 2.
   (κ̅ς̅) is written out from our words. A word left out passes its
   closing point to the word before it; words put in after a closing point
   take it, but a single word put in ahead of the next (`pr και`) leaves it
-  before itself (4 Kgdms 4:3 `κενά· καὶ μὴ`).
+  before itself (4 Kgdms 4:3 `κενά· καὶ μὴ`), and so does a καί that stays
+  in place of a left-out one that opened the next clause (4 Kgdms 9:16
+  `Συρίας, καὶ [ἀνὴρ δυνάμεως· καὶ] Ὀχοζείας`).
 
 Files: `text/NN-<id>.tsv` as above; `text/NN-<id>.words.tsv` with a
 `form` column: every word of Swete's (`kept`, `omitted`) and every word put

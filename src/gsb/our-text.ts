@@ -19,6 +19,7 @@ import { HP } from "./holmes-parsons.js";
 import {
   type Asterisked,
   type GreekWord,
+  firstLast,
   lucianicBuildOutputs,
   RULE_ASTERISK,
   RULE_LUCIANIC,
@@ -41,13 +42,17 @@ export const ASTERISKED_COUNTS = "data/reports/asterisked-counts.tsv";
  */
 export const NOT_ALONE: ReadonlySet<string> = new Set(["22", "23", "36", "48", "96", "231", "238"]);
 
-/** Our words that rule 2 would leave out and the text keeps: a `hold`, for the owner, or a ruling to `keep` them. */
+/**
+ * Our words that rule 2 would leave out and the text keeps (a `hold`, for the
+ * owner, or a ruling to `keep` them), or that rule 4 cannot settle: `read 54`
+ * (a manuscript of the group) or `read B`.
+ */
 export interface Decision {
   readonly book: string;
   readonly ref: string;
   /** `3` or `3-5`, the words' numbers in data/greek. */
   readonly words: string;
-  readonly decision: "hold" | "keep";
+  readonly decision: string;
   readonly why: string;
 }
 
@@ -58,13 +63,16 @@ export function readDecisions(path = DECISIONS): Decision[] {
     .filter((l) => l !== "" && !l.startsWith("#"))
     .map((l) => {
       const [book = "", ref = "", words = "", decision = "", why = ""] = splitTab(l);
-      if ((decision !== "hold" && decision !== "keep") || !/^\d+(?:-\d+)?$/u.test(words) || !why)
+      if (!/^(?:hold|keep|read \w+)$/u.test(decision) || !/^\d+(?:-\d+)?$/u.test(words) || !why)
         throw new Error(
-          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold or keep, and why`
+          `${path}: ${l}: expected book, ref, words (3 or 3-5), hold, keep or read <manuscript>, and why`
         );
       return { book, ref, words, decision, why };
     });
 }
+
+/** What a rule 4 decision reads (`read 54`: 54), or null. */
+const readOf = (d: Decision): string | null => /^read (\w+)$/u.exec(d.decision)?.[1] ?? null;
 
 /** The manuscript a siglum names, its hands and margins as one: Holmes–Parsons' XII is Swete's Q. */
 const identity = (w: string): string =>
@@ -107,16 +115,15 @@ export function rule2(
   );
   const decided = new Map(
     decisions
-      .filter((d) => d.book === book)
-      .flatMap((d) => {
-        const [first, last = first] = d.words.split("-").map(Number);
-        return indexes({ first, last }).map((n) => {
+      .filter((d) => d.book === book && readOf(d) === null)
+      .flatMap((d) =>
+        indexes(firstLast(d.words)).map((n) => {
           const i = t.index.get(`${d.ref}#${n}`) ?? -1;
           if (!covering.has(i) || kept.has(i))
             throw new Error(`${DECISIONS}: ${book} ${d.ref}#${n} is not a word rule 2 leaves out`);
           return [i, d.decision === "hold" ? "held" : "kept"] as const;
-        });
-      })
+        })
+      )
   );
   const outcome = (i: number): string => (kept.has(i) ? "kept" : (decided.get(i) ?? "applied"));
   return {
@@ -271,7 +278,14 @@ export function ourTextOutputs(
       : [{ id, stem, words, t, spans, ...rule2(id, t, spans, decisions) }];
   });
   // Rule 4's books: its change stands, and rule 2 takes the words it leaves.
-  const lucianic = lucianicBuildOutputs(greek, new Map(books.flatMap((b) => [...b.omitted])));
+  const lucianic = lucianicBuildOutputs(
+    greek,
+    new Map(books.flatMap((b) => [...b.omitted])),
+    decisions.flatMap((d) => {
+      const reading = readOf(d);
+      return reading === null ? [] : [{ ...d, reading }];
+    })
+  );
   const ofRule4 = new Map(lucianic);
   const rule4 = (id: string): Set<string> => {
     const stem = books.find((b) => b.id === id)?.stem;
