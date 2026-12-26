@@ -267,7 +267,7 @@ function variantsIn(t: string, at: number, witnesses: readonly string[]): Varian
     const end = toks.map((x, i) => isSigla(x, i === toks.length - 1)).lastIndexOf(false) + 1;
     const op = (["om", "pr", "+"] as const).find((o) => toks[0] === o) ?? "";
     const words = toks.slice(op ? 1 : 0, end);
-    const greek = words.every((w) => /^-?[\p{Script=Greek}\u0305|]+-?$/u.test(w));
+    const greek = words.every((w) => /^-?[\p{Script=Greek}\u0305|¦]+-?$/u.test(w));
     if (end === toks.length || !greek || (words.length === 0 && op !== "om")) return null;
     const names = toks.slice(end).flatMap((x) => splitSigla(x, witnesses));
     return { at, op, words, witnesses: names, mark: t };
