@@ -523,8 +523,9 @@ with corrections (`text.txt`), daggers, and b with b′ and 𝑏. What is new:
   aside, in 19 places (`text.txt`).
 
 **Printed corrections.** I.4 leaves 278-279, in
-`apparatus/josh/corrections.txt`. Leaf 279 goes on with corrections to Judges
-and Ruth, which have not been applied to those books' leaf files.
+`apparatus/josh/corrections.txt`. Leaf 279 goes on with those of Judges and
+Ruth, in `apparatus/judg/corrections.txt` and `apparatus/ruth/corrections.txt`,
+applied to those books' leaf files after their proofreading.
 
 ### Fragments collated in the prefaces
 
@@ -562,6 +563,7 @@ ours, for the edition gives it none but K:
 | `apparatus/exod/corrections.txt`, `apparatus/lev/corrections.txt` | The same for Exodus and Leviticus (I.4 leaves 275-276). |
 | `apparatus/num/corrections.txt`, `apparatus/deut/corrections.txt` | The same for Numbers and Deuteronomy (I.4 leaves 276-278). |
 | `apparatus/josh/corrections.txt` | The same for Joshua (I.4 leaves 278-279). |
+| `apparatus/judg/corrections.txt`, `apparatus/ruth/corrections.txt` | The same for Judges and Ruth (I.4 leaf 279). |
 | `apparatus/<book>/text.txt` (Exodus to Joshua) | The edition's own words where ours (B*'s) are others, for counting occurrences. |
 | `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
