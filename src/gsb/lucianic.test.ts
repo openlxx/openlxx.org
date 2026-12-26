@@ -154,6 +154,37 @@ describe("rule 4", () => {
     expect(() => unit("19:8", "54", "7")).toThrow(/but no unit/u);
   });
 
+  it("reads a manuscript named by hand from Holmes–Parsons where Brooke–McLean's note is not on our word (#457)", () => {
+    const words = ["ἀπὸ", "Γαβααθαμωρὰ"].map((word, i) => ({
+      ref: "judg.7.1",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    // (Brooke–McLean's lemmas are γαβααθ and αμωρα: neither is our word)
+    const { cites: cited } = cites(
+      "holmes-parsons",
+      "judg",
+      [
+        row(
+          "judg|7:1|1|1|1|Γαβααθαμωραὶ|7:1|2|Γαβααθαμωρὰ|54|substitution||του βωμου του Αβορε||ok"
+        ),
+      ],
+      new Map([["7:1", words]]),
+      [{ book: "judg", from: "1:1", to: "21:25" }],
+      dictionary([])
+    );
+    const read = (reading: string) => {
+      const [u] = decide("judg", "7:1", words, cited, () => true, [
+        { book: "judg", ref: "7:1", words: "2", reading },
+      ]);
+      return [u.result, u.reading];
+    };
+    expect(read("54")).toEqual(["adopted", "του βωμου του Αβορε"]);
+    expect(read("w")[0]).toBe("not applied");
+  });
+
   it("reads the words put into a gap by the number they take there, `1.1` after word 1 (#455)", () => {
     const words = ["τοῦ", "πορευθῆναι", "αὐτόν"].map((word, i) => ({
       ref: "judg.19.8",
@@ -181,6 +212,92 @@ describe("rule 4", () => {
     expect(units("1.1")).toEqual(["adopted", "not applied"]);
     expect(units("3")).toEqual(["not applied", "adopted"]);
     expect(() => units("1")).toThrow(/but no unit/u);
+  });
+
+  it("puts a Brooke–McLean note on the word its lemma spells otherwise, in the verse it stands under (#457)", () => {
+    const verses = (ref: string, text: string) =>
+      new Map([
+        [
+          ref,
+          text.split(" ").map((word, i) => ({
+            ref: `2kgdms.${ref.replace(":", ".")}`,
+            n: i + 1,
+            pre: "",
+            word,
+            post: "",
+          })),
+        ],
+      ]);
+    // our words S-E the note of LEMMA is put on, in a verse of TEXT; null: not placed
+    const on = (lemma: string, text: string) => {
+      const { cites: cited, unplaced } = cites(
+        "brooke-mclean",
+        "2kgdms",
+        [row(`2kgdms|13:9|150|1|1|${lemma}||||o|substitution||λογος||unmatched`)],
+        verses("13:9", text),
+        [{ book: "2kgdms", from: "10:1", to: "24:25" }],
+        dictionary([])
+      );
+      expect(cited.length + unplaced.length).toBe(1);
+      return cited[0] ? [cited[0].s, cited[0].e, cited[0].seq] : null;
+    };
+    expect(on("ηθελησεν", "καὶ οὐκ ἠθέλησε φαγεῖν")).toEqual([3, 3, ["λογος"]]);
+    // `2°`: the second of two spellings of a name (13:29)
+    expect(on("αβεσσαλωμ 2°", "τοῦ Ἀβεσσαλὼν καθὰ Ἀβεσσαλώμ")).toEqual([4, 4, ["λογος"]]);
+    // a verse divided otherwise: the words are ours as printed (4 Kgdms 4:6)
+    expect(on("εως — σκευη", "ἕως ἐπλήσθησαν τὰ σκεύη καὶ")).toEqual([1, 4, ["λογος"]]);
+    // one word of the edition's that we write as two (24:6), and its article that we lack (Judg 9:42)
+    expect(on("δανειδαν", "εἰς Δὰν Εἰδὰν καὶ")).toEqual([2, 3, ["λογος"]]);
+    expect(on("τον αγρον", "ὁ λαὸς εἰς ἀγρόν")).toEqual([4, 4, ["λογος"]]);
+    // a name with a letter more at its start (15:21), and a word our spelling ends in ν (23:19)
+    expect(on("σεθθει", "ἀπεκρίθη Ἐθθεὶ τῷ")).toEqual([2, 2, ["λογος"]]);
+    expect(on("ηλθεν", "τριῶν οὐκ ἦλθε")).toEqual([3, 3, ["λογος"]]);
+    // a word of ours too short to know by its spelling (2:13), or two that would do
+    expect(on("εν", "ἐξῆλθον ἐκ Χεβρών")).toBeNull();
+    expect(on("ηθελησεν", "ἠθέλησε καὶ ἠθέλησε")).toBeNull();
+  });
+
+  it("puts a reading for words of two verses in the verse it is printed under, and leaves the rest out of the other (#457)", () => {
+    const words = (ref: string, text: string): [string, GreekWord[]] => [
+      ref,
+      text.split(" ").map((word, i) => ({
+        ref: `judg.${ref.replace(":", ".")}`,
+        n: i + 1,
+        pre: "",
+        word,
+        post: "",
+      })),
+    ];
+    const verses = new Map([
+      words("5:10", "ἐφ’ ὁδῷ διηγεῖσθε"),
+      words("5:11", "ἀπὸ φωνῆς ἀνακρουομένων"),
+      words("5:12", "ἐξεγείρου"),
+    ]);
+    const cited = (line: string) => {
+      const { cites: out, unplaced } = cites(
+        "brooke-mclean",
+        "judg",
+        [row(line)],
+        verses,
+        [{ book: "judg", from: "1:1", to: "21:25" }],
+        dictionary([])
+      );
+      return [...out.map((c) => [c.verse, c.s, c.e, c.seq]), ...unplaced.map((r) => r.status)];
+    };
+    const lemma = "διηγεισθε απο φωνης|5:10|3-5:11#2|διηγεῖσθε ἀπὸ φωνῆς|g";
+    expect(cited(`judg|5:11|1|1|1|${lemma}|substitution||φθεγξασθε φωνην||ok`)).toEqual([
+      ["5:10", 3, 3, []],
+      ["5:11", 1, 2, ["φθεγξασθε", "φωνην"]],
+    ]);
+    expect(cited(`judg|5:10|1|1|1|${lemma}|substitution||φθεγξασθε φωνην||ok`)).toEqual([
+      ["5:10", 3, 3, ["φθεγξασθε", "φωνην"]],
+      ["5:11", 1, 2, []],
+    ]);
+    // an omission over two verses is a gap in the manuscript, not a reading
+    expect(cited(`judg|5:10|1|1|1|${lemma}|omission|om|||ok`)).toEqual(["spans two verses"]);
+    // and with a whole verse between them the words are not two verses' end and start
+    const far = "διηγεισθε — εξεγειρου|5:10|3-5:12#1|διηγεῖσθε — ἐξεγείρου|g";
+    expect(cited(`judg|5:10|1|1|1|${far}|substitution||λογος||ok`)).toEqual(["spans two verses"]);
   });
 
   it("adopts the group's reading where two or more agree; b is 19 and 108", () => {

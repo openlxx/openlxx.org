@@ -19,6 +19,8 @@ import {
   splitSigla,
   splitTop,
 } from "./brooke-mclean.js";
+import { matchBySpelling } from "./holmes-parsons.js";
+import { editDistance, matchLemma } from "./swete-apparatus.js";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
 import { type ApparatusRow, readApparatusRows, resolveReading, wordSpan } from "./witnesses.js";
 
@@ -451,16 +453,97 @@ function sequence(
   return [s, e, words];
 }
 
+const formsOf = (ws: readonly GreekWord[] | undefined): readonly string[] =>
+  (ws ?? []).map((w) => w.word);
+
+/**
+ * (#457) Where our verse has a Brooke–McLean lemma that is not our text word
+ * for word: as printed, in the verse of that number (the rows go by Swete's
+ * page, which may divide there otherwise); by its spelling (`ηθελησεν`, our
+ * ἐθέλησεν), also as one word we write as two; or without an article we lack.
+ * Null where that is not one place, or for a word too short to know so.
+ */
+function placeOfLemma(lemma: string, ours: readonly string[]): readonly [number, number] | null {
+  const as = (text: string): readonly [number, number] | null => {
+    const m = matchLemma(text.split(/\s+/u), ours);
+    return "fail" in m || m.spans.length !== 1 ? null : m.spans[0];
+  };
+  const exact = as(lemma);
+  if (exact || lemma.length < 5) return exact;
+  // (one letter apart, wherever it stands: σεθθει, our Ἐθθεί)
+  const near = (text: string) => editDistance([...spelling(text)], [...spelling(lemma)]) <= 1;
+  const runs = ours.flatMap((w, i) => [
+    ...(near(w) ? [[i + 1, i + 1] as const] : []),
+    ...(i + 1 < ours.length && near(w + ours[i + 1]) ? [[i + 1, i + 2] as const] : []),
+  ]);
+  return (
+    matchBySpelling(lemma, ours) ??
+    (runs.length === 1 ? runs[0] : as(lemma.replace(/^(?:ο|η|οι|αι|τ\p{L}{1,2}) /u, "")))
+  );
+}
+
+/** A Brooke–McLean row whose lemma is not our text word for word, on our words where they are found (`placeOfLemma`). */
+function onOurWords(
+  r: ApparatusRow,
+  verses: ReadonlyMap<string, readonly GreekWord[]>
+): ApparatusRow {
+  if (r.status !== "unmatched") return r;
+  const ours = formsOf(verses.get(r.ref));
+  const at = placeOfLemma(r.lemma, ours);
+  return at
+    ? {
+        ...r,
+        common: r.ref,
+        words: `${at[0]}-${at[1]}`,
+        matched: ours.slice(at[0] - 1, at[1]).join(" "),
+        status: "ok",
+      }
+    : r;
+}
+
+/**
+ * (#457) A row on the end of one verse and the start of the next, as a row in
+ * each: the reading whole in the verse the note stands under, the lemma's
+ * words left out of the other. (An omission over two verses is a gap in
+ * the manuscript, a copyist's slip as a rule, and no reading: it stays
+ * unplaced.)
+ */
+function splitVerses(
+  r: ApparatusRow,
+  verses: ReadonlyMap<string, readonly GreekWord[]>
+): readonly ApparatusRow[] {
+  const [s, next, e] = wordSpan(r.words) ?? [0, null, 0];
+  if (next === null || r.kind !== "substitution") return [r];
+  const refs = [...verses.keys()];
+  if (refs.indexOf(next) !== refs.indexOf(r.common) + 1) return [r];
+  const part = (common: string, first: number, last: number): ApparatusRow => {
+    const own = common === (r.ref === next ? next : r.common);
+    return {
+      ...r,
+      common,
+      words: `${first}-${last}`,
+      matched: formsOf(verses.get(common))
+        .slice(first - 1, last)
+        .join(" "),
+      ...(own ? {} : { kind: "omission", op: "om", reading: "", marks: "" }),
+    };
+  };
+  return [part(r.common, s, formsOf(verses.get(r.common)).length), part(next, 1, e)];
+}
+
 /** Every Lucianic citation in BOOK's rows of one edition, on verses in a revised stretch; and the rows that cannot be placed. */
 export function cites(
   edition: Edition,
   book: string,
-  rows: readonly ApparatusRow[],
+  printedRows: readonly ApparatusRow[],
   verses: ReadonlyMap<string, readonly GreekWord[]>,
   stretches: readonly Stretch[],
   dict: Dictionary,
   leaves: ReadonlyMap<number, BmLeafFacts> = new Map()
 ): { cites: Cite[]; unplaced: ApparatusRow[]; lacking: ReadonlySet<string> } {
+  const rows = printedRows
+    .map((r) => (edition === "brooke-mclean" ? onOurWords(r, verses) : r))
+    .flatMap((r) => splitVerses(r, verses));
   const out: Cite[] = [];
   const unplaced: ApparatusRow[] = [];
   // the manuscripts each Brooke–McLean note names, for `rell` and `omn`
@@ -549,7 +632,7 @@ export function cites(
       sequence(row, ours, ours, span[0], span[2]!, dict, edition === "holmes-parsons", note);
     const got = put(r);
     const inside =
-      edition === "brooke-mclean"
+      edition === "brooke-mclean" && r.op !== "om"
         ? leaves.get(Number(r.leaf))?.printed.get(`${r.line}:${r.note} ${r.witness}`)
         : undefined;
     const whole = inside ? put({ ...r, kind: "substitution", reading: inside.join(" ") }) : got;
@@ -1013,10 +1096,21 @@ export function decide(
     const decided = `${because || why}; decided in text/decisions.tsv`;
     if (read1.reading === "B")
       return { ...unit, adopted: null, result: "not applied", why: decided };
-    const theirs = own.get(read1.reading);
+    // (Holmes–Parsons' where Brooke–McLean's note could not be put on our words, and
+    // left the manuscript with B's: Judg 7:1)
+    const printed = own.get(read1.reading);
+    const theirs =
+      printed && keyOf(printed, lo, hi, ours) === bKey
+        ? (alt.get(read1.reading) ?? printed)
+        : printed;
     if (!theirs) throw new Error(`${book} ${verse} ${read1.words}: no reading of ${read1.reading}`);
     const key = keyOf(theirs, lo, hi, ours);
-    const like = [...own].filter(([, v]) => keyOf(v, lo, hi, ours) === key).map(([ms]) => ms);
+    const like = [
+      ...new Set([
+        ...(theirs === printed ? [] : [read1.reading]),
+        ...[...own].filter(([, v]) => keyOf(v, lo, hi, ours) === key).map(([ms]) => ms),
+      ]),
+    ];
     return {
       ...unit,
       adopted: key === bKey ? null : theirs,

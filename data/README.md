@@ -580,11 +580,26 @@ departs from Swete only by rule 2.
   manuscripts in full, and Holmes–Parsons prints readings sent in by many
   hands. A manuscript that is silent reads B, so silence is never an agreed
   reading. Where Brooke–McLean itself divides the group, the rule above holds.
+- **A note on words not quite ours (#457).** Brooke–McLean's rows leave a
+  lemma that is not our word `unmatched`; rule 4 still puts the note on our
+  words where the place is plain: the words stand as printed in our verse of
+  that number (4 Kgdms 4:6, which Swete's page divides otherwise); the lemma
+  is one place's word in another spelling (`ηθελησεν`, our ἐθέλησεν,
+  2 Kgdms 13:9), or is two of our words written as one (`δανειδαν`, 24:6);
+  or it has an article ours lacks (`τον αγρον`, Judg 9:42). A lemma under
+  five letters, or one with two such places, stays unplaced.
+- **A reading for the end of one verse and the start of the next (#457)**
+  stands whole in the verse the note is printed under, and the lemma's words
+  are left out of the other (Judg 5:10-11 and 5:13-14, 2 Kgdms 23:5-6,
+  4 Kgdms 22:18-19). An omission over two verses is a gap in the manuscript,
+  not a reading, and stays unplaced.
 - **Where the text left would not read (#455).** A unit is settled by itself,
   so B's words can be left beside a reading adopted next to them that needs the
   group's (Judg 3:11 had "forty years fifty"). Such a place is read as one
   manuscript of the group by `read 54`, which can name the gap after a word
-  too (`5.1`, the words put in after word 5: 2 Kgdms 20:7 `τῷ λαῷ`). The
+  too (`5.1`, the words put in after word 5: 2 Kgdms 20:7 `τῷ λαῷ`). Where
+  Brooke–McLean's note could not be put on our words and so leaves that
+  manuscript with B's, it is read as Holmes–Parsons has it (Judg 7:1, #457). The
   rest of the units "the two editions disagree" keep B.
 - **Not applied, and reported:** readings that change only spelling (a name
   in -εαι for our -εε, Βηρσάβεαι, is one); a
@@ -594,7 +609,7 @@ departs from Swete only by rule 2.
   keep as a mark, `⟦εγενετο b⟧`; a corrector's or a
   margin's reading is not the manuscript's text and is left out); notes
   that cannot be put on our words (Holmes–Parsons' Sixtine lemmas our text
-  lacks, a reading across two verses, an abbreviation that does not
+  lacks, an omission across two verses, an abbreviation that does not
   resolve); and whole verses left out, moved or added (`22:41-51 om
   boc₂e₂`, 4 Kgdms 13:12-13 and 13:23): those are for the owner, and a
   manuscript is no witness in verses it leaves out. Holmes–Parsons notes
