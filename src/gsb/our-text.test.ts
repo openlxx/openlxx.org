@@ -1,9 +1,12 @@
 // Our text (#222): rule 2 leaves out the words a manuscript has under the
 // asterisk, by the owner's rulings of 2026-12-25, and records each one.
 
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { asteriskedSpans, bookText } from "./asterisked.js";
-import { type Decision, NOT_ALONE, ourText, reportOf, rule2 } from "./our-text.js";
+import { type Decision, NOT_ALONE, ourText, readAccents, reportOf, rule2 } from "./our-text.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import type { ApparatusRow } from "./witnesses.js";
 
@@ -167,5 +170,34 @@ describe("reportOf", () => {
     const met = reportOf([book], () => new Set(["job.1.1#3"]));
     expect(met.report.split("\n")[2].split("\t")[10]).toBe("rule 4, applied");
     expect(met.counts.split("\n")[1]).toBe("job\t3\t0\t2\t1\t0\t0\t1\t3\t1");
+  });
+});
+
+describe("readAccents (#444)", () => {
+  const read = (...rows: readonly string[]) => {
+    const dir = mkdtempSync(join(tmpdir(), "gsb-accents-"));
+    try {
+      const path = join(dir, "accents.tsv");
+      writeFileSync(path, ["form\tref\tn\tnote", ...rows].join("\n") + "\n");
+      return [...readAccents(path)];
+    } finally {
+      rmSync(dir, { recursive: true });
+    }
+  };
+
+  it("reads a form for every place, for one verse and for one word of it", () => {
+    expect(
+      read("# names", "Ἰλά\t\t\ta name", "ἢ\t2kgdms.19.42\t", "ἤ\tjudg.18.19\t9.2\tor")
+    ).toEqual([
+      ["ιλα", "Ἰλά"],
+      ["η 2kgdms.19.42", "ἢ"],
+      ["η judg.18.19 9.2", "ἤ"],
+    ]);
+  });
+
+  it("refuses a place that is not a word put in, and two rows for one place", () => {
+    expect(() => read("ἤ\tjudg.18.19\t9")).toThrow(/expected form, ref/u);
+    expect(() => read("ἤ\t\t9.1")).toThrow(/expected form, ref/u);
+    expect(() => read("ἤ\t\t", "ἦ\t\t")).toThrow(/two rows for η/u);
   });
 });

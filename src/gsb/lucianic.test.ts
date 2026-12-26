@@ -5,17 +5,23 @@
 import { describe, expect, it } from "vitest";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import {
+  type Accents,
   type Asterisked,
   type BmLeafFacts,
+  type GreekWord,
   LUCIANIC,
   type Unit,
+  accentKey,
   applyUnits,
   cites,
   decide,
   dictionary,
   groupOf,
+  lexical,
   lucianicOutputs,
+  seat,
   spelling,
+  unsettled,
 } from "./lucianic.js";
 import type { ApparatusRow } from "./witnesses.js";
 
@@ -198,14 +204,14 @@ describe("rule 4", () => {
       ["b", "o"].map((w) => bm(w, "ποιησω|10:2|1|Ποιήσω|W|addition|pr|και||ok"))
     );
     expect(report[0][4]).toBe("adopted");
-    expect(text).toContain("10\t2\tκαί Ποιήσω");
+    expect(text).toContain("10\t2\tκαὶ Ποιήσω");
   });
 
   it("gives a left-out word's closing point to the words put in for it", () => {
     const { text } = run(
       ["b", "o"].map((w) => bm(w, "ναας|10:2|6|Ναάς|W|substitution||αυτου||ok"))
     );
-    expect(text).toContain("10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ Αυτου.\n");
+    expect(text).toContain("10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ αυτου.\n");
   });
 
   it("keeps a closing point before words put in ahead of the next word (4 Kgdms 4:3)", () => {
@@ -213,16 +219,16 @@ describe("rule 4", () => {
       ["b", "o"].map((w) => `2kgdms|10:3|150|1|2|${rest.replace("W", w)}`);
     // `pr και` on μη: the καί opens the next clause
     const pr = run(at("μη|10:3|3|μὴ|W|addition|pr|και||ok"));
-    expect(pr.text).toContain("10\t3\tσκεύη κενά· καί μὴ ὀλιγώσῃς.\n");
+    expect(pr.text).toContain("10\t3\tσκεύη κενά· καὶ μὴ ὀλιγώσῃς.\n");
     // words put in for κενα take its point; the καί put in ahead of μη does not
     const both = run([
       ...at("κενα|10:3|2|κενά|W|substitution||ἀγγεῖα καινα||ok"),
       ...at("μη|10:3|3|μὴ|W|addition|pr|και||ok"),
     ]);
-    expect(both.text).toContain("10\t3\tσκεύη ἀγγεῖα καινα· καί μὴ ὀλιγώσῃς.\n");
-    // `+ και` after κενα: words put in after the word take its point
+    expect(both.text).toContain("10\t3\tσκεύη ἀγγεῖα καινα· καὶ μὴ ὀλιγώσῃς.\n");
+    // `+ και` after κενα: a point does not follow a καί (#444)
     const plus = run(at("κενα|10:3|2|κενά|W|addition|+|και||ok"));
-    expect(plus.text).toContain("10\t3\tσκεύη κενά καί· μὴ ὀλιγώσῃς.\n");
+    expect(plus.text).toContain("10\t3\tσκεύη κενά· καὶ μὴ ὀλιγώσῃς.\n");
   });
 
   it("puts the point before the καί that stays, of `καὶ [ἀνὴρ δυνάμεως· καὶ]` (4 Kgdms 9:16)", () => {
@@ -353,5 +359,140 @@ describe("rule 4", () => {
     expect(report.slice(4, 8)).toEqual(["adopted", "", "54 59 w", "75 82"]);
     expect(out.get("data/text/07-judg.tsv")).toContain("Καὶ εγενηθη μετὰ");
     expect(out.has("data/reports/lucianic-kingdoms.tsv")).toBe(false);
+  });
+});
+
+describe("the accents of the adopted words (#444)", () => {
+  /** VERSE of 2 Kingdoms 10:2 with each change [its slots, the words put in, in CHANGES], its accents from OURS and TABLE. */
+  const adopt = (
+    verse: string,
+    changes: readonly (readonly [lo: number, hi: number, put: string])[],
+    ours: readonly string[] = [],
+    table: readonly string[] = []
+  ) => {
+    const words: GreekWord[] = verse.split(" ").map((w, i) => ({
+      ref: "2kgdms.10.2",
+      n: i + 1,
+      pre: "",
+      word: w.replace(/[·.,;]$/u, ""),
+      post: /[·.,;]$/u.exec(w)?.[0] ?? "",
+    }));
+    const accents: Accents = new Map(
+      table.map((l) => {
+        const [f, ref = "", n = ""] = l.split(" ");
+        return [accentKey(f, ref, n), f];
+      })
+    );
+    // words LO to HI left out, PUT put in after them (LO > HI: only put in, after HI)
+    const units = changes.map(([lo, hi, put]) => ({
+      ...({} as Unit),
+      verse: "10:2",
+      lo: Math.min(2 * lo - 1, 2 * hi),
+      hi: 2 * hi,
+      adopted: new Map([
+        ...Array.from({ length: Math.max(hi - lo + 1, 0) }, (_, i) => [2 * (lo + i) - 1, "-"]),
+        ...(put ? [[2 * hi, put]] : []),
+      ] as [number, string][]),
+      leads: new Map<number, string>(),
+    }));
+    const { verses, provenance } = applyUnits(
+      "2kgdms",
+      words,
+      units,
+      dictionary([...words.map((w) => w.word), ...ours]),
+      new Map(),
+      accents
+    );
+    return {
+      text: verses.split("\n")[1].split("\t")[2],
+      form: provenance
+        .split("\n")
+        .filter((l) => l.includes("\tadded\t"))
+        .map((l) => l.split("\t").at(-1)),
+      faults: unsettled([provenance], accents),
+    };
+  };
+
+  it("reads a form as a lexicon has it, and seats it before the next word", () => {
+    expect(["καὶ", "οἶκόν", "ἐστιν", "εἰσήνεγκάν"].map(lexical)).toEqual([
+      "καί",
+      "οἶκον",
+      "ἐστιν",
+      "εἰσήνεγκαν",
+    ]);
+    expect(seat("καί", "ἦλθεν")).toBe("καὶ");
+    expect(seat("καί", null)).toBe("καί");
+    expect(seat("οἶκον", "μου")).toBe("οἶκόν");
+    expect(seat("ἄνθρωπος", "τις")).toBe("ἄνθρωπός");
+    expect(seat("λόγος", "μου")).toBe("λόγος");
+    expect(seat("θεός", "μου")).toBe("θεός");
+    expect(seat("τίς", "ἐρεῖ")).toBe("τίς");
+    expect(seat("τῷ", "οἴκῳ")).toBe("τῷ");
+  });
+
+  it("gives a word of ours in the same place its accent, then our one form, then the table's", () => {
+    // ἦν stands in the place; elsewhere the letters are also ἤν
+    const same = adopt("καὶ ἦν ἐκεῖ", [[1, 2, "ην"]], ["ἤν"]);
+    expect(same).toEqual({ text: "ἦν ἐκεῖ", form: ["ours"], faults: [] });
+    expect(adopt("καὶ ἐκεῖ", [[2, 1, "λογοσ"]], ["λόγος", "λόγος"]).form).toEqual(["corpus"]);
+    const two = adopt("καὶ ἐκεῖ", [[2, 1, "ην"]], ["ἤν", "ἦν"]);
+    expect(two.form).toEqual(["printed"]);
+    expect(two.faults).toEqual([
+      "ην (2kgdms.10.2 1.1): our text does not settle its accent; add its form",
+    ]);
+    expect(adopt("καὶ ἐκεῖ", [[2, 1, "ην"]], ["ἤν", "ἦν"], ["ἦν"])).toEqual({
+      text: "καὶ ἦν ἐκεῖ",
+      form: ["table"],
+      faults: [],
+    });
+  });
+
+  it("takes the table's form for one word before its form for every place, and as it is written", () => {
+    const table = ["ἦν", "Ἣν 2kgdms.10.2 1.1"];
+    expect(adopt("καὶ ἐκεῖ", [[2, 1, "ην ην"]], [], table).text).toBe("καὶ Ἣν ἦν ἐκεῖ");
+  });
+
+  it("names a word without an accent and a row no word uses", () => {
+    expect(adopt("καὶ ἐκεῖ", [[2, 1, "αββα"]], [], ["αββα", "λόγος"]).faults).toEqual([
+      "αββα (2kgdms.10.2 1.1): no accent; add its form",
+      "λόγος (λογοσ): no adopted word takes this row; take it out",
+    ]);
+    // (an enclitic, a proclitic and an elided word need none)
+    expect(adopt("καὶ ἐκεῖ", [[2, 1, "ουκ δι’ μου"]], ["οὐκ", "δι’", "μου"]).faults).toEqual([]);
+  });
+
+  it("gives a word that opens a speech the capital of the word it replaces, and no other word", () => {
+    const ours = ["ἰδοὺ", "πορεύου", "ὅτι"];
+    expect(adopt("εἶπεν Ἰδοὺ ἥκει", [[2, 2, "πορευου οτι"]], ours).text).toBe(
+      "εἶπεν Πορεύου ὅτι ἥκει"
+    );
+    expect(adopt("εἶπεν Δαυεὶδ ἥκει", [[2, 2, "οτι"]], ours).text).toBe("εἶπεν ὅτι ἥκει");
+  });
+
+  it("writes Κύριος where no article stands before it, as Swete does", () => {
+    const ours = ["κύριος", "ὁ", "μου", "κύριε"];
+    const of = (put: string) => adopt("εἶπεν ἥκει", [[2, 1, put]], ours).text;
+    expect(of("κυριοσ")).toBe("εἶπεν Κύριος ἥκει");
+    expect(of("ο κυριοσ")).toBe("εἶπεν ὁ κύριος ἥκει");
+    expect(of("κυριε μου")).toBe("εἶπεν κύριέ μου ἥκει");
+  });
+
+  it("does not leave a point after a word that leads the next, or before a pronoun", () => {
+    const ours = ["μὴ", "καὶ", "διότι", "κυρίου", "πλὴν", "ἀλλὰ", "πόλιν", "δι’", "οὓς"];
+    const of = (verse: string, lo: number, hi: number, put: string) =>
+      adopt(verse, [[lo, hi, put]], ours).text;
+    // 2 Kgdms 24:14, 4 Kgdms 9:16
+    expect(of("σφόδρα, εἰς χεῖρας", 2, 1, "και")).toBe("σφόδρα, καὶ εἰς χεῖρας");
+    expect(of("ἐπορεύθη Ἰσραήλ, ὅτι Ἰωρὰμ", 2, 3, "πολιν διοτι")).toBe(
+      "ἐπορεύθη πόλιν, διότι Ἰωρὰμ"
+    );
+    expect(of("Σαλμανά, ἐν οἷς ὠνειδίσατε", 2, 3, "δι’ ουσ")).toBe("Σαλμανά, δι’ οὓς ὠνειδίσατε");
+    // 2 Kgdms 16:4
+    expect(of("τοῦ βασιλέως, μου", 2, 2, "κυριου")).toBe("τοῦ κυρίου μου");
+    // 2 Kgdms 13:26, 18:18: none after a word that opens a speech, or a preposition of ours
+    expect(of("Ἀβεσσαλώμ Μή, πορευθήτω", 2, 2, "αλλα")).toBe("Ἀβεσσαλώμ Ἀλλὰ πορευθήτω");
+    expect(of("στήλην ἐν ᾗ ἐλήμφθη, τῇ κοιλάδι", 3, 4, "")).toBe("στήλην ἐν τῇ κοιλάδι");
+    // 4 Kgdms 10:21: of the points before a καί of ours, the last left out
+    expect(of("Ἰσραὴλ Καὶ νῦν, πάντες. ἦλθον", 3, 4, "")).toBe("Ἰσραὴλ. Καὶ ἦλθον");
   });
 });
