@@ -9,6 +9,7 @@ import {
   coverage,
   type GreekWord,
   type Group,
+  onWords,
   literalAlignment,
   storedGroups,
   type StoredGroup,
@@ -146,7 +147,10 @@ export async function draftAlignment(
   const versions = from ? await listVersions(db, { refs: [verse.ref] }) : [];
   const rows = from ? await listAlignment(db, { refs: [verse.ref] }) : [];
   const base = versions.find((v) => v.number === from);
-  const groups = rows.filter((r) => r.number === from);
+  const groups = onWords(
+    rows.filter((r) => r.number === from),
+    verse.words.map((w) => w.n)
+  );
   const source =
     base && groups.length ? { text: base.text, groups } : literalAlignment(verse.segments);
   return versionAlignment(verse, text, carryOver(source, text));

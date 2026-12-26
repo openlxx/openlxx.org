@@ -13,6 +13,7 @@ import {
   reviewHref,
   STUDY,
   toStudy,
+  type Departure,
   type Lemma,
   type StudyChapter,
   type StudyVerse,
@@ -20,7 +21,15 @@ import {
   type Variant,
 } from "./page";
 import { Options } from "./Options";
-import { compare, firstHand, manuscriptOf, SWETE, witnessesOf, type Source } from "./compare";
+import {
+  compare,
+  firstHand,
+  manuscriptOf,
+  SWETE,
+  sweteWords,
+  witnessesOf,
+  type Source,
+} from "./compare";
 import { FootnoteList, FootnoteText, MarkedWords, shownNotes } from "./Footnotes";
 import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
 
@@ -34,12 +43,13 @@ export function LayerNote({
 }: {
   verses: { english: string | null; readable: string | null }[];
 }) {
-  const missing = verses.filter((v) => v.english !== null && v.readable === null).length;
+  const translated = verses.filter((v) => v.english !== null);
+  const missing = translated.filter((v) => v.readable === null).length;
   return (
     <p className="note layer-note">
       {missing === 0
         ? "The readable English is the review council's accepted text."
-        : missing === verses.length
+        : missing === translated.length
           ? "No verse of this chapter has accepted readable English yet, so the literal is shown."
           : "Only the verses the review council has accepted have readable English; elsewhere, the literal is shown."}
     </p>
@@ -170,8 +180,15 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         {anyVariants && (
           <p className="note">
             A dotted underline marks a word where other manuscripts read otherwise, from the notes
-            at the foot of Swete’s page; choose the word to see their readings. The text stays
-            Swete’s.
+            at the foot of Swete’s page; choose the word to see their readings.
+          </p>
+        )}
+        {verses.some((v) => v.departures) && (
+          <p className="note">
+            The Greek is Swete’s text, except where a note under a verse says ours differs. Origen
+            put an asterisk (※) before what he added to the Septuagint; where a Greek manuscript
+            still has his mark, our text leaves those words out. “Manuscripts” shows them as Swete
+            prints them.
           </p>
         )}
         {anyCoverage && (
@@ -343,48 +360,53 @@ function VerseView({
         )}
       </div>
       <div className="vbody">
-        <GreekWords
-          verse={verse}
-          onKeyDown={onWordsKey}
-          word={(w, i, text) =>
-            !ready ? (
-              <span className={variantsOf(w.n).length ? "w v" : "w"}>{text}</span>
-            ) : (
-              <button
-                type="button"
-                data-n={w.n}
-                ref={(el) => {
-                  buttons.current[i] = el;
-                }}
-                className={
-                  "w" +
-                  (variantsOf(w.n).length ? " v" : "") +
-                  (open?.n === w.n ? " pointed" : "") +
-                  (speaking === w.n ? " speaking" : "")
-                }
-                tabIndex={i === current ? 0 : -1}
-                aria-expanded={open?.n === w.n}
-                aria-controls={open?.n === w.n ? detailsId : undefined}
-                onFocus={() => setCurrent(i)}
-                onPointerEnter={(e) => {
-                  if (e.pointerType === "mouse" && !anyPinned)
-                    setOpen({ anchor, n: w.n, pinned: false });
-                }}
-                onClick={() =>
-                  setOpen(open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true })
-                }
-              >
-                {text}
-                {variantsOf(w.n).length > 0 && (
-                  <span className="visually-hidden" lang="en">
-                    , other manuscripts differ
-                  </span>
-                )}
-              </button>
-            )
-          }
-        />
-        {verse.english === null ? (
+        {words.length > 0 && (
+          <GreekWords
+            verse={verse}
+            onKeyDown={onWordsKey}
+            word={(w, i, text) =>
+              !ready ? (
+                <span className={variantsOf(w.n).length ? "w v" : "w"}>{text}</span>
+              ) : (
+                <button
+                  type="button"
+                  data-n={w.n}
+                  ref={(el) => {
+                    buttons.current[i] = el;
+                  }}
+                  className={
+                    "w" +
+                    (variantsOf(w.n).length ? " v" : "") +
+                    (open?.n === w.n ? " pointed" : "") +
+                    (speaking === w.n ? " speaking" : "")
+                  }
+                  tabIndex={i === current ? 0 : -1}
+                  aria-expanded={open?.n === w.n}
+                  aria-controls={open?.n === w.n ? detailsId : undefined}
+                  onFocus={() => setCurrent(i)}
+                  onPointerEnter={(e) => {
+                    if (e.pointerType === "mouse" && !anyPinned)
+                      setOpen({ anchor, n: w.n, pinned: false });
+                  }}
+                  onClick={() =>
+                    setOpen(
+                      open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true }
+                    )
+                  }
+                >
+                  {text}
+                  {variantsOf(w.n).length > 0 && (
+                    <span className="visually-hidden" lang="en">
+                      , other manuscripts differ
+                    </span>
+                  )}
+                </button>
+              )
+            }
+          />
+        )}
+        <TextNote verse={verse} />
+        {words.length === 0 ? null : verse.english === null ? (
           <p className="en missing">Not yet translated.</p>
         ) : (
           <VerseEnglish
@@ -513,6 +535,58 @@ export function GreekWords({
 const listed = (xs: readonly string[]) =>
   xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
 
+/** Why a departure of our text stands: rule 2 of data/README.md, "Our text", or the manuscripts it follows. */
+const because = ({ rule, witness }: Departure) =>
+  rule === "#222 rule 2" ? `under Origen’s asterisk (※) in ${witness}` : `after ${witness}`;
+
+/**
+ * Under a verse where our text is not Swete's (#452): the words of his it
+ * leaves out, puts in or corrects, and why; or that it does not have the
+ * verse. Nothing where the two are the same.
+ */
+export function TextNote({ verse }: { verse: Pick<StudyVerse, "words" | "departures"> }) {
+  const all = verse.departures ?? [];
+  if (!all.length) return null;
+  // Runs of words with nothing of ours between them, those of one kind and reason together.
+  const ours = new Map(verse.words.map((w) => [w.n, w.word]));
+  const text = (d: Departure) =>
+    d.status === "corrected"
+      ? `${ours.get(d.n)} (${d.swete})`
+      : ((d.status === "added" ? ours.get(d.n) : d.swete) ?? "");
+  const groups = new Map<string, { of: Departure; words: string }>();
+  all.forEach((d, i) => {
+    const key = [d.status, d.rule, d.witness].join("\t");
+    const [group, prev] = [groups.get(key), all[i - 1]];
+    const joined =
+      prev !== undefined &&
+      [prev.status, prev.rule, prev.witness].join("\t") === key &&
+      !verse.words.some((w) => prev.n < w.n && w.n < d.n);
+    groups.set(key, {
+      of: d,
+      words: group ? group.words + (joined ? " " : " … ") + text(d) : text(d),
+    });
+  });
+  const none = verse.words.length === 0;
+  const said = {
+    omitted: none ? "Swete prints " : "leaves out ",
+    added: "puts in ",
+    corrected: "reads (Swete’s word in brackets) ",
+  };
+  return (
+    <p className="note text-note">
+      {none ? "Our text does not have this verse. " : "Our text "}
+      {[...groups.values()].map(({ of, words }, i) => (
+        <Fragment key={i}>
+          {i > 0 && "; "}
+          {(i === 0 || !none) && said[of.status]}
+          <span lang="grc">{words}</span>, {because(of)}
+        </Fragment>
+      ))}
+      .
+    </p>
+  );
+}
+
 /**
  * A verse's witnesses (#217), a disclosure under it: from Swete's notes, each
  * manuscript's readings in the verse, and where a manuscript is not covered,
@@ -522,9 +596,10 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
   const c = verse.coverage;
   if (!c) return null;
   const variants = verse.variants ?? [];
+  const printed = sweteWords(verse);
   const byMs = new Map<string, { siglum: string; words: string; t: string }[]>();
   for (const v of variants) {
-    const words = verse.words
+    const words = printed
       .filter((w) => v.from <= w.n && w.n <= v.to)
       .map((w) => w.word)
       .join(" ");
@@ -822,7 +897,7 @@ function EditionNotes({
       <p>{intro}</p>
       <ul>
         {notes.map((v, i) => {
-          const words = verse.words
+          const words = sweteWords(verse)
             .filter((w) => v.from <= w.n && w.n <= v.to)
             .map((w) => w.word)
             .join(" ");
@@ -842,7 +917,7 @@ function EditionNotes({
   );
 }
 
-/** One reading of a manuscript on our WORDS, said as what it does: `Βηθλεεμ for Βαιθλέεμ`, `omits και`. */
+/** One reading of a manuscript on Swete's WORDS, said as what it does: `Βηθλεεμ for Βαιθλέεμ`, `omits και`. */
 function WitnessReading({ words, t }: { words: string; t: string }) {
   const ours = <span lang="grc">{words}</span>;
   if (t === "=") return <>{ours} as printed</>;
@@ -897,7 +972,7 @@ export function SenseText({ s }: { s: Lemma["senses"][number] }) {
  */
 export const detailsOf = (
   chapter: Pick<StudyChapter, "lemmas" | "parses">,
-  verse: Pick<StudyVerse, "words" | "variants">,
+  verse: Pick<StudyVerse, "words" | "departures" | "variants">,
   word: StudyWord
 ) => ({
   word,
@@ -907,7 +982,9 @@ export const detailsOf = (
     .filter((v) => v.from <= word.n && word.n <= v.to)
     .map((v) => ({
       ...v,
-      words: verse.words.filter((w) => v.from <= w.n && w.n <= v.to).map((w) => w.word),
+      words: sweteWords(verse)
+        .filter((w) => v.from <= w.n && w.n <= v.to)
+        .map((w) => w.word),
     })),
 });
 
@@ -929,7 +1006,7 @@ export function WordDetails({
   word: StudyWord;
   lemma: Lemma | undefined;
   parse: string | undefined;
-  /** Swete's apparatus notes on this word, with the words of our text each is on. */
+  /** Swete's apparatus notes on this word, with the words he prints that each is on. */
   variants?: (Variant & { words: string[] })[];
   onClose: () => void;
   /** More about the word where it is shown: on the review pages, its threads. */

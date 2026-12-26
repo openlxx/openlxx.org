@@ -38,7 +38,7 @@ import {
   isContRef,
   literalSegments,
   readBooks,
-  readGreekTable,
+  readBookText,
   readableText,
   readLiteralChapter,
   readTranslation,
@@ -48,7 +48,7 @@ import {
   translationDir,
 } from "../gsb/translation.js";
 import type { Db } from "./auth.js";
-import { type Aligned, alignedSegments } from "./alignment.js";
+import { type Aligned, alignedSegments, onWords } from "./alignment.js";
 import { diffWords } from "./diff.js";
 import { parseFootnotes, plainText } from "./footnotes.js";
 import { listAlignment } from "./queries/versions_sql.js";
@@ -298,7 +298,7 @@ export type ExportResult =
   | { readonly kind: "exported"; readonly files: readonly string[]; readonly verses: number };
 
 /**
- * Exports the book ID: when every verse in its Greek table has an accepted
+ * Exports the book ID: when every verse our text has (#452) has an accepted
  * version, writes its chapter files and records the export. Paths are
  * relative to the repository root, the current directory.
  */
@@ -308,7 +308,12 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
   if (!book) return { kind: "unknown", ids: books.map((b) => bookField(b, "id")) };
   const table = greekTablePath(book);
   if (!existsSync(table)) return { kind: "untranscribed", table };
-  const refs = [...new Set(readGreekTable(table).map(([ref]) => ref))];
+  const ours = new Map(
+    readBookText(book).verses.flatMap(([ref, ws]) =>
+      ws.length ? [[ref, ws.map((w) => Number(w.n))] as const] : []
+    )
+  );
+  const refs = [...ours.keys()];
   const accepted = await listAcceptedText(db, { refs });
   const text = new Map(accepted.map((a) => [a.ref, a.text]));
   const missing = refs.filter((r) => !text.has(r));
@@ -322,7 +327,10 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
   // The council's alignment of each aligned accepted version (#203).
   const council = new Map(
     accepted.flatMap((a) => {
-      const own = groups.filter((g) => g.ref === a.ref && g.number === a.number);
+      const own = onWords(
+        groups.filter((g) => g.ref === a.ref && g.number === a.number),
+        ours.get(a.ref)!
+      );
       return a.aligned && own.length
         ? [[a.ref, { text: plainText(a.text), groups: own }] as const]
         : [];
@@ -346,7 +354,10 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
             own ? readableSegments(own) : alignReadable(segs, plainText(text.get(r)!)),
             text.get(r)!
           ),
-          notes: notes.get(r) ?? [],
+          // (a note on a word our text no longer has is on the verse)
+          notes: (notes.get(r) ?? []).map((n) =>
+            typeof n === "string" || !("word" in n) || ours.get(r)!.includes(n.word) ? n : n.note
+          ),
         };
       });
     const entries = exportChapter(exists ? readTranslation(path) : [], verses);

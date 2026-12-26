@@ -8,8 +8,8 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
-import { compare, kindOf, SWETE, witnessesOf } from "./src/compare.js";
-import { CompareWitnesses, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
+import { compare, kindOf, SWETE, sweteWords, witnessesOf } from "./src/compare.js";
+import { CompareWitnesses, TextNote, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
 import { bmExtant, bmLacking, describeTag, readStudy, verseCoverage } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -437,6 +437,82 @@ describe("the study edition from the database", () => {
       ["εἶπεν", "εἶπεν", "εἶπεν", "εἶπεν", "ειπαν", "ειπαν"],
       ["αὐτῷ", "αυτοις", "αυτοις", "αυτοις", "?", "?"],
     ]);
+  });
+
+  it("shows our text, says what it leaves out and why, and compares Swete's whole (#452)", async () => {
+    const [genesis2, job36] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Genesis 2" || c.title === "Job 36")
+    );
+    const verse = (c: StudyChapter, v: string) =>
+      c.items.find((i) => i.kind === "verse" && i.verse === v) as StudyVerse;
+    // Genesis 2:4: Κύριος is left out; its number, 13, is not used again.
+    const v4 = verse(genesis2, "4");
+    expect(v4.words.slice(11, 14).map((w) => [w.n, w.word])).toEqual([
+      [12, "ἐποίησεν"],
+      [14, "ὁ"],
+      [15, "θεὸς"],
+    ]);
+    const html = (v: StudyVerse) =>
+      renderToString(<TextNote verse={v} />).replaceAll("<!-- -->", "");
+    expect(html(v4)).toMatch(
+      /Our text leaves out <span lang="grc">Κύριος<\/span>, under Origen’s asterisk \(※\) in \S+\.<\/p>/
+    );
+    const swete = (v: StudyVerse) =>
+      compare(v, [SWETE, "A"])
+        .flatMap((p) => p.cells[0].words ?? [])
+        .join(" ");
+    expect(swete(v4)).toContain("ἐποίησεν Κύριος ὁ θεὸς");
+    // Job 36:7: the whole verse is out, its place and Swete's words still there.
+    const v7 = verse(job36, "7");
+    expect(v7.words).toEqual([]);
+    expect(html(v7)).toContain("Our text does not have this verse. Swete prints ");
+    expect(sweteWords(v7).length).toBe(v7.departures!.length);
+    expect(swete(v7)).toBe(v7.departures!.map((d) => d.swete).join(" "));
+    const page = renderToString(<App page={{ kind: "study", chapter: job36 }} />);
+    expect(page).toContain('id="job-36-7"');
+    expect(page).not.toContain("Not yet translated.");
+    expect(html(genesis1.items[0] as StudyVerse)).toBe("");
+  });
+
+  it("takes words put in and corrected, numbered between Swete's (#452)", () => {
+    const words = [
+      { n: 1, word: "καὶ" },
+      { n: 1.001, word: "οὗτος" },
+      { n: 1.002, word: "ἦν" },
+      { n: 3, word: "ἀνήρ" },
+      { n: 5, word: "μέγας" },
+    ];
+    const rule = "#222 rule 4";
+    const departures = [
+      { n: 1.001, status: "added", swete: null, rule, witness: "82" },
+      { n: 1.002, status: "added", swete: null, rule, witness: "82" },
+      { n: 2, status: "omitted", swete: "ἐγένετο", rule, witness: "82" },
+      { n: 4, status: "omitted", swete: "ὁ", rule, witness: "82" },
+      { n: 5, status: "corrected", swete: "μέγας·", rule, witness: "82" },
+    ];
+    const verse = {
+      words,
+      departures,
+      coverage: { text: "B", collated: ["A"], lacking: [] },
+      variants: [{ from: 2, to: 3, readings: [["ην ανηρ", ["A"]]] }],
+    } as unknown as StudyVerse;
+    expect(sweteWords(verse).map((w) => w.word)).toEqual(["καὶ", "ἐγένετο", "ἀνήρ", "ὁ", "μέγας·"]);
+    expect(compare(verse, [SWETE, "A"]).map((p) => p.cells.map((c) => c.words!.join(" ")))).toEqual(
+      [
+        ["καὶ", "καὶ"],
+        ["ἐγένετο ἀνήρ", "ην ανηρ"],
+        ["ὁ μέγας·", "ὁ μέγας·"],
+      ]
+    );
+    expect(
+      renderToString(<TextNote verse={verse} />)
+        .replaceAll("<!-- -->", "")
+        .replace(/<[^>]+>/g, "")
+    ).toBe(
+      "Our text puts in οὗτος ἦν, after 82; leaves out ἐγένετο … ὁ, after 82; " +
+        "reads (Swete’s word in brackets) μέγας (μέγας·), after 82."
+    );
   });
 
   it("never shows a witness's silence as agreement (#217)", () => {

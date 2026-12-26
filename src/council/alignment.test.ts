@@ -8,6 +8,7 @@ import {
   formKey,
   leftToAlign,
   literalAlignment,
+  onWords,
   storedGroups,
 } from "./alignment.js";
 
@@ -202,5 +203,20 @@ describe("the alignment editor", () => {
     expect(applyAlign(start, "supplied", { greek: [3], readable: [3] }, all)).toMatch(
       /no Greek behind it/
     );
+  });
+});
+
+describe("onWords", () => {
+  it("takes words the verse no longer has out of their groups (#452)", () => {
+    const groups = [
+      { greek: [1, 2], readable: [1] },
+      { greek: [3], readable: [2, 3] },
+      { greek: [], readable: [4] },
+    ];
+    expect(onWords(groups, [1, 4])).toEqual([
+      { greek: [1], readable: [1] },
+      { greek: [], readable: [4] },
+    ]);
+    expect(onWords(groups, [1, 2, 3])).toEqual(groups);
   });
 });

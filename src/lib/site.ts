@@ -31,6 +31,7 @@ import {
   alignmentProblem,
   carryOver,
   type Group,
+  onWords,
 } from "../council/alignment.js";
 import { readableWords } from "../council/anchors.js";
 import {
@@ -448,9 +449,10 @@ export function reviewRoute(
                           aligned,
                           ...(fromAi && { fromAi }),
                           ...(one?.ref && {
-                            groups: groups
-                              .filter((g) => g.ref === ref && g.number === number)
-                              .map((g) => ({ greek: g.greek, readable: g.readable })),
+                            groups: onWords(
+                              groups.filter((g) => g.ref === ref && g.number === number),
+                              (one.words ?? []).map((w) => w.n)
+                            ).map((g) => ({ greek: g.greek, readable: g.readable })),
                           }),
                         },
                       ],
@@ -616,8 +618,9 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
     const base = Math.max(0, Math.trunc(Number(body.base)) || 0);
     // The version the text was written from: its alignment carries over (#199).
     const from = Math.max(0, Math.trunc(Number(body.from)) || 0);
+    // (a verse our text does not have, #452, has no form, and takes no version)
     const error = versionProblem(text);
-    if (error || !ref) {
+    if (error || !ref || !item?.words?.length) {
       await show(
         {
           draft: {
@@ -631,7 +634,7 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
       return;
     }
     const db = (req as Request<Dependencies>).deps.council;
-    const verse = { ref, words: item?.words ?? [], segments: item?.segments ?? [] };
+    const verse = { ref, words: item.words, segments: item.segments ?? [] };
     // Started from a suggested verse (#202): its alignment carries over instead.
     const prefill = parsePrefill(body.prefill, verse);
     const { number, saved } = await saveVersion(db, {
@@ -874,7 +877,7 @@ export function suggestHandler(
     const chapter = await find(book!, label!);
     const index = chapter?.items.findIndex((i) => i.verse !== undefined && i.verse === verse) ?? -1;
     const item = chapter?.items[index];
-    if (!chapter || !item?.ref) {
+    if (!chapter || !item?.ref || !item.words?.length) {
       next();
       return;
     }

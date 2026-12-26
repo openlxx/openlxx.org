@@ -1,5 +1,5 @@
 // The compare view (#217): a verse's witnesses side by side. Each witness's
-// words are our text with its readings from its edition's notes applied,
+// words are Swete's text (not ours, which leaves words of his out, #452) with its readings from its edition's notes applied,
 // place by place, and each place is marked against the first witness picked.
 // The editions stay apart: A in Swete's notes and A in Brooke–McLean's are two
 // witnesses, never merged. A witness its edition doesn't collate in full on
@@ -9,6 +9,24 @@ import type { StudyVerse, Variant } from "./page";
 
 /** Swete's printed text, the first column by default. */
 export const SWETE = "Swete";
+
+/**
+ * The verse as Swete prints it, which every edition's notes are matched to:
+ * our words without those we put in, and with those we leave out or correct (#452).
+ */
+export function sweteWords(
+  verse: Pick<StudyVerse, "words" | "departures">
+): { n: number; word: string }[] {
+  const changed = new Map(verse.departures?.map((d) => [d.n, d]));
+  return [
+    ...verse.words.filter((w) => !changed.has(w.n)),
+    ...[...changed.values()].flatMap(({ n, swete }) =>
+      swete === null ? [] : [{ n, word: swete }]
+    ),
+  ]
+    .map(({ n, word }) => ({ n, word }))
+    .sort((a, b) => a.n - b.n);
+}
 
 export type Kind = "substitution" | "omission" | "addition" | "transposition";
 
@@ -21,7 +39,7 @@ export interface Cell {
   abbreviated: boolean;
 }
 
-/** A stretch of the verse (our words FROM..TO), with each picked witness's words there. */
+/** A stretch of the verse (Swete's words FROM..TO), with each picked witness's words there. */
 export interface Place {
   from: number;
   to: number;
@@ -188,15 +206,16 @@ export function kindOf(ref: readonly string[], w: readonly string[]): Kind | nul
 }
 
 /**
- * A verse's places for the witnesses PICKED (SWETE, or a witness's id): our
+ * A verse's places for the witnesses PICKED (SWETE, or a witness's id): Swete's
  * words cut where any picked witness's readings start and end (notes that
  * overlap are one place), each witness's words there, and how they differ
  * from the first picked witness's.
  */
 export function compare(verse: StudyVerse, picked: readonly string[]): Place[] {
   const byId = new Map(witnessesOf(verse).map((w) => [w.id, w]));
-  const ours = new Map(verse.words.map((w) => [w.n, w.word]));
-  const last = verse.words.at(-1)?.n ?? 0;
+  const printed = sweteWords(verse);
+  const swete = new Map(printed.map((w) => [w.n, w.word]));
+  const last = printed.at(-1)?.n ?? 0;
   // Each picked witness's first-hand readings, edition by edition, in note order.
   const notes = (["swete", "brooke-mclean", "holmes-parsons"] as const).flatMap((source) =>
     notesOf(verse, source).flatMap((v) =>
@@ -220,18 +239,18 @@ export function compare(verse: StudyVerse, picked: readonly string[]): Place[] {
         : [...acc, [n.from, n.to]];
     }, []);
   const cuts = spans.flatMap(([f, t]) => [f, t + 1]);
-  const bounds = [...new Set([verse.words[0]?.n ?? 1, ...cuts, last + 1])].sort((a, b) => a - b);
+  const bounds = [...new Set([printed[0]?.n ?? 1, ...cuts, last + 1])].sort((a, b) => a - b);
   const places = bounds
     .slice(0, -1)
     .map((from, i) => ({ from, to: bounds[i + 1] - 1 }))
     .filter((p) => p.from <= p.to);
   return places.map(({ from, to }) => {
     const words = picked.map((ms): Omit<Cell, "kind"> => {
-      const base = Array.from({ length: to - from + 1 }, (_, i) => ours.get(from + i) ?? "");
+      const base = Array.from({ length: to - from + 1 }, (_, i) => swete.get(from + i) ?? "");
       if (ms === SWETE) return { words: base, abbreviated: false };
       const here = notes.filter((n) => n.ms === ms && n.from >= from && n.to <= to);
       if (!here.length) return { words: byId.get(ms)?.full ? base : null, abbreviated: false };
-      // Each of our words with what the witness reads before, for and after it.
+      // Each of Swete's words with what the witness reads before, for and after it.
       // ponytail: overlapping readings of one witness apply in note order, the later winning.
       const slots = base.map((w) => ({ pre: [] as string[], word: [w], post: [] as string[] }));
       const abbreviated = here.some((n) => n.resolved === null);

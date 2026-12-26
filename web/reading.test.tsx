@@ -41,6 +41,21 @@ describe("the reading text from the database", () => {
     expect(html).toContain('<a href="/review/">Review</a>');
   });
 
+  it("keeps the place of a verse our text does not have, and says so (#452)", () => {
+    const chapter = reading.chapters.find((c) => c.title === "Job 36")!;
+    const html = renderToString(<App page={{ kind: "chapter", chapter }} />).replaceAll(
+      "<!-- -->",
+      ""
+    );
+    expect(html).toContain('id="job-36-7"');
+    expect(html).toContain(
+      'Our text does not have this verse · <a href="/study/job/36/#job-36-7">See why<'
+    );
+    expect(html.match(/Our text does not have this verse/g)!.length).toBe(
+      chapter.items.filter((i) => i.kind === "verse" && i.greek === "").length
+    );
+  });
+
   it("shows an approved verse's readable English, and marks the rest", () => {
     const chapter = reading.chapters.find((c) => c.title === "Genesis 1")!;
     const items = chapter.items.map((i, n) =>

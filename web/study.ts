@@ -11,7 +11,7 @@ import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
 import { BM_BOOKS, wholeWitnesses } from "../src/gsb/brooke-mclean.js";
 import { familiesAt, type FamilyRow } from "../src/gsb/families.js";
-import { witnessId, type Source } from "./src/compare.js";
+import { sweteWords, witnessId, type Source } from "./src/compare.js";
 
 /**
  * The editions besides Swete's apparatus (#217), each shown on its own in
@@ -29,6 +29,7 @@ import {
   type Chapter,
   type ChapterLink,
   type Coverage,
+  type Departure,
   type Lemma,
   type StudyChapter,
   type StudyVerse,
@@ -84,6 +85,9 @@ export interface VariantRow {
   /** Set where the lemma runs on into the next verse: the variant runs to this verse's end. */
   last_ref: string | null;
 }
+
+/** A text_departures row: where our text is not Swete's (#452). */
+export type DepartureRow = { ref: string } & Departure;
 
 /** Kinds that read something other than our text. */
 const DIFFERS = ["substitution", "omission", "addition", "transposition"];
@@ -256,6 +260,17 @@ export async function queryStudy(
      WHERE b.slug IN (SELECT value FROM json_each(?))`,
     slugs
   );
+  // Where our text is not Swete's, and why (#452).
+  const departures = await db.all<DepartureRow[]>(
+    `SELECT d.ref, d.n, d.status, d.swete, coalesce(d.rule, '') AS rule, coalesce(d.witness, '') AS witness
+     FROM text_departures d
+     JOIN verses v ON v.ref = d.ref
+     JOIN books b ON b.id = v.book
+     WHERE b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, d.n`,
+    slugs,
+    ...ids
+  );
   return assembleStudy(
     chapters,
     words,
@@ -267,7 +282,8 @@ export async function queryStudy(
     new Set(gathered.map((g) => `${g.source} ${g.book}`)),
     bmExtant(bmLeaves),
     bmLacking(bmLeaves),
-    families
+    families,
+    departures
   );
 }
 
@@ -442,7 +458,8 @@ export function assembleStudy(
   extant: ReadonlyMap<string, string[]> = new Map(),
   /** The manuscripts that omit each verse, by its notes (`bmLacking`). */
   lacking: ReadonlyMap<string, string[]> = new Map(),
-  familyRows: readonly FamilyRow[] = []
+  familyRows: readonly FamilyRow[] = [],
+  departureRows: readonly DepartureRow[] = []
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
   const variantsOf = groupBy(
@@ -458,6 +475,7 @@ export function assembleStudy(
       ),
     ])
   );
+  const departuresOf = groupBy([...departureRows], (r) => r.ref);
   const segsOf = groupBy(segmentRows, (r) => r.ref);
   const sensesOf = groupBy(senseRows, (r) => r.lemma);
   const file = (f: string | null) => (f && audioFiles.has(f) ? f : undefined);
@@ -514,18 +532,18 @@ export function assembleStudy(
           notes: notes.length ? notes : undefined,
         };
       });
-      const variants = verseVariants(variantsOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0);
+      const departures = (departuresOf.get(item.ref) ?? []).map(
+        ({ n, status, swete, rule, witness }): Departure => ({ n, status, swete, rule, witness })
+      );
+      // The editions' notes are on Swete's words, so they end where his verse does.
+      const last = sweteWords({ words, departures }).at(-1)?.n ?? 0;
+      const variants = verseVariants(variantsOf.get(item.ref) ?? [], last);
       // The other editions: their notes where the book is gathered, null
       // where the edition covers the book but it is not gathered yet.
       const book = item.ref.split(".")[0];
       const others = EDITIONS.flatMap((e): [string, Variant[] | null][] =>
         gathered.has(`${e.source} ${book}`)
-          ? [
-              [
-                e.field,
-                verseVariants(othersOf.get(e.source)?.get(item.ref) ?? [], words.at(-1)?.n ?? 0),
-              ],
-            ]
+          ? [[e.field, verseVariants(othersOf.get(e.source)?.get(item.ref) ?? [], last)]]
           : e.covers(book)
             ? [[e.field, null]]
             : []
@@ -542,6 +560,7 @@ export function assembleStudy(
         draft: item.draft,
         lines: item.lines,
         words,
+        ...(departures.length && { departures }),
         segments: segs.map((s) => ({ text: s.text, ns: nums(s.ns) })),
         // Only where the segments spell the readable text the verse prints.
         readableSegments:

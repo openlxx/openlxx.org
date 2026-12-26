@@ -49,8 +49,17 @@ export interface ApiVerse {
   readonly swete: string | null;
   /** The English Bible number, "psalm.23.1"; null where English has none. */
   readonly english: string | null;
+  /** Our text; "" where it does not have the verse (#452). */
   readonly greek: string;
   readonly words: readonly ApiWord[];
+  /** Where our text is not Swete's: a word of his left out or corrected, or one put in (swete null), and why. */
+  readonly departures: readonly {
+    readonly n: number;
+    readonly status: string;
+    readonly swete: string | null;
+    readonly rule: string | null;
+    readonly witness: string | null;
+  }[];
   /** The literal layer, with each segment's Greek word numbers. */
   readonly literal: {
     readonly text: string;
@@ -368,6 +377,11 @@ async function readChapter(
      WHERE s.layer = 'literal' AND s.ref IN (SELECT value FROM json_each(?)) ORDER BY s.ref, s.seg`,
     refs
   );
+  const departures = await db.all<(ApiVerse["departures"][number] & { ref: string })[]>(
+    `SELECT ref, n, status, swete, rule, witness FROM text_departures
+     WHERE ref IN (SELECT value FROM json_each(?)) ORDER BY ref, n`,
+    refs
+  );
   return verses.map((v) => ({
     ref: v.ref,
     verse: v.verse,
@@ -377,6 +391,9 @@ async function readChapter(
     words: words
       .filter((w) => w.ref === v.ref)
       .map(({ ref, ...w }) => ({ id: `${ref}#${w.n}`, ...w })),
+    departures: departures
+      .filter((d) => d.ref === v.ref)
+      .map(({ n, status, swete, rule, witness }) => ({ n, status, swete, rule, witness })),
     literal:
       v.literal === null
         ? null

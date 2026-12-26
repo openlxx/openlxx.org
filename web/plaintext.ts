@@ -16,7 +16,7 @@ import { DATA, type DataFile } from "./src/page.js";
 
 export const TITLE =
   "Greek Source Bible (GSB), literal layer: a hyper-literal English translation of the Septuagint, " +
-  "Swete's text. Incomplete: only the verses translated so far are here, and untranslated verses " +
+  "Swete's text without the words Greek manuscripts mark with Origen's asterisk. Incomplete: only the verses translated so far are here, and untranslated verses " +
   "and books are left out. Words in square brackets are supplied, with no Greek word behind them. " +
   "Each line is the reference, the text, and the verse's number in English Bibles (empty where " +
   "they have none), separated by tabs. " +
