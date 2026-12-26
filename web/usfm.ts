@@ -425,7 +425,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "readable",
     about:
-      "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk.",
+      "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk, and with the Lucianic manuscripts' readings in parts of Kingdoms.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { poetry: number; text: string })[]>(
         `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref, ${POETRY}, t.text
@@ -446,7 +446,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "literal",
     about:
-      "literal layer: a hyper-literal English translation of the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk. Supplied words are marked as translator's additions.",
+      "literal layer: a hyper-literal English translation of the Septuagint, Swete's text without the words Greek manuscripts mark with Origen's asterisk, and with the Lucianic manuscripts' readings in parts of Kingdoms. Supplied words are marked as translator's additions.",
     async verses(db, book) {
       const rows = await db.all<
         {
@@ -476,7 +476,7 @@ export const EDITIONS: readonly Edition[] = [
   {
     name: "greek",
     about:
-      "Greek: Swete's Septuagint in our transcription, without the words Greek manuscripts mark with Origen's asterisk, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
+      "Greek: Swete's Septuagint in our transcription, without the words Greek manuscripts mark with Origen's asterisk and with the Lucianic manuscripts' readings in parts of Kingdoms, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { lines: string | null })[]>(
         `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref,

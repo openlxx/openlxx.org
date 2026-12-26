@@ -43,6 +43,24 @@ describe("anchor", () => {
     expect(anchor("literal", verse, 5, 4)).toEqual({ first: 4, last: 5, quote: "God" });
   });
 
+  it("anchors a word our text puts in by its number between two of Swete's (#452)", () => {
+    const added = {
+      words: [...verse.words.slice(0, 3), { n: 3.001, word: "Κύριος" }, ...verse.words.slice(3)],
+      segments: [...verse.segments, { text: "lord", ns: [3.001] }],
+    };
+    expect(anchor("greek", added, 3, 3.001)).toEqual({
+      first: 3,
+      last: 3.001,
+      quote: "ἐποίησεν Κύριος",
+    });
+    expect(anchor("literal", added, 3.001, 3.001)).toEqual({
+      first: 3.001,
+      last: 3.001,
+      quote: "lord",
+    });
+    expect(anchor("greek", added, 3.002, 3.002)).toMatch(/Choose/);
+  });
+
   it("anchors readable words by position in the version", () => {
     expect(anchor("readable", verse, 2, 3, "In  the\nbeginning God")).toEqual({
       first: 2,

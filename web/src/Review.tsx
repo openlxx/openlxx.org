@@ -627,7 +627,7 @@ function ReviewVerse({
             )}
           />
         )}
-        <TextNote verse={verse} />
+        <TextNote verse={verse} manuscripts={one} />
         {verse.words.length > 0 && (
           <dl className="layers">
             <div>

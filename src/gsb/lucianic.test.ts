@@ -392,6 +392,28 @@ describe("rule 4", () => {
     expect(spelling("ταπείνωσιν")).not.toBe(spelling("ταπεινώσει"));
   });
 
+  it("does not put our own word in for itself where a name ends in -αι for -ε (Βηρσάβεε, #452)", () => {
+    const greek = "ref\tn\tpre\tword\tpost\n2kgdms.10.2\t1\t\tΒηρσάβεε\t.\n";
+    const out = new Map(
+      lucianicOutputs(
+        () => greek,
+        [{ id: "2kgdms", stem: "10-2kgdms" }],
+        [{ book: "2kgdms", from: "10:1", to: "24:25" }],
+        dictionary(["Βηρσάβεε"]),
+        {
+          bm: () =>
+            ["𝑏", "o", "c₂", "e₂"].map((w) =>
+              row(bm(w, "βηρσαβεε|10:2|1|Βηρσάβεε|W|substitution||βηρσαβεαι||ok"))
+            ),
+          hp: () => [],
+          leaves: () => leaves,
+        }
+      )
+    );
+    expect(out.get("data/reports/lucianic-kingdoms.tsv")).toContain("not applied\tspelling only");
+    expect(out.get("data/text/10-2kgdms.words.tsv") ?? "").not.toContain("added");
+  });
+
   it("reads Judges with its own group, g l n o w and the uncials K and Z, into its own report", () => {
     expect(groupOf("judg").mss).toEqual(["54", "59", "75", "82", "w", "K", "Z"]);
     expect(groupOf("2kgdms").mss).toEqual(LUCIANIC);

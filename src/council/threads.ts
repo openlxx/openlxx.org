@@ -34,6 +34,11 @@ const whole = (value: unknown) => {
   const n = Number(value);
   return Number.isInteger(n) && n > 0 ? n : 0;
 };
+/** A word's number: whole, or for a Greek word our text puts in, 3.001 (#452); `anchor` checks it is in the verse. */
+const wordNumber = (value: unknown) => {
+  const n = Number(value);
+  return Number.isFinite(n) && n > 0 ? n : 0;
+};
 const council = (req: express.Request) => (req as Request<Dependencies>).deps.council;
 /** The verse's page, from a thread route under it. */
 const versePage = (req: express.Request) =>
@@ -54,8 +59,8 @@ export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
     const layer: Layer = LAYERS.includes(body.layer as Layer) ? (body.layer as Layer) : "verse";
     // Every word layer has its own word lists (START_<LAYER>, END_<LAYER>): only the chosen one's count.
     const [start, end, version] = [
-      whole(body[`start_${layer}`]),
-      whole(body[`end_${layer}`]),
+      wordNumber(body[`start_${layer}`]),
+      wordNumber(body[`end_${layer}`]),
       whole(body.version),
     ];
     const comment = cleanComment(text(body.body));

@@ -19,6 +19,8 @@ import {
   type StudyVerse,
   type StudyWord,
   type Variant,
+  listed,
+  manuscriptsOf,
 } from "./page";
 import { Options } from "./Options";
 import {
@@ -118,6 +120,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   useEffect(() => setReady(true), []);
   const verses = chapter.items.filter((i) => i.kind === "verse");
   const anyVariants = verses.some((v) => v.variants);
+  const follows = (rule: string) => verses.some((v) => v.departures?.some((d) => d.rule === rule));
   const anyCoverage = verses.some((v) => v.coverage);
   const openVerse = open ? verses.find((v) => v.anchor === open.anchor) : undefined;
   const openWord = openVerse?.words.find((w) => w.n === open!.n);
@@ -185,10 +188,12 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         )}
         {verses.some((v) => v.departures) && (
           <p className="note">
-            The Greek is Swete’s text, except where a note under a verse says ours differs. Origen
-            put an asterisk (※) before what he added to the Septuagint; where a Greek manuscript
-            still has his mark, our text leaves those words out. “Manuscripts” shows them as Swete
-            prints them.
+            The Greek is Swete’s text, except where a note under a verse says ours differs.
+            {follows(RULE_2) &&
+              " Origen put an asterisk (※) before what he added to the Septuagint; where a Greek manuscript still has his mark, our text leaves those words out."}
+            {follows(RULE_4) &&
+              " In this part of the book the manuscript Swete prints, B, has a revised text; where two or more of the Lucianic manuscripts, which keep an unrevised one, agree against it, our text follows them."}{" "}
+            “Manuscripts” shows the verse as Swete prints it.
           </p>
         )}
         {anyCoverage && (
@@ -301,7 +306,7 @@ function VerseView({
   }, [openN, verse.words]);
 
   const { anchor, words } = verse;
-  const variantsOf = (n: number) => verse.variants?.filter((v) => v.from <= n && n <= v.to) ?? [];
+  const variantsOf = (n: number) => notesOn(verse, n);
   const detailsId = `${anchor}-details`;
   const spoken = words.filter((w) => w.audio);
   // The English segments of the word pointed at, or being said, are marked too.
@@ -531,13 +536,16 @@ export function GreekWords({
   );
 }
 
-/** "A, F and ℵ". */
-const listed = (xs: readonly string[]) =>
-  xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
+/** Swete's apparatus notes on his word N of VERSE: none on a word our text puts in (3.001), which lies between his (#452). */
+const notesOn = (verse: Pick<StudyVerse, "variants">, n: number) =>
+  Number.isInteger(n) ? (verse.variants?.filter((v) => v.from <= n && n <= v.to) ?? []) : [];
+
+const RULE_2 = "#222 rule 2";
+const RULE_4 = "#222 rule 4";
 
 /** Why a departure of our text stands, by data/README.md, "Our text": rule 2, the manuscripts it follows, or (none) the words beside it. */
 const because = ({ rule, witness }: Departure) =>
-  rule === "#222 rule 2"
+  rule === RULE_2
     ? `under Origen’s asterisk (※) in ${witness}`
     : witness
       ? `after ${witness}`
@@ -545,12 +553,26 @@ const because = ({ rule, witness }: Departure) =>
 
 /**
  * Under a verse where our text is not Swete's (#452): the words of his it
- * leaves out, puts in or corrects, and why; or that it does not have the
- * verse. Nothing where the two are the same.
+ * leaves out or corrects, and why; or that it does not have the verse. Where
+ * it follows the Lucianic manuscripts (rule 4) most words may differ, so the
+ * note names the manuscripts, and each word's details say if it is not his.
+ * MANUSCRIPTS: whether “Manuscripts” (WitnessPanel) stands under the verse.
+ * Nothing where the two are the same.
  */
-export function TextNote({ verse }: { verse: Pick<StudyVerse, "words" | "departures"> }) {
-  const all = verse.departures ?? [];
-  if (!all.length) return null;
+export function TextNote({
+  verse,
+  manuscripts = true,
+}: {
+  verse: Pick<StudyVerse, "words" | "departures">;
+  manuscripts?: boolean;
+}) {
+  const departures = verse.departures ?? [];
+  if (!departures.length) return null;
+  const none = verse.words.length === 0;
+  const lucianic = none
+    ? []
+    : manuscriptsOf(departures.filter((d) => d.rule === RULE_4).map((d) => d.witness));
+  const all = lucianic.length ? departures.filter((d) => d.rule === RULE_2) : departures;
   // Runs of words with nothing of ours between them, those of one kind and reason together.
   const ours = new Map(verse.words.map((w) => [w.n, w.word]));
   const text = (d: Departure) =>
@@ -570,7 +592,6 @@ export function TextNote({ verse }: { verse: Pick<StudyVerse, "words" | "departu
       words: group ? group.words + (joined ? " " : " … ") + text(d) : text(d),
     });
   });
-  const none = verse.words.length === 0;
   const said = {
     omitted: none ? "Swete prints " : "leaves out ",
     added: "puts in ",
@@ -578,15 +599,27 @@ export function TextNote({ verse }: { verse: Pick<StudyVerse, "words" | "departu
   };
   return (
     <p className="note text-note">
-      {none ? "Our text does not have this verse. " : "Our text "}
-      {[...groups.values()].map(({ of, words }, i) => (
-        <Fragment key={i}>
-          {i > 0 && "; "}
-          {(i === 0 || !none) && said[of.status]}
-          <span lang="grc">{words}</span>, {because(of)}
-        </Fragment>
-      ))}
-      .
+      {lucianic.length > 0 && (
+        <>
+          Our text takes its readings here from the Lucianic{" "}
+          {lucianic.length === 1 ? "manuscript" : "manuscripts"} {listed(lucianic)}. Choose a word
+          to see whether Swete has it{manuscripts && "; “Manuscripts” shows his text"}.
+        </>
+      )}
+      {all.length > 0 && (
+        <>
+          {lucianic.length > 0 && " "}
+          {none ? "Our text does not have this verse. " : "Our text "}
+          {[...groups.values()].map(({ of, words }, i) => (
+            <Fragment key={i}>
+              {i > 0 && "; "}
+              {(i === 0 || !none) && said[of.status]}
+              <span lang="grc">{words}</span>, {because(of)}
+            </Fragment>
+          ))}
+          .
+        </>
+      )}
     </p>
   );
 }
@@ -982,14 +1015,12 @@ export const detailsOf = (
   word,
   lemma: word.lemma ? chapter.lemmas[word.lemma] : undefined,
   parse: word.tag ? chapter.parses[word.tag] : undefined,
-  variants: (verse.variants ?? [])
-    .filter((v) => v.from <= word.n && word.n <= v.to)
-    .map((v) => ({
-      ...v,
-      words: sweteWords(verse)
-        .filter((w) => v.from <= w.n && w.n <= v.to)
-        .map((w) => w.word),
-    })),
+  variants: notesOn(verse, word.n).map((v) => ({
+    ...v,
+    words: sweteWords(verse)
+      .filter((w) => v.from <= w.n && w.n <= v.to)
+      .map((w) => w.word),
+  })),
 });
 
 /**

@@ -173,6 +173,16 @@ export interface Departure {
   witness: string;
 }
 
+/** "A, F and ℵ". */
+export const listed = (xs: readonly string[]) =>
+  xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
+
+/** Every manuscript in WITNESSES (`19 108 82`), once each: those with a number by it, then the rest. */
+export const manuscriptsOf = (witnesses: readonly string[]) =>
+  [...new Set(witnesses.flatMap((w) => w.split(" ").filter(Boolean)))].sort(
+    (a, b) => (Number(a) || Infinity) - (Number(b) || Infinity) || a.localeCompare(b)
+  );
+
 export interface StudyVerse {
   kind: "verse";
   ref: string;
