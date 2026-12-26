@@ -49,20 +49,41 @@ export const bmStem = (book: string): string | undefined => {
   return b && bookFileStem(b);
 };
 
+/** Verses the edition numbers otherwise than Swete's page does: his number to its. */
+const BM_NUMBERS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  num: {
+    "6:27": "6:24",
+    "6:24": "6:25",
+    "6:25": "6:26",
+    "6:26": "6:27",
+    "10:35": "10:34",
+    "10:36": "10:35",
+    "10:34": "10:36",
+  },
+};
+
+/** BOOK's verses in our text (`sweteVersesOf`) by the edition's own numbers. */
+export function bmVerses(book: string): ReturnType<typeof sweteVersesOf> {
+  const { verses, common, starts } = sweteVersesOf(book);
+  const own = <T>(m: ReadonlyMap<string, T>) =>
+    new Map([...m].map(([ref, x]) => [BM_NUMBERS[book]?.[ref] ?? ref, x]));
+  return { verses: own(verses), common: common && own(common), starts: own(starts) };
+}
+
 /** BOOK's rows (ROWS_HEADER's columns) and each one's status. */
 export function bmRows(book: string): { rows: string[][]; status: string[] } {
   const leaves = readBmLeaves(book)
     .filter(([, l]) => l.file.done !== null)
     .map(([n, l]): [number, ApparatusFile] => [n, l.file]);
   const { verses, common } = bmText(book);
-  return apparatusRows(book, leaves, verses, common, sweteVersesOf(book).starts);
+  return apparatusRows(book, leaves, verses, common, bmVerses(book).starts);
 }
 
 /** BOOK's text with the edition's own words, from its `text.txt` and its daggers (`withDaggers`). */
 function bmText(book: string): ReturnType<typeof withDaggers> {
   const text = readBmText(book);
   const daggers = [...text.daggers, ...readBmLeaves(book).flatMap(([, l]) => l.daggers)];
-  const { verses, common } = sweteVersesOf(book);
+  const { verses, common } = bmVerses(book);
   const t = withDaggers(daggers, verses, common);
   return { ...t, problems: [...text.problems, ...t.problems] };
 }

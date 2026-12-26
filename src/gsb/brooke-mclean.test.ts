@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { bmCli, bmRows, bmStem } from "./brooke-mclean-cli.js";
+import { bmCli, bmRows, bmStem, bmVerses } from "./brooke-mclean-cli.js";
 import {
   BM_APPARATUS,
   BM_B_ALONE,
@@ -787,8 +787,8 @@ describe("Brooke–McLean's apparatus (#219)", () => {
   });
 
   it("lists in text.txt only words our text has otherwise, each found in it", () => {
-    for (const book of ["exod", "lev"]) {
-      const { verses, common } = sweteVersesOf(book);
+    for (const book of ["exod", "lev", "num", "deut"]) {
+      const { verses, common } = bmVerses(book);
       const { daggers, problems } = readBmText(book);
       expect(problems).toEqual([]);
       expect(daggers.length).toBeGreaterThan(50);
@@ -805,6 +805,23 @@ describe("Brooke–McLean's apparatus (#219)", () => {
       );
       expect(last.problems).toEqual([]);
     }
+  });
+
+  it("takes the edition's own numbers in Numbers 6:24-27 and 10:34-36, the rows ours", () => {
+    const { verses, common } = bmVerses("num");
+    const at = (ref: string) => [verses.get(ref)?.split(" ")[1], common?.get(ref)?.[0]?.[0]];
+    expect(["6:23", "6:24", "6:25", "6:26", "6:27"].map(at)).toEqual([
+      ["Ἀαρὼν", "6:23"],
+      ["ἐπιθήσουσιν", "6:27"],
+      ["σε", "6:24"],
+      ["ἐπιφάναι", "6:25"],
+      ["Κύριος", "6:26"],
+    ]);
+    expect(["10:34", "10:35", "10:36"].map(at)).toEqual([
+      ["ἐγένετο", "10:35"],
+      ["ἐν", "10:36"],
+      ["ἡ", "10:34"],
+    ]);
   });
 
   it("counts no manuscript in a range inside a passage its own note says it omits (Exod 40)", () => {

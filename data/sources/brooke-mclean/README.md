@@ -16,7 +16,8 @@ loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner
 proofreading pass on every page; the Octateuch later. Judges followed
 for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
 (2026-12-25) is the first book of the rest of the Octateuch, and Exodus and
-Leviticus follow it; Numbers, Deuteronomy and Joshua are to come.
+Leviticus follow it; Numbers and Deuteronomy (part I.3) are under way and
+Joshua is to come.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -188,7 +189,8 @@ What differs from the later parts:
   our ἀνὰ μέσον.
 - **Not transcribed:** I.4 leaf 12 collates five Greek fragments of Genesis
   that "came to our knowledge too late" (Munich 610, Oxyrhynchus 1166 and
-  1167, Rainer 1-3, on verses of chapters 16, 31, 37-40).
+  1167, Rainer 1-3, on verses of chapters 16, 31, 37-40), and I.3 leaf 10 a
+  sixth (Oxyrhynchus 1007, 2:7-3:8).
 
 **Printed corrections.** Leaf 171 corrects the notes, and so do later lists in
 I.3 (leaf 281) and I.4 (leaves 274-275). Those on Greek manuscripts are in
@@ -411,6 +413,80 @@ What differs from Kingdoms:
   the run `diglnptvw` at 5:5 is printed out of order and split `di
   glnptvw`; a missing `⟩` at 11:17 is closed.
 
+### Numbers and Deuteronomy (part I.3)
+
+The leaves: Numbers I.3 13-152 (printed pages 407-546), Deuteronomy 153-280
+(547-674; leaf L is page L+394 throughout). No leaf holds both books and
+neither has an appendix. The preface is leaves 9-11 (September 1911). It says
+"we have made no serious modifications in our method of presenting the
+evidence" (leaf 9), so what is said above of Exodus and Leviticus holds here
+too: the text is B's with the correctors' readings the edition prefers
+(`text.txt`), daggers, b with b′ and 𝑏 (`b*`, `bᵃ` and `bᵇ` are filed under
+b′), New Testament quotations and the page's own verse numbers. What is new:
+
+- **Uncials and fragments** (leaf 9). **Θ** is the Washington codex of
+  Deuteronomy and Joshua (5th century); its text is near that of g and n. It
+  is on the line of authorities from the first leaf of Deuteronomy, though
+  1:1-17 are lost in it. Type the Greek capital `Θ`: the parser takes it for a
+  siglum wherever it stands alone or in a run. The other Greek capitals are not
+  sigla but in `Δ₇`. **H** is a palimpsest in St Petersburg (Numbers), **K**
+  one in Leipzig (fragments of Numbers and Deuteronomy, and of Joshua and
+  Judges), **Δ₇** a fragment from Sinai (Num 32:29-30), in parentheses on its
+  leaf's line (136). **U₆**, a papyrus of Deut 32:3-6 and 8-10, is in the
+  preface's list alone: it is not on the lines of leaves 266 and 267 and no
+  note there cites it.
+- **K in Deuteronomy** "was omitted by mistake from the body of our notes"
+  (leaf 10). Its readings are printed on that leaf only: Deut 2:8-10, 2:15-19,
+  9:1-10, 18:21-19:1, 19:6-9, 21:8-12 and 21:17-19. It is on no line of
+  authorities, and its absence from the notes says nothing. They are in
+  `apparatus/deut/v1p3-0010.txt`: the page names K once, at the head, and the
+  file gives every note the siglum; where the page prints only K's word, the
+  `{ }` lemma is the edition's.
+- **Which uncials run where in Numbers**, from the margins: G 1:1-7:85,
+  11:18-18:2, 18:30-20:22, 25:2-26:3 and 29:12-36:13; H with many gaps to
+  36:13; K 5:17-18, 5:24-25, 7:18-47, 15:11-24, 27:1-29:2, 35:19-22 and
+  35:28-31; M all but 29:23-31:4; **S** (Codex Sinaiticus, a Roman S among the
+  uncials; the black-letter 𝔖 is a version) scraps in 5:26-7:20. **In
+  Deuteronomy:** Θ 1:18-5:16 and from 6:18; G 4:11-26, 7:13-17:14, 18:8-19:4
+  and 28:12-31:11; N all but 28:40-30:16; F's first hand all but 28:63-29:14,
+  where Fᵇ is cited.
+- **Minuscules missing for a while.** Numbers: j to 3:13 and 34:29-36:13, m
+  4:32-5:1, 7:71-78, 23:6-17 and 29:16-23, y 4:43-6:7, f 6:14-18:11, w
+  20:6-21:13, b₂ 22:5-11, r 25:3-26:9, u 27:11-28:24, h 29:11-30:2, 33:8-36
+  and 35:17-25. Deuteronomy: j to 1:3 and 9:2-12:3, v 1:22-41 and 13:3-19:6, h
+  11:21-12:1, 14:22-15:5, 15:18-17:2, 17:7-19:16, 20:11-21:5, 21:9-22,
+  23:25-26:15, 28:19-49 and 29:7-17, m 16:14-17:2 and 28:35-60, u
+  19:11-20:18, w from 34:9. d₂ is cited in both books in short stretches only
+  (Num 11:16-17, 11:24-29, 24:2-9, 24:17-18; Deut 1:8-17, 4:1-15, 5:1-10,
+  5:22-6:5, 6:13-18).
+- **The edition's text** differs from ours, spelling aside, in 126 places in
+  Numbers and 96 in Deuteronomy (`text.txt`). It has Deut 23:2, 23:12 and
+  25:16, which B* omits and our text lacks, so their notes stay unplaced.
+- **Verse numbers** are those of Swete's page, which the rows turn into ours
+  (the page's Num 1:24-35 are our 1:26-37, its 13:1 our 12:16, and its 16:37
+  ends inside our 16:38), but for seven verses: the edition's Num 6:24, 25,
+  26, 27 are Swete's 27, 24, 25, 26, and its 10:34, 35, 36 are his 35, 36, 34
+  (`BM_NUMBERS` in `src/gsb/brooke-mclean-cli.ts`). A leaf file and `text.txt`
+  have the page's numbers.
+- **`λ̥`**, a λ with a small ο below, is the sign for "the rest" (οἱ λοιποί),
+  the other translators, where a manuscript marks a word with it. It stays on
+  its witness: `v(sub λ̥)` (Num 10:6, 16:33, 20:6).
+- **Printed slip kept as printed:** `om και 1°—λεβωνα p*s` (Num 33:21), where
+  the edition's own word is λεμωνα.
+- **Holmes-Parsons numbers added** (leaf 9): 28 (Vat. Gr. 2122) and 46 (Paris,
+  Coislin Gr. 4). Inside ⟦ ⟧ the page prints these numbers without ⟨ ⟩, a
+  point before them where sigla go before: `om υμων 2° N .71`, `om υμων 3°
+  hp .71` (Deut 12:6). They are copied so.
+- **Versions, left out,** gain 𝔅ᵛ, 𝔓 with raised letters and 𝔖ᵐ (Masius).
+  `On` (the *Onomastica*) is a Father's work and goes too: it stands after
+  names (Num 33:18 `ραθμα Gckᵃ?x On`).
+- **The Three inside the main apparatus:** Deut 32:8 gives g's `+ α′ εις
+  ψηφον ... σ′ υιους ιη̅λ`, left out like the others.
+
+**Printed corrections.** I.3 leaf 282 prints the first list for these books and
+I.4 leaves 276-278 repeat it with more. `apparatus/num/corrections.txt` and
+`apparatus/deut/corrections.txt` follow I.4. II.1 and II.2 have none.
+
 ## Files
 
 | File | What |
@@ -418,7 +494,8 @@ What differs from Kingdoms:
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
 | `apparatus/gen/corrections.txt` | Genesis: the edition's own corrections to its notes on Greek manuscripts (I.1 leaf 171, I.3 leaf 281, I.4 leaves 274-275). |
 | `apparatus/exod/corrections.txt`, `apparatus/lev/corrections.txt` | The same for Exodus and Leviticus (I.4 leaves 275-276). |
-| `apparatus/exod/text.txt`, `apparatus/lev/text.txt` | The edition's own words where ours (B*'s) are others, for counting occurrences. |
+| `apparatus/num/corrections.txt`, `apparatus/deut/corrections.txt` | The same for Numbers and Deuteronomy (I.4 leaves 276-278). |
+| `apparatus/<book>/text.txt` (Exodus to Deuteronomy) | The edition's own words where ours (B*'s) are others, for counting occurrences. |
 | `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
