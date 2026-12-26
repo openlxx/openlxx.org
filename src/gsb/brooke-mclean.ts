@@ -60,7 +60,7 @@ export const BM_SCANS: Readonly<Record<string, string>> = {
  * ⟨ ⟩ from their edition); then its hand and doubt (`*`, `ᵃ`, `ᵇ`, `?`,
  * `ᵐᵍ`; with a point or a raised parenthesis in it, `Sᶜ·ᵃ`, `Bᵃ⁽ᵘⁱᵈ⁾ᵇ`).
  */
-const ONE = String.raw`(?:[A-Z𝐷][₀-₉]*′?|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²⁽⁾]|·(?=\p{Lm})|\p{Lm})*`;
+const ONE = String.raw`(?:[A-ZΘ𝐷][₀-₉]*′?|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²⁽⁾]|·(?=\p{Lm})|\p{Lm})*`;
 const SIGLA_RX = new RegExp(`^(?:-?${ONE}|\\.(?=[0-9]))+$`, "u");
 /** `rell` (the rest of the leaf's witnesses), `omn` (all), witnesses too. */
 const ALL = new Set(["rell", "omn"]);
@@ -76,7 +76,8 @@ const LATIN = new Set(
     " "
   )
 );
-const GREEK = /\p{Script=Greek}/u;
+/** A Greek letter; Θ alone is a siglum, the Washington codex of Deuteronomy and Joshua. */
+const GREEK = /(?!Θ)\p{Script=Greek}/u;
 /** Origen's signs (Genesis on; README, "Origen's signs"). */
 const SIGN = /[※÷]/u;
 /** One manuscript of a run with its own details, a sign among them: `G(sub ※)`, `v(mg)(sub ※)`. */
@@ -90,7 +91,7 @@ const NAMED_SIGN = /^((?:sub )?[※÷]) (\S+)$/u;
 export const bmManuscript = (w: string): string =>
   ALL.has(w)
     ? w
-    : (/^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Z𝐷]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w).replace("𝐷", "D");
+    : (/^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-ZΘ𝐷]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w).replace("𝐷", "D");
 
 /** Whether T, a token with its parentheses taken out, is a run of sigla; LAST: the reading's last run. */
 const isSigla = (t: string, last = false): boolean =>
@@ -129,7 +130,7 @@ const through = (a: string, b: string): string[] => {
  */
 export function expandWitnesses(s: string): string[] {
   // (b′ and the italic 𝑏 are b's place in the order: `𝑏-e` is 𝑏, c, d, e)
-  return [...s.matchAll(/([A-Z𝐷][₀-₉]*|Δ[₀-₉]+)|([a-z𝑏]₂?′?)-([a-z]₂?)|([a-z𝑏]₂?′?)/gu)].flatMap(
+  return [...s.matchAll(/([A-ZΘ𝐷][₀-₉]*|Δ[₀-₉]+)|([a-z𝑏]₂?′?)-([a-z]₂?)|([a-z𝑏]₂?′?)/gu)].flatMap(
     (m) =>
       m[2]
         ? [m[2], ...through(bmManuscript(m[2]).replace("𝑏", "b").replace("′", ""), m[3]).slice(1)]
@@ -144,7 +145,7 @@ export function expandWitnesses(s: string): string[] {
  * the page (`AFᵇMa-b₂`, `AF⁽*⁾ᵇMa-b₂`: F's first hand is lost there).
  */
 export const wholeWitnesses = (s: string): string[] =>
-  expandWitnesses(s.replace(/\([^()]*\)|[A-Z][⁽⁾*]*\p{Lm}+/gu, ""));
+  expandWitnesses(s.replace(/\([^()]*\)|[A-ZΘ][⁽⁾*]*\p{Lm}+/gu, ""));
 
 /**
  * The sigla of a run as printed (`MNdefh-kmpr-vyb₂`, `N*tv*`, `18.70.128`),
@@ -191,7 +192,7 @@ const unreadSigla = (toks: readonly string[]): string[] =>
       !u.endsWith(",") &&
       !GREEK.test(u.replace(/⟦.*⟧|Δ[₀-₉]+/gu, "")) &&
       !/^[IVXLC0-9—°]+$/u.test(u) &&
-      (/\p{Lm}|\S⟦/u.test(u) || /[A-Z𝐷].+/u.test(u.replace(/[*?]+$/u, "")))
+      (/\p{Lm}|\S⟦/u.test(u) || /[A-ZΘ𝐷].+/u.test(u.replace(/[*?]+$/u, "")))
     );
   });
 
@@ -766,9 +767,9 @@ export function withDaggers(
   return { verses: text, common: place, problems };
 }
 
-/** W, a siglum of a leaf of BOOK: b's hands in I.2 are those of b′, 19 ("denoted by b* bᵃ bᵇ", leaf 9). */
+/** W, a siglum of a leaf of BOOK: b's hands in I.2 and I.3 are those of b′, 19 ("denoted by b* bᵃ bᵇ", I.2 leaf 9). */
 const handOf19 = (w: string, book: string): string =>
-  book === "exod" || book === "lev" ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
+  ["exod", "lev", "num", "deut"].includes(book) ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
 
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
@@ -862,7 +863,7 @@ export function parseBmLeaf(text: string, book = "", omitted: Omitted = new Map(
     // a divider with a space missing joins two notes; a bar straight after a
     // Greek letter is a manuscript's own line end (`οι|δε`, `μεζοο| 𝐷`)
     for (const [near] of m[2].matchAll(
-      /.{0,12}(?:(?<= )\|(?! )|(?<![ .\p{Script=Greek}\p{M}])\||(?<=[.\p{Script=Greek}\p{M}])\|(?![ .\p{Script=Greek}]|$)).{0,12}/gu
+      /.{0,12}(?:(?<= )\|(?! )|(?<=Θ)\||(?<![ .\p{Script=Greek}\p{M}])\||(?<=[.\p{Script=Greek}\p{M}])\|(?![ .\p{Script=Greek}]|$)).{0,12}/gu
     ))
       local.push(`a divider needs a space on each side: ${near}`);
     // a word of Greek and Latin (or Cyrillic) letters at once: a slip of the keyboard

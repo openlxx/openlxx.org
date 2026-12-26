@@ -30,6 +30,7 @@ PART is ${Object.entries(BM_SCANS)
     .join(", ")}.
 LEAF is the scan leaf (archive.org leafNum, 1-based): Genesis is part 1.1, leaves 17-170 (171: corrections);
 Exodus is part 1.2, leaves 13-151 (152-162: its appendix, not transcribed); Leviticus 1.2, 163-263;
+Numbers is part 1.3, leaves 13-152; Deuteronomy 1.3, 153-280 (281-282: corrections);
 Judges is part 1.4, leaves 138-240; Ruth 1.4, 241-251;
 1 Kingdoms part 2.1, 17-121; 2 Kingdoms 2.1, 122-216; 3 Kingdoms 2.2, 15-112; 4 Kingdoms 2.2, 113-203.
 The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").

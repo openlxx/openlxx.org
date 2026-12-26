@@ -597,6 +597,46 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(expandWitnesses("A(Fᵇ)M(U₅)N(Δ₆)ab(c)d").join(" ")).toBe("A F M U₅ N Δ₆ a b c d");
   });
 
+  it("reads Θ, the Washington codex, as a siglum and not as a Greek word (Deuteronomy)", () => {
+    expect(expandWitnesses("AFGMNΘa-c").join(" ")).toBe("A F G M N Θ a b c");
+    expect(expandWitnesses("AFM(U₆)N(Θ)a-c").join(" ")).toBe("A F M U₆ N Θ a b c");
+    expect(wholeWitnesses("AFMN(Θ)a-c").join(" ")).toBe("A F M N a b c");
+    expect(wholeWitnesses("AFMNΘᵃa-c").join(" ")).toBe("A F M N a b c");
+    expect(["Θ", "Θ*", "Θᵃ?"].map(bmManuscript)).toEqual(["Θ", "Θ", "Θ"]);
+    const read = (notes: string) => {
+      const { file } = parseBmLeaf(
+        `# s leaf 200 (printed page 594)\n# witnesses AFGMNΘa-b₂\n12:6 ${notes}`,
+        "deut"
+      );
+      return [
+        file.problems,
+        file.lines[0].notes.map((n) => [
+          n.lemma.join(" "),
+          n.lemmaWitnesses.join(" "),
+          ...n.readings.map((r) => [r.op, ...r.words, "/", ...r.witnesses, ...r.marks].join(" ")),
+        ]),
+      ];
+    };
+    expect(read("om και Θ | om υμων 2° Θ*n | εκει BΘ] εκειθεν AΘᵃ : om Θ(uid)g")).toEqual([
+      [],
+      [
+        ["και", "", "om και / Θ"],
+        ["υμων 2°", "", "om υμων / Θ* n"],
+        ["εκει", "B Θ", " εκειθεν / A Θᵃ", "om / Θ g (uid)"],
+      ],
+    ]);
+    // (its sign and its own words, and a name that starts with a Θ)
+    expect(read("τον] το FΘ(sub ※)g : τα (-ας Θ) NΘ | {Θεὸς} κυριος Θ")).toEqual([
+      [],
+      [
+        ["τον", "", " το / F g", " το / Θ (sub ※)", " τα / N (-ας Θ)", " τας / Θ"],
+        ["Θεὸς", "", " κυριος / Θ"],
+      ],
+    ]);
+    expect(read("τον] το Θ| την] τη a")[0].join()).toMatch(/divider needs a space/);
+    expect(read("τον] το D%Θ rell")[0]).toHaveLength(1);
+  });
+
   it("takes Exodus' numbers, which are Swete's, to our verses; 4:26 is not in our text", () => {
     const { verses, common, starts } = sweteVersesOf("exod");
     const leaf = parseBmLeaf(
@@ -785,7 +825,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ).toEqual(["Aijlmn k", "ijklmn"]);
   });
 
-  it("files b's hands under b′, 19, in Exodus and Leviticus alone (I.2 leaf 9)", () => {
+  it("files b's hands under b′, 19, in Exodus to Deuteronomy (I.2 leaf 9)", () => {
     const witnesses = (book: string) =>
       parseBmLeaf(
         "# s leaf 1 (printed page 1)\n# witnesses AMabc\n1:1 και bᵃ𝑏] om ab*c : τε bᵇ? | ο] η b",
@@ -794,7 +834,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
         [...n.lemmaWitnesses, ...n.readings.flatMap((r) => r.witnesses)].join(" ")
       );
     expect(witnesses("exod")).toEqual(["b′ᵃ 𝑏 a b′* c b′ᵇ?", "b"]);
-    expect(witnesses("lev")).toEqual(witnesses("exod"));
+    for (const book of ["lev", "num", "deut"]) expect(witnesses(book)).toEqual(witnesses("exod"));
     expect(witnesses("judg")).toEqual(["bᵃ 𝑏 a b* c bᵇ?", "b"]);
     expect(bmManuscript("b′*")).toBe("b′");
   });

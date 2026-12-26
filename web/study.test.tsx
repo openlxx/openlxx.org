@@ -372,22 +372,22 @@ describe("the study edition from the database", () => {
           from: 1,
           to: 1,
           readings: [
-            ["om", ["c₂*", "b"]],
+            ["om", ["c₂*", "b", "Θᵃ"]],
             ["δε", ["rell"]],
           ],
         },
         { from: 3, to: 3, readings: [["αυτοις", ["c₂ᵃ", "omn"]]] },
       ],
-      brookeMcLeanExtant: ["A", "b", "o", "c₂"],
+      brookeMcLeanExtant: ["A", "Θ", "b", "o", "c₂"],
       holmesParsons: [{ from: 2, to: 2, readings: [["ειπαν", ["19", "Cat. Nic."]]] }],
     } as unknown as StudyVerse;
-    const cells = compare(verse, [SWETE, "bm:c₂", "bm:o", "hp:19", "hp:Cat. Nic."]).map((p) =>
-      p.cells.map((c) => c.words?.join(" ") ?? "?")
+    const cells = compare(verse, [SWETE, "bm:c₂", "bm:Θ", "bm:o", "hp:19", "hp:Cat. Nic."]).map(
+      (p) => p.cells.map((c) => c.words?.join(" ") ?? "?")
     );
     expect(cells).toEqual([
-      ["καὶ", "", "δε", "?", "?"],
-      ["εἶπεν", "εἶπεν", "εἶπεν", "ειπαν", "ειπαν"],
-      ["αὐτῷ", "αυτοις", "αυτοις", "?", "?"],
+      ["καὶ", "", "καὶ", "δε", "?", "?"],
+      ["εἶπεν", "εἶπεν", "εἶπεν", "εἶπεν", "ειπαν", "ειπαν"],
+      ["αὐτῷ", "αυτοις", "αυτοις", "αυτοις", "?", "?"],
     ]);
   });
 
