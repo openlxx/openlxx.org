@@ -256,9 +256,10 @@ from Genesis:
   itself, and 𝑏 the Vatican MS. by itself. The hands of different scribes in
   the one MS. are denoted by b* bᵃ bᵇ, and in the other by 𝑏* 𝑏ᵃ 𝑏ᵇ" (leaf 9).
   So b is 19 and 108 together, not 19 alone, and `b*` is a hand of 19: it is
-  transcribed `b*`, and the rows of these two books file `b*`, `bᵃ` and `bᵇ`
-  under b′ (`b′*`). 9:14 cites `bᵃ𝑏` side by side. The three are three shapes,
-  to be told apart in every run.
+  transcribed `b*`, and the rows file `b*`, `bᵃ` and `bᵇ` under b′ (`b′*`),
+  in Judges and Ruth too: parts I.3 and I.4 do not repeat the rule, but
+  Judges 18:6 cites `bᵃ` beside 𝑏, as Exodus 9:14 cites `bᵃ𝑏`. The three are
+  three shapes, to be told apart in every run.
 - **Uncials and fragments.** A, F, M; G (Colberto-Sarravianus) from Exodus 40:3
   on, and through Leviticus with gaps; N from Lev 13:59. D, E, L and S end with
   Genesis. The preface of I.3 (leaf 9) names those this one forgot: N is "Codex
@@ -459,10 +460,9 @@ What differs from Kingdoms:
   goes in parentheses, `Aᵈ(qui etiam accentus addidit)`.
 - A variant inside a reading belongs to the manuscripts it names: `εν (επι 78) τοις
   δεσμωτηριοις egj ⟨78⟩` (78 reads ἐπί), `εκλεκται (-τοι dfp) ταις`,
-  `ημων(υμ- o*)o`. The rows give them their own words. **In Judges and 2-4
-  Kingdoms the rows still keep it as a mark** on every manuscript of the
-  reading: rule 4 makes our text from those rows and cannot read them split
-  yet (`VARIANTS_AS_MARKS` in `src/gsb/brooke-mclean.ts`).
+  `ημων(υμ- o*)o`. The rows give them their own words. Where
+  a variant names b′ or 𝑏 and the reading cites b, `και (+ εν 𝑏c₂e₂)
+  χιλιασιν boc₂e₂`, the rows cite b′ and 𝑏 for b.
 - A hand of two raised parts is written without the hyphen some pages print:
   `Fᵇᵐᵍ`.
 - A manuscript's own line end, printed as a bar, is written without spaces,
