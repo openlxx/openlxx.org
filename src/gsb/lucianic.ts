@@ -913,6 +913,8 @@ export function decide(
           .map((c) => `${c.edition} ${c.place} ${c.siglum}`)
       ),
     ].join("; ");
+    // (βηρσαβεαι is Βηρσάβεε again: αι as ε makes a double letter `spelling` has not seen)
+    const single = (k: string): string => k.replaceAll("εε", "ε");
     // what a verdict comes to: the reading adopted (its key), or why none is
     const outcome = (v: ReturnType<typeof verdict>): [string | null, string] =>
       !v.top
@@ -926,9 +928,11 @@ export function decide(
                   ? "most of the group reads B"
                   : "spelling only",
               ]
-            : v.top[1].length < 2
-              ? [null, "fewer than two manuscripts agree"]
-              : [v.top[0], ""];
+            : single(v.top[0]) === single(bKey)
+              ? [null, "spelling only"]
+              : v.top[1].length < 2
+                ? [null, "fewer than two manuscripts agree"]
+                : [v.top[0], ""];
     const [chosen, because] = outcome({ groups, top, tie });
     const differ = other !== null && outcome(other)[0] !== chosen;
     const result = chosen !== null && !differ ? "adopted" : "not applied";
