@@ -11,7 +11,7 @@
 // Brooke–McLean's leaf files (which manuscripts a page collates, and what a
 // parenthesis beside a siglum says) and our words (data/greek/). The method
 // and every judgment it embodies are in data/README.md, "Our text".
-import { foldKey, lcsOps, readLines, splitTab } from "./core.js";
+import { foldKey, graveToAcute, lcsOps, readLines, splitTab } from "./core.js";
 import { bmManuscript, readBmLeaves, splitSigla, splitTop } from "./brooke-mclean.js";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
 import { type ApparatusRow, readApparatusRows, resolveReading, wordSpan } from "./witnesses.js";
@@ -155,8 +155,61 @@ const contracts = (a: string, b: string): boolean => {
 const SACRA =
   /^(?:κυρι|θε(?=[οωε])|ιησο|χριστ|πνευμα|πατ(?:ηρ|ερ|ρ)|μητ(?:ηρ|ερ|ρ)|υι(?=[οω])|σωτηρ|ανθρωπ|ουραν|ισραηλ|ιερουσαλημ|δαυ)\p{L}{0,3}$/u;
 
-/** Our own spellings: each bare form's most frequent accented form in our text, and how often. */
-export function dictionary(words: Iterable<string>): Map<string, [string, number]> {
+// ---- Accents ------------------------------------------------------------------
+
+const ACUTE = "\u0301";
+const CIRCUMFLEX = "\u0342";
+const ACCENT = /[\u0300\u0301\u0342]/u;
+const capital = (w: string): string => w[0].toUpperCase() + w.slice(1);
+const uncapital = (w: string): string => {
+  const d = w.normalize("NFD");
+  return (d[0].toLowerCase() + d.slice(1)).normalize("NFC");
+};
+
+/** W as a lexicon has it: an acute for a grave, and no second accent from an enclitic (`οἶκόν` μου). */
+export function lexical(w: string): string {
+  let seen = false;
+  return [...graveToAcute(w).normalize("NFD")]
+    .filter((c) => {
+      if (!ACCENT.test(c)) return true;
+      const first = !seen;
+      seen = true;
+      return first;
+    })
+    .join("")
+    .normalize("NFC");
+}
+
+const ENCLITIC =
+  /^(?:μ(?:ου|οι|ε)|σ(?:ου|οι|ε)|τισ?|τιν(?:οσ|ι|α|εσ|ων|ασ)|τισιν?|ποτε|που|πωσ|γε|τε|ειμι|εστιν?|εσμεν|εστε|εισιν?|φημι|φησιν?)$/u;
+const PROCLITIC = /^(?:ο|η|οι|αι|εν|εισ|εκ|εξ|ου|ουκ|ουχ|ωσ|ει)$/u;
+const ELIDED = /[’']$/u;
+const accented = (w: string): boolean => ACCENT.test(w.normalize("NFD"));
+const enclitic = (w: string): boolean => !accented(w) && ENCLITIC.test(bare(w));
+
+/** A word's vowels and diphthongs, each with its marks. (No `i` flag: the iota subscript, a mark, would fold to ι.) */
+const SYLLABLE = /(?:[αεοΑΕΟ][ιυ]|[υΥ]ι|[ηωΗΩ]υ)(?!\p{M}*\u0308)\p{M}*|[αεηιουωΑΕΗΙΟΥΩ]\p{M}*/gu;
+
+/** W, as `lexical` gives it, before NEXT (null: a stop, or a word that opens a speech): its grave, or an enclitic's second accent. */
+export function seat(w: string, next: string | null): string {
+  const d = w.normalize("NFD");
+  const syllables = [...d.matchAll(SYLLABLE)];
+  const at = syllables.findIndex((m) => ACCENT.test(m[0]));
+  const last = syllables.at(-1);
+  if (at < 0 || !last || next === null) return w;
+  const after = syllables.length - 1 - at;
+  if (enclitic(next)) {
+    const takes = after >= 2 || (after === 1 && syllables[at][0].includes(CIRCUMFLEX));
+    // (after the vowel and its breathing, before an iota subscript)
+    const end = last.index + /^.*\p{L}[\u0308\u0313\u0314]*/u.exec(last[0])![0].length;
+    return takes ? (d.slice(0, end) + ACUTE + d.slice(end)).normalize("NFC") : w;
+  }
+  // (τίς and τί, when they ask, keep the acute)
+  return after === 0 && !/^τισ?$/u.test(bare(w)) ? d.replace(ACUTE, "\u0300").normalize("NFC") : w;
+}
+
+/** Our own spellings: each bare form's most frequent accented form in our text, how often, and its distinct forms (see `lexical`). */
+export function dictionary(words: Iterable<string>): Map<string, [string, number, string[]]> {
   const counts = new Map<string, Map<string, number>>();
   for (const w of words) {
     const k = bare(w);
@@ -167,11 +220,19 @@ export function dictionary(words: Iterable<string>): Map<string, [string, number
   return new Map(
     [...counts].map(([k, m]) => {
       const ranked = [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      return [k, [ranked[0][0], ranked.reduce((n, x) => n + x[1], 0)]];
+      const forms = new Set([...m.keys()].map(lexical));
+      return [
+        k,
+        [
+          ranked[0][0],
+          ranked.reduce((n, x) => n + x[1], 0),
+          [...forms].filter((f) => f === uncapital(f) || !forms.has(uncapital(f))),
+        ],
+      ];
     })
   );
 }
-export type Dictionary = ReadonlyMap<string, readonly [string, number]>;
+export type Dictionary = ReadonlyMap<string, readonly [string, number, readonly string[]]>;
 
 /** A nomen sacrum (κ̅ς̅, υ̅ς̅, ι̅η̅λ̅) written out: one of THERE (our words of the verse), else our commonest such word; null if none. */
 function unbar(w: string, there: readonly string[], dict: Dictionary): string | null {
@@ -884,21 +945,51 @@ export function decide(
 
 // ---- Our text and the report ----------------------------------------------------
 
-/** One adopted word's form: our word it repeats, our commonest accented spelling, or as printed. */
+/**
+ * The accented forms decided by hand in data/text/accents.tsv, by the adopted
+ * word's bare letters and its place: everywhere (`η`), in one verse
+ * (`η 2kgdms.19.42`) or for one word of it (`η 2kgdms.19.42 32.8`).
+ */
+export type Accents = ReadonlyMap<string, string>;
+export const accentKey = (word: string, ref = "", n = ""): string =>
+  [bare(word), ref, n].join(" ").trim();
+/** The key ACCENTS has for the word at REF and N alone. */
+const placeKey = (accents: Accents, w: string, ref: string, n: string): string | undefined =>
+  [accentKey(w, ref, n), accentKey(w, ref)].find((k) => accents.has(k));
+
+/** W as `lexical` gives it, with a small letter where only its place in the sentence gave it a capital. */
+const small = (w: string, dict: Dictionary): string => {
+  const f = uncapital(lexical(w));
+  return dict.get(bare(w))?.[2].includes(f) ? f : lexical(w);
+};
+
+/** One adopted word's form: decided for its place; our word it repeats; decided for its letters; our one accented form of them; or as printed. */
 function form(
   w: string,
+  place: string | undefined,
   deleted: readonly string[],
   dict: Dictionary,
-  capital: boolean
-): [string, "ours" | "corpus" | "printed"] {
-  const mine = deleted.find((d) => spelling(d) === spelling(w));
-  if (mine) return [mine, "ours"];
-  // (not a name: Ἅνναν, Hannah, is no accent for Ἀνναν, Hanun)
-  const known = dict.get(bare(w));
-  if (known && !/^\p{Lu}/u.test(known[0])) return [known[0], "corpus"];
-  if (known) return [w[0].toUpperCase() + w.slice(1), "printed"];
-  return [capital ? w[0].toUpperCase() + w.slice(1) : w, "printed"];
+  accents: Accents
+): [string, "table" | "ours" | "corpus" | "printed"] {
+  if (place) return [accents.get(place)!, "table"];
+  const mine =
+    deleted.find((d) => bare(d) === bare(w)) ?? deleted.find((d) => spelling(d) === spelling(w));
+  if (mine) return [small(mine, dict), "ours"];
+  const decided = accents.get(accentKey(w));
+  if (decided) return [decided, "table"];
+  const known = dict.get(bare(w))?.[2] ?? [];
+  return known.length === 1 ? [known[0], "corpus"] : [w, "printed"];
 }
+
+/** κύριος: Swete's text has Κύριος where no article stands before it, but κύριέ μου of a man. */
+const LORD = /^κυρι(?:οσ|ου|ω|ον|ε)$/u;
+
+/** Words no point follows: they lead the next (articles, relatives, prepositions, conjunctions, οὐ). */
+const LEADING =
+  /^(?:και|ουδε|αλλα?|οτι|διοτι|οτε|οπωσ|εωσ|ει|εαν|ουκ?|ουχ|ο|η|το|του|τησ|τω|τη|τον|την|οι|αι|τα|των|τοισ|ταισ|τουσ|τασ|οσ|α|ουσ|ασ|οισ|εν|εισ|εκ|εξ|επι?|εφ|απο?|αφ|προσ|δια|υπερ|μετα)$/u;
+
+/** Pronouns no point stands before: they go with the word before them. */
+const LEANING = /^(?:μου|μοι|με|σου|σοι|σε|ημων|υμων|αυτ(?:ου|ησ|ων|ω|ον|ην|οισ|ουσ|ασ))$/u;
 
 export const PROVENANCE_HEADER = "ref\tn\tword\tstatus\tsource\trule\twitness\tapparatus\tform";
 
@@ -908,7 +999,8 @@ export function applyUnits(
   words: readonly GreekWord[],
   units: readonly Unit[],
   dict: Dictionary,
-  asterisked: Asterisked = new Map()
+  asterisked: Asterisked = new Map(),
+  accents: Accents = new Map()
 ): { verses: string; provenance: string } {
   const byVerse = new Map<string, GreekWord[]>();
   for (const w of words) byVerse.set(w.ref, [...(byVerse.get(w.ref) ?? []), w]);
@@ -917,18 +1009,20 @@ export function applyUnits(
     adopted.set(u.verse, [...(adopted.get(u.verse) ?? []), u]);
   const vlines: string[] = ["chapter\tverse\ttext"];
   const plines: string[] = [PROVENANCE_HEADER];
+  // a word whose capital only opens a sentence or a speech
+  const opening = (w: string): boolean =>
+    /^\p{Lu}/u.test(w) && !LORD.test(bare(w)) && /^\p{Ll}/u.test(small(w, dict));
   for (const [ref, ws] of byVerse) {
     const cv = ref.split(".").slice(1).join(":");
     const us = adopted.get(cv) ?? [];
     const unitAt = (k: number) => us.find((u) => u.lo <= k && k <= u.hi);
-    const leaves = (n: number): boolean => unitAt(wordSlot(n))?.adopted?.get(wordSlot(n)) === "-";
-    /** Whether nothing is put in among the words left out from the Nth on, or after them. */
-    const bareRun = (n: number): boolean =>
-      !unitAt(gapBefore(n + 1))?.adopted?.get(gapBefore(n + 1)) &&
-      (!leaves(n + 1) || bareRun(n + 1));
     // passed: its closing point came from a word left out after it
-    const out: { pre: string; word: string; post: string; passed?: boolean }[] = [];
+    const out: { pre: string; word: string; post: string; passed?: boolean; added?: boolean }[] =
+      [];
+    // each word's provenance: an added word's own cell is written once its neighbors are known
+    const rows: (string | number | (typeof out)[number])[][] = [];
     let pendingPre = "";
+    let pendingCapital = false;
     const prov = (u: Unit | undefined) =>
       u ? [RULE_LUCIANIC, u.support, u.apparatus] : ["", "", ""];
     for (let k = 0; k <= 2 * ws.length; k++) {
@@ -945,7 +1039,6 @@ export function applyUnits(
           )
           .map((w) => w.word);
         const items = ins.split(" ");
-        const capital = items.length === 1 && deleted.length === 1 && /^\p{Lu}/u.test(deleted[0]);
         // a sentence's closing point after the word before goes to the last word put in
         // that does not lead the next word (`pr και`); if every one does, it stays
         const prev = out.at(-1);
@@ -961,16 +1054,19 @@ export function applyUnits(
         }
         const before = k / 2; // the number of our words before this gap
         items.forEach((t, j) => {
-          const [f, how] = form(t, deleted, dict, capital);
-          out.push({
+          const n = `${before}.${j + 1}`;
+          const place = placeKey(accents, t, ref, n);
+          const [f, how] = form(t, place, deleted, dict, accents);
+          const entry = {
             pre: j === 0 ? pendingPre : "",
-            word: f,
+            word: pendingCapital && !place ? capital(f) : f,
             post: j === last ? moved : "",
-          });
-          if (j === 0) pendingPre = "";
-          plines.push(
-            [ref, `${before}.${j + 1}`, f, "added", "lucianic", ...prov(u), how].join("\t")
-          );
+            added: true,
+          };
+          out.push(entry);
+          pendingPre = "";
+          pendingCapital = false;
+          rows.push([ref, n, entry, "added", "lucianic", ...prov(u), how]);
         });
         continue;
       }
@@ -980,30 +1076,51 @@ export function applyUnits(
       if (changed || marked) {
         // its punctuation passes to the word before (closing) or after (opening)
         const prev = out.at(-1);
-        // (of `καὶ [ἀνὴρ δυνάμεως· καὶ] Ὀχοζείας` the καί kept is the one that opens
-        // the next clause: the point goes before it, 4 Kgdms 9:16)
-        const opens =
-          prev &&
-          bare(prev.word) === "και" &&
-          bare(ws[w.n]?.word ?? "") === "και" &&
-          leaves(w.n + 1) &&
-          bareRun(w.n + 1);
-        const to = opens ? out.at(-2) : prev;
-        if (opens && prev.passed) prev.post = "";
-        if (w.post && to && !to.post) {
-          to.post = w.post;
-          to.passed = true;
+        // (after a καί, whose point goes back before it, the last left out: 4 Kgdms 10:21)
+        if (w.post && prev && (!prev.post || (prev.passed && bare(prev.word) === "και"))) {
+          prev.post = w.post;
+          prev.passed = true;
         }
         pendingPre += w.pre;
+        pendingCapital ||= opening(w.word);
         const why =
           changed || !marked ? prov(u) : [RULE_ASTERISK, marked.witness, marked.apparatus];
-        plines.push([ref, w.n, w.word, "omitted", "swete", ...why, ""].join("\t"));
+        rows.push([ref, w.n, w.word, "omitted", "swete", ...why, ""]);
         continue;
       }
       out.push({ pre: pendingPre + w.pre, word: w.word, post: w.post });
       pendingPre = "";
-      plines.push([ref, w.n, w.word, "kept", "swete", "", "", "", ""].join("\t"));
+      pendingCapital = false;
+      rows.push([ref, w.n, w.word, "kept", "swete", "", "", "", ""]);
     }
+    // a point moved onto a word that leads the next goes back before it (`βασιλέως, καὶ
+    // ἑξακόσιοι`); it is dropped before a pronoun (`κυρίου μου`), after a word that opens a speech, and
+    // after a word of ours but καί
+    for (let i = out.length - 2; i >= 0; i--) {
+      const [o, back] = [out[i], out[i - 1]];
+      if (!o.post || !(o.added || o.passed)) continue;
+      if (LEANING.test(bare(out[i + 1].word))) o.post = "";
+      if (!LEADING.test(bare(o.word)) && !ELIDED.test(o.word)) continue;
+      const goesBack = bare(o.word) === "και" || (o.added && !opening(o.word));
+      if (goesBack && back && !back.post) {
+        back.post = o.post;
+        back.passed = true;
+      }
+      o.post = "";
+    }
+    out.forEach((o, i) => {
+      const next = out[i + 1];
+      if (!o.added) return;
+      if (
+        LORD.test(bare(o.word)) &&
+        !/^(?:ο|του|τω|τον)$/u.test(bare(out[i - 1]?.word ?? "")) &&
+        !/^(?:μου|ημων)$/u.test(bare(next?.word ?? ""))
+      )
+        o.word = capital(o.word);
+      o.word = seat(o.word, !next || o.post || opening(next.word) ? null : next.word);
+    });
+    for (const r of rows)
+      plines.push(r.map((c) => (typeof c === "object" ? c.word : c)).join("\t"));
     vlines.push([...cv.split(":"), out.map((o) => o.pre + o.word + o.post).join(" ")].join("\t"));
   }
   return {
@@ -1039,7 +1156,8 @@ export function lucianicOutputs(
   },
   reportPath: string = LUCIANIC_REPORT,
   asterisked: Asterisked = new Map(),
-  reads: readonly Read[] = []
+  reads: readonly Read[] = [],
+  accents: Accents = new Map()
 ): [string, string][] {
   const report: string[] = [REPORT_HEADER.join("\t")];
   const files: [string, string][] = [];
@@ -1086,7 +1204,7 @@ export function lucianicOutputs(
       units.push(...decide(id, cv, ws, here, extant, mine));
     }
     files.push(
-      ...Object.entries(applyUnits(id, words, units, dict, asterisked)).map(
+      ...Object.entries(applyUnits(id, words, units, dict, asterisked, accents)).map(
         ([k, text]) =>
           [`data/text/${stem}${k === "verses" ? "" : ".words"}.tsv`, text] as [string, string]
       )
@@ -1140,47 +1258,80 @@ export function lucianicOutputs(
   return [...files, [reportPath, report.map((l) => l.replaceAll("\n", " ") + "\n").join("")]];
 }
 
+/**
+ * What is wrong with the accents of the adopted words in PROVENANCE (each
+ * book's word table), a line each: a word our text does not settle and
+ * ACCENTS lacks, one without an accent that is not an enclitic, a proclitic
+ * or elided, and a row of ACCENTS that no word uses.
+ */
+export function unsettled(provenance: readonly string[], accents: Accents): string[] {
+  const added = provenance.flatMap((t) =>
+    t
+      .split("\n")
+      .map(splitTab)
+      .filter((f) => f[3] === "added")
+      .map(([ref, n, word, , , , , , how]) => ({ ref, n, word, how }))
+  );
+  const used = new Set(
+    added
+      .filter((w) => w.how === "table")
+      .map((w) => placeKey(accents, w.word, w.ref, w.n) ?? accentKey(w.word))
+  );
+  return [
+    ...added
+      .filter((w) => w.how === "printed")
+      .map((w) => `${w.word} (${w.ref} ${w.n}): our text does not settle its accent; add its form`),
+    ...added
+      .filter(
+        (w) =>
+          w.how !== "printed" &&
+          !accented(w.word) &&
+          !ENCLITIC.test(bare(w.word)) &&
+          !PROCLITIC.test(bare(w.word)) &&
+          !ELIDED.test(w.word)
+      )
+      .map((w) => `${w.word} (${w.ref} ${w.n}): no accent; add its form`),
+    ...[...accents.keys()]
+      .filter((k) => !used.has(k))
+      .map((k) => `${accents.get(k)} (${k}): no adopted word takes this row; take it out`),
+  ];
+}
+
 /** The books rule 4 reads, by report: Kingdoms and Judges, where both editions' witness data are. */
 export const KINGDOMS = ["1kgdms", "2kgdms", "3kgdms", "4kgdms"] as const;
 export const LUCIANIC_JUDGES_REPORT = "data/reports/lucianic-judges.tsv";
-const RULE_4_BOOKS: readonly {
-  books: readonly string[];
-  dict: readonly string[];
-  report: string;
-}[] = [
-  { books: KINGDOMS, dict: KINGDOMS, report: LUCIANIC_REPORT },
-  // Judges' words alone are few: an adopted word's accents come from the historical books, Joshua to 4 Kingdoms
-  {
-    books: ["judg"],
-    dict: ["josh", "judg", "ruth", ...KINGDOMS],
-    report: LUCIANIC_JUDGES_REPORT,
-  },
+const RULE_4_BOOKS: readonly { books: readonly string[]; report: string }[] = [
+  { books: KINGDOMS, report: LUCIANIC_REPORT },
+  { books: ["judg"], report: LUCIANIC_JUDGES_REPORT },
 ];
 
 /** Every [path, text] of rule 4, from GREEK: a data/greek table's text by its path; ASTERISKED: the words rule 2 leaves out; READS: the places decided by hand. */
 export function lucianicBuildOutputs(
   greek: (path: string) => string,
   asterisked: Asterisked = new Map(),
-  reads: readonly Read[] = []
+  reads: readonly Read[] = [],
+  accents: Accents = new Map()
 ): [string, string][] {
   const stretches = readRevised();
-  const all = readBooks().map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }));
-  return RULE_4_BOOKS.flatMap(({ books, dict, report }) =>
+  const all = readBooks()
+    .filter((b) => bookField(b, "testament") === "OT")
+    .map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }));
+  // an adopted word's accents come from the whole of our text
+  const dict = dictionary(
+    all.flatMap(({ stem }) =>
+      greek(`data/greek/${stem}.tsv`)
+        .split("\n")
+        .slice(1)
+        .filter((l) => l !== "")
+        .map((l) => splitTab(l)[3] ?? "")
+    )
+  );
+  return RULE_4_BOOKS.flatMap(({ books, report }) =>
     lucianicOutputs(
       greek,
       all.filter((b) => books.includes(b.id) && stretches.some((s) => s.book === b.id)),
       stretches,
-      dictionary(
-        all
-          .filter((b) => dict.includes(b.id))
-          .flatMap((b) =>
-            greek(`data/greek/${b.stem}.tsv`)
-              .split("\n")
-              .slice(1)
-              .filter((l) => l !== "")
-              .map((l) => splitTab(l)[3] ?? "")
-          )
-      ),
+      dict,
       {
         bm: (stem) => readApparatusRows(`${BM_ROWS}/${stem}.tsv`),
         hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
@@ -1188,7 +1339,8 @@ export function lucianicBuildOutputs(
       },
       report,
       asterisked,
-      reads
+      reads,
+      accents
     )
   );
 }

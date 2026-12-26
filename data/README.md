@@ -412,6 +412,19 @@ still read Swete's text.
   and `why`. A `hold` or `keep` may cover part of a span. One that names a
   word the rule would not leave out, or words in no variant unit, fails the
   build. `#` begins a comment.
+- `text/accents.tsv` (by hand, #444) — the accents and capital of a word
+  rule 4 puts in, where our own text does not settle them: `form` (as a
+  lexicon has it, `ἤ`, `Ἄρβεαι`), `ref` and `n` (the word's place as in
+  `text/NN-<id>.words.tsv`; no `n`: every such word of the verse; no `ref`:
+  every place), and `note` (why, where there is a choice; `a name with no
+  model in our text`). Accented from Greek grammar and our own text's forms,
+  names as Swete accents his. A form read differently in different places
+  has a row for each. A word put in that nothing settles, one with no accent
+  that is not an enclitic, a proclitic or elided, and a row no word uses fail
+  the build, by name. `#` begins a comment. Another maker's model accented all
+  1,300 rows again, blind: 136 differed, 95 of them only in the capital that
+  opens a speech; of the other 41, seven were settled its way, each on how
+  Swete prints that name.
 - `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
   (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
   whose every word is left out stays, empty. Where a left-out span ends a
@@ -514,17 +527,24 @@ departs from Swete only by rule 2.
   manuscript is no witness in verses it leaves out. Holmes–Parsons notes
   that move words (`ponit`, `habet ante`), a whole verse (`Tot. com.`), or
   are printed doubtful (`ambiguous:`) are unclear.
-- **Adopted words** are written as printed (no accents) unless our own text
-  has the word: a word of ours the reading repeats keeps its form, and
-  another takes our commonest accented spelling of it in 1-4 Kingdoms
-  (in Judges: Joshua to 4 Kingdoms), never
-  a name's (Ἅνναν, Hannah, is no accent for Ανναν, Hanun). A nomen sacrum
-  (κ̅ς̅) is written out from our words. A word left out passes its
-  closing point to the word before it; words put in after a closing point
-  take it, but a single word put in ahead of the next (`pr και`) leaves it
-  before itself (4 Kgdms 4:3 `κενά· καὶ μὴ`), and so does a καί that stays
-  in place of a left-out one that opened the next clause (4 Kgdms 9:16
-  `Συρίας, καὶ [ἀνὴρ δυνάμεως· καὶ] Ὀχοζείας`).
+- **Adopted words** are printed without accents. Each takes its accents
+  and capital (#444) from, in order: a row of `text/accents.tsv` for its
+  place; the word of ours with the same letters (or another spelling of them)
+  it stands in place of; a row there for its letters; our one accented form
+  of them, anywhere in the Old Testament. Swete's practice is followed:
+  Κύριος has its capital where no article stands before it, a word that takes
+  the place of the first of a sentence or speech takes its capital, and the
+  accents are set for the next word (a grave, an enclitic's second accent).
+  The accents of the words that stay are not changed. A nomen sacrum
+  (κ̅ς̅) is written out from our words.
+- **Points:** a word left out passes its closing point to the word before it;
+  words put in after a closing point take it, but a single word put in ahead
+  of the next (`pr και`) leaves it before itself (4 Kgdms 4:3 `κενά· καὶ
+  μὴ`). A point so moved never follows a word that leads the next (καί, ὅτι,
+  a preposition, an article, a relative): it goes back before it (2 Kgdms
+  24:14 `σφόδρα, καὶ εἰς χεῖρας`; 4 Kgdms 9:16 `Συρίας, καὶ [ἀνὴρ δυνάμεως·
+  καὶ] Ὀχοζείας`), and is dropped after a word that opens a speech or a word
+  of ours but καί, and before a pronoun (2 Kgdms 16:4 `τοῦ κυρίου μου`).
 
 Files: `text/NN-<id>.tsv` as above; `text/NN-<id>.words.tsv` with a
 `form` column: every word of Swete's (`kept`, `omitted`) and every word put
@@ -532,7 +552,8 @@ in (`added`, numbered `n.k`, the k-th after our word n, source `lucianic`),
 with `rule` (`#222 rule 4`, or `#222 rule 2` with that rule's `witness` and
 `apparatus`), `witness` (the manuscripts that read it),
 `apparatus` (each edition's `leaf:line:note` and siglum) and `form`
-(`ours`, `corpus`: our accented spelling, `printed`). And
+(what settled its accents: `ours`, the word of ours it stands in place of;
+`corpus`, our one form of its letters; `table`, `text/accents.tsv`). And
 `reports/lucianic-kingdoms.tsv` (Judges: `reports/lucianic-judges.tsv`): every variant unit in the revised
 stretches, and every note that cannot be put on our words: `book, ref,
 ours, reading, result` (`adopted`, `not applied`), `why`, `for` (the

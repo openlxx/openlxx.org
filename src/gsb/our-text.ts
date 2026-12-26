@@ -17,12 +17,15 @@ import {
 import { readLines, splitTab, tsvLines } from "./core.js";
 import { HP } from "./holmes-parsons.js";
 import {
+  accentKey,
+  type Accents,
   type Asterisked,
   type GreekWord,
   firstLast,
   lucianicBuildOutputs,
   RULE_ASTERISK,
   RULE_LUCIANIC,
+  unsettled,
 } from "./lucianic.js";
 import { manuscript } from "./swete-apparatus.js";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
@@ -30,6 +33,7 @@ import { APPARATUS, readApparatusRows } from "./witnesses.js";
 
 export const OUR_TEXT = "data/text";
 export const DECISIONS = `${OUR_TEXT}/decisions.tsv`;
+export const ACCENTS = `${OUR_TEXT}/accents.tsv`;
 export const ASTERISKED = "data/reports/asterisked.tsv";
 export const ASTERISKED_COUNTS = "data/reports/asterisked-counts.tsv";
 
@@ -69,6 +73,27 @@ export function readDecisions(path = DECISIONS): Decision[] {
         );
       return { book, ref, words, decision, why };
     });
+}
+
+/** The rows of data/text/accents.tsv: `form ref n note` (a form for every place has no ref, one for a whole verse no n). */
+export function readAccents(path = ACCENTS): Accents {
+  const rows = readLines(path)
+    .slice(1)
+    .filter((l) => l !== "" && !l.startsWith("#"))
+    .map((l) => {
+      const [form = "", ref = "", n = ""] = splitTab(l);
+      if (
+        !/^\p{L}[\p{L}\p{M}]*’?$/u.test(form) ||
+        (n !== "" && !/^\d+\.\d+$/u.test(n)) ||
+        (n && !ref)
+      )
+        throw new Error(`${path}: ${l}: expected form, ref (or none), n (3.1, or none), note`);
+      return [accentKey(form, ref, n), form] as const;
+    });
+  const accents = new Map(rows);
+  const twice = rows.find(([k], i) => rows.findIndex((r) => r[0] === k) !== i);
+  if (twice) throw new Error(`${path}: two rows for ${twice[0]}`);
+  return accents;
 }
 
 /** What a rule 4 decision reads (`read 54`: 54), or null. */
@@ -252,7 +277,8 @@ const COUNTS = [
 /** Every [path, text] of our text and its reports, for ./build.ts, from GREEK: a data/greek table's text by its path (the build's own, before it writes them). */
 export function ourTextOutputs(
   greek: (path: string) => string,
-  decisions: readonly Decision[] = readDecisions()
+  decisions: readonly Decision[] = readDecisions(),
+  accents: Accents = readAccents()
 ): [string, string][] {
   const books = readBooks().flatMap((b) => {
     const [id, stem] = [bookField(b, "id"), bookFileStem(b)];
@@ -284,8 +310,15 @@ export function ourTextOutputs(
     decisions.flatMap((d) => {
       const reading = readOf(d);
       return reading === null ? [] : [{ ...d, reading }];
-    })
+    }),
+    accents
   );
+  const faults = unsettled(
+    lucianic.filter(([p]) => p.endsWith(".words.tsv")).map(([, text]) => text),
+    accents
+  );
+  if (faults.length > 0)
+    throw new Error(`${ACCENTS}: ${faults.length} to settle\n${faults.join("\n")}`);
   const ofRule4 = new Map(lucianic);
   const rule4 = (id: string): Set<string> => {
     const stem = books.find((b) => b.id === id)?.stem;

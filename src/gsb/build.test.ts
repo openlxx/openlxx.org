@@ -150,9 +150,10 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
     mkdirSync(join(root, "data"));
     cpSync("data/books.tsv", join(root, "data/books.tsv"));
     symlinkSync(resolve("data/sources"), join(root, "data/sources"));
-    // Our text (#222) reads its recorded decisions beside its output.
+    // Our text (#222) reads its recorded decisions and accents beside its output.
     mkdirSync(join(root, "data/text"));
-    cpSync("data/text/decisions.tsv", join(root, "data/text/decisions.tsv"));
+    for (const f of ["decisions", "accents"])
+      cpSync(`data/text/${f}.tsv`, join(root, `data/text/${f}.tsv`));
     // ... and rule 4 the owner's revised stretches (#222, #331).
     mkdirSync(join(root, "data/reports/kaige"), { recursive: true });
     cpSync("data/reports/kaige/revised.tsv", join(root, "data/reports/kaige/revised.tsv"));
