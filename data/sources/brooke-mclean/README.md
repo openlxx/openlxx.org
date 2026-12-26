@@ -391,6 +391,13 @@ What differs from Kingdoms:
   readings set in Clarendon type in the apparatus (Part IV preface, leaf
   11). The type is not recorded: A is a siglum like the others. Swete's
   Judges (our text) is B's too.
+- **The edition's text** differs from ours, spelling aside, in seven places
+  (`text.txt`), where it prints a corrector's word and Swete keeps B*'s: 9:24,
+  9:42, 11:24, 11:40, 13:14, 20:25 and 20:47. Each place where Swete's notes
+  set a corrector against B* was looked up on the page (#459); at the others
+  (1:12 αζα, 10:6, 14:9, 18:15, 20:33) the edition keeps B* as he does. In
+  2-4 Kingdoms, checked on the page or from the edition's notes that name B's
+  hands, it always does, so they have no `text.txt`. Rule 4 of our text reads this file (`data/README.md`).
 - **Sigla.** Z (Zuqninensis), K (the Leipzig palimpsest), G
   (Colberto-Sarravianus), Δ₈ and Δ₉ (Δ₉ is the Munich fragment of 5:8-12)
   and d₂ are cited besides those of Kingdoms; e₂ begins only with Ruth.
@@ -570,7 +577,7 @@ ours, for the edition gives it none but K:
 | `apparatus/num/corrections.txt`, `apparatus/deut/corrections.txt` | The same for Numbers and Deuteronomy (I.4 leaves 276-278). |
 | `apparatus/josh/corrections.txt` | The same for Joshua (I.4 leaves 278-279). |
 | `apparatus/judg/corrections.txt`, `apparatus/ruth/corrections.txt` | The same for Judges and Ruth (I.4 leaf 279). |
-| `apparatus/<book>/text.txt` (Exodus to Joshua) | The edition's own words where ours (B*'s) are others, for counting occurrences. |
+| `apparatus/<book>/text.txt` (Exodus to Judges) | The edition's own words where ours (B*'s) are others, for counting occurrences and, in Judges, for what a silent manuscript reads. |
 | `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |

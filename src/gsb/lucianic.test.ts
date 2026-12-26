@@ -3,6 +3,7 @@
 // manuscript counted once.
 
 import { describe, expect, it } from "vitest";
+import type { Dagger } from "./brooke-mclean.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
 import {
   type Accents,
@@ -298,6 +299,118 @@ describe("rule 4", () => {
     // and with a whole verse between them the words are not two verses' end and start
     const far = "διηγεισθε — εξεγειρου|5:10|3-5:12#1|διηγεῖσθε — ἐξεγείρου|g";
     expect(cited(`judg|5:10|1|1|1|${far}|substitution||λογος||ok`)).toEqual(["spans two verses"]);
+  });
+
+  it("reads a manuscript Brooke–McLean collates and is silent on as the edition's printed words (#459)", () => {
+    const verse = (text: string) =>
+      new Map([
+        [
+          "9:42",
+          text
+            .split(" ")
+            .map((word, i): GreekWord => ({ ref: "judg.9.42", n: i + 1, pre: "", word, post: "" })),
+        ],
+      ]);
+    const facts = new Map<number, BmLeafFacts>([
+      [
+        1,
+        {
+          extant: new Set(["54", "59", "75"]),
+          notes: new Map(),
+          printed: new Map(),
+          own: new Map(),
+        },
+      ],
+    ]);
+    // each manuscript's words for our S-E (E = S-1: put in before S), with the edition's words in DAGGER
+    const read = (
+      text: string,
+      dagger: Pick<Dagger, "printed" | "b" | "after">,
+      ...notes: string[]
+    ) => {
+      const { cites: out, unplaced } = cites(
+        "brooke-mclean",
+        "judg",
+        notes.map((n) => row(`judg|9:42|1|1|1|${n}`)),
+        verse(text),
+        [{ book: "judg", from: "1:1", to: "21:25" }],
+        dictionary([]),
+        facts,
+        [{ ref: "9:42", ...dagger }]
+      );
+      expect(unplaced).toEqual([]);
+      return Object.fromEntries(out.map((c) => [c.ms, [c.s, c.e, c.seq?.join(" ")]]));
+    };
+    const other = "και|9:42|1|καὶ|g|substitution||ος||ok";
+    // (9:24) a word B leaves out: 54's note is on another word of ours; a note on the words before too has its own
+    const his = { printed: ["αυτου"], b: [], after: ["αδελφους"] };
+    const brothers = "τους αδελφους αυτου||||n|substitution||τον αδελφον αυτων||unmatched";
+    expect(read("καὶ τοὺς ἀδελφούς", his, other.replace("|g|", "|K|"), brothers)).toEqual({
+      54: [4, 3, "αυτου"],
+      59: [4, 3, "αυτου"],
+      75: [2, 3, "τον αδελφον αυτων"],
+      K: [1, 1, "ος"],
+    });
+    // (9:42) a reading for the edition's word and ours together leaves neither
+    const field = "τον αγρον||||l|substitution||το πεδιον||unmatched";
+    const the = { printed: ["τον"], b: [], after: ["εις"] };
+    expect(read("εἰς ἀγρόν", the, field)).toEqual({
+      54: [2, 1, "τον"],
+      59: [2, 2, "το πεδιον"],
+      75: [2, 1, "τον"],
+    });
+    // (13:14) another word than B's, and a note on it; a note over the place on words of ours speaks for it
+    const her = { printed: ["αυτη"], b: ["αυτω"], after: ["ενετειλαμην"] };
+    const hers = "αυτη||||n|substitution||αυτης||unmatched";
+    const lacks = "ενετειλαμην — φυλαξεται|9:42|1-3|ἐνετειλάμην αὐτῷ φυλάξεται|l|omission|om|||ok";
+    expect(read("ἐνετειλάμην αὐτῷ φυλάξεται", her, hers, lacks)).toEqual({
+      54: [2, 2, "αυτη"],
+      59: [1, 3, ""],
+      75: [2, 2, "αυτης"],
+    });
+    // (20:25) a reading, or an omission, of some of the words leaves the rest
+    const all = { printed: "παντες ουτοι ελκοντες ρομφαιαν".split(" "), b: [], after: ["γην"] };
+    const drawn = "παντες ουτοι ελκοντες||||g|substitution||παντων τουτων σπωμενων||unmatched";
+    const these = "ουτοι||||l|omission|om|ουτοι||unmatched";
+    expect(read("τὴν γῆν", all, drawn, these)).toEqual({
+      54: [3, 2, "παντων τουτων σπωμενων ρομφαιαν"],
+      59: [3, 2, "παντες ελκοντες ρομφαιαν"],
+      75: [3, 2, "παντες ουτοι ελκοντες ρομφαιαν"],
+    });
+  });
+
+  it("puts the edition's words where most of the group is silent on them (#459)", () => {
+    const words = ["τοὺς", "ἀδελφούς"].map((word, i): GreekWord => ({
+      ref: "judg.9.24",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    const cited = cites(
+      "brooke-mclean",
+      "judg",
+      [row("judg|9:24|1|1|1|αδελφους|9:24|2|ἀδελφούς|n|substitution||αδελφον||ok")],
+      new Map([["9:24", words]]),
+      [{ book: "judg", from: "1:1", to: "21:25" }],
+      dictionary([]),
+      new Map([
+        [
+          1,
+          {
+            extant: new Set(["54", "59", "75"]),
+            notes: new Map(),
+            printed: new Map(),
+            own: new Map(),
+          },
+        ],
+      ]),
+      [{ ref: "9:24", printed: ["αυτου"], b: [], after: ["αδελφους"] }]
+    ).cites;
+    const units = decide("judg", "9:24", words, cited, (ms) => ["54", "59", "75"].includes(ms));
+    expect(units.map((u) => [u.reading, u.result, u.support])).toEqual([
+      ["ἀδελφούς αυτου", "adopted", "54 59"],
+    ]);
   });
 
   it("adopts the group's reading where two or more agree; b is 19 and 108", () => {
