@@ -397,14 +397,28 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
-  it("keeps a variant inside a reading as a mark in the books rule 4 reads", () => {
-    const text =
-      "# s leaf 1 (printed page 1)\n# witnesses DMa-c\n1:1 αι βοες] παρα τας (τους c) βοας DMc";
-    const readings = (book: string) =>
-      parseBmLeaf(text, book).file.lines[0].notes[0].readings.map((r) => r.words.join(" "));
-    expect(readings("gen")).toEqual(["παρα τας βοας", "παρα τους βοας"]);
-    for (const book of ["judg", "2kgdms", "3kgdms", "4kgdms"])
-      expect(readings(book)).toEqual(["παρα τας βοας"]);
+  it("keeps the reading a variant is printed inside, and splits b where the variant names b′ or 𝑏", () => {
+    const readings = (book: string, note: string) =>
+      parseBmLeaf(
+        `# s leaf 1 (printed page 1)\n# witnesses DMabcb′𝑏oc₂e₂\n1:1 ${note}`,
+        book
+      ).file.lines[0].notes[0].readings.map((r) => [
+        r.words.join(" "),
+        r.witnesses.join(" "),
+        r.printed?.join(" "),
+      ]);
+    for (const book of ["gen", "judg", "2kgdms", "4kgdms"])
+      expect(readings(book, "αι βοες] παρα τας (τους c) βοας DMc")).toEqual([
+        ["παρα τας βοας", "D M", undefined],
+        ["παρα τους βοας", "c", "παρα τας βοας"],
+      ]);
+    // 3 Kgdms 2:34, shortened
+    expect(readings("3kgdms", "και] βαναιας (βανεας bc) ιωδαε (ιωαδαε b′) A rell")).toEqual([
+      ["βαναιας ιωδαε", "A rell", undefined],
+      ["βανεας ιωαδαε", "b′", "βαναιας ιωδαε"],
+      ["βανεας ιωδαε", "𝑏", "βαναιας ιωδαε"],
+      ["βανεας ιωδαε", "c", "βαναιας ιωδαε"],
+    ]);
   });
 
   it("reads `om και ⟨73⟩` as `⟨om και 73⟩`", () => {
@@ -987,7 +1001,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ).toEqual(["Aijlmn k", "ijklmn"]);
   });
 
-  it("files b's hands under b′, 19, in Exodus to Joshua (I.2 leaf 9)", () => {
+  it("files b's hands under b′, 19, from part I.2 on, in the Octateuch (I.2 leaf 9)", () => {
     const witnesses = (book: string) =>
       parseBmLeaf(
         "# s leaf 1 (printed page 1)\n# witnesses AMabc\n1:1 και bᵃ𝑏] om ab*c : τε bᵇ? | ο] η b",
@@ -996,9 +1010,10 @@ describe("Brooke–McLean's apparatus (#219)", () => {
         [...n.lemmaWitnesses, ...n.readings.flatMap((r) => r.witnesses)].join(" ")
       );
     expect(witnesses("exod")).toEqual(["b′ᵃ 𝑏 a b′* c b′ᵇ?", "b"]);
-    for (const book of ["lev", "num", "deut", "josh"])
+    for (const book of ["lev", "num", "deut", "josh", "judg", "ruth"])
       expect(witnesses(book)).toEqual(witnesses("exod"));
-    expect(witnesses("judg")).toEqual(["bᵃ 𝑏 a b* c bᵇ?", "b"]);
+    // in Genesis b is 19 alone; Kingdoms' notes cite no hand of b
+    for (const book of ["gen", "2kgdms"]) expect(witnesses(book)).toEqual(["bᵃ 𝑏 a b* c bᵇ?", "b"]);
     expect(bmManuscript("b′*")).toBe("b′");
   });
 

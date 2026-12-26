@@ -1673,7 +1673,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	q	addition	pr	και		ok
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	s	addition	pr	και		ok
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	t	addition	pr	και		ok
-1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	v	addition	pr	και		ok
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	w	addition	pr	και		ok
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	x	addition	pr	και		ok
 1kgdms	2:2	21	4	7	ουκ 3°	2:2	15	οὐκ	z	addition	pr	και		ok
@@ -2492,10 +2491,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	2:23	24	4	4	{τὸ ῥῆμα τοῦτο ὃ}	2:23	8-11	τὸ ῥῆμα τοῦτο ὃ	c₂	substitution		τα ρηματα ταυτα α		ok
 1kgdms	2:23	24	4	4	{τὸ ῥῆμα τοῦτο ὃ}	2:23	8-11	τὸ ῥῆμα τοῦτο ὃ	e₂	substitution		τα ρηματα ταυτα α		ok
 1kgdms	2:23	24	4	5	τουτο	2:23	10	τοῦτο	f	omission	om	τουτο		ok
-1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	b	substitution		ακουω καταλαλουμενα καθ υμων	(om b′) (περι i)	ok
+1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	𝑏	substitution		ακουω καταλαλουμενα καθ υμων	(om b′) (περι i)	ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	o	substitution		ακουω καταλαλουμενα καθ υμων	(om b′) (περι i)	ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	c₂	substitution		ακουω καταλαλουμενα καθ υμων	(om b′) (περι i)	ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	e₂	substitution		ακουω καταλαλουμενα καθ υμων	(om b′) (περι i)	ok
+1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	b′	substitution		καταλαλουμενα καθ υμων	(περι i)	ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	i	substitution		ακουω καταλαλουμενα περι υμων	(om b′)	ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	c	addition	+	ρηματα		ok
 1kgdms	2:23	24	4	6	ακουω	2:23	13	ἀκούω	x	addition	+	ρηματα		ok
@@ -3460,7 +3460,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	h	substitution		ετι κ̅ς̅ καλεσαι τον σαμουηλ	(ετι int lin gᵃ)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	b₂	substitution		ετι κ̅ς̅ καλεσαι τον σαμουηλ	(ετι int lin gᵃ)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	i	addition	+	ετι		ok
-1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	b	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
+1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	b′	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
+1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	𝑏	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	e	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	f	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	m	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
@@ -3471,6 +3472,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	w	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	c₂	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
 1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	e₂	addition	+	ετι καλεσαι τον σαμουηλ	(επι 𝑏*)	ok
+1kgdms	3:6	26	8	1	κυριος	3:6	3	Κύριος	𝑏*	addition	+	επι καλεσαι τον σαμουηλ		ok
 1kgdms	3:6	26	8	2	και εκαλεσεν σαμουηλ	3:6	4-6	καὶ ἐκάλεσεν Σαμουὴλ	g	omission	om	και εκαλεσεν σαμουηλ		ok
 1kgdms	3:6	26	8	3	εκαλεσεν	3:6	5	ἐκάλεσεν	A	addition	+	ετι		ok
 1kgdms	3:6	26	8	3	εκαλεσεν	3:6	5	ἐκάλεσεν	c	addition	+	ετι		ok
@@ -3627,11 +3629,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	s	addition	pr	ετι τον		ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	w	addition	pr	ετι τον		ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	N	addition	+	σαμουηλ	(-ην b′)	ok
-1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	b	addition	+	σαμουηλ	(-ην b′)	ok
+1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	𝑏	addition	+	σαμουηλ	(-ην b′)	ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	g	addition	+	σαμουηλ	(-ην b′)	ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	o	addition	+	σαμουηλ	(-ην b′)	ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	c₂	addition	+	σαμουηλ	(-ην b′)	ok
 1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	e₂	addition	+	σαμουηλ	(-ην b′)	ok
+1kgdms	3:8	26	10	3	σαμουηλ	3:8	5	Σαμουὴλ	b′	addition	+	σαμουην		ok
 1kgdms	3:8	26	10	4	εν τριτω	3:8	6-7	ἐν τρίτῳ·	t	substitution		εν τω τριτω		ok
 1kgdms	3:8	26	10	4	εν τριτω	3:8	6-7	ἐν τρίτῳ·	a₂	substitution		εν τω τριτω		ok
 1kgdms	3:8	26	10	4	εν τριτω	3:8	6-7	ἐν τρίτῳ·	c	substitution		εκ τριτου		ok
@@ -4599,7 +4602,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	v	addition	+	του θ̅υ̅		ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	b₂	addition	+	του θ̅υ̅		ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	A	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
-1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	b	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
+1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	𝑏	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	d	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	o	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	p	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
@@ -4608,6 +4611,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	z	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	c₂	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
 1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	e₂	addition	+	της διαθηκης του θ̅υ̅	(κ̅υ̅ b′)	ok
+1kgdms	4:4	28	6	14	κιβωτου	4:4	22	κιβωτοῦ,	b′	addition	+	της διαθηκης του κ̅υ̅		ok
 1kgdms	4:5	29	1	1	εγενηθη	4:5	2	ἐγενήθη	v	substitution		εγεννηθη		ok
 1kgdms	4:5	29	1	1	εγενηθη	4:5	2	ἐγενήθη	b	substitution		εγενετο		ok
 1kgdms	4:5	29	1	1	εγενηθη	4:5	2	ἐγενήθη	c	substitution		εγενετο		ok
@@ -5579,10 +5583,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:21	31	1	8	και 3° — αυτης 2°	4:21	17-21	καὶ ὑπὲρ τοῦ ἀνδρὸς αὐτῆς.	p	omission	om	και — αυτης		ok
 1kgdms	4:21	31	1	9	υπερ 3°	4:21	18	ὑπὲρ	c	omission	om	υπερ		ok
 1kgdms	4:21	31	1	9	υπερ 3°	4:21	18	ὑπὲρ	x	omission	om	υπερ		ok
-1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	b	addition	+	οτι απεθανεν	(-ναν 𝑏)	ok
+1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	b′	addition	+	οτι απεθανεν	(-ναν 𝑏)	ok
 1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	o	addition	+	οτι απεθανεν	(-ναν 𝑏)	ok
 1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	c₂	addition	+	οτι απεθανεν	(-ναν 𝑏)	ok
 1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	e₂	addition	+	οτι απεθανεν	(-ναν 𝑏)	ok
+1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	𝑏	addition	+	οτι απεθαναν		ok
 1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	h	addition	+	και απεθανεν		ok
 1kgdms	4:21	31	1	10	αυτης 2°	4:21	21	αὐτῆς.	A	addition	+	απωκεισται δοξα απο ι̅σ̅λ̅ εν τω λημφθηναι την κιβωτον κ̅υ̅ και δια το τεθνηκεναι τον πενθερον αυτης και τον ανδρα αυτης		ok
 1kgdms	4:22	31	2	1	και ειπαν	4:22	1-2	καὶ εἶπαν	c	omission	om			ok
@@ -5610,9 +5615,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	4:22	31	2	4	ισραηλ	4:22	5	Ἰσραήλ,	c₂	addition	pr	απο		ok
 1kgdms	4:22	31	2	4	ισραηλ	4:22	5	Ἰσραήλ,	e₂	addition	pr	απο		ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	A	substitution		οτι ελημφθη η κιβωτος του θ̅υ̅	(διοτι 𝑏oc₂e₂)	ok
-1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	b	substitution		οτι ελημφθη η κιβωτος του θ̅υ̅	(διοτι 𝑏oc₂e₂)	ok
+1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	b′	substitution		οτι ελημφθη η κιβωτος του θ̅υ̅	(διοτι 𝑏oc₂e₂)	ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	c	substitution		οτι ελημφθη η κιβωτος του θ̅υ̅	(διοτι 𝑏oc₂e₂)	ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	x	substitution		οτι ελημφθη η κιβωτος του θ̅υ̅	(διοτι 𝑏oc₂e₂)	ok
+1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	𝑏	substitution		διοτι ελημφθη η κιβωτος του θ̅υ̅		ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	o	substitution		διοτι ελημφθη η κιβωτος του θ̅υ̅		ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	c₂	substitution		διοτι ελημφθη η κιβωτος του θ̅υ̅		ok
 1kgdms	4:22	31	2	5	εν — κυριου	4:22	6-11	ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου.	e₂	substitution		διοτι ελημφθη η κιβωτος του θ̅υ̅		ok
@@ -7152,9 +7158,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:7	34	3	6	πρωτοτοκουσας	6:7	11	πρωτοτοκούσας	f	substitution		πρωτοτοκους		ok
 1kgdms	6:7	34	3	6	πρωτοτοκουσας	6:7	11	πρωτοτοκούσας	hᵇ?	substitution		πρωτοτοκους		ok
 1kgdms	6:7	34	3	6	πρωτοτοκουσας	6:7	11	πρωτοτοκούσας	a₂ᵃ?	substitution		πρωτοτοκους		ok
-1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	b	substitution		τετεγμενων εφ ας ουκ επετεθη ζυγος	(τεταγ- 𝑏o)	ok
+1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	b′	substitution		τετεγμενων εφ ας ουκ επετεθη ζυγος	(τεταγ- 𝑏o)	ok
 1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	c₂	substitution		τετεγμενων εφ ας ουκ επετεθη ζυγος	(τεταγ- 𝑏o)	ok
 1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	e₂	substitution		τετεγμενων εφ ας ουκ επετεθη ζυγος	(τεταγ- 𝑏o)	ok
+1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	𝑏	substitution		τεταγμενων εφ ας ουκ επετεθη ζυγος		ok
 1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	o	substitution		τεταγμενων εφ ας ουκ επετεθη ζυγος		ok
 1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	c	addition	+	αυτων		ok
 1kgdms	6:7	34	3	7	τεκνων	6:7	14	τέκνων·	x	addition	+	αυτων		ok
@@ -7667,7 +7674,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	e	addition	pr	τους		ok
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	f	addition	pr	τους		ok
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	g	addition	pr	τους		ok
-1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	h	addition	pr	τους		ok
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	i	addition	pr	τους		ok
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	n	addition	pr	τους		ok
 1kgdms	6:13	35	5	7	οφθαλμους	6:13	12	ὀφθαλμοὺς	o	addition	pr	τους		ok
@@ -7743,7 +7749,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	e	substitution		βεθσαμυς		ok
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	f	substitution		βεθσαμυς		ok
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	g	substitution		βεθσαμυς		ok
-1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	h	substitution		βεθσαμυς		ok
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	i	substitution		βεθσαμυς		ok
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	x	substitution		βεθσαμυς		ok
 1kgdms	6:14	35	6	9	βαιθσαμυς	6:14	10	Βαιθσάμυς,	y	substitution		βεθσαμυς		ok
@@ -7805,7 +7810,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	e	omission	om	του		ok
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	f	omission	om	του		ok
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	g	omission	om	του		ok
-1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	h	omission	om	του		ok
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	i	omission	om	του		ok
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	n	omission	om	του		ok
 1kgdms	6:15	35	7	4	του 1°	6:15	7	τοῦ	p	omission	om	του		ok
@@ -7823,7 +7827,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	e	substitution		εργαζ		ok
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	f	substitution		εργαζ		ok
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	g	substitution		εργαζ		ok
-1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	h	substitution		εργαζ		ok
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	i	substitution		εργαζ		ok
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	n	substitution		εργαζ		ok
 1kgdms	6:15	35	7	6	εργαβ	6:15	12	ἐργὰβ	s	substitution		εργαζ		ok
@@ -8004,7 +8007,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	e	omission	om			ok
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	f	omission	om			ok
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	g	omission	om			ok
-1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	h	omission	om			ok
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	i	omission	om			ok
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	n	omission	om			ok
 1kgdms	6:18	36	2	2	οι	6:18	3	οἱ	o	omission	om			ok
@@ -8109,7 +8111,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	e	substitution		βεθσαμυσιτου		ok
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	f	substitution		βεθσαμυσιτου		ok
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	g	substitution		βεθσαμυσιτου		ok
-1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	h	substitution		βεθσαμυσιτου		ok
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	i	substitution		βεθσαμυσιτου		ok
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	y	substitution		βεθσαμυσιτου		ok
 1kgdms	6:18	36	2	24	βαιθσαμυσειτου	6:18	40	Βαιθσαμυσείτου.	a₂	substitution		βεθσαμυσιτου		ok
@@ -8138,7 +8139,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	e	substitution		βεθσαμυς		ok
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	f	substitution		βεθσαμυς		ok
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	g	substitution		βεθσαμυς		ok
-1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	h	substitution		βεθσαμυς		ok
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	i	substitution		βεθσαμυς		ok
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	y	substitution		βεθσαμυς		ok
 1kgdms	6:19	36	3	4	βαιθσαμυς	6:19	10	Βαιθσάμυς,	a₂	substitution		βεθσαμυς		ok
@@ -16174,10 +16174,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:3	53	9	1	και 1° — (xiv 1) ημερα	13:3	1-14:1#3	καὶ ἐπάταξεν Ἰωναθὰν τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν ἐν τῷ βουνῷ, καὶ ἀκούουσιν οἱ ἀλλόφυλοι· καὶ Σαοὺλ σάλπιγγι σαλπίζει εἰς πᾶσαν τὴν γῆν λέγων Ἠθετήκασιν οἱ δοῦλοι. καὶ πᾶς Ἰσραὴλ ἤκουσεν λεγόντων Πέπαικεν Σαοὺλ τὸν Νασεὶβ τὸν ἀλλόφυλον, καὶ ᾐσχύνθησαν Ἰσραὴλ ἐν τοῖς ἀλλοφύλοις· καὶ ἀνέβησαν οἱ υἱοὶ Ἰσραὴλ ὀπίσω Σαοὺλ ἐν Γαλγάλοις. καὶ οἱ ἀλλόφυλοι συνάγονται εἰς πόλεμον ἐπὶ Ἰσραήλ, καὶ ἀναβαίνουσιν ἐπὶ Ἰσραὴλ τριάκοντα χιλιάδες ἁρμάτων καὶ ἓξ χιλιάδες ἱππέων καὶ λαὸς ὡς ἡ ἄμμος ἡ παρὰ τὴν θάλασσαν τῷ πλήθει· καὶ ἀναβαίνουσιν καὶ παρεμβάλλουσιν ἐν Μαχεμὰς ἐξ ἐναντίας Βαιθωρὼν κατὰ νώτου. καὶ ἀνὴρ Ἰσραὴλ εἶδεν ὅτι στενῶς αὐτῷ μὴ προσάγειν αὐτόν, καὶ ἐκρύβη ὁ λαὸς ἐν τοῖς σπηλαίοις καὶ ἐν ταῖς μάνδραις καὶ ἐν ταῖς πέτραις καὶ ἐν τοῖς βόθροις καὶ ἐν τοῖς λάκκοις. καὶ οἱ διαβαίνοντες διέβησαν τὸν Ἰορδάνην εἰς γῆν Γὰδ καὶ Γαλαάδ· καὶ Σαοὺλ ἔτι ἦν ἐν Γαλγάλοις, καὶ πᾶς ὁ λαὸς ἐξέστη ὀπίσω αὐτοῦ. Καὶ διέλιπεν ἑπτὰ ἡμέρας τῷ μαρτυρίῳ, ὡς εἶπεν Σαμουήλ· καὶ οὐ παρεγένετο Σαμουὴλ εἰς Γάλγαλα, καὶ διεσπάρη ὁ λαὸς αὐτοῦ ἀπ᾽ αὐτοῦ. καὶ εἶπεν Σαούλ Προσαγάγετε ὅπως ποιήσω ὁλοκαύτωσιν καὶ εἰρηνικάς· καὶ ἀνήνεγκεν τὴν ὁλοκαύτωσιν. καὶ ἐγένετο ὡς συνετέλεσεν ἀναφέρων τὴν ὁλοκαύτωσιν, καὶ Σαμουὴλ παραγίνεται· καὶ ἐξῆλθεν Σαοὺλ εἰς ἀπάντησιν αὐτῷ εὐλογῆσαι αὐτόν. καὶ εἶπεν Σαμουήλ Τί πεποίηκας; καὶ εἶπεν Σαούλ Ὅτι εἶδον ὡς διεσπάρη ὁ λαὸς ἀπ᾽ ἐμοῦ, καὶ σὺ οὐ παρεγένου ὡς διετάξω ἐν τῷ μαρτυρίῳ τῶν ἡμερῶν, καὶ οἱ ἀλλόφυλοι συνήχθησαν εἰς Μαχεμάς, καὶ εἶπα Νῦν καταβήσονται οἱ ἀλλόφυλοι πρὸς μὲ εἰς Γάλγαλα, καὶ τοῦ προσώπου τοῦ κυρίου οὐκ ἐδεήθην· καὶ ἐνεκρατευσάμην καὶ ἀνήνεγκα τὴν ὁλοκαύτωσιν. καὶ εἶπεν Σαμουὴλ πρὸς Σαούλ Μεματαίωταί σοι, ὅτι οὐκ ἐφύλαξας τὴν ἐντολήν μου ἣν ἐνετείλατό σοι Κύριος· ὡς νῦν ἡτοίμασεν Κύριος τὴν βασιλείαν σου ἕως αἰῶνος ἐπὶ Ἰσραήλ. καὶ νῦν ἡ βασιλεία σου οὐ στήσεται, καὶ ζητήσει Κύριος ἑαυτῷ ἄνθρωπον κατὰ τὴν καρδίαν αὐτοῦ, καὶ ἐντελεῖται Κύριος αὐτῷ εἰς ἄρχοντα ἐπὶ τὸν λαὸν αὐτοῦ, ὅτι οὐκ ἐφύλαξας ὅ τι ἐνετείλατό σοι Κύριος. Καὶ ἀνέστη Σαμουὴλ καὶ ἀπῆλθεν ἐκ Γαλγάλων εἰς ὁδὸν αὐτοῦ· καὶ τὸ κατάλιμμα τοῦ λαοῦ ἀνέβη ὀπίσω Σαοὺλ εἰς ἀπάντησιν ὀπίσω τοῦ λαοῦ τοῦ πολεμιστοῦ. αὐτῶν παραγενομένων ἐκ Γαλγάλων εἰς Γαβαὰ Βενιαμείν, καὶ ἐπεσκέψατο Σαοὺλ τὸν λαὸν τὸν εὑρεθέντα μετ᾽ αὐτοῦ ὡς ἑξακοσίους ἄνδρας. καὶ Σαοὺλ καὶ Ἰωναθάν υἱὸς αὐτοῦ καὶ ὁ λαὸς καὶ οἱ εὑρεθέντες μετ᾽ αὐτῶν ἐκάθισαν ἐν Γαβεὲ Βενιαμεὶν καὶ ἔκλαιον, καὶ οἱ ἀλλόφυλοι παρεμβεβλήκεισαν εἰς Μαχεμάς. καὶ ἐξῆλθεν διαφθείρων ἐξ ἀγροῦ ἀλλοφύλων τρισὶν ἀρχαῖς· ἡ ἀρχὴ ἡ μία ἐπιβλέπουσα ὁδὸν Γοφερὰ ἐπὶ τὴν Σωγάλ, καὶ ἡ μία ἀρχὴ ἐπιβλέπουσα ὁδὸν Βαιθωρών, καὶ ἡ ἀρχὴ ἡ μία ἐπιβλέπουσα ὁδὸν Γαβεὲ τὴν εἰσκύπτουσαν ἐπὶ Γαὶ τὴν Σαμείν. καὶ τέκτων σιδήρου οὐχ εὑρίσκετο ἐν πάσῃ γῇ Ἰσραήλ, ὅτι εἶπον οἱ ἀλλόφυλοι Μὴ ποιήσωσιν οἱ Ἐβραῖοι ῥομφαίαν καὶ δόρυ. καὶ κατέβαινον πᾶς Ἰσραὴλ εἰς γῆν ἀλλοφύλων χαλκεύειν ἕκαστος τὸ θέριστρον αὐτοῦ καὶ τὸ σκεῦος, καὶ ἕκαστος τὴν ἀξίνην αὐτοῦ καὶ τὸ δρέπανον αὐτοῦ. καὶ ἦν ὁ τρυγητὸς ἕτοιμος τοῦ θερίζειν· τὰ δὲ σκεύη ἦν τρεῖς σίκλοι εἰς τὸν ὀδόντα, καὶ τῇ ἀξίνῃ καὶ τῷ δρεπάνῳ ὑπόστασις ἦν ἡ αὐτή. καὶ ἐγενήθη ἐν ταῖς ἡμέραις τοῦ πολέμου Μαχεμάς, καὶ οὐχ εὑρέθη ῥομφαία καὶ δόρυ ἐν χειρὶ παντὸς τοῦ λαοῦ τοῦ μετὰ Σαοὺλ καὶ μετὰ Ἰωναθάν, καὶ εὑρέθη τῷ Σαοὺλ καὶ τῷ Ἰωναθὰν υἱῷ αὐτοῦ. καὶ ἐξῆλθεν ἐξ ὑποστάσεως τῶν ἀλλοφύλων τὴν ἐν τῷ πέραν Μαχεμάς· καὶ τῷ πατρὶ αὐτοῦ οὐκ ἀπήγγειλεν. Καὶ γίνεται ἡμέρα	h	omission	om	και — ημερα		ok
 1kgdms	13:3	54	1	1	{ἐπάταξεν}	13:3	2	ἐπάταξεν	242*	substitution		επαταξαν	⟨HP⟩	ok
 1kgdms	13:3	54	1	2	ιωναθαν	13:3	3	Ἰωναθὰν	a₂	substitution		ιωναθαμ		ok
-1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	b	substitution		το υποστεμα των αλλοφυλων το	(-εμμα oe₂) (om το b′e₂)	ok
+1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	𝑏	substitution		το υποστεμα των αλλοφυλων το	(-εμμα oe₂) (om το b′e₂)	ok
 1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	c₂	substitution		το υποστεμα των αλλοφυλων το	(-εμμα oe₂) (om το b′e₂)	ok
 1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	o	substitution		το υποστεμμα των αλλοφυλων το	(om το b′e₂)	ok
 1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	e₂	substitution		το υποστεμμα των αλλοφυλων		ok
+1kgdms	13:3	54	1	3	τον 1° — τον 3°	13:3	4-8	τὸν Νασεὶβ τὸν ἀλλόφυλον τὸν	b′	substitution		το υποστεμα των αλλοφυλων	(-εμμα oe₂)	ok
 1kgdms	13:3	54	1	4	τον 1°	13:3	4	τὸν	a₂	omission	om	τον		ok
 1kgdms	13:3	54	1	5	νασειβ	13:3	5	Νασεὶβ	f	substitution		νασηβ		ok
 1kgdms	13:3	54	1	5	νασειβ	13:3	5	Νασεὶβ	a₂	substitution		νασηβ		ok
@@ -16956,7 +16957,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	d	substitution		γην		ok
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	e	substitution		γην		ok
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	f	substitution		γην		ok
-1kgdms	13:17	56	1	3	την	13:17	17	τὴν	h	substitution		γην		ok
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	i	substitution		γην		ok
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	m	substitution		γην		ok
 1kgdms	13:17	56	1	3	την	13:17	17	τὴν	nᵇ	substitution		γην		ok
@@ -17246,7 +17246,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	b	omission	om			ok
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	e	omission	om			ok
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	f	omission	om			ok
-1kgdms	13:23	56	7	2	την	13:23	7	τὴν	h	omission	om			ok
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	i	omission	om			ok
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	m	omission	om			ok
 1kgdms	13:23	56	7	2	την	13:23	7	τὴν	n	omission	om			ok
@@ -21358,7 +21357,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	z	substitution		εκ σκηπτρου βενιαμειν της ελαχιστοτερας	(εν b : om N) (-ρω b′) (τις N) (mg)	ok
 1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	c₂	substitution		εκ σκηπτρου βενιαμειν της ελαχιστοτερας	(εν b : om N) (-ρω b′) (τις N) (mg)	ok
 1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	e₂	substitution		εκ σκηπτρου βενιαμειν της ελαχιστοτερας	(εν b : om N) (-ρω b′) (τις N) (mg)	ok
-1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	b	substitution		εν σκηπτρου βενιαμειν της ελαχιστοτερας	(-ρω b′) (τις N) (mg)	ok
+1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	b′	substitution		εν σκηπτρω βενιαμειν της ελαχιστοτερας	(τις N) (mg)	ok
+1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	𝑏	substitution		εν σκηπτρου βενιαμειν της ελαχιστοτερας	(-ρω b′) (τις N) (mg)	ok
 1kgdms	15:17	66	4	6	σκηπτρου	15:17	13	σκήπτρου	N	substitution		σκηπτρου βενιαμειν τις ελαχιστοτερας	(-ρω b′) (mg)	ok
 1kgdms	15:17	66	4	7	ισραηλ 1°	15:17	15	Ἰσραήλ;	b	addition	pr	του	(mg)	ok
 1kgdms	15:17	66	4	7	ισραηλ 1°	15:17	15	Ἰσραήλ;	o	addition	pr	του	(mg)	ok
@@ -23829,10 +23829,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	17:5	71	7	12	σικλων	17:5	20	σίκλων	x	substitution		σιτλων		ok
 1kgdms	17:5	71	7	12	σικλων	17:5	20	σίκλων	a₂	substitution		σιτλων		ok
 1kgdms	17:5	71	7	12	σικλων	17:5	20	σίκλων	242	substitution		σικλου	⟨HP⟩	ok
-1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	b	substitution		αι κνημιδες αυτου	(κνημαις b′ : κνιμες 𝑏)	ok
 1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	o	substitution		αι κνημιδες αυτου	(κνημαις b′ : κνιμες 𝑏)	ok
 1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	c₂	substitution		αι κνημιδες αυτου	(κνημαις b′ : κνιμες 𝑏)	ok
 1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	e₂	substitution		αι κνημιδες αυτου	(κνημαις b′ : κνιμες 𝑏)	ok
+1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	b′	substitution		αι κνημαις αυτου		ok
+1kgdms	17:6	71	8	1	κνημιδες	17:6	2	κνημῖδες	𝑏	substitution		αι κνιμες αυτου		ok
 1kgdms	17:6	71	8	2	χαλκαι	17:6	3	χαλκαῖ	v	substitution		και		ok
 1kgdms	17:6	71	8	3	επανω	17:6	4	ἐπάνω	N	addition	pr	και		ok
 1kgdms	17:6	71	8	3	επανω	17:6	4	ἐπάνω	b′	substitution		επι		ok
@@ -26126,9 +26127,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	18:6	78	1	2	χαρμοσυνη	18:6	16	χαρμοσύνῃ	o	substitution		ναβλαις		ok
 1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	c₂	omission	om			ok
 1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	h	addition	+	και εν κιννυραις		ok
-1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	b	addition	+	και εν κινυραις και εν χαρμονη	(κινν- b′z)	ok
+1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	𝑏	addition	+	και εν κινυραις και εν χαρμονη	(κινν- b′z)	ok
 1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	o	addition	+	και εν κινυραις και εν χαρμονη	(κινν- b′z)	ok
 1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	e₂	addition	+	και εν κινυραις και εν χαρμονη	(κινν- b′z)	ok
+1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	b′	addition	+	και εν κιννυραις και εν χαρμονη		ok
 1kgdms	18:6	78	1	3	και εν κυμβαλοις	18:6	17-19	καὶ ἐν κυμβάλοις·	z	addition	+	και εν κιννυραις και εν χαρμονη		ok
 1kgdms	18:7	78	2	1	εξηρχον	18:7	2	ἐξῆρχον	N	substitution		εξηρχοντο		ok
 1kgdms	18:7	78	2	1	εξηρχον	18:7	2	ἐξῆρχον	a	substitution		εξηρχοντο		ok
@@ -30281,10 +30283,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	20:31	87	2	4	ετοιμασθησεται	20:31	14	ἑτοιμασθήσεται	e₂	substitution		ετοιμασθηση συ ουδε		ok
 1kgdms	20:31	87	2	5	η	20:31	15	ἡ	g	substitution		εις		ok
 1kgdms	20:31	87	2	6	ουν	20:31	19	οὖν	c	omission	om	ουν		ok
-1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	b	substitution		αποστειλον και	(-λε b′)	ok
+1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	𝑏	substitution		αποστειλον και	(-λε b′)	ok
 1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	o	substitution		αποστειλον και	(-λε b′)	ok
 1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	c₂	substitution		αποστειλον και	(-λε b′)	ok
 1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	e₂	substitution		αποστειλον και	(-λε b′)	ok
+1kgdms	20:31	87	2	7	αποστειλας	20:31	20	ἀποστείλας	b′	substitution		αποστειλε και		ok
 1kgdms	20:31	87	2	8	λαβε τον νεανιαν	20:31	21-23	λάβε τὸν νεανίαν,	a₂	substitution		τον νεανιαν λαβε αυτον		ok
 1kgdms	20:31	87	2	9	οτι 2° — ουτος	20:31	24-27	ὅτι υἱὸς θανάτου οὗτος.	b′	omission	om	οτι — ουτος		ok
 1kgdms	20:31	87	2	10	ουτος	20:31	27	οὗτος.	e	addition	pr	εστιν		ok
@@ -32070,10 +32073,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	b₂	substitution		εισηγειοχατε		ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	A	substitution		εισηγιαχατε		ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	236	substitution		εισαγκαχατε	⟨HP⟩ uid	ok
-1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	b	substitution		εισηνεγκατε	(εισεν- b′zᵃ?)	ok
+1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	𝑏	substitution		εισηνεγκατε	(εισεν- b′zᵃ?)	ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	o	substitution		εισηνεγκατε	(εισεν- b′zᵃ?)	ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	c₂	substitution		εισηνεγκατε	(εισεν- b′zᵃ?)	ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	e₂	substitution		εισηνεγκατε	(εισεν- b′zᵃ?)	ok
+1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	b′	substitution		εισενεγκατε		ok
 1kgdms	21:15	91	2	5	εισαγιοχατε	21:15	5	εἰσαγιόχατε	zᵃ?	substitution		εισενεγκατε		ok
 1kgdms	21:15	91	2	6	αυτον	21:15	6	αὐτὸν	o	addition	+	προς με		ok
 1kgdms	21:15	91	2	7	επιλημπτευεσθαι	21:15	7	ἐπιλημπτεύεσθαι	i	transposition		με	post	ok
@@ -32559,7 +32563,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	b	substitution		αχειμελεχ		ok
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	f	substitution		αχειμελεχ		ok
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	g	substitution		αχειμελεχ		ok
-1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	h	substitution		αχειμελεχ		ok
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	i	substitution		αχειμελεχ		ok
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	j	substitution		αχειμελεχ		ok
 1kgdms	22:9	92	4	15	αβειμελεχ	22:9	22	Ἀβειμέλεχ	l	substitution		αχειμελεχ		ok
@@ -32625,7 +32628,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	b	substitution		αχειμελεχ		ok
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	f	substitution		αχειμελεχ		ok
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	g	substitution		αχειμελεχ		ok
-1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	h	substitution		αχειμελεχ		ok
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	i	substitution		αχειμελεχ		ok
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	j	substitution		αχειμελεχ		ok
 1kgdms	22:11	92	6	4	αβειμελεχ	22:11	7	Ἀβειμέλεχ	l	substitution		αχειμελεχ		ok
@@ -32696,7 +32698,6 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	b	addition	pr	του		ok
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	d	addition	pr	του		ok
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	g	addition	pr	του		ok
-1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	h	addition	pr	του		ok
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	i	addition	pr	του		ok
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	j	addition	pr	του		ok
 1kgdms	22:13	92	8	5	δουναι	22:13	15	δοῦναί	l	addition	pr	του		ok
@@ -33259,11 +33260,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	23:1	94	1	6	αυτοι	23:1	14	αὐτοὶ	44	omission	om	αυτοι	⟨HP⟩	ok
 1kgdms	23:1	94	1	7	διαρπαζουσιν	23:1	15	διαρπάζουσιν·	d	substitution		διαρπαζωσι		ok
 1kgdms	23:1	94	1	7	διαρπαζουσιν	23:1	15	διαρπάζουσιν·	N	substitution		αρπαζουσιν		ok
-1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				b	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
+1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				𝑏	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
 1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				o	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
 1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				z	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
 1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				c₂	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
 1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				e₂	substitution		τας αλωνας και καταπατουσιν	(τους b′) (mg)	unmatched
+1kgdms	23:1	94	1	8	καταπατουσιν τους αλω				b′	substitution		τους αλωνας και καταπατουσιν	(mg)	unmatched
 1kgdms	23:1	94	1	9	καταπατουσιν	23:1	16	καταπατοῦσιν	B	agrees				ok
 1kgdms	23:1	94	1	9	καταπατουσιν	23:1	16	καταπατοῦσιν	a	addition	pr	και		ok
 1kgdms	23:1	94	1	9	καταπατουσιν	23:1	16	καταπατοῦσιν	v	addition	pr	και		ok
@@ -35350,9 +35352,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	24:15	99	6	2	συ 1°	24:14	5	σὺ	e₂	omission	om			ok
 1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	e₂	substitution		εκπορευεις		ok
 1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	44	substitution		εκπορευση	⟨HP⟩	ok
-1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	b	substitution		καταδιωκεις	(-κης b′)	ok
+1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	𝑏	substitution		καταδιωκεις	(-κης b′)	ok
 1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	o	substitution		καταδιωκεις	(-κης b′)	ok
 1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	c₂	substitution		καταδιωκεις	(-κης b′)	ok
+1kgdms	24:15	99	6	3	εκπορευη	24:14	6	ἐκπορεύῃ,	b′	substitution		καταδιωκης		ok
 1kgdms	24:15	99	6	4	{βασιλεῦ}	24:14	7	βασιλεῦ	c	substitution		βασιλευς		ok
 1kgdms	24:15	99	6	4	{βασιλεῦ}	24:14	7	βασιλεῦ	g	substitution		βασιλευς		ok
 1kgdms	24:15	99	6	4	{βασιλεῦ}	24:14	7	βασιλεῦ	x	substitution		βασιλευς		ok
@@ -39471,11 +39474,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	s	addition	pr	η		ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	w	addition	pr	η		ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	x	addition	pr	η		ok
-1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	b	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
+1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	b′	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	i	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	o	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	c₂	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	e₂	addition	pr	γεγενηται η	(γεγενν- 𝑏)	ok
+1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	𝑏	addition	pr	γεγεννηται η		ok
 1kgdms	26:21	109	1	4	ψυχη	26:21	15	ψυχή	v	addition	pr	γεγονεν η		ok
 1kgdms	26:21	109	1	5	μου	26:21	16	μου	c	substitution		σου		ok
 1kgdms	26:21	109	1	5	μου	26:21	16	μου	g*	substitution		σου		ok
@@ -40367,13 +40371,14 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	m	substitution		εζωογονησαμεν		ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	s	substitution		εζωογονησαμεν		ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	w	substitution		εζωογονησαμεν		ok
-1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	b	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
+1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	𝑏	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	g	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	i	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	o	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	z	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	c₂	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
 1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	e₂	substitution		εζωογονει δ̅α̅δ̅	(-νυ b′)	ok
+1kgdms	27:11	111	2	2	εζωογονησα	27:11	6	ἐζωογόνησα	b′	substitution		εζωογονυ δ̅α̅δ̅		ok
 1kgdms	27:11	111	2	3	του	27:11	7	τοῦ	g	omission	om	του		ok
 1kgdms	27:11	111	2	4	λεγων — γεθ 2°	27:11	11-15	λέγων Μὴ ἀναγγείλωσιν εἰς Γὲθ	a*	omission	om	λεγων — γεθ		ok
 1kgdms	27:11	111	2	4	λεγων — γεθ 2°	27:11	11-15	λέγων Μὴ ἀναγγείλωσιν εἰς Γὲθ	a₂	omission	om	λεγων — γεθ		ok
@@ -40851,7 +40856,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	28:9	112	4	7	εξωλεθρευσεν	28:9	15	ἐξωλέθρευσεν	w	addition	+	σαουλ		ok
 1kgdms	28:9	112	4	7	εξωλεθρευσεν	28:9	15	ἐξωλέθρευσεν	e	addition	+	δ̅α̅δ̅		ok
 1kgdms	28:9	112	4	8	τους 1°	28:9	16	τοὺς	v	substitution		τας		ok
-1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	b	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
+1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	b′	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
+1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	𝑏	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
 1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	i	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
 1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	o	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
 1kgdms	28:9	112	4	9	γνωστας	28:9	20	γνώστας	z	substitution		αποφθεγγομενους	(-φεγγ- 𝑏) (mg)	ok
@@ -42473,11 +42479,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	M	substitution		σκελαγ		ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	h*	substitution		σκελαγ		ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	v	substitution		σικελατ		ok
-1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	b	substitution		σεκελαγ εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(σικελαγ 𝑏i : σικειλα b′) (+ του i) (σικ- i)	ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	o	substitution		σεκελαγ εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(σικελαγ 𝑏i : σικειλα b′) (+ του i) (σικ- i)	ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	c₂	substitution		σεκελαγ εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(σικελαγ 𝑏i : σικειλα b′) (+ του i) (σικ- i)	ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	e₂	substitution		σεκελαγ εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(σικελαγ 𝑏i : σικειλα b′) (+ του i) (σικ- i)	ok
+1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	𝑏	substitution		σικελαγ εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(+ του i) (σικ- i)	ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	i	substitution		σικελαγ εξελθοντος του δ̅α̅δ̅ και των ανδρων αυτου εκ σικελαγ τη ημερα τη τριτη		ok
+1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	b′	substitution		σικειλα εξελθοντος δ̅α̅δ̅ και των ανδρων αυτου εκ σεκελαγ τη ημερα τη τριτη	(+ του i) (σικ- i)	ok
 1kgdms	30:1	116	1	13	σεκελακ 1°	30:1	23	Σεκελάκ,	rell	substitution		σικελαγ		ok
 1kgdms	30:1	116	1	14	και 5° — σεκελακ 2°	30:1	24-27	καὶ ἐπάταξεν τὴν Σεκελὰκ	a	omission	om	και — σεκελακ		ok
 1kgdms	30:1	116	1	14	και 5° — σεκελακ 2°	30:1	24-27	καὶ ἐπάταξεν τὴν Σεκελὰκ	e	omission	om	και — σεκελακ		ok

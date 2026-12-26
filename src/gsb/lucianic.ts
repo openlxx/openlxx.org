@@ -58,12 +58,21 @@ const msOf = (base: string, book: string): readonly string[] => {
 };
 
 /**
- * Places (`book verse our words`) where the owner ruled that the group's
- * reading in Brooke–McLean stands though the editions disagree. Judges 19:8
- * (#423): both give 54, 75 and 82 ἀπελθεῖν for πορευθῆναι; Holmes–Parsons'
- * note takes in the τοῦ before it, which would then be left out.
+ * A place the rule cannot settle, decided by hand in data/text/decisions.tsv
+ * (`read 54`): every unit that touches WORDS of REF is read as the
+ * manuscript READING has it, or as B.
  */
-const OWNER_RULED: ReadonlySet<string> = new Set(["judg 19:8 τοῦ πορευθῆναι"]);
+export interface Read {
+  readonly book: string;
+  readonly ref: string;
+  readonly words: string;
+  readonly reading: string;
+}
+/** The first and the last of `3-5` (or `3`). */
+export const firstLast = (words: string): { readonly first: number; readonly last: number } => {
+  const [first, last = first] = words.split("-").map(Number);
+  return { first, last };
+};
 
 // ---- Revised stretches --------------------------------------------------------
 
@@ -132,6 +141,8 @@ export const spelling = (w: string): string =>
     .replace(/(\p{L})\1/gu, "$1")
     .replace(/(?<=..[ει])ν$/u, "");
 const bare = (w: string): string => foldKey(w).replace(/[^\p{L}]/gu, "");
+/** `rell` or `omn`: the edition's word for manuscripts it does not name. */
+const unnamed = (siglum: string): boolean => /^(?:rell|omn)$/u.test(siglum);
 const barred = (w: string): boolean => /̅/u.test(w.normalize("NFD"));
 
 /** The letters of A in order in B, with the same first and last letter (a contraction). */
@@ -185,6 +196,8 @@ interface Cite {
   readonly s: number;
   readonly e: number;
   readonly seq: readonly string[] | null;
+  /** SEQ as the reading has it that prints the manuscript's own words inside it (`τας (τους m)`); else SEQ. */
+  readonly printed: readonly string[] | null;
   /** The one word an addition puts ahead of its lemma (`pr και`), or "". */
   readonly lead: string;
   readonly why: string;
@@ -199,14 +212,17 @@ interface Cite {
 export interface BmLeafFacts {
   readonly extant: ReadonlySet<string>;
   readonly notes: ReadonlyMap<string, string>;
+  /** By `line:note witness`, the words of the reading that prints the witness's own inside it. */
+  readonly printed: ReadonlyMap<string, readonly string[]>;
 }
 
 export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts> {
   return new Map(
     readBmLeaves(book, dir).map(([leaf, l]) => {
-      const printed = l.printed ?? "";
       // a siglum in parentheses on the line is extant on part of the page only
-      const partial = new Set([...printed.matchAll(/\(([^)]*)\)/gu)].flatMap((m) => [...m[1]]));
+      const partial = new Set(
+        [...(l.printed ?? "").matchAll(/\(([^)]*)\)/gu)].flatMap((m) => [...m[1]])
+      );
       const full = l.witnesses.filter((w) => !partial.has(w));
       const extant = new Set(full.flatMap((w) => msOf(w, book)));
       const notes = new Map(
@@ -214,7 +230,18 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
           splitTop(x.text, " | ").map((t, i) => [`${x.line}:${i + 1}`, t] as const)
         )
       );
-      return [leaf, { extant, notes }];
+      const printed = new Map(
+        l.file.lines.flatMap((x) =>
+          x.notes.flatMap((n, i) =>
+            n.readings.flatMap((r) =>
+              r.printed
+                ? r.witnesses.map((w) => [`${x.line}:${i + 1} ${w}`, r.printed!] as const)
+                : []
+            )
+          )
+        )
+      );
+      return [leaf, { extant, notes, printed }];
     })
   );
 }
@@ -422,7 +449,14 @@ export function cites(
     if (edition === "holmes-parsons" && UNCLEAR_HP.test(`${r.lemma} ${r.marks}`))
       why = `${r.lemma}: ${r.marks}`;
     if (edition === "brooke-mclean") why = bmDetail(r, leaves);
-    const got = sequence(r, ours, ours, span[0], span[2], dict, edition === "holmes-parsons");
+    const put = (row: ApparatusRow) =>
+      sequence(row, ours, ours, span[0], span[2]!, dict, edition === "holmes-parsons");
+    const got = put(r);
+    const inside =
+      edition === "brooke-mclean"
+        ? leaves.get(Number(r.leaf))?.printed.get(`${r.line}:${r.note} ${r.witness}`)
+        : undefined;
+    const whole = inside ? put({ ...r, kind: "substitution", reading: inside.join(" ") }) : got;
     for (const ms of mss) {
       const unclear = why || (typeof got === "string" ? got : "");
       const [s, e, seq] = typeof got === "string" ? [span[0], span[2], null] : got;
@@ -433,6 +467,11 @@ export function cites(
         s,
         e,
         seq: unclear ? null : seq,
+        printed: unclear
+          ? null
+          : typeof whole === "string" || whole[0] !== s || whole[1] !== e
+            ? seq
+            : whole[2],
         // (a longer `pr` is a phrase, which may end the clause before as well as begin the next)
         lead: r.op === "pr" && seq && seq.length - (e - s + 1) === 1 ? seq[0] : "",
         why: unclear,
@@ -471,8 +510,6 @@ function bmDetail(r: ApparatusRow, leaves: ReadonlyMap<number, BmLeafFacts>): st
     if (own && /mg/u.test(own[1])) return `${r.witness}(${own[1]}): a margin`;
     if (own && (/\p{Script=Greek}/u.test(own[1]) || /^(om|\+|pr)\b/u.test(own[1])))
       return `${r.witness}(${own[1]})`;
-    const named = namedIn(rd, base);
-    if (named) return named;
   }
   return "";
 }
@@ -512,7 +549,19 @@ function witnessed(ours: readonly string[], cs: readonly Cite[], prefer?: Editio
     unclear.push([c.lo, c.hi, `${c.siglum} ${c.edition} ${c.place}: ${why}`]);
   const same = (a: readonly string[], b: readonly string[]) =>
     a.map(spelling).join(" ") === b.map(spelling).join(" ");
-  for (const c of [...cs].sort((a, b) => a.s - b.s || b.e - a.e)) {
+  // `rell` and `omn` are of the manuscripts that have the words: not of one that
+  // another note names as leaving them out (Judg 18:3)
+  const gone = (c: Cite) =>
+    unnamed(c.siglum) &&
+    cs.some(
+      (p) =>
+        p.edition === c.edition &&
+        !unnamed(p.siglum) &&
+        p.seq?.length === 0 &&
+        p.s <= c.s &&
+        c.e <= p.e
+    );
+  for (const c of cs.filter((c) => !gone(c)).sort((a, b) => a.s - b.s || b.e - a.e)) {
     if (c.seq === null) {
       tell(c, c.why);
       continue;
@@ -621,14 +670,24 @@ export function decide(
   verse: string,
   words: readonly GreekWord[],
   all: readonly Cite[],
-  extant: (ms: string) => boolean
+  extant: (ms: string) => boolean,
+  reads: readonly Read[] = []
 ): Unit[] {
   const ours = words.map((w) => w.word);
   const read = new Map<string, Witnessed>();
   for (const ms of groupOf(book).mss) {
     const bm = all.filter((c) => c.ms === ms && c.edition === "brooke-mclean");
     const hp = all.filter((c) => c.ms === ms && c.edition === "holmes-parsons");
-    if (bm.length > 0 || extant(ms)) read.set(`${ms} brooke-mclean`, witnessed(ours, bm));
+    if (bm.length > 0 || extant(ms)) {
+      read.set(`${ms} brooke-mclean`, witnessed(ours, bm));
+      read.set(
+        `${ms} printed`,
+        witnessed(
+          ours,
+          bm.map((c) => ({ ...c, seq: c.printed }))
+        )
+      );
+    }
     if (hp.length > 0) read.set(`${ms} holmes-parsons`, witnessed(ours, hp));
     if (hp.length > 0 && (bm.length > 0 || extant(ms))) {
       read.set(`${ms} bm-first`, witnessed(ours, [...bm, ...hp], "brooke-mclean"));
@@ -651,7 +710,17 @@ export function decide(
       last[1] = Math.max(last[1], sp[1]);
     else units.push([...sp]);
   }
+  const touches = (r: Read, lo: number, hi: number): boolean => {
+    const { first, last } = firstLast(r.words);
+    return wordSlot(first) <= hi && lo <= wordSlot(last);
+  };
+  for (const r of reads)
+    if (!units.some(([lo, hi]) => touches(r, lo, hi)))
+      throw new Error(`${book} ${verse} ${r.words}: a decision to read ${r.reading}, but no unit`);
   return units.map(([lo, hi]) => {
+    // each manuscript's own words, and those it is counted for: a variant printed
+    // inside a reading is of a witness of that reading
+    const own = new Map<string, ReadonlyMap<number, string>>();
     const vectors = new Map<string, ReadonlyMap<number, string>>();
     const alt = new Map<string, ReadonlyMap<number, string>>();
     const unclear: string[] = [];
@@ -668,12 +737,16 @@ export function decide(
       const bm = state("brooke-mclean");
       const hp = state("holmes-parsons");
       if (bm === null || typeof bm === "string") {
-        if (hp !== null && typeof hp !== "string") vectors.set(ms, hp);
-        else if (typeof bm === "string" || typeof hp === "string")
+        if (hp !== null && typeof hp !== "string") {
+          own.set(ms, hp);
+          vectors.set(ms, hp);
+        } else if (typeof bm === "string" || typeof hp === "string")
           unclear.push(`${ms}: ${typeof bm === "string" ? bm : hp}`);
         continue;
       }
-      vectors.set(ms, bm);
+      own.set(ms, bm);
+      const printed = state("printed");
+      vectors.set(ms, printed === null || typeof printed === "string" ? bm : printed);
       if (hp === null || typeof hp === "string") continue;
       // where Holmes–Parsons adds to Brooke–McLean or contradicts it here
       const text = (v: ReadonlyMap<number, string>) => keyOf(v, lo, hi, ours);
@@ -706,27 +779,34 @@ export function decide(
       .filter(([k]) => k !== bKey)
       .sort((a, b) => b[1].length - a[1].length)[0];
     const show = variant ?? top;
-    // the group's spelling: the one most of its manuscripts have
-    const strict = (ms: string) => textOf(vectors.get(ms)!, lo, hi, ours).map(spelling).join(" ");
+    // the group's words and spelling: those most of its manuscripts have, or, of
+    // several as common, the ones the edition prints as the reading
+    const wordsOf = (ms: string, by: (w: string) => string, of: typeof own = own) =>
+      textOf(of.get(ms)!, lo, hi, ours).map(by).join(" ");
+    const common = (ms: string) =>
+      show[1].filter((m) => wordsOf(m, spelling) === wordsOf(ms, spelling)).length;
+    const asPrinted = (ms: string) => Number(wordsOf(ms, bare) === wordsOf(ms, bare, vectors));
     const pick = show
-      ? [...show[1]].sort(
-          (a, b) =>
-            show[1].filter((m) => strict(m) === strict(b)).length -
-            show[1].filter((m) => strict(m) === strict(a)).length
-        )[0]
+      ? [...show[1]].sort((a, b) => common(b) - common(a) || asPrinted(b) - asPrinted(a))[0]
       : undefined;
-    const rep = pick ? vectors.get(pick) : undefined;
+    const rep = pick ? own.get(pick) : undefined;
     const reading = rep ? textOf(rep, lo, hi, ours).join(" ") : "";
     // in each gap, the word the reading puts in ahead of a lemma (`pr και`)
-    const leads = new Map<number, string>();
-    for (const c of all)
-      if (c.ms === pick && c.seq !== null && c.lead && c.lo >= lo && c.lo <= hi)
-        leads.set(c.lo, c.lead);
-    const others = [...groups]
-      .filter(([k]) => k !== bKey && k !== show?.[0])
+    const leadsOf = (ms: string | undefined): ReadonlyMap<number, string> =>
+      new Map(
+        all
+          .filter((c) => c.ms === ms && c.seq !== null && c.lead && c.lo >= lo && c.lo <= hi)
+          .map((c) => [c.lo, c.lead])
+      );
+    const others = [
+      ...[...groups].filter(([k]) => k !== bKey && k !== show?.[0]).map(([, ms]) => ms),
+      // (a witness of the reading with words of its own in it)
+      ...(show?.[1] ?? [])
+        .filter((m) => keyOf(own.get(m)!, lo, hi, ours) !== keyOf(rep!, lo, hi, ours))
+        .map((m) => [m]),
+    ]
       .map(
-        ([, ms]) =>
-          `${ms.join(" ")}: ${textOf(vectors.get(ms[0])!, lo, hi, ours).join(" ") || "(nothing)"}`
+        (ms) => `${ms.join(" ")}: ${textOf(own.get(ms[0])!, lo, hi, ours).join(" ") || "(nothing)"}`
       )
       .join("; ");
     const apparatus = [
@@ -753,21 +833,20 @@ export function decide(
               ? [null, "fewer than two manuscripts agree"]
               : [v.top[0], ""];
     const [chosen, because] = outcome({ groups, top, tie });
-    const ruled = OWNER_RULED.has(`${book} ${verse} ${mine.join(" ")}`);
     const differ = other !== null && outcome(other)[0] !== chosen;
-    const result = chosen !== null && (!differ || ruled) ? "adopted" : "not applied";
+    const result = chosen !== null && !differ ? "adopted" : "not applied";
     const why = differ
-      ? `the two editions disagree on ${disagree.join(" ")}${ruled ? "; the owner ruled that it stands (#423)" : ""}`
+      ? `the two editions disagree on ${disagree.join(" ")}`
       : chosen !== null && disagree.length > 0
         ? `the editions differ on ${disagree.join(" ")}, but not in the outcome`
         : because;
-    return {
+    const unit = {
       book,
       verse,
       lo,
       hi,
       adopted: result === "adopted" ? (rep ?? null) : null,
-      leads,
+      leads: leadsOf(pick),
       result,
       why,
       reading: reading || "(nothing)",
@@ -777,6 +856,28 @@ export function decide(
       others,
       unclear: unclear.join("; "),
       apparatus,
+    };
+    const read1 = reads.find((r) => touches(r, lo, hi));
+    if (!read1) return unit;
+    const decided = `${because || why}; decided in text/decisions.tsv`;
+    if (read1.reading === "B")
+      return { ...unit, adopted: null, result: "not applied", why: decided };
+    const theirs = own.get(read1.reading);
+    if (!theirs) throw new Error(`${book} ${verse} ${read1.words}: no reading of ${read1.reading}`);
+    const key = keyOf(theirs, lo, hi, ours);
+    const like = [...own].filter(([, v]) => keyOf(v, lo, hi, ours) === key).map(([ms]) => ms);
+    return {
+      ...unit,
+      adopted: key === bKey ? null : theirs,
+      leads: leadsOf(read1.reading),
+      result: key === bKey ? "not applied" : "adopted",
+      why: decided,
+      reading: textOf(theirs, lo, hi, ours).join(" ") || "(nothing)",
+      support: like.join(" "),
+      others: [...own]
+        .filter(([ms]) => !like.includes(ms))
+        .map(([ms, v]) => `${ms}: ${textOf(v, lo, hi, ours).join(" ") || "(nothing)"}`)
+        .join("; "),
     };
   });
 }
@@ -820,6 +921,11 @@ export function applyUnits(
     const cv = ref.split(".").slice(1).join(":");
     const us = adopted.get(cv) ?? [];
     const unitAt = (k: number) => us.find((u) => u.lo <= k && k <= u.hi);
+    const leaves = (n: number): boolean => unitAt(wordSlot(n))?.adopted?.get(wordSlot(n)) === "-";
+    /** Whether nothing is put in among the words left out from the Nth on, or after them. */
+    const bareRun = (n: number): boolean =>
+      !unitAt(gapBefore(n + 1))?.adopted?.get(gapBefore(n + 1)) &&
+      (!leaves(n + 1) || bareRun(n + 1));
     // passed: its closing point came from a word left out after it
     const out: { pre: string; word: string; post: string; passed?: boolean }[] = [];
     let pendingPre = "";
@@ -874,9 +980,19 @@ export function applyUnits(
       if (changed || marked) {
         // its punctuation passes to the word before (closing) or after (opening)
         const prev = out.at(-1);
-        if (w.post && prev && !prev.post) {
-          prev.post = w.post;
-          prev.passed = true;
+        // (of `καὶ [ἀνὴρ δυνάμεως· καὶ] Ὀχοζείας` the καί kept is the one that opens
+        // the next clause: the point goes before it, 4 Kgdms 9:16)
+        const opens =
+          prev &&
+          bare(prev.word) === "και" &&
+          bare(ws[w.n]?.word ?? "") === "και" &&
+          leaves(w.n + 1) &&
+          bareRun(w.n + 1);
+        const to = opens ? out.at(-2) : prev;
+        if (opens && prev.passed) prev.post = "";
+        if (w.post && to && !to.post) {
+          to.post = w.post;
+          to.passed = true;
         }
         pendingPre += w.pre;
         const why =
@@ -922,7 +1038,8 @@ export function lucianicOutputs(
     leaves: (book: string) => ReadonlyMap<number, BmLeafFacts>;
   },
   reportPath: string = LUCIANIC_REPORT,
-  asterisked: Asterisked = new Map()
+  asterisked: Asterisked = new Map(),
+  reads: readonly Read[] = []
 ): [string, string][] {
   const report: string[] = [REPORT_HEADER.join("\t")];
   const files: [string, string][] = [];
@@ -954,6 +1071,9 @@ export function lucianicOutputs(
       set.add(Number(r.leaf));
     }
     const units: Unit[] = [];
+    const decided = reads.filter((r) => r.book === id);
+    const lost = decided.find((r) => !all.some((c) => c.verse === r.ref));
+    if (lost) throw new Error(`${id} ${lost.ref}: a decision to read ${lost.reading}, but no unit`);
     for (const [cv, ws] of verses) {
       const here = all.filter((c) => c.verse === cv);
       if (here.length === 0) continue;
@@ -962,7 +1082,8 @@ export function lucianicOutputs(
         !bm.lacking.has(`${cv} ${ms}`) &&
         ls.length > 0 &&
         ls.every((l) => leaves.get(l)?.extant.has(ms) ?? false);
-      units.push(...decide(id, cv, ws, here, extant));
+      const mine = decided.filter((r) => r.ref === cv);
+      units.push(...decide(id, cv, ws, here, extant, mine));
     }
     files.push(
       ...Object.entries(applyUnits(id, words, units, dict, asterisked)).map(
@@ -1036,10 +1157,11 @@ const RULE_4_BOOKS: readonly {
   },
 ];
 
-/** Every [path, text] of rule 4, from GREEK: a data/greek table's text by its path; ASTERISKED: the words rule 2 leaves out. */
+/** Every [path, text] of rule 4, from GREEK: a data/greek table's text by its path; ASTERISKED: the words rule 2 leaves out; READS: the places decided by hand. */
 export function lucianicBuildOutputs(
   greek: (path: string) => string,
-  asterisked: Asterisked = new Map()
+  asterisked: Asterisked = new Map(),
+  reads: readonly Read[] = []
 ): [string, string][] {
   const stretches = readRevised();
   const all = readBooks().map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }));
@@ -1065,7 +1187,8 @@ export function lucianicBuildOutputs(
         leaves: (book) => bmLeafFacts(book),
       },
       report,
-      asterisked
+      asterisked,
+      reads
     )
   );
 }

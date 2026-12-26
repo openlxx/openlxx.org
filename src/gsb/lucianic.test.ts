@@ -8,6 +8,8 @@ import {
   type Asterisked,
   type BmLeafFacts,
   LUCIANIC,
+  type Unit,
+  applyUnits,
   cites,
   decide,
   dictionary,
@@ -37,7 +39,7 @@ const greek =
   "2kgdms.9.1\t1\t\tἔλεος\t.\n";
 
 const leaves = new Map<number, BmLeafFacts>([
-  [150, { extant: new Set(LUCIANIC), notes: new Map() }],
+  [150, { extant: new Set(LUCIANIC), notes: new Map(), printed: new Map() }],
 ]);
 
 const run = (
@@ -92,7 +94,7 @@ describe("rule 4", () => {
     );
   });
 
-  it("keeps a reading the owner ruled to stand where the editions disagree (#423)", () => {
+  it("reads a place decided by hand as the manuscript named has it, or as B (#423)", () => {
     const words = (verse: string) =>
       ["τοῦ", "πορευθῆναι"].map((word, i) => ({
         ref: `judg.${verse.replace(":", ".")}`,
@@ -102,7 +104,7 @@ describe("rule 4", () => {
         post: "",
       }));
     // Brooke–McLean: πορευθηναι] απελθειν; Holmes–Parsons: τοῦ πορευθῆναι] απελθειν
-    const unit = (verse: string) => {
+    const unit = (verse: string, reading?: string, at = "1-2") => {
       const rows = (hp: boolean) =>
         (hp ? ["54", "75"] : ["g", "n"]).map((w) =>
           row(
@@ -125,12 +127,24 @@ describe("rule 4", () => {
         verse,
         words(verse),
         [...read("brooke-mclean"), ...read("holmes-parsons")],
-        () => false
+        () => false,
+        reading ? [{ book: "judg", ref: verse, words: at, reading }] : []
       )[0];
     };
-    expect(unit("19:7").result).toBe("not applied");
-    expect(unit("19:8").result).toBe("adopted");
-    expect(unit("19:8").why).toMatch(/owner ruled/u);
+    const brief = (u: ReturnType<typeof unit>) => [u.result, u.reading, u.why];
+    expect(brief(unit("19:8"))).toEqual([
+      "not applied",
+      "τοῦ απελθειν",
+      "the two editions disagree on 54 75",
+    ]);
+    expect(brief(unit("19:8", "54"))).toEqual([
+      "adopted",
+      "τοῦ απελθειν",
+      "the two editions disagree on 54 75; decided in text/decisions.tsv",
+    ]);
+    expect(unit("19:8", "B")).toMatchObject({ result: "not applied", adopted: null });
+    expect(() => unit("19:8", "82")).toThrow(/no reading of 82/u);
+    expect(() => unit("19:8", "54", "7")).toThrow(/but no unit/u);
   });
 
   it("adopts the group's reading where two or more agree; b is 19 and 108", () => {
@@ -211,6 +225,74 @@ describe("rule 4", () => {
     expect(plus.text).toContain("10\t3\tσκεύη κενά καί· μὴ ὀλιγώσῃς.\n");
   });
 
+  it("puts the point before the καί that stays, of `καὶ [ἀνὴρ δυνάμεως· καὶ]` (4 Kgdms 9:16)", () => {
+    const verse = ["Συρίας,", "καὶ", "ἀνὴρ", "δυνάμεως·", "καὶ", "Ὀχοζείας"];
+    const words = verse.map((w, i) => ({
+      ref: "4kgdms.9.16",
+      n: i + 1,
+      pre: "",
+      word: w.replace(/[·,]/u, ""),
+      post: w.match(/[·,]/u)?.[0] ?? "",
+    }));
+    const text = (gone: readonly number[]) =>
+      applyUnits(
+        "4kgdms",
+        words,
+        gone.map((n) => ({
+          ...({} as Unit),
+          book: "4kgdms",
+          verse: "9:16",
+          lo: 2 * n - 1,
+          hi: 2 * n - 1,
+          adopted: new Map([[2 * n - 1, "-"]]),
+          leads: new Map(),
+        })),
+        dictionary([])
+      ).verses.split("\n")[1];
+    expect(text([3, 4, 5])).toBe("9\t16\tΣυρίας, καὶ Ὀχοζείας");
+  });
+
+  it("does not count `rell` for a manuscript another note says omits the words (Judg 18:3)", () => {
+    const note = (n: number, w: string, rest: string) =>
+      `2kgdms|10:2|150|1|${n}|${rest.replace("W", w)}`;
+    const long = (w: string) =>
+      note(1, w, "ελεος — υιου|10:2|2-5|ἔλεος μετὰ Ἁννὼν υἱοῦ|W|omission|om|||ok");
+    const rell = (w: string) => note(2, w, "μετα|10:2|3|μετὰ|W|substitution||προς||ok");
+    const { report } = run([long("o"), long("c₂"), rell("rell")]);
+    // rell: 19, 108 and 93, not o and c₂
+    expect(report[0].slice(4, 9)).toEqual(["adopted", "", "19 108 93", "", "82 127: (nothing)"]);
+  });
+
+  it("counts a witness's own words inside a reading with that reading, and prints the commonest", () => {
+    // `εν] επι τας (τους o) πυλας boc₂e₂`
+    const own = "επι τους πυλας";
+    const facts = new Map<number, BmLeafFacts>([
+      [
+        150,
+        {
+          extant: new Set(LUCIANIC),
+          notes: new Map(),
+          printed: new Map([["1:1 o", ["επι", "τας", "πυλας"]]]),
+        },
+      ],
+    ]);
+    const reads = (o: readonly string[]) =>
+      o.map((w) =>
+        bm(w, `ελεος|10:2|2|ἔλεος|W|substitution||${w === "o" ? own : "επι τας πυλας"}||ok`)
+      );
+    // with o they are three of the five
+    const { report, text } = run(reads(["b", "o"]), [], facts);
+    expect(report[0].slice(3, 9)).toEqual([
+      "επι τας πυλας",
+      "adopted",
+      "",
+      "19 108 82",
+      "93 127",
+      "82: επι τους πυλας",
+    ]);
+    expect(text).toContain("Ποιήσω επι τας πυλας μετὰ");
+  });
+
   it("does not apply a divided group, a parenthesis naming a witness, or a verse outside the stretch", () => {
     const tie = run([
       sub("b"),
@@ -247,7 +329,10 @@ describe("rule 4", () => {
     const hpJ = (ms: string) =>
       `judg|1:1|160|1|1|ἐγένετο|1:1|2|ἐγένετο|${ms}|substitution||εγενηθη||ok`;
     const extant = new Map<number, BmLeafFacts>([
-      [138, { extant: new Set(["54", "59", "75", "82", "w"]), notes: new Map() }],
+      [
+        138,
+        { extant: new Set(["54", "59", "75", "82", "w"]), notes: new Map(), printed: new Map() },
+      ],
     ]);
     const out = new Map(
       lucianicOutputs(

@@ -336,7 +336,15 @@ function applied(words: readonly string[], v: Variant): readonly string[] | null
  * fir`), or one of `rell`, is added and the siglum stays; a variant that
  * names no witness of the reading, or that cannot be placed, stays a mark.
  */
-function assign(readings: readonly Reading[], variants: readonly Variant[]): Reading[] {
+function assign(cited: readonly Reading[], printed: readonly Variant[]): Reading[] {
+  // (b is b′ and 𝑏 agreeing: not where a variant is of one of them)
+  const apart = printed.some((v) => v.witnesses.some((w) => /^(?:b′|𝑏)$/u.test(bmManuscript(w))));
+  const parted = <T extends { readonly witnesses: readonly string[] }>(xs: readonly T[]): T[] =>
+    xs.map((x) =>
+      apart ? { ...x, witnesses: x.witnesses.flatMap((w) => (w === "b" ? ["b′", "𝑏"] : [w])) } : x
+    );
+  const readings = parted(cited);
+  const variants = parted(printed);
   const names = [...new Set(variants.flatMap((v) => v.witnesses))];
   const cites = (r: Reading, f: (w: string) => boolean) => r.witnesses.some(f);
   const own = names.flatMap((w): Reading[] => {
@@ -358,7 +366,8 @@ function assign(readings: readonly Reading[], variants: readonly Variant[]): Rea
     );
     if (left.length === mine.length) return [];
     const done = new Set(mine.map((v) => v.mark).filter((m) => !left.includes(m)));
-    return [{ ...from, words, witnesses: [w], marks: from.marks.filter((m) => !done.has(m)) }];
+    const marks = from.marks.filter((m) => !done.has(m));
+    return [{ ...from, words, witnesses: [w], marks, printed: from.words }];
   });
   const moved = new Set(own.map((r) => r.witnesses[0]));
   const rest = readings
@@ -367,16 +376,8 @@ function assign(readings: readonly Reading[], variants: readonly Variant[]): Rea
   return [...rest, ...own];
 }
 
-/** The variants in a parenthesis after AT words: `variantsIn`, or none in `VARIANTS_AS_MARKS`. */
+/** The variants in a parenthesis after AT words (`variantsIn`). */
 type VariantsOf = (t: string, at: number) => readonly Variant[];
-
-/**
- * The books whose rows keep a variant inside a reading (`(επι 78)`) as a mark,
- * not as its manuscript's own words. Rule 4 (`lucianic.ts`) makes our text
- * from these rows, and splitting them changes 67 of its verses, some for the
- * worse; it has to learn to read them first.
- */
-const VARIANTS_AS_MARKS: ReadonlySet<string> = new Set(["judg", "2kgdms", "3kgdms", "4kgdms"]);
 
 /** TOKS with a variant printed against its word (`ημων(υμ- o*)`) as a token of its own. */
 const apart = (toks: readonly string[], variantsOf: VariantsOf): string[] =>
@@ -597,7 +598,10 @@ function note(
     const { words, variants } = wordsAndVariants(head, variantsOf);
     const cited = runs.flatMap((x) => x.sigla);
     const base: Reading = { op: "", words, witnesses: cited, marks: [] };
-    const own = assign([base], variants).filter((x) => x.words !== words);
+    // (its own words alone count for it: the lemma's are not the reading of a group)
+    const own = assign([base], variants)
+      .filter((x) => x.words !== words)
+      .map((x): Reading => ({ ...x, printed: undefined }));
     const taken = new Set(own.map((x) => x.witnesses[0]));
     const marks = [
       ...new Set(
@@ -776,9 +780,12 @@ export function withDaggers(
   return { verses: text, common: place, problems };
 }
 
-/** W, a siglum of a leaf of BOOK: b's hands in I.2 to Joshua in I.4 are those of b′, 19 ("denoted by b* bᵃ bᵇ", I.2 leaf 9). */
+/** The books of parts I.2 to I.4, whose b is 19 and 108 together (I.2 leaf 9). */
+const B_OF_TWO: ReadonlySet<string> = new Set("exod lev num deut josh judg ruth".split(" "));
+
+/** W, a siglum of a leaf of BOOK: b's hands from I.2 on are those of b′, 19 ("denoted by b* bᵃ bᵇ", I.2 leaf 9; Judges 18:6 cites `bᵃ` beside 𝑏). */
 const handOf19 = (w: string, book: string): string =>
-  ["exod", "lev", "num", "deut", "josh"].includes(book) ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
+  B_OF_TWO.has(book) ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
 
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
@@ -890,8 +897,7 @@ export function parseBmLeaf(text: string, book = "", omitted: Omitted = new Map(
     const witnesses = printed === null ? [] : expandWitnesses(printed);
     const absent = omitted.get(m[1]) ?? [];
     const inRanges = witnesses.map((w) => (absent.includes(w) ? `(${w})` : w));
-    const variantsOf: VariantsOf = (t, at) =>
-      VARIANTS_AS_MARKS.has(book) ? [] : variantsIn(t, at, inRanges);
+    const variantsOf: VariantsOf = (t, at) => variantsIn(t, at, inRanges);
     const local: string[] = [];
     // (a hand's hyphen, `Fᵇ⁻ᵐᵍ`, is printed or not: read as `Fᵇᵐᵍ`)
     const printedNotes = m[2].replace(/(?<=\p{Lm})⁻(?=\p{Lm})/gu, "");

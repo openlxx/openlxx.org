@@ -401,7 +401,7 @@ ruth	1:5	241	6	10	των δυο υιων	1:5	19-21	τῶν δύο υἱῶν	b	s
 ruth	1:5	241	6	10	των δυο υιων	1:5	19-21	τῶν δύο υἱῶν	c	substitution		του ανδρος		ok
 ruth	1:5	241	6	10	των δυο υιων	1:5	19-21	τῶν δύο υἱῶν	x	substitution		του ανδρος		ok
 ruth	1:5	241	6	10	των δυο υιων	1:5	19-21	τῶν δύο υἱῶν	b₂	omission	om	δυο		ok
-ruth	1:6	241	7	1	ανεστη	1:6	2	ἀνέστη	b*	substitution		απεστη		ok
+ruth	1:6	241	7	1	ανεστη	1:6	2	ἀνέστη	b′*	substitution		απεστη		ok
 ruth	1:6	241	7	1	ανεστη	1:6	2	ἀνέστη	n	substitution		ανεστησαν		ok
 ruth	1:6	241	7	2	απεστρεψαν	1:6	10	ἀπέστρεψαν	h	substitution		ανεστρεψαν		ok
 ruth	1:6	241	7	2	απεστρεψαν	1:6	10	ἀπέστρεψαν	A	substitution		επεστρεψαν		ok
@@ -690,13 +690,12 @@ ruth	1:9	242	4	8	ανδρος	1:9	10	ἀνδρὸς	a₂	substitution		ανδρ�
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	o	substitution		επηρον		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	e₂	substitution		επηρον		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	b′	substitution		επηρεν		ok
-ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	n	substitution		επηρεν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	w	substitution		επηρεν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	d	substitution		απηραν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	g	substitution		απηραν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	r	substitution		απηραν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	s	substitution		απηραν		ok
-ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	125	substitution		απηρεν	⟨HP⟩	ok
+ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	n	substitution		απηρεν		ok
 ruth	1:9	242	4	9	επηραν	1:9	16	ἐπῆραν	c	substitution		ηραν		ok
 ruth	1:9	242	4	10	την	1:9	17	τὴν	g	addition	pr	εκαστη		ok
 ruth	1:9	242	4	10	την	1:9	17	τὴν	n	addition	pr	εκαστη		ok
@@ -1068,6 +1067,7 @@ ruth	1:15	243	1	9	{ἐπιστράφητι}	1:15	18	ἐπιστράφητι	w	su
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	N	omission	om			ok
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	h	omission	om			ok
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	m	omission	om			ok
+ruth	1:15	243	1	10	δη	1:15	19	δὴ	n	omission	om			ok
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	u	omission	om			ok
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	y	omission	om			ok
 ruth	1:15	243	1	10	δη	1:15	19	δὴ	b₂	omission	om			ok
@@ -2135,6 +2135,7 @@ ruth	2:4	244	5	10	αυτω	2:4	16	αὐτῷ	c	omission	om	αυτω		ok
 ruth	2:4	244	5	11	ευλογησαι σε	2:4	17-18	Εὐλογήσαι σε	d	transposition		ευλογησαι σε κυριος	post	ok
 ruth	2:4	244	5	11	ευλογησαι σε	2:4	17-18	Εὐλογήσαι σε	e	transposition		ευλογησαι σε κυριος	post	ok
 ruth	2:4	244	5	11	ευλογησαι σε	2:4	17-18	Εὐλογήσαι σε	j	transposition		ευλογησαι σε κυριος	post	ok
+ruth	2:4	244	5	12	{Εὐλογήσαι}	2:4	17	Εὐλογήσαι	l	substitution		ευλογησει		ok
 ruth	2:5	244	6	1	βοος	2:5	3	Βόος	B	agrees				ok
 ruth	2:5	244	6	1	βοος	2:5	3	Βόος	A	agrees				ok
 ruth	2:5	244	6	1	βοος	2:5	3	Βόος	N	agrees				ok
@@ -2611,6 +2612,7 @@ ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	h	addition	pr	τη�
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	i	addition	pr	της		ok
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	j	addition	pr	της		ok
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	k	addition	pr	της		ok
+ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	l	addition	pr	της		ok
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	n	addition	pr	της		ok
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	o	addition	pr	της		ok
 ruth	2:11	245	3	17	γενεσεως	2:11	35	γενέσεώς	p	addition	pr	της		ok
@@ -4040,6 +4042,7 @@ ruth	3:10	247	10	9	το 2°	3:10	15	τὸ	e₂	substitution		τον		ok
 ruth	3:10	248	1	1	υπερ το πρωτον	3:10	17-19	ὑπὲρ τὸ πρῶτον·	n	omission	om	υπερ το πρωτον		ok
 ruth	3:10	248	1	2	το 3° — μη	3:10	18-21	τὸ πρῶτον· τὸ μὴ	71	substitution		του	⟨HP⟩	ok
 ruth	3:10	248	1	3	το 3°	3:10	18	τὸ	g	substitution		τον		ok
+ruth	3:10	248	1	3	το 3°	3:10	18	τὸ	l	substitution		τον		ok
 ruth	3:10	248	1	3	το 3°	3:10	18	τὸ	o	substitution		τον		ok
 ruth	3:10	248	1	3	το 3°	3:10	18	τὸ	p	substitution		τον		ok
 ruth	3:10	248	1	3	το 3°	3:10	18	τὸ	t	substitution		τον		ok
@@ -5127,7 +5130,7 @@ ruth	4:7	249	7	10	ο	4:7	22	ὁ	q	omission	om	ο		ok
 ruth	4:7	249	7	10	ο	4:7	22	ὁ	r	omission	om	ο		ok
 ruth	4:7	249	7	10	ο	4:7	22	ὁ	y	omission	om	ο		ok
 ruth	4:7	249	7	10	ο	4:7	22	ὁ	b₂	omission	om	ο		ok
-ruth	4:7	249	7	11	{ὑπόδημα}	4:7	25	ὑπόδημα	b*	substitution		υποδυμα		ok
+ruth	4:7	249	7	11	{ὑπόδημα}	4:7	25	ὑπόδημα	b′*	substitution		υποδυμα		ok
 ruth	4:7	249	7	11	{ὑπόδημα}	4:7	25	ὑπόδημα	n	substitution		υποδυμα		ok
 ruth	4:7	249	7	12	εδιδου	4:7	28	ἐδίδου	71	substitution		επεδιδου	⟨HP⟩	ok
 ruth	4:7	249	7	12	εδιδου	4:7	28	ἐδίδου	x	addition	+	το υποδημα		ok
@@ -5839,6 +5842,7 @@ ruth	4:17	251	3	2	αυτου 1°	4:17	3	αὐτοῦ	k	omission	om			ok
 ruth	4:17	251	3	2	αυτου 1°	4:17	3	αὐτοῦ	a₂	omission	om			ok
 ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	g	addition	+	γενους		ok
 ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	l	addition	+	γενους		ok
+ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	n	addition	+	γενους		ok
 ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	o	addition	+	γενους		ok
 ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	p	addition	+	γενους		ok
 ruth	4:17	251	3	3	αι γειτονες	4:17	4-5	αἱ γείτονες	t	addition	+	γενους		ok

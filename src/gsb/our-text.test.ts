@@ -103,6 +103,10 @@ describe("rule 2", () => {
     expect(outcomes(held)).toEqual(["held"]);
   });
 
+  it("leaves a decision to read a manuscript to rule 4", () => {
+    expect(outcomes(run([house("248")], [decided("read 54", "1")]))).toEqual(["applied"]);
+  });
+
   it("fails on a decision for words the rule would not leave out", () => {
     expect(() => run([house("248")], [decided("hold", "2-4")])).toThrow(/1:1#2 is not/u);
     expect(() => run([house("22")], [decided("hold", "3-4")])).toThrow(/is not/u);

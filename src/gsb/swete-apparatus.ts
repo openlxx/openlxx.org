@@ -16,6 +16,8 @@ export interface Reading {
   readonly witnesses: readonly string[];
   /** Editorial words, parenthesized remarks and signs, as printed: `sup ras`, `(item 2)`, `※`. */
   readonly marks: readonly string[];
+  /** Brooke–McLean: the words of the reading these are a variant of, printed inside it (`τας (τους m)`). */
+  readonly printed?: readonly string[];
   /**
    * A reading printed inside the lemma (`πιειν (πειν B*) και φαγειν]`):
    * the index of the printed lemma word it stands for.
