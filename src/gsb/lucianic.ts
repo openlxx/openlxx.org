@@ -12,7 +12,13 @@
 // parenthesis beside a siglum says) and our words (data/greek/). The method
 // and every judgment it embodies are in data/README.md, "Our text".
 import { foldKey, graveToAcute, lcsOps, readLines, splitTab } from "./core.js";
-import { bmManuscript, readBmLeaves, splitSigla, splitTop } from "./brooke-mclean.js";
+import {
+  bmManuscript,
+  detailedWords,
+  readBmLeaves,
+  splitSigla,
+  splitTop,
+} from "./brooke-mclean.js";
 import { bookField, bookFileStem, readBooks } from "./translation.js";
 import { type ApparatusRow, readApparatusRows, resolveReading, wordSpan } from "./witnesses.js";
 
@@ -61,8 +67,8 @@ const msOf = (base: string, book: string): readonly string[] => {
 
 /**
  * A place the rule cannot settle, decided by hand in data/text/decisions.tsv
- * (`read 54`): every unit that touches WORDS of REF is read as the
- * manuscript READING has it, or as B.
+ * (`read 54`): every unit that touches WORDS of REF (`3.1`: the gap after
+ * word 3) is read as the manuscript READING has it, or as B.
  */
 export interface Read {
   readonly book: string;
@@ -136,8 +142,8 @@ const ASPIRATE: Readonly<Record<string, string>> = {
 };
 export const spelling = (w: string): string =>
   ((k) => ASPIRATE[k] ?? k)(foldKey(w).replace(/[^\p{L}]/gu, ""))
-    // (at the end of a word -σει is no spelling of -σιν: ταπεινώσει, ταπείνωσιν)
-    .replace(/(?<![σξψ])ει|ει(?!$)/gu, "ι")
+    // (at the end of a word -σει is no spelling of -σιν: ταπεινώσει, ταπείνωσιν; nor πόλει of πόλιν)
+    .replace(/(?<!σ|ξ|ψ|^πολ)ει|ει(?!$)/gu, "ι")
     .replace(/ν(?=[γκξχ])/gu, "γ")
     .replace(/ν(?=[μβπφψ])/gu, "μ")
     .replace(/ν(?=[λρ])/gu, (_, i: number, w: string) => w[i + 1])
@@ -282,6 +288,8 @@ export interface BmLeafFacts {
   readonly notes: ReadonlyMap<string, string>;
   /** By `line:note witness`, the words of the reading that prints the witness's own inside it. */
   readonly printed: ReadonlyMap<string, readonly string[]>;
+  /** By `line:note manuscript`, its own words where the details of its reading give them (`detailedWords`, #455). */
+  readonly own: ReadonlyMap<string, readonly string[]>;
 }
 
 export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts> {
@@ -309,7 +317,17 @@ export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts
           )
         )
       );
-      return [leaf, { extant, notes, printed }];
+      const own = new Map(
+        [...notes].flatMap(([at, note]) =>
+          splitTop(note, "] ")
+            .slice(-1)
+            .flatMap((r) => splitTop(r.replace(/^\{[^}]*\}\s*/u, ""), " : "))
+            .filter((r) => /[(⟦]/u.test(r))
+            .flatMap((r) => [...detailedWords(r, l.witnesses)])
+            .flatMap(([w, words]) => msOf(w, book).map((ms) => [`${at} ${ms}`, words] as const))
+        )
+      );
+      return [leaf, { extant, notes, printed, own }];
     })
   );
 }
@@ -535,9 +553,13 @@ export function cites(
         ? leaves.get(Number(r.leaf))?.printed.get(`${r.line}:${r.note} ${r.witness}`)
         : undefined;
     const whole = inside ? put({ ...r, kind: "substitution", reading: inside.join(" ") }) : got;
+    const own = edition === "brooke-mclean" ? leaves.get(Number(r.leaf))?.own : undefined;
     for (const ms of mss) {
+      const detailed = r.op === "om" ? undefined : own?.get(`${r.line}:${r.note} ${ms}`);
       const unclear = why || (typeof got === "string" ? got : "");
-      const [s, e, seq] = typeof got === "string" ? [span[0], span[2], null] : got;
+      const mine = detailed ? put({ ...r, reading: detailed.join(" ") }) : got;
+      const [s, e, seq] =
+        typeof got === "string" ? [span[0], span[2], null] : typeof mine === "string" ? got : mine;
       out.push({
         edition,
         ms,
@@ -737,6 +759,13 @@ export interface Unit {
   readonly apparatus: string;
 }
 
+/** How many words CHANGES put in, less those they leave out. */
+const lengthened = (changes: ReadonlyMap<number, string>): number =>
+  [...changes].reduce(
+    (n, [slot, words]) => n + (words === "-" ? 0 : words.split(" ").length) - (slot % 2),
+    0
+  );
+
 /**
  * The variant units of one verse and the group's reading in each. EXTANT:
  * whether Brooke–McLean collates a manuscript here (where it does and is
@@ -755,8 +784,10 @@ export function decide(
   const ours = words.map((w) => w.word);
   const touches = (r: Read, lo: number, hi: number): boolean => {
     const { first, last } = firstLast(r.words);
+    // (`3.1` names the gap after word 3, where the group puts words in)
+    const slot = (n: number) => (Number.isInteger(n) ? wordSlot(n) : 2 * Math.floor(n));
     // (words put in after the verse's last word have no word to name but it)
-    return wordSlot(first) <= hi && lo <= wordSlot(last) + (last === ours.length ? 1 : 0);
+    return slot(first) <= hi && lo <= slot(last) + (last === ours.length ? 1 : 0);
   };
   // `rell` is not of a manuscript that another note names for a wider stretch
   // (2 Kgdms 23:18), but it is of one that only moves words past these (18:11)
@@ -822,6 +853,8 @@ export function decide(
     const alt = new Map<string, ReadonlyMap<number, string>>();
     const unclear: string[] = [];
     const disagree: string[] = [];
+    // the text each manuscript Brooke–McLean collates has there (null: unclear)
+    const collated = new Map<string, string | null>();
     for (const ms of groupOf(book).mss) {
       const state = (ed: string): ReadonlyMap<number, string> | string | null => {
         const w = read.get(`${ms} ${ed}`);
@@ -833,6 +866,7 @@ export function decide(
       };
       const bm = state("brooke-mclean");
       const hp = state("holmes-parsons");
+      if (typeof bm === "string") collated.set(ms, null);
       if (bm === null || typeof bm === "string") {
         if (hp !== null && typeof hp !== "string") {
           own.set(ms, hp);
@@ -843,7 +877,17 @@ export function decide(
       }
       own.set(ms, bm);
       const printed = state("printed");
-      vectors.set(ms, printed === null || typeof printed === "string" ? bm : printed);
+      const of = (v: ReadonlyMap<number, string>) => keyOf(v, lo, hi, ours);
+      // (its own words count where they are more or fewer in the verse than those printed
+      // and the printed leave ours here: 2 Kgdms 24:17)
+      const counted =
+        printed === null ||
+        typeof printed === "string" ||
+        (of(printed) === of(new Map()) && lengthened(bm) !== lengthened(printed))
+          ? bm
+          : printed;
+      vectors.set(ms, counted);
+      collated.set(ms, keyOf(counted, lo, hi, ours));
       if (hp === null || typeof hp === "string") continue;
       // where Holmes–Parsons adds to Brooke–McLean or contradicts it here
       const text = (v: ReadonlyMap<number, string>) => keyOf(v, lo, hi, ours);
@@ -934,13 +978,19 @@ export function decide(
                 ? [null, "fewer than two manuscripts agree"]
                 : [v.top[0], ""];
     const [chosen, because] = outcome({ groups, top, tie });
-    const differ = other !== null && outcome(other)[0] !== chosen;
+    // every manuscript Brooke–McLean can be read for has it: Holmes–Parsons, which
+    // notes them in part, does not hold it back (#455)
+    const agreed =
+      chosen !== null && collated.size > 1 && [...collated.values()].every((k) => k === chosen);
+    const differ = !agreed && other !== null && outcome(other)[0] !== chosen;
     const result = chosen !== null && !differ ? "adopted" : "not applied";
     const why = differ
       ? `the two editions disagree on ${disagree.join(" ")}`
-      : chosen !== null && disagree.length > 0
-        ? `the editions differ on ${disagree.join(" ")}, but not in the outcome`
-        : because;
+      : agreed && other !== null && outcome(other)[0] !== chosen
+        ? `the editions differ on ${disagree.join(" ")}; Brooke–McLean's agreed reading stands`
+        : chosen !== null && disagree.length > 0
+          ? `the editions differ on ${disagree.join(" ")}, but not in the outcome`
+          : because;
     const unit = {
       book,
       verse,

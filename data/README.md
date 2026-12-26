@@ -437,7 +437,8 @@ view shows whole.
   `text/NN-<id>.words.tsv`), `decision` (`keep`: a ruling that the words
   stay, for the reason in `why`; `hold`: the omission would break the
   sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
-  units that touch the words (the verse's last word reaches those put in after it)
+  units that touch the words (the verse's last word reaches those put in after it;
+  `3.1` is the gap after word 3)
   are read as that manuscript of the group has them; `read B`: they stay as B has them;
   `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
   rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
@@ -554,18 +555,37 @@ departs from Swete only by rule 2.
   some manuscript of the group changes, runs that touch joined. In each, the
   manuscripts are grouped by their text (spelled alike: no accents, ει as
   ι, but not at the end of a word in -σει, -ξει or -ψει, which would be the dative of a word
-  in -σις for its accusative (2 Kgdms 16:12 ταπεινώσει, ταπείνωσιν), ω as ο,
+  in -σις for its accusative (2 Kgdms 16:12 ταπεινώσει, ταπείνωσιν; so πόλει
+  and πόλιν), ω as ο,
   αι as ε, single letters for double, no movable ν, assimilated ν, οὐκ/οὐχ). A manuscript named with words of its own inside a reading,
   `παρα τας (τους m) βοας`, counts for that reading; the words adopted are
   those most of the reading's manuscripts have, and of several as common the
-  ones printed as the reading. The reading of the largest group is adopted when it is not
+  ones printed as the reading. So with a note's details on part of a reading
+  (`rell`, `omn` and several sigla in one detail among them): 4 Kgdms 18:18
+  has `Ἰωὰχ υἱὸς Σαφφάν`, the words of the group's manuscripts, not those
+  printed. The reading of the largest group is adopted when it is not
   B's, has two or more manuscripts, and no other group (B's included) is as
   large. Where the outcome is different with Holmes–Parsons' reading of a
   manuscript in place of Brooke–McLean's, nothing is applied ("the two
-  editions disagree"). A place this cannot settle is decided by hand, with its
+  editions disagree"), but for the agreed readings below. A place this cannot
+  settle is decided by hand, with its
   reason, in `text/decisions.tsv`: at Judges 19:8 the owner ruled (#423) that
   ἀπελθεῖν stands for πορευθῆναι, since both editions give it and differ only
   on the τοῦ before it.
+- **Agreed readings (#455):** where Brooke–McLean can be read for at least two
+  manuscripts of the group, is unclear for none of them, and gives them all
+  one reading (spelled alike, as above) that is not B's, that reading is
+  adopted whatever Holmes–Parsons gives, and `why` says "the editions differ
+  on 82; Brooke–McLean's agreed reading stands". Brooke–McLean collated its
+  manuscripts in full, and Holmes–Parsons prints readings sent in by many
+  hands. A manuscript that is silent reads B, so silence is never an agreed
+  reading. Where Brooke–McLean itself divides the group, the rule above holds.
+- **Where the text left would not read (#455).** A unit is settled by itself,
+  so B's words can be left beside a reading adopted next to them that needs the
+  group's (Judg 3:11 had "forty years fifty"). Such a place is read as one
+  manuscript of the group by `read 54`, which can name the gap after a word
+  too (`5.1`, the words put in after word 5: 2 Kgdms 20:7 `τῷ λαῷ`). The
+  rest of the units "the two editions disagree" keep B.
 - **Not applied, and reported:** readings that change only spelling (a name
   in -εαι for our -εε, Βηρσάβεαι, is one); a
   group divided evenly or mostly with B; a reading the editions disagree on;

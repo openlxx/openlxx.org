@@ -10,6 +10,7 @@ import {
   bmBAloneReport,
   BM_BOOKS,
   bmManuscript,
+  detailedWords,
   expandWitnesses,
   parseBmLeaf,
   readBmLeaves,
@@ -26,6 +27,38 @@ import { sweteVersesOf } from "./swete-cli.js";
 const W = expandWitnesses("AMNa-km-ya₂b₂e₂");
 
 describe("Brooke–McLean's apparatus (#219)", () => {
+  it("gives a manuscript the words that a reading's details name it for (#455)", () => {
+    const leaf = expandWitnesses("AMNa-ik-b₂");
+    const own = (given: string, w: string) => detailedWords(given, leaf).get(w)?.join(" ");
+    // Judg 2:6
+    const omn =
+      "απηλθαν οι υιοι ιη̅λ εκαστος εις AMN omn ⟨128⟩ ⟦om απηλθαν—ιη̅λ p | απηλθαν] απηλθον acglnwx 128 : επορευθησαν MNdefh-kmoqr-vy-b₂ | om οι w⟧";
+    expect(own(omn, "g")).toBe("απηλθον οι υιοι ιη̅λ εκαστος εις");
+    expect(own(omn, "o")).toBe("επορευθησαν οι υιοι ιη̅λ εκαστος εις");
+    expect(own(omn, "w")).toBe("απηλθον υιοι ιη̅λ εκαστος εις");
+    expect(own(omn, "p")).toBe("εκαστος εις");
+    expect(own(omn, "b")).toBeUndefined();
+    // Judg 3:28, 17:2 and 10:16, where the last sigla are Holmes–Parsons'
+    expect(own("αφηκαν AMN rell (+ εκειθεν dglnptw)", "l")).toBe("αφηκαν εκειθεν");
+    expect(own("χιλιους AMa-dgk-pw (pr τους dgklnopw)", "m")).toBeUndefined();
+    expect(own("χιλιους AMa-dgk-pw (pr τους dgklnopw)", "n")).toBe("τους χιλιους");
+    const last =
+      "και ουκ ευηρεστησαν εν g ⟨84⟩ ⟦και] pr μονω a 84 | ευηρεστησαν] ευηρεστησε κ̅ς̅ dg 84⟧";
+    expect(own(last, "g")).toBe("και ουκ ευηρεστησε κ̅ς̅ εν");
+    // without its lemma, a form of one word of the reading
+    expect(own("ανηνεγκεν αυτα rell (αυτας gl)", "g")).toBe("ανηνεγκεν αυτας");
+    expect(own("αυτου και αυτου rell (αυτους gl)", "g")).toBeUndefined();
+    // b is b′ and 𝑏, and a corrector is not the manuscript (4 Kgdms 19:10)
+    const b = "ουτως ερειτε rell ⟦ουτως] ταδε b | ερειτε] λεγων b′ : ερει aᵃ⟧";
+    expect([own(b, "b′"), own(b, "𝑏"), own(b, "a")]).toEqual([
+      "ταδε λεγων",
+      "ταδε ερειτε",
+      undefined,
+    ]);
+    // a variant after a word is not of the sigla
+    expect(own("παρα τας (τους m) βοας AMk-n", "m")).toBeUndefined();
+  });
+
   it("expands the leaf's witnesses and a note's sigla", () => {
     expect(W).toEqual([..."AMNabcdefghijkmnopqrstuvwxy", "a₂", "b₂", "e₂"]);
     expect(expandWitnesses("AMN(Δ₁₀)a-xa₂b₂e₂").slice(0, 4)).toEqual(["A", "M", "N", "Δ₁₀"]);
