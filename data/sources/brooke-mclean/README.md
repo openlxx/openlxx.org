@@ -9,15 +9,15 @@ Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
 Status: Genesis (leaves 17-170 of part I.1), Exodus and Leviticus (leaves
-13-151 and 163-263 of part I.2), Judges and Ruth (leaves 138-240 and 241-251 of part I.4) and 1-4
-Kingdoms (leaves 17-216 of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
-loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
-(2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
+13-151 and 163-263 of part I.2), Numbers and Deuteronomy (leaves 13-152 and
+153-280 of part I.3), Joshua, Judges and Ruth (leaves 29-137, 138-240 and
+241-251 of part I.4) and 1-4 Kingdoms (leaves 17-216 of part II.1, 15-203 of
+part II.2), every note on the Greek manuscripts transcribed, proofread and
+loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The
+owner's ruling (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later. Judges followed
 for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
-(2026-12-25) is the first book of the rest of the Octateuch, and Exodus and
-Leviticus follow it; Numbers and Deuteronomy (part I.3) are under way, and
-Joshua (part I.4) is set up.
+to Joshua (2026-12-25) finish the Octateuch.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -773,6 +773,28 @@ Manuscripts panel under Brooke–McLean.
   10:7, v's margin on both sides at 24:4, and 19:19 prints `το F* : το a₂`.
 - **A sign whose witness is not sure:** at 17:11 `(sub ※)` begins a line after
   `G𝔖ᵐ`; it is taken as 𝔖ᵐ's.
+
+## Joshua: measurements
+
+- **Pages:** 109 (I.4 leaves 29-137), 8,540 notes with the fragment on leaf 12,
+  54,083 rows: 53,640 matched to our words (99.2%), 177 unmatched, 1 ambiguous
+  (1:15), 49 on whole verses, 128 on verses our text lacks, 30 remarks with no
+  lemma, 58 titles. The unmatched (35 notes) are words only the edition prints
+  (`text.txt`), words printed in part, and other divisions of words (9:3, 19:14,
+  19:27, 22:11).
+- **Proofreading:** the first reading was wrong on 10 notes, the second on 10;
+  58 differences were only form. Two of the first reading's were one printed
+  correction put on the wrong line (19:49, z). The log is
+  `apparatus/josh/proofread.txt`.
+- **A third reading, by another maker's model:** eight leaves drawn at random
+  (36, 49, 61, 78, 96, 110, 121, 133) were read again, blind, by Gemini. Of 641
+  notes, 16 differed, none by a mistake in ours: 11 were printed corrections we
+  apply, 4 slips of Gemini's (6:26, 12:20 twice, 24:8) and one only form.
+- **As printed, though it cannot be right:** r₂ at 11:6 (`ιππεις kr₂`; there is
+  no r₂), M on both sides at 6:3, v's margin on both sides at 4:15 and 5:9, and
+  h at 8:14, in the verses the edition says it lacks (8:14-23).
+- **A printed correction under another verse:** "1:7 l. 12 omit z" belongs to
+  1:8.
 
 ## 1 Kingdoms: measurements
 
