@@ -419,7 +419,7 @@ CREATE TABLE nt_variants (
 -- 'swete', Swete's own apparatus (data/sources/swete/apparatus/, format in
 -- its README, "The apparatus"), for the Old Testament outside the
 -- deuterocanon; 'brooke-mclean', the Larger Cambridge Septuagint's
--- Greek manuscripts (data/sources/brooke-mclean/, #219; so far Ruth; its
+-- Greek manuscripts (data/sources/brooke-mclean/, #219; Genesis to 4 Kingdoms; its
 -- sigla as printed, minuscules a-z and a₂-e₂, b′ and italic 𝑏, Holmes-Parsons
 -- numbers with the mark '⟨HP⟩', 'rell' the rest); and 'holmes-parsons'
 -- (data/sources/holmes-parsons/, #220), whose witness is its manuscript
@@ -481,6 +481,18 @@ CREATE TABLE witness_leaves (
                               -- (Brooke-McLean: the Greek sigla printed above its notes, 'AMNa-km-ya₂b₂e₂';
                               -- Holmes-Parsons: NULL, it prints none)
   PRIMARY KEY (source, book, leaf)
+);
+
+-- The manuscripts on a leaf's list that a source's notes say lack a whole
+-- verse (#445: `40:1 om και—(17) σκηνην k` leaves k out of 40:2-16), so
+-- neither 'rell' nor silence stands for them there. One row per verse with
+-- any, by the source's own number; Brooke-McLean only so far.
+CREATE TABLE witness_omissions (
+  source     TEXT NOT NULL,     -- 'brooke-mclean'
+  book       TEXT NOT NULL,
+  source_ref TEXT NOT NULL,     -- as witness_readings.source_ref
+  omitted    TEXT NOT NULL,     -- as witness_readings.manuscript, spaces between: 'h k'
+  PRIMARY KEY (source, book, source_ref)
 );
 
 -- Each manuscript's running text from Swete's apparatus (#217), verse by

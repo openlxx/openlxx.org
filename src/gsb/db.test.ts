@@ -378,6 +378,17 @@ describe("gsb-db on data/", () => {
     ).toEqual([["83", "interpreter"]]);
   });
 
+  // `40:1 om και—(17) σκηνην k`, `40:10 om λουσεις—(30) αυτων m` (#445)
+  it("has the manuscripts Brooke–McLean's notes say omit a verse", async () => {
+    const omitting = (ref: string) =>
+      q(
+        db,
+        `SELECT omitted FROM witness_omissions WHERE source = 'brooke-mclean' AND book = 'exod' AND source_ref = '${ref}'`
+      );
+    expect(await omitting("40:14")).toEqual([["k m"]]);
+    expect(await omitting("1:1")).toEqual([]);
+  });
+
   // Ps 50: the title runs on into Swete's verse 2, then the verses are poetry lines.
   it("has the printed lines of Psalm 50", async () => {
     expect(

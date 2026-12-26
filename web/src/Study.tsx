@@ -689,6 +689,7 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
     </label>
   );
   const n = c.unplaced ?? 0;
+  const omitting = verse.brookeMcLeanLacking ?? [];
   const missing = COMPARED.flatMap((e) => {
     const notes = verse[e.field];
     if (notes === undefined) return [e.uncovered];
@@ -781,9 +782,12 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
             : `${n} of Swete's notes on this verse aren't matched to its words, so they aren't in this comparison.`}
         </p>
       )}
-      {(c.lacking.length > 0 || missing.length > 0) && (
+      {(c.lacking.length > 0 || omitting.length > 0 || missing.length > 0) && (
         <p>
           {c.lacking.length > 0 && <>Not on Swete&apos;s page: {listed(c.lacking)}. </>}
+          {omitting.length > 0 && (
+            <>Without this verse, by Brooke–McLean&apos;s notes: {listed(omitting)}. </>
+          )}
           {missing.join(" ")}
         </p>
       )}

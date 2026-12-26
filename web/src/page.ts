@@ -192,10 +192,13 @@ export interface StudyVerse {
   brookeMcLean?: Variant[] | null;
   /**
    * The manuscripts Brooke–McLean prints above its notes on this verse's
-   * pages, extant on the whole of each (#217): one it doesn't cite reads as
-   * printed. Absent where none of its notes falls on the verse.
+   * pages, extant on the whole of each (#217) and not said to omit the verse
+   * (#445): one it doesn't cite reads as printed. Absent where none of its
+   * notes falls on the verse.
    */
   brookeMcLeanExtant?: string[];
+  /** The manuscripts its notes say omit the whole verse (#445). */
+  brookeMcLeanLacking?: string[];
   /** Each witness's family on this verse (#217, rule 21), by its compare-view id (`B`, `bm:o`, `hp:19`). */
   families?: Record<string, string>;
   /** Holmes–Parsons's Greek manuscripts and Fathers on this verse (#220), the same way. */
