@@ -147,12 +147,12 @@
     - ["or", 3]
     - ["mother", 4]
     - ["lantern", [6, lantern, "λαμπτήρ"]]
-    - ["will be quenched,", [5, quench, "σβέννυμι"]]
+    - ["will be quenched.", [5, quench, "σβέννυμι"]]
 
 - verse: 22
   status: draft
   literal:
-    - ["do not say,", 1, 2]
+    - ["Do not say,", 1, 2]
     - ["I will make pay", [3, make-pay, "τίνω"]]
     - ["the enemy;", 4, 5]
     - ["rather", 6]

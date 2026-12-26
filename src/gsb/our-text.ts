@@ -3,8 +3,9 @@
 // rule 4 (./lucianic.ts). The asterisked spans are found by ./asterisked.ts;
 // here the owner's rulings say which of them are left out. Written by `make
 // gsb` (./build.ts) with the report of every span and what became of it;
-// formats in data/README.md, "Our text". Evidence only for now: the literal
-// layer and the site still read Swete's text.
+// formats in data/README.md, "Our text". The literal layer, the database and
+// the site read it (`readBookText` in ./translation.ts, #452), but for the
+// books listed there that rule 4 changes.
 
 import {
   ASTERISKED_HEADER,
@@ -21,10 +22,17 @@ import {
   type Accents,
   type Asterisked,
   type ByHand,
+  checkVerses,
+  type Dictionary,
   type GreekWord,
   firstLast,
+  keptForm,
   lucianicBuildOutputs,
+  NOTHING_BY_HAND,
+  ourForms,
+  pointsAt,
   RULE_ASTERISK,
+  RULE_BESIDE,
   RULE_LUCIANIC,
   unsettled,
 } from "./lucianic.js";
@@ -51,8 +59,8 @@ export const NOT_ALONE: ReadonlySet<string> = new Set(["22", "23", "36", "48", "
  * Our words that rule 2 would leave out and the text keeps (a `hold`, for the
  * owner, or a ruling to `keep` them), or that rule 4 cannot settle: `read 54`
  * (a manuscript of the group) or `read B`; and what is set for one word of the
- * text rule 4 makes (#448): our word for one it puts in, `read αἴρω for ερω`,
- * and a closing point, `point ,` or `point none`.
+ * text the rules make (#448): our word for one rule 4 puts in, `read αἴρω for
+ * ερω`, and a closing point, `point ,` or `point none`.
  */
 export interface Decision {
   readonly book: string;
@@ -111,7 +119,7 @@ export function readAccents(path = ACCENTS): Accents {
 /** What a rule 4 decision reads (`read 54`: 54), or null. */
 const readOf = (d: Decision): string | null => /^read (\w+)$/u.exec(d.decision)?.[1] ?? null;
 
-/** What DECISIONS set for single words of rule 4's text. */
+/** What DECISIONS set for single words of our text. */
 function byHandOf(decisions: readonly Decision[]): ByHand {
   const at = (d: Decision) => `${d.book}.${d.ref.replace(":", ".")}#${d.words}`;
   return {
@@ -201,10 +209,18 @@ export function rule2(
   };
 }
 
-/** Our text of a book: the verse table (`chapter verse text`) and the word provenance table. */
+/**
+ * Our text of a book rule 2 alone changes: the verse table (`chapter verse
+ * text`) and the word provenance table. The words that stay are set as in rule
+ * 4's books (#448, #452): BYHAND's points, then each accent for what now
+ * follows the word (DICT: `ourForms`) or by ACCENTS.
+ */
 export function ourText(
   words: readonly GreekWord[],
-  omitted: Asterisked
+  omitted: Asterisked,
+  dict: Dictionary,
+  accents: Accents = new Map(),
+  byHand: ByHand = NOTHING_BY_HAND
 ): { verses: string; provenance: string } {
   const out = words.map((w) => omitted.get(`${w.ref}#${w.n}`));
   // A left-out span's closing point (`σκεύη·`), or the last that closes a verse
@@ -221,23 +237,50 @@ export function ourText(
     const toVerseEnd = words[end]?.ref !== span.at(-1)?.ref;
     return w.post === "" || (stop === ";" && toVerseEnd) ? stop : w.post;
   });
-  const verses = new Map<string, string[]>();
-  words.forEach((w, i) => {
-    const text = verses.get(w.ref) ?? [];
-    verses.set(w.ref, text);
-    if (!out[i]) text.push(w.pre + w.word + post[i]);
+  const kept = new Map<string, { n: number; word: string; post: string; i: number }[]>();
+  words.forEach(({ ref, n, word }, i) => {
+    const verse = kept.get(ref) ?? [];
+    kept.set(ref, verse);
+    if (!out[i])
+      verse.push({ n, word: accents.get(accentKey(word, ref, `${n}`)) ?? word, post: post[i], i });
   });
+  const book = words[0]?.ref.split(".")[0] ?? "";
+  checkVerses(book, byHand, new Set(kept.keys()));
+  const putIn = [...byHand.words.keys()].find((k) => k.startsWith(`${book}.`));
+  if (putIn) throw new Error(`${putIn}: no such word put in`);
+  const text = [...kept].flatMap(([ref, verse]) => {
+    const points = pointsAt(ref, verse, byHand.points);
+    return verse.map((w, j) => ({ ...w, ref, post: points[j] }));
+  });
+  // (the next word may stand in the next verse: an accent there is set for it too)
+  const set = new Map(
+    text.map(({ i, ref, n, post }, j) => {
+      const row = accents.get(accentKey(words[i].word, ref, `${n}`));
+      const [word] = keptForm(words[i], post, text[j + 1]?.word, words[i + 1]?.word, row, dict);
+      return [i, { word, post }] as const;
+    })
+  );
   return {
     verses: tsvLines(
       ["chapter", "verse", "text"],
-      [...verses].map(([ref, text]) => [...ref.split(".").slice(1), text.join(" ")])
+      [...kept].map(([ref, verse]) => [
+        ...ref.split(".").slice(1),
+        verse
+          .map(({ i }) => `${words[i].pre}${set.get(i)?.word ?? ""}${set.get(i)?.post ?? ""}`)
+          .join(" "),
+      ])
     ),
     provenance: tsvLines(
       ["ref", "n", "word", "status", "source", "rule", "witness", "apparatus"],
       words.map((w, i) => {
         const o = out[i];
-        return [w.ref, w.n, w.word, o ? "omitted" : "kept", "swete"].concat(
-          o ? [RULE_ASTERISK, o.witness, o.apparatus] : ["", "", ""]
+        const word = set.get(i)?.word ?? w.word;
+        return [w.ref, w.n, word, o ? "omitted" : "kept", "swete"].concat(
+          o
+            ? [RULE_ASTERISK, o.witness, o.apparatus]
+            : word === w.word
+              ? ["", "", ""]
+              : [RULE_BESIDE, "", `swete ${w.word}`]
         );
       })
     ),
@@ -335,22 +378,19 @@ export function ourTextOutputs(
       : [{ id, stem, words, t, spans, ...rule2(id, t, spans, decisions) }];
   });
   // Rule 4's books: its change stands, and rule 2 takes the words it leaves.
+  const dict = ourForms(greek);
+  const byHand = byHandOf(decisions);
   const lucianic = lucianicBuildOutputs(
     greek,
+    dict,
     new Map(books.flatMap((b) => [...b.omitted])),
     decisions.flatMap((d) => {
       const reading = readOf(d);
       return reading === null ? [] : [{ ...d, reading }];
     }),
     accents,
-    byHandOf(decisions)
+    byHand
   );
-  const faults = unsettled(
-    lucianic.filter(([p]) => p.endsWith(".words.tsv")).map(([, text]) => text),
-    accents
-  );
-  if (faults.length > 0)
-    throw new Error(`${ACCENTS}: ${faults.length} to settle\n${faults.join("\n")}`);
   const ofRule4 = new Map(lucianic);
   const rule4 = (id: string): Set<string> => {
     const stem = books.find((b) => b.id === id)?.stem;
@@ -363,18 +403,31 @@ export function ourTextOutputs(
     );
   };
   const { report, counts } = reportOf(books, rule4);
-  return [
+  const texts = [
     ...books
       .filter((b) => b.omitted.size > 0 && !ofRule4.has(`${OUR_TEXT}/${b.stem}.tsv`))
       .flatMap((b): [string, string][] => {
-        const { verses, provenance } = ourText(b.words, b.omitted);
+        const { verses, provenance } = ourText(b.words, b.omitted, dict, accents, byHand);
         return [
           [`${OUR_TEXT}/${b.stem}.tsv`, verses],
           [`${OUR_TEXT}/${b.stem}.words.tsv`, provenance],
         ];
       }),
     ...lucianic,
-    [ASTERISKED, report],
-    [ASTERISKED_COUNTS, counts],
   ];
+  // Every row set by hand is of a book with a text of our own, and changes it.
+  const ours = new Set(texts.map(([path]) => path));
+  const stems = new Map(readBooks().map((b) => [bookField(b, "id"), bookFileStem(b)]));
+  const stray = [...byHand.points.keys(), ...byHand.words.keys()].find(
+    (k) => !ours.has(`${OUR_TEXT}/${stems.get(k.split(".")[0])}.tsv`)
+  );
+  if (stray)
+    throw new Error(`${DECISIONS}: ${stray}: a word set by hand in a book we do not change`);
+  const faults = unsettled(
+    texts.filter(([p]) => p.endsWith(".words.tsv")).map(([, text]) => text),
+    accents
+  );
+  if (faults.length > 0)
+    throw new Error(`${ACCENTS}: ${faults.length} to settle\n${faults.join("\n")}`);
+  return [...texts, [ASTERISKED, report], [ASTERISKED_COUNTS, counts]];
 }
