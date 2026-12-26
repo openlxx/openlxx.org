@@ -407,6 +407,9 @@ const withoutVariants = (toks: readonly string[], variantsOf: VariantsOf): strin
 const isOccurrence = (t: string): boolean => /^[0-9]+°$/u.test(t);
 const isWord = (t: string): boolean => (GREEK.test(t) && !t.startsWith("(")) || t === "—";
 
+/** What stands before a verse's own number (`post 18 AF`, `post xvii 31 h`, `om 55, 56 cx`, `hab 55—XVIII 5 A`), not a manuscript's. */
+const BEFORE_VERSE = /(?:^|\s)(?:post(?: [ivxl]+)?|[0-9]+,|[0-9]+—[IVXL]+)$/u;
+
 /** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }, and a fragment's restored letters `[ηλ]`. */
 export function splitTop(s: string, sep: string): string[] {
   const out: string[] = [];
@@ -465,6 +468,7 @@ function reading(
   let runs = "";
   while (k > 0) {
     const t = toks[k - 1];
+    if (/^[0-9]+[a-z]?$/u.test(t) && BEFORE_VERSE.test(toks.slice(0, k - 1).join(" "))) break;
     const paren = /^\(.*\)$/u.test(t);
     // (`εν γη (τη i*) fir`: a variant of the word before it, not a detail of the sigla)
     if (
@@ -767,9 +771,9 @@ export function withDaggers(
   return { verses: text, common: place, problems };
 }
 
-/** W, a siglum of a leaf of BOOK: b's hands in I.2 and I.3 are those of b′, 19 ("denoted by b* bᵃ bᵇ", I.2 leaf 9). */
+/** W, a siglum of a leaf of BOOK: b's hands in I.2 to Joshua in I.4 are those of b′, 19 ("denoted by b* bᵃ bᵇ", I.2 leaf 9). */
 const handOf19 = (w: string, book: string): string =>
-  ["exod", "lev", "num", "deut"].includes(book) ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
+  ["exod", "lev", "num", "deut", "josh"].includes(book) ? w.replace(/^b(?=[*ᵃᵇᶜ])/u, "b′") : w;
 
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
 const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;

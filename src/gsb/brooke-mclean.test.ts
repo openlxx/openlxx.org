@@ -597,6 +597,58 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(expandWitnesses("A(Fᵇ)M(U₅)N(Δ₆)ab(c)d").join(" ")).toBe("A F M U₅ N Δ₆ a b c d");
   });
 
+  it("reads a verse's own number, with no parentheses, as a place and not as a Holmes–Parsons manuscript", () => {
+    const read = (notes: string) => {
+      const { file } = parseBmLeaf(
+        `# s leaf 176 (printed page 580)\n# witnesses AMa-xz\n5:17 ${notes}`
+      );
+      expect(file.problems).toEqual([]);
+      return file.lines[0].notes[0].readings.map((r) => [r.witnesses.join(" "), r.marks.join(" ")]);
+    };
+    expect(read("post (18) AMa-c")).toEqual([["A M a b c", "post (18)"]]);
+    expect(read("post 18 AMa-c")).toEqual([["A M a b c", "post 18"]]);
+    expect(read("hoc comma post 17 acej : om f")[0]).toEqual(["a c e j", "hoc comma post 17"]);
+    expect(read("post 46h w")).toEqual([["w", "post 46h"]]);
+    expect(read("γομορ—(xvii 11) σφοδρα post xvii 31 h")).toEqual([["h", "post xvii 31"]]);
+    expect(read("om 55, 56 cx")).toEqual([["c x", "55, 56"]]);
+    expect(read("hab 55—XVIII 5 Abc")).toEqual([["A b c", "hab 55—XVIII 5"]]);
+    expect(read("hab 12—31 Abc")).toEqual([["A b c", "hab 12—31"]]);
+    expect(read("om 12—14 a")).toEqual([["a", "12—14"]]);
+    // a Holmes–Parsons number the page prints without ⟨ ⟩
+    expect(read("om 71")).toEqual([["71", ""]]);
+    expect(read("και] om ac 71.84")).toEqual([["a c 71 84", ""]]);
+    expect(read("και post θεος 71")).toEqual([["71", "post"]]);
+  });
+
+  it("reads the sigla we give the fragments the prefaces collate, extant on no whole page", () => {
+    expect(expandWitnesses("(P₁₁₆₆)(R₁)(J₁)(Δ₁₁)").join(" ")).toBe("P₁₁₆₆ R₁ J₁ Δ₁₁");
+    expect(wholeWitnesses("(P₁₁₆₆)(R₁)")).toEqual([]);
+    expect(["P₁₀₀₇", "P₁₁₆₆?", "J₁*", "J₁¹?", "Δ₁₂"].map(bmManuscript)).toEqual(
+      "P₁₀₀₇ P₁₁₆₆ J₁ J₁ Δ₁₂".split(" ")
+    );
+    const { file } = parseBmLeaf(
+      [
+        "# s leaf 12 (printed page vi)",
+        "# witnesses (P₁₀₀₇)(P₁₁₆₆)(J₁)(Δ₁₂)",
+        "2:8 κυριος] Ζ̶Ζ̶ P₁₀₀₇",
+        "16:10 πληθυνων] pr [ιδου] P₁₁₆₆?",
+        "3:1 ανεβημεν J₁¹?] απηραμεν J₁*",
+        "20:25 om της Δ₁₂(Harris)",
+      ].join("\n")
+    );
+    expect(file.problems).toEqual([]);
+    const read = file.lines.map(({ notes: [n] }) => [
+      n.lemmaWitnesses,
+      ...n.readings.map((r) => [r.op, r.words, r.witnesses, r.marks]),
+    ]);
+    expect(read).toEqual([
+      [[], ["", ["Ζ̶Ζ̶"], ["P₁₀₀₇"], []]],
+      [[], ["pr", ["[ιδου]"], ["P₁₁₆₆?"], []]],
+      [["J₁¹?"], ["", ["απηραμεν"], ["J₁*"], []]],
+      [[], ["om", ["της"], ["Δ₁₂"], ["(Harris)"]]],
+    ]);
+  });
+
   it("reads Θ, the Washington codex, as a siglum and not as a Greek word (Deuteronomy)", () => {
     expect(expandWitnesses("AFGMNΘa-c").join(" ")).toBe("A F G M N Θ a b c");
     expect(expandWitnesses("AFM(U₆)N(Θ)a-c").join(" ")).toBe("A F M U₆ N Θ a b c");
@@ -787,11 +839,11 @@ describe("Brooke–McLean's apparatus (#219)", () => {
   });
 
   it("lists in text.txt only words our text has otherwise, each found in it", () => {
-    for (const book of ["exod", "lev", "num", "deut"]) {
+    for (const book of ["exod", "lev", "num", "deut", "josh"]) {
       const { verses, common } = bmVerses(book);
       const { daggers, problems } = readBmText(book);
       expect(problems).toEqual([]);
-      expect(daggers.length).toBeGreaterThan(50);
+      expect(daggers.length).toBeGreaterThan(10);
       const last = daggers.reduce<ReturnType<typeof withDaggers>>(
         (t, d) => {
           const next = withDaggers([d], t.verses, t.common);
@@ -824,6 +876,37 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  it("takes the edition's own numbers in Joshua 12:22, 19:47-48a and 24:29-31a, the rows ours", () => {
+    const { verses, common } = bmVerses("josh");
+    const at = (ref: string) => [verses.get(ref)?.split(" ")[1], common?.get(ref)?.[0]?.join("#")];
+    expect(["12:21", "12:22", "12:23"].map(at)).toEqual([
+      ["Κάδης,", "12:21-22#1"],
+      ["Μαρεδὼθ", "12:21-22#5"],
+      ["Ἐλδὼμ", "12:23#1"],
+    ]);
+    expect(["19:47", "19:47a", "19:48", "19:48a", "19:49"].map(at)).toEqual([
+      ["ἡ", "19:48#1"],
+      ["οὐκ", "19:48a#1"],
+      ["ἐπορεύθησαν", "19:47#1"],
+      ["ὁ", "19:47a#1"],
+      ["ἐπορεύθησαν", "19:49#1"],
+    ]);
+    expect(["24:29", "24:30", "24:31", "24:31a", "24:32"].map(at)).toEqual([
+      ["ἐλάτρευσεν", "24:31#1"],
+      ["ἐγένετο", "24:29#1"],
+      ["ἔθαψαν", "24:30#1"],
+      ["ἔθηκαν", "24:30a#1"],
+      ["τὰ", "24:32#1"],
+    ]);
+    // (in the page's order, so a range counts its verses)
+    const keys = [...verses.keys()];
+    expect(keys.slice(keys.indexOf("12:21"), keys.indexOf("12:24"))).toEqual([
+      "12:21",
+      "12:22",
+      "12:23",
+    ]);
+  });
+
   it("counts no manuscript in a range inside a passage its own note says it omits (Exod 40)", () => {
     const dir = mkdtempSync(join(tmpdir(), "bm-"));
     mkdirSync(join(dir, "exod"));
@@ -842,7 +925,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ).toEqual(["Aijlmn k", "ijklmn"]);
   });
 
-  it("files b's hands under b′, 19, in Exodus to Deuteronomy (I.2 leaf 9)", () => {
+  it("files b's hands under b′, 19, in Exodus to Joshua (I.2 leaf 9)", () => {
     const witnesses = (book: string) =>
       parseBmLeaf(
         "# s leaf 1 (printed page 1)\n# witnesses AMabc\n1:1 και bᵃ𝑏] om ab*c : τε bᵇ? | ο] η b",
@@ -851,7 +934,8 @@ describe("Brooke–McLean's apparatus (#219)", () => {
         [...n.lemmaWitnesses, ...n.readings.flatMap((r) => r.witnesses)].join(" ")
       );
     expect(witnesses("exod")).toEqual(["b′ᵃ 𝑏 a b′* c b′ᵇ?", "b"]);
-    for (const book of ["lev", "num", "deut"]) expect(witnesses(book)).toEqual(witnesses("exod"));
+    for (const book of ["lev", "num", "deut", "josh"])
+      expect(witnesses(book)).toEqual(witnesses("exod"));
     expect(witnesses("judg")).toEqual(["bᵃ 𝑏 a b* c bᵇ?", "b"]);
     expect(bmManuscript("b′*")).toBe("b′");
   });

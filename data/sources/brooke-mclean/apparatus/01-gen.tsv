@@ -1,4 +1,42 @@
 book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+gen	2:7	10	1	1	προσωπον	2:7	15	πρόσωπον	P₁₀₀₇	agrees		...π̣ον	(inc)	ok
+gen	2:7	10	1	2	ζωης — ανθρωπος	2:7	18-22	ζωῆς, καὶ ἐγένετο ὁ ἄνθρωπος	P₁₀₀₇	agrees		ζωης — ανθρωπος	incert	ok
+gen	2:8	10	2	1	κυριος	2:8	3	Κύριος	P₁₀₀₇	substitution		Ζ̶Ζ̶		ok
+gen	2:9	10	3	1	εξανετειλεν — της	2:9	2-7	ἐξανέτειλεν ὁ θεὸς ἔτι ἐκ τῆς	P₁₀₀₇	remark		εξανετειλεν — της	periere in	ok
+gen	2:9	10	3	2	γης	2:9	8	γῆς	P₁₀₀₇	agrees			expl	ok
+gen	2:16	10	4	1	απο	2:16	9	Ἀπὸ	P₁₀₀₇	remark			inc	ok
+gen	2:17	10	5	1	φαγησθε	2:17	18	φάγησθε	P₁₀₀₇	substitution		φαγη	(uid)	ok
+gen	2:18	10	6	1	κυριος	2:18	3	Κύριος	P₁₀₀₇	substitution		Ζ̶Ζ̶		ok
+gen	2:19	10	7	1	ετι	2:19	5	ἔτι	P₁₀₀₇	agrees		ετ.	(expl)	ok
+gen	2:23	10	8	1	αυτης	2:23	24	αὐτῆς	P₁₀₀₇	agrees		...ης	(inc)	ok
+gen	2:24	10	9	1	αυτου 1°	2:24	7	αὐτοῦ	P₁₀₀₇	omission	om	αυτου		ok
+gen	2:24	10	9	2	αυτου 2°	2:24	11	αὐτοῦ,	P₁₀₀₇	omission	om	αυτου		ok
+gen	2:24	10	9	3	τη γυναικι	2:24	14-15	τῇ γυναικὶ	P₁₀₀₇	substitution		προς την [γυναικ]α		ok
+gen	3:1	10	10	1	της	3:1	11	τῆς	P₁₀₀₇	agrees		τη.	(expl)	ok
+gen	3:6	10	11	1	εδωκεν	3:6	29	ἔδωκεν	P₁₀₀₇	agrees		...κεν	(inc)	ok
+gen	3:6	10	11	2	και 6°	3:6	30	καὶ	P₁₀₀₇	omission	om	και		ok
+gen	3:6	10	11	3	{ἔφαγον}	3:6	37	ἔφαγον.	P₁₀₀₇	substitution		εφαγοσαν		ok
+gen	3:8	10	12	1	φωνην — περιπατουντος	3:8	4-8	φωνὴν Κυρίου τοῦ θεοῦ περιπατοῦντος	P₁₀₀₇	substitution		φω[ν]η̣[ν του θ̅υ̅] περιπατ[ουντος]	(expl)	ok
+gen	16:8	12	1	1	και 3°	16:8	15	καὶ	P₁₁₆₆	substitution		η δε		ok
+gen	16:10	12	2	1	πληθυνων	16:10	7	Πληθύνων	P₁₁₆₆?	addition	pr	[ιδου]		ok
+gen	16:10	12	2	2	{ἀριθμήσεται}	16:10	14	ἀριθμήσεται	P₁₁₆₆	substitution		εξα[ριθμηθησε]τα[ι]		ok
+gen	16:11	12	3	1	συ	16:11	8	σὺ	P₁₁₆₆	omission	om	συ	(uid)	ok
+gen	16:11	12	3	2	υιον	16:11	14	υἱόν,	P₁₁₆₆	substitution		παιδιον		ok
+gen	16:11	12	3	3	κυριος	16:11	23	Κύριος	P₁₁₆₆	addition	+	[ο θ̅ς̅]		ok
+gen	31:43	12	4	1	σου 1°	31:43	9	σου	P₁₁₆₇	omission	om	σου	(uid)	ok
+gen	31:43	12	4	2	σου 2°	31:43	15	σου	P₁₁₆₇	omission	om	σου	(uid)	ok
+gen	31:43	12	4	3	σου 3°	31:43	21	σου	P₁₁₆₇	omission	om	σου		ok
+gen	31:43	12	4	4	ταις θυγατρασιν	31:43	32-33	ταῖς θυγατράσιν	P₁₁₆₇	substitution		των θυγα[τε]ρ[ων]		ok
+gen	31:44	12	5	1	ιακωβ	31:44	21	Ἰακώβ	P₁₁₆₇	omission	om	ιακωβ	(uid)	ok
+gen	31:44	12	5	2	ιδε	31:44	27	ἴδε	P₁₁₆₇	substitution		[ιδου]		ok
+gen	31:48	12	6	1	αυτου	31:48b	6	αὐτοῦ	P₁₁₆₇	omission	om	αυτου		ok
+gen	31:49	12	7	1	ειπεν	31:49	5	εἶπεν	P₁₁₆₇	substitution		ειδον		ok
+gen	31:49	12	7	2	{Ἐφίδοι}	31:49	6	Ἐφίδοι	P₁₁₆₇	substitution		επιδοι		ok
+gen	31:52	12	8	1	{μὲ}	31:52b	13	μὲ	P₁₁₆₇	substitution		εμε		ok
+gen	38:25	12	9	1	επιγνωθι	38:25	22	Ἐπίγνωθι	R₁	addition	+	ταυτα		ok
+gen	39:1	12	10	1	ισμαηλειτων	39:1	19	Ἰσμαηλειτῶν,	R₂	addition	pr	των	(uid)	ok
+gen	40:11	12	11	1	ποτηριον 2°	40:11	18	ποτήριον,	R₃	addition	+	φαραω		ok
+gen	40:11	12	11	2	τας χειρας	40:11	24-25	τὰς χεῖρας	R₃	substitution		την χει[ρα]		ok
 gen	inscr	17	1	1	γενεσις κοσμου				A	agrees				title
 gen	inscr	17	1	1	γενεσις κοσμου				y	agrees				title
 gen	inscr	17	1	1	γενεσις κοσμου				E	substitution		γενεσις	(γενεσεις nᵃ)	title

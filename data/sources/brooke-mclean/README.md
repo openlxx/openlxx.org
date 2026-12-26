@@ -16,8 +16,8 @@ loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner
 proofreading pass on every page; the Octateuch later. Judges followed
 for #222 (rule 4 in Judges, whose B text is revised throughout). Genesis
 (2026-12-25) is the first book of the rest of the Octateuch, and Exodus and
-Leviticus follow it; Numbers and Deuteronomy (part I.3) are under way and
-Joshua is to come.
+Leviticus follow it; Numbers and Deuteronomy (part I.3) are under way, and
+Joshua (part I.4) is set up.
 The steps for a reading are the
 [`gsb-brooke-mclean` skill](../../../.claude/skills/gsb-brooke-mclean/SKILL.md).
 
@@ -187,10 +187,8 @@ What differs from the later parts:
 - **Unmatched by design:** a remark on no words (`multa rescr Aᵈ`), words the
   edition prints only in part (`ουρα sup ras`), and αναμεσον in one word for
   our ἀνὰ μέσον.
-- **Not transcribed:** I.4 leaf 12 collates five Greek fragments of Genesis
-  that "came to our knowledge too late" (Munich 610, Oxyrhynchus 1166 and
-  1167, Rainer 1-3, on verses of chapters 16, 31, 37-40), and I.3 leaf 10 a
-  sixth (Oxyrhynchus 1007, 2:7-3:8).
+- **Fragments collated later:** six papyri, in the prefaces of I.3 and I.4
+  ("Fragments collated in the prefaces", below).
 
 **Printed corrections.** Leaf 171 corrects the notes, and so do later lists in
 I.3 (leaf 281) and I.4 (leaves 274-275). Those on Greek manuscripts are in
@@ -312,8 +310,8 @@ from Genesis:
   28:23-28 after M, and 36:8-39:43 after G, with c where G has gaps, numbered
   as in Hebrew, each with a line of authorities and notes of its own. Those
   notes are on another text than B's and ours has no words for them to match.
-- **Not transcribed either:** I.3 leaf 11 collates two papyri that came too
-  late, Oxyrhynchus 1074 (Ex 31:13, 14; 32:7, 8) and 1075 (Ex 40:26-32).
+- **Fragments collated later:** two papyri of Exodus and three pieces of
+  Leviticus ("Fragments collated in the prefaces", below).
 
 **Printed corrections.** I.2 has no page of them. I.3 leaves 281-282 print the
 first list and I.4 leaves 275-276 repeat it with more; the lists in
@@ -441,7 +439,8 @@ b′), New Testament quotations and the page's own verse numbers. What is new:
   authorities, and its absence from the notes says nothing. They are in
   `apparatus/deut/v1p3-0010.txt`: the page names K once, at the head, and the
   file gives every note the siglum; where the page prints only K's word, the
-  `{ }` lemma is the edition's.
+  `{ }` lemma is the edition's. Its `# witnesses` line has K in parentheses,
+  as "Fragments collated in the prefaces" explains.
 - **Which uncials run where in Numbers**, from the margins: G 1:1-7:85,
   11:18-18:2, 18:30-20:22, 25:2-26:3 and 29:12-36:13; H with many gaps to
   36:13; K 5:17-18, 5:24-25, 7:18-47, 15:11-24, 27:1-29:2, 35:19-22 and
@@ -487,6 +486,73 @@ b′), New Testament quotations and the page's own verse numbers. What is new:
 I.4 leaves 276-278 repeat it with more. `apparatus/num/corrections.txt` and
 `apparatus/deut/corrections.txt` follow I.4. II.1 and II.2 have none.
 
+### Joshua (part I.4)
+
+The leaves: I.4 29-137 (printed pages 675-783; leaf L is page L+646
+throughout), then Judges from 138. There is no appendix. The preface is leaves
+9-12 (1917). What is said of Exodus to Deuteronomy holds here too: B's text
+with corrections (`text.txt`), daggers, and b with b′ and 𝑏. What is new:
+
+- **Which uncials run where,** from the margins: A and N throughout; F
+  1:1-2:9, 2:16-4:5, 4:10-5:1, 5:7-6:23, 7:1-9:33 and 10:37-12:12 (elsewhere
+  only Fᵇ); M 1:1-10:6 and from 22:34; Θ 1:1-3:3 and from 4:10; G 9:33-19:23;
+  K 10:39-11:16, 12:2-16 (5-8 damaged) and 22:7-23. **Δ₈** is the Joshua roll
+  (Vatican, Pal. Gr. 431), whose captions give short stretches of chapters
+  2-10.
+- **Minuscules missing for a while:** w to 2:10, 13:2-6 and 13:8-14:2, then
+  from 14:16 to 21:41 but for 18:1-11, single verses of chapter 19 and
+  19:47a-21:8; h 8:14-23, 13:23-14:5, 15:7-12 and 21:23-42; f 12:2-13:4; u
+  15:18-16:9. d₂ is cited in chapters 3 and 5 only, in parentheses. Θ and j
+  stop at the end of the book.
+- **Holmes-Parsons numbers** 209, 236 and 237 are cited besides those of the
+  Pentateuch.
+- **Lists of names** (chapters 13, 15, 18, 19, 21): B stands nearly alone,
+  often with h, q and r, and A reads another form for almost every name
+  (15:42 `λεμνα] λεβνα AGNabcfksvxya₂`). Each name is a note of its own, so the
+  rows give A one reading for each name of ours. The page says "multa
+  perobscura in A" (much in A is hard to read) at 15:42-44.
+- **Verses B lacks:** 8:13, 8:26, 10:15 and 20:4-6 stand in the notes only, as
+  in Kingdoms: the words, their manuscripts, and the variants in ⟦ ⟧. Our text
+  has no such verses, so their rows have none (`no-verse`).
+- **Verse numbers** are Swete's, chapter 9 included, where 9:3-8 are the
+  Hebrew 8:30-35. They differ in 19:47-48a and 24:29-31a, where the edition
+  keeps B's order with the Hebrew numbers (`BM_NUMBERS`), and in 12:21-22,
+  which Swete prints as one verse (`BM_HALVED`). Lettered verses are the
+  page's: 15:59a, 19:47a, 19:48a, 21:42a-d, 24:31a, 24:33a, 24:33b.
+- **The edition's text** differs from ours, spelling and the division of words
+  aside, in 19 places (`text.txt`).
+
+**Printed corrections.** I.4 leaves 278-279, in
+`apparatus/josh/corrections.txt`. Leaf 279 goes on with corrections to Judges
+and Ruth, which have not been applied to those books' leaf files.
+
+### Fragments collated in the prefaces
+
+The prefaces of I.3 and I.4 collate Greek fragments the notes had missed. Each
+is in a leaf file of its book, under the preface's leaf, and gets a siglum of
+ours, for the edition gives it none but K:
+
+| Siglum | Fragment | Where | Leaf file |
+|---|---|---|---|
+| K | the Leipzig palimpsest (the edition's siglum) | Deut 2, 9, 18, 19, 21 | `deut/v1p3-0010.txt` |
+| P₁₀₀₇ | Oxyrhynchus papyrus 1007 | Gen 2-3 | `gen/v1p3-0010.txt` |
+| P₁₀₇₄, P₁₀₇₅ | Oxyrhynchus papyri 1074, 1075 | Exod 31-32; 40 | `exod/v1p3-0011.txt` |
+| P₁₁₆₆, P₁₁₆₇ | Oxyrhynchus papyri 1166, 1167 | Gen 16; 31 | `gen/v1p4-0012.txt` |
+| R₁, R₂, R₃ | Vienna, Rainer, Litt. Theol. 1-3 | Gen 37-40 | `gen/v1p4-0012.txt` |
+| P₁₂₂₅, P₁₃₅₁ | Oxyrhynchus papyri 1225, 1351 | Lev | `lev/v1p4-0012.txt` |
+| Δ₁₁ | Munich Gr. 610, no. 2 | Lev | `lev/v1p4-0012.txt` |
+| J₁ | Manchester, John Rylands Gr. Pap. 1 | Deut | `deut/v1p4-0012.txt` |
+| P₁₁₆₈ | Oxyrhynchus papyrus 1168 | Josh 4:24 | `josh/v1p4-0012.txt` |
+| Δ₁₂ | a Sinai fragment printed by Harris, his no. 2 | Judg | `judg/v1p4-0012.txt` |
+
+- The sigla stand in parentheses on the `# witnesses` line, `(P₁₀₀₇)`. A
+  fragment covers a few words of a verse and the leaf says which only in its
+  comments, so its silence is not counted for B, in the study page or in
+  `data/reports/brooke-mclean-b-alone.tsv`.
+- Munich 610 no. 1 (Gen 37-38) has "No variants". The Old Latin, Coptic and
+  Palestinian Aramaic fragments of the same prefaces are versions and are left
+  out. II.2's preface has none.
+
 ## Files
 
 | File | What |
@@ -495,7 +561,8 @@ I.4 leaves 276-278 repeat it with more. `apparatus/num/corrections.txt` and
 | `apparatus/gen/corrections.txt` | Genesis: the edition's own corrections to its notes on Greek manuscripts (I.1 leaf 171, I.3 leaf 281, I.4 leaves 274-275). |
 | `apparatus/exod/corrections.txt`, `apparatus/lev/corrections.txt` | The same for Exodus and Leviticus (I.4 leaves 275-276). |
 | `apparatus/num/corrections.txt`, `apparatus/deut/corrections.txt` | The same for Numbers and Deuteronomy (I.4 leaves 276-278). |
-| `apparatus/<book>/text.txt` (Exodus to Deuteronomy) | The edition's own words where ours (B*'s) are others, for counting occurrences. |
+| `apparatus/josh/corrections.txt` | The same for Joshua (I.4 leaves 278-279). |
+| `apparatus/<book>/text.txt` (Exodus to Joshua) | The edition's own words where ours (B*'s) are others, for counting occurrences. |
 | `apparatus/<book>/proofread-LLLL-LLLL.txt` | One batch's proofreading log while a book is under way; the coordinator joins them into `proofread.txt`. |
 | `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
@@ -520,8 +587,9 @@ I.4 leaves 276-278 repeat it with more. `apparatus/num/corrections.txt` and
   to the word after it, and an occurrence is counted in its own word's verse.
 - As printed: the Greek unaccented, the lemma before `]` with the witnesses
   that read it (`βαιθλεεμ B]`), `pr` (adds before), `+` (adds after), `om`,
-  an occurrence `2°`, a span `και 5°—αυτου 2°`, `post` (transposed), `sup
-  ras`, `ex corr`, `bis scr`, `(uid)`, the edition's parenthesized details
+  an occurrence `2°`, a span `και 5°—αυτου 2°`, `post` (transposed; a bare
+  number after it is a verse, `5:17 post 18 AFM...`, never a Holmes–Parsons
+  manuscript), `sup ras`, `ex corr`, `bis scr`, `(uid)`, the edition's parenthesized details
   after a siglum (`q(sup ras)`, `A(-ται)`), `⟦...⟧` for its double-bracketed
   details of a long reading (`[[ ]]` on the page), `⟨...⟩` for a citation
   from Holmes–Parsons. A nomen sacrum is barred (`κ̅ς̅`).

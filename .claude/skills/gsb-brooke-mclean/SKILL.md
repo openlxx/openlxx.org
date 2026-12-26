@@ -15,6 +15,7 @@ leaves of the same book, at the same time, in the same checkout.
 | `lev` | 1.2 | 163-263 | `p2oldtestamentin02broouoft` | `lev/v1p2-LLLL.txt` | `lev/v1p2-0163.txt` |
 | `num` | 1.3 | 13-152 | `p3oldtestamentin01broouoft` | `num/v1p3-LLLL.txt` | `num/v1p3-0013.txt` |
 | `deut` | 1.3 | 153-280 | `p3oldtestamentin01broouoft` | `deut/v1p3-LLLL.txt` | `deut/v1p3-0267.txt` |
+| `josh` | 1.4 | 29-137 | `p4oldtestamentin01broouoft` | `josh/v1p4-LLLL.txt` | `josh/v1p4-0093.txt` |
 
 I.2 leaves 152-162, the Appendix to Exodus, are not transcribed. The commands
 below are for `exod`: put your own book, part, scan and leaves in them.
@@ -26,8 +27,8 @@ below are for `exod`: put your own book, part, scan and leaves in them.
 
 First read `data/sources/brooke-mclean/README.md` from "What is transcribed"
 through "Leaf file format": above all "Origen's signs", "Genesis", which holds
-for the later books too, "Exodus and Leviticus" for `exod`, `lev`, `num` and
-`deut`, and "Numbers and Deuteronomy" for these two. It
+for the later books too, "Exodus and Leviticus" for `exod` to `josh`,
+"Numbers and Deuteronomy" for `num` to `josh`, and "Joshua" for `josh`. It
 holds what to keep, what to leave out, the sigla and the format; this
 file holds only the steps. Before a **first** reading also read your book's
 model leaf. Before a **second** reading open
@@ -80,6 +81,9 @@ For another part, whose images have another size, look at an odd and an even
 page first and set the offsets and the 2.05 (image width / 1100) from them.
 **Numbers and Deuteronomy** (2357 by 3134): keep `crop=1080:430`, write
 `a=100 b=1010` (odd) and `a=230 b=1160` (even), and multiply by 2.14.
+**Joshua** (2325 by 3149): `crop=1080:430`, `a=100 b=1010` (odd) and `a=210
+b=1140` (even), and multiply by 2.11. The notes begin high on the page, often at
+800 to 1000 pixels.
 Genesis (2215 by 3036): `crop=1000:430`, offsets 160 and 1080 on every leaf.
 
 Shell functions do not outlast a Bash call: put them in a file under `$W` and
@@ -118,15 +122,15 @@ One line per verse entry, as the README's format says. Points that go wrong:
   (safe before a second reading too; it holds no transcription), apply them
   and add the `# corrected` comment.
 
-- **b, b′ and 𝑏** (`exod` to `deut`): three shapes, all three common. Look at every b.
-- **The verse number** (`exod` to `deut`) is the page's, the one outside the
+- **b, b′ and 𝑏** (`exod` to `josh`): three shapes, all three common. Look at every b.
+- **The verse number** (`exod` to `josh`) is the page's, the one outside the
   parentheses, also where `data/sources/swete/` has another (Exodus 25): the
   rows step maps it.
-- **The edition's words are not always ours** (`exod` to `deut`): where it prints a
+- **The edition's words are not always ours** (`exod` to `josh`): where it prints a
   corrector's reading (`αυτου Bᵃᵇ] om B*` under the text) copy the note as
   printed, with no comment. The book's `text.txt` lists these places; report
   one that is missing.
-- **Daggers** († † in the text, `exod` to `deut`): add a comment with every word
+- **Daggers** († † in the text, `exod` to `josh`): add a comment with every word
   between them, what B has (the line under the text says), and the word before
   them with its occurrence. No `—`:
   - B omits the words: `# dagger 1:1: WORDS (om B) after WORD 2°` (or `at the
@@ -136,8 +140,11 @@ One line per verse entry, as the README's format says. Points that go wrong:
     after αυριον`, the words after the `+` being B's;
   - over two verses: one comment for each.
 - **A New Testament quotation** at the head of a verse, up to the ‖, is left out.
-- **Θ** (`deut`), the Washington codex, is typed as the Greek capital, in its
+- **Θ** (`deut`, `josh`), the Washington codex, is typed as the Greek capital, in its
   place after N: `AFMNΘ omn`, `Θ*ch*b₂`.
+- **Verses only in the notes** (`josh` 8:13, 8:26, 10:15, 20:4-6): one entry each,
+  the words, their manuscripts, then the variants in ⟦ ⟧, as in
+  `josh/v1p4-0114.txt`.
 - **Inside ⟦ ⟧** a Holmes–Parsons number has no ⟨ ⟩ (`om υμων 2° N .71`): copy
   it so.
 - **Sigla printed out of order** (`AGgnk`) are put in order, with a `# misprint`.

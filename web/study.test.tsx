@@ -10,9 +10,24 @@ import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
 import { compare, kindOf, SWETE, witnessesOf } from "./src/compare.js";
 import { CompareWitnesses, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
-import { describeTag, readStudy, verseCoverage } from "./study.js";
+import { bmExtant, describeTag, readStudy, verseCoverage } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
+
+describe("Brooke–McLean's manuscripts on a verse's pages", () => {
+  it("counts those on every page, and passes over a preface's collation of a fragment (#219)", () => {
+    const extant = bmExtant([
+      { ref: "gen.3.8", collated: "EM(U₂)a-c" },
+      { ref: "gen.3.8", collated: "Ma-b" },
+      { ref: "gen.3.8", collated: "(P₁₀₀₇)" },
+      { ref: "gen.3.9", collated: "(P₁₀₀₇)" },
+    ]);
+    expect([...extant]).toEqual([
+      ["gen.3.8", ["M", "a", "b"]],
+      ["gen.3.9", []],
+    ]);
+  });
+});
 
 describe("the study edition from the database", () => {
   let genesis1: StudyChapter;
