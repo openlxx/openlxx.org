@@ -543,13 +543,15 @@ const notesOn = (verse: Pick<StudyVerse, "variants">, n: number) =>
 const RULE_2 = "#222 rule 2";
 const RULE_4 = "#222 rule 4";
 
-/** Why a departure of our text stands, by data/README.md, "Our text": rule 2, the manuscripts it follows, or (none) the words beside it. */
-const because = ({ rule, witness }: Departure) =>
-  rule === RULE_2
-    ? `under Origen’s asterisk (※) in ${witness}`
-    : witness
-      ? `after ${witness}`
-      : "to fit the words now beside it";
+/** Why a departure of our text stands, by data/README.md, "Our text": rule 2, the manuscripts that leave out a whole verse (rule 4), or (none) the words beside it. */
+const because = ({ rule, witness }: Departure) => {
+  if (rule === RULE_2) return `under Origen’s asterisk (※) in ${witness}`;
+  const mss = manuscriptsOf([witness]);
+  if (mss.length === 0) return "to fit the words now beside it";
+  return mss.length === 1
+    ? `which the Lucianic manuscript ${mss[0]} leaves out`
+    : `which the Lucianic manuscripts ${listed(mss)} leave out`;
+};
 
 /**
  * Under a verse where our text is not Swete's (#452): the words of his it

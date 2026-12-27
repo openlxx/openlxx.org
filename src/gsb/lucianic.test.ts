@@ -765,6 +765,73 @@ describe("rule 4", () => {
     expect(run([elsewhere], others).report[0][4]).toBe("not applied");
   });
 
+  it("leaves out the whole verses every manuscript of the group omits, by our numbers for them (#452)", () => {
+    const omits = (w: string, ref = "10:3", marks = "totum comma") =>
+      `2kgdms|${ref}|150|2|1|||||${w}|omission|om||${marks}|verse`;
+    const group = ["b", "o", "c₂", "e₂"];
+    const verses = (rows: string[], extant = leaves) => run(rows, [], extant).text.split("\n");
+    const { text, words, report } = run(group.map((w) => omits(w)));
+    expect(text.split("\n").slice(1, 3)).toEqual([
+      "10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ Ναάς.",
+      "10\t3\t",
+    ]);
+    expect(words).toMatch(/10\.3\t4\tὀλιγώσῃς\tomitted\tswete\t#222 rule 4\t19 108 82 93 127\t/u);
+    expect(report).toHaveLength(1);
+    expect(report[0].slice(1, 7)).toEqual([
+      "10:3",
+      "σκεύη κενά μὴ ὀλιγώσῃς",
+      "(nothing)",
+      "adopted",
+      "",
+      "19 108 82 93 127",
+    ]);
+    // `rell` is of the group too, and a run of verses is each of them
+    expect(verses([omits("rell", "10:2-3", "")]).slice(1, 3)).toEqual(["10\t2\t", "10\t3\t"]);
+    // Holmes–Parsons does not hold it back
+    const hp = `2kgdms|10:3|469|9|2|κενὰ|10:3|2|κενά|82|substitution||καινα||ok`;
+    expect(
+      run(
+        group.map((w) => omits(w)),
+        [hp]
+      ).text
+    ).toContain("10\t3\t\n");
+
+    // only some of them: not read there, as before
+    const some = run([omits("b"), omits("o")]);
+    expect(some.text).toContain("10\t3\tσκεύη");
+    expect(some.report[0].slice(3, 6)).toEqual([
+      "om",
+      "not applied",
+      "cannot be put on our words (verse, omission)",
+    ]);
+    // a corrector, a space left for the words, or a manuscript that has the page in part
+    expect(verses([...group.slice(1).map((w) => omits(w)), omits("bᵃ")])[2]).toContain("σκεύη");
+    expect(verses(group.map((w) => omits(w, "10:3", "(spat relict)")))[2]).toContain("σκεύη");
+    const facts = leaves.get(150)!;
+    const torn = { ...facts, extant: new Set(["19", "108", "82", "93"]) };
+    const three = ["b", "o", "e₂"].map((w) => omits(w));
+    expect(verses(three, new Map([[150, torn]]))[2]).toBe("10\t3\t");
+    expect(verses(three, new Map([[150, { ...torn, partly: new Set(["127"]) }]]))[2]).toContain(
+      "σκεύη"
+    );
+    // one manuscript only
+    const one = new Map([[150, { ...facts, extant: new Set(["82"]) }]]);
+    expect(verses([omits("o")], one)[2]).toContain("σκεύη");
+
+    // the edition's 10:4 is our 10:3, and what it numbers 10:3 begins in our 10:2
+    // (3 Kgdms 22:41-51 is our 22:41-50; our 22:51 is its 22:52)
+    const noted = (ref: string, at: string) => `2kgdms|${ref}|150|3|1|${at}|A|agrees||||ok`;
+    const shifted = [noted("10:2", "ελεος|10:2|2|ἔλεος"), noted("10:3", "ναας|10:2|6|Ναάς")];
+    const next = noted("10:4", "κενα|10:3|2|κενά");
+    expect(verses([...shifted, next, ...group.map((w) => omits(w))]).slice(1, 3)).toEqual([
+      "10\t2\tΠοιήσω ἔλεος μετὰ Ἁννὼν υἱοῦ Ναάς.",
+      "10\t3\tσκεύη κενά· μὴ ὀλιγώσῃς.",
+    ]);
+    expect(verses([...shifted, next, ...group.map((w) => omits(w, "10:3-4", ""))])[2]).toBe(
+      "10\t3\t"
+    );
+  });
+
   it("reads Judges with its own group, g l n o w and the uncials K and Z, into its own report", () => {
     expect(groupOf("judg").mss).toEqual(["54", "59", "75", "82", "w", "K", "Z"]);
     expect(groupOf("2kgdms").mss).toEqual(LUCIANIC);
@@ -1054,12 +1121,15 @@ describe("the accents of the adopted words (#444)", () => {
 });
 
 describe("a leaf's witness line", () => {
-  it("leaves out a manuscript printed in parentheses, extant on part of the page: `(c₂e₂)` (#466)", () => {
-    const facts = bmLeafFacts("3kgdms");
-    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), Nbgh𝑖jnouvza₂(c₂)e₂ and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂)
-    const on = (leaf: number) => [...facts.get(leaf)!.extant].sort();
-    const [all, noC2, none] = [on(98), on(71), on(111)];
-    expect(all.length - noC2.length).toBe(1);
-    expect(none).toEqual([]);
-  });
+  it("leaves out a manuscript printed in parentheses, unless the page says which verses it omits (#466, #463)", () => {
+    const [judg, kgdms] = [bmLeafFacts("judg"), bmLeafFacts("3kgdms")];
+    const on = (facts: typeof judg, leaf: number) => [...facts.get(leaf)!.extant].sort();
+    // `(K)`: a fragment, and nothing on the page says what of it K lacks
+    expect(on(judg, 195)).not.toContain("K");
+    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂) twice: `22:41-51 om boc₂e₂`
+    const all = on(kgdms, 98);
+    expect(all).toHaveLength(5);
+    expect(on(kgdms, 111)).toEqual(all);
+    expect(on(kgdms, 112)).toEqual(all);
+  }, 60_000);
 });

@@ -549,6 +549,28 @@ describe("the study edition from the database", () => {
     );
   });
 
+  it("says which Lucianic manuscripts leave out a verse our text does not have (#452)", () => {
+    const d = (n: number, swete: string, rule = "#222 rule 4", witness = "19 108 82 93 127") => ({
+      n,
+      status: "omitted",
+      swete,
+      rule,
+      witness,
+    });
+    const note = (departures: unknown[]) =>
+      renderToString(<TextNote verse={{ words: [], departures } as unknown as StudyVerse} />)
+        .replaceAll("<!-- -->", "")
+        .replace(/<[^>]+>/g, "");
+    expect(note([d(1, "Υἱὸς"), d(2, "ἐτῶν"), d(3, "ἑπτὰ")])).toBe(
+      "Our text does not have this verse. Swete prints Υἱὸς ἐτῶν ἑπτὰ, " +
+        "which the Lucianic manuscripts 19, 82, 93, 108 and 127 leave out."
+    );
+    expect(note([d(1, "Υἱὸς", undefined, "82"), d(2, "ἐτῶν", "#222 rule 2", "85")])).toBe(
+      "Our text does not have this verse. Swete prints Υἱὸς, " +
+        "which the Lucianic manuscript 82 leaves out; ἐτῶν, under Origen’s asterisk (※) in 85."
+    );
+  });
+
   it("names rule 4's manuscripts once, and not every word they change (#452)", () => {
     const d = (n: number, status: string, rule: string, witness: string) => ({
       n,
