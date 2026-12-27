@@ -538,8 +538,10 @@ departs from Swete only by rule 2.
   with Ruth. Holmes–Parsons' 59 ends at 21:7.
 - **What each manuscript reads.** Brooke–McLean collates its manuscripts in
   full, so where it is silent a manuscript extant on the page (its
-  `# witnesses` line, a parenthesized siglum not counting) reads B, or, where
-  the edition prints other words than ours, those (below); `rell`
+  `# witnesses` line; a parenthesized siglum, extant on part of the page, does
+  not count, unless the edition says which verses there the manuscript omits:
+  it has the rest, `(b)`, `(o)` and `(c₂e₂)` beside `22:41-51 om boc₂e₂`)
+  reads B, or, where the edition prints other words than ours, those (below); `rell`
   and `omn` stand for the group's manuscripts the note does not otherwise
   name, but not for one that another note names as leaving out the words
   (Judg 18:3) or for a wider stretch (2 Kgdms 23:18, #450). A note that only

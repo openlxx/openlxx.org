@@ -1121,12 +1121,14 @@ describe("the accents of the adopted words (#444)", () => {
 });
 
 describe("a leaf's witness line", () => {
-  it("leaves out a manuscript printed in parentheses, extant on part of the page: `(c₂e₂)` (#466)", () => {
-    const facts = bmLeafFacts("3kgdms");
-    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), Nbgh𝑖jnouvza₂(c₂)e₂ and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂)
-    const on = (leaf: number) => [...facts.get(leaf)!.extant].sort();
-    const [all, noC2, none] = [on(98), on(71), on(111)];
-    expect(all.length - noC2.length).toBe(1);
-    expect(none).toEqual([]);
+  it("leaves out a manuscript printed in parentheses, unless the page says which verses it omits (#466, #463)", () => {
+    const on = (book: string, leaf: number) => [...bmLeafFacts(book).get(leaf)!.extant].sort();
+    // `(K)`: a fragment, and nothing on the page says what of it K lacks
+    expect(on("judg", 195)).not.toContain("K");
+    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂) twice: `22:41-51 om boc₂e₂`
+    const all = on("3kgdms", 98);
+    expect(all).toHaveLength(5);
+    expect(on("3kgdms", 111)).toEqual(all);
+    expect(on("3kgdms", 112)).toEqual(all);
   });
 });

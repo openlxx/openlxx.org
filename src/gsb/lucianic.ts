@@ -18,6 +18,7 @@ import {
   detailedWords,
   expandWitnesses,
   readBmLeaves,
+  readBmOmitted,
   readBmText,
   splitSigla,
   splitTop,
@@ -302,11 +303,16 @@ export interface BmLeafFacts {
 }
 
 export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts> {
+  const omitted = readBmOmitted(book, dir);
   return new Map(
     readBmLeaves(book, dir).map(([leaf, l]) => {
-      // a siglum in parentheses on the line is extant on part of the page only
+      // a siglum in parentheses on the line is extant on part of the page only; where
+      // that is for verses the edition says it omits, it has the rest (3 Kgdms 22:41-51)
+      const says = new Set(l.file.lines.flatMap((x) => omitted.get(x.ref) ?? []));
       const partial = new Set(
-        [...(l.printed ?? "").matchAll(/\(([^)]*)\)/gu)].flatMap((m) => expandWitnesses(m[1]))
+        [...(l.printed ?? "").matchAll(/\(([^)]*)\)/gu)]
+          .flatMap((m) => expandWitnesses(m[1]))
+          .filter((w) => !says.has(w))
       );
       const full = l.witnesses.filter((w) => !partial.has(w));
       const extant = new Set(full.flatMap((w) => msOf(w, book)));
