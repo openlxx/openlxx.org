@@ -262,6 +262,13 @@
       gloss: ["Abdon"]
       why: "Greek Ἀβδών (Judges 12:13), transliterated by the #182 scheme: Abdon."
 
+- lemma: "Ἀβέδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abed"]
+      why: "The Lucianic manuscripts' form of the name at Judges 9:26, where Swete prints Ἰώβηλ: a different form of the name, so its own lemma (#197). One person in the Greek: Γάαδ υἱὸς Ἀβέδ. Greek Ἀβέδ, transliterated by the #182 scheme: Abed."
+
 - lemma: "Ἀβεδδαρά"
   senses:
     - sense: name
@@ -458,6 +465,13 @@
       gloss: ["Abener"]
       why: "(LXX, supplied.) Swete's Ἀβενήρ (2 Kingdoms 2:12), an indeclinable form of the name beside the declined Ἀβεννήρ: a different form of the name, so its own lemma (#197). Greek Ἀβενήρ, transliterated by the #182 scheme: Abener."
 
+- lemma: "Ἀβεννεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Abennei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:31a), whose words Swete does not have. Greek Ἀβεννεί, transliterated by the #182 scheme: Abennei."
+
 - lemma: "Ἀβεννήρ"
   senses:
     - sense: name
@@ -488,6 +502,13 @@
       person: true
       gloss: ["Abessalon"]
       why: "(LXX, supplied.) Swete's Ἀβεσσαλών (2 Kingdoms 13:29), an indeclinable form of the name beside the declined Ἀβεσσαλώμ: a different form of the name, so its own lemma (#197). Greek Ἀβεσσαλών, transliterated by the #182 scheme: Abessalon."
+
+- lemma: "Ἀβηλά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Abela"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 20:14, where Swete prints Βαιθμαχά: a different form of the name, so its own lemma (#197). Greek Ἀβηλά, transliterated by the #182 scheme: Abela. A place in the Greek: Ἀβηλὰ καὶ Βαιθμακκώ, καὶ πᾶσαι αἱ πόλεις (20:14)."
 
 - lemma: "Ἀβθηρά"
   senses:
@@ -542,6 +563,13 @@
       gloss: ["Abiezer"]
       why: "Greek Ἀβιέζερ (Judges 6:34), transliterated by the #182 scheme: Abiezer."
 
+- lemma: "Ἀβιεζρεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Abiezrei"]
+      why: "The Lucianic manuscripts' form of the name at Judges 6:11 (Ἀβιεζρί) and 6:24 (Ἀβιεζρεί), where Swete prints Ἐσδρεί: a different form of the name, so its own lemma (#197). The two spellings differ only as ει and ι, so they are one lemma. Greek Ἀβιεζρεί, transliterated by the #182 scheme: Abiezrei."
+
 - lemma: "Ἀβιεσδρί"
   senses:
     - sense: name
@@ -572,6 +600,13 @@
       person: true
       gloss: ["Abimelech"]
       why: "Greek Ἀβιμέλεχ (Genesis 20:2), transliterated by the #182 scheme: Abimelech. A person: Ἀβιμέλεχ βασιλεὺς Γεράρων (Genesis 20:2)."
+
+- lemma: "Ἀβινόεμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abinoem"]
+      why: "The Lucianic manuscripts' form of the name at Judges 4:6, where Swete prints Ἀβεινέεμ: a different form of the name, so its own lemma (#197). One person in the Greek: Βαρὰκ υἱὸν Ἀβινόεμ. Greek Ἀβινόεμ, transliterated by the #182 scheme: Abinoem."
 
 - lemma: "Ἀβιού"
   senses:
@@ -636,6 +671,12 @@
     - sense: helpless
       gloss: ["helpless"]
       why: "(LXX, supplied.) Without help (ἀ- + βοηθέω \"help\"): ἐγενήθην ὡς ἄνθρωπος ἀβοήθητος (Psalm 87:5). \"Helpless\" keeps the link with βοηθός \"helper\" and βοηθέω \"help\"."
+
+- lemma: "Ἀβορέ"
+  senses:
+    - sense: name
+      gloss: ["Abore"]
+      why: "The Lucianic manuscripts' form of the name at Judges 7:1, where Swete prints Γαβααθαμωρά: a different form of the name, so its own lemma (#197). It names an altar in the valley: ἀπὸ τοῦ βωμοῦ τοῦ Ἀβορέ. Greek Ἀβορέ, transliterated by the #182 scheme: Abore."
 
 - lemma: "Ἀβού"
   senses:
@@ -1078,6 +1119,13 @@
     - sense: haughty
       gloss: ["haughty"]
       why: "(LXX, supplied.) Haughty, arrogant, the adjective of ἀγερωχία \"haughtiness\": τὸν ἀγέρωχον αὐτοῦ νοῦν (3 Maccabees 1:25). \"Haughty\" pairs with the noun; ὑπερήφανος has \"arrogant\"."
+
+- lemma: "Ἁγηρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hagerei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:36, where Swete prints Γαλααδδεί: a different form of the name, so its own lemma (#197). Greek Ἁγηρεί, transliterated by the #182 scheme: Hagerei. A person in the Greek: υἱὸς Ἁγηρεί (23:36)."
 
 - lemma: "Ἁγιά"
   senses:
@@ -1604,6 +1652,13 @@
       gloss: ["Adar"]
       why: "Greek Ἀδάρ (2 Esdras 6:15), transliterated by the #182 scheme: Adar."
 
+- lemma: "Ἀδαρεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Adarei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:25, where Swete prints Ῥουδαῖος: a different form of the name, so its own lemma (#197). Greek Ἀδαρεί, transliterated by the #182 scheme: Adarei."
+
 - lemma: "Ἅδας"
   senses:
     - sense: name
@@ -1636,6 +1691,13 @@
       person: true
       gloss: ["Hadda"]
       why: "(LXX, supplied.) Swete's Ἁδδά (1 Chronicles 1:51), spelled otherwise than Ἁδάδ: a different form of the name, so its own lemma (#197). Greek Ἁδδά, transliterated by the #182 scheme: Hadda. One person in the Greek: καὶ ἀπέθανεν Ἁδδά καὶ ἐβασίλευσεν (1 Chronicles 1:51)."
+
+- lemma: "Ἀδδαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Addai"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:29), whose words Swete does not have. Greek Ἀδδαί, transliterated by the #182 scheme: Addai. A person in the Greek: Ἀδδαὶ ὁ ἐκ Νεχαβαί (23:29)."
 
 - lemma: "Ἀδδαμείν"
   senses:
@@ -2425,6 +2487,13 @@
     - sense: name
       gloss: ["Azeiph"]
       why: "Greek Ἀζείφ (Joshua 11:1), transliterated by the #182 scheme: Azeiph."
+
+- lemma: "Ἀζελμών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Azelmon"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:31a), whose words Swete does not have. Greek Ἀζελμών, transliterated by the #182 scheme: Azelmon. A person in the Greek: Ἀζελμὼν ὁ Ἀβεννεί (23:31a)."
 
 - lemma: "Ἀζενεί"
   senses:
@@ -4852,6 +4921,10 @@
       place: true
       gloss: ["Allan"]
       why: "The Lucianic manuscripts' form of the place at the going down where Joash was killed (4 Kingdoms 12:20, ἐν τῇ καταβάσει Ἀλλάν), where Swete prints Γααλλά: its own lemma (#197). Greek Ἀλλάν, transliterated by the #182 scheme: Allan."
+    - sense: man
+      person: true
+      gloss: ["Allan"]
+      why: "One of David's men in the Lucianic manuscripts (2 Kingdoms 23:29), where Swete prints Ἐσθαεί: a different form of the name, so its own lemma (#197). Greek Ἀλλάν, transliterated by the #182 scheme: Allan."
 
 - lemma: "Ἀλλάρ"
   senses:
@@ -5871,6 +5944,13 @@
       gloss: ["separateness"]
       why: "(LXX, supplied.) ἀ- + μῖξις \"mixing\": a not mixing, keeping apart from others. ἐν τοῖς τῆς ἀμιξίας χρόνοις (2 Maccabees 14:3, 38), the times when the Ioudaioi kept apart. \"Separateness\"."
 
+- lemma: "Ἀμιούδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amioud"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 13:37, where Swete prints Ἐμιούδ: a different form of the name, so its own lemma (#197). Greek Ἀμιούδ, transliterated by the #182 scheme: Amioud. A person in the Greek: πρὸς Θολμεὶν υἱὸν Ἀμιοὺδ βασιλέα Γεσείρ (13:37)."
+
 - lemma: "Ἀμιουείδ"
   senses:
     - sense: name
@@ -6188,6 +6268,12 @@
     - sense: name
       gloss: ["Hamphein"]
       why: "(LXX, supplied.) Swete's Ἁμφείν (1 Chronicles 7:15), spelled otherwise than Ὀφιμίν: a different form of the name, so its own lemma (#197). Greek Ἁμφείν, transliterated by the #182 scheme: Hamphein."
+
+- lemma: "ἀμφήκης"
+  senses:
+    - sense: two-edged
+      gloss: ["two-edged"]
+      why: "(LXX, supplied.) Sharp on both sides (ἀμφί + ἀκή \"point, edge\"), of a sword: μάχαιραν ἀμφήκη (2 Kingdoms 20:8). δίστομος has \"two-mouthed\"."
 
 - lemma: "ἀμφίασις"
   senses:
@@ -7029,6 +7115,13 @@
       gloss: ["call to mind", "called to mind", "calls to mind", "calling to mind"]
       why: "To remind; to recall to mind (Genesis 41:9 Τὴν ἁμαρτίαν μου ἀναμιμνήσκω σήμερον, the cupbearer; Mark 14:72; 2 Timothy 1:6). \"Call to mind\" keeps it apart from μιμνῄσκω \"remember\"."
 
+- lemma: "Ἀναμίν"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Anamin"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:37, where Swete prints Ἀμμανείτης: a different form of the name, so its own lemma (#197). Greek Ἀναμίν, transliterated by the #182 scheme: Anamin."
+
 - lemma: "ἀνάμιξις"
   senses:
     - sense: admixture
@@ -7324,6 +7417,13 @@
     - sense: innumerable
       gloss: ["innumerable"]
       why: "(LXX, supplied.) Not to be numbered, countless (ἀ- + ἀριθμός): πρόβατα, βόας, ἀναρίθμητα (3 Kingdoms 8:5); Hebrews 11:12 ἡ ἄμμος ἡ ... ἀναρίθμητος."
+
+- lemma: "ἀναρπάζω"
+  senses:
+    - sense: snatch-away
+      verb: ["snatch away", "snatched away", "snatched away"]
+      gloss: ["snatch away", "snatched away", "snatches away", "snatching away"]
+      why: "(LXX, supplied.) To snatch up and carry off (ἁρπάζω \"snatch\"): ἀνήρπαζον πάντας τοὺς διαπορευομένους (Judges 9:25), the men in ambush on the hilltops. συναρπάζω has \"snatch up\"."
 
 - lemma: "ἀναρρήγνυμι"
   senses:
@@ -7934,6 +8034,13 @@
       gloss: ["release"]
       why: "(LXX, supplied.) A loosening, letting go, relief (ἀνίημι \"let go\"): καὶ ἔδωκαν αὐτῇ ἄνεσιν (2 Chronicles 23:15), they let Athaliah go out; 2 Corinthians 2:13; 8:13 οὐ γὰρ ἵνα ἄλλοις ἄνεσις. \"Release\" keeps it apart from ἀνάψυξις \"respite\" and ἀνάπαυσις."
 
+- lemma: "ἀνετάζω"
+  senses:
+    - sense: interrogate
+      verb: ["interrogate", "interrogated", "interrogated"]
+      gloss: ["interrogate", "interrogated", "interrogates", "interrogating"]
+      why: "To examine by questioning (ἐτάζω \"examine\"): ἀνήταζον καὶ ἐξεζήτουν (Judges 6:29), the townsmen asking who pulled the altar down; Acts 22:24 μάστιξιν ἀνετάζεσθαι αὐτόν."
+
 - lemma: "ἄνευ"
   senses:
     - sense: without
@@ -8161,6 +8268,11 @@
     - sense: slacken
       gloss: ["slacken", "slackened", "slackens", "slackening"]
       why: "To let go slack, relax, the opposite of ἐπιτείνω \"stretch\": ἡ γὰρ κτίσις ... ἐπιτείνεται εἰς κόλασιν ... καὶ ἀνίεται εἰς εὐεργεσίαν (Wisdom 16:24), creation tightened to punish and slackened to do good, the figure of a string. \"Slacken\", shared with χαλάω; the two do not meet in one verse."
+    - sense: give-leave
+      dative: "to"
+      verb: ["give leave", "gave leave", "given leave"]
+      gloss: ["give leave", "gave leave", "given leave", "gives leave", "giving leave"]
+      why: "(LXX sense, supplied.) To let someone do a thing, with the dative and an infinitive: οὐκ ἠθέλησεν οὐδὲ οὗτος ἀνεῖναι αὐτῷ παρελθεῖν (Judges 11:17), the king of Μωάβ to Israel. It shares \"give leave\" with ἐπιτρέπω. Chosen by form row."
 
 - lemma: "ἀνίκητος"
   senses:
@@ -8549,6 +8661,12 @@
       verb: ["give in return", "gave in return", "given in return"]
       gloss: ["give in return", "gave in return", "given in return", "gives in return", "giving in return"]
       why: "(LXX, supplied.) To give in exchange, in return (ἀντί + δίδωμι): καὶ τοῖς εἰσαγομένοις ἀντεδίδους τοὺς μισθούς σου (Ezekiel 27:15), to those being brought in you were giving your wages in return. \"Give in return\", as ἀντακούω \"hear in return\"."
+
+- lemma: "ἀντιδικέω"
+  senses:
+    - sense: litigate
+      gloss: ["litigate", "litigated", "litigates", "litigating"]
+      why: "(LXX, supplied.) To be the other side in a suit (ἀντίδικος \"opponent\"): Ἀνὴρ ἀντιδικῶν ἤμην ἐγὼ καὶ ὁ λαός μου (Judges 12:2, the Lucianic text), Iephthae of his quarrel with Ammon. \"Litigate\" because δικάζω has \"judge\" and \"plead\", and ἀντικρίνω \"contend\"."
 
 - lemma: "ἀντίδικος"
   senses:
@@ -9665,6 +9783,13 @@
       gloss: ["boundless"]
       why: "(LXX, supplied.) Without end, not to be crossed (ἀ- + περάω): τὴν ἀπέρατον καὶ ἀμέτρητον γῆν (3 Maccabees 2:9). \"Boundless\" is used by no other lemma."
 
+- lemma: "ἀπερείδομαι"
+  senses:
+    - sense: set-firmly
+      verb: ["set firmly", "set firmly", "set firmly"]
+      gloss: ["set firmly", "sets firmly", "setting firmly"]
+      why: "(LXX, supplied.) To set a thing down so that it rests on something (ἐρείδω \"fix\"): ἀπερείδομαι τὸν πόκον ... ἐν τῇ ἅλωνι (Judges 6:37), Γεδεών and the fleece, where Swete has τίθημι."
+
 - lemma: "ἀπερείδω"
   senses:
     - sense: stow
@@ -9807,6 +9932,12 @@
     - sense: plain
       gloss: ["plain"]
       why: "(LXX, supplied.) Literally \"unmolded\", not shaped or put on: simple, plain, without guile. Genesis 25:27, Jacob \"plain human dwelling [a] house\", over against Esau the hunter. \"Plain\" is an adjective; πεδίον has the noun \"plain\", a different part of speech."
+
+- lemma: "ἀπλάστως"
+  senses:
+    - sense: plainly
+      gloss: ["plainly"]
+      why: "(LXX, supplied.) With nothing put on, without pretense: the adverb of ἄπλαστος \"plain\": ἐπορεύοντο ἀπλάστως καὶ οὐκ ᾔδεισαν (2 Kingdoms 15:11), the men who go with Ἀβεσσαλώμ and know nothing of his plan."
 
 - lemma: "ἄπλατος"
   senses:
@@ -10606,6 +10737,12 @@
       gloss: ["share", "shares"]
       why: "(LXX, supplied.) A part assigned, a share (ἀπό + μοῖρα \"lot, part\"): for the atonement of the house, παρ’ ἑκάστου ἀπόμοιραν (Ezekiel 45:20), a share from each. \"Share\" keeps it apart from μερίς \"portion\", σχοίνισμα \"allotment\" and κλῆρος."
 
+- lemma: "ἀπόμυγμα"
+  senses:
+    - sense: snuff
+      gloss: ["snuff"]
+      why: "(LXX, supplied.) What is taken off a lamp's wick, the burnt end (ἀπομύσσω \"snuff\"): ὡς ἀπόμυγμα λύχνου (2 Kingdoms 23:6)."
+
 - lemma: "ἀπονέμω"
   senses:
     - sense: assign
@@ -10693,6 +10830,13 @@
       verb: ["leap away", "leaped away", "leaped away"]
       gloss: ["leap away", "leaped away", "leaps away", "leaping away"]
       why: "(LXX, supplied.) To leap off, spring away from (ἀπό + πηδάω): ἀλλὰ ἀποπήδησον, μὴ χρονίσῃς (Proverbs 9:18a)."
+
+- lemma: "ἀποπιάζω"
+  senses:
+    - sense: squeeze-dry
+      verb: ["squeeze dry", "squeezed dry", "squeezed dry"]
+      gloss: ["squeeze dry", "squeezed dry", "squeezes dry", "squeezing dry"]
+      why: "(LXX, supplied.) To press the water out of a thing (πιάζω in its sense \"press\", with ἀπό): ἀπεπίασεν τὸν πόκον (Judges 6:38), the fleece full of dew. ἐκπιέζω has \"wring out\"."
 
 - lemma: "ἀποπίπτω"
   senses:
@@ -10907,6 +11051,14 @@
     - sense: decamp
       gloss: ["decamp", "decamped", "decamps", "decamping"]
       why: "(LXX, supplied.) To strike one's tent and move off (Genesis 13:18), from σκηνή \"tent\". \"Decamp\" keeps it apart from ἀπαίρω \"depart\" and σκηνόω \"tent\"."
+
+- lemma: "ἀποσκιρτάω"
+  senses:
+    - sense: spring-away
+      intransitive: true
+      verb: ["spring away", "sprang away", "sprung away"]
+      gloss: ["spring away", "sprang away", "sprung away", "springs away", "springing away"]
+      why: "(LXX, supplied.) ἀπό + σκιρτάω \"leap\": αὐτὸς δὲ ἀπεσκίρτησεν ἐν μέσῳ τῶν ποδῶν αὐτῆς καὶ ἀπέθανεν (Judges 4:21, the Lucianic text), Seisara struck in his sleep. \"Spring away\" because ἀποπηδάω has \"leap away\" and ἀφάλλομαι \"bound away\"."
 
 - lemma: "ἀποσκληρύνω"
   senses:
@@ -11178,6 +11330,12 @@
       gloss: ["breed forth", "bred forth", "breeds forth", "breeding forth"]
       why: "(LXX, supplied.) To bring forth young (ἀπό + τίκτω \"bear\"): birds νοσσοποιησάμενα ἀποτίκτει (4 Maccabees 14:16), having built nests they bring forth. \"Breed forth\" keeps it apart from τίκτω, ἐκτίκτω \"give birth\" and κατοχεύω \"breed\"."
 
+- lemma: "ἀποτίναγμα"
+  senses:
+    - sense: tow-refuse
+      gloss: ["tow-refuse"]
+      why: "(LXX, supplied.) What is shaken off flax as it is dressed (ἀποτινάσσω \"shake away\"): τὸ σπαρτίον τοῦ ἀποτινάγματος (Judges 16:9), the thread that parts at the smell of fire."
+
 - lemma: "ἀποτινάσσω"
   senses:
     - sense: shake-away
@@ -11191,6 +11349,12 @@
       verb: ["make good", "made good", "made good"]
       gloss: ["make good", "made good", "makes good", "making good"]
       why: "To pay what is owed, make good a loss (Genesis 31:39 ἐγὼ ἀπετίννυον ἀπ’ ἐμαυτοῦ, from the -νυμι form ἀποτιννύω; Philemon 19 ἐγὼ ἀποτίσω). \"Make good\" because \"repay\" is ἀποδίδωμι's and \"pay back\" ἀνταποδίδωμι's."
+
+- lemma: "ἀποτομή"
+  senses:
+    - sense: severing
+      gloss: ["severing", "severings"]
+      why: "(LXX, supplied.) A cutting off (ἀποτέμνω): εἰς ἀποτομὰς κατακόπτοντος (Judges 5:26), what the right hand goes to."
 
 - lemma: "ἀπότομος"
   senses:
@@ -11333,6 +11497,12 @@
       verb: ["fall back", "fell back", "fallen back"]
       gloss: ["fall back", "fell back", "fallen back", "falls back", "falling back"]
       why: "To go away, withdraw (Matthew 7:23; Luke 9:39; Acts 13:13): αὐτοὶ πτοοῦνται καὶ ἀποχωροῦσιν ὀπίσω (Jeremiah 46:5), Egypt's warriors. \"Fall back\" because ἀναχωρέω has \"retreat\", ἀφίστημι \"withdraw\" and μετανίστημι \"move off\". (LXX form supplied.)"
+
+- lemma: "ἀποχώρησις"
+  senses:
+    - sense: withdrawing-place
+      gloss: ["withdrawing-place", "withdrawing-places"]
+      why: "(LXX, supplied.) A place to withdraw to, the privy (ἀποχωρέω): κάθηται ἐν τῇ ἀποχωρήσει τοῦ κοιτῶνος (Judges 3:24), what the servants suppose of Ἐγλώμ behind his shut doors. \"Withdrawal\" is ἀπόστασις's."
 
 - lemma: "ἀποχωρίζω"
   senses:
@@ -11506,6 +11676,13 @@
     - sense: is-it
       gloss: ["is it"]
       why: "(LXX, supplied.) The interrogative particle (Genesis 18:13 Ἆρά γε ἀληθῶς τέξομαι; Luke 18:8; Acts 8:30), which marks a question, often doubtful. English has no particle for it; \"is it\" renders it as a word so it is not lost, and is kept apart from ἄρα \"then\". The owner may prefer another rendering."
+
+- lemma: "Ἀραά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Araa"]
+      why: "The Lucianic manuscripts' form of the name at Judges 18:2 and 18:11, where Swete prints Σαραά: a different form of the name, so its own lemma (#197). A place in the Greek: ἐξ Ἀραὰ καὶ ἀπὸ Ἐσθαόλ. Greek Ἀραά, transliterated by the #182 scheme: Araa."
 
 - lemma: "Ἁραάβ"
   senses:
@@ -11754,6 +11931,13 @@
       gloss: ["Arbakta"]
       why: "(LXX, supplied.) Only the dative ἐν Ἀρβάκτοις occurs (1 Maccabees 5:23); the nominative is taken as the neuter plural Ἄρβακτα. Transliterated by the #182 scheme: Arbakta."
 
+- lemma: "Ἄρβεαι"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Arbeai"]
+      why: "The Lucianic manuscripts' form of the name at Judges 8:13, where Swete prints Ἅρες: a different form of the name, so its own lemma (#197). A place in the Greek: ἐπὶ ἀναβάσεως Ἄρβεαι. Greek Ἄρβεαι, transliterated by the #182 scheme: Arbeai."
+
 - lemma: "Ἀρβεσεέρ"
   senses:
     - sense: name
@@ -11975,6 +12159,13 @@
       gloss: ["Hareiph"]
       why: "Greek Ἁρείφ (2 Esdras 17:24), transliterated by the #182 scheme: Hareiph."
 
+- lemma: "Ἀρερειμά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arereima"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:33, where Swete prints Ἀλειφάλεθ: a different form of the name, so its own lemma (#197). Greek Ἀρερειμά, transliterated by the #182 scheme: Arereima. A person in the Greek: Ἀρερειμὰ ὁ Φελλεὶ υἱὸς Ἀσαιά (23:33-34)."
+
 - lemma: "Ἅρες"
   senses:
     - sense: name
@@ -12136,6 +12327,13 @@
     - sense: number
       gloss: ["number", "numbers"]
       why: "A number (Genesis 34:30 ὀλιγοστός εἰμι ἐν ἀριθμῷ, \"I am fewest in number\"; John 6:10; Revelation 13:18). The noun shares the English \"number\" with its verb ἀριθμέω, as the Greek shares the root."
+
+- lemma: "Ἀριμά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Arima"]
+      why: "The Lucianic manuscripts' form of the name at Judges 9:41, where Swete prints Ἀρημά: a different form of the name, so its own lemma (#197). A place in the Greek: ἐκάθισεν ἐν Ἀριμά. Greek Ἀριμά, transliterated by the #182 scheme: Arima."
 
 - lemma: "ἀριστάω"
   senses:
@@ -12974,6 +13172,13 @@
       gloss: ["Harodeites", "Harodeitai"]
       why: "Greek Ἁρωδείτης (2 Kingdoms 23:33), transliterated by the #182 scheme: Harodeites, plural Harodeitai, the Greek plural."
 
+- lemma: "Ἀρωέδ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Aroed"]
+      why: "The Lucianic manuscripts' form of the name at Judges 7:1, where Swete prints Ἀράδ: a different form of the name, so its own lemma (#197). A place in the Greek: ἐπὶ τὴν γῆν Ἀρωέδ. Greek Ἀρωέδ, transliterated by the #182 scheme: Aroed."
+
 - lemma: "Ἁρώθ"
   senses:
     - sense: name
@@ -13415,6 +13620,13 @@
       person: true
       gloss: ["Aseir"]
       why: "Greek Ἀσείρ (Exodus 6:24), transliterated by the #182 scheme: Aseir. One person in the Greek: Θάαθ υἱοῦ Ἀσεὶρ υἱοῦ Ἀβιασὰρ (1 Chronicles 6:37)."
+
+- lemma: "Ἀσειρώθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Aseiroth"]
+      why: "The Lucianic manuscripts' form of the name at Judges 4:2, where Swete prints Ἁρεισώθ: a different form of the name, so its own lemma (#197). A place in the Greek: κατῴκει ἐν Ἀσειρὼθ τῶν ἐθνῶν. Greek Ἀσειρώθ, transliterated by the #182 scheme: Aseiroth."
 
 - lemma: "ἀσέλγεια"
   senses:
@@ -14111,6 +14323,12 @@
     - sense: ankle-bone
       gloss: ["ankle-bone", "ankle-bones"]
       why: "The ball of the ankle joint (Liddell & Scott 1883, sense II, \"Lat. talus\"; Homer also has it of a neck vertebra, and in the plural the knucklebones used as dice): καὶ τοὺς ἀστραγάλους αὐτῶν ἐκστρέψει (Zechariah 11:16), the shepherd wrenching out the flock's ankle-bones. Herodotus 3.129 uses the same verb family: Darius's foot ἐστράφη, ὁ γάρ οἱ ἀστράγαλος ἐξεχώρησε ἐκ τῶν ἄρθρων; Aristotle (Hist. An. 2.1, 499b) puts the bone in the hind leg of cloven-footed beasts (ox, stag, goat). \"Ankle-bone\" because ἄρθρον has \"joint\" and σφόνδυλος \"vertebra\"."
+
+- lemma: "ἀστραγαλωτός"
+  senses:
+    - sense: ankle-length
+      gloss: ["ankle-length"]
+      why: "(LXX, supplied.) Reaching to the ankle (ἀστράγαλος \"ankle-bone\"), of a tunic: χιτὼν ἀστραγαλωτός (2 Kingdoms 13:18, 19), where Swete prints καρπωτός \"wrist-length\", formed the same way."
 
 - lemma: "ἀστραπή"
   senses:
@@ -15233,6 +15451,13 @@
       gloss: ["fasten", "fastened", "fastens", "fastening"]
       why: "(LXX, supplied.) To fasten on, tie on (ἀπο- + ἅπτω): the words fastened for a sign on the hand (Deuteronomy 6:8 ἀφάψεις αὐτὰ εἰς σημεῖον ἐπὶ τῆς χειρός σου; 11:18). \"Fasten\" keeps it apart from δέω \"tie\", δεσμεύω \"bind\" and ἅπτω \"touch\"."
 
+- lemma: "Ἀφαρεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Apharei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:35, where Swete prints Οὐραιοερχεί: a different form of the name, so its own lemma (#197). Greek Ἀφαρεί, transliterated by the #182 scheme: Apharei."
+
 - lemma: "Ἀφαρσακκαῖος"
   senses:
     - sense: name
@@ -16024,11 +16249,25 @@
       gloss: ["Achiezer"]
       why: "Greek Ἀχιέζερ (Numbers 1:12), transliterated by the #182 scheme: Achiezer. One person in the Greek: τῶν Δὰν Ἀχιέζερ υἱὸς Ἀμεισαδαί (Numbers 1:12)."
 
+- lemma: "Ἀχιθάλαα"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Achithalaa"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 20:24, where Swete prints Ἀχειλούθ: a different form of the name, so its own lemma (#197). Greek Ἀχιθάλαα, transliterated by the #182 scheme: Achithalaa. A person in the Greek: Σαφὰν υἱὸς Ἀχιθάλαα (20:24)."
+
 - lemma: "Ἀχίκαρος"
   senses:
     - sense: name
       gloss: ["Achikaros"]
       why: "Greek Ἀχίκαρος (Tobit ℵ 14:10), transliterated by the #182 scheme: Achikaros. ℵ also prints Ἀχεικάρῳ and Ἀχείκαρον (14:10), the same form spelled ει for ι, kept under this lemma."
+
+- lemma: "Ἀχιμαάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Achimaan"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 19:37, 19:38 and 19:40, where Swete prints Χαμαάμ: a different form of the name, so its own lemma (#197). Greek Ἀχιμαάν, transliterated by the #182 scheme: Achimaan. A person in the Greek: Ἀχιμαὰν ὁ υἱός μου (19:37)."
 
 - lemma: "Ἀχιναάν"
   senses:

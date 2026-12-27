@@ -290,38 +290,35 @@ in neither list is a `check` warning (`spelling`). Every
 inflected form must still contain one of the sense's glosses, which
 `make gsb/literal/check` verifies with the hand drafts' checker.
 
-## Moving a book to our text (#452)
+## Changing our text (#452)
 
-Judges and 2 Kingdoms still read Swete's text here, because rule 4 puts words
-into them that have no analysis yet. 3 Kingdoms was the first to move, then
-4 Kingdoms. For the next one:
+A change in `data/text/decisions.tsv` or `accents.tsv` can put in, leave out
+or correct words the literal layer renders. For the verses it changes:
 
-1. Take the book off `STILL_SWETE` (`src/gsb/translation.ts`).
-2. Read the changed verses of `data/text/NN-<id>.tsv` through, in Greek alone,
-   beside `NN-<id>.words.tsv`. A point left from Swete's sentence, a reading of
-   two of the manuscripts that the other three explain, or one person under
-   two names in a chapter is put right now, in `data/text/decisions.tsv` or
-   `accents.tsv`, since a later change renumbers the words put in. The rows
+1. Read `data/text/NN-<id>.tsv` through in Greek alone, beside
+   `NN-<id>.words.tsv`, before any English. A point left from Swete's
+   sentence, a reading of two of the manuscripts that the other three explain,
+   or one person under two names in a chapter is put right first, since a
+   later change renumbers the words put in. The rows
    `the two editions disagree` in `data/reports/lucianic-*.tsv` are where to
    look. Rebuild with `npm run gsb:build`, and see in `git diff data/text/`
    that no other verse changed.
-3. `npm run gsb:literal -- todo <book> <chapters>`: add the form rows, the
+2. `npm run gsb:literal -- todo <book> <chapters>`: add the form rows, the
    lemmas (under the letter file's lock) and the names. A name the manuscripts
    have in another form is its own lemma (#197).
-4. `npm run gsb:literal -- generate <book> <chapters>`, for the chapters whose
-   text changed, then `check` with the same chapters. Each
-   `dangling-override` is an entry on a word that is gone: delete it, and write
-   it again for the word put in only if the generated verse still needs it.
-   Delete the pins on changed verses too, and pin again only what the rules
-   get wrong. An override names a word put in by its number in thousandths,
-   `"3kgdms.1.3#3.001"`.
-5. Read every changed verse (`show <book> <chapter> --greek`). An override or
+3. `npm run gsb:literal -- generate <book> <chapters>`, then `check` with the
+   same chapters. Each `dangling-override` is an entry on a word that is gone:
+   delete it, and write it again for the word put in only if the generated
+   verse still needs it. Delete the pins on changed verses too, and pin again
+   only what the rules get wrong. An override names a word put in by its
+   number in thousandths, `"3kgdms.1.3#3.001"`.
+4. Read every changed verse (`show <book> <chapter> --greek`). An override or
    form row that stayed can be wrong now: a name's case after a new
    preposition, `[is]` beside a verb put in, a possessive whose noun changed.
-   In 3 Kingdoms the usual faults were a verbless clause, a joined name taken
-   as the subject, a name in apposition made a genitive, εἶπον as "I said",
-   and καί after οὕτως.
-6. Rebuild the database, and run the checks below and the tests.
+   The usual faults are a verbless clause, a joined name taken as the subject,
+   a name in apposition made a genitive, εἶπον as "I said", and καί after
+   οὕτως.
+5. Rebuild the database, and run the checks below and the tests.
 
 A word put in whose spelling has no recording has no play button, and "play
 the verse" passes over it, until `make gsb/audio` is run.

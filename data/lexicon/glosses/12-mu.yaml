@@ -17,17 +17,37 @@
       gloss: ["Maath"]
       why: "Greek Μάαθ (2 Chronicles 29:12), transliterated by the #182 scheme: Maath."
 
+- lemma: "Μααθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Maathei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 21:8, where Swete prints Μωουλαθεί: a different form of the name, so its own lemma (#197). Greek Μααθεί, transliterated by the #182 scheme: Maathei."
+
 - lemma: "Μααθμωάβ"
   senses:
     - sense: name
       gloss: ["Maathmoab"]
       why: "(LXX, supplied.) Greek Μααθμωάβ (1 Esdras 8:34; indeclinable), transliterated by the #182 scheme: Maathmoab."
 
+- lemma: "Μααινάν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Maainan"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 18:6, where Swete prints Ἐφράιμ: a different form of the name, so its own lemma (#197). Greek Μααινάν, transliterated by the #182 scheme: Maainan. A place in the Greek: ἐν τῷ δρυμῷ Μααινάν (18:6)."
+
 - lemma: "Μααλά"
   senses:
     - sense: name
       gloss: ["Maala"]
       why: "Greek Μααλά (3 Kingdoms 4:16), transliterated by the #182 scheme: Maala."
+
+- lemma: "Μααλλών"
+  senses:
+    - sense: name
+      gloss: ["Maallon"]
+      why: "The Lucianic manuscripts' form of the name at Judges 9:6, where Swete prints Βηθμααλών: a different form of the name, so its own lemma (#197). Whose house it is: πᾶς ὁ οἶκος Μααλλών. Greek Μααλλών, transliterated by the #182 scheme: Maallon."
 
 - lemma: "Μααλώ"
   senses:
@@ -515,6 +535,12 @@
       gloss: ["mazouroth"]
       why: "(LXX, supplied.) A foreign word kept untranslated and lowercase: τῷ ἡλίῳ καὶ τῇ σελήνῃ καὶ τοῖς μαζουρὼθ καὶ πάσῃ τῇ δυνάμει τοῦ οὐρανοῦ (4 Kingdoms 23:5), worshiped beside the sun and moon and all the host of heaven. Transliterated by the #182 scheme: mazouroth. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
+- lemma: "Μαζώρ"
+  senses:
+    - sense: name
+      gloss: ["Mazor"]
+      why: "The Lucianic manuscripts' form of the name at Judges 5:23, where Swete prints Μηρώζ: a different form of the name, so its own lemma (#197). Greek Μαζώρ, transliterated by the #182 scheme: Mazor."
+
 - lemma: "Μάηρος"
   senses:
     - sense: name
@@ -682,6 +708,13 @@
     - sense: name
       gloss: ["Makalon"]
       why: "(LXX, supplied.) Greek Μακαλῶν (1 Esdras 5:21), transliterated by the #182 scheme: Makalon."
+
+- lemma: "Μακαρθεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Makarthei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:34, where Swete prints Ἐλιάβ: a different form of the name, so its own lemma (#197). Greek Μακαρθεί, transliterated by the #182 scheme: Makarthei. A person in the Greek: Μακαρθεὶ ὁ Θαλαάμ (23:34)."
 
 - lemma: "μακαρίζω"
   senses:
@@ -3084,6 +3117,13 @@
       gloss: ["Memmios"]
       why: "(LXX, supplied.) Greek Μέμμιος (2 Maccabees 11:34), transliterated by the #182 scheme: Memmios. One person in the Greek, an envoy of the Rhomaioi: Κόιντος Μέμμιος (11:34)."
 
+- lemma: "Μεμφιβάαλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Memphibaal"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 16:1, 16:4, 19:24, 19:25 and 19:30, where Swete prints Μεμφιβόσθε: a different form of the name, so its own lemma (#197). Greek Μεμφιβάαλ, transliterated by the #182 scheme: Memphibaal. Μεμφειβάαλ (16:1, 4) is a spelling of it. A person in the Greek: Μεμφιβάαλ υἱὸς Ἰωναθάν (19:24)."
+
 - lemma: "Μεμφιβόσθε"
   senses:
     - sense: name
@@ -3649,6 +3689,13 @@
     - sense: receive
       gloss: ["receive", "received", "receives", "receiving"]
       why: "(LXX, supplied.) With an accusative, to receive a thing or a report: Ἃ καὶ μεταλαμβάνων ὁ δυσσεβής (3 Maccabees 3:1), the king receiving the report; ἀντὶ τέρψεως μεταλαβοῦσαι γόους (4:6). \"Receive\", chosen by the form rows, where no genitive of what one shares in follows."
+
+- lemma: "Μεταλλάδ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Metallad"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 15:12, where Swete prints Γωλά: a different form of the name, so its own lemma (#197). Greek Μεταλλάδ, transliterated by the #182 scheme: Metallad. A place in the Greek: ἐκ τῆς πόλεως αὐτοῦ τῆς Μεταλλάδ (15:12)."
 
 - lemma: "μεταλλάσσω"
   senses:
@@ -5155,6 +5202,14 @@
       gloss: ["Mosoch"]
       why: "Greek Μόσοχ (Genesis 10:2), transliterated by the #182 scheme: Mosoch."
 
+- lemma: "Μοσφαθαίμ"
+  senses:
+    - sense: name
+      place: true
+      plural: "Mosphathaim"
+      gloss: ["Mosphathaim"]
+      why: "The Lucianic manuscripts' form of the name at Judges 5:16, where Swete prints διγομίας: a different form of the name, so its own lemma (#197). What the tribe sits between, with the article as a name: ἀνὰ μέσον τῶν Μοσφαθαίμ. Greek Μοσφαθαίμ, transliterated by the #182 scheme: Mosphathaim."
+
 - lemma: "μοσχάριον"
   senses:
     - sense: young-calf
@@ -5597,6 +5652,13 @@
       person: true
       gloss: ["Moel"]
       why: "Greek Μωήλ (1 Chronicles 2:29), transliterated by the #182 scheme: Moel."
+
+- lemma: "Μωίθ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Moith"]
+      why: "How far Ἰεφθάε struck, in the Lucianic manuscripts (Judges 11:33, ἕως τοῦ ἐλθεῖν εἰς Μωίθ), where Swete has other words. Greek Μωίθ, transliterated by the #182 scheme: Moith."
 
 - lemma: "μωκάομαι"
   senses:

@@ -51,6 +51,13 @@
       gloss: ["Thaesthen"]
       why: "Greek Θαεσθέν (4 Kingdoms 19:12), transliterated by the #182 scheme: Thaesthen."
 
+- lemma: "Θαιβεσά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thaibesa"]
+      why: "The Lucianic manuscripts' form of the name at Judges 9:50, where Swete prints Θηβής: a different form of the name, so its own lemma (#197). A place in the Greek: ἐπορεύθη Ἀβειμέλεχ εἰς Θαιβεσά. Greek Θαιβεσά, transliterated by the #182 scheme: Thaibesa."
+
 - lemma: "Θαιγραμά"
   senses:
     - sense: name
@@ -100,6 +107,13 @@
       plural: "Thaimanoi"
       gloss: ["Thaimanos", "Thaimanoi"]
       why: "Greek Θαιμανός (Genesis 36:34), transliterated by the #182 scheme: Thaimanos, plural Thaimanoi, the Greek plural."
+
+- lemma: "Θαλαάμ"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thalaam"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:34), whose words Swete does not have. Greek Θαλαάμ, transliterated by the #182 scheme: Thalaam."
 
 - lemma: "Θαλαβείν"
   senses:
@@ -290,6 +304,13 @@
       gloss: ["amazement", "amazements"]
       why: "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense."
 
+- lemma: "Θαμεσσεί"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thamessei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 11:21 and 11:22, where Swete prints Θαμασί: a different form of the name, so its own lemma (#197). Greek Θαμεσσεί, transliterated by the #182 scheme: Thamessei. A place in the Greek: ἀπέθανεν ἐν Θαμεσσεί (11:21)."
+
 - lemma: "Θαμμούζ"
   senses:
     - sense: name
@@ -319,6 +340,15 @@
       gloss: ["Thamnatha"]
       why: "Greek Θαμναθά (Joshua 15:57), transliterated by the #182 scheme: Thamnatha."
 
+- lemma: "Θαμναθαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Thamnathaioi"
+      gloss: ["Thamnathaios", "Thamnathaioi"]
+      why: "The Lucianic manuscripts' form of the name at Judges 15:6, where Swete prints Θαμνεί: a different form of the name, so its own lemma (#197). Greek Θαμναθαῖος, transliterated by the #182 scheme: Thamnathaios, plural Thamnathaioi, the Greek plural."
+
 - lemma: "Θαμναθάρες"
   senses:
     - sense: name
@@ -336,6 +366,13 @@
     - sense: name
       gloss: ["Thamnasarach"]
       why: "Greek Θαμνασαράχ (Joshua 21:42b), transliterated by the #182 scheme: Thamnasarach."
+
+- lemma: "Θαμνασάχαρ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thamnasachar"]
+      why: "The Lucianic manuscripts' form of the name at Judges 2:9, where Swete prints Θαμναθάρες: a different form of the name, so its own lemma (#197). A place in the Greek: ἐν Θαμνασάχαρ ἐν ὄρει Ἐφράιμ. Greek Θαμνασάχαρ, transliterated by the #182 scheme: Thamnasachar."
 
 - lemma: "Θαμνασαχαράθ"
   senses:
@@ -780,11 +817,25 @@
       gloss: ["Theiras"]
       why: "Greek Θειράς (Genesis 10:2), transliterated by the #182 scheme: Theiras."
 
+- lemma: "Θεκεεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thekeei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:26, where Swete prints Θεκωείτης: a different form of the name, so its own lemma (#197). Greek Θεκεεί, transliterated by the #182 scheme: Thekeei."
+
 - lemma: "Θεκέλ"
   senses:
     - sense: name
       gloss: ["Thekel"]
       why: "Greek Θεκέλ (Daniel 5:1), transliterated by the #182 scheme: Thekel."
+
+- lemma: "Θεκεμανεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thekemanei"]
+      why: "In the Lucianic manuscripts (2 Kingdoms 23:8), whose words Swete does not have. Greek Θεκεμανεί, transliterated by the #182 scheme: Thekemanei. A person in the Greek: Ἰεσβάαλ υἱὸς Θεκεμανεί (23:8)."
 
 - lemma: "Θεκεμείνα"
   senses:
@@ -805,6 +856,13 @@
     - sense: name
       gloss: ["Thekoue"]
       why: "Greek Θεκοῦε (3 Kingdoms 10:28), transliterated by the #182 scheme: Thekoue."
+
+- lemma: "Θεκουεῖτις"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Thekoueitis"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 14:4 and 14:9, where Swete prints Θεκωεῖτις: a different form of the name, so its own lemma (#197). Greek Θεκουεῖτις, transliterated by the #182 scheme: Thekoueitis."
 
 - lemma: "Θεκούμ"
   senses:
@@ -1184,6 +1242,12 @@
     - sense: heat
       gloss: ["heat"]
       why: "(LXX, supplied.) Hotness (θερμός \"hot\"): ὁμίχλη ... ὑπὸ θερμότητος αὐτοῦ βαρυνθεῖσα (Wisdom 2:4), mist weighed down by the sun's heat. \"Heat\" because θέρμη has \"warmth\"."
+
+- lemma: "θερμῶς"
+  senses:
+    - sense: hotly
+      gloss: ["hotly"]
+      why: "(LXX, supplied.) The adverb of θερμός \"hot\", with heat, eagerly: ἐξέτεινεν εἰς πάσσαλον θερμῶς (Judges 5:26), Ἰαήλ reaching for the peg."
 
 - lemma: "θέρος"
   senses:
@@ -1592,6 +1656,13 @@
       person: true
       gloss: ["Tholmein"]
       why: "Greek Θολμείν (Judges 1:10), transliterated by the #182 scheme: Tholmein."
+
+- lemma: "Θολομεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tholomei"]
+      why: "The Lucianic manuscripts' form of the name at Judges 1:10, where Swete prints Θολμείν: a different form of the name, so its own lemma (#197). Greek Θολομεί, transliterated by the #182 scheme: Tholomei."
 
 - lemma: "Θόμθει"
   senses:

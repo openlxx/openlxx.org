@@ -151,6 +151,13 @@
       gloss: ["miserable"]
       why: "(LXX, supplied.) Wretched, miserable, in a cry of woe: Ὦ τάλας ἐγώ (Isaiah 6:5). \"Miserable\" keeps it apart from ταλαίπωρος \"wretched\", its compound (Romans 7:24 Ταλαίπωρος ἐγὼ ἄνθρωπος)."
 
+- lemma: "Ταλσαβηής"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Talsabees"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:31a, where Swete prints Ἀσβώθ: a different form of the name, so its own lemma (#197). Greek Ταλσαβηής, transliterated by the #182 scheme: Talsabees. A person in the Greek: Ταλσαβηὴς ὁ Σαραιβαθεί (23:31a)."
+
 - lemma: "Τάμαλ"
   senses:
     - sense: name
@@ -286,7 +293,7 @@
 - lemma: "ταπείνωσις"
   senses:
     - sense: humiliation
-      gloss: ["humiliation"]
+      gloss: ["humiliation", "humiliations"]
       why: "Lowness, humiliation, affliction (Genesis 16:11, the Lord listened to your humiliation; Luke 1:48; Acts 8:33). The noun of ταπεινόω \"humble\"."
 
 - lemma: "Τάραθ"
@@ -922,11 +929,23 @@
       gloss: ["four-part"]
       why: "(LXX, supplied.) In four parts (τέτρα- + μέρος \"part\"): τετραμερές τι ἐποίησεν τὸ στράτευμα (2 Maccabees 8:21)."
 
+- lemma: "τετράμηνος"
+  senses:
+    - sense: four-months
+      gloss: ["four months"]
+      why: "Of four months; as a noun, a space of four months (Judges 20:47, ἐκάθισαν ἐν τῇ πέτρᾳ Ῥεμμὼν τετράμηνον; John 4:35), as τρίμηνος \"three months\"."
+
 - lemma: "τετράπεδος"
   senses:
     - sense: four-square
       gloss: ["four-square"]
       why: "(LXX, supplied.) Four-sided, squared, of hewn building stones: ἀγοράσαι λίθους τετραπέδους (2 Chronicles 34:11). \"Four-square\" because \"squared\" is τετράγωνος's."
+
+- lemma: "τετραπλασίων"
+  senses:
+    - sense: fourfold
+      gloss: ["fourfold"]
+      why: "(LXX, supplied.) Four times as much: David's sentence on the rich man in the Lucianic manuscripts, τὴν ἀμνάδα ἀποτίσει τετραπλασίονα (2 Kingdoms 12:6), where Swete prints ἑπταπλασίονα \"sevenfold\". Shares \"fourfold\" with the adverb τετραπλῶς, as ἑπταπλασίων and ἑπταπλασίως share \"sevenfold\"."
 
 - lemma: "τετραπλῶς"
   senses:
@@ -1077,6 +1096,13 @@
     - sense: keeping
       gloss: ["keeping"]
       why: "A guarding, keeping (τηρέω \"keep\"): ἀγάπη δὲ τήρησις νόμων αὐτῆς (Wisdom 6:18); 1 Corinthians 7:19. It shares \"keeping\" with διατήρησις, as lemmas may (owner, #86, O1)."
+
+- lemma: "Τηρῶθα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Terotha"]
+      why: "The Lucianic manuscripts' form of the name at Judges 3:26, where Swete prints no name: a different form of the name, so its own lemma (#197). A place in the Greek: διεσώθη εἰς Τηρῶθα. Greek Τηρῶθα, transliterated by the #182 scheme: Terotha."
 
 - lemma: "τιάρα"
   senses:
@@ -1825,6 +1851,10 @@
       verb: ["do thrice", "did thrice", "done thrice"]
       gloss: ["do thrice", "did thrice", "done thrice", "does thrice", "doing thrice"]
       why: "(LXX, supplied.) To do a thing the third time, or on the third day: καὶ τρισσεύσεις (1 Kingdoms 20:19), καὶ ἐγὼ τρισσεύσω ταῖς σχίζαις (20:20). \"Do thrice\" keeps it apart from τρίς \"three times\" and τρισσῶς \"threefold\"."
+    - sense: part-in-three
+      verb: ["part in three", "parted in three", "parted in three"]
+      gloss: ["part in three", "parted in three", "parts in three", "parting in three"]
+      why: "(LXX sense, supplied.) With an object, to make three of it: ἐτρίσσευσε Δαυεὶδ τὸν λαόν, τὸ τρίτον ἐν χειρὶ Ἰωάβ ... (2 Kingdoms 18:2), a third under each of three commanders. \"Part\" keeps it apart from τριμερίζω \"divide in three\". Chosen by word override."
 
 - lemma: "τρισσός"
   senses:

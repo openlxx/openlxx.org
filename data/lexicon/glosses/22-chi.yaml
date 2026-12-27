@@ -90,6 +90,12 @@
       gloss: ["Chadiases", "Chadiasai"]
       why: "(LXX, supplied.) Greek Χαδιάσης, from the plural Χαδιάσαι (1 Esdras 5:20, οἱ Χαδιάσαι), a people's name; the singular is inferred. Transliterated by the #182 scheme: Chadiases, plural Chadiasai, the Greek plural."
 
+- lemma: "Χαζίβ"
+  senses:
+    - sense: name
+      gloss: ["Chazib"]
+      why: "The Lucianic manuscripts' form of the name at Judges 1:31, where Swete prints Χεβδά: a different form of the name, so its own lemma (#197). In a list of towns: καὶ τὸν Χαζὶβ καὶ τὸν Χελβά. Greek Χαζίβ, transliterated by the #182 scheme: Chazib."
+
 - lemma: "Χαήλ"
   senses:
     - sense: name
@@ -122,6 +128,13 @@
     - sense: rejoice
       gloss: ["rejoice", "rejoiced", "rejoices", "rejoicing"]
       why: "To rejoice, be glad (Genesis 45:16, Pharaoh rejoiced; Luke 1:14; John 3:29). The greeting χαῖρε will be its own sense. It shares \"rejoice\" with συγχαίρω \"rejoice with\", which adds \"with\"."
+
+- lemma: "Χαλααμά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chalaama"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 10:16 and 10:17, where Swete prints Χαλαμάκ and Αἰλάμ: a different form of the name, so its own lemma (#197). Greek Χαλααμά, transliterated by the #182 scheme: Chalaama. A place in the Greek: ἐν τῷ πέραν τοῦ ποταμοῦ Χαλααμά (10:16)."
 
 - lemma: "χάλαζα"
   senses:
@@ -319,6 +332,20 @@
     - sense: bronze
       gloss: ["bronze"]
       why: "Of bronze, brazen (Exodus 26:11, 37; 27:3-4, 10-19, the clasps, bases, utensils, grate and pegs; Revelation 9:20). It shares \"bronze\" with the noun χαλκός, as ἀργυροῦς and ἀργύριον share \"silver\"; the alignment shows which Greek word stands behind it."
+
+- lemma: "Χαλλαμάν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Challaman"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 13:37, where Swete prints Μαχάδ: a different form of the name, so its own lemma (#197). Greek Χαλλαμάν, transliterated by the #182 scheme: Challaman. A place in the Greek: εἰς γῆν Χαλλαμάν (13:37)."
+
+- lemma: "Χαλλής"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Challes"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 23:26, where Swete prints Σελλής: a different form of the name, so its own lemma (#197). Greek Χαλλής, transliterated by the #182 scheme: Challes. A person in the Greek: Χαλλὴς ὁ Φαλμωνεί (23:26)."
 
 - lemma: "Χαλού"
   senses:
@@ -996,6 +1023,12 @@
       gloss: ["Chelaion"]
       why: "Greek Χελαιών (Ruth 1:2), transliterated by the #182 scheme: Chelaion."
 
+- lemma: "Χελβά"
+  senses:
+    - sense: name
+      gloss: ["Chelba"]
+      why: "The Lucianic manuscripts' form of the name at Judges 1:31, where Swete prints Ναεί: a different form of the name, so its own lemma (#197). In a list of towns: καὶ τὸν Χαζὶβ καὶ τὸν Χελβά. Greek Χελβά, transliterated by the #182 scheme: Chelba."
+
 - lemma: "Χελβών"
   senses:
     - sense: name
@@ -1193,6 +1226,13 @@
     - sense: name
       gloss: ["Chet"]
       why: "Greek Χέτ (Genesis 23:3), transliterated by the #182 scheme: Chet."
+
+- lemma: "Χετθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Chetthei"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 15:18, where Swete prints Χεττεί: a different form of the name, so its own lemma (#197). Greek Χετθεί, transliterated by the #182 scheme: Chetthei."
 
 - lemma: "Χετιήλ"
   senses:
@@ -1684,6 +1724,20 @@
       plural: "Chorraioi"
       gloss: ["Chorraios", "Chorraioi"]
       why: "Greek Χορραῖος (Genesis 14:6), transliterated by the #182 scheme: Chorraios, plural Chorraioi, the Greek plural."
+
+- lemma: "Χορράμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chorram"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 16:5, where Swete prints Βουρείμ: a different form of the name, so its own lemma (#197). Greek Χορράμ, transliterated by the #182 scheme: Chorram. A place in the Greek: ἕως Χορράμ (16:5)."
+
+- lemma: "Χορράν"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chorran"]
+      why: "The Lucianic manuscripts' form of the name at 2 Kingdoms 19:16, where Swete prints Βαουρείμ: a different form of the name, so its own lemma (#197). Greek Χορράν, transliterated by the #182 scheme: Chorran. A place in the Greek: ἐκ Χορράν (19:16)."
 
 - lemma: "Χορρεί"
   senses:
@@ -2271,6 +2325,13 @@
     - sense: crucible
       gloss: ["crucible", "crucibles"]
       why: "(LXX, supplied.) A smelting furnace, crucible (χωνεύω \"cast\"): ἐκ μέσου χωνευτηρίου σιδήρου, of Egypt (3 Kingdoms 8:51). \"Crucible\" because κάμινος has \"furnace\"."
+
+- lemma: "χωνευτής"
+  senses:
+    - sense: molder
+      person: true
+      gloss: ["molder", "molders"]
+      why: "(LXX, supplied.) One who casts metal, from χωνεύω \"mold\": ἔδωκεν αὐτὸ τῷ χωνευτῇ (Judges 17:4), the silver for the image of Μειχά."
 
 - lemma: "χωνευτός"
   senses:

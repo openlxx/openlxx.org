@@ -15,6 +15,7 @@ import {
   type Unit,
   accentKey,
   applyUnits,
+  bmLeafFacts,
   cites,
   decide,
   dictionary,
@@ -213,6 +214,44 @@ describe("rule 4", () => {
     expect(units("1.1")).toEqual(["adopted", "not applied"]);
     expect(units("3")).toEqual(["not applied", "adopted"]);
     expect(() => units("1")).toThrow(/but no unit/u);
+  });
+
+  it("reads some words of a unit as another manuscript, by a second row for them (#452)", () => {
+    const words = ["Εἰς", "γῆν", "νότου", "ἐκδέδοσαί", "με"].map((word, i) => ({
+      ref: "judg.1.14",
+      n: i + 1,
+      pre: "",
+      word,
+      post: "",
+    }));
+    // 54 has another word for word 1 and a slip for 4-5, where w has B's words;
+    // an unclear note on 75 joins them in one unit
+    const { cites: cited } = cites(
+      "brooke-mclean",
+      "judg",
+      [
+        row("judg|1:14|1|1|1|εισ|1:14|1|Εἰς|g|substitution||επι||ok"),
+        row("judg|1:14|1|1|2|εκδεδοσαι με|1:14|4-5|ἐκδέδοσαί με|g|substitution||εκδεδωμε||ok"),
+      ],
+      new Map([["1:14", words]]),
+      [{ book: "judg", from: "1:1", to: "21:25" }],
+      dictionary([])
+    );
+    const whole = { ...cited[0], ms: "75", siglum: "n", s: 1, e: 5, lo: 0, hi: 10, seq: null };
+    const read = (...rows: [words: string, reading: string][]) =>
+      decide(
+        "judg",
+        "1:14",
+        words,
+        [...cited, whole],
+        () => true,
+        rows.map(([at, reading]) => ({ book: "judg", ref: "1:14", words: at, reading }))
+      ).map((u) => [u.result, u.reading]);
+    expect(read(["1", "54"])).toEqual([["adopted", "επι γῆν νότου εκδεδωμε"]]);
+    const mixed = [["adopted", "επι γῆν νότου ἐκδέδοσαί με"]];
+    expect(read(["1", "54"], ["4-5", "w"])).toEqual(mixed);
+    expect(read(["1", "54"], ["4-5", "B"])).toEqual(mixed);
+    expect(() => read(["1", "54"], ["5", "w"])).toThrow(/cuts a run/u);
   });
 
   it("puts a Brooke–McLean note on the word its lemma spells otherwise, in the verse it stands under (#457)", () => {
@@ -1078,5 +1117,16 @@ describe("the accents of the adopted words (#444)", () => {
       text: "ἡ καὶ παιδεία ἦν",
       faults: [],
     });
+  });
+});
+
+describe("a leaf's witness line", () => {
+  it("leaves out a manuscript printed in parentheses, extant on part of the page: `(c₂e₂)` (#466)", () => {
+    const facts = bmLeafFacts("3kgdms");
+    // ANbd-h𝑖jm-qs-zc₂e₂(f₂), Nbgh𝑖jnouvza₂(c₂)e₂ and AN(b)d-h𝑖jmn(o)pqs-z(c₂e₂)
+    const on = (leaf: number) => [...facts.get(leaf)!.extant].sort();
+    const [all, noC2, none] = [on(98), on(71), on(111)];
+    expect(all.length - noC2.length).toBe(1);
+    expect(none).toEqual([]);
   });
 });

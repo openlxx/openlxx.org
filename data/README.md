@@ -405,12 +405,10 @@ Swete's throughout.
 ### Where it is read (#452)
 
 The literal layer, the database, the site, the search, the API and the
-council read our text (`readBookText` in `src/gsb/translation.ts`), but for
-the books in its `STILL_SWETE`, Judges and 2 Kingdoms, whose
-words put in have no lemma, tag or gloss yet: "Moving a book to our text" in
-`literal/README.md` is how each is moved. `greek/`, the reports, the
-decisions and every apparatus row stay on Swete's text, which the compare
-view shows whole.
+council read our text (`readBookText` in `src/gsb/translation.ts`). How to
+change it is in `literal/README.md`, "Changing our text". `greek/`, the
+reports, the decisions and every apparatus row stay on Swete's text, which
+the compare view shows whole.
 
 - **Word numbers** are Swete's and never change: a word left out leaves a
   gap, so `<ref>#<n>` names the same word in `greek/`, the literal layer and
@@ -439,7 +437,9 @@ view shows whole.
   sentence, and there is no ruling yet (none now); `read 54`: rule 4's variant
   units that touch the words (the verse's last word reaches those put in after it;
   `3.1` is the gap after word 3)
-  are read as that manuscript of the group has them; `read B`: they stay as B has them;
+  are read as that manuscript of the group has them, and a further row in the
+  same unit that names another manuscript sets only its own words (Judg 1:14);
+  `read B`: they stay as B has them;
   `read αἴρω for ερω`, #448: one word of an adopted reading stays ours, the
   rest of the reading as it is; `point ,`, `point .`, `point ·`, `point ;`
   and `point none`, #448: the point after that word of the finished text)
